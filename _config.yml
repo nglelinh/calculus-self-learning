@@ -4,6 +4,7 @@ description:         'Giải tích 1 và 2 / Calculus I & II: một biến, nhi�
 url:                 https://nglelinh.github.io
 baseurl:             '/calculus-self-learning'
 imgurl:              https://nglelinh.github.io/calculus-self-learning/img
+repository:          nglelinh/calculus-self-learning
 paginate:            5
 permalink:           pretty
 
@@ -24,6 +25,15 @@ t:
     switch_language: "Switch to Vietnamese"
     required: "Required"
     optional: "Optional"
+    show_lessons: "Show lessons"
+    chapter_label: "Chapter"
+    chapter_contents: "In this chapter"
+    chapter_empty: "Lessons for this chapter are being written."
+    previous_lesson: "Previous lesson"
+    next_lesson: "Next lesson"
+    back_to_chapter: "Back to Chapter Home"
+    content_updating: "Content is being updated..."
+    open_interactive: "Open the interactive in a new window"
   vi:
     title: "Giải tích 1 và 2"
     description: "Giải tích một biến, nhiều biến, tích phân bội và giải tích vectơ"
@@ -33,6 +43,15 @@ t:
     switch_language: "Chuyển sang tiếng Anh"
     required: "Bắt buộc"
     optional: "Tùy chọn"
+    show_lessons: "Xem bài học"
+    chapter_label: "Chương"
+    chapter_contents: "Nội dung chương"
+    chapter_empty: "Bài học của chương này đang được biên soạn."
+    previous_lesson: "Bài trước"
+    next_lesson: "Bài tiếp theo"
+    back_to_chapter: "Quay lại đầu chương"
+    content_updating: "Nội dung đang được cập nhật..."
+    open_interactive: "Mở minh hoạ ở cửa sổ riêng"
 # About/contact
 author:
   name:              Nguyễn Lê Linh
@@ -52,6 +71,7 @@ collections:
 
 # Custom vars
 version:             0.0.1
+# Excluded from the site. "2026"/private hold student data and are also gitignored.
 exclude:
   - manim
   - explainers
@@ -63,6 +83,11 @@ exclude:
   - README.md
   - docker-compose.yml
   - vendor
+  - node_modules
+  - docs
+  - src
+  - "2026"
+  - private
 markdown: kramdown
 
 # Analytics

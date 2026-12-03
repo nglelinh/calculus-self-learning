@@ -10,5 +10,11 @@ Chỉ render trên máy dựng của Linh (môi trường `~/teaching/.venv-mani
   Chép sang khi bắt đầu làm các reel đó.
 - Danh sách reel dự kiến: xem `PLAN.md`. Mỗi reel có `vo_scripts_<tên>.py` (6–10 đoạn lời dẫn).
 
+
+## Lồng tiếng (`vo/`, từ template)
+Pipeline giống khoá Toán rời rạc: `vo/narration.py` chứa lời dẫn (`REELS`), `python vo/reel_vo.py probe|plan|mux <tên>`,
+`vo/gm.sh <tên>` (Gemini, thoát 9 khi hết hạn mức), `vo/freeze.py`, `vo/shift_beats.py`, `vo/run_reel.sh`.
+Khoá API ở `~/.config/gemini/tts.env` trên máy dựng: không in, không commit. Chi tiết: README của `course-self-learning-template/manim/reels`.
+
 | file | Scene | video | bài |
 |---|---|---|---|
