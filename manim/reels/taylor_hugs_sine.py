@@ -127,8 +127,8 @@ class TaylorHugsSine(Scene):
             r = rr.get_value()
             c = GOLD
             gr = VGroup(Line(G(-r, 0), G(r, 0), color=c, stroke_width=9).set_stroke(opacity=0.55),
-                        DashedLine(G(r, -2.4), G(r, 2.4), dash_length=0.08, color=c, stroke_width=1.3).set_opacity(0.6),
-                        DashedLine(G(-r, -2.4), G(-r, 2.4), dash_length=0.08, color=c, stroke_width=1.3).set_opacity(0.6))
+                        *[DashedLine(a, b, dash_length=0.08, color=c, stroke_width=1.3).set_opacity(0.6)
+                          for x in (r, -r) for a, b in ((G(x, -2.4), G(x, 0) + DOWN * 0.68), (G(x, 0) + DOWN * 0.12, G(x, 2.4)))])
             return gr
 
         # biểu đồ cột
