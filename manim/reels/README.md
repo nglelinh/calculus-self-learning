@@ -34,3 +34,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `surface_and_level_curves.py` | `SurfaceAndLevelCurves` | `surface-and-level-curves.mp4` (1:59, không lời) | 10_01 |
 | `gradient_steepest_ascent.py` | `GradientSteepestAscent` | `gradient-steepest-ascent.mp4` (1:54, không lời) | 11_02 |
 | `lagrange_tangent_contours.py` | `LagrangeTangentContours` | `lagrange-tangent-contours.mp4` (1:55, không lời) | 12_03 |
+| `field_flow_div_curl.py` | `FieldFlowDivCurl` | `field-flow-div-curl.mp4` (1:49, không lời) | 14_01 |
