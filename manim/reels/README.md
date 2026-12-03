@@ -1,0 +1,14 @@
+# Reel Manim cho khoá Giải tích 1 và 2 (1080x1920, 30 fps, nền tối)
+
+Nguồn của các mục `### Video ngắn` trong bài học. Video nằm ở `public/videos/reels/<slug>_vi.mp4`.
+Chỉ render trên máy dựng của Linh (môi trường `~/teaching/.venv-manim`, Manim CE). Máy không có
+`dvisvgm`/LaTeX nên mọi chữ dùng `Text` với Arial, không dùng `MathTex`.
+
+- `common.py`: cấu hình khung hình, màu, các hàm chú thích (từ `skills/course-manim-reel`).
+- `fx_glow.py`: bút phát sáng, vệt sao chổi, chớp đồng bộ, bảng màu phổ (bản sao từ `topology-self-learning`).
+- Reel về mặt, đường mức, tích phân mặt (chương 10–15) cần lớp 3D tự chiếu `fx3d.py` của khoá Tô-pô.
+  Chép sang khi bắt đầu làm các reel đó.
+- Danh sách reel dự kiến: xem `PLAN.md`. Mỗi reel có `vo_scripts_<tên>.py` (6–10 đoạn lời dẫn).
+
+| file | Scene | video | bài |
+|---|---|---|---|

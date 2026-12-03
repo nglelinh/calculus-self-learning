@@ -41,6 +41,6 @@ $ git push origin bugfix/chapter01-fix-typo
 
 ## 2. Requesting Content Changes
 
-- You can open an [Issue](https://github.com/your-username/your-repo-name/issues) on the GitHub repository.
+- You can open an [Issue](https://github.com/nglelinh/calculus-self-learning/issues) on the GitHub repository.
 
 ---

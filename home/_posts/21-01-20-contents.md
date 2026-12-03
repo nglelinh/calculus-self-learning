@@ -3,64 +3,13 @@ layout: post
 title: contents
 chapter: home
 order: 1
-owner: Your Name
+owner: Nguyễn Lê Linh
 ---
 
-A comprehensive introduction to [your course subject], covering fundamental concepts, practical applications, and advanced topics.
+# Mục tiêu
 
-# Course Objectives
+Sau khoá học, người học tính được giới hạn, đạo hàm, tích phân và tổng chuỗi thông thường, đọc được một chứng minh
+giải tích ở mức ε–δ, và dùng được đạo hàm riêng, gradient, tích phân bội và các định lý Green, Stokes, Gauss
+trong bài toán vật lý, kinh tế và học máy.
 
-- Provide students with a solid foundation in [subject area] to support their learning and professional development.
-
-- Enable students to understand key concepts and apply them to solve real-world problems.
-
-- Develop analytical and critical thinking skills through hands-on exercises and projects.
-
-- Prepare students for advanced study or professional work in [related field].
-
-## Course Outline
-
-The course is divided into the following chapters:
-
-### Chapter 0: Introduction
-- Overview of the course
-- Fundamental concepts
-- Course structure and expectations
-
-### Chapter 1: [Topic 1]
-- Subtopic 1.1
-- Subtopic 1.2
-- Practical applications
-
-### Chapter 2: [Topic 2]
-- Subtopic 2.1
-- Subtopic 2.2
-- Case studies
-
-### Chapter 3: [Topic 3]
-- Advanced concepts
-- Integration with previous topics
-- Real-world examples
-
-*Add more chapters as needed for your course*
-
-## Main Textbooks
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-## References
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-- [Author Name], [Book Title], [Publisher], [Year].
-
-## Additional Resources
-
-- Online tutorials and documentation
-- Video lectures (if available)
-- Practice problems and solutions
-- Community forums and discussion groups
+Các chương sẽ xuất hiện ở thanh bên khi bài học được đăng.
