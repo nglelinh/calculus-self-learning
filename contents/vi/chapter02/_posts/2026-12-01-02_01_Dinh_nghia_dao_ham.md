@@ -83,9 +83,7 @@ Chiều ngược lại sai.
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 2, ưu tiên): secant-to-tangent. Cát tuyến quay về tiếp tuyến khi h → 0, song song với đồng hồ tốc độ của một xe chạy trên đồ thị quãng đường. Render trên Mac, rồi nhúng bằng include reel.html src="secant-to-tangent.mp4". -->
-
-Video "cát tuyến thành tiếp tuyến" sẽ được bổ sung.
+{% include reel.html src="secant-to-tangent.mp4" caption="Cát tuyến quay về tiếp tuyến khi h → 0, cùng lúc với đồng hồ tốc độ của một xe chạy s = 1.5t² (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 

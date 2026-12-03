@@ -83,9 +83,7 @@ The converse is false.
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 2, priority): secant-to-tangent. The secant turns into the tangent as h → 0, alongside the speedometer of a car driving along a distance graph. Render on the Mac, then embed with include reel.html src="secant-to-tangent.mp4". -->
-
-The "secant to tangent" video will be added.
+{% include reel.html src="secant-to-tangent.mp4" caption="The secant turns into the tangent as h → 0, alongside the speedometer of a car with s = 1.5t² (silent video, about 2 minutes)." %}
 
 ## Applications
 
