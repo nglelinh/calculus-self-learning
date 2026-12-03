@@ -1,0 +1,184 @@
+---
+layout: post
+title: "Area and Riemann sums"
+chapter: '04'
+order: 1
+owner: Nguyen Le Linh
+lang: en
+categories:
+- chapter04
+lesson_type: required
+excerpt: "Approximating the area under a graph with rectangles (left, right and midpoint sums) and watching the sums converge as the number of rectangles grows."
+---
+
+<div class="textbook-objectives" markdown="1">
+
+**Learning objectives.** After this lesson you can:
+
+- partition $[a,b]$ and form the left, right and midpoint Riemann sums of a function;
+- evaluate Riemann sums with the formulas for $\sum i$, $\sum i^2$ and take the limit as $n\to\infty$;
+- bound the area for a monotone function between the left and right sums, and choose $n$ for a given accuracy;
+- estimate distance from a velocity table and total cost from marginal cost.
+
+</div>
+
+## Why this lesson
+
+A car's speedometer is read every 10 seconds. How far does the car travel in 50 seconds? At constant speed the distance is speed times time. The speed changes, so we cut time into short intervals, treat the speed as nearly constant on each, and add up. On the velocity graph each product "speed × time" is the area of a rectangle. The distance is the area under the graph.
+
+The derivative answers "how fast does it change". The integral answers the reverse question: "how much accumulates".
+
+## Partitions and Riemann sums
+
+<div class="textbook-definition" markdown="1">
+**Definition 1 (Partition, Riemann sum).** A partition of $[a,b]$ is a list of points $a=x_0<x_1<\dots<x_n=b$. Put $\Delta x_i=x_i-x_{i-1}$ and choose sample points $\xi_i\in[x_{i-1},x_i]$. The sum
+
+$$S=\sum_{i=1}^n f(\xi_i)\,\Delta x_i$$
+
+is the Riemann sum of $f$ for this partition and these sample points.
+</div>
+
+We usually take a uniform partition: $\Delta x=\dfrac{b-a}n$, $x_i=a+i\Delta x$. Three common choices of sample point:
+
+- left sum $L_n$: $\xi_i=x_{i-1}$;
+- right sum $R_n$: $\xi_i=x_i$;
+- midpoint sum $M_n$: $\xi_i=\dfrac{x_{i-1}+x_i}2$.
+
+When $f\ge0$, each term $f(\xi_i)\Delta x_i$ is the area of a rectangle of height $f(\xi_i)$ and width $\Delta x_i$. Where $f$ is negative the terms are negative: a Riemann sum measures "signed area".
+
+<div class="textbook-example" markdown="1">
+**Example 1.** Approximate the area under $y=x^2$ on $[0,1]$ with $n=4$.
+
+$\Delta x=0.25$, partition points $0,\ 0.25,\ 0.5,\ 0.75,\ 1$.
+
+- $L_4=0.25\,(0^2+0.25^2+0.5^2+0.75^2)=\dfrac{0+1+4+9}{64}=0.21875$.
+- $R_4=0.25\,(0.25^2+0.5^2+0.75^2+1^2)=\dfrac{1+4+9+16}{64}=0.46875$.
+- $M_4=0.25\,(0.125^2+0.375^2+0.625^2+0.875^2)=\dfrac{1+9+25+49}{256}=0.328125$.
+
+Increasing $n$:
+
+| $n$ | $L_n$ | $R_n$ | $M_n$ |
+|---|---|---|---|
+| 4 | 0.21875 | 0.46875 | 0.328125 |
+| 10 | 0.285 | 0.385 | 0.3325 |
+| 100 | 0.32835 | 0.33835 | 0.333325 |
+
+All three columns approach $1/3$. For the same $n$ the midpoint sum is far more accurate.
+</div>
+
+<!-- TODO New illustration (not yet in interactive_math): riemann-sum. Pick a function, n and the sample point rule (left, right, midpoint, random); show the rectangles, the sum and its error against the exact value. -->
+
+## Limits from summation formulas
+
+We need two formulas (proved by induction, lesson 00_04):
+
+$$\sum_{i=1}^n i=\frac{n(n+1)}2,\qquad \sum_{i=1}^n i^2=\frac{n(n+1)(2n+1)}6 .$$
+
+<div class="textbook-example" markdown="1">
+**Example 2.** Find the exact area under $y=x^2$ on $[0,1]$.
+
+With $x_i=i/n$:
+
+$$R_n=\sum_{i=1}^n\left(\frac in\right)^2\frac1n=\frac1{n^3}\cdot\frac{n(n+1)(2n+1)}6=\frac{(n+1)(2n+1)}{6n^2}\ \longrightarrow\ \frac26=\frac13 .$$
+
+Similarly $L_n=\dfrac{(n-1)(2n-1)}{6n^2}\to\dfrac13$. The area is $\dfrac13$.
+</div>
+
+## Monotone functions: upper and lower bounds
+
+<div class="textbook-theorem" markdown="1">
+**Theorem 1.** Let $f$ be increasing on $[a,b]$ and let $A$ be the signed area under its graph. For the uniform partition into $n$ pieces,
+
+$$L_n\le A\le R_n,\qquad R_n-L_n=\frac{\bigl(f(b)-f(a)\bigr)(b-a)}n .$$
+
+For decreasing $f$, swap the roles of $L_n$ and $R_n$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof.** On $[x_{i-1},x_i]$ we have $f(x_{i-1})\le f(x)\le f(x_i)$, so the region under the graph there contains the rectangle of height $f(x_{i-1})$ and lies inside the rectangle of height $f(x_i)$. Adding gives $L_n\le A\le R_n$. The difference is
+
+$$R_n-L_n=\Delta x\sum_{i=1}^n\bigl(f(x_i)-f(x_{i-1})\bigr)=\Delta x\,\bigl(f(x_n)-f(x_0)\bigr)=\frac{b-a}n\bigl(f(b)-f(a)\bigr)$$
+
+since the sum telescopes.
+</div>
+
+Consequence: for a monotone function the error of $L_n$ or $R_n$ is at most $\dfrac{\lvert f(b)-f(a)\rvert(b-a)}n$, which shrinks like $1/n$.
+
+<div class="textbook-example" markdown="1">
+**Example 3 (Distance from a velocity table).** A car's velocity (m/s):
+
+| $t$ (s) | 0 | 10 | 20 | 30 | 40 | 50 |
+|---|---|---|---|---|---|---|
+| $v$ (m/s) | 0 | 6 | 10 | 13 | 15 | 16 |
+
+With $\Delta t=10$: $L_5=10(0+6+10+13+15)=440$ m, $R_5=10(6+10+13+15+16)=600$ m. The car accelerates throughout (assume $v$ is increasing), so by theorem 1 the true distance is between 440 m and 600 m. The average of the two sums, 520 m, is a better estimate (the trapezoidal rule, lesson 04_05).
+</div>
+
+## Short video
+
+<!-- REEL (PLAN.md, chapter 4, priority): riemann-sums. Increase n from 4 to a few thousand; the rectangles fill in the shaded region; compare left, right and midpoint sums. Render on the Mac, then embed with include reel.html src="riemann-sums.mp4". -->
+
+The "Riemann sums" video will be added.
+
+## Applications
+
+**Physics.** Example 3: distance is the "area" under the velocity graph. In the same way, charge is the area under the current graph, and work is the area under the force–distance graph.
+
+**Economics: total cost from marginal cost.** A workshop's marginal cost is $C\'(q)=50-0.2q$ (thousand VND per item) for $0\le q\le100$. The extra cost of going from 0 to 100 items is approximately the midpoint sum with $n=4$, $\Delta q=25$: midpoints $12.5,\ 37.5,\ 62.5,\ 87.5$ give
+
+$$M_4=25\,(47.5+42.5+37.5+32.5)=4000\ \text{thousand VND}.$$
+
+For a linear function the midpoint sum is exact (exercise 5).
+
+**Machine learning.** The area under the ROC curve (AUC) measures the quality of a classifier. The curve is known only at a few points, so AUC is computed with a Riemann-type sum (the trapezoidal rule, lesson 04_05).
+
+## Exercises
+
+**Basic.**
+
+1. Compute $L_4$, $R_4$ for $f(x)=x^3$ on $[0,2]$. The true area is 4; is it between the two sums?
+2. Compute $R_n$ for $f(x)=x$ on $[0,1]$ and take the limit.
+
+<details>
+<summary>Answers</summary>
+
+1. $\Delta x=0.5$. $L_4=0.5(0+0.125+1+3.375)=2.25$, $R_4=0.5(0.125+1+3.375+8)=6.25$. Yes, $2.25\le4\le6.25$, because $x^3$ is increasing.
+2. $R_n=\dfrac1{n^2}\cdot\dfrac{n(n+1)}2=\dfrac{n+1}{2n}\to\dfrac12$ (the area of a triangle).
+
+</details>
+
+**Intermediate.**
+
+3. For $f(x)=x^2$ on $[0,1]$, how large must $n$ be for $R_n-L_n<0.01$?
+4. Write $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac1n\sqrt{\frac in}$ as the area under a graph and guess its value (computed in lesson 04_03).
+
+<details>
+<summary>Answers</summary>
+
+3. $R_n-L_n=\dfrac{(1-0)(1-0)}n=\dfrac1n<0.01$ when $n\ge101$.
+4. It is $R_n$ for $f(x)=\sqrt x$ on $[0,1]$. Value $\tfrac23$.
+
+</details>
+
+**Advanced.**
+
+5. Show that for $f(x)=px+q$ the midpoint sum $M_n$ equals the true area for every $n$.
+6. Show that $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac{n}{n^2+i^2}$ is the area under $y=\dfrac1{1+x^2}$ on $[0,1]$. (The value is $\pi/4$, lesson 04_03.)
+
+<details>
+<summary>Hints</summary>
+
+5. On each subinterval the trapezoid under the line has area $\Delta x\cdot\dfrac{f(x_{i-1})+f(x_i)}2=\Delta x\,f(\text{midpoint})$ because $f$ is linear.
+6. $\dfrac{n}{n^2+i^2}=\dfrac1n\cdot\dfrac1{1+(i/n)^2}$: this is $R_n$ for $\dfrac1{1+x^2}$.
+
+</details>
+
+## Summary
+
+<div class="content-box summary-box textbook-block" markdown="1">
+- A Riemann sum $\sum f(\xi_i)\Delta x_i$ approximates the signed area under a graph.
+- Left, right and midpoint sums correspond to three choices of sample point; the midpoint sum is usually more accurate.
+- For a uniform partition the formulas for $\sum i$, $\sum i^2$ let us compute $R_n$ and take the limit.
+- For a monotone function the area lies between $L_n$ and $R_n$, which differ by $\lvert f(b)-f(a)\rvert(b-a)/n$.
+- Distance, charge and total cost are all "areas" under a rate-of-change graph.
+</div>
