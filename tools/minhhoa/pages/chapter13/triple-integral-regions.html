@@ -1,0 +1,54 @@
+<!--title:Tích phân bội ba: cận theo z và hình chiếu D-->
+<!--plotly-->
+<div class="ctl">
+  <label>Khối E
+    <select id="e"><option value="0">dưới paraboloid z = 4 − x² − y², trên z = 0</option><option value="1">tứ diện x + y + z ≤ 2 (góc phần tám thứ nhất)</option><option value="2">giữa nón z = √(x² + y²) và z = 2</option><option value="3">giữa z = x² + y² và z = 2 − x² − y²</option></select></label>
+  <span class="hint">Kéo điểm (x, y) trong hình chiếu D (bên phải).</span>
+</div>
+<div class="grid2">
+  <div id="p3" class="plotly" style="height:400px"></div>
+  <div>
+    <canvas class="plot sm" id="cv"></canvas>
+    <div id="info" style="font-size:14px;margin-top:6px"></div>
+  </div>
+</div>
+<div class="note">
+<p>Với thứ tự $dz\,dA$: chọn một điểm $(x,y)$ trong hình chiếu $D$ của khối xuống mặt phẳng $xy$, rồi dựng đường thẳng đứng (đỏ). Nó vào khối ở mặt dưới $z=u_1(x,y)$ và ra ở mặt trên $z=u_2(x,y)$: đó là cận của tích phân trong. Sau đó tích phân trên $D$ như một tích phân kép.</p>
+<p>$D$ là nơi hai mặt gặp nhau hoặc là chân của khối: với khối giữa $z=x^2+y^2$ và $z=2-x^2-y^2$, giải $x^2+y^2=2-x^2-y^2$ được $D$ là hình tròn $x^2+y^2\le 1$.</p>
+</div>
+<script>
+const ES = [
+  {lo: (x, y) => 0, hi: (x, y) => 4 - x * x - y * y, inD: (x, y) => x * x + y * y <= 4, Lo: '0', Hi: '4 − x² − y²', D: 'x² + y² ≤ 4', r: 2, V: 8 * Math.PI},
+  {lo: (x, y) => 0, hi: (x, y) => 2 - x - y, inD: (x, y) => x >= 0 && y >= 0 && x + y <= 2, Lo: '0', Hi: '2 − x − y', D: 'x ≥ 0, y ≥ 0, x + y ≤ 2', r: 2, V: 4 / 3},
+  {lo: (x, y) => Math.hypot(x, y), hi: (x, y) => 2, inD: (x, y) => x * x + y * y <= 4, Lo: '√(x² + y²)', Hi: '2', D: 'x² + y² ≤ 4', r: 2, V: 8 * Math.PI / 3},
+  {lo: (x, y) => x * x + y * y, hi: (x, y) => 2 - x * x - y * y, inD: (x, y) => x * x + y * y <= 1, Lo: 'x² + y²', Hi: '2 − x² − y²', D: 'x² + y² ≤ 1', r: 1, V: Math.PI},
+];
+const P = new Plot('cv', {equal: true});
+let pt = [0.5, 0.4], last = -1;
+function draw() {
+  const k = num('e'), E = ES[k], r = E.r;
+  if (k !== last) { pt = [r * 0.3, r * 0.2]; last = k; }
+  if (!E.inD(...pt)) pt = [r * 0.3, r * 0.2];
+  const n = 40, xs = linspace(k === 1 ? 0 : -r, r, n), ys = linspace(k === 1 ? 0 : -r, r, n);
+  const zz = f => ys.map(y => xs.map(x => E.inD(x, y) ? f(x, y) : null));
+  const tr = [
+    {type: 'surface', x: xs, y: ys, z: zz(E.hi), colorscale: [[0, '#90cdf4'], [1, '#2b6cb0']], showscale: false, opacity: 0.55, hoverinfo: 'skip'},
+    {type: 'surface', x: xs, y: ys, z: zz(E.lo), colorscale: [[0, '#68d391'], [1, '#2f855a']], showscale: false, opacity: 0.55, hoverinfo: 'skip'},
+    {type: 'surface', x: xs, y: ys, z: ys.map(y => xs.map(x => E.inD(x, y) ? -0.5 : null)), colorscale: [[0, '#f6ad55'], [1, '#f6ad55']], showscale: false, opacity: 0.6, hoverinfo: 'skip'},
+  ];
+  const z0 = E.lo(...pt), z1 = E.hi(...pt);
+  tr.push({type: 'scatter3d', mode: 'lines+markers', x: [pt[0], pt[0]], y: [pt[1], pt[1]], z: [z0, z1], line: {color: '#c53030', width: 8}, marker: {size: 4, color: ['#2f855a', '#2b6cb0']}, hoverinfo: 'skip'});
+  tr.push({type: 'scatter3d', mode: 'lines', x: [pt[0], pt[0]], y: [pt[1], pt[1]], z: [-0.5, z0], line: {color: '#718096', width: 3, dash: 'dash'}, hoverinfo: 'skip'});
+  const div = el('p3'), layout = {margin: {l: 0, r: 0, t: 0, b: 0}, showlegend: false, scene: {aspectmode: 'cube'}};
+  if (div._fullLayout && div._fullLayout.scene) layout.scene.camera = div._fullLayout.scene.camera;
+  Plotly.react(div, tr, layout, {displayModeBar: false, responsive: true});
+  P.view(-r - 0.3, r + 0.3, -r - 0.3, r + 0.3); P.begin();
+  const g = P.ctx, st = 4; g.fillStyle = '#f6ad55'; g.globalAlpha = 0.4;
+  for (let px = 0; px < P.W; px += st) for (let py = 0; py < P.H; py += st) if (E.inD(P.ix(px + 2), P.iy(py + 2))) g.fillRect(px, py, st, st);
+  g.globalAlpha = 1;
+  P.dot(...pt, {color: C.red, r: 6});
+  el('info').innerHTML = `<p>Tại (x, y) = (${fmt(pt[0], 2)}; ${fmt(pt[1], 2)}): z đi từ <b style="color:${C.green}">${E.Lo} = ${fmt(z0, 3)}</b> tới <b style="color:${C.blue}">${E.Hi} = ${fmt(z1, 3)}</b>.</p><p>D: ${E.D}</p><p style="font-size:15px">∭<sub>E</sub> f dV = ∬<sub>D</sub> ∫<sub>${E.Lo}</sub><sup>${E.Hi}</sup> f dz dA. &nbsp; Thể tích E = <b>${fmt(E.V, 4)}</b></p>`;
+}
+draggable(P, () => [{x: pt[0], y: pt[1], set: (x, y) => { if (ES[num('e')].inD(x, y)) pt = [x, y]; }}], draw);
+ui(draw);
+</script>

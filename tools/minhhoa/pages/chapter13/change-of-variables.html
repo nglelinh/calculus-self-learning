@@ -1,0 +1,59 @@
+<!--title:Đổi biến: lưới, phép biến đổi và hệ số |J|-->
+<div class="ctl">
+  <label>Phép đổi biến
+    <select id="m"><option value="pol">toạ độ cực (r, θ) → (r cos θ, r sin θ)</option><option value="lin">tuyến tính (u, v) → (au + bv, cu + dv)</option><option value="sq">(u, v) → (u² − v², 2uv)</option></select></label>
+  <span id="linctl">
+  <label>a <input type="range" id="a" min="-2" max="2" step="0.1" value="1.5"><output id="a_v"></output></label>
+  <label>b <input type="range" id="b" min="-2" max="2" step="0.1" value="0.5"><output id="b_v"></output></label>
+  <label>c <input type="range" id="c" min="-2" max="2" step="0.1" value="0.3"><output id="c_v"></output></label>
+  <label>d <input type="range" id="d" min="-2" max="2" step="0.1" value="1"><output id="d_v"></output></label>
+  </span>
+  <label>Số ô <input type="range" id="n" min="4" max="24" step="1" value="10" data-d="0"><output id="n_v"></output></label>
+  <span class="hint">Kéo ô cam trong mặt phẳng (u, v).</span>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> lưới đều trong mặt phẳng $(u,v)$. <b>Phải:</b> ảnh của lưới qua phép đổi biến. Một ô nhỏ diện tích $\Delta u\,\Delta v$ biến thành gần một hình bình hành có diện tích $|J|\,\Delta u\,\Delta v$, với $J=\det\dfrac{\partial(x,y)}{\partial(u,v)}$.</p>
+<p>Toạ độ cực: $|J|=r$, ô càng xa gốc càng to, nên $dA=r\,dr\,d\theta$. Phép tuyến tính: mọi ô phóng to cùng một hệ số $|ad-bc|$; khi $ad-bc=0$ lưới bị ép thành một đường. Readout so sánh diện tích ô ảnh với $|J|\,\Delta u\,\Delta v$.</p>
+</div>
+<script>
+const P = new Plot('cv', {equal: true, xlabel: 'u', ylabel: 'v'}), Q = new Plot('cv2', {equal: true});
+let cell = [6, 3];
+function T() {
+  const m = str('m'), a = num('a'), b = num('b'), c = num('c'), d = num('d');
+  if (m === 'pol') return {map: (u, v) => [u * Math.cos(v), u * Math.sin(v)], J: (u, v) => u, dom: [0, 2, 0, 2 * Math.PI], lab: ['r', 'θ'], v2: [-2.4, 2.4, -2.4, 2.4]};
+  if (m === 'lin') return {map: (u, v) => [a * u + b * v, c * u + d * v], J: () => a * d - b * c, dom: [0, 1, 0, 1], lab: ['u', 'v'], v2: [-3, 3, -3, 3]};
+  return {map: (u, v) => [u * u - v * v, 2 * u * v], J: (u, v) => 4 * (u * u + v * v), dom: [0, 1.4, 0, 1.4], lab: ['u', 'v'], v2: [-2.2, 2.2, -0.3, 4]};
+}
+function draw() {
+  el('linctl').style.display = str('m') === 'lin' ? '' : 'none';
+  const t = T(), [u0, u1, v0, v1] = t.dom, n = num('n'), du = (u1 - u0) / n, dv = (v1 - v0) / n;
+  cell = [clamp(cell[0], 0, n - 1), clamp(cell[1], 0, n - 1)];
+  P.xlabel = t.lab[0]; P.ylabel = t.lab[1];
+  const pad = (u1 - u0) * 0.15; P.view(u0 - pad, u1 + pad, v0 - pad, v1 + pad); P.begin();
+  Q.view(...t.v2); Q.begin();
+  for (let i = 0; i <= n; i++) {
+    const u = u0 + i * du, v = v0 + i * dv;
+    P.seg(u, v0, u, v1, {color: C.blue, width: 1}); P.seg(u0, v, u1, v, {color: C.green, width: 1});
+    Q.param(s => t.map(u, s)[0], s => t.map(u, s)[1], v0, v1, {color: C.blue, width: 1, n: 100});
+    Q.param(s => t.map(s, v)[0], s => t.map(s, v)[1], u0, u1, {color: C.green, width: 1, n: 100});
+  }
+  const [i, j] = cell, ua = u0 + i * du, va = v0 + j * dv;
+  P.rect(ua, va, ua + du, va + dv, {color: C.orange, fill: C.orange, alpha: 0.6});
+  const poly = []; const K = 12;
+  for (let k = 0; k <= K; k++) poly.push(t.map(ua + du * k / K, va));
+  for (let k = 0; k <= K; k++) poly.push(t.map(ua + du, va + dv * k / K));
+  for (let k = K; k >= 0; k--) poly.push(t.map(ua + du * k / K, va + dv));
+  for (let k = K; k >= 0; k--) poly.push(t.map(ua, va + dv * k / K));
+  Q.path(poly, {color: C.orange, fill: C.orange, alpha: 0.6, close: true});
+  let A = 0; for (let k = 0; k < poly.length; k++) { const p = poly[k], q = poly[(k + 1) % poly.length]; A += p[0] * q[1] - q[0] * p[1]; } A = Math.abs(A) / 2;
+  const Jm = t.J(ua + du / 2, va + dv / 2);
+  el('ro').innerHTML = `<span>Ô: ${t.lab[0]} ∈ [${fmt(ua, 2)}; ${fmt(ua + du, 2)}], ${t.lab[1]} ∈ [${fmt(va, 2)}; ${fmt(va + dv, 2)}]</span><span>Δ${t.lab[0]}·Δ${t.lab[1]} = <b>${fmt(du * dv, 4)}</b></span><span>J tại tâm ô = <b>${fmt(Jm, 3)}</b></span><span>|J|·Δ${t.lab[0]}Δ${t.lab[1]} = <b>${fmt(Math.abs(Jm) * du * dv, 4)}</b></span><span>diện tích ô ảnh = <b>${fmt(A, 4)}</b></span>`;
+}
+draggable(P, () => { const t = T(), [u0, u1, v0, v1] = t.dom, n = num('n'), du = (u1 - u0) / n, dv = (v1 - v0) / n; return [{x: u0 + (cell[0] + 0.5) * du, y: v0 + (cell[1] + 0.5) * dv, set: (x, y) => { cell = [Math.floor((x - u0) / du), Math.floor((y - v0) / dv)]; }}]; }, draw);
+ui(draw);
+</script>

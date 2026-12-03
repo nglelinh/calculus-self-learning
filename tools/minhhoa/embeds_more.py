@@ -62,3 +62,11 @@ SPEC += [
  ('12_04', r'least_squares_problems', 'interactives/chapter12/least-squares.html', 'Khớp đường thẳng bằng bình phương tối thiểu', 'Fitting a line by least squares',
   'Kéo điểm dữ liệu, chỉnh a, b và so với nghiệm tối ưu; thử thêm ridge.', 'Drag the data, tune a and b and compare with the optimum; try ridge too' + U, '720px'),
 ]
+SPEC += [
+ ('13_02', r'double-integral', 'interactives/chapter13/double-integral.html', 'Cận của tích phân kép và đổi thứ tự', 'Limits of a double integral and changing the order',
+  'Kéo đường cắt dọc hoặc ngang để đọc cận trong; hai thứ tự cho cùng kết quả.', 'Move a vertical or horizontal cut to read the inner limits; both orders agree' + U, '700px'),
+ ('13_03', r'matrix_transformations|change-of-variables', 'interactives/chapter13/change-of-variables.html', 'Lưới đổi biến và hệ số |J|', 'Change-of-variables grids and |J|',
+  'Toạ độ cực, phép tuyến tính, (u² − v², 2uv): so diện tích ô ảnh với |J|·ΔuΔv.', 'Polar, linear and (u² − v², 2uv) maps: compare the image cell area with |J|·ΔuΔv' + U, '720px'),
+ ('13_04', r'triple-integral-regions', 'interactives/chapter13/triple-integral-regions.html', 'Cận theo z và hình chiếu D', 'Limits in z and the shadow D',
+  'Kéo điểm trong D; đường thẳng đứng cho cận trong theo z.', 'Drag a point in D; the vertical line gives the inner limits in z' + U, '740px'),
+]

@@ -1,0 +1,55 @@
+<!--title:Tích phân kép: cận của tích phân trong và đổi thứ tự-->
+<div class="ctl">
+  <label>Miền D
+    <select id="r"><option value="0">giữa y = x² và y = √x</option><option value="1">tam giác 0 ≤ y ≤ x ≤ 2</option><option value="2">giữa y = x² và y = 2 − x</option><option value="3">phần tư hình tròn bán kính 2</option></select></label>
+  <label>Hàm f
+    <select id="f"><option value="0">1 (diện tích)</option><option value="1">x + y</option><option value="2">x·y</option></select></label>
+  <label>Thứ tự
+    <select id="o"><option value="I">dy dx (cắt dọc)</option><option value="II">dx dy (cắt ngang)</option></select></label>
+  <label>Vị trí đường cắt <input type="range" id="s" min="0.001" max="0.999" step="0.001" value="0.4"><output id="sv"></output></label>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv" style="height:380px"></canvas>
+  <div id="info" style="font-size:14px"></div>
+</div>
+<div class="note">
+<p>Cắt dọc (thứ tự $dy\,dx$): giữ $x$ cố định, đường cắt đi vào miền ở đường cong dưới và ra ở đường cong trên, đó là cận của tích phân trong theo $y$. Rồi cho $x$ chạy hết miền. Cắt ngang ($dx\,dy$) thì ngược lại: cận trong theo $x$ đọc từ đường cong trái sang phải.</p>
+<p>Với miền "giữa $y=x^2$ và $y=2-x$", khi cắt ngang thì đường biên bên phải đổi công thức tại $y=1$, nên phải tách thành hai tích phân. Hai thứ tự luôn cho cùng kết quả (định lý Fubini), xem dòng cuối.</p>
+</div>
+<script>
+const RS = [
+  {a: 0, b: 1, lo: x => x * x, hi: x => Math.sqrt(x), Ilo: 'x²', Ihi: '√x', c: 0, d: 1, II: [{y0: 0, y1: 1, l: y => y * y, r: y => Math.sqrt(y), L: 'y²', R: '√y'}], v: [-0.3, 1.4, -0.2, 1.3]},
+  {a: 0, b: 2, lo: x => 0, hi: x => x, Ilo: '0', Ihi: 'x', c: 0, d: 2, II: [{y0: 0, y1: 2, l: y => y, r: y => 2, L: 'y', R: '2'}], v: [-0.4, 2.5, -0.3, 2.3]},
+  {a: -2, b: 1, lo: x => x * x, hi: x => 2 - x, Ilo: 'x²', Ihi: '2 − x', c: 0, d: 4, II: [{y0: 0, y1: 1, l: y => -Math.sqrt(y), r: y => Math.sqrt(y), L: '−√y', R: '√y'}, {y0: 1, y1: 4, l: y => -Math.sqrt(y), r: y => 2 - y, L: '−√y', R: '2 − y'}], v: [-2.6, 1.8, -0.4, 4.4]},
+  {a: 0, b: 2, lo: x => 0, hi: x => Math.sqrt(4 - x * x), Ilo: '0', Ihi: '√(4 − x²)', c: 0, d: 2, II: [{y0: 0, y1: 2, l: y => 0, r: y => Math.sqrt(4 - y * y), L: '0', R: '√(4 − y²)'}], v: [-0.4, 2.5, -0.3, 2.3]},
+];
+const FF = [(x, y) => 1, (x, y) => x + y, (x, y) => x * y], FN = ['1', 'x + y', 'xy'];
+const P = new Plot('cv', {equal: true});
+function iterI(R, f) { return simpson(x => simpson(y => f(x, y), R.lo(x), R.hi(x), 200), R.a, R.b, 200); }
+function iterII(R, f) { return R.II.reduce((s, p) => s + simpson(y => simpson(x => f(x, y), p.l(y), p.r(y), 200), p.y0, p.y1, 200), 0); }
+function draw() {
+  const R = RS[num('r')], f = FF[num('f')], o = str('o'), s = num('s');
+  P.view(...R.v); P.begin();
+  P.between(R.hi, R.lo, R.a, R.b, {color: C.blue, alpha: 0.2});
+  P.fn(R.lo, {color: C.blue, width: 2, a: R.a, b: R.b}); P.fn(R.hi, {color: C.blue, width: 2, a: R.a, b: R.b});
+  let html = '';
+  if (o === 'I') {
+    const x = R.a + s * (R.b - R.a), y0 = R.lo(x), y1 = R.hi(x);
+    el('sv').textContent = 'x = ' + fmt(x, 3);
+    P.seg(x, y0, x, y1, {color: C.red, width: 3}); P.dot(x, y0, {color: C.green, r: 5}); P.dot(x, y1, {color: C.orange, r: 5});
+    html = `<p>Với x = ${fmt(x, 3)}: y đi từ <b style="color:${C.green}">${R.Ilo} = ${fmt(y0, 3)}</b> tới <b style="color:${C.orange}">${R.Ihi} = ${fmt(y1, 3)}</b>.</p>
+      <p style="font-size:16px">∬<sub>D</sub> f dA = ∫<sub>${fmt(R.a)}</sub><sup>${fmt(R.b)}</sup> ∫<sub>${R.Ilo}</sub><sup>${R.Ihi}</sup> ${FN[num('f')]} dy dx</p>`;
+  } else {
+    const y = R.c + s * (R.d - R.c), p = R.II.find(q => y >= q.y0 && y <= q.y1) || R.II[R.II.length - 1], x0 = p.l(y), x1 = p.r(y);
+    el('sv').textContent = 'y = ' + fmt(y, 3);
+    R.II.slice(1).forEach(q => P.hline(q.y0, {color: C.gray, width: 1, dash: [4, 4]}));
+    P.seg(x0, y, x1, y, {color: C.red, width: 3}); P.dot(x0, y, {color: C.green, r: 5}); P.dot(x1, y, {color: C.orange, r: 5});
+    html = `<p>Với y = ${fmt(y, 3)}: x đi từ <b style="color:${C.green}">${p.L} = ${fmt(x0, 3)}</b> tới <b style="color:${C.orange}">${p.R} = ${fmt(x1, 3)}</b>.</p>
+      <p style="font-size:16px">∬<sub>D</sub> f dA = ${R.II.map(q => `∫<sub>${fmt(q.y0)}</sub><sup>${fmt(q.y1)}</sup> ∫<sub>${q.L}</sub><sup>${q.R}</sup> ${FN[num('f')]} dx dy`).join(' + ')}</p>` +
+      (R.II.length > 1 ? '<p class="bad">Biên phải đổi công thức tại y = 1: tách thành hai tích phân.</p>' : '');
+  }
+  html += `<p>Tính số: thứ tự dy dx cho <b>${fmt(iterI(R, f), 6)}</b>, thứ tự dx dy cho <b>${fmt(iterII(R, f), 6)}</b>.</p>`;
+  el('info').innerHTML = html;
+}
+ui(draw);
+</script>

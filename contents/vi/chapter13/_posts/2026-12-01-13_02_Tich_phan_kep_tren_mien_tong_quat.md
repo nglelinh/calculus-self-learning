@@ -46,7 +46,7 @@ và tương tự cho miền loại II.
 
 **Cách đặt cận (loại I).** Vẽ miền. Cố định một $x$, kẻ đường thẳng đứng xuyên miền: nó vào miền tại $y=g_1(x)$ và ra tại $y=g_2(x)$. Rồi cho $x$ chạy từ giá trị nhỏ nhất tới lớn nhất trên miền.
 
-<!-- TODO Minh hoạ mới: double-integral (PLAN.md, chương 13). Vẽ miền, kéo đường cắt dọc hoặc ngang để thấy cận trong, nút đảo thứ tự lấy tích phân. -->
+{% include interactive-frame.html path="interactives/chapter13/double-integral.html" title="Cận của tích phân kép và đổi thứ tự" description="Kéo đường cắt dọc hoặc ngang để đọc cận trong; hai thứ tự cho cùng kết quả." height="700px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** $\iint_D(x+2y)\,dA$, $D$ là miền giữa $y=2x^2$ và $y=1+x^2$. Hai đường cắt nhau tại $x=\pm1$, và $1+x^2\ge2x^2$ trên $[-1,1]$:

@@ -40,9 +40,7 @@ $$\iint_Df(x,y)\,dx\,dy=\iint_Sf(T(u,v))\,\lvert J(u,v)\rvert\,du\,dv.$$
 
 <!-- REEL (PLAN.md, chương 13): jacobian-area-scaling. Một ô lưới nhỏ bị phép đổi biến kéo giãn, định thức Jacobi là tỉ số diện tích; sau đó e^{-x^2} qua toạ độ cực. Render trên Mac, sau đó nhúng bằng include reel.html src="jacobian-area-scaling.mp4". -->
 
-<!-- TODO Minh hoạ: nhúng interactive_math/linear-algebra/matrix_transformations.html (phép biến đổi tuyến tính của lưới, cho Jacobian). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh, cần Việt hoá. -->
-
-<!-- TODO Minh hoạ mới: change-of-variables (PLAN.md, chương 13). Lưới cực và lưới tuyến tính, hiện hệ số |J| tại ô đang chọn. -->
+{% include interactive-frame.html path="interactives/chapter13/change-of-variables.html" title="Lưới đổi biến và hệ số |J|" description="Toạ độ cực, phép tuyến tính, (u² − v², 2uv): so diện tích ô ảnh với |J|·ΔuΔv." height="720px" %}
 
 ## Toạ độ cực
 

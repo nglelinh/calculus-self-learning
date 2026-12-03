@@ -42,7 +42,7 @@ $$\iiint_Ef\,dV=\iint_D\Big(\int_{u_1(x,y)}^{u_2(x,y)}f(x,y,z)\,dz\Big)dA.$$
 
 The proof is like theorem 1 of lesson 13_02: extend $f$ by 0 to a box containing $E$ and apply Fubini. With $f=1$: $\iiint_E1\,dV=\iint_D(u_2-u_1)\,dA$ is the volume, as in lesson 13_02.
 
-<!-- TODO New illustration: triple-integral-regions (PLAN.md, chapter 13). A 3D solid; drag a cut along z to see the inner limits, then the projection D onto the xy-plane. -->
+{% include interactive-frame.html path="interactives/chapter13/triple-integral-regions.html" title="Limits in z and the shadow D" description="Drag a point in D; the vertical line gives the inner limits in z (UI in Vietnamese)." height="740px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $\iiint_{[0,1]\times[0,2]\times[0,3]}xyz\,dV=\tfrac12\cdot2\cdot\tfrac92=\tfrac92.$

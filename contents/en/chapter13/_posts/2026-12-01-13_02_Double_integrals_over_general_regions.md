@@ -46,7 +46,7 @@ and similarly for type II regions.
 
 **Setting the limits (type I).** Sketch the region. Fix an $x$ and draw a vertical line through the region: it enters at $y=g_1(x)$ and leaves at $y=g_2(x)$. Then let $x$ run from its smallest to its largest value on the region.
 
-<!-- TODO New illustration: double-integral (PLAN.md, chapter 13). Draw the region, drag a vertical or horizontal cut to see the inner limits, and a button to reverse the order of integration. -->
+{% include interactive-frame.html path="interactives/chapter13/double-integral.html" title="Limits of a double integral and changing the order" description="Move a vertical or horizontal cut to read the inner limits; both orders agree (UI in Vietnamese)." height="700px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $\iint_D(x+2y)\,dA$, where $D$ is the region between $y=2x^2$ and $y=1+x^2$. The curves meet at $x=\pm1$, and $1+x^2\ge2x^2$ on $[-1,1]$:
