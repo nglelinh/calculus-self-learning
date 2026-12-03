@@ -79,7 +79,7 @@ The converse is false.
 
 ## Interactive
 
-{% include interactive-frame.html path="interactives/chapter02/derivative-tangent.html" title="Secant, tangent and the graph of f′" description="Drag h to 0 to turn the secant into the tangent; the lower graph is f′ (UI in Vietnamese)." height="800px" %}
+{% include interactive-frame.html path="interactives/chapter02/derivative-tangent-en.html" title="Secant, tangent and the graph of f′" description="Drag h to 0 to turn the secant into the tangent; the lower graph is f′." height="800px" %}
 
 ## Short video
 

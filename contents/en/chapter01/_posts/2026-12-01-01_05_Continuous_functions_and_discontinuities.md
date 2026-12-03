@@ -106,7 +106,7 @@ Some books count removable discontinuities as first kind, since both one-sided l
 
 ## Interactive
 
-{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Continuity via ε–δ" description="Pick the step function to see that no δ works at a jump (UI in Vietnamese)." height="760px" %}
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta-en.html" title="Continuity via ε–δ" description="Pick the step function to see that no δ works at a jump." height="760px" %}
 
 ## Applications
 

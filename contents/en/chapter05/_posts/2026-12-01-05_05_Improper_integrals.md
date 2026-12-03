@@ -102,7 +102,7 @@ Theorem 3 follows from theorem 2: for large $x$, $\tfrac L2g\le f\le2Lg$. Theore
 - $\int_1^\infty\dfrac{\sin x}{x^2}\,dx$ converges absolutely: $\left\lvert\dfrac{\sin x}{x^2}\right\rvert\le\dfrac1{x^2}$.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter05/improper-integral.html" title="Improper integrals of 1/xᵖ" description="Push the limit outward and move p across 1 (UI in Vietnamese)." height="680px" %}
+{% include interactive-frame.html path="interactives/chapter05/improper-integral-en.html" title="Improper integrals of 1/xᵖ" description="Push the limit outward and move p across 1." height="680px" %}
 
 ## Short video
 

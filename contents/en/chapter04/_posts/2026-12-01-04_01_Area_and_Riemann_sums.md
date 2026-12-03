@@ -66,7 +66,7 @@ Increasing $n$:
 All three columns approach $1/3$. For the same $n$ the midpoint sum is far more accurate.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter04/riemann-sum.html" title="Riemann sums" description="Pick a function, n and the sample points; compare the sum with the exact integral (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter04/riemann-sum-en.html" title="Riemann sums" description="Pick a function, n and the sample points; compare the sum with the exact integral." height="720px" %}
 
 ## Limits from summation formulas
 

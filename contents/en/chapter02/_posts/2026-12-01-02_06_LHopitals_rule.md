@@ -91,7 +91,7 @@ Reduce to $\tfrac00$ or $\tfrac\infty\infty$:
 
 ## Interactive
 
-{% include interactive-frame.html path="interactives/chapter02/lhopital-limit.html" title="f/g and f′/g′ near a" description="Zoom in at a: f and g look like two lines (UI in Vietnamese)." height="700px" %}
+{% include interactive-frame.html path="interactives/chapter02/lhopital-limit-en.html" title="f/g and f′/g′ near a" description="Zoom in at a: f and g look like two lines." height="700px" %}
 
 ## Applications
 

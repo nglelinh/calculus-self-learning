@@ -95,7 +95,7 @@ The function is even, so negative $x$ give the same values. The limit looks like
 
 ## Interactive
 
-{% include interactive-frame.html path="interactives/chapter01/limit-table.html" title="A table of values approaching a" description="Pick a function and watch f(x) as x approaches a from both sides (UI in Vietnamese)." height="640px" %}
+{% include interactive-frame.html path="interactives/chapter01/limit-table-en.html" title="A table of values approaching a" description="Pick a function and watch f(x) as x approaches a from both sides." height="640px" %}
 
 ## Applications
 

@@ -101,7 +101,7 @@ Suppose the limit were $L$. Take $\varepsilon=1$. For any $\delta>0$ the points 
 
 ## Interactive
 
-{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Finding δ for a given ε" description="Shrink ε and watch the largest admissible δ (UI in Vietnamese)." height="760px" %}
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta-en.html" title="Finding δ for a given ε" description="Shrink ε and watch the largest admissible δ." height="760px" %}
 
 ## Short video
 

@@ -1,5 +1,5 @@
 # More SPEC entries for embed.py (exec'd there).
-U = ' (UI in Vietnamese).'
+U = '.'
 SPEC += [
  ('04_01', r'riemann-sum', 'interactives/chapter04/riemann-sum.html', 'Tổng Riemann', 'Riemann sums',
   'Chọn hàm, số đoạn n và kiểu điểm mẫu; so tổng với tích phân đúng.', 'Pick a function, n and the sample points; compare the sum with the exact integral' + U, '720px'),

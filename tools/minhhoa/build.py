@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Build self-contained Minh hoạ pages: tools/minhhoa/pages/chapterCC/name.html -> interactives/chapterCC/name.html.
 A page source starts with <!--title: ...--> and may contain <!--plotly--> (adds the Plotly CDN script).
-The body is wrapped with common.css and common.js inlined, so each output file stands alone."""
+The body is wrapped with common.css and common.js inlined, so each output file stands alone.
+Each page is also built in English as interactives/chapterCC/name-en.html, translated with i18n.py (the build stops
+if a Vietnamese string has no translation in tools/minhhoa/i18n/)."""
 import pathlib, re, sys
+from i18n import translate
 here = pathlib.Path(__file__).resolve().parent
 root = here.parent.parent
 css = (here / 'common.css').read_text()
@@ -12,17 +15,20 @@ MATHJAX = '''<script>window.MathJax={tex:{inlineMath:[['$','$']],displayMath:[['
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 '''
 srcs = [pathlib.Path(a) for a in sys.argv[1:]] or sorted((here / 'pages').glob('chapter*/*.html'))
-for src in srcs:
-    body = src.read_text()
+def pages(src):
+    vi = src.read_text()
+    yield 'vi', src.name, vi
+    yield 'en', src.stem + '-en.html', translate(vi, src.stem, src.parent.name)
+for src, (lang, name, body) in ((s, p) for s in srcs for p in pages(s)):
     title = re.search(r'<!--title:(.*?)-->', body).group(1).strip()
     head = PLOTLY if '<!--plotly-->' in body else ''
     if '$' in body:
         head += MATHJAX
     body = re.sub(r'<!--(title:.*?|plotly)-->\n?', '', body)
-    out = root / 'interactives' / src.parent.name / src.name
+    out = root / 'interactives' / src.parent.name / name
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(f'''<!DOCTYPE html>
-<html lang="vi">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

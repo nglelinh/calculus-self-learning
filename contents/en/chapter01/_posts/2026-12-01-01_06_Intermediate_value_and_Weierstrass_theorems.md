@@ -108,7 +108,7 @@ Cantor's theorem is proved in chapter 7 and is the reason continuous functions o
 
 ## Interactive
 
-{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Continuity and uniform continuity" description="Pick 1/x and watch the largest δ drop to 0 as a → 0 (right panel; UI in Vietnamese)." height="760px" %}
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta-en.html" title="Continuity and uniform continuity" description="Pick 1/x and watch the largest δ drop to 0 as a → 0 (right panel)." height="760px" %}
 
 ## Applications
 

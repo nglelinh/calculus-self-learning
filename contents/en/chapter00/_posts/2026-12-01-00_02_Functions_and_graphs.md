@@ -132,7 +132,7 @@ Range $[-1,3]$. The maximum 3 occurs when $3x-\pi=\tfrac\pi2+2k\pi$, i.e. $x=\tf
 
 ## Interactive
 
-{% include interactive-frame.html path="interactives/chapter00/graph-transform.html" title="Graph transformations" description="Drag a, b, c, d in y = a·f(bx + c) + d and compare with the original graph (UI in Vietnamese)." height="700px" %}
+{% include interactive-frame.html path="interactives/chapter00/graph-transform-en.html" title="Graph transformations" description="Drag a, b, c, d in y = a·f(bx + c) + d and compare with the original graph." height="700px" %}
 
 ## Short video
 

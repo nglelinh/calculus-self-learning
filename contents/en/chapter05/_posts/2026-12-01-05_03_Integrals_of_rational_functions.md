@@ -73,7 +73,7 @@ $$\int\frac{x^2+1}{x(x-1)^2}\,dx=\ln\lvert x\rvert-\frac2{x-1}+C .$$
 - $\displaystyle\int\frac{x^3}{x^2+1}\,dx$: division gives $x-\dfrac x{x^2+1}$, so the integral is $\dfrac{x^2}2-\dfrac12\ln(x^2+1)+C$.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter05/partial-fractions.html" title="Partial fraction decomposition" description="Change the numerator and the roots of the denominator and follow each step (UI in Vietnamese)." height="760px" %}
+{% include interactive-frame.html path="interactives/chapter05/partial-fractions-en.html" title="Partial fraction decomposition" description="Change the numerator and the roots of the denominator and follow each step." height="760px" %}
 
 ## Applications
 
