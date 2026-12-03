@@ -65,7 +65,7 @@ $$D_uf(a)=\lim_{h\to0}\frac{f(a+hu)-f(a)}{h}.$$
 
 {% include interactive-frame.html path="interactives/chapter11/gradient-directional.html" title="Đạo hàm theo hướng và gradient" description="Kéo điểm và xoay hướng u; D_u f lớn nhất theo hướng gradient." height="700px" %}
 
-<!-- REEL (PLAN.md, chương 11): gradient-steepest-ascent. Quả bóng trên mặt đồi, gradient là mũi tên vuông góc đường mức và hướng dốc nhất; xoay hướng để thấy đạo hàm theo hướng là grad f · u. Render trên Mac, sau đó nhúng bằng include reel.html src="gradient-steepest-ascent.mp4". -->
+{% include reel.html src="gradient-steepest-ascent.mp4" caption="Quả bóng trên đồi: xoay hướng u để thấy D_u f = ∇f · u, gradient vuông góc đường mức và chỉ hướng dốc nhất (video không lời, khoảng 2 phút)." %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Nhiệt độ).** Nhiệt độ trên tấm kim loại là $T=100e^{-(x^2+2y^2)}$. Tại $(1,1)$: $\nabla T=100e^{-3}(-2x,-4y)=100e^{-3}(-2,-4)$. Con kiến muốn ấm lên nhanh nhất phải đi theo hướng $(-1,-2)/\sqrt5$, với tốc độ tăng $100e^{-3}\sqrt{20}\approx22.3$ độ trên một đơn vị dài.

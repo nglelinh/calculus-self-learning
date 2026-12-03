@@ -65,7 +65,7 @@ The **gradient** of $f$ is the vector of partial derivatives: $\nabla f=(f_x,f_y
 
 {% include interactive-frame.html path="interactives/chapter11/gradient-directional-en.html" title="Directional derivative and gradient" description="Drag the point and turn u; D_u f peaks in the gradient direction." height="700px" %}
 
-<!-- REEL (PLAN.md, chapter 11): gradient-steepest-ascent. A ball on a hill; the gradient is an arrow perpendicular to the level curves pointing uphill; rotating the direction shows the directional derivative is grad f · u. Render on the Mac, then embed with include reel.html src="gradient-steepest-ascent.mp4". -->
+{% include reel.html src="gradient-steepest-ascent.mp4" caption="A ball on a hill: rotate the direction u to see D_u f = ∇f · u; the gradient is perpendicular to level curves and points uphill fastest (silent video, about 2 minutes)." %}
 
 <div class="textbook-example" markdown="1">
 **Example 2 (Temperature).** The temperature on a metal plate is $T=100e^{-(x^2+2y^2)}$. At $(1,1)$: $\nabla T=100e^{-3}(-2x,-4y)=100e^{-3}(-2,-4)$. An ant that wants to warm up fastest should walk in the direction $(-1,-2)/\sqrt5$, where the temperature rises at $100e^{-3}\sqrt{20}\approx22.3$ degrees per unit length.
