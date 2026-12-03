@@ -68,7 +68,7 @@ For $f(x,y,z)$ the graph lives in $\mathbb R^4$ and cannot be drawn, but the **l
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 10): surface-and-level-curves. The surface z = f(x, y) is cut by horizontal planes and the level curves project down to a map (3D, rotating camera, orthographic shadow). Render on the Mac, then embed with include reel.html src="surface-and-level-curves.mp4". -->
+{% include reel.html src="surface-and-level-curves.mp4" caption="The surface z = f(x, y) sliced by horizontal planes, level curves stamped onto a map; the camera rises to a top view, then a saddle (silent video, about 2 minutes)." %}
 
 ## Applications
 

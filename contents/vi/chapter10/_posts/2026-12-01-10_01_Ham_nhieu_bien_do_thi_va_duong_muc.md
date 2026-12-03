@@ -68,7 +68,7 @@ Với $f(x,y,z)$, đồ thị nằm trong $\mathbb R^4$ nên không vẽ đượ
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 10): surface-and-level-curves. Mặt z = f(x, y) bị cắt bởi các mặt phẳng nằm ngang, đường mức chiếu xuống thành bản đồ (3D, camera quay, bóng chiếu trực giao). Render trên Mac, sau đó nhúng bằng include reel.html src="surface-and-level-curves.mp4". -->
+{% include reel.html src="surface-and-level-curves.mp4" caption="Mặt z = f(x, y) bị mặt phẳng ngang cắt, đường mức in xuống bản đồ; camera nâng lên nhìn từ trên xuống, rồi yên ngựa (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 
