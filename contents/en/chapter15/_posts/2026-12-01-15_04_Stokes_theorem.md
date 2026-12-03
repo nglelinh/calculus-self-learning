@@ -47,7 +47,7 @@ $$\oint_CF\cdot dr=\iint_S(\operatorname{curl}F)\cdot n\,dS.$$
 A general surface is glued from such pieces; the integrals along the seams are traversed twice in opposite directions and cancel.
 </div>
 
-<!-- REEL (PLAN.md, chapter 15): stokes-soap-film. Two different surfaces spanning the same wire loop; the flux of the curl is the same because the boundary is the same (3D). Render on the Mac, then embed with include reel.html src="stokes-soap-film.mp4". -->
+{% include reel.html src="stokes-soap-film.mp4" caption="Stokes' theorem: every soap film spanning the same wire loop carries the same curl flux, equal to the circulation around the boundary (silent video, about 2 minutes)." %}
 
 {% include interactive-frame.html path="interactives/chapter15/stokes-vs-line-en.html" title="Both sides of Stokes' theorem" description="Change the surface with h and k; the circulation and the curl flux stay equal." height="700px" %}
 
