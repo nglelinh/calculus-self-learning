@@ -91,9 +91,7 @@ $x_1=2-\dfrac{-1}{10}=2.1$, $x_2=2.1-\dfrac{0.061}{11.23}\approx2.094568$, $x_3\
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 3): newton-method. Tiếp tuyến tại x_n cắt trục hoành tại x_{n+1}; lặp 4 bước cho √2, bảng sai số hiện song song. Render trên Mac, sau đó nhúng bằng include reel.html src="newton-method.mp4". -->
-
-Video "Phương pháp Newton" sẽ được bổ sung.
+{% include reel.html src="newton-method.mp4" caption="Phương pháp Newton tìm √2 từ x₀ = 3: số chữ số đúng gần như gấp đôi mỗi bước, so với chia đôi (video không lời, khoảng 2 phút)." %}
 
 ## Tốc độ liên quan
 

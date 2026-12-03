@@ -91,9 +91,7 @@ $x_1=2-\dfrac{-1}{10}=2.1$, $x_2=2.1-\dfrac{0.061}{11.23}\approx2.094568$, $x_3\
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 3): newton-method. The tangent at x_n meets the x-axis at x_{n+1}; 4 steps for √2 with the error table alongside. Render on the Mac, then embed with include reel.html src="newton-method.mp4". -->
-
-The "Newton's method" video will be added.
+{% include reel.html src="newton-method.mp4" caption="Newton's method for √2 from x₀ = 3: the number of correct digits roughly doubles each step, compared with bisection (silent video, about 2 minutes)." %}
 
 ## Related rates
 
