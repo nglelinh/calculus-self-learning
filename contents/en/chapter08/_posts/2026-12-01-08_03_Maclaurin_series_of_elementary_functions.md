@@ -95,7 +95,7 @@ With $x=\pi$: $e^{i\pi}+1=0$. This formula underlies alternating current, signal
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 8): taylor-hugs-sine. The polynomials of degree 1, 3, 5, … "hug" the graph of sin in turn, the matching region widening. Render on the Mac, then embed with include reel.html src="taylor-hugs-sine.mp4". -->
+{% include reel.html src="taylor-hugs-sine.mp4" caption="Maclaurin polynomials of degree 1, 3, 5, …, 17 hug the sine graph in turn, the matching region widening (silent video, about 2 minutes)." %}
 
 <!-- REEL (PLAN.md, chapter 8): euler-formula-series. The terms of e^{ix} form a polyline in the complex plane; the real part gives cos, the imaginary part sin, and the end point moves around the circle. Render on the Mac, then embed with include reel.html src="euler-formula-series.mp4". -->
 

@@ -95,7 +95,7 @@ Với $x=\pi$: $e^{i\pi}+1=0$. Công thức này là nền tảng của dòng đ
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 8): taylor-hugs-sine. Các đa thức bậc 1, 3, 5, … lần lượt "ôm" đồ thị sin, vùng khớp mở rộng dần. Render trên Mac, sau đó nhúng bằng include reel.html src="taylor-hugs-sine.mp4". -->
+{% include reel.html src="taylor-hugs-sine.mp4" caption="Các đa thức Maclaurin bậc 1, 3, 5, …, 17 lần lượt ôm lấy đồ thị sin, vùng khớp rộng dần (video không lời, khoảng 2 phút)." %}
 
 <!-- REEL (PLAN.md, chương 8): euler-formula-series. Các số hạng của e^{ix} xếp thành đường gấp khúc trong mặt phẳng phức; phần thực ra cos, phần ảo ra sin, điểm cuối quay trên đường tròn. Render trên Mac, sau đó nhúng bằng include reel.html src="euler-formula-series.mp4". -->
 
