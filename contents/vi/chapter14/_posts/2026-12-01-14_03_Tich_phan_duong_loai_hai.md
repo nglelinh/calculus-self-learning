@@ -50,7 +50,7 @@ $$\int_a^bF(\tilde r(u))\cdot\tilde r'(u)\,du=-\int_a^bF(r(a+b-u))\cdot r'(a+b-u
 Với đổi tham số $t=\varphi(u)$, $\varphi\'>0$, phép đổi biến như bài 14_02 nhưng không có trị tuyệt đối cho cùng giá trị.
 </div>
 
-<!-- TODO Minh hoạ mới: line-integral-work (PLAN.md, chương 14). Kéo đường đi giữa hai điểm, hiện công tích luỹ; so sánh trường bảo toàn và không bảo toàn. -->
+{% include interactive-frame.html path="interactives/chapter14/line-integral-work.html" title="Công dọc đường đi" description="Uốn đường đi giữa A và B; so trường bảo toàn với không bảo toàn." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Lưu thông).** $F=(-y,x)$ dọc đường tròn đơn vị ngược chiều kim đồng hồ, $r=(\cos t,\sin t)$: $F\cdot r\'=\sin^2t+\cos^2t=1$, nên $\oint_CF\cdot dr=2\pi$. Lực luôn cùng hướng chuyển động, công dương trên cả vòng kín.

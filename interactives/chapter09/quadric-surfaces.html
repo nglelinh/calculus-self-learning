@@ -228,6 +228,14 @@ function surfaceData(f, x0, x1, y0, y1, n = 40) {
   const xs = linspace(x0, x1, n), ys = linspace(y0, y1, n);
   return {x: xs, y: ys, z: ys.map(y => xs.map(x => { const v = f(x, y); return isFinite(v) ? v : null; }))};
 }
+const cross3 = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+// 3D arrows for Plotly as line segments (shaft) plus diamond markers at the tips; length scaled to the largest vector.
+function arrows3d(pts, vecs, len, color) {
+  const mx = Math.max(1e-9, ...vecs.map(v => Math.hypot(...v))), X = [], Y = [], Z = [], tx = [], ty = [], tz = [];
+  pts.forEach((p, i) => { const v = vecs[i], s = len / mx, q = [p[0] + v[0] * s, p[1] + v[1] * s, p[2] + v[2] * s]; if (Math.hypot(...v) < 1e-9) return; X.push(p[0], q[0], null); Y.push(p[1], q[1], null); Z.push(p[2], q[2], null); tx.push(q[0]); ty.push(q[1]); tz.push(q[2]); });
+  return [{type: 'scatter3d', mode: 'lines', x: X, y: Y, z: Z, line: {color, width: 5}, hoverinfo: 'skip'}, {type: 'scatter3d', mode: 'markers', x: tx, y: ty, z: tz, marker: {size: 3.5, color, symbol: 'diamond'}, hoverinfo: 'skip'}];
+}
 </script>
 </head>
 <body>

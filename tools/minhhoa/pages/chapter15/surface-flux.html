@@ -1,0 +1,59 @@
+<!--title:Thông lượng của trường vectơ qua mặt-->
+<!--plotly-->
+<div class="ctl">
+  <label>Mặt S
+    <select id="s"><option value="0">hình vuông z = 0, pháp tuyến hướng lên</option><option value="1">bán cầu trên, pháp tuyến hướng ra</option><option value="2">mặt trụ x² + y² = 1, 0 ≤ z ≤ 1,5, hướng ra</option><option value="3">paraboloid z = 1 − x² − y² (z ≥ 0), hướng lên</option></select></label>
+  <label>Trường F
+    <select id="f"><option value="0">(0, 0, 1)</option><option value="1">(x, y, z)</option><option value="2">(−y, x, 0)</option><option value="3">(x, 0, 0)</option><option value="4">(0, 0, z − 0,5)</option></select></label>
+  <label>Số ô <input type="range" id="n" min="4" max="30" step="1" value="12" data-d="0"><output id="n_v"></output></label>
+  <label><input type="checkbox" id="ar" checked> Mũi tên F</label>
+</div>
+<div id="p3" class="plotly" style="height:420px"></div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Mặt được chia thành các ô nhỏ. Ô màu đỏ là nơi $F\cdot n>0$ (dòng chảy đi ra theo hướng pháp tuyến đã chọn), ô xanh là nơi $F\cdot n<0$, màu càng đậm thì $|F\cdot n|$ càng lớn. Thông lượng là tổng $\sum F\cdot n\,\Delta S$, tiến tới $\iint_S F\cdot n\,dS$ khi số ô tăng.</p>
+<p>Thử: $F=(-y,x,0)$ quay quanh trục $z$ nên tiếp xúc với mặt trụ, thông lượng bằng 0. $F=(x,y,z)$ qua bán cầu cho $2\pi$: mọi ô đều đỏ đều.</p>
+</div>
+<script>
+const SS = [
+  {r: (u, v) => [2 * u - 1, 2 * v - 1, 0]},
+  {r: (u, v) => { const ph = u * Math.PI / 2, th = v * 2 * Math.PI; return [Math.sin(ph) * Math.cos(th), Math.sin(ph) * Math.sin(th), Math.cos(ph)]; }},
+  {r: (u, v) => { const th = v * 2 * Math.PI; return [Math.cos(th), Math.sin(th), 1.5 * u]; }, flip: true},
+  {r: (u, v) => { const rr = u, th = v * 2 * Math.PI; return [rr * Math.cos(th), rr * Math.sin(th), 1 - rr * rr]; }},
+];
+const FF = [p => [0, 0, 1], p => [p[0], p[1], p[2]], p => [-p[1], p[0], 0], p => [p[0], 0, 0], p => [0, 0, p[2] - 0.5]];
+function flux(S, F, n) {
+  let tot = 0; const cells = [];
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const u = (i + 0.5) / n, v = (j + 0.5) / n, e = 1e-5, c = S.r(u, v);
+    const ru = S.r(u + e, v).map((a, k) => (a - S.r(u - e, v)[k]) / (2 * e)), rv = S.r(u, v + e).map((a, k) => (a - S.r(u, v - e)[k]) / (2 * e));
+    let N = cross3(ru, rv); if (S.flip) N = N.map(a => -a);
+    const fn = dot3(F(c), N) / (n * n); tot += fn; const dS = Math.hypot(...N) / (n * n);
+    cells.push({i, j, c, val: dS > 1e-12 ? fn / dS : 0, N});
+  }
+  return {tot, cells};
+}
+function draw() {
+  const S = SS[num('s')], F = FF[num('f')], n = num('n');
+  const {tot, cells} = flux(S, F, n), fine = flux(S, F, 60).tot;
+  const X = [], Y = [], Z = [], I = [], J = [], K = [], col = [];
+  const idx = (i, j) => i * (n + 1) + j;
+  for (let i = 0; i <= n; i++) for (let j = 0; j <= n; j++) { const p = S.r(i / n, j / n); X.push(p[0]); Y.push(p[1]); Z.push(p[2]); }
+  const mx = Math.max(1e-9, ...cells.map(c => Math.abs(c.val)));
+  cells.forEach(c => {
+    const a = idx(c.i, c.j), b = idx(c.i + 1, c.j), d = idx(c.i, c.j + 1), e = idx(c.i + 1, c.j + 1), t = Math.abs(c.val) / mx;
+    const color = Math.abs(c.val) < 1e-9 ? 'rgb(226,232,240)' : c.val > 0 ? `rgb(${255},${Math.round(230 - 170 * t)},${Math.round(230 - 170 * t)})` : `rgb(${Math.round(230 - 180 * t)},${Math.round(235 - 120 * t)},255)`;
+    I.push(a, a); J.push(b, e); K.push(e, d); col.push(color, color);
+  });
+  const tr = [{type: 'mesh3d', x: X, y: Y, z: Z, i: I, j: J, k: K, facecolor: col, flatshading: true, hoverinfo: 'skip', lighting: {ambient: 0.9, diffuse: 0.2}}];
+  if (el('ar').checked) {
+    const step = Math.max(1, Math.round(n / 8)), sel = cells.filter(c => c.i % step === 0 && c.j % step === 0);
+    tr.push(...arrows3d(sel.map(c => c.c), sel.map(c => F(c.c)), 0.45, '#2d3748'));
+  }
+  const div = el('p3'), layout = {margin: {l: 0, r: 0, t: 0, b: 0}, showlegend: false, scene: {aspectmode: 'manual', aspectratio: {x: 1, y: 1, z: 0.85}, xaxis: {range: [-1.4, 1.4]}, yaxis: {range: [-1.4, 1.4]}, zaxis: {range: [-0.6, 1.8]}}};
+  if (div._fullLayout && div._fullLayout.scene) layout.scene.camera = div._fullLayout.scene.camera;
+  Plotly.react(div, tr, layout, {displayModeBar: false, responsive: true});
+  el('ro').innerHTML = `<span>Tổng trên ${n}×${n} ô: <b>${fmt(tot, 4)}</b></span><span>Lưới mịn (60×60): <b>${fmt(fine, 4)}</b></span><span>Chia cho π: <b>${fmt(fine / Math.PI, 3)}</b>π</span>`;
+}
+ui(draw);
+</script>

@@ -52,7 +52,7 @@ $$\iint_SF\cdot dS=\iint_D\big(-Pg_x-Qg_y+R\big)\,dA.$$
 
 Với $F$ là vận tốc chất lỏng, $F\cdot n\,\Delta S$ xấp xỉ thể tích chảy qua mảnh $\Delta S$ trong một đơn vị thời gian (thể tích hình hộp xiên đáy $\Delta S$, cạnh $F$).
 
-<!-- TODO Minh hoạ mới: surface-flux (PLAN.md, chương 15). Mặt, trường vectơ và các ô thông lượng tô màu theo dấu F · n. -->
+{% include interactive-frame.html path="interactives/chapter15/surface-flux.html" title="Thông lượng qua mặt" description="Các ô tô màu theo dấu F · n; tổng của chúng là thông lượng." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** $F=(x,y,z)$ qua mặt cầu bán kính $R$, hướng ra ngoài. Trên mặt cầu $n=r/R$, nên $F\cdot n=R$ và thông lượng là $R\cdot4\pi R^2=4\pi R^3$.

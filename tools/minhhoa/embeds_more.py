@@ -70,3 +70,13 @@ SPEC += [
  ('13_04', r'triple-integral-regions', 'interactives/chapter13/triple-integral-regions.html', 'Cận theo z và hình chiếu D', 'Limits in z and the shadow D',
   'Kéo điểm trong D; đường thẳng đứng cho cận trong theo z.', 'Drag a point in D; the vertical line gives the inner limits in z' + U, '740px'),
 ]
+SPEC += [
+ ('14_01', r'vector_calculus_fields', 'interactives/chapter14/vector-field.html', 'Trường vectơ, divergence và curl', 'Vector fields, divergence and curl',
+  'Thả hạt để xem đường dòng; kéo vòng tròn nhỏ để đo div và curl.', 'Release particles to see streamlines; drag the small circle to measure div and curl' + U, '720px'),
+ ('14_03', r'line-integral-work', 'interactives/chapter14/line-integral-work.html', 'Công dọc đường đi', 'Work along a path',
+  'Uốn đường đi giữa A và B; so trường bảo toàn với không bảo toàn.', 'Bend the path from A to B; compare conservative and non-conservative fields' + U, '720px'),
+ ('15_03', r'surface-flux', 'interactives/chapter15/surface-flux.html', 'Thông lượng qua mặt', 'Flux through a surface',
+  'Các ô tô màu theo dấu F · n; tổng của chúng là thông lượng.', 'Cells coloured by the sign of F · n; their sum is the flux' + U, '720px'),
+ ('15_04', r'stokes-vs-line', 'interactives/chapter15/stokes-vs-line.html', 'Hai vế của định lý Stokes', 'Both sides of Stokes\' theorem',
+  'Đổi mặt bằng h và k; lưu số trên biên và thông lượng của curl vẫn bằng nhau.', 'Change the surface with h and k; the circulation and the curl flux stay equal' + U, '700px'),
+]

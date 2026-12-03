@@ -1,0 +1,51 @@
+<!--title:Định lý Stokes: lưu số trên biên bằng thông lượng của curl-->
+<!--plotly-->
+<div class="ctl">
+  <label>Trường F
+    <select id="f"><option value="0">(−y, x, 0)</option><option value="1">(−y³, x³, z)</option><option value="2">(z − y, x + z, xy)</option><option value="3">(yz, 2xz, eˣʸ)</option></select></label>
+  <label>Độ cao chỏm h <input type="range" id="h" min="-1.5" max="1.5" step="0.05" value="0.8"><output id="h_v"></output></label>
+  <label>Độ gợn k <input type="range" id="k" min="0" max="1.5" step="0.05" value="0.4"><output id="k_v"></output></label>
+</div>
+<div id="p3" class="plotly" style="height:400px"></div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Biên $C$ luôn là đường tròn đơn vị trong mặt phẳng $z=0$, đi ngược chiều kim đồng hồ nhìn từ trên. Mặt $S$ là chỏm $z=h(1-r^2)+k\,r^2(1-r^2)\sin 2\theta$ có cùng biên đó, pháp tuyến hướng lên (quy tắc bàn tay phải). Mũi tên đen là $\operatorname{curl}F$ trên mặt, mũi tên cam là $F$ dọc biên.</p>
+<p>Định lý Stokes: $\oint_C F\cdot dr=\iint_S \operatorname{curl}F\cdot n\,dS$. Kéo $h$ và $k$ để đổi mặt: vế phải được tính lại trên mặt mới nhưng vẫn bằng vế trái, vì cả hai chỉ phụ thuộc vào đường biên.</p>
+</div>
+<script>
+const FF = [
+  p => [-p[1], p[0], 0], p => [-(p[1] ** 3), p[0] ** 3, p[2]], p => [p[2] - p[1], p[0] + p[2], p[0] * p[1]], p => [p[1] * p[2], 2 * p[0] * p[2], Math.exp(p[0] * p[1])],
+];
+function curl(F, p) {
+  const e = 1e-5, d = (i, j) => { const a = p.slice(), b = p.slice(); a[j] += e; b[j] -= e; return (F(a)[i] - F(b)[i]) / (2 * e); };
+  return [d(2, 1) - d(1, 2), d(0, 2) - d(2, 0), d(1, 0) - d(0, 1)];
+}
+function draw() {
+  const F = FF[num('f')], h = num('h'), k = num('k');
+  const R = (r, t) => [r * Math.cos(t), r * Math.sin(t), h * (1 - r * r) + k * r * r * (1 - r * r) * Math.sin(2 * t)];
+  // line integral over the unit circle
+  let L = 0; const N = 2000;
+  for (let i = 0; i < N; i++) { const t = 2 * Math.PI * (i + 0.5) / N, p = [Math.cos(t), Math.sin(t), 0], dr = [-Math.sin(t), Math.cos(t), 0]; L += dot3(F(p), dr) * 2 * Math.PI / N; }
+  // surface integral of curl F · n over the cap, parameters (r, θ)
+  let Sf = 0; const M = 120, e = 1e-5;
+  for (let i = 0; i < M; i++) for (let j = 0; j < M; j++) {
+    const r = (i + 0.5) / M, t = 2 * Math.PI * (j + 0.5) / M, p = R(r, t);
+    const Rr = R(r + e, t).map((a, q) => (a - R(r - e, t)[q]) / (2 * e)), Rt = R(r, t + e).map((a, q) => (a - R(r, t - e)[q]) / (2 * e));
+    Sf += dot3(curl(F, p), cross3(Rr, Rt)) * (1 / M) * (2 * Math.PI / M);
+  }
+  const rs = linspace(0, 1, 26), ts = linspace(0, 2 * Math.PI, 49);
+  const tr = [{type: 'surface', x: rs.map(r => ts.map(t => R(r, t)[0])), y: rs.map(r => ts.map(t => R(r, t)[1])), z: rs.map(r => ts.map(t => R(r, t)[2])), colorscale: 'Blues', reversescale: true, showscale: false, opacity: 0.55, hoverinfo: 'skip'}];
+  const tc = linspace(0, 2 * Math.PI, 100);
+  tr.push({type: 'scatter3d', mode: 'lines', x: tc.map(Math.cos), y: tc.map(Math.sin), z: tc.map(() => 0), line: {color: '#dd6b20', width: 7}, hoverinfo: 'skip'});
+  const cp = []; [0.35, 0.75].forEach(r => linspace(0, 2 * Math.PI, r < 0.5 ? 5 : 9).slice(0, -1).forEach(t => cp.push(R(r, t)))); cp.push(R(0, 0));
+  const cv = cp.map(p => curl(F, p));
+  tr.push(...arrows3d(cp, cv, 0.45, '#1f2933'));
+  const bp = linspace(0, 2 * Math.PI, 13).slice(0, -1).map(t => [Math.cos(t), Math.sin(t), 0]), bv = bp.map(p => F(p));
+  tr.push(...arrows3d(bp, bv, 0.4, '#dd6b20'));
+  const div = el('p3'), layout = {margin: {l: 0, r: 0, t: 0, b: 0}, showlegend: false, scene: {aspectmode: 'data'}};
+  if (div._fullLayout && div._fullLayout.scene) layout.scene.camera = div._fullLayout.scene.camera;
+  Plotly.react(div, tr, layout, {displayModeBar: false, responsive: true});
+  el('ro').innerHTML = `<span>∮<sub>C</sub> F · dr = <b>${fmt(L, 5)}</b></span><span>∬<sub>S</sub> curl F · n dS = <b>${fmt(Sf, 5)}</b></span><span>Chênh lệch: <b>${fmt(Math.abs(L - Sf), 5)}</b></span><span>(= ${fmt(L / Math.PI, 3)}π)</span>`;
+}
+ui(draw);
+</script>

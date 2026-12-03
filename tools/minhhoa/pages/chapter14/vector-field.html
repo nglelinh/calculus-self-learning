@@ -1,0 +1,60 @@
+<!--title:Trường vectơ, đường dòng, divergence và curl-->
+<div class="ctl">
+  <label>Trường F
+    <select id="f"><option value="0">F = (x, y) nguồn</option><option value="1">F = (−y, x) xoáy</option><option value="2">F = (y, 0) trượt</option><option value="3">F = (x, −y) yên ngựa</option><option value="4">F = ∇(sin x · cos y)</option><option value="5">F = (1, sin x)</option></select></label>
+  <label>Nền tô theo
+    <select id="bg"><option value="div">divergence</option><option value="curl">curl</option><option value="none">không tô</option></select></label>
+  <button id="play">Thả hạt</button>
+  <span class="hint">Kéo vòng tròn nhỏ để đo thông lượng và lưu số.</span>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Mũi tên là $F(x,y)=(P,Q)$. Bấm "Thả hạt": các hạt trôi theo trường vẽ ra đường dòng. Nền đỏ là chỗ $\operatorname{div}F=P_x+Q_y>0$ (nguồn, chất lỏng toả ra), nền xanh là chỗ $<0$ (hút vào). Khi tô theo curl: đỏ là quay ngược chiều kim đồng hồ ($Q_x-P_y>0$).</p>
+<p>Vòng tròn nhỏ đo thông lượng ra ngoài $\oint F\cdot n\,ds$ và lưu số $\oint F\cdot T\,ds$, chia cho diện tích hình tròn. Khi vòng nhỏ lại, hai số này tiến tới div và curl tại tâm. Trường $(y,0)$ có các đường dòng thẳng nhưng curl khác 0.</p>
+</div>
+<script>
+const FS = [
+  (x, y) => [x, y], (x, y) => [-y, x], (x, y) => [y, 0], (x, y) => [x, -y], (x, y) => [Math.cos(x) * Math.cos(y), -Math.sin(x) * Math.sin(y)], (x, y) => [1, Math.sin(x)],
+];
+const P = new Plot('cv', {equal: true});
+let c = [1, 0.5], parts = [], timer = null;
+const h = 1e-4;
+const div = (F, x, y) => (F(x + h, y)[0] - F(x - h, y)[0]) / (2 * h) + (F(x, y + h)[1] - F(x, y - h)[1]) / (2 * h);
+const curl = (F, x, y) => (F(x + h, y)[1] - F(x - h, y)[1]) / (2 * h) - (F(x, y + h)[0] - F(x, y - h)[0]) / (2 * h);
+function draw() {
+  const F = FS[num('f')], bg = str('bg');
+  P.view(-3, 3, -2.4, 2.4); P.begin();
+  if (bg !== 'none') {
+    const g = P.ctx, st = 8;
+    for (let px = 0; px < P.W; px += st) for (let py = 0; py < P.H; py += st) {
+      const x = P.ix(px + st / 2), y = P.iy(py + st / 2), v = bg === 'div' ? div(F, x, y) : curl(F, x, y);
+      g.fillStyle = v > 0 ? `rgba(229,62,62,${Math.min(0.35, Math.abs(v) * 0.15)})` : `rgba(49,130,206,${Math.min(0.35, Math.abs(v) * 0.15)})`; g.fillRect(px, py, st, st);
+    }
+  }
+  for (let x = -3; x <= 3.01; x += 0.4) for (let y = -2.4; y <= 2.41; y += 0.4) {
+    const [p, q] = F(x, y), m = Math.hypot(p, q); if (m < 1e-9) continue;
+    const s = 0.32 * Math.min(1, m) / m; P.arrow(x, y, x + p * s, y + q * s, {color: '#4a5568', width: 1.2, head: 5});
+  }
+  parts.forEach(pt => { P.path(pt.tr, {color: C.purple, width: 1.5, alpha: 0.7}); P.dot(pt.x, pt.y, {color: C.purple, r: 2.5}); });
+  const r = 0.3; let flux = 0, circ = 0; const N = 200;
+  for (let k = 0; k < N; k++) { const t = 2 * Math.PI * (k + 0.5) / N, x = c[0] + r * Math.cos(t), y = c[1] + r * Math.sin(t), [p, q] = F(x, y), ds = 2 * Math.PI * r / N; flux += (p * Math.cos(t) + q * Math.sin(t)) * ds; circ += (-p * Math.sin(t) + q * Math.cos(t)) * ds; }
+  P.param(t => c[0] + r * Math.cos(t), t => c[1] + r * Math.sin(t), 0, 2 * Math.PI, {color: C.orange, width: 2.5});
+  P.dot(...c, {color: C.orange, r: 4});
+  const A = Math.PI * r * r;
+  el('ro').innerHTML = `<span>Tâm (${fmt(c[0], 2)}; ${fmt(c[1], 2)})</span><span>div F = <b>${fmt(div(F, ...c), 3)}</b></span><span>thông lượng / diện tích = <b>${fmt(flux / A, 3)}</b></span><span>curl F = <b>${fmt(curl(F, ...c), 3)}</b></span><span>lưu số / diện tích = <b>${fmt(circ / A, 3)}</b></span>`;
+}
+el('play').onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; parts = []; el('play').textContent = 'Thả hạt'; draw(); return; }
+  parts = []; for (let i = 0; i < 60; i++) { const x = -3 + 6 * Math.random(), y = -2.4 + 4.8 * Math.random(); parts.push({x, y, tr: [[x, y]], age: 0}); }
+  el('play').textContent = 'Dừng';
+  timer = setInterval(() => {
+    const F = FS[num('f')];
+    parts.forEach(pt => { const [p, q] = F(pt.x, pt.y), m = Math.max(1, Math.hypot(p, q)); pt.x += 0.03 * p / m; pt.y += 0.03 * q / m; pt.tr.push([pt.x, pt.y]); if (pt.tr.length > 80) pt.tr.shift(); pt.age++;
+      if (Math.abs(pt.x) > 3.2 || Math.abs(pt.y) > 2.6 || pt.age > 400) { pt.x = -3 + 6 * Math.random(); pt.y = -2.4 + 4.8 * Math.random(); pt.tr = [[pt.x, pt.y]]; pt.age = 0; } });
+    draw();
+  }, 40);
+};
+draggable(P, () => [{x: c[0], y: c[1], set: (x, y) => { c = [x, y]; }}], draw);
+ui(draw);
+</script>

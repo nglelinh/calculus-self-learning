@@ -38,7 +38,7 @@ Trong mặt phẳng, $F=(P,Q)$ có $\operatorname{div}F=P_x+Q_y$ và **curl vô 
 
 <!-- REEL (PLAN.md, chương 14): field-flow-div-curl. Hạt trôi trong trường vectơ, một bánh xe nhỏ quay (curl) và một vòng chất lỏng co giãn (div). Render trên Mac, sau đó nhúng bằng include reel.html src="field-flow-div-curl.mp4". -->
 
-<!-- TODO Minh hoạ: nhúng interactive_math/calculus/vector_calculus_fields.html (trường vectơ, đường dòng, divergence, thế). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh, cần Việt hoá. -->
+{% include interactive-frame.html path="interactives/chapter14/vector-field.html" title="Trường vectơ, divergence và curl" description="Thả hạt để xem đường dòng; kéo vòng tròn nhỏ để đo div và curl." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** $F=(x,y)$: mũi tên chỉ ra xa gốc, dài dần. $\operatorname{div}F=2$, curl $=0$: một nguồn đều, không xoáy.

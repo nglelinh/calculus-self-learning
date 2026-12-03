@@ -38,7 +38,7 @@ In the plane, $F=(P,Q)$ has $\operatorname{div}F=P_x+Q_y$ and **scalar curl** $Q
 
 <!-- REEL (PLAN.md, chapter 14): field-flow-div-curl. Particles drift in a vector field; a small paddle wheel spins (curl) and a ring of fluid expands or contracts (div). Render on the Mac, then embed with include reel.html src="field-flow-div-curl.mp4". -->
 
-<!-- TODO Illustration: embed interactive_math/calculus/vector_calculus_fields.html (vector fields, streamlines, divergence, potential). Checked 2026-12-03: no polyfill.io; the page is in English. -->
+{% include interactive-frame.html path="interactives/chapter14/vector-field.html" title="Vector fields, divergence and curl" description="Release particles to see streamlines; drag the small circle to measure div and curl (UI in Vietnamese)." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $F=(x,y)$: arrows point away from the origin and grow longer. $\operatorname{div}F=2$, curl $=0$: a uniform source with no swirl.

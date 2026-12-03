@@ -49,7 +49,7 @@ A general surface is glued from such pieces; the integrals along the seams are t
 
 <!-- REEL (PLAN.md, chapter 15): stokes-soap-film. Two different surfaces spanning the same wire loop; the flux of the curl is the same because the boundary is the same (3D). Render on the Mac, then embed with include reel.html src="stokes-soap-film.mp4". -->
 
-<!-- TODO New illustration: stokes-vs-line (PLAN.md, chapter 15). Compare both sides of Stokes' theorem numerically while changing the surface and the boundary curve. -->
+{% include interactive-frame.html path="interactives/chapter15/stokes-vs-line.html" title="Both sides of Stokes' theorem" description="Change the surface with h and k; the circulation and the curl flux stay equal (UI in Vietnamese)." height="700px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1 (A check).** $F=(-y,x,0)$, $S$ the upper hemisphere of radius 1, $C$ the unit circle counterclockwise. Left-hand side $=2\pi$ (lesson 14_03). $\operatorname{curl}F=(0,0,2)$, and the outward flux through the hemisphere is $2\cdot\pi$ (example 2 of lesson 15_03). Both sides agree. The flux through the flat disc $x^2+y^2\le1$ is also $2\pi$: same boundary, same result.

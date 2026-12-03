@@ -1,0 +1,58 @@
+<!--title:Tích phân đường loại hai: công của lực dọc đường đi-->
+<div class="ctl">
+  <label>Trường lực F
+    <select id="f"><option value="0">F = (y, x) = ∇(xy), bảo toàn</option><option value="1">F = (2x, 2y) = ∇(x² + y²), bảo toàn</option><option value="2">F = (−y, x), không bảo toàn</option><option value="3">F = (y, 0), không bảo toàn</option></select></label>
+  <label>Vị trí trên đường <input type="range" id="t" min="0" max="1" step="0.002" value="1"><output id="tv"></output></label>
+  <button class="alt" id="rs">Đường thẳng</button>
+  <span class="hint">Kéo A, B và điểm điều khiển (tím) để uốn đường đi.</span>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Công dọc đường $C$: $W=\int_C F\cdot dr=\int_a^b F(r(t))\cdot r'(t)\,dt$. Trên đường đi, chỗ xanh lá là $F$ cùng chiều chuyển động (công dương), chỗ đỏ là ngược chiều (công âm). <b>Phải:</b> công tích luỹ theo vị trí trên đường; đường xám là công trên đoạn thẳng AB để so sánh.</p>
+<p>Với trường bảo toàn $F=\nabla\varphi$, uốn đường thế nào thì công vẫn bằng $\varphi(B)-\varphi(A)$. Với $(-y,x)$, công phụ thuộc đường đi; đi một vòng kín quanh gốc thì công khác 0.</p>
+</div>
+<script>
+const FS = [
+  {F: (x, y) => [y, x], phi: (x, y) => x * y}, {F: (x, y) => [2 * x, 2 * y], phi: (x, y) => x * x + y * y},
+  {F: (x, y) => [-y, x], phi: null}, {F: (x, y) => [y, 0], phi: null},
+];
+const P = new Plot('cv', {equal: true}), Q = new Plot('cv2', {xlabel: 'vị trí t', ylabel: 'công'});
+let A = [-2, -1], B = [2, 1.2], M = [0.5, 2.2];
+const bez = (t, a, m, b) => [(1 - t) ** 2 * a[0] + 2 * t * (1 - t) * m[0] + t * t * b[0], (1 - t) ** 2 * a[1] + 2 * t * (1 - t) * m[1] + t * t * b[1]];
+const dbez = (t, a, m, b) => [2 * (1 - t) * (m[0] - a[0]) + 2 * t * (b[0] - m[0]), 2 * (1 - t) * (m[1] - a[1]) + 2 * t * (b[1] - m[1])];
+function work(F, a, m, b, upto, N = 400) {
+  const out = [[0, 0]]; let w = 0;
+  for (let i = 0; i < N; i++) { const t = (i + 0.5) / N; if (t > upto) break; const [x, y] = bez(t, a, m, b), d = dbez(t, a, m, b), f = F(x, y); w += (f[0] * d[0] + f[1] * d[1]) / N; out.push([(i + 1) / N, w]); }
+  return out;
+}
+function draw() {
+  const S = FS[num('f')], F = S.F, T = num('t');
+  el('tv').textContent = fmt(T, 2);
+  P.view(-3, 3, -2.5, 2.5); P.begin();
+  for (let x = -3; x <= 3.01; x += 0.5) for (let y = -2.5; y <= 2.51; y += 0.5) { const [p, q] = F(x, y), m = Math.hypot(p, q); if (m < 1e-9) continue; const s = 0.35 * Math.min(1, m / 2) / m; P.arrow(x, y, x + p * s, y + q * s, {color: '#a0aec0', width: 1.2, head: 5}); }
+  P.seg(...A, ...B, {color: C.gray, width: 1.5, dash: [5, 4]});
+  P.seg(...A, ...M, {color: C.purple, width: 1, dash: [2, 3]}); P.seg(...M, ...B, {color: C.purple, width: 1, dash: [2, 3]});
+  const N = 120;
+  for (let i = 0; i < N; i++) {
+    const t0 = i / N, t1 = (i + 1) / N; if (t0 >= T) break;
+    const p0 = bez(t0, A, M, B), p1 = bez(t1, A, M, B), d = dbez((t0 + t1) / 2, A, M, B), f = F(...bez((t0 + t1) / 2, A, M, B)), dot = f[0] * d[0] + f[1] * d[1];
+    P.seg(...p0, ...p1, {color: dot >= 0 ? C.green : C.red, width: 4});
+  }
+  const cur = bez(T, A, M, B); P.dot(...cur, {color: C.ink, r: 5});
+  P.dot(...A, {color: C.blue, r: 7}); P.dot(...B, {color: C.orange, r: 7}); P.dot(...M, {color: C.purple, r: 6});
+  P.text('A', ...A, {dx: -16, dy: 4, bold: true}); P.text('B', ...B, {dx: 9, dy: 4, bold: true});
+  const W = work(F, A, M, B, T), Wall = work(F, A, M, B, 1), Wline = work(F, A, [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2], B, 1);
+  const all = [...Wall, ...Wline].map(p => p[1]), lo = Math.min(0, ...all), hi = Math.max(0.5, ...all);
+  Q.view(0, 1, lo - 0.1 * (hi - lo), hi + 0.1 * (hi - lo)); Q.begin();
+  Q.path(Wline, {color: C.gray, width: 1.5, dash: [5, 4]}); Q.path(Wall, {color: '#cbd5e0', width: 2}); Q.path(W, {color: C.blue, width: 3});
+  const w1 = Wall[Wall.length - 1][1], wl = Wline[Wline.length - 1][1];
+  el('ro').innerHTML = `<span>Công trên đường cong: <b>${fmt(w1, 4)}</b></span><span>Công trên đoạn thẳng AB: <b>${fmt(wl, 4)}</b></span>` + (S.phi ? `<span>φ(B) − φ(A) = <b>${fmt(S.phi(...B) - S.phi(...A), 4)}</b> <span class="ok">không phụ thuộc đường đi</span></span>` : `<span>Chênh lệch giữa hai đường: <b>${fmt(w1 - wl, 4)}</b></span>`);
+}
+el('rs').onclick = () => { M = [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2]; draw(); };
+draggable(P, () => [{x: A[0], y: A[1], set: (x, y) => { A = [x, y]; }}, {x: B[0], y: B[1], set: (x, y) => { B = [x, y]; }}, {x: M[0], y: M[1], set: (x, y) => { M = [x, y]; }}], draw);
+ui(draw);
+</script>
