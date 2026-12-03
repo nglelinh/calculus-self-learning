@@ -1,0 +1,54 @@
+<!--title:Chuyển động: vận tốc, gia tốc tiếp tuyến và pháp tuyến-->
+<div class="ctl">
+  <label>Chuyển động
+    <select id="m"><option value="0">ném xiên</option><option value="1">tròn đều</option><option value="2">tròn nhanh dần</option><option value="3">đường elip (hành tinh)</option></select></label>
+  <label>t <input type="range" id="t" min="0" max="1" step="0.002" value="0.3"><output id="tv"></output></label>
+  <button id="play">Chạy</button>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Cam: vận tốc $v=r'(t)$, luôn tiếp xúc với quỹ đạo. Đỏ: gia tốc $a=r''(t)$, tách thành thành phần tiếp tuyến $a_T=\dfrac{d|v|}{dt}$ (xanh lá, làm thay đổi tốc độ) và pháp tuyến $a_N=\kappa|v|^2$ (tím, làm đổi hướng).</p>
+<p>Ném xiên: gia tốc luôn là $g$ hướng xuống, nhưng tỉ lệ $a_T$, $a_N$ đổi theo vị trí. Tròn đều: $a_T=0$, chỉ có gia tốc hướng tâm. Bên phải là đồ thị tốc độ $|v|$ theo thời gian.</p>
+</div>
+<script>
+const MS = [
+  {r: t => [6 * t, 8 * t - 4.9 * t * t], T: 1.63, v: [-0.5, 11, -1, 5]},
+  {r: t => [3 * Math.cos(t), 3 * Math.sin(t)], T: 2 * Math.PI, v: [-4.5, 4.5, -4, 4]},
+  {r: t => [3 * Math.cos(0.4 * t * t), 3 * Math.sin(0.4 * t * t)], T: 4, v: [-4.5, 4.5, -4, 4]},
+  {r: null, T: 2 * Math.PI, v: [-5, 3, -3.5, 3.5]},
+];
+// Kepler orbit: solve E − e sin E = t
+MS[3].r = t => { const e = 0.6; let E = t; for (let i = 0; i < 30; i++) E = E - (E - e * Math.sin(E) - t) / (1 - e * Math.cos(E)); return [2 * (Math.cos(E) - e), 2 * Math.sqrt(1 - e * e) * Math.sin(E)]; };
+const P = new Plot('cv', {equal: true}), Q = new Plot('cv2', {xlabel: 't', ylabel: '|v|'});
+const d = (f, t, h = 1e-4) => { const a = f(t + h), b = f(t - h); return [(a[0] - b[0]) / (2 * h), (a[1] - b[1]) / (2 * h)]; };
+const dd = (f, t, h = 1e-3) => { const a = f(t + h), b = f(t), c = f(t - h); return [(a[0] - 2 * b[0] + c[0]) / (h * h), (a[1] - 2 * b[1] + c[1]) / (h * h)]; };
+let timer = null;
+function draw() {
+  const M = MS[num('m')], t = num('t') * M.T, [x, y] = M.r(t), v = d(M.r, t), a = dd(M.r, t), sp = Math.hypot(...v);
+  el('tv').textContent = fmt(t, 2);
+  const T = [v[0] / sp, v[1] / sp], aT = a[0] * T[0] + a[1] * T[1], aNv = [a[0] - aT * T[0], a[1] - aT * T[1]], aN = Math.hypot(...aNv);
+  P.view(...M.v); P.begin();
+  P.param(s => M.r(s)[0], s => M.r(s)[1], 0, M.T, {color: '#a0aec0', width: 2});
+  if (num('m') === 3) P.dot(0, 0, {color: '#ecc94b', r: 8});
+  const sv = 0.25, sa = num('m') === 0 ? 0.12 : 0.6;
+  P.arrow(x, y, x + v[0] * sv, y + v[1] * sv, {color: C.orange, width: 3});
+  P.arrow(x, y, x + a[0] * sa, y + a[1] * sa, {color: C.red, width: 2.5});
+  P.arrow(x, y, x + aT * T[0] * sa, y + aT * T[1] * sa, {color: C.green, width: 2, dash: [4, 3]});
+  P.arrow(x, y, x + aNv[0] * sa, y + aNv[1] * sa, {color: C.purple, width: 2, dash: [4, 3]});
+  P.dot(x, y, {color: C.ink, r: 6});
+  const spd = s => Math.hypot(...d(M.r, s));
+  let mx = 0; for (let i = 0; i <= 100; i++) mx = Math.max(mx, spd(M.T * i / 100));
+  Q.view(0, M.T, 0, mx * 1.2); Q.begin(); Q.fn(spd, {color: C.orange, width: 2.5, a: 0, b: M.T}); Q.dot(t, sp, {color: C.ink});
+  el('ro').innerHTML = `<span>|v| = <b>${fmt(sp, 3)}</b></span><span>|a| = <b>${fmt(Math.hypot(...a), 3)}</b></span><span>a<sub>T</sub> = <b>${fmt(aT, 3)}</b></span><span>a<sub>N</sub> = <b>${fmt(aN, 3)}</b></span><span>κ = a<sub>N</sub>/|v|² = <b>${fmt(aN / (sp * sp), 3)}</b></span>`;
+}
+el('play').onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; el('play').textContent = 'Chạy'; return; }
+  el('play').textContent = 'Dừng';
+  timer = setInterval(() => { let v = num('t') + 0.003; if (v > 1) v = 0; el('t').value = v; draw(); }, 30);
+};
+ui(draw);
+</script>

@@ -1,0 +1,47 @@
+<!--title:Đường cong trong toạ độ cực và diện tích-->
+<div class="ctl">
+  <label>r = f(θ)
+    <select id="c"><option value="0">cardioid r = 1 + cos θ</option><option value="1">hoa hồng r = 2cos(kθ)</option><option value="2">xoắn ốc r = θ/π</option><option value="3">limaçon r = 1 + 2cos θ</option><option value="4">đường tròn r = 2sin θ</option></select></label>
+  <label>k <input type="range" id="k" min="1" max="6" step="1" value="3" data-d="0"><output id="k_v"></output></label>
+  <label>θ chạy tới <input type="range" id="t" min="0" max="1" step="0.002" value="0.4"><output id="tv"></output></label>
+  <label>Số hình quạt <input type="range" id="n" min="4" max="80" step="1" value="16" data-d="0"><output id="n_v"></output></label>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Điểm có toạ độ cực $(r,\theta)$ nằm ở $(r\cos\theta,\ r\sin\theta)$. Kéo "θ chạy tới" để vẽ dần đường cong; tia xám là góc θ hiện tại. Khi $r<0$, điểm nằm ở phía đối diện của tia.</p>
+<p>Diện tích quét bởi bán kính từ $0$ đến θ được chia thành các hình quạt nhỏ, mỗi quạt có diện tích gần bằng $\tfrac12 r^2\Delta\theta$. Tổng tiến tới $A=\tfrac12\int r^2\,d\theta$. Với hoa hồng $2\cos k\theta$, chú ý số cánh: $k$ cánh nếu $k$ lẻ, $2k$ cánh nếu $k$ chẵn.</p>
+</div>
+<script>
+const P = new Plot('cv', {equal: true});
+function curve() {
+  const k = num('k');
+  return [
+    {r: t => 1 + Math.cos(t), T: 2 * Math.PI},
+    {r: t => 2 * Math.cos(k * t), T: k % 2 ? Math.PI : 2 * Math.PI},
+    {r: t => t / Math.PI, T: 4 * Math.PI},
+    {r: t => 1 + 2 * Math.cos(t), T: 2 * Math.PI},
+    {r: t => 2 * Math.sin(t), T: Math.PI},
+  ][num('c')];
+}
+function draw() {
+  const c = curve(), th = num('t') * c.T, n = num('n');
+  el('tv').textContent = fmt(th / Math.PI, 3) + 'π';
+  P.view(-4.2, 4.2, -3.3, 3.3); P.begin();
+  for (let r = 1; r <= 4; r++) P.param(q => r * Math.cos(q), q => r * Math.sin(q), 0, 2 * Math.PI, {color: '#edf1f5', width: 1});
+  P.param(t => c.r(t) * Math.cos(t), t => c.r(t) * Math.sin(t), 0, c.T, {color: '#cbd5e0', width: 1.5});
+  let S = 0; const dt = th / n;
+  for (let i = 0; i < n; i++) {
+    const tm = (i + 0.5) * dt, r = c.r(tm), pts = [[0, 0]];
+    for (let j = 0; j <= 6; j++) { const q = i * dt + dt * j / 6; pts.push([r * Math.cos(q), r * Math.sin(q)]); }
+    P.path(pts, {color: C.orange, fill: C.orange, alpha: 0.25, close: true, width: 0.6});
+    S += 0.5 * r * r * dt;
+  }
+  P.param(t => c.r(t) * Math.cos(t), t => c.r(t) * Math.sin(t), 0, th, {color: C.blue, width: 3});
+  P.seg(0, 0, 4.5 * Math.cos(th), 4.5 * Math.sin(th), {color: C.gray, width: 1, dash: [4, 4]});
+  const r = c.r(th); P.dot(r * Math.cos(th), r * Math.sin(th), {color: C.red});
+  const exact = 0.5 * simpson(t => c.r(t) ** 2, 0, Math.max(th, 1e-9), 1000);
+  el('ro').innerHTML = `<span>θ = <b>${fmt(th, 3)}</b></span><span>r = <b>${fmt(r, 3)}</b></span><span>Tổng các hình quạt = <b>${fmt(S, 4)}</b></span><span>½∫r² dθ = <b>${fmt(exact, 4)}</b></span>`;
+}
+ui(draw);
+</script>

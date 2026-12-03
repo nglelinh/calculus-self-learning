@@ -77,7 +77,7 @@ An ellipsoid with centre $(2,-1,0)$ and semi-axes $\sqrt6,\sqrt3,\sqrt6$.
 
 Property (b) explains why cooling towers and some radio towers (such as the Shukhov tower) can be built from straight steel bars.
 
-<!-- TODO New illustration (not yet in interactive_math): quadric-surfaces. Choose a surface type, drag the coefficients a, b, c; rotate the 3D surface and drag the plane z = k to see the trace. -->
+{% include interactive-frame.html path="interactives/chapter09/quadric-surfaces.html" title="Quadric surfaces and their traces" description="Pick a surface, drag a, b, c and the plane z = k (UI in Vietnamese)." height="700px" %}
 
 ## Applications
 

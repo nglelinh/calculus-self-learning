@@ -79,7 +79,7 @@ $$L=\int_a^b\lVert\mathbf r'(t)\rVert\,dt=\int_a^b\sqrt{x'(t)^2+y'(t)^2+z'(t)^2}
 
 **Tham số hoá theo độ dài cung.** Đặt $s(t)=\int_a^t\lVert\mathbf r\'(u)\rVert\,du$. Vì $s\'(t)=\lVert\mathbf r\'(t)\rVert>0$, có thể đổi biến sang $s$; khi đó $\left\lVert\tfrac{d\mathbf r}{ds}\right\rVert=1$: đi với tốc độ đơn vị. Với đường xoắn: $s=\sqrt2\,t$, nên $\mathbf r(s)=\left(\cos\tfrac s{\sqrt2},\sin\tfrac s{\sqrt2},\tfrac s{\sqrt2}\right)$. Tham số này dùng để định nghĩa độ cong ở bài 09_06.
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): parametric-curve. Chọn đường cong (tròn, elip, xoắn, cycloid); cho t chạy, hiện điểm, vectơ tiếp tuyến, độ dài cung tích luỹ và độ cong. -->
+{% include interactive-frame.html path="interactives/chapter09/parametric-curve.html" title="Đường cong tham số" description="Cho t chạy: vectơ tiếp tuyến, độ dài cung và đường tròn mật tiếp." height="720px" %}
 
 ## Ứng dụng
 

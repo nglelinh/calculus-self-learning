@@ -79,7 +79,7 @@ $$L=\int_a^b\lVert\mathbf r'(t)\rVert\,dt=\int_a^b\sqrt{x'(t)^2+y'(t)^2+z'(t)^2}
 
 **The arc-length parametrisation.** Let $s(t)=\int_a^t\lVert\mathbf r\'(u)\rVert\,du$. Since $s\'(t)=\lVert\mathbf r\'(t)\rVert>0$ we can change variable to $s$; then $\left\lVert\tfrac{d\mathbf r}{ds}\right\rVert=1$: the curve is traced at unit speed. For the helix: $s=\sqrt2\,t$, so $\mathbf r(s)=\left(\cos\tfrac s{\sqrt2},\sin\tfrac s{\sqrt2},\tfrac s{\sqrt2}\right)$. This parametrisation is used to define curvature in lesson 09_06.
 
-<!-- TODO New illustration (not yet in interactive_math): parametric-curve. Choose a curve (circle, ellipse, helix, cycloid); let t run and show the point, the tangent vector, the accumulated arc length and the curvature. -->
+{% include interactive-frame.html path="interactives/chapter09/parametric-curve.html" title="Parametric curves" description="Let t run: tangent vector, arc length and osculating circle (UI in Vietnamese)." height="720px" %}
 
 ## Applications
 

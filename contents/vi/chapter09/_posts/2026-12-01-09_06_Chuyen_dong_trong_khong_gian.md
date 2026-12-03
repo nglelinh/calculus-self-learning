@@ -74,7 +74,7 @@ $$\mathbf r(t)=\left(v_0\cos\alpha\,t,\ v_0\sin\alpha\,t-\tfrac12gt^2\right).$$
 Vật chạm đất khi $t=\tfrac{2v_0\sin\alpha}g$, tầm xa $\tfrac{v_0^2\sin2\alpha}g$, lớn nhất khi $\alpha=45^\circ$. Với $v_0=20$ m/s, $g=9.8$ m/s²: tầm xa tối đa $40.8$ m.
 </div>
 
-<!-- TODO Minh hoạ: nhúng interactive_math/mechanics/kinematics_dynamics.html (chuyển động, Chart.js). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh, cần Việt hoá. -->
+{% include interactive-frame.html path="interactives/chapter09/motion-in-space.html" title="Vận tốc và gia tốc" description="Gia tốc tách thành phần tiếp tuyến và pháp tuyến." height="700px" %}
 
 ## Ứng dụng
 

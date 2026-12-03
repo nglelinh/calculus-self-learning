@@ -1,0 +1,62 @@
+<!--title:Mặt bậc hai và lát cắt z = k-->
+<!--plotly-->
+<div class="ctl">
+  <label>Loại mặt
+    <select id="s"><option value="0">ellipsoid x²/a² + y²/b² + z²/c² = 1</option><option value="1">paraboloid elliptic z/c = x²/a² + y²/b²</option><option value="2">paraboloid hyperbolic z/c = x²/a² − y²/b²</option><option value="3">hyperboloid một tầng x²/a² + y²/b² − z²/c² = 1</option><option value="4">hyperboloid hai tầng −x²/a² − y²/b² + z²/c² = 1</option><option value="5">nón x²/a² + y²/b² = z²/c²</option></select></label>
+  <label>a <input type="range" id="a" min="0.5" max="3" step="0.1" value="2"><output id="a_v"></output></label>
+  <label>b <input type="range" id="b" min="0.5" max="3" step="0.1" value="1.2"><output id="b_v"></output></label>
+  <label>c <input type="range" id="c" min="0.5" max="3" step="0.1" value="1.5"><output id="c_v"></output></label>
+  <label>k <input type="range" id="k" min="-3" max="3" step="0.05" value="0.6"><output id="k_v"></output></label>
+</div>
+<div class="grid2">
+  <div id="p3" class="plotly"></div>
+  <canvas class="plot" id="cv" style="height:380px"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Trái: mặt bậc hai (kéo để xoay) và mặt phẳng $z=k$ (cam). Phải: lát cắt của mặt với mặt phẳng đó, nhìn từ trên xuống. Nhận dạng mặt bằng các lát cắt: elip, parabol, hyperbol, hay rỗng.</p>
+<p>Thử: với hyperboloid hai tầng, lát cắt rỗng khi $\lvert k\rvert<c$; với paraboloid hyperbolic (yên ngựa), lát cắt là hyperbol, đổi hướng khi $k$ đổi dấu và thành hai đường thẳng khi $k=0$.</p>
+</div>
+<script>
+const P = new Plot('cv', {equal: true});
+function surf(s, a, b, c) {
+  const U = 36, V = 30, X = [], Y = [], Z = [], add = (fx, fy, fz) => { const xs = [], ys = [], zs = []; for (let i = 0; i <= U; i++) { const xr = [], yr = [], zr = []; for (let j = 0; j <= V; j++) { const u = i / U, v = j / V; xr.push(fx(u, v)); yr.push(fy(u, v)); zr.push(fz(u, v)); } xs.push(xr); ys.push(yr); zs.push(zr); } return [xs, ys, zs]; };
+  const T = 2 * Math.PI;
+  if (s === 0) return [add((u, v) => a * Math.sin(Math.PI * u) * Math.cos(T * v), (u, v) => b * Math.sin(Math.PI * u) * Math.sin(T * v), (u, v) => c * Math.cos(Math.PI * u))];
+  if (s === 1) return [add((u, v) => a * 1.4 * u * Math.cos(T * v), (u, v) => b * 1.4 * u * Math.sin(T * v), (u, v) => c * 1.96 * u * u)];
+  if (s === 2) return [add((u, v) => 2.5 * (2 * u - 1), (u, v) => 2.5 * (2 * v - 1), (u, v) => c * ((2.5 * (2 * u - 1)) ** 2 / (a * a) - (2.5 * (2 * v - 1)) ** 2 / (b * b)))];
+  if (s === 3) return [add((u, v) => a * Math.cosh(2.4 * u - 1.2) * Math.cos(T * v), (u, v) => b * Math.cosh(2.4 * u - 1.2) * Math.sin(T * v), (u, v) => c * Math.sinh(2.4 * u - 1.2))];
+  if (s === 4) return [1, -1].map(sg => add((u, v) => a * Math.sinh(1.3 * u) * Math.cos(T * v), (u, v) => b * Math.sinh(1.3 * u) * Math.sin(T * v), (u, v) => sg * c * Math.cosh(1.3 * u)));
+  return [add((u, v) => a * (3 * u - 1.5) * Math.cos(T * v), (u, v) => b * (3 * u - 1.5) * Math.sin(T * v), (u, v) => c * (3 * u - 1.5))];
+}
+// level set F(x, y, k) = 0 at height k
+function Fk(s, a, b, c, k) {
+  return [(x, y) => x * x / (a * a) + y * y / (b * b) + k * k / (c * c) - 1, (x, y) => x * x / (a * a) + y * y / (b * b) - k / c, (x, y) => x * x / (a * a) - y * y / (b * b) - k / c,
+    (x, y) => x * x / (a * a) + y * y / (b * b) - k * k / (c * c) - 1, (x, y) => -x * x / (a * a) - y * y / (b * b) + k * k / (c * c) - 1, (x, y) => x * x / (a * a) + y * y / (b * b) - k * k / (c * c)][s];
+}
+function contour(F) { // marching squares, returns segments
+  const N = 140, L = 5, h = 2 * L / N, segs = [];
+  const val = (i, j) => F(-L + i * h, -L + j * h);
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
+    const v = [val(i, j), val(i + 1, j), val(i + 1, j + 1), val(i, j + 1)], p = [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]], cut = [];
+    for (let e = 0; e < 4; e++) { const a = v[e], b = v[(e + 1) % 4]; if ((a < 0) !== (b < 0)) { const t = a / (a - b), A = p[e], B = p[(e + 1) % 4]; cut.push([-L + (A[0] + t * (B[0] - A[0])) * h, -L + (A[1] + t * (B[1] - A[1])) * h]); } }
+    if (cut.length >= 2) segs.push([cut[0], cut[1]]); if (cut.length === 4) segs.push([cut[2], cut[3]]);
+  }
+  return segs;
+}
+function draw() {
+  const s = num('s'), a = num('a'), b = num('b'), c = num('c'), k = num('k');
+  const tr = surf(s, a, b, c).map(([x, y, z]) => ({type: 'surface', x, y, z, showscale: false, opacity: 0.85, colorscale: 'Blues', reversescale: true, hoverinfo: 'skip'}));
+  tr.push({type: 'surface', x: [[-5, 5], [-5, 5]], y: [[-5, -5], [5, 5]], z: [[k, k], [k, k]], showscale: false, opacity: 0.35, colorscale: [[0, '#dd6b20'], [1, '#dd6b20']], hoverinfo: 'skip'});
+  const div = el('p3'), layout = {margin: {l: 0, r: 0, t: 0, b: 0}, scene: {aspectmode: 'cube', xaxis: {range: [-5, 5]}, yaxis: {range: [-5, 5]}, zaxis: {range: [-5, 5]}}};
+  if (div._fullLayout && div._fullLayout.scene) layout.scene.camera = div._fullLayout.scene.camera;
+  Plotly.react(div, tr, layout, {displayModeBar: false, responsive: true});
+  P.view(-5, 5, -5, 5); P.begin();
+  const segs = contour(Fk(s, a, b, c, k));
+  segs.forEach(([p, q]) => P.seg(p[0], p[1], q[0], q[1], {color: C.orange, width: 2.5}));
+  const kind = segs.length === 0 ? 'rỗng' : [k * k < c * c ? 'elip' : Math.abs(Math.abs(k) - c) < 0.03 ? 'một điểm' : 'rỗng',
+    k / c > 0.01 ? 'elip' : Math.abs(k) <= 0.01 ? 'một điểm' : 'rỗng', Math.abs(k) <= 0.01 ? 'hai đường thẳng cắt nhau' : 'hyperbol', 'elip', 'elip', Math.abs(k) <= 0.01 ? 'một điểm' : 'elip'][s];
+  el('ro').innerHTML = `<span>Lát cắt tại z = ${fmt(k, 2)}: <b>${kind}</b></span>`;
+}
+ui(draw);
+</script>

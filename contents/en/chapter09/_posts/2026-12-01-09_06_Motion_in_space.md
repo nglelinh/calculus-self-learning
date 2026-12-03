@@ -74,7 +74,7 @@ $$\mathbf r(t)=\left(v_0\cos\alpha\,t,\ v_0\sin\alpha\,t-\tfrac12gt^2\right).$$
 It lands at $t=\tfrac{2v_0\sin\alpha}g$, with range $\tfrac{v_0^2\sin2\alpha}g$, largest at $\alpha=45^\circ$. With $v_0=20$ m/s and $g=9.8$ m/s², the maximum range is $40.8$ m.
 </div>
 
-<!-- TODO Illustration: embed interactive_math/mechanics/kinematics_dynamics.html (motion, Chart.js). Checked 2026-12-03: no polyfill.io; the page is in English. -->
+{% include interactive-frame.html path="interactives/chapter09/motion-in-space.html" title="Velocity and acceleration" description="Acceleration split into tangential and normal parts (UI in Vietnamese)." height="700px" %}
 
 ## Applications
 

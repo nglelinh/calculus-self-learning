@@ -28,3 +28,15 @@ SPEC += [
  ('08_05', r'fourier_series_vs_transform', 'interactives/chapter08/fourier-partial-sums.html', 'Tổng riêng Fourier và hiện tượng Gibbs', 'Fourier partial sums and the Gibbs phenomenon',
   'Tăng số hài; so sóng vuông (hội tụ không đều) với sóng tam giác (hội tụ đều).', 'Add harmonics; compare the square wave (not uniform) with the triangle wave (uniform)' + U, '720px'),
 ]
+SPEC += [
+ ('09_01', r'vector_illustration', 'interactives/chapter09/dot-cross.html', 'Tích vô hướng và tích có hướng', 'Dot and cross products',
+  'Kéo hai vectơ; xem góc, hình chiếu và diện tích hình bình hành.', 'Drag the two vectors; watch the angle, the projection and the parallelogram area' + U, '720px'),
+ ('09_03', r'parametric-curve', 'interactives/chapter09/parametric-curve.html', 'Đường cong tham số', 'Parametric curves',
+  'Cho t chạy: vectơ tiếp tuyến, độ dài cung và đường tròn mật tiếp.', 'Let t run: tangent vector, arc length and osculating circle' + U, '720px'),
+ ('09_04', r'polar-curves', 'interactives/chapter09/polar-curves.html', 'Đường cong cực và diện tích', 'Polar curves and area',
+  'Vẽ dần r = f(θ) và cộng diện tích các hình quạt.', 'Trace r = f(θ) and add up the areas of the sectors' + U, '720px'),
+ ('09_05', r'quadric-surfaces', 'interactives/chapter09/quadric-surfaces.html', 'Mặt bậc hai và lát cắt', 'Quadric surfaces and their traces',
+  'Chọn loại mặt, kéo a, b, c và mặt phẳng z = k.', 'Pick a surface, drag a, b, c and the plane z = k' + U, '700px'),
+ ('09_06', r'kinematics_dynamics', 'interactives/chapter09/motion-in-space.html', 'Vận tốc và gia tốc', 'Velocity and acceleration',
+  'Gia tốc tách thành phần tiếp tuyến và pháp tuyến.', 'Acceleration split into tangential and normal parts' + U, '700px'),
+]

@@ -1,0 +1,32 @@
+<!--title:Tích vô hướng và tích có hướng-->
+<div class="ctl">
+  <span class="hint">Kéo đầu mút của hai vectơ <b style="color:#2b6cb0">u</b> và <b style="color:#dd6b20">v</b>.</span>
+  <label><input type="checkbox" id="pr" checked> Hình chiếu của v lên u</label>
+  <label><input type="checkbox" id="pa" checked> Hình bình hành</label>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Tích vô hướng</b> $u\cdot v=u_1v_1+u_2v_2=|u|\,|v|\cos\theta$. Nó dương khi góc nhọn, bằng 0 khi vuông góc, âm khi góc tù. Hình chiếu của $v$ lên $u$ (đoạn tím) có độ dài đại số $\dfrac{u\cdot v}{|u|}$.</p>
+<p><b>Tích có hướng</b> của hai vectơ trong mặt phẳng $z=0$ là $u\times v=(0,0,\,u_1v_2-u_2v_1)$. Độ dài của nó bằng diện tích hình bình hành $|u|\,|v|\sin\theta$; dấu cho biết chiều quay từ $u$ sang $v$ (dương: ngược chiều kim đồng hồ, vectơ hướng ra khỏi màn hình).</p>
+</div>
+<script>
+const P = new Plot('cv', {equal: true});
+let u = [3, 1], v = [1, 2.5];
+function draw() {
+  P.view(-5, 5, -4, 4); P.begin();
+  const dot = u[0] * v[0] + u[1] * v[1], cr = u[0] * v[1] - u[1] * v[0], nu = Math.hypot(...u), nv = Math.hypot(...v);
+  const th = Math.acos(clamp(dot / (nu * nv || 1), -1, 1));
+  if (el('pa').checked) P.path([[0, 0], u, [u[0] + v[0], u[1] + v[1]], v], {color: cr >= 0 ? C.green : C.red, fill: cr >= 0 ? C.green : C.red, alpha: 0.15, close: true, width: 1});
+  if (el('pr').checked && nu > 0) {
+    const k = dot / (nu * nu), p = [k * u[0], k * u[1]];
+    P.seg(v[0], v[1], p[0], p[1], {color: C.gray, width: 1, dash: [4, 4]});
+    P.seg(0, 0, p[0], p[1], {color: C.purple, width: 5, alpha: 0.6});
+  }
+  P.arrow(0, 0, ...u, {color: C.blue, width: 3}); P.arrow(0, 0, ...v, {color: C.orange, width: 3});
+  P.text('u', ...u, {dx: 8, color: C.blue, bold: true}); P.text('v', ...v, {dx: 8, color: C.orange, bold: true});
+  el('ro').innerHTML = `<span>u = <b>(${fmt(u[0], 2)}; ${fmt(u[1], 2)})</b></span><span>v = <b>(${fmt(v[0], 2)}; ${fmt(v[1], 2)})</b></span><span>u·v = <b>${fmt(dot, 3)}</b></span><span>góc θ = <b>${fmt(th * 180 / Math.PI, 1)}°</b></span><span>u × v = <b>(0; 0; ${fmt(cr, 3)})</b></span><span>diện tích hình bình hành = <b>${fmt(Math.abs(cr), 3)}</b></span>`;
+}
+draggable(P, () => [{x: u[0], y: u[1], set: (x, y) => { u = [Math.round(x * 4) / 4, Math.round(y * 4) / 4]; }}, {x: v[0], y: v[1], set: (x, y) => { v = [Math.round(x * 4) / 4, Math.round(y * 4) / 4]; }}], draw);
+ui(draw);
+</script>

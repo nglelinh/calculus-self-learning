@@ -74,7 +74,7 @@ $$A=\frac12\int_\alpha^\beta f(\theta)^2\,d\theta .$$
 
 Độ dài cung của đường cực $r=f(\theta)$ là $\int\sqrt{r^2+(dr/d\theta)^2}\,d\theta$ (áp dụng bài 09_03 cho $(f\cos\theta,f\sin\theta)$); cardioid dài 8.
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): polar-curves. Nhập r = f(θ) (có sẵn cardioid, hoa hồng cos kθ, xoắn ốc), vẽ dần theo θ và tô diện tích ½∫r² dθ. -->
+{% include interactive-frame.html path="interactives/chapter09/polar-curves.html" title="Đường cong cực và diện tích" description="Vẽ dần r = f(θ) và cộng diện tích các hình quạt." height="720px" %}
 
 ## Toạ độ trụ và toạ độ cầu
 

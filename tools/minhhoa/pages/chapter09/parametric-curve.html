@@ -1,0 +1,49 @@
+<!--title:Đường cong tham số: tiếp tuyến, độ dài cung, độ cong-->
+<div class="ctl">
+  <label>Đường cong
+    <select id="c"><option value="0">đường tròn</option><option value="1">elip</option><option value="2">cycloid</option><option value="3">xoắn ốc Archimedes</option><option value="4">đường Lissajous</option></select></label>
+  <label>t <input type="range" id="t" min="0" max="1" step="0.001" value="0.3"><output id="tv"></output></label>
+  <button id="play">Chạy</button>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Điểm $r(t)=(x(t),y(t))$ chạy trên đường cong. Mũi tên cam là vectơ vận tốc $r'(t)$, luôn tiếp xúc với đường cong. Phần tô đậm là cung đã đi, độ dài $s(t)=\int_0^t |r'(\tau)|\,d\tau$.</p>
+<p>Đường tròn mờ là đường tròn mật tiếp, bán kính $1/\kappa$ với độ cong $\kappa=\dfrac{|x'y''-y'x''|}{(x'^2+y'^2)^{3/2}}$. Ở cycloid, khi điểm chạm đất vận tốc bằng 0 và độ cong không xác định (điểm lùi).</p>
+</div>
+<script>
+const CS = [
+  {x: t => 2 * Math.cos(t), y: t => 2 * Math.sin(t), T: 2 * Math.PI, v: [-4, 4, -3, 3]},
+  {x: t => 3 * Math.cos(t), y: t => 1.5 * Math.sin(t), T: 2 * Math.PI, v: [-4, 4, -3, 3]},
+  {x: t => t - Math.sin(t), y: t => 1 - Math.cos(t), T: 4 * Math.PI, v: [-0.5, 13, -2, 4]},
+  {x: t => 0.25 * t * Math.cos(t), y: t => 0.25 * t * Math.sin(t), T: 6 * Math.PI, v: [-5, 5, -5, 5]},
+  {x: t => 3 * Math.sin(2 * t), y: t => 2 * Math.sin(3 * t), T: 2 * Math.PI, v: [-4, 4, -3, 3]},
+];
+const P = new Plot('cv', {equal: true});
+const D = (f, t, h = 1e-4) => (f(t + h) - f(t - h)) / (2 * h), D2 = (f, t, h = 1e-3) => (f(t + h) - 2 * f(t) + f(t - h)) / (h * h);
+let timer = null;
+function draw() {
+  const c = CS[num('c')], t = num('t') * c.T;
+  el('tv').textContent = fmt(t, 2);
+  P.view(...c.v); P.begin();
+  P.param(c.x, c.y, 0, c.T, {color: '#a0aec0', width: 2});
+  P.param(c.x, c.y, 0, t, {color: C.blue, width: 4, n: 400});
+  const x = c.x(t), y = c.y(t), dx = D(c.x, t), dy = D(c.y, t), ddx = D2(c.x, t), ddy = D2(c.y, t), sp = Math.hypot(dx, dy);
+  const k = Math.abs(dx * ddy - dy * ddx) / Math.pow(sp, 3);
+  let s = 0; const n = 400; for (let i = 0; i < n; i++) { const a = t * i / n, b = t * (i + 1) / n; s += Math.hypot(c.x(b) - c.x(a), c.y(b) - c.y(a)); }
+  if (sp > 1e-3 && k > 1e-3 && 1 / k < 30) {
+    const sg = Math.sign(dx * ddy - dy * ddx), nx = -dy / sp * sg, ny = dx / sp * sg, R = 1 / k;
+    P.param(q => x + nx * R + R * Math.cos(q), q => y + ny * R + R * Math.sin(q), 0, 2 * Math.PI, {color: C.purple, width: 1.2, alpha: 0.6});
+    P.dot(x + nx * R, y + ny * R, {color: C.purple, r: 3});
+  }
+  P.arrow(x, y, x + dx * 0.5, y + dy * 0.5, {color: C.orange, width: 2.5});
+  P.dot(x, y, {color: C.red, r: 6});
+  el('ro').innerHTML = `<span>r(t) = <b>(${fmt(x, 3)}; ${fmt(y, 3)})</b></span><span>r′(t) = <b>(${fmt(dx, 3)}; ${fmt(dy, 3)})</b></span><span>tốc độ |r′| = <b>${fmt(sp, 3)}</b></span><span>độ dài cung s = <b>${fmt(s, 3)}</b></span><span>độ cong κ = <b>${sp > 1e-3 ? fmt(k, 3) : 'không xác định'}</b></span>`;
+}
+el('play').onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; el('play').textContent = 'Chạy'; return; }
+  el('play').textContent = 'Dừng';
+  timer = setInterval(() => { let v = num('t') + 0.002; if (v > 1) v = 0; el('t').value = v; draw(); }, 30);
+};
+ui(draw);
+</script>
