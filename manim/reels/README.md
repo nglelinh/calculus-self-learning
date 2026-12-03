@@ -36,3 +36,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `lagrange_tangent_contours.py` | `LagrangeTangentContours` | `lagrange-tangent-contours.mp4` (1:55, không lời) | 12_03 |
 | `field_flow_div_curl.py` | `FieldFlowDivCurl` | `field-flow-div-curl.mp4` (1:49, không lời) | 14_01 |
 | `stokes_soap_film.py` | `StokesSoapFilm` | `stokes-soap-film.mp4` (1:57, không lời) | 15_04 |
+| `jacobian_area_scaling.py` | `JacobianAreaScaling` | `jacobian-area-scaling.mp4` (1:48, không lời) | 13_03 |

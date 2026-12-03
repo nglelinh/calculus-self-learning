@@ -38,7 +38,7 @@ $$\iint_Df(x,y)\,dx\,dy=\iint_Sf(T(u,v))\,\lvert J(u,v)\rvert\,du\,dv.$$
 **Idea of the proof.** A small rectangle $[u,u+\Delta u]\times[v,v+\Delta v]$ is mapped by $T$ to a region close to the parallelogram with sides $T_u\Delta u$ and $T_v\Delta v$ (the linear approximation $T(a+h)\approx T(a)+J_T(a)h$, lesson 11_01). The area of that parallelogram is $\lvert\det(T_u,T_v)\rvert\Delta u\Delta v=\lvert J\rvert\Delta u\Delta v$. So the Riemann sum $\sum f(T(u_i,v_j))\lvert J\rvert\Delta u\Delta v$ over $S$ approximates a Riemann sum of $f$ over $D$; a uniform error estimate (using the continuous partial derivatives) shows the two limits agree.
 </div>
 
-<!-- REEL (PLAN.md, chapter 13): jacobian-area-scaling. A small grid cell is stretched by a change of variables; the Jacobian determinant is the area ratio; then e^{-x^2} through polar coordinates. Render on the Mac, then embed with include reel.html src="jacobian-area-scaling.mp4". -->
+{% include reel.html src="jacobian-area-scaling.mp4" caption="The Jacobian determinant is the local area-scaling factor: from linear maps to curved maps to the Gaussian integral via polar coordinates (silent video, about 2 minutes)." %}
 
 {% include interactive-frame.html path="interactives/chapter13/change-of-variables-en.html" title="Change-of-variables grids and |J|" description="Polar, linear and (u² − v², 2uv) maps: compare the image cell area with |J|·ΔuΔv." height="720px" %}
 
