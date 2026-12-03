@@ -1,0 +1,69 @@
+<!--title:Ma trận Hessian và phân loại điểm tới hạn-->
+<div class="ctl">
+  <label>Hàm
+    <select id="f"><option value="0">x³ − 3x + y³ − 3y</option><option value="1">x⁴ + y⁴ − 4xy</option><option value="2">x² + xy + y² (lồi)</option><option value="3">(x² − 1)² + y²</option><option value="4">x·y·e^(−(x² + y²)/2)</option></select></label>
+  <label><input type="checkbox" id="bg" checked> Tô màu theo loại Hessian</label>
+  <span class="hint">Kéo chấm đen. Các chấm viền đen là điểm tới hạn, tô màu theo loại.</span>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv" style="height:380px"></canvas>
+  <div>
+    <table class="t" id="hm"></table>
+    <div class="readout" id="ro"></div>
+    <div class="hint"><span class="legend" style="background:#68d391"></span>xác định dương (lồi tại đó) <span class="legend" style="background:#fc8181"></span>xác định âm (lõm) <span class="legend" style="background:#b794f4"></span>không xác định (yên ngựa)</div>
+  </div>
+</div>
+<div class="note">
+<p>Hessian $H=\begin{pmatrix} f_{xx} & f_{xy}\\ f_{xy} & f_{yy}\end{pmatrix}$ mô tả độ cong của mặt tại điểm. Tại điểm tới hạn ($\nabla f=0$): hai trị riêng dương là cực tiểu, hai trị riêng âm là cực đại, trái dấu là điểm yên ngựa; có trị riêng bằng 0 thì phép thử không kết luận. Tương đương: $D=f_{xx}f_{yy}-f_{xy}^2$ và dấu của $f_{xx}$.</p>
+<p>Màu nền cho biết loại Hessian tại từng điểm. Hàm lồi trên một miền khi Hessian nửa xác định dương ở mọi điểm của miền (nền xanh lá phủ kín), như $x^2+xy+y^2$.</p>
+</div>
+<script>
+const FS = [
+  {f: (x, y) => x ** 3 - 3 * x + y ** 3 - 3 * y, r: 2.2}, {f: (x, y) => x ** 4 + y ** 4 - 4 * x * y, r: 2}, {f: (x, y) => x * x + x * y + y * y, r: 2},
+  {f: (x, y) => (x * x - 1) ** 2 + y * y, r: 2}, {f: (x, y) => x * y * Math.exp(-(x * x + y * y) / 2), r: 3},
+];
+const P = new Plot('cv', {equal: true});
+let p = [0.6, -0.8];
+const h = 1e-3;
+function grad(f, x, y) { return [(f(x + h, y) - f(x - h, y)) / (2 * h), (f(x, y + h) - f(x, y - h)) / (2 * h)]; }
+function hess(f, x, y) {
+  const fxx = (f(x + h, y) - 2 * f(x, y) + f(x - h, y)) / (h * h), fyy = (f(x, y + h) - 2 * f(x, y) + f(x, y - h)) / (h * h);
+  const fxy = (f(x + h, y + h) - f(x + h, y - h) - f(x - h, y + h) + f(x - h, y - h)) / (4 * h * h);
+  return [fxx, fxy, fyy];
+}
+function eig([a, b, c]) { const m = (a + c) / 2, d = Math.sqrt(((a - c) / 2) ** 2 + b * b); return [m - d, m + d]; }
+function kind(l) { const e = 1e-3; return l[0] > e ? 0 : l[1] < -e ? 1 : (l[0] < -e && l[1] > e) ? 2 : 3; }
+function critical(f, r) {
+  const out = [];
+  for (let i = 0; i <= 10; i++) for (let j = 0; j <= 10; j++) {
+    let x = -r + 2 * r * i / 10, y = -r + 2 * r * j / 10;
+    for (let k = 0; k < 40; k++) { const g = grad(f, x, y), [a, b, c] = hess(f, x, y), det = a * c - b * b; if (Math.abs(det) < 1e-9) break; x -= (c * g[0] - b * g[1]) / det; y -= (-b * g[0] + a * g[1]) / det; if (Math.abs(x) > 2 * r) break; }
+    const g = grad(f, x, y);
+    if (Math.hypot(...g) < 1e-6 && Math.abs(x) <= r && Math.abs(y) <= r && !out.some(q => Math.hypot(q[0] - x, q[1] - y) < 1e-3)) out.push([x, y]);
+  }
+  return out;
+}
+const COLS = ['#68d391', '#fc8181', '#b794f4', '#cbd5e0'], NAMES = ['cực tiểu', 'cực đại', 'điểm yên ngựa', 'không kết luận'];
+let cache = {};
+function draw() {
+  const i = num('f'), F = FS[i], f = F.f, r = F.r;
+  P.view(-r, r, -r, r); P.begin();
+  if (el('bg').checked) {
+    const g = P.ctx, st = 6;
+    for (let px = 0; px < P.W; px += st) for (let py = 0; py < P.H; py += st) { const k = kind(eig(hess(f, P.ix(px + st / 2), P.iy(py + st / 2)))); g.fillStyle = COLS[k]; g.globalAlpha = 0.28; g.fillRect(px, py, st, st); }
+    g.globalAlpha = 1;
+  }
+  let lo = Infinity, hi = -Infinity; for (let a = 0; a <= 30; a++) for (let b = 0; b <= 30; b++) { const v = f(-r + 2 * r * a / 30, -r + 2 * r * b / 30); lo = Math.min(lo, v); hi = Math.max(hi, v); }
+  levels(P, f, linspace(lo, hi, 16).slice(1, -1), {color: '#4a5568', width: 1});
+  if (!cache[i]) cache[i] = critical(f, r);
+  cache[i].forEach(q => { const k = kind(eig(hess(f, ...q))); P.dot(q[0], q[1], {color: COLS[k], r: 7}); const g = P.style({color: C.ink, width: 1.5}); g.beginPath(); g.arc(P.X(q[0]), P.Y(q[1]), 7, 0, 7); g.stroke(); P.done(); });
+  P.dot(...p, {color: C.ink, r: 6});
+  const H = hess(f, ...p), l = eig(H), g = grad(f, ...p), k = kind(l);
+  el('hm').innerHTML = `<tr><th colspan="2">Hessian tại (${fmt(p[0], 2)}; ${fmt(p[1], 2)})</th></tr><tr><td>${fmt(H[0], 3)}</td><td>${fmt(H[1], 3)}</td></tr><tr><td>${fmt(H[1], 3)}</td><td>${fmt(H[2], 3)}</td></tr>`;
+  const crit = Math.hypot(...g) < 0.05;
+  el('ro').innerHTML = `<span>∇f = <b>(${fmt(g[0], 3)}; ${fmt(g[1], 3)})</b></span><span>trị riêng: <b>${fmt(l[0], 3)}</b> và <b>${fmt(l[1], 3)}</b></span><span>D = <b>${fmt(H[0] * H[2] - H[1] * H[1], 3)}</b></span>` +
+    `<span>${crit ? 'Điểm tới hạn: <b>' + NAMES[k] + '</b>' : 'Chưa phải điểm tới hạn (∇f ≠ 0). Hessian ' + ['xác định dương', 'xác định âm', 'không xác định', 'suy biến'][k]}</span>`;
+}
+draggable(P, () => [{x: p[0], y: p[1], set: (x, y) => { p = [x, y]; const c = (cache[num('f')] || []).find(q => Math.hypot(q[0] - x, q[1] - y) < 0.12); if (c) p = c.slice(); }}], draw);
+ui(draw);
+</script>

@@ -54,3 +54,11 @@ SPEC += [
  ('11_05', r'computation-graph', 'interactives/chapter11/computation-graph.html', 'Đồ thị tính toán: lượt xuôi và lượt ngược', 'Computation graph: forward and backward passes',
   'Bấm từng bước để tính giá trị rồi adjoint của mỗi nút.', 'Step through the node values, then the adjoints' + U, '720px'),
 ]
+SPEC += [
+ ('12_01', r'hessian-classifier|convex_functions_multivariable', 'interactives/chapter12/hessian-classifier.html', 'Hessian và loại điểm tới hạn', 'The Hessian and the type of a critical point',
+  'Kéo điểm, xem Hessian, hai trị riêng và màu theo loại; nền xanh lá phủ kín nghĩa là hàm lồi.', 'Drag the point to see the Hessian, its eigenvalues and the type; an all-green background means a convex function' + U, '720px'),
+ ('12_03', r'lagrangian_kkt_conditions', 'interactives/chapter12/lagrange.html', 'Nhân tử Lagrange', 'Lagrange multipliers',
+  'Đi dọc ràng buộc; tại cực trị ∇f song song với ∇g.', 'Move along the constraint; at an extremum ∇f is parallel to ∇g' + U, '700px'),
+ ('12_04', r'least_squares_problems', 'interactives/chapter12/least-squares.html', 'Khớp đường thẳng bằng bình phương tối thiểu', 'Fitting a line by least squares',
+  'Kéo điểm dữ liệu, chỉnh a, b và so với nghiệm tối ưu; thử thêm ridge.', 'Drag the data, tune a and b and compare with the optimum; try ridge too' + U, '720px'),
+]

@@ -67,9 +67,7 @@ Theo ngôn ngữ trị riêng: $H$ đối xứng có hai trị riêng thực $\l
 
 <!-- REEL (PLAN.md, chương 12): saddle-point-hessian. Mặt yên ngựa, hai lát cắt cong ngược chiều, hai trị riêng của Hessian trái dấu (3D). Render trên Mac, sau đó nhúng bằng include reel.html src="saddle-point-hessian.mp4". -->
 
-<!-- TODO Minh hoạ mới: hessian-classifier (PLAN.md, chương 12). Kéo điểm trên mặt, hiện ma trận Hessian và hai trị riêng, tô màu theo loại điểm. -->
-
-<!-- TODO Minh hoạ: nhúng interactive_math/calculus/convex_functions_multivariable.html (kiểm tra Hessian dương). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh, cần Việt hoá. -->
+{% include interactive-frame.html path="interactives/chapter12/hessian-classifier.html" title="Hessian và loại điểm tới hạn" description="Kéo điểm, xem Hessian, hai trị riêng và màu theo loại; nền xanh lá phủ kín nghĩa là hàm lồi." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** $f=x^3-3x+y^2$. $\nabla f=(3x^2-3,2y)=0$ cho $(\pm1,0)$. $H=\operatorname{diag}(6x,2)$.

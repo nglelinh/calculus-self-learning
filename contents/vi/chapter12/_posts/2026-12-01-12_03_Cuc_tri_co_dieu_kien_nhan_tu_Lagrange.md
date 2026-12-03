@@ -44,7 +44,7 @@ Hình ảnh: đi dọc đường ràng buộc, giá trị $f$ tăng hay giảm k
 
 <!-- REEL (PLAN.md, chương 12): lagrange-tangent-contours. Các đường mức của f phồng lên cho đến khi vừa chạm đường ràng buộc, tại điểm tiếp xúc hai gradient song song. Render trên Mac, sau đó nhúng bằng include reel.html src="lagrange-tangent-contours.mp4". -->
 
-<!-- TODO Minh hoạ: nhúng interactive_math/optimization/lagrangian_kkt_conditions.html (Lagrange, KKT; không dùng lagrangian_fixed.html vì tệp chỉ có 16 byte). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Việt. -->
+{% include interactive-frame.html path="interactives/chapter12/lagrange.html" title="Nhân tử Lagrange" description="Đi dọc ràng buộc; tại cực trị ∇f song song với ∇g." height="700px" %}
 
 **Cách giải.** Giải hệ $\nabla f=\lambda\nabla g$, $g=c$ (ba phương trình, ba ẩn $x,y,\lambda$ trong hai biến). So sánh $f$ tại các nghiệm; nếu tập ràng buộc đóng, bị chặn thì giá trị lớn nhất, nhỏ nhất nằm trong số đó (cùng các điểm có $\nabla g=0$, nếu có).
 

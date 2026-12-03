@@ -44,7 +44,7 @@ The picture: moving along the constraint curve, $f$ increases or decreases as we
 
 <!-- REEL (PLAN.md, chapter 12): lagrange-tangent-contours. The level curves of f swell until they just touch the constraint curve; at the point of contact the two gradients are parallel. Render on the Mac, then embed with include reel.html src="lagrange-tangent-contours.mp4". -->
 
-<!-- TODO Illustration: embed interactive_math/optimization/lagrangian_kkt_conditions.html (Lagrange, KKT; do not use lagrangian_fixed.html, which is only 16 bytes). Checked 2026-12-03: no polyfill.io; the page is in Vietnamese and needs an English version. -->
+{% include interactive-frame.html path="interactives/chapter12/lagrange.html" title="Lagrange multipliers" description="Move along the constraint; at an extremum ∇f is parallel to ∇g (UI in Vietnamese)." height="700px" %}
 
 **Method.** Solve $\nabla f=\lambda\nabla g$, $g=c$ (three equations in the three unknowns $x,y,\lambda$ for two variables). Compare $f$ at the solutions; if the constraint set is closed and bounded, the maximum and minimum are among them (together with any points where $\nabla g=0$).
 

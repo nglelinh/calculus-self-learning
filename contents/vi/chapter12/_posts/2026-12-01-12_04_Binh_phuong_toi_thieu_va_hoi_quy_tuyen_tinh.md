@@ -62,7 +62,7 @@ Vì $\lVert Ah\rVert^2>0$ khi $h\ne0$, $\beta^*$ là cực tiểu toàn cục du
 
 **Hình học.** $A^\top r=0$ nghĩa là phần dư vuông góc với mọi cột của $A$. Vậy $A\beta^*$ là **hình chiếu vuông góc** của $y$ lên không gian cột của $A$: điểm gần $y$ nhất trong không gian đó. Hai cách nhìn (giải tích: đạo hàm bằng 0; hình học: chiếu vuông góc) cho cùng một nghiệm.
 
-<!-- TODO Minh hoạ: nhúng interactive_math/optimization/least_squares_problems.html (bình phương tối thiểu). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Việt. -->
+{% include interactive-frame.html path="interactives/chapter12/least-squares.html" title="Khớp đường thẳng bằng bình phương tối thiểu" description="Kéo điểm dữ liệu, chỉnh a, b và so với nghiệm tối ưu; thử thêm ridge." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Qua gốc toạ độ).** Mô hình $y=ax$ (ví dụ định luật Hooke $F=kx$): $E=\sum(y_i-ax_i)^2$, $E\'(a)=0$ cho $a=\dfrac{\sum x_iy_i}{\sum x_i^2}$.

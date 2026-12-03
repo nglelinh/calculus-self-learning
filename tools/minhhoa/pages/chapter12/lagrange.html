@@ -1,0 +1,49 @@
+<!--title:Cực trị có điều kiện: nhân tử Lagrange-->
+<div class="ctl">
+  <label>Hàm mục tiêu f
+    <select id="f"><option value="0">x + y</option><option value="1">x·y</option><option value="2">x² + 2y²</option><option value="3">x² − y + 1</option></select></label>
+  <label>Ràng buộc g = 0
+    <select id="g"><option value="0">x² + y² = 1</option><option value="1">x²/4 + y² = 1</option><option value="2">x + 2y = 2</option></select></label>
+  <label>Vị trí trên ràng buộc <input type="range" id="t" min="0" max="1" step="0.002" value="0.3"><output id="tv"></output></label>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> đường mức của $f$ và đường ràng buộc $g=0$ (đen). Mũi tên đỏ là $\nabla f$, mũi tên xanh là $\nabla g$. <b>Phải:</b> giá trị của $f$ khi đi dọc ràng buộc; các chấm là cực trị có điều kiện.</p>
+<p>Tại cực trị, đường mức của $f$ tiếp xúc với ràng buộc, nên $\nabla f$ song song với $\nabla g$: $\nabla f=\lambda\nabla g$. Kéo thanh trượt tới đỉnh hoặc đáy của đồ thị bên phải và xem hai mũi tên thẳng hàng; readout cho góc giữa chúng và $\lambda$.</p>
+</div>
+<script>
+const FS = [
+  {f: (x, y) => x + y, g: (x, y) => [1, 1]}, {f: (x, y) => x * y, g: (x, y) => [y, x]}, {f: (x, y) => x * x + 2 * y * y, g: (x, y) => [2 * x, 4 * y]}, {f: (x, y) => x * x - y + 1, g: (x, y) => [2 * x, -1]},
+];
+const GS = [
+  {p: t => [Math.cos(2 * Math.PI * t), Math.sin(2 * Math.PI * t)], g: (x, y) => [2 * x, 2 * y], G: (x, y) => x * x + y * y - 1, closed: true},
+  {p: t => [2 * Math.cos(2 * Math.PI * t), Math.sin(2 * Math.PI * t)], g: (x, y) => [x / 2, 2 * y], G: (x, y) => x * x / 4 + y * y - 1, closed: true},
+  {p: t => [-3 + 6 * t, (2 - (-3 + 6 * t)) / 2], g: (x, y) => [1, 2], G: (x, y) => x + 2 * y - 2, closed: false},
+];
+const P = new Plot('cv', {equal: true}), Q = new Plot('cv2', {xlabel: 'vị trí t', ylabel: 'f'});
+function draw() {
+  const F = FS[num('f')], G = GS[num('g')], t = num('t'), [x, y] = G.p(t);
+  el('tv').textContent = fmt(t, 3);
+  P.view(-3, 3, -2.5, 2.5); P.begin();
+  levels(P, F.f, linspace(-4, 6, 21));
+  levels(P, F.f, [F.f(x, y)], {color: C.orange, width: 2.5});
+  P.param(s => G.p(s)[0], s => G.p(s)[1], 0, 1, {color: C.ink, width: 3});
+  const gf = F.g(x, y), gg = G.g(x, y), nf = Math.hypot(...gf), ngg = Math.hypot(...gg);
+  P.arrow(x, y, x + gf[0] / Math.max(nf, 1e-9) * 0.9, y + gf[1] / Math.max(nf, 1e-9) * 0.9, {color: C.red, width: 3});
+  P.arrow(x, y, x + gg[0] / ngg * 0.9, y + gg[1] / ngg * 0.9, {color: C.blue, width: 3});
+  P.dot(x, y, {color: C.ink, r: 6});
+  const vals = []; for (let i = 0; i <= 500; i++) { const s = i / 500, q = G.p(s); vals.push([s, F.f(...q)]); }
+  const ys = vals.map(v => v[1]), lo = Math.min(...ys), hi = Math.max(...ys);
+  Q.view(0, 1, lo - 0.15 * (hi - lo + 0.1), hi + 0.15 * (hi - lo + 0.1)); Q.begin();
+  Q.path(vals, {color: C.purple, width: 2.5});
+  for (let i = 1; i < 500; i++) { const a = vals[i - 1][1], b = vals[i][1], c = vals[i + 1][1]; if ((b >= a && b > c) || (b <= a && b < c)) Q.dot(vals[i][0], b, {color: b >= a && b > c ? C.red : C.green, r: 5}); }
+  Q.dot(t, F.f(x, y), {color: C.ink, r: 6});
+  const cross = gf[0] * gg[1] - gf[1] * gg[0], ang = Math.asin(clamp(Math.abs(cross) / (Math.max(nf, 1e-9) * ngg), 0, 1)) * 180 / Math.PI, lam = (gf[0] * gg[0] + gf[1] * gg[1]) / (ngg * ngg);
+  el('ro').innerHTML = `<span>(x, y) = <b>(${fmt(x, 3)}; ${fmt(y, 3)})</b></span><span>f = <b>${fmt(F.f(x, y), 4)}</b></span><span>góc giữa ∇f và đường thẳng chứa ∇g: <b>${fmt(ang, 1)}°</b></span><span>λ ≈ <b>${fmt(lam, 3)}</b></span>` + (ang < 1.5 ? '<span class="ok">∇f ∥ ∇g: ứng viên cực trị</span>' : '');
+}
+ui(draw);
+</script>
