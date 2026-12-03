@@ -81,9 +81,7 @@ The harmonic series diverges very slowly: $S_N\approx\ln N+0.5772$ (the Euler–
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 7, priority): harmonic-stacking. Stack blocks of length 1 to overhang a table edge; block k adds 1/(2k), so the total overhang is half the harmonic series and grows without bound. Render on the Mac, then embed with include reel.html src="harmonic-stacking.mp4". -->
-
-The "Stacking blocks and the harmonic series" video will be added.
+{% include reel.html src="harmonic-stacking.mp4" caption="Stacking blocks over a table edge: the overhang is half the harmonic sum and grows without bound (silent video, about 2 minutes)." %}
 
 ## Applications
 

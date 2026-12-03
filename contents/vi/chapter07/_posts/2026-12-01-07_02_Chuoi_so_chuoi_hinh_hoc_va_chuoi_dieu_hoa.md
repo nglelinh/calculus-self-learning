@@ -81,9 +81,7 @@ Chuỗi điều hoà phân kỳ rất chậm: $S_N\approx\ln N+0.5772$ (hằng s
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 7, ưu tiên): harmonic-stacking. Xếp các khối dài 1 để nhô khỏi mép bàn; khối thứ k nhô thêm 1/(2k), tổng độ nhô là nửa chuỗi điều hoà và lớn dần không giới hạn. Render trên Mac, sau đó nhúng bằng include reel.html src="harmonic-stacking.mp4". -->
-
-Video "Xếp chồng khối và chuỗi điều hoà" sẽ được bổ sung.
+{% include reel.html src="harmonic-stacking.mp4" caption="Chồng khối nhô khỏi mép bàn: độ nhô bằng nửa tổng điều hoà, lớn mãi không có trần (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 
