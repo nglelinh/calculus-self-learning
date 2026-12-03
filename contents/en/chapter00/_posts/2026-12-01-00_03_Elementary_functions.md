@@ -118,9 +118,7 @@ The point $(\cosh t,\sinh t)$ runs along the branch of the hyperbola $x^2-y^2=1$
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 0): unit-circle-trig. A point moving on the unit circle traces the sine and cosine graphs. Render on the Mac, then embed with include reel.html src="unit-circle-trig.mp4". -->
-
-A short video on the unit circle and the sine and cosine graphs will be added.
+{% include reel.html src="unit-circle-trig.mp4" caption="A point moving on the unit circle traces the sine and cosine graphs (silent video, about 2 minutes)." %}
 
 ## Applications
 
