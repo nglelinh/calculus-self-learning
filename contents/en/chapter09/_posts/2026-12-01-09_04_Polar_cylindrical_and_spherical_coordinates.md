@@ -94,7 +94,7 @@ The surface $\rho=a$ is a sphere; $\varphi=\alpha$ is a cone; $\theta=\alpha$ is
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 9): polar-grid-warp. A Cartesian grid morphs into a polar grid, then a spherical one; a rose r = cos kθ is drawn with a glowing pen. Render on the Mac, then embed with include reel.html src="polar-grid-warp.mp4". -->
+{% include reel.html src="polar-grid-warp.mp4" caption="A (θ, r) grid sheet rolls up into the polar grid, cells of area r dr dθ, roses r = cos kθ, and the spherical grid (silent video, about 2 minutes)." %}
 
 ## Applications
 

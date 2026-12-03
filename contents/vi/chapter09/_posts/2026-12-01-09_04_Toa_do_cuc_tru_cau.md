@@ -94,7 +94,7 @@ Mặt $\rho=a$ là mặt cầu; $\varphi=\alpha$ là mặt nón; $\theta=\alpha$
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 9): polar-grid-warp. Lưới Descartes biến dạng thành lưới cực, rồi lưới cầu; vẽ hoa hồng r = cos kθ bằng bút phát sáng. Render trên Mac, sau đó nhúng bằng include reel.html src="polar-grid-warp.mp4". -->
+{% include reel.html src="polar-grid-warp.mp4" caption="Tờ giấy kẻ ô (θ, r) cuộn thành lưới cực, ô diện tích r dr dθ, hoa hồng r = cos kθ và lưới cầu (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 
