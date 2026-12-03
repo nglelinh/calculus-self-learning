@@ -73,6 +73,9 @@ excerpt: "One sentence for the chapter TOC."
   without blank lines renders inline:
   run `tools/fix_math.sh` on the lesson files you changed before every build (it fixes both;
   `fix_display_math.py` adds the blank lines, `fix_inline_math.py` rewrites `\{`→`\lbrace`, `\\`→`\\\\`, `'`→`\'`, `|`→`\vert` (a bare `|` turns the line into a table); both are idempotent).
+  `_plugins/inline_math_escape.rb` then protects every `$...$` from kramdown at build time (`_` `*` `[` `]` `|` `'` and
+  backslashes), so `\lim_{c}` after `\Big]_c` no longer turns into emphasis. It first undoes the old `fix_inline_math.py`
+  escapes (`\\\\`→`\\`, `\'`→`'`), so both styles render the same. Check with `python3 tools/check_inline_math.py SITE_DIR`.
   In markdown tables avoid a bare `|`; use `\lvert`, `\rvert`, `\mid`.
 - **Blocks**: `<div class="textbook-definition|textbook-theorem|textbook-lemma|textbook-proof" markdown="1">`,
   first line a bold label (`**Định nghĩa 2 (Tên).**`). Corollary/proposition use `textbook-theorem`.

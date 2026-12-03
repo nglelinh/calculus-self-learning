@@ -11,6 +11,8 @@ Inside each $...$ segment (outside $$ blocks and front matter) this script:
   '        -> \\'        (kramdown outputs a straight ', a prime in MathJax)
   |        -> \\vert     (a bare | turns the paragraph into a table)
 Every rewrite is idempotent, so the script can be run on a file many times.
+Since _plugins/inline_math_escape.rb protects $...$ at build time (and undoes these escapes first),
+this script is no longer required, but running it is harmless.
 Usage: python3 tools/fix_inline_math.py FILE.md...
 """
 import re
