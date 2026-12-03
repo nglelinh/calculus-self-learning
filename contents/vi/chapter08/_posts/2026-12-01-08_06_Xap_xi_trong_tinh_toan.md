@@ -28,17 +28,17 @@ Các bài trước cho ta chuỗi hội tụ đến đúng giá trị. Nhưng m�
 
 ## Máy tính tính $e^x$ như thế nào
 
-Cắt chuỗi $\sum\tfrac{x^n}{n!}$ trực tiếp là không tốt khi $|x|$ lớn: cần nhiều số hạng, và các số hạng lớn gây sai số. Các thư viện làm ba bước.
+Cắt chuỗi $\sum\tfrac{x^n}{n!}$ trực tiếp là không tốt khi $\vert x\vert $ lớn: cần nhiều số hạng, và các số hạng lớn gây sai số. Các thư viện làm ba bước.
 
-1. **Thu gọn khoảng.** Viết $x=k\ln2+r$ với $k$ nguyên và $|r|\le\tfrac{\ln2}2\approx0.347$. Khi đó $e^x=2^k e^r$, và nhân với $2^k$ trong hệ nhị phân chỉ là cộng vào số mũ.
-2. **Đa thức trên khoảng nhỏ.** Trên $|r|\le0.347$, đa thức Taylor bậc 11 có sai số không quá $\tfrac{e^{0.347}\,0.347^{12}}{12!}\approx9\times10^{-15}$, gần độ chính xác của máy. (Thư viện thực tế dùng đa thức "minimax" bậc thấp hơn một chút, sai số đều trên cả khoảng.)
+1. **Thu gọn khoảng.** Viết $x=k\ln2+r$ với $k$ nguyên và $\vert r\vert \le\tfrac{\ln2}2\approx0.347$. Khi đó $e^x=2^k e^r$, và nhân với $2^k$ trong hệ nhị phân chỉ là cộng vào số mũ.
+2. **Đa thức trên khoảng nhỏ.** Trên $\vert r\vert \le0.347$, đa thức Taylor bậc 11 có sai số không quá $\tfrac{e^{0.347}\,0.347^{12}}{12!}\approx9\times10^{-15}$, gần độ chính xác của máy. (Thư viện thực tế dùng đa thức "minimax" bậc thấp hơn một chút, sai số đều trên cả khoảng.)
 3. **Sơ đồ Horner.** Tính $p(r)=c_0+c_1r+\cdots+c_nr^n$ dưới dạng $c_0+r(c_1+r(c_2+\cdots+r\,c_n))$: chỉ $n$ phép nhân và $n$ phép cộng.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** $x=10$: $k=\operatorname{round}(10/\ln2)=14$, $r=10-14\ln2=0.29594$. Đa thức Taylor bậc 11 của $e^r$ nhân với $2^{14}=16384$ cho $22026.4657948067$, khớp $e^{10}$ đến 15 chữ số.
 </div>
 
-Với $\sin x$, thu gọn theo $\tfrac\pi2$: $x=k\tfrac\pi2+r$ với $|r|\le\tfrac\pi4$, rồi dùng $\pm\sin r$ hoặc $\pm\cos r$ tuỳ $k$ chia 4 dư mấy.
+Với $\sin x$, thu gọn theo $\tfrac\pi2$: $x=k\tfrac\pi2+r$ với $\vert r\vert \le\tfrac\pi4$, rồi dùng $\pm\sin r$ hoặc $\pm\cos r$ tuỳ $k$ chia 4 dư mấy.
 
 ## Số dấu phẩy động và sai số làm tròn
 
@@ -53,9 +53,9 @@ Số `double` (IEEE 754) có dạng $\pm1.b_1b_2\dots b_{52}\times2^e$. Khoảng
 Đạo hàm số $D(h)=\tfrac{f(x+h)-f(x)}h$ có hai sai số.
 
 - **Chặt cụt:** theo Taylor, $D(h)-f\'(x)=\tfrac h2f\'\'(c)$, giảm khi $h$ nhỏ.
-- **Làm tròn:** $f(x+h)$ và $f(x)$ mỗi số sai khoảng $\varepsilon|f(x)|$, chia cho $h$ nên sai cỡ $\tfrac{2\varepsilon|f(x)|}h$, tăng khi $h$ nhỏ.
+- **Làm tròn:** $f(x+h)$ và $f(x)$ mỗi số sai khoảng $\varepsilon\vert f(x)\vert $, chia cho $h$ nên sai cỡ $\tfrac{2\varepsilon\vert f(x)\vert }h$, tăng khi $h$ nhỏ.
 
-Tổng $E(h)\approx\tfrac h2|f\'\'|+\tfrac{2\varepsilon|f|}h$ nhỏ nhất khi $h=2\sqrt{\varepsilon|f|/|f\'\'|}$, cỡ $\sqrt\varepsilon\approx10^{-8}$.
+Tổng $E(h)\approx\tfrac h2\vert f\'\'\vert +\tfrac{2\varepsilon\vert f\vert }h$ nhỏ nhất khi $h=2\sqrt{\varepsilon\vert f\vert /\vert f\'\'\vert }$, cỡ $\sqrt\varepsilon\approx10^{-8}$.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3.** Với $f=e^x$ tại $x=1$, sai số của $D(h)$ so với $e$:
@@ -104,7 +104,7 @@ Trừ hai số gần bằng nhau làm mất các chữ số đúng ở đầu, c
 **Trung bình.**
 
 3. Với đạo hàm trung tâm $\tfrac{f(x+h)-f(x-h)}{2h}$, sai số chặt cụt là $\tfrac{h^2}6f\'\'\'(c)$. Tìm $h$ tối ưu cỡ bao nhiêu.
-4. Để tính $\sin x$ với $|x|\le\tfrac\pi4$ chính xác đến $10^{-16}$ bằng đa thức Taylor, cần bậc bao nhiêu?
+4. Để tính $\sin x$ với $\vert x\vert \le\tfrac\pi4$ chính xác đến $10^{-16}$ bằng đa thức Taylor, cần bậc bao nhiêu?
 {: start="3"}
 
 <details markdown="1">
@@ -125,7 +125,7 @@ Trừ hai số gần bằng nhau làm mất các chữ số đúng ở đầu, c
 <details markdown="1">
 <summary>Gợi ý</summary>
 
-5. Thu gọn khoảng: $-20=-29\ln2+r$ với $|r|$ nhỏ, chuỗi của $e^r$ không có triệt tiêu, rồi nhân $2^{-29}$ chính xác.
+5. Thu gọn khoảng: $-20=-29\ln2+r$ với $\vert r\vert $ nhỏ, chuỗi của $e^r$ không có triệt tiêu, rồi nhân $2^{-29}$ chính xác.
 6. Hai số cỡ $10^{18}$ gần bằng nhau bị trừ, mất hết chữ số đúng. Trừ trung bình trước: $\tfrac1n\sum(x_i-\bar x)^2$, hoặc dùng thuật toán Welford.
 {: start="5"}
 

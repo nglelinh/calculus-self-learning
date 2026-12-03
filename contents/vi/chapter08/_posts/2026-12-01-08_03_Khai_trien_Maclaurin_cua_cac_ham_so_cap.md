@@ -35,11 +35,11 @@ Máy tính bỏ túi không "biết" $\sin$ hay $\ln$; nó chỉ cộng và nhâ
 Chuỗi Taylor bằng $f(x)$ đúng khi phần dư $R_n(x)\to0$ (bài 08_01). Điều này không tự động đúng: hàm $f(x)=e^{-1/x^2}$ (với $f(0)=0$) có mọi đạo hàm tại 0 bằng 0, nên chuỗi Maclaurin của nó là chuỗi 0, khác $f$ tại mọi $x\ne0$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1.** Nếu có $M$ sao cho $|f^{(n)}(t)|\le M$ với mọi $n$ và mọi $t$ trong khoảng $I$ chứa $a$, thì chuỗi Taylor của $f$ hội tụ về $f(x)$ với mọi $x\in I$.
+**Định lý 1.** Nếu có $M$ sao cho $\vert f^{(n)}(t)\vert \le M$ với mọi $n$ và mọi $t$ trong khoảng $I$ chứa $a$, thì chuỗi Taylor của $f$ hội tụ về $f(x)$ với mọi $x\in I$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Theo định lý 1 bài 08_01, $|R_n(x)|\le\dfrac{M|x-a|^{n+1}}{(n+1)!}$. Với mọi số $r$, $\tfrac{r^{n}}{n!}\to0$ (đây là số hạng của chuỗi hội tụ $\sum\tfrac{r^n}{n!}$, bài 07_03). Vậy $R_n(x)\to0$.
+**Chứng minh.** Theo định lý 1 bài 08_01, $\vert R_n(x)\vert \le\dfrac{M\vert x-a\vert ^{n+1}}{(n+1)!}$. Với mọi số $r$, $\tfrac{r^{n}}{n!}\to0$ (đây là số hạng của chuỗi hội tụ $\sum\tfrac{r^n}{n!}$, bài 07_03). Vậy $R_n(x)\to0$.
 </div>
 
 ## Năm khai triển cơ bản
@@ -119,7 +119,7 @@ Số hạng đầu là động năng Newton. Với $v=0.1c$: $\gamma-1=0.0050378
 <details markdown="1">
 <summary>Đáp án</summary>
 
-1. $x-\tfrac{x^3}2+\tfrac{x^5}{24}-\cdots$; $1-x+x^2-x^3+\cdots$ ($|x|<1$).
+1. $x-\tfrac{x^3}2+\tfrac{x^5}{24}-\cdots$; $1-x+x^2-x^3+\cdots$ ($\vert x\vert <1$).
 2. $1+\tfrac x2-\tfrac{x^2}8+\tfrac{x^3}{16}$.
 
 </details>
@@ -158,7 +158,7 @@ Số hạng đầu là động năng Newton. Với $v=0.1c$: $\gamma-1=0.0050378
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - Chuỗi Taylor bằng hàm khi $R_n\to0$; đủ khi mọi đạo hàm bị chặn đều.
-- $e^x$, $\sin x$, $\cos x$ hội tụ trên $\mathbb R$; $\ln(1+x)$ trên $(-1,1]$; $(1+x)^\alpha$ khi $|x|<1$.
+- $e^x$, $\sin x$, $\cos x$ hội tụ trên $\mathbb R$; $\ln(1+x)$ trên $(-1,1]$; $(1+x)^\alpha$ khi $\vert x\vert <1$.
 - Thay biến, nhân, trừ các khai triển có sẵn thay vì tính đạo hàm.
 - $e^{ix}=\cos x+i\sin x$.
 </div>

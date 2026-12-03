@@ -72,7 +72,7 @@ excerpt: "One sentence for the chapter TOC."
   kramdown eats `\{`, `\}`, `\\` inside `$...$`, turns `'` (prime) into a curly quote there, and a `$$` block
   without blank lines renders inline:
   run `tools/fix_math.sh` on the lesson files you changed before every build (it fixes both;
-  `fix_display_math.py` adds the blank lines, `fix_inline_math.py` rewrites `\{`→`\lbrace`, `\\`→`\\\\`, `'`→`\'`; both are idempotent).
+  `fix_display_math.py` adds the blank lines, `fix_inline_math.py` rewrites `\{`→`\lbrace`, `\\`→`\\\\`, `'`→`\'`, `|`→`\vert` (a bare `|` turns the line into a table); both are idempotent).
   In markdown tables avoid a bare `|`; use `\lvert`, `\rvert`, `\mid`.
 - **Blocks**: `<div class="textbook-definition|textbook-theorem|textbook-lemma|textbook-proof" markdown="1">`,
   first line a bold label (`**Định nghĩa 2 (Tên).**`). Corollary/proposition use `textbook-theorem`.

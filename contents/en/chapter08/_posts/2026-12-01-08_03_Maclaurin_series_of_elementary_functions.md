@@ -35,11 +35,11 @@ A pocket calculator does not "know" $\sin$ or $\ln$; it only adds and multiplies
 The Taylor series equals $f(x)$ exactly when the remainder $R_n(x)\to0$ (lesson 08_01). This is not automatic: the function $f(x)=e^{-1/x^2}$ (with $f(0)=0$) has all derivatives at 0 equal to 0, so its Maclaurin series is the zero series, which differs from $f$ at every $x\ne0$.
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 1.** If there is $M$ with $|f^{(n)}(t)|\le M$ for all $n$ and all $t$ in an interval $I$ containing $a$, then the Taylor series of $f$ converges to $f(x)$ for every $x\in I$.
+**Theorem 1.** If there is $M$ with $\vert f^{(n)}(t)\vert \le M$ for all $n$ and all $t$ in an interval $I$ containing $a$, then the Taylor series of $f$ converges to $f(x)$ for every $x\in I$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** By theorem 1 of lesson 08_01, $|R_n(x)|\le\dfrac{M|x-a|^{n+1}}{(n+1)!}$. For every number $r$, $\tfrac{r^{n}}{n!}\to0$ (it is the term of the convergent series $\sum\tfrac{r^n}{n!}$, lesson 07_03). So $R_n(x)\to0$.
+**Proof.** By theorem 1 of lesson 08_01, $\vert R_n(x)\vert \le\dfrac{M\vert x-a\vert ^{n+1}}{(n+1)!}$. For every number $r$, $\tfrac{r^{n}}{n!}\to0$ (it is the term of the convergent series $\sum\tfrac{r^n}{n!}$, lesson 07_03). So $R_n(x)\to0$.
 </div>
 
 ## The five basic expansions
@@ -119,7 +119,7 @@ The first term is Newton's kinetic energy. At $v=0.1c$: $\gamma-1=0.0050378$, an
 <details markdown="1">
 <summary>Answers</summary>
 
-1. $x-\tfrac{x^3}2+\tfrac{x^5}{24}-\cdots$; $1-x+x^2-x^3+\cdots$ ($|x|<1$).
+1. $x-\tfrac{x^3}2+\tfrac{x^5}{24}-\cdots$; $1-x+x^2-x^3+\cdots$ ($\vert x\vert <1$).
 2. $1+\tfrac x2-\tfrac{x^2}8+\tfrac{x^3}{16}$.
 
 </details>
@@ -158,7 +158,7 @@ The first term is Newton's kinetic energy. At $v=0.1c$: $\gamma-1=0.0050378$, an
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - A Taylor series equals the function when $R_n\to0$; uniformly bounded derivatives suffice.
-- $e^x$, $\sin x$, $\cos x$ converge on $\mathbb R$; $\ln(1+x)$ on $(-1,1]$; $(1+x)^\alpha$ for $|x|<1$.
+- $e^x$, $\sin x$, $\cos x$ converge on $\mathbb R$; $\ln(1+x)$ on $(-1,1]$; $(1+x)^\alpha$ for $\vert x\vert <1$.
 - Substitute, multiply and subtract known expansions instead of computing derivatives.
 - $e^{ix}=\cos x+i\sin x$.
 </div>

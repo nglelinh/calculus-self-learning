@@ -45,7 +45,7 @@ The same terms in a different order, and the sum is halved. (Computing 200000 gr
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof sketch.** Split into positive terms $p_1,p_2,\dots$ and negative terms $-q_1,-q_2,\dots$. Since $\sum a_n$ converges but $\sum|a_n|=\infty$, both $\sum p_k$ and $\sum q_k$ diverge (if one converged, so would the other, and then $\sum|a_n|$ would converge), and $p_k,q_k\to0$.
+**Proof sketch.** Split into positive terms $p_1,p_2,\dots$ and negative terms $-q_1,-q_2,\dots$. Since $\sum a_n$ converges but $\sum\vert a_n\vert =\infty$, both $\sum p_k$ and $\sum q_k$ diverge (if one converged, so would the other, and then $\sum\vert a_n\vert $ would converge), and $p_k,q_k\to0$.
 
 Greedy algorithm: take positive terms until the sum exceeds $L$; then negative terms until it drops below $L$; repeat. Each sub-series diverges, so $L$ can always be crossed; at each turn the sum is within the last term taken of $L$, and these terms tend to 0. So the partial sums tend to $L$.
 </div>
@@ -70,7 +70,7 @@ The oscillations around $1.5$ shrink because the terms shrink.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof sketch.** Given $\varepsilon>0$, pick $N$ with $\sum_{n>N}|a_n|<\varepsilon$. After enough terms, a rearrangement contains all of $a_1,\dots,a_N$. The difference between its partial sum and $S_N$ consists only of terms with index above $N$, so its absolute value is below $\varepsilon$.
+**Proof sketch.** Given $\varepsilon>0$, pick $N$ with $\sum_{n>N}\vert a_n\vert <\varepsilon$. After enough terms, a rearrangement contains all of $a_1,\dots,a_N$. The difference between its partial sum and $S_N$ consists only of terms with index above $N$, so its absolute value is below $\varepsilon$.
 </div>
 
 ## The Cauchy product
@@ -86,7 +86,7 @@ To multiply two series, collect the products $a_kb_{n-k}$ with the same index su
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 2.** For $|x|<1$, square $\sum x^n=\tfrac1{1-x}$: $c_n=\sum_{k=0}^nx^kx^{n-k}=(n+1)x^n$. So
+**Example 2.** For $\vert x\vert <1$, square $\sum x^n=\tfrac1{1-x}$: $c_n=\sum_{k=0}^nx^kx^{n-k}=(n+1)x^n$. So
 
 $$\sum_{n\ge0}(n+1)x^n=\frac1{(1-x)^2}.$$
 
@@ -102,7 +102,7 @@ so $E(a)E(b)=E(a+b)$: the rule $e^ae^b=e^{a+b}$ follows from the Cauchy product.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 4 (A counterexample).** Take $a_n=b_n=\tfrac{(-1)^n}{\sqrt{n+1}}$, convergent by Leibniz but not absolutely. Then $c_n=(-1)^n\sum_{k=0}^n\tfrac1{\sqrt{(k+1)(n-k+1)}}$. By AM-GM, $\sqrt{(k+1)(n-k+1)}\le\tfrac{n+2}2$, so $|c_n|\ge\tfrac{2(n+1)}{n+2}\to2$. The terms do not tend to 0: the Cauchy product diverges.
+**Example 4 (A counterexample).** Take $a_n=b_n=\tfrac{(-1)^n}{\sqrt{n+1}}$, convergent by Leibniz but not absolutely. Then $c_n=(-1)^n\sum_{k=0}^n\tfrac1{\sqrt{(k+1)(n-k+1)}}$. By AM-GM, $\sqrt{(k+1)(n-k+1)}\le\tfrac{n+2}2$, so $\vert c_n\vert \ge\tfrac{2(n+1)}{n+2}\to2$. The terms do not tend to 0: the Cauchy product diverges.
 </div>
 
 ## Applications
@@ -115,7 +115,7 @@ so $E(a)E(b)=E(a+b)$: the rule $e^ae^b=e^{a+b}$ follows from the Cauchy product.
 
 **Basic.**
 
-1. Compute the Cauchy product of $\sum x^n$ and $\sum(-1)^nx^n$ for $|x|<1$, and check it against $\tfrac1{1-x^2}$.
+1. Compute the Cauchy product of $\sum x^n$ and $\sum(-1)^nx^n$ for $\vert x\vert <1$, and check it against $\tfrac1{1-x^2}$.
 2. Following Riemann's algorithm, write the first 6 terms of a rearrangement of $1-\tfrac12+\tfrac13-\cdots$ with sum $0$.
 
 <details markdown="1">
@@ -151,7 +151,7 @@ so $E(a)E(b)=E(a+b)$: the rule $e^ae^b=e^{a+b}$ follows from the Cauchy product.
 <summary>Hints</summary>
 
 5. After $n$ blocks the sum is $\sum_{k\le 2n}\tfrac1{2k-1}-\sum_{k\le n}\tfrac1{2k}=\left(H_{4n}-\tfrac12H_{2n}\right)-\tfrac12H_n\to\ln4-\tfrac12\ln2=\tfrac32\ln2$.
-6. $\sum_{n\le N}a_n=P_N-Q_N$ and $\sum_{n\le N}|a_n|=P_N+Q_N$. If one of $P_N,Q_N$ converged, the convergent difference would force the other to converge, contradicting $\sum|a_n|=\infty$.
+6. $\sum_{n\le N}a_n=P_N-Q_N$ and $\sum_{n\le N}\vert a_n\vert =P_N+Q_N$. If one of $P_N,Q_N$ converged, the convergent difference would force the other to converge, contradicting $\sum\vert a_n\vert =\infty$.
 {: start="5"}
 
 </details>

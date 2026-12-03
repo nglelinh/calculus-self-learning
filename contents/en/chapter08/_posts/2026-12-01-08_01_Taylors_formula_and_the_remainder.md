@@ -63,7 +63,7 @@ $$\frac{\varphi(a)-\varphi(x)}{\psi(a)-\psi(x)}=\frac{\varphi'(c)}{\psi'(c)}=\fr
 that is, $R_n(x)=\dfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$.
 </div>
 
-For $n=0$ this is the mean value theorem $f(x)-f(a)=f\'(c)(x-a)$. The practical consequence: if $|f^{(n+1)}|\le M$ between $a$ and $x$, then
+For $n=0$ this is the mean value theorem $f(x)-f(a)=f\'(c)(x-a)$. The practical consequence: if $\vert f^{(n+1)}\vert \le M$ between $a$ and $x$, then
 
 $$|R_n(x)|\le\frac{M}{(n+1)!}|x-a|^{n+1}.$$
 
@@ -72,11 +72,11 @@ $$|R_n(x)|\le\frac{M}{(n+1)!}|x-a|^{n+1}.$$
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 3 (Computing $\sin0.5$).** Use $T_5=T_6$ and $|\sin^{(7)}|\le1$: $\sin0.5\approx0.5-\tfrac{0.125}6+\tfrac{0.03125}{120}=0.4794271$, with error at most $\tfrac{0.5^7}{7!}=1.55\times10^{-6}$. The true value is $0.4794255$.
+**Example 3 (Computing $\sin0.5$).** Use $T_5=T_6$ and $\vert \sin^{(7)}\vert \le1$: $\sin0.5\approx0.5-\tfrac{0.125}6+\tfrac{0.03125}{120}=0.4794271$, with error at most $\tfrac{0.5^7}{7!}=1.55\times10^{-6}$. The true value is $0.4794255$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 4 (Computing $\sqrt{1.1}$).** For $f(x)=\sqrt{1+x}$: $f\'(0)=\tfrac12$, $f\'\'(0)=-\tfrac14$, so $T_2(x)=1+\tfrac x2-\tfrac{x^2}8$ and $\sqrt{1.1}\approx1.04875$. We have $f\'\'\'(c)=\tfrac38(1+c)^{-5/2}\le\tfrac38$ for $c>0$, so $|R_2(0.1)|\le\tfrac{3/8}{6}(0.1)^3=6.25\times10^{-5}$. The true value is $1.0488088$, an error of $5.9\times10^{-5}$.
+**Example 4 (Computing $\sqrt{1.1}$).** For $f(x)=\sqrt{1+x}$: $f\'(0)=\tfrac12$, $f\'\'(0)=-\tfrac14$, so $T_2(x)=1+\tfrac x2-\tfrac{x^2}8$ and $\sqrt{1.1}\approx1.04875$. We have $f\'\'\'(c)=\tfrac38(1+c)^{-5/2}\le\tfrac38$ for $c>0$, so $\vert R_2(0.1)\vert \le\tfrac{3/8}{6}(0.1)^3=6.25\times10^{-5}$. The true value is $1.0488088$, an error of $5.9\times10^{-5}$.
 </div>
 
 ## The Peano remainder and limits
@@ -93,7 +93,7 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 
 ## Applications
 
-**Physics: the small pendulum.** The pendulum equation $\theta\'\'=-\tfrac gL\sin\theta$ has no elementary solution. For small angles, $\sin\theta\approx\theta$ gives simple harmonic motion with period $2\pi\sqrt{L/g}$. The error is $|\sin\theta-\theta|\le\tfrac{\theta^3}6$: at $\theta=0.2$ rad (about $11.5^\circ$) the relative error is below $0.7\%$.
+**Physics: the small pendulum.** The pendulum equation $\theta\'\'=-\tfrac gL\sin\theta$ has no elementary solution. For small angles, $\sin\theta\approx\theta$ gives simple harmonic motion with period $2\pi\sqrt{L/g}$. The error is $\vert \sin\theta-\theta\vert \le\tfrac{\theta^3}6$: at $\theta=0.2$ rad (about $11.5^\circ$) the relative error is below $0.7\%$.
 
 **Machine learning: the quadratic approximation and Newton's method.** Near a point $w$, a loss satisfies $L(w+h)\approx L(w)+L\'(w)h+\tfrac12L\'\'(w)h^2$. Minimising this quadratic in $h$ gives $h=-\tfrac{L\'(w)}{L\'\'(w)}$: the Newton step (lesson 03_05). Gradient descent uses the first-order approximation and therefore needs a learning rate; Newton also uses the curvature.
 
@@ -146,7 +146,7 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - $T_n(x)=\sum_{k=0}^n\tfrac{f^{(k)}(a)}{k!}(x-a)^k$ matches $f$ up to the $n$-th derivative at $a$.
-- Lagrange: $R_n(x)=\tfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$, so $|R_n|\le\tfrac{M|x-a|^{n+1}}{(n+1)!}$.
+- Lagrange: $R_n(x)=\tfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$, so $\vert R_n\vert \le\tfrac{M\vert x-a\vert ^{n+1}}{(n+1)!}$.
 - Peano: $R_n=o\big((x-a)^n\big)$, useful for limits.
 - Applications: $\sin\theta\approx\theta$ for the pendulum; the quadratic approximation leads to Newton's method.
 </div>

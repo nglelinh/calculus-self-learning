@@ -9,6 +9,7 @@ Inside each $...$ segment (outside $$ blocks and front matter) this script:
   \\#      -> \\\\#      (kramdown outputs \\#)
   \\\\     -> \\\\\\\\   (kramdown outputs \\\\, a MathJax line break)
   '        -> \\'        (kramdown outputs a straight ', a prime in MathJax)
+  |        -> \\vert     (a bare | turns the paragraph into a table)
 Every rewrite is idempotent, so the script can be run on a file many times.
 Usage: python3 tools/fix_inline_math.py FILE.md...
 """
@@ -43,6 +44,9 @@ def fix_seg(m):
                 i = j
         elif c == "'":
             out.append("\\'")
+            i += 1
+        elif c == '|':                          # a bare | makes kramdown start a table
+            out.append('\\vert ')
             i += 1
         else:
             out.append(c)

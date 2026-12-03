@@ -36,29 +36,29 @@ $$\sum_{n=0}^\infty c_n(x-a)^n=c_0+c_1(x-a)+c_2(x-a)^2+\cdots$$
 with constant coefficients $c_n$. Each $x$ gives a numerical series; the set of $x$ where it converges is the **domain of convergence**.
 </div>
 
-A familiar example: the geometric series $\sum x^n=\tfrac1{1-x}$ converges exactly when $|x|<1$ (lesson 07_02).
+A familiar example: the geometric series $\sum x^n=\tfrac1{1-x}$ converges exactly when $\vert x\vert <1$ (lesson 07_02).
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 1 (Abel's lemma).** If $\sum c_nx_0^n$ converges for some $x_0\ne0$, then $\sum c_nx^n$ converges absolutely for every $|x|<|x_0|$.
+**Theorem 1 (Abel's lemma).** If $\sum c_nx_0^n$ converges for some $x_0\ne0$, then $\sum c_nx^n$ converges absolutely for every $\vert x\vert <\vert x_0\vert $.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** Since $\sum c_nx_0^n$ converges, $c_nx_0^n\to0$ and so is bounded: $|c_nx_0^n|\le M$. For $|x|<|x_0|$ let $q=\tfrac{|x|}{|x_0|}<1$. Then $|c_nx^n|=|c_nx_0^n|\,q^n\le Mq^n$. The geometric series $\sum Mq^n$ converges; use the comparison test.
+**Proof.** Since $\sum c_nx_0^n$ converges, $c_nx_0^n\to0$ and so is bounded: $\vert c_nx_0^n\vert \le M$. For $\vert x\vert <\vert x_0\vert $ let $q=\tfrac{\vert x\vert }{\vert x_0\vert }<1$. Then $\vert c_nx^n\vert =\vert c_nx_0^n\vert \,q^n\le Mq^n$. The geometric series $\sum Mq^n$ converges; use the comparison test.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Corollary (Radius of convergence).** For every power series $\sum c_n(x-a)^n$ there is a number $R\in[0,\infty]$, the **radius of convergence**, such that the series converges absolutely for $|x-a|<R$ and diverges for $|x-a|>R$. At the endpoints $x=a\pm R$ it may converge or diverge.
+**Corollary (Radius of convergence).** For every power series $\sum c_n(x-a)^n$ there is a number $R\in[0,\infty]$, the **radius of convergence**, such that the series converges absolutely for $\vert x-a\vert <R$ and diverges for $\vert x-a\vert >R$. At the endpoints $x=a\pm R$ it may converge or diverge.
 </div>
 
-Indeed, let $R$ be the supremum of the $|x-a|$ where the series converges; Abel's lemma gives convergence inside, and outside the series diverges by the definition of $R$.
+Indeed, let $R$ be the supremum of the $\vert x-a\vert $ where the series converges; Abel's lemma gives convergence inside, and outside the series diverges by the definition of $R$.
 
 ## Finding the radius
 
-Apply the ratio test to $|c_n(x-a)^n|$: the ratio is $\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert|x-a|$. So
+Apply the ratio test to $\vert c_n(x-a)^n\vert $: the ratio is $\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert\vert x-a\vert $. So
 
 $$\text{if }\left\lvert\frac{c_{n+1}}{c_n}\right\rvert\to L\text{ then }R=\frac1L\qquad(R=\infty\text{ if }L=0,\ R=0\text{ if }L=\infty).$$
 
-Similarly, if $\sqrt[n]{|c_n|}\to L$ then $R=\tfrac1L$ (the Cauchy–Hadamard formula uses $\limsup$ and always holds).
+Similarly, if $\sqrt[n]{\vert c_n\vert }\to L$ then $R=\tfrac1L$ (the Cauchy–Hadamard formula uses $\limsup$ and always holds).
 
 <div class="textbook-example" markdown="1">
 **Example 1.**
@@ -74,7 +74,7 @@ Similarly, if $\sqrt[n]{|c_n|}\to L$ then $R=\tfrac1L$ (the Cauchy–Hadamard fo
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 3 (Only even powers).** $\sum\dfrac{x^{2n}}{4^n}$. The odd coefficients are 0, so the ratio $\tfrac{c_{n+1}}{c_n}$ cannot be used; apply the ratio test to the terms themselves: $\tfrac{x^2}4<1$ when $|x|<2$. It is a geometric series with ratio $\tfrac{x^2}4$ and sum $\tfrac4{4-x^2}$; at $x=\pm2$ the terms equal 1 and it diverges. Domain $(-2,2)$.
+**Example 3 (Only even powers).** $\sum\dfrac{x^{2n}}{4^n}$. The odd coefficients are 0, so the ratio $\tfrac{c_{n+1}}{c_n}$ cannot be used; apply the ratio test to the terms themselves: $\tfrac{x^2}4<1$ when $\vert x\vert <2$. It is a geometric series with ratio $\tfrac{x^2}4$ and sum $\tfrac4{4-x^2}$; at $x=\pm2$ the terms equal 1 and it diverges. Domain $(-2,2)$.
 </div>
 
 <!-- TODO New illustration (not yet in interactive_math): radius-of-convergence. Choose a series; plot the partial sums S_N(x) for increasing N, shading the interval of convergence and the endpoints. -->
@@ -83,7 +83,7 @@ Similarly, if $\sqrt[n]{|c_n|}\to L$ then $R=\tfrac1L$ (the Cauchy–Hadamard fo
 
 ## Applications
 
-**Why $\tfrac1{1+x^2}$ expands only for $|x|<1$.** The function $\tfrac1{1+x^2}=\sum(-1)^nx^{2n}$ is smooth on all of $\mathbb R$, yet the series converges only for $|x|<1$. The reason lies in the complex numbers: $1+x^2=0$ at $x=\pm i$, at distance exactly 1 from the centre 0. The radius of convergence is the distance from the centre to the nearest "bad point" in the complex plane. In numerical work this explains why higher-degree Taylor polynomials of $\tfrac1{1+x^2}$ get worse for $|x|>1$.
+**Why $\tfrac1{1+x^2}$ expands only for $\vert x\vert <1$.** The function $\tfrac1{1+x^2}=\sum(-1)^nx^{2n}$ is smooth on all of $\mathbb R$, yet the series converges only for $\vert x\vert <1$. The reason lies in the complex numbers: $1+x^2=0$ at $x=\pm i$, at distance exactly 1 from the centre 0. The radius of convergence is the distance from the centre to the nearest "bad point" in the complex plane. In numerical work this explains why higher-degree Taylor polynomials of $\tfrac1{1+x^2}$ get worse for $\vert x\vert >1$.
 
 **Probability: generating functions.** For a random variable taking values $0,1,2,\dots$ with probabilities $p_n$, the probability generating function $G(s)=\sum p_ns^n$ has radius at least 1 because $\sum p_n=1$. For example the geometric distribution $p_n=(1-p)p^n$ gives $G(s)=\tfrac{1-p}{1-ps}$, with $R=\tfrac1p>1$.
 
@@ -135,8 +135,8 @@ Similarly, if $\sqrt[n]{|c_n|}\to L$ then $R=\tfrac1L$ (the Cauchy–Hadamard fo
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- A power series $\sum c_n(x-a)^n$ converges absolutely for $|x-a|<R$ and diverges for $|x-a|>R$ (Abel's lemma).
-- $R=\tfrac1L$ with $L=\lim\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert$ or $L=\lim\sqrt[n]{|c_n|}$.
+- A power series $\sum c_n(x-a)^n$ converges absolutely for $\vert x-a\vert <R$ and diverges for $\vert x-a\vert >R$ (Abel's lemma).
+- $R=\tfrac1L$ with $L=\lim\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert$ or $L=\lim\sqrt[n]{\vert c_n\vert }$.
 - The endpoints must be checked separately with the tests of chapter 7.
 - $R$ equals the distance from the centre to the nearest singularity in the complex plane.
 </div>

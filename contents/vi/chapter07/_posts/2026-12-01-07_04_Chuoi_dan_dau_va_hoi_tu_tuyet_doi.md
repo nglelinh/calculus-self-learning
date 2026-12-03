@@ -43,7 +43,7 @@ $$|S-S_N|\le b_{N+1},$$
 <div class="textbook-proof" markdown="1">
 **Chứng minh.** Xét các tổng riêng chẵn: $S_{2m+2}=S_{2m}+(b_{2m+1}-b_{2m+2})\ge S_{2m}$, nên $(S_{2m})$ tăng. Mặt khác $S_{2m}=b_1-(b_2-b_3)-\cdots-(b_{2m-2}-b_{2m-1})-b_{2m}\le b_1$. Theo định lý dãy đơn điệu bị chặn, $S_{2m}\to S$. Vì $S_{2m+1}=S_{2m}+b_{2m+1}$ và $b_{2m+1}\to0$, cũng có $S_{2m+1}\to S$. Vậy $S_N\to S$.
 
-Tương tự, các tổng riêng lẻ giảm, nên $S_{2m}\le S\le S_{2m+1}$ với mọi $m$: $S$ luôn nằm giữa hai tổng riêng liên tiếp. Do đó $|S-S_N|\le|S_{N+1}-S_N|=b_{N+1}$.
+Tương tự, các tổng riêng lẻ giảm, nên $S_{2m}\le S\le S_{2m+1}$ với mọi $m$: $S$ luôn nằm giữa hai tổng riêng liên tiếp. Do đó $\vert S-S_N\vert \le\vert S_{N+1}-S_N\vert =b_{N+1}$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -61,7 +61,7 @@ Sai số không quá số hạng kế tiếp, $\tfrac1{720}\approx0.00139$. Th�
 ## Hội tụ tuyệt đối và bán hội tụ
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa.** Chuỗi $\sum a_n$ **hội tụ tuyệt đối** nếu $\sum|a_n|$ hội tụ. Chuỗi hội tụ nhưng không hội tụ tuyệt đối gọi là **bán hội tụ** (hội tụ có điều kiện).
+**Định nghĩa.** Chuỗi $\sum a_n$ **hội tụ tuyệt đối** nếu $\sum\vert a_n\vert $ hội tụ. Chuỗi hội tụ nhưng không hội tụ tuyệt đối gọi là **bán hội tụ** (hội tụ có điều kiện).
 </div>
 
 <div class="textbook-theorem" markdown="1">
@@ -69,7 +69,7 @@ Sai số không quá số hạng kế tiếp, $\tfrac1{720}\approx0.00139$. Th�
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Ta có $0\le a_n+|a_n|\le2|a_n|$. Theo tiêu chuẩn so sánh, $\sum(a_n+|a_n|)$ hội tụ. Vậy $\sum a_n=\sum(a_n+|a_n|)-\sum|a_n|$ là hiệu của hai chuỗi hội tụ.
+**Chứng minh.** Ta có $0\le a_n+\vert a_n\vert \le2\vert a_n\vert $. Theo tiêu chuẩn so sánh, $\sum(a_n+\vert a_n\vert )$ hội tụ. Vậy $\sum a_n=\sum(a_n+\vert a_n\vert )-\sum\vert a_n\vert $ là hiệu của hai chuỗi hội tụ.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -81,7 +81,7 @@ Sai số không quá số hạng kế tiếp, $\tfrac1{720}\approx0.00139$. Th�
 - Tổng quát, $\sum\dfrac{(-1)^n}{n^p}$ hội tụ tuyệt đối khi $p>1$, bán hội tụ khi $0<p\le1$, phân kỳ khi $p\le0$.
 </div>
 
-Tiêu chuẩn tỉ số và căn (bài 07_03) áp dụng cho $|a_n|$: nếu $\rho<1$ chuỗi hội tụ tuyệt đối, nếu $\rho>1$ số hạng không dần về 0 nên chuỗi phân kỳ.
+Tiêu chuẩn tỉ số và căn (bài 07_03) áp dụng cho $\vert a_n\vert $: nếu $\rho<1$ chuỗi hội tụ tuyệt đối, nếu $\rho>1$ số hạng không dần về 0 nên chuỗi phân kỳ.
 
 Sự khác biệt giữa hai loại hội tụ rất sâu sắc: bài 07_05 cho thấy chỉ chuỗi hội tụ tuyệt đối mới cho phép sắp xếp lại số hạng mà không đổi tổng.
 
@@ -89,7 +89,7 @@ Sự khác biệt giữa hai loại hội tụ rất sâu sắc: bài 07_05 cho 
 
 **Vật lý: thế năng của tinh thể (hằng số Madelung).** Trong một chuỗi ion dương và âm xen kẽ cách nhau $d$, thế năng của một ion tỉ lệ với $2\left(1-\tfrac12+\tfrac13-\cdots\right)=2\ln2\approx1.386$. Đây là chuỗi bán hội tụ; trong tinh thể ba chiều (như NaCl), các tổng tương tự nhạy cảm với cách cộng, và các nhà vật lý phải dùng phương pháp cộng đặc biệt (Ewald).
 
-**Tính toán số: ước lượng sai số miễn phí.** Khi một hàm có khai triển đan dấu với số hạng giảm, như $\sin x=x-\tfrac{x^3}6+\cdots$ với $|x|\le1$, định lý 1 cho ngay sai số: $|\sin x-x|\le\tfrac{|x|^3}6$. Với $x=0.1$, sai số dưới $1.7\times10^{-4}$.
+**Tính toán số: ước lượng sai số miễn phí.** Khi một hàm có khai triển đan dấu với số hạng giảm, như $\sin x=x-\tfrac{x^3}6+\cdots$ với $\vert x\vert \le1$, định lý 1 cho ngay sai số: $\vert \sin x-x\vert \le\tfrac{\vert x\vert ^3}6$. Với $x=0.1$, sai số dưới $1.7\times10^{-4}$.
 
 ## Bài tập
 
@@ -116,7 +116,7 @@ Sự khác biệt giữa hai loại hội tụ rất sâu sắc: bài 07_05 cho 
 <summary>Đáp án</summary>
 
 3. $\tfrac1{\ln n}$ giảm về 0: hội tụ theo Leibniz. $\tfrac1{\ln n}>\tfrac1n$ nên chuỗi trị tuyệt đối phân kỳ.
-4. Tỉ số $\to|x|$: hội tụ tuyệt đối khi $|x|<1$, phân kỳ khi $|x|>1$. Tại $x=1$ phân kỳ (điều hoà); tại $x=-1$ bán hội tụ.
+4. Tỉ số $\to\vert x\vert $: hội tụ tuyệt đối khi $\vert x\vert <1$, phân kỳ khi $\vert x\vert >1$. Tại $x=1$ phân kỳ (điều hoà); tại $x=-1$ bán hội tụ.
 {: start="3"}
 
 </details>
@@ -131,7 +131,7 @@ Sự khác biệt giữa hai loại hội tụ rất sâu sắc: bài 07_05 cho 
 <summary>Gợi ý</summary>
 
 5. Mỗi cặp bằng $\dfrac1{\sqrt n-1}-\dfrac1{\sqrt n+1}=\dfrac2{n-1}$, tổng các cặp phân kỳ như chuỗi điều hoà, dù $b_n\to0$.
-6. $|a_n|\to0$ nên $|a_n|<1$ khi $n$ lớn, do đó $a_n^2\le|a_n|$. Ngược lại sai: $a_n=\tfrac1n$.
+6. $\vert a_n\vert \to0$ nên $\vert a_n\vert <1$ khi $n$ lớn, do đó $a_n^2\le\vert a_n\vert $. Ngược lại sai: $a_n=\tfrac1n$.
 {: start="5"}
 
 </details>
@@ -139,8 +139,8 @@ Sự khác biệt giữa hai loại hội tụ rất sâu sắc: bài 07_05 cho 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Leibniz: $b_n$ giảm về 0 thì $\sum(-1)^{n+1}b_n$ hội tụ, và $|S-S_N|\le b_{N+1}$.
-- Hội tụ tuyệt đối ($\sum|a_n|<\infty$) kéo theo hội tụ.
-- Bán hội tụ: hội tụ nhưng $\sum|a_n|=\infty$, ví dụ $\sum\tfrac{(-1)^{n+1}}n=\ln2$; thường hội tụ chậm.
-- Tỉ số và căn áp dụng cho $|a_n|$ cho kết luận hội tụ tuyệt đối.
+- Leibniz: $b_n$ giảm về 0 thì $\sum(-1)^{n+1}b_n$ hội tụ, và $\vert S-S_N\vert \le b_{N+1}$.
+- Hội tụ tuyệt đối ($\sum\vert a_n\vert <\infty$) kéo theo hội tụ.
+- Bán hội tụ: hội tụ nhưng $\sum\vert a_n\vert =\infty$, ví dụ $\sum\tfrac{(-1)^{n+1}}n=\ln2$; thường hội tụ chậm.
+- Tỉ số và căn áp dụng cho $\vert a_n\vert $ cho kết luận hội tụ tuyệt đối.
 </div>

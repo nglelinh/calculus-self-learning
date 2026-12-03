@@ -36,29 +36,29 @@ $$\sum_{n=0}^\infty c_n(x-a)^n=c_0+c_1(x-a)+c_2(x-a)^2+\cdots$$
 với các hệ số $c_n$ là hằng số. Với mỗi $x$ ta được một chuỗi số; tập các $x$ làm chuỗi hội tụ là **miền hội tụ**.
 </div>
 
-Ví dụ quen thuộc: chuỗi hình học $\sum x^n=\tfrac1{1-x}$ hội tụ đúng khi $|x|<1$ (bài 07_02).
+Ví dụ quen thuộc: chuỗi hình học $\sum x^n=\tfrac1{1-x}$ hội tụ đúng khi $\vert x\vert <1$ (bài 07_02).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1 (Bổ đề Abel).** Nếu $\sum c_nx_0^n$ hội tụ với một $x_0\ne0$ thì $\sum c_nx^n$ hội tụ tuyệt đối với mọi $|x|<|x_0|$.
+**Định lý 1 (Bổ đề Abel).** Nếu $\sum c_nx_0^n$ hội tụ với một $x_0\ne0$ thì $\sum c_nx^n$ hội tụ tuyệt đối với mọi $\vert x\vert <\vert x_0\vert $.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Chuỗi $\sum c_nx_0^n$ hội tụ nên $c_nx_0^n\to0$, do đó bị chặn: $|c_nx_0^n|\le M$. Với $|x|<|x_0|$, đặt $q=\tfrac{|x|}{|x_0|}<1$. Khi đó $|c_nx^n|=|c_nx_0^n|\,q^n\le Mq^n$. Chuỗi hình học $\sum Mq^n$ hội tụ; dùng tiêu chuẩn so sánh.
+**Chứng minh.** Chuỗi $\sum c_nx_0^n$ hội tụ nên $c_nx_0^n\to0$, do đó bị chặn: $\vert c_nx_0^n\vert \le M$. Với $\vert x\vert <\vert x_0\vert $, đặt $q=\tfrac{\vert x\vert }{\vert x_0\vert }<1$. Khi đó $\vert c_nx^n\vert =\vert c_nx_0^n\vert \,q^n\le Mq^n$. Chuỗi hình học $\sum Mq^n$ hội tụ; dùng tiêu chuẩn so sánh.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả (Bán kính hội tụ).** Với mỗi chuỗi lũy thừa $\sum c_n(x-a)^n$ có một số $R\in[0,\infty]$, gọi là **bán kính hội tụ**, sao cho chuỗi hội tụ tuyệt đối khi $|x-a|<R$ và phân kỳ khi $|x-a|>R$. Tại hai đầu mút $x=a\pm R$, chuỗi có thể hội tụ hoặc phân kỳ.
+**Hệ quả (Bán kính hội tụ).** Với mỗi chuỗi lũy thừa $\sum c_n(x-a)^n$ có một số $R\in[0,\infty]$, gọi là **bán kính hội tụ**, sao cho chuỗi hội tụ tuyệt đối khi $\vert x-a\vert <R$ và phân kỳ khi $\vert x-a\vert >R$. Tại hai đầu mút $x=a\pm R$, chuỗi có thể hội tụ hoặc phân kỳ.
 </div>
 
-Thật vậy, đặt $R$ là cận trên đúng của các $|x-a|$ mà chuỗi hội tụ; bổ đề Abel cho hội tụ bên trong, còn bên ngoài thì phân kỳ theo định nghĩa của $R$.
+Thật vậy, đặt $R$ là cận trên đúng của các $\vert x-a\vert $ mà chuỗi hội tụ; bổ đề Abel cho hội tụ bên trong, còn bên ngoài thì phân kỳ theo định nghĩa của $R$.
 
 ## Tìm bán kính hội tụ
 
-Áp dụng tiêu chuẩn tỉ số cho $|c_n(x-a)^n|$: tỉ số là $\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert|x-a|$. Vậy
+Áp dụng tiêu chuẩn tỉ số cho $\vert c_n(x-a)^n\vert $: tỉ số là $\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert\vert x-a\vert $. Vậy
 
 $$\text{nếu }\left\lvert\frac{c_{n+1}}{c_n}\right\rvert\to L\text{ thì }R=\frac1L\qquad(R=\infty\text{ khi }L=0,\ R=0\text{ khi }L=\infty).$$
 
-Tương tự, nếu $\sqrt[n]{|c_n|}\to L$ thì $R=\tfrac1L$ (công thức Cauchy–Hadamard dùng $\limsup$ và luôn đúng).
+Tương tự, nếu $\sqrt[n]{\vert c_n\vert }\to L$ thì $R=\tfrac1L$ (công thức Cauchy–Hadamard dùng $\limsup$ và luôn đúng).
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.**
@@ -74,7 +74,7 @@ Tương tự, nếu $\sqrt[n]{|c_n|}\to L$ thì $R=\tfrac1L$ (công thức Cauch
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Chỉ có lũy thừa chẵn).** $\sum\dfrac{x^{2n}}{4^n}$. Hệ số lẻ bằng 0 nên không dùng tỉ số $\tfrac{c_{n+1}}{c_n}$ được; ta áp dụng tiêu chuẩn tỉ số cho chính các số hạng: $\tfrac{x^2}4<1$ khi $|x|<2$. Đây là chuỗi hình học công bội $\tfrac{x^2}4$, tổng $\tfrac4{4-x^2}$; tại $x=\pm2$ số hạng bằng 1, phân kỳ. Miền hội tụ $(-2,2)$.
+**Ví dụ 3 (Chỉ có lũy thừa chẵn).** $\sum\dfrac{x^{2n}}{4^n}$. Hệ số lẻ bằng 0 nên không dùng tỉ số $\tfrac{c_{n+1}}{c_n}$ được; ta áp dụng tiêu chuẩn tỉ số cho chính các số hạng: $\tfrac{x^2}4<1$ khi $\vert x\vert <2$. Đây là chuỗi hình học công bội $\tfrac{x^2}4$, tổng $\tfrac4{4-x^2}$; tại $x=\pm2$ số hạng bằng 1, phân kỳ. Miền hội tụ $(-2,2)$.
 </div>
 
 <!-- TODO Minh hoạ mới (chưa có trong interactive_math): radius-of-convergence. Chọn chuỗi; vẽ tổng riêng S_N(x) với N tăng dần, tô khoảng hội tụ và hai đầu mút. -->
@@ -83,7 +83,7 @@ Tương tự, nếu $\sqrt[n]{|c_n|}\to L$ thì $R=\tfrac1L$ (công thức Cauch
 
 ## Ứng dụng
 
-**Vì sao $\tfrac1{1+x^2}$ chỉ khai triển được khi $|x|<1$.** Hàm $\tfrac1{1+x^2}=\sum(-1)^nx^{2n}$ trơn trên cả $\mathbb R$, vậy mà chuỗi chỉ hội tụ khi $|x|<1$. Lý do nằm trong số phức: $1+x^2=0$ tại $x=\pm i$, cách tâm 0 đúng 1 đơn vị. Bán kính hội tụ bằng khoảng cách từ tâm đến "điểm xấu" gần nhất trong mặt phẳng phức. Trong tính toán số, điều này giải thích vì sao đa thức Taylor của $\tfrac1{1+x^2}$ bậc càng cao lại càng sai khi $|x|>1$.
+**Vì sao $\tfrac1{1+x^2}$ chỉ khai triển được khi $\vert x\vert <1$.** Hàm $\tfrac1{1+x^2}=\sum(-1)^nx^{2n}$ trơn trên cả $\mathbb R$, vậy mà chuỗi chỉ hội tụ khi $\vert x\vert <1$. Lý do nằm trong số phức: $1+x^2=0$ tại $x=\pm i$, cách tâm 0 đúng 1 đơn vị. Bán kính hội tụ bằng khoảng cách từ tâm đến "điểm xấu" gần nhất trong mặt phẳng phức. Trong tính toán số, điều này giải thích vì sao đa thức Taylor của $\tfrac1{1+x^2}$ bậc càng cao lại càng sai khi $\vert x\vert >1$.
 
 **Xác suất: hàm sinh.** Với biến ngẫu nhiên nhận giá trị $0,1,2,\dots$ với xác suất $p_n$, hàm sinh xác suất $G(s)=\sum p_ns^n$ có bán kính hội tụ ít nhất 1 vì $\sum p_n=1$. Ví dụ phân phối hình học $p_n=(1-p)p^n$ cho $G(s)=\tfrac{1-p}{1-ps}$, với $R=\tfrac1p>1$.
 
@@ -135,8 +135,8 @@ Tương tự, nếu $\sqrt[n]{|c_n|}\to L$ thì $R=\tfrac1L$ (công thức Cauch
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Chuỗi lũy thừa $\sum c_n(x-a)^n$ hội tụ tuyệt đối khi $|x-a|<R$, phân kỳ khi $|x-a|>R$ (bổ đề Abel).
-- $R=\tfrac1L$ với $L=\lim\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert$ hoặc $L=\lim\sqrt[n]{|c_n|}$.
+- Chuỗi lũy thừa $\sum c_n(x-a)^n$ hội tụ tuyệt đối khi $\vert x-a\vert <R$, phân kỳ khi $\vert x-a\vert >R$ (bổ đề Abel).
+- $R=\tfrac1L$ với $L=\lim\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert$ hoặc $L=\lim\sqrt[n]{\vert c_n\vert }$.
 - Hai đầu mút phải xét riêng bằng các tiêu chuẩn của chương 7.
 - $R$ bằng khoảng cách từ tâm đến điểm kỳ dị gần nhất trong mặt phẳng phức.
 </div>

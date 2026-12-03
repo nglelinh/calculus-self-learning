@@ -45,7 +45,7 @@ Cùng các số hạng, chỉ đổi thứ tự, tổng giảm một nửa. (Tí
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Ý chứng minh.** Tách thành các số hạng dương $p_1,p_2,\dots$ và các số hạng âm $-q_1,-q_2,\dots$. Vì $\sum a_n$ hội tụ nhưng $\sum|a_n|=\infty$, cả $\sum p_k$ và $\sum q_k$ đều phân kỳ (nếu một chuỗi hội tụ thì chuỗi kia cũng hội tụ, khi đó $\sum|a_n|$ hội tụ), và $p_k,q_k\to0$.
+**Ý chứng minh.** Tách thành các số hạng dương $p_1,p_2,\dots$ và các số hạng âm $-q_1,-q_2,\dots$. Vì $\sum a_n$ hội tụ nhưng $\sum\vert a_n\vert =\infty$, cả $\sum p_k$ và $\sum q_k$ đều phân kỳ (nếu một chuỗi hội tụ thì chuỗi kia cũng hội tụ, khi đó $\sum\vert a_n\vert $ hội tụ), và $p_k,q_k\to0$.
 
 Thuật toán tham lam: lấy các số hạng dương cho đến khi tổng vượt $L$; rồi lấy các số hạng âm cho đến khi tổng xuống dưới $L$; lặp lại. Vì mỗi chuỗi con phân kỳ nên luôn vượt qua được $L$; mỗi lần đổi chiều, tổng cách $L$ không quá số hạng cuối vừa lấy, mà số hạng này dần về 0. Vậy tổng riêng dần về $L$.
 </div>
@@ -70,7 +70,7 @@ Các dao động quanh $1.5$ nhỏ dần vì các số hạng nhỏ dần.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Ý chứng minh.** Cho $\varepsilon>0$, chọn $N$ để $\sum_{n>N}|a_n|<\varepsilon$. Một cách sắp xếp lại, sau đủ nhiều số hạng, đã chứa hết $a_1,\dots,a_N$. Hiệu giữa tổng riêng của chuỗi mới và $S_N$ chỉ gồm các số hạng có chỉ số lớn hơn $N$, nên có trị tuyệt đối nhỏ hơn $\varepsilon$.
+**Ý chứng minh.** Cho $\varepsilon>0$, chọn $N$ để $\sum_{n>N}\vert a_n\vert <\varepsilon$. Một cách sắp xếp lại, sau đủ nhiều số hạng, đã chứa hết $a_1,\dots,a_N$. Hiệu giữa tổng riêng của chuỗi mới và $S_N$ chỉ gồm các số hạng có chỉ số lớn hơn $N$, nên có trị tuyệt đối nhỏ hơn $\varepsilon$.
 </div>
 
 ## Tích Cauchy
@@ -86,7 +86,7 @@ Các dao động quanh $1.5$ nhỏ dần vì các số hạng nhỏ dần.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2.** Với $|x|<1$, bình phương $\sum x^n=\tfrac1{1-x}$: $c_n=\sum_{k=0}^nx^kx^{n-k}=(n+1)x^n$. Vậy
+**Ví dụ 2.** Với $\vert x\vert <1$, bình phương $\sum x^n=\tfrac1{1-x}$: $c_n=\sum_{k=0}^nx^kx^{n-k}=(n+1)x^n$. Vậy
 
 $$\sum_{n\ge0}(n+1)x^n=\frac1{(1-x)^2}.$$
 
@@ -102,7 +102,7 @@ nên $E(a)E(b)=E(a+b)$: quy tắc $e^ae^b=e^{a+b}$ suy ra từ tích Cauchy.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 4 (Phản ví dụ).** Lấy $a_n=b_n=\tfrac{(-1)^n}{\sqrt{n+1}}$, hội tụ theo Leibniz nhưng không tuyệt đối. Khi đó $c_n=(-1)^n\sum_{k=0}^n\tfrac1{\sqrt{(k+1)(n-k+1)}}$. Theo bất đẳng thức AM-GM, $\sqrt{(k+1)(n-k+1)}\le\tfrac{n+2}2$, nên $|c_n|\ge\tfrac{2(n+1)}{n+2}\to2$. Số hạng không dần về 0: tích Cauchy phân kỳ.
+**Ví dụ 4 (Phản ví dụ).** Lấy $a_n=b_n=\tfrac{(-1)^n}{\sqrt{n+1}}$, hội tụ theo Leibniz nhưng không tuyệt đối. Khi đó $c_n=(-1)^n\sum_{k=0}^n\tfrac1{\sqrt{(k+1)(n-k+1)}}$. Theo bất đẳng thức AM-GM, $\sqrt{(k+1)(n-k+1)}\le\tfrac{n+2}2$, nên $\vert c_n\vert \ge\tfrac{2(n+1)}{n+2}\to2$. Số hạng không dần về 0: tích Cauchy phân kỳ.
 </div>
 
 ## Ứng dụng
@@ -115,7 +115,7 @@ nên $E(a)E(b)=E(a+b)$: quy tắc $e^ae^b=e^{a+b}$ suy ra từ tích Cauchy.
 
 **Cơ bản.**
 
-1. Tính tích Cauchy của $\sum x^n$ và $\sum(-1)^nx^n$ với $|x|<1$, và kiểm tra với $\tfrac1{1-x^2}$.
+1. Tính tích Cauchy của $\sum x^n$ và $\sum(-1)^nx^n$ với $\vert x\vert <1$, và kiểm tra với $\tfrac1{1-x^2}$.
 2. Theo thuật toán Riemann, viết 6 số hạng đầu của cách sắp xếp lại $1-\tfrac12+\tfrac13-\cdots$ có tổng $0$.
 
 <details markdown="1">
@@ -151,7 +151,7 @@ nên $E(a)E(b)=E(a+b)$: quy tắc $e^ae^b=e^{a+b}$ suy ra từ tích Cauchy.
 <summary>Gợi ý</summary>
 
 5. Sau $n$ khối, tổng là $\sum_{k\le 2n}\tfrac1{2k-1}-\sum_{k\le n}\tfrac1{2k}=\left(H_{4n}-\tfrac12H_{2n}\right)-\tfrac12H_n\to\ln4-\tfrac12\ln2=\tfrac32\ln2$.
-6. $\sum_{n\le N}a_n=P_N-Q_N$ và $\sum_{n\le N}|a_n|=P_N+Q_N$. Nếu một trong hai hội tụ thì từ hiệu hội tụ suy ra chuỗi kia hội tụ, mâu thuẫn với $\sum|a_n|=\infty$.
+6. $\sum_{n\le N}a_n=P_N-Q_N$ và $\sum_{n\le N}\vert a_n\vert =P_N+Q_N$. Nếu một trong hai hội tụ thì từ hiệu hội tụ suy ra chuỗi kia hội tụ, mâu thuẫn với $\sum\vert a_n\vert =\infty$.
 {: start="5"}
 
 </details>

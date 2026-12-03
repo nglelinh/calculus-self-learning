@@ -38,7 +38,7 @@ and both new series have radius of convergence $R$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof sketch.** *The radius.* Take $0<|x-a|<r<R$. Since $\sum|c_n|r^n$ converges, $|c_n|r^n\le M$. Then $|nc_n(x-a)^{n-1}|\le\tfrac Mr\,n\,q^{n-1}$ with $q=\tfrac{|x-a|}r<1$, and $\sum nq^{n-1}$ converges (ratio test). Conversely, $|c_n(x-a)^n|\le|x-a|\cdot|nc_n(x-a)^{n-1}|$ for $n\ge1$, so the derived series cannot converge where the original diverges. The same argument works for the integrated series.
+**Proof sketch.** *The radius.* Take $0<\vert x-a\vert <r<R$. Since $\sum\vert c_n\vert r^n$ converges, $\vert c_n\vert r^n\le M$. Then $\vert nc_n(x-a)^{n-1}\vert \le\tfrac Mr\,n\,q^{n-1}$ with $q=\tfrac{\vert x-a\vert }r<1$, and $\sum nq^{n-1}$ converges (ratio test). Conversely, $\vert c_n(x-a)^n\vert \le\vert x-a\vert \cdot\vert nc_n(x-a)^{n-1}\vert $ for $n\ge1$, so the derived series cannot converge where the original diverges. The same argument works for the integrated series.
 
 *The derivative really is the derived series.* We must swap a limit and an infinite sum; this is valid because a power series converges uniformly on every interval $[a-r,a+r]$ with $r<R$ (lesson 08_05). So term-by-term integration is valid, and the derivative part follows from the fundamental theorem of calculus applied to the derived series.
 </div>
@@ -48,7 +48,7 @@ Consequence: $f$ has derivatives of all orders and $c_n=\tfrac{f^{(n)}(a)}{n!}$.
 ## New expansions from the geometric series
 
 <div class="textbook-example" markdown="1">
-**Example 1 ($\ln(1+x)$).** For $|t|<1$, $\tfrac1{1+t}=\sum(-1)^nt^n$. Integrating from 0 to $x$:
+**Example 1 ($\ln(1+x)$).** For $\vert t\vert <1$, $\tfrac1{1+t}=\sum(-1)^nt^n$. Integrating from 0 to $x$:
 
 $$\ln(1+x)=\sum_{n=0}^\infty\frac{(-1)^nx^{n+1}}{n+1}=x-\frac{x^2}2+\frac{x^3}3-\cdots,\qquad|x|<1 .$$
 

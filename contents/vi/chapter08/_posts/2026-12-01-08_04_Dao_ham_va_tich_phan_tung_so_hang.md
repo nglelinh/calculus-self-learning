@@ -38,7 +38,7 @@ và cả hai chuỗi mới đều có bán kính hội tụ $R$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Ý chứng minh.** *Bán kính.* Lấy $0<|x-a|<r<R$. Vì $\sum|c_n|r^n$ hội tụ nên $|c_n|r^n\le M$. Khi đó $|nc_n(x-a)^{n-1}|\le\tfrac Mr\,n\,q^{n-1}$ với $q=\tfrac{|x-a|}r<1$, và $\sum nq^{n-1}$ hội tụ (tiêu chuẩn tỉ số). Ngược lại, $|c_n(x-a)^n|\le|x-a|\cdot|nc_n(x-a)^{n-1}|$ khi $n\ge1$, nên chuỗi đạo hàm không thể hội tụ ở nơi chuỗi gốc phân kỳ. Lập luận tương tự cho chuỗi tích phân.
+**Ý chứng minh.** *Bán kính.* Lấy $0<\vert x-a\vert <r<R$. Vì $\sum\vert c_n\vert r^n$ hội tụ nên $\vert c_n\vert r^n\le M$. Khi đó $\vert nc_n(x-a)^{n-1}\vert \le\tfrac Mr\,n\,q^{n-1}$ với $q=\tfrac{\vert x-a\vert }r<1$, và $\sum nq^{n-1}$ hội tụ (tiêu chuẩn tỉ số). Ngược lại, $\vert c_n(x-a)^n\vert \le\vert x-a\vert \cdot\vert nc_n(x-a)^{n-1}\vert $ khi $n\ge1$, nên chuỗi đạo hàm không thể hội tụ ở nơi chuỗi gốc phân kỳ. Lập luận tương tự cho chuỗi tích phân.
 
 *Đạo hàm đúng bằng chuỗi đạo hàm.* Cần đổi chỗ giới hạn và tổng vô hạn; điều này hợp lệ vì chuỗi lũy thừa hội tụ đều trên mọi đoạn $[a-r,a+r]$ với $r<R$ (bài 08_05). Từ đó tích phân từng số hạng là hợp lệ, và phần đạo hàm suy ra từ định lý cơ bản của giải tích áp dụng cho chuỗi đạo hàm.
 </div>
@@ -48,7 +48,7 @@ Hệ quả: $f$ có đạo hàm mọi cấp và $c_n=\tfrac{f^{(n)}(a)}{n!}$. V�
 ## Khai triển mới từ chuỗi hình học
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1 ($\ln(1+x)$).** Với $|t|<1$, $\tfrac1{1+t}=\sum(-1)^nt^n$. Tích phân từ 0 đến $x$:
+**Ví dụ 1 ($\ln(1+x)$).** Với $\vert t\vert <1$, $\tfrac1{1+t}=\sum(-1)^nt^n$. Tích phân từ 0 đến $x$:
 
 $$\ln(1+x)=\sum_{n=0}^\infty\frac{(-1)^nx^{n+1}}{n+1}=x-\frac{x^2}2+\frac{x^3}3-\cdots,\qquad|x|<1 .$$
 

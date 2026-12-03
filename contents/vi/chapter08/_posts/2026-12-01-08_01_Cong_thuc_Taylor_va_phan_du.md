@@ -63,7 +63,7 @@ $$\frac{\varphi(a)-\varphi(x)}{\psi(a)-\psi(x)}=\frac{\varphi'(c)}{\psi'(c)}=\fr
 tức $R_n(x)=\dfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$.
 </div>
 
-Với $n=0$ đây chính là định lý Lagrange $f(x)-f(a)=f\'(c)(x-a)$. Hệ quả thực hành: nếu $|f^{(n+1)}|\le M$ giữa $a$ và $x$ thì
+Với $n=0$ đây chính là định lý Lagrange $f(x)-f(a)=f\'(c)(x-a)$. Hệ quả thực hành: nếu $\vert f^{(n+1)}\vert \le M$ giữa $a$ và $x$ thì
 
 $$|R_n(x)|\le\frac{M}{(n+1)!}|x-a|^{n+1}.$$
 
@@ -72,11 +72,11 @@ $$|R_n(x)|\le\frac{M}{(n+1)!}|x-a|^{n+1}.$$
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Tính $\sin0.5$).** Dùng $T_5=T_6$ và $|\sin^{(7)}|\le1$: $\sin0.5\approx0.5-\tfrac{0.125}6+\tfrac{0.03125}{120}=0.4794271$, với sai số không quá $\tfrac{0.5^7}{7!}=1.55\times10^{-6}$. Giá trị thật $0.4794255$.
+**Ví dụ 3 (Tính $\sin0.5$).** Dùng $T_5=T_6$ và $\vert \sin^{(7)}\vert \le1$: $\sin0.5\approx0.5-\tfrac{0.125}6+\tfrac{0.03125}{120}=0.4794271$, với sai số không quá $\tfrac{0.5^7}{7!}=1.55\times10^{-6}$. Giá trị thật $0.4794255$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 4 (Tính $\sqrt{1.1}$).** Với $f(x)=\sqrt{1+x}$: $f\'(0)=\tfrac12$, $f\'\'(0)=-\tfrac14$, nên $T_2(x)=1+\tfrac x2-\tfrac{x^2}8$ và $\sqrt{1.1}\approx1.04875$. Ta có $f\'\'\'(c)=\tfrac38(1+c)^{-5/2}\le\tfrac38$ với $c>0$, nên $|R_2(0.1)|\le\tfrac{3/8}{6}(0.1)^3=6.25\times10^{-5}$. Giá trị thật $1.0488088$, sai số $5.9\times10^{-5}$.
+**Ví dụ 4 (Tính $\sqrt{1.1}$).** Với $f(x)=\sqrt{1+x}$: $f\'(0)=\tfrac12$, $f\'\'(0)=-\tfrac14$, nên $T_2(x)=1+\tfrac x2-\tfrac{x^2}8$ và $\sqrt{1.1}\approx1.04875$. Ta có $f\'\'\'(c)=\tfrac38(1+c)^{-5/2}\le\tfrac38$ với $c>0$, nên $\vert R_2(0.1)\vert \le\tfrac{3/8}{6}(0.1)^3=6.25\times10^{-5}$. Giá trị thật $1.0488088$, sai số $5.9\times10^{-5}$.
 </div>
 
 ## Phần dư dạng Peano và giới hạn
@@ -93,7 +93,7 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 
 ## Ứng dụng
 
-**Vật lý: con lắc nhỏ.** Phương trình con lắc $\theta\'\'=-\tfrac gL\sin\theta$ không giải được bằng hàm sơ cấp. Với góc nhỏ, $\sin\theta\approx\theta$ cho dao động điều hoà chu kỳ $2\pi\sqrt{L/g}$. Sai số $|\sin\theta-\theta|\le\tfrac{\theta^3}6$: với $\theta=0.2$ rad (khoảng $11.5^\circ$) sai số tương đối dưới $0.7\%$.
+**Vật lý: con lắc nhỏ.** Phương trình con lắc $\theta\'\'=-\tfrac gL\sin\theta$ không giải được bằng hàm sơ cấp. Với góc nhỏ, $\sin\theta\approx\theta$ cho dao động điều hoà chu kỳ $2\pi\sqrt{L/g}$. Sai số $\vert \sin\theta-\theta\vert \le\tfrac{\theta^3}6$: với $\theta=0.2$ rad (khoảng $11.5^\circ$) sai số tương đối dưới $0.7\%$.
 
 **Học máy: xấp xỉ bậc hai và phương pháp Newton.** Gần điểm $w$, hàm mất mát $L(w+h)\approx L(w)+L\'(w)h+\tfrac12L\'\'(w)h^2$. Cực tiểu hoá đa thức bậc hai này theo $h$ cho $h=-\tfrac{L\'(w)}{L\'\'(w)}$: đó là bước Newton (bài 03_05). Gradient descent dùng xấp xỉ bậc một, nên cần chọn tốc độ học; Newton dùng thêm độ cong.
 
@@ -146,7 +146,7 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - $T_n(x)=\sum_{k=0}^n\tfrac{f^{(k)}(a)}{k!}(x-a)^k$ khớp $f$ đến đạo hàm cấp $n$ tại $a$.
-- Lagrange: $R_n(x)=\tfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$, nên $|R_n|\le\tfrac{M|x-a|^{n+1}}{(n+1)!}$.
+- Lagrange: $R_n(x)=\tfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$, nên $\vert R_n\vert \le\tfrac{M\vert x-a\vert ^{n+1}}{(n+1)!}$.
 - Peano: $R_n=o\big((x-a)^n\big)$, dùng để tính giới hạn.
 - Ứng dụng: $\sin\theta\approx\theta$ cho con lắc, xấp xỉ bậc hai dẫn đến phương pháp Newton.
 </div>

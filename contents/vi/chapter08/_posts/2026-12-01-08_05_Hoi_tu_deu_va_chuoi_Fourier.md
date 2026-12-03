@@ -33,7 +33,7 @@ excerpt: "Hội tụ từng điểm và hội tụ đều của dãy hàm; tiêu
 
 **Hội tụ từng điểm** về $f$ nếu với mỗi $x\in I$, $f_n(x)\to f(x)$.
 
-**Hội tụ đều** về $f$ nếu $\displaystyle\sup_{x\in I}|f_n(x)-f(x)|\to0$, tức là với mọi $\varepsilon>0$ có $N$ (không phụ thuộc $x$) sao cho $|f_n(x)-f(x)|<\varepsilon$ với mọi $n\ge N$ và mọi $x\in I$.
+**Hội tụ đều** về $f$ nếu $\displaystyle\sup_{x\in I}\vert f_n(x)-f(x)\vert \to0$, tức là với mọi $\varepsilon>0$ có $N$ (không phụ thuộc $x$) sao cho $\vert f_n(x)-f(x)\vert <\varepsilon$ với mọi $n\ge N$ và mọi $x\in I$.
 </div>
 
 Hình ảnh: hội tụ đều nghĩa là khi $n$ lớn, cả đồ thị $f_n$ nằm trong một "ống" bề rộng $2\varepsilon$ quanh đồ thị $f$.
@@ -51,22 +51,22 @@ Hình ảnh: hội tụ đều nghĩa là khi $n$ lớn, cả đồ thị $f_n$ 
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** *Liên tục.* Cho $\varepsilon>0$, chọn $n$ với $\sup|f_n-f|<\tfrac\varepsilon3$. Vì $f_n$ liên tục tại $x_0$, có $\delta$ để $|f_n(x)-f_n(x_0)|<\tfrac\varepsilon3$ khi $|x-x_0|<\delta$. Khi đó
+**Chứng minh.** *Liên tục.* Cho $\varepsilon>0$, chọn $n$ với $\sup\vert f_n-f\vert <\tfrac\varepsilon3$. Vì $f_n$ liên tục tại $x_0$, có $\delta$ để $\vert f_n(x)-f_n(x_0)\vert <\tfrac\varepsilon3$ khi $\vert x-x_0\vert <\delta$. Khi đó
 
 $$|f(x)-f(x_0)|\le|f(x)-f_n(x)|+|f_n(x)-f_n(x_0)|+|f_n(x_0)-f(x_0)|<\varepsilon .$$
 
-*Tích phân.* $\left\lvert\int_a^b(f_n-f)\right\rvert\le(b-a)\sup|f_n-f|\to0$.
+*Tích phân.* $\left\lvert\int_a^b(f_n-f)\right\rvert\le(b-a)\sup\vert f_n-f\vert \to0$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 2 (Tiêu chuẩn Weierstrass).** Nếu $|u_n(x)|\le M_n$ với mọi $x\in I$ và $\sum M_n$ hội tụ thì $\sum u_n(x)$ hội tụ đều (và tuyệt đối) trên $I$.
+**Định lý 2 (Tiêu chuẩn Weierstrass).** Nếu $\vert u_n(x)\vert \le M_n$ với mọi $x\in I$ và $\sum M_n$ hội tụ thì $\sum u_n(x)$ hội tụ đều (và tuyệt đối) trên $I$.
 </div>
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh.** Chuỗi hội tụ tuyệt đối tại mỗi $x$ theo tiêu chuẩn so sánh. Phần dư thoả $\left\lvert\sum_{n>N}u_n(x)\right\rvert\le\sum_{n>N}M_n$, một số không phụ thuộc $x$ và dần về 0.
 </div>
 
-**Hệ quả cho chuỗi lũy thừa.** Nếu $\sum c_nx^n$ có bán kính $R$ và $0<r<R$, thì trên $[-r,r]$ ta có $|c_nx^n|\le|c_n|r^n=M_n$ và $\sum M_n$ hội tụ. Vậy chuỗi lũy thừa hội tụ đều trên mọi đoạn con nằm trong khoảng hội tụ: đây là lý do các phép tính của bài 08_04 hợp lệ.
+**Hệ quả cho chuỗi lũy thừa.** Nếu $\sum c_nx^n$ có bán kính $R$ và $0<r<R$, thì trên $[-r,r]$ ta có $\vert c_nx^n\vert \le\vert c_n\vert r^n=M_n$ và $\sum M_n$ hội tụ. Vậy chuỗi lũy thừa hội tụ đều trên mọi đoạn con nằm trong khoảng hội tụ: đây là lý do các phép tính của bài 08_04 hợp lệ.
 
 ## Chuỗi Fourier của sóng vuông
 
@@ -146,8 +146,8 @@ Tại $x=\tfrac\pi2$: $1=\tfrac4\pi\left(1-\tfrac13+\tfrac15-\cdots\right)$, l�
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Hội tụ đều: $\sup|f_n-f|\to0$; mạnh hơn hội tụ từng điểm.
+- Hội tụ đều: $\sup\vert f_n-f\vert \to0$; mạnh hơn hội tụ từng điểm.
 - Giới hạn đều của hàm liên tục là liên tục, và được đổi chỗ với tích phân.
-- Tiêu chuẩn Weierstrass: $|u_n|\le M_n$, $\sum M_n<\infty$ cho hội tụ đều; chuỗi lũy thừa hội tụ đều trên đoạn $[-r,r]$, $r<R$.
+- Tiêu chuẩn Weierstrass: $\vert u_n\vert \le M_n$, $\sum M_n<\infty$ cho hội tụ đều; chuỗi lũy thừa hội tụ đều trên đoạn $[-r,r]$, $r<R$.
 - Sóng vuông $=\tfrac4\pi\sum_{n\text{ lẻ}}\tfrac{\sin nx}n$; gần điểm nhảy có hiện tượng Gibbs (vọt khoảng $9\%$).
 </div>

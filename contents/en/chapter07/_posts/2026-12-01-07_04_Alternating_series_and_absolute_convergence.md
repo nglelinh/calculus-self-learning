@@ -43,7 +43,7 @@ and $S-S_N$ has the sign of the first omitted term.
 <div class="textbook-proof" markdown="1">
 **Proof.** Consider the even partial sums: $S_{2m+2}=S_{2m}+(b_{2m+1}-b_{2m+2})\ge S_{2m}$, so $(S_{2m})$ increases. Also $S_{2m}=b_1-(b_2-b_3)-\cdots-(b_{2m-2}-b_{2m-1})-b_{2m}\le b_1$. By the monotone convergence theorem, $S_{2m}\to S$. Since $S_{2m+1}=S_{2m}+b_{2m+1}$ and $b_{2m+1}\to0$, also $S_{2m+1}\to S$. Hence $S_N\to S$.
 
-Likewise the odd partial sums decrease, so $S_{2m}\le S\le S_{2m+1}$ for all $m$: $S$ always lies between two consecutive partial sums. Therefore $|S-S_N|\le|S_{N+1}-S_N|=b_{N+1}$.
+Likewise the odd partial sums decrease, so $S_{2m}\le S\le S_{2m+1}$ for all $m$: $S$ always lies between two consecutive partial sums. Therefore $\vert S-S_N\vert \le\vert S_{N+1}-S_N\vert =b_{N+1}$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -61,7 +61,7 @@ The error is at most the next term, $\tfrac1{720}\approx0.00139$. In fact $\tfra
 ## Absolute and conditional convergence
 
 <div class="textbook-definition" markdown="1">
-**Definition.** A series $\sum a_n$ **converges absolutely** if $\sum|a_n|$ converges. A series that converges but not absolutely is **conditionally convergent**.
+**Definition.** A series $\sum a_n$ **converges absolutely** if $\sum\vert a_n\vert $ converges. A series that converges but not absolutely is **conditionally convergent**.
 </div>
 
 <div class="textbook-theorem" markdown="1">
@@ -69,7 +69,7 @@ The error is at most the next term, $\tfrac1{720}\approx0.00139$. In fact $\tfra
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** We have $0\le a_n+|a_n|\le2|a_n|$. By comparison, $\sum(a_n+|a_n|)$ converges. So $\sum a_n=\sum(a_n+|a_n|)-\sum|a_n|$ is a difference of two convergent series.
+**Proof.** We have $0\le a_n+\vert a_n\vert \le2\vert a_n\vert $. By comparison, $\sum(a_n+\vert a_n\vert )$ converges. So $\sum a_n=\sum(a_n+\vert a_n\vert )-\sum\vert a_n\vert $ is a difference of two convergent series.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -81,7 +81,7 @@ The error is at most the next term, $\tfrac1{720}\approx0.00139$. In fact $\tfra
 - In general, $\sum\dfrac{(-1)^n}{n^p}$ converges absolutely for $p>1$, conditionally for $0<p\le1$, and diverges for $p\le0$.
 </div>
 
-The ratio and root tests (lesson 07_03) apply to $|a_n|$: if $\rho<1$ the series converges absolutely; if $\rho>1$ the terms do not tend to 0 and the series diverges.
+The ratio and root tests (lesson 07_03) apply to $\vert a_n\vert $: if $\rho<1$ the series converges absolutely; if $\rho>1$ the terms do not tend to 0 and the series diverges.
 
 The difference between the two kinds of convergence runs deep: lesson 07_05 shows that only absolutely convergent series can be rearranged without changing the sum.
 
@@ -89,7 +89,7 @@ The difference between the two kinds of convergence runs deep: lesson 07_05 show
 
 **Physics: the energy of a crystal (the Madelung constant).** In a line of alternating positive and negative ions spaced $d$ apart, the potential energy of one ion is proportional to $2\left(1-\tfrac12+\tfrac13-\cdots\right)=2\ln2\approx1.386$. This series converges conditionally; in three-dimensional crystals (such as NaCl) the analogous sums depend on the order of summation, and physicists use special summation methods (Ewald).
 
-**Numerics: a free error estimate.** When a function has an alternating expansion with decreasing terms, such as $\sin x=x-\tfrac{x^3}6+\cdots$ for $|x|\le1$, theorem 1 gives the error at once: $|\sin x-x|\le\tfrac{|x|^3}6$. For $x=0.1$ the error is below $1.7\times10^{-4}$.
+**Numerics: a free error estimate.** When a function has an alternating expansion with decreasing terms, such as $\sin x=x-\tfrac{x^3}6+\cdots$ for $\vert x\vert \le1$, theorem 1 gives the error at once: $\vert \sin x-x\vert \le\tfrac{\vert x\vert ^3}6$. For $x=0.1$ the error is below $1.7\times10^{-4}$.
 
 ## Exercises
 
@@ -116,7 +116,7 @@ The difference between the two kinds of convergence runs deep: lesson 07_05 show
 <summary>Answers</summary>
 
 3. $\tfrac1{\ln n}$ decreases to 0: convergent by Leibniz. $\tfrac1{\ln n}>\tfrac1n$, so the absolute series diverges.
-4. The ratio tends to $|x|$: absolutely convergent for $|x|<1$, divergent for $|x|>1$. At $x=1$ divergent (harmonic); at $x=-1$ conditionally convergent.
+4. The ratio tends to $\vert x\vert $: absolutely convergent for $\vert x\vert <1$, divergent for $\vert x\vert >1$. At $x=1$ divergent (harmonic); at $x=-1$ conditionally convergent.
 {: start="3"}
 
 </details>
@@ -131,7 +131,7 @@ The difference between the two kinds of convergence runs deep: lesson 07_05 show
 <summary>Hints</summary>
 
 5. Each pair equals $\dfrac1{\sqrt n-1}-\dfrac1{\sqrt n+1}=\dfrac2{n-1}$; the sum of the pairs diverges like the harmonic series, even though $b_n\to0$.
-6. $|a_n|\to0$, so $|a_n|<1$ for large $n$ and $a_n^2\le|a_n|$. The converse fails: $a_n=\tfrac1n$.
+6. $\vert a_n\vert \to0$, so $\vert a_n\vert <1$ for large $n$ and $a_n^2\le\vert a_n\vert $. The converse fails: $a_n=\tfrac1n$.
 {: start="5"}
 
 </details>
@@ -139,8 +139,8 @@ The difference between the two kinds of convergence runs deep: lesson 07_05 show
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Leibniz: if $b_n$ decreases to 0, $\sum(-1)^{n+1}b_n$ converges and $|S-S_N|\le b_{N+1}$.
-- Absolute convergence ($\sum|a_n|<\infty$) implies convergence.
-- Conditional convergence: convergent but $\sum|a_n|=\infty$, e.g. $\sum\tfrac{(-1)^{n+1}}n=\ln2$; often slow.
-- The ratio and root tests applied to $|a_n|$ give absolute convergence.
+- Leibniz: if $b_n$ decreases to 0, $\sum(-1)^{n+1}b_n$ converges and $\vert S-S_N\vert \le b_{N+1}$.
+- Absolute convergence ($\sum\vert a_n\vert <\infty$) implies convergence.
+- Conditional convergence: convergent but $\sum\vert a_n\vert =\infty$, e.g. $\sum\tfrac{(-1)^{n+1}}n=\ln2$; often slow.
+- The ratio and root tests applied to $\vert a_n\vert $ give absolute convergence.
 </div>

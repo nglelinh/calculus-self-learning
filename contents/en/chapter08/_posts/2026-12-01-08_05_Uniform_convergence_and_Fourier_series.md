@@ -33,7 +33,7 @@ In lesson 08_04 we swapped "integral" and "infinite sum". Such swaps are not alw
 
 **converges pointwise** to $f$ if $f_n(x)\to f(x)$ for each $x\in I$;
 
-**converges uniformly** to $f$ if $\displaystyle\sup_{x\in I}|f_n(x)-f(x)|\to0$, that is, for every $\varepsilon>0$ there is $N$ (independent of $x$) with $|f_n(x)-f(x)|<\varepsilon$ for all $n\ge N$ and all $x\in I$.
+**converges uniformly** to $f$ if $\displaystyle\sup_{x\in I}\vert f_n(x)-f(x)\vert \to0$, that is, for every $\varepsilon>0$ there is $N$ (independent of $x$) with $\vert f_n(x)-f(x)\vert <\varepsilon$ for all $n\ge N$ and all $x\in I$.
 </div>
 
 Picture: uniform convergence means that for large $n$ the whole graph of $f_n$ lies in a "tube" of width $2\varepsilon$ around the graph of $f$.
@@ -51,22 +51,22 @@ Picture: uniform convergence means that for large $n$ the whole graph of $f_n$ l
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** *Continuity.* Given $\varepsilon>0$, choose $n$ with $\sup|f_n-f|<\tfrac\varepsilon3$. Since $f_n$ is continuous at $x_0$, there is $\delta$ with $|f_n(x)-f_n(x_0)|<\tfrac\varepsilon3$ when $|x-x_0|<\delta$. Then
+**Proof.** *Continuity.* Given $\varepsilon>0$, choose $n$ with $\sup\vert f_n-f\vert <\tfrac\varepsilon3$. Since $f_n$ is continuous at $x_0$, there is $\delta$ with $\vert f_n(x)-f_n(x_0)\vert <\tfrac\varepsilon3$ when $\vert x-x_0\vert <\delta$. Then
 
 $$|f(x)-f(x_0)|\le|f(x)-f_n(x)|+|f_n(x)-f_n(x_0)|+|f_n(x_0)-f(x_0)|<\varepsilon .$$
 
-*Integrals.* $\left\lvert\int_a^b(f_n-f)\right\rvert\le(b-a)\sup|f_n-f|\to0$.
+*Integrals.* $\left\lvert\int_a^b(f_n-f)\right\rvert\le(b-a)\sup\vert f_n-f\vert \to0$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 2 (Weierstrass M-test).** If $|u_n(x)|\le M_n$ for all $x\in I$ and $\sum M_n$ converges, then $\sum u_n(x)$ converges uniformly (and absolutely) on $I$.
+**Theorem 2 (Weierstrass M-test).** If $\vert u_n(x)\vert \le M_n$ for all $x\in I$ and $\sum M_n$ converges, then $\sum u_n(x)$ converges uniformly (and absolutely) on $I$.
 </div>
 
 <div class="textbook-proof" markdown="1">
 **Proof.** The series converges absolutely at each $x$ by comparison. The remainder satisfies $\left\lvert\sum_{n>N}u_n(x)\right\rvert\le\sum_{n>N}M_n$, a number independent of $x$ that tends to 0.
 </div>
 
-**Consequence for power series.** If $\sum c_nx^n$ has radius $R$ and $0<r<R$, then on $[-r,r]$ we have $|c_nx^n|\le|c_n|r^n=M_n$ with $\sum M_n$ convergent. So a power series converges uniformly on every closed interval inside its interval of convergence: this is why the computations of lesson 08_04 are valid.
+**Consequence for power series.** If $\sum c_nx^n$ has radius $R$ and $0<r<R$, then on $[-r,r]$ we have $\vert c_nx^n\vert \le\vert c_n\vert r^n=M_n$ with $\sum M_n$ convergent. So a power series converges uniformly on every closed interval inside its interval of convergence: this is why the computations of lesson 08_04 are valid.
 
 ## The Fourier series of a square wave
 
@@ -146,8 +146,8 @@ At $x=\tfrac\pi2$: $1=\tfrac4\pi\left(1-\tfrac13+\tfrac15-\cdots\right)$, the Le
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Uniform convergence: $\sup|f_n-f|\to0$; stronger than pointwise convergence.
+- Uniform convergence: $\sup\vert f_n-f\vert \to0$; stronger than pointwise convergence.
 - A uniform limit of continuous functions is continuous and can be swapped with integrals.
-- M-test: $|u_n|\le M_n$ with $\sum M_n<\infty$ gives uniform convergence; power series converge uniformly on $[-r,r]$, $r<R$.
+- M-test: $\vert u_n\vert \le M_n$ with $\sum M_n<\infty$ gives uniform convergence; power series converge uniformly on $[-r,r]$, $r<R$.
 - Square wave $=\tfrac4\pi\sum_{n\text{ odd}}\tfrac{\sin nx}n$; near the jump there is the Gibbs phenomenon (an overshoot of about $9\%$).
 </div>
