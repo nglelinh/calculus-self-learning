@@ -52,7 +52,7 @@ $$\iint_SF\cdot dS=\iint_D\big(-Pg_x-Qg_y+R\big)\,dA.$$
 
 When $F$ is a fluid velocity, $F\cdot n\,\Delta S$ approximates the volume crossing the patch $\Delta S$ per unit time (the volume of a slanted box with base $\Delta S$ and edge $F$).
 
-{% include interactive-frame.html path="interactives/chapter15/surface-flux.html" title="Flux through a surface" description="Cells coloured by the sign of F · n; their sum is the flux (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter15/surface-flux-en.html" title="Flux through a surface" description="Cells coloured by the sign of F · n; their sum is the flux." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $F=(x,y,z)$ through the sphere of radius $R$, oriented outward. On the sphere $n=r/R$, so $F\cdot n=R$ and the flux is $R\cdot4\pi R^2=4\pi R^3$.

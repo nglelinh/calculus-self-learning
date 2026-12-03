@@ -63,7 +63,7 @@ The **gradient** of $f$ is the vector of partial derivatives: $\nabla f=(f_x,f_y
 (2) Take a differentiable curve $r(t)$ lying on the level set $f=c$ with $r(0)=a$. Then $f(r(t))=c$ for all $t$; differentiating with the chain rule gives $\nabla f(r(t))\cdot r\'(t)=0$. At $t=0$, $\nabla f(a)$ is perpendicular to the tangent vector $r\'(0)$. This holds for every such curve, so $\nabla f(a)$ is perpendicular to the level set.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter11/gradient-directional.html" title="Directional derivative and gradient" description="Drag the point and turn u; D_u f peaks in the gradient direction (UI in Vietnamese)." height="700px" %}
+{% include interactive-frame.html path="interactives/chapter11/gradient-directional-en.html" title="Directional derivative and gradient" description="Drag the point and turn u; D_u f peaks in the gradient direction." height="700px" %}
 
 <!-- REEL (PLAN.md, chapter 11): gradient-steepest-ascent. A ball on a hill; the gradient is an arrow perpendicular to the level curves pointing uphill; rotating the direction shows the directional derivative is grad f · u. Render on the Mac, then embed with include reel.html src="gradient-steepest-ascent.mp4". -->
 
@@ -88,7 +88,7 @@ where $\eta>0$ is the learning rate. Take $L=(w_1-1)^2+10w_2^2$, $\nabla L=(2(w_
 
 Elongated level curves (coefficients 1 and 10) make $\eta$ hard to choose; this is why methods such as momentum, Adam and Newton's method (lesson 11_04) exist.
 
-{% include interactive-frame.html path="interactives/chapter11/gradient-descent.html" title="Gradient descent" description="Change the learning rate and the start point; watch the path and f (UI in Vietnamese)." height="700px" %}
+{% include interactive-frame.html path="interactives/chapter11/gradient-descent-en.html" title="Gradient descent" description="Change the learning rate and the start point; watch the path and f." height="700px" %}
 
 ## Exercises
 

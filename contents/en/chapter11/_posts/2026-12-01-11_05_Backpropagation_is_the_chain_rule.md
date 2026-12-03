@@ -44,7 +44,7 @@ where $\partial w/\partial v$ is the *local* partial derivative of the operation
 
 Each edge is used once in the backward pass, so the backward pass costs the same order as the forward pass, however many parameters there are. Computing each partial derivative in the forward direction (forward mode) would need one pass per parameter.
 
-{% include interactive-frame.html path="interactives/chapter11/computation-graph.html" title="Computation graph: forward and backward passes" description="Step through the node values, then the adjoints (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter11/computation-graph-en.html" title="Computation graph: forward and backward passes" description="Step through the node values, then the adjoints." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $f=(x+y)z$ at $(x,y,z)=(-2,5,-4)$. Forward: $q=x+y=3$, $f=qz=-12$. Backward: $\bar f=1$; $\bar z=q=3$; $\bar q=z=-4$; $\bar x=\bar q\cdot1=-4$, $\bar y=-4$. Addition "distributes" the gradient, multiplication "swaps" the values.

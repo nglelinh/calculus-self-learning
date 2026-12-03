@@ -67,7 +67,7 @@ In terms of eigenvalues: the symmetric $H$ has two real eigenvalues $\lambda_1$,
 
 <!-- REEL (PLAN.md, chapter 12): saddle-point-hessian. A saddle surface, two slices curving in opposite directions, the two Hessian eigenvalues with opposite signs (3D). Render on the Mac, then embed with include reel.html src="saddle-point-hessian.mp4". -->
 
-{% include interactive-frame.html path="interactives/chapter12/hessian-classifier.html" title="The Hessian and the type of a critical point" description="Drag the point to see the Hessian, its eigenvalues and the type; an all-green background means a convex function (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter12/hessian-classifier-en.html" title="The Hessian and the type of a critical point" description="Drag the point to see the Hessian, its eigenvalues and the type; an all-green background means a convex function." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $f=x^3-3x+y^2$. $\nabla f=(3x^2-3,2y)=0$ gives $(\pm1,0)$. $H=\operatorname{diag}(6x,2)$.

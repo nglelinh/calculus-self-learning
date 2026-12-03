@@ -40,7 +40,7 @@ $$\iint_Df(x,y)\,dx\,dy=\iint_Sf(T(u,v))\,\lvert J(u,v)\rvert\,du\,dv.$$
 
 <!-- REEL (PLAN.md, chapter 13): jacobian-area-scaling. A small grid cell is stretched by a change of variables; the Jacobian determinant is the area ratio; then e^{-x^2} through polar coordinates. Render on the Mac, then embed with include reel.html src="jacobian-area-scaling.mp4". -->
 
-{% include interactive-frame.html path="interactives/chapter13/change-of-variables.html" title="Change-of-variables grids and |J|" description="Polar, linear and (u² − v², 2uv) maps: compare the image cell area with |J|·ΔuΔv (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter13/change-of-variables-en.html" title="Change-of-variables grids and |J|" description="Polar, linear and (u² − v², 2uv) maps: compare the image cell area with |J|·ΔuΔv." height="720px" %}
 
 ## Polar coordinates
 

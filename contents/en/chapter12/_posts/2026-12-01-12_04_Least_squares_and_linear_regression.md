@@ -62,7 +62,7 @@ Since $\lVert Ah\rVert^2>0$ for $h\ne0$, $\beta^*$ is the unique global minimum.
 
 **Geometry.** $A^\top r=0$ says the residual is perpendicular to every column of $A$. So $A\beta^*$ is the **orthogonal projection** of $y$ onto the column space of $A$: the point of that space closest to $y$. The two views (calculus: derivative equal to zero; geometry: orthogonal projection) give the same solution.
 
-{% include interactive-frame.html path="interactives/chapter12/least-squares.html" title="Fitting a line by least squares" description="Drag the data, tune a and b and compare with the optimum; try ridge too (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter12/least-squares-en.html" title="Fitting a line by least squares" description="Drag the data, tune a and b and compare with the optimum; try ridge too." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 2 (Through the origin).** The model $y=ax$ (for example Hooke's law $F=kx$): $E=\sum(y_i-ax_i)^2$, and $E\'(a)=0$ gives $a=\dfrac{\sum x_iy_i}{\sum x_i^2}$.

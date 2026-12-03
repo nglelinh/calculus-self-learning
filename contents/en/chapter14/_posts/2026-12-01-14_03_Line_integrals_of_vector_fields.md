@@ -50,7 +50,7 @@ $$\int_a^bF(\tilde r(u))\cdot\tilde r'(u)\,du=-\int_a^bF(r(a+b-u))\cdot r'(a+b-u
 For a reparametrisation $t=\varphi(u)$ with $\varphi\'>0$, the substitution of lesson 14_02 without the absolute value gives the same value.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter14/line-integral-work.html" title="Work along a path" description="Bend the path from A to B; compare conservative and non-conservative fields (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter14/line-integral-work-en.html" title="Work along a path" description="Bend the path from A to B; compare conservative and non-conservative fields." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 1 (Circulation).** $F=(-y,x)$ along the unit circle counter-clockwise, $r=(\cos t,\sin t)$: $F\cdot r\'=\sin^2t+\cos^2t=1$, so $\oint_CF\cdot dr=2\pi$. The force always points along the motion, so the work around the closed loop is positive.
