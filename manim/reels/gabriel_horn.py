@@ -9,7 +9,7 @@ from common import *
 from fx_glow import glow_dot, comet_trail, spectral, flash
 from reel_bg import add_bg, TITLE_FONT
 
-HX0, HSX, HCY, HS, TILT = -3.7, 0.95, 2.35, 1.5, 0.3      # x ∈ [1, 9] → màn hình; bán kính 1 → 1.5
+HX0, HSX, HCY, HS, TILT = -3.7, 0.88, 2.35, 1.5, 0.3      # x ∈ [1, 9] → màn hình; bán kính 1 → 1.5
 XMAX_DRAW = 9.0
 VOL_C = spectral(0.62)
 AREA_C = spectral(1.0)
@@ -203,8 +203,9 @@ class GabrielHorn(Scene):
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("thể tích = π · ∫ dx/x² trên [1, ∞) = π", VOL_C),
             ("diện tích = 2π · ∫ (1/x)√(1 + 1/x⁴) dx trên [1, ∞)", AREA_C),
-            ("            ≥ 2π · ∫ dx/x trên [1, ∞) = ∞", AREA_C),
+            ("≥ 2π · ∫ dx/x trên [1, ∞) = ∞", AREA_C),
             ("∫ 1/x² hội tụ, ∫ 1/x phân kỳ", WHITE)]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
+        lines[2].shift(RIGHT * (Text("diện tích = ", font=FONT, font_size=30).width + 0.12))     # thụt lề dưới "2π"
         fitw(lines, 8.0).move_to([0, -2.4, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(9.0)
