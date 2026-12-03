@@ -102,7 +102,7 @@ Solutions: $x=-3$ or $x=2$. Geometrically: the distances from $x$ to $1$ and to 
 
 ## Supremum and infimum
 
-The set $A=\{1-\tfrac1n \mid n=1,2,3,\dots\}=\{0,\ \tfrac12,\ \tfrac23,\ \tfrac34,\dots\}$ has no largest element: every element is beaten by another. Yet every element is below 1, and 1 is the "tightest" upper bound. The supremum captures exactly this.
+The set $A=\lbrace 1-\tfrac1n \mid n=1,2,3,\dots\rbrace =\lbrace 0,\ \tfrac12,\ \tfrac23,\ \tfrac34,\dots\rbrace $ has no largest element: every element is beaten by another. Yet every element is below 1, and 1 is the "tightest" upper bound. The supremum captures exactly this.
 
 <div class="textbook-definition" markdown="1">
 **Definition 2 (Upper bound, supremum).** Let $A\subset\mathbb{R}$ be nonempty.
@@ -117,7 +117,7 @@ Lower bounds and the infimum $\inf A$ are defined the same way with the inequali
 **Completeness axiom.** Every nonempty subset of $\mathbb{R}$ that is bounded above has a supremum in $\mathbb{R}$.
 </div>
 
-The rationals $\mathbb{Q}$ fail this: $\{q\in\mathbb{Q}\mid q^2<2\}$ is bounded above, but its would-be supremum is $\sqrt2\notin\mathbb{Q}$. All the big theorems of Calculus I (intermediate value, Weierstrass, convergence of monotone sequences) rest on this axiom.
+The rationals $\mathbb{Q}$ fail this: $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace $ is bounded above, but its would-be supremum is $\sqrt2\notin\mathbb{Q}$. All the big theorems of Calculus I (intermediate value, Weierstrass, convergence of monotone sequences) rest on this axiom.
 
 <div class="textbook-lemma" markdown="1">
 **Lemma 1 (ε criterion for the supremum).** Let $s$ be an upper bound of $A$. Then $s=\sup A$ if and only if for every $\varepsilon>0$ there is $x\in A$ with $x>s-\varepsilon$.
@@ -130,7 +130,7 @@ The rationals $\mathbb{Q}$ fail this: $\{q\in\mathbb{Q}\mid q^2<2\}$ is bounded 
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 3.** For $A=\{1-\tfrac1n\mid n\ge1\}$, show $\sup A=1$ and $\inf A=0$.
+**Example 3.** For $A=\lbrace 1-\tfrac1n\mid n\ge1\rbrace $, show $\sup A=1$ and $\inf A=0$.
 
 - $1$ is an upper bound since $1-\tfrac1n<1$.
 - Let $\varepsilon>0$. Choose an integer $n>\tfrac1\varepsilon$; then $\tfrac1n<\varepsilon$, so $1-\tfrac1n>1-\varepsilon$. By Lemma 1, $\sup A=1$. Note $1\notin A$: a supremum need not be attained.
@@ -154,7 +154,7 @@ Absolute errors add up; the relative error stays $10/200=5\%$.
 **Basic.**
 
 1. Solve $\lvert x+4\rvert<3$.
-2. Write $\{x\mid \lvert x-7\rvert\le 0.5\}$ as an interval.
+2. Write $\lbrace x\mid \lvert x-7\rvert\le 0.5\rbrace $ as an interval.
 
 <details>
 <summary>Answers</summary>
@@ -167,7 +167,7 @@ Absolute errors add up; the relative error stays $10/200=5\%$.
 **Intermediate.**
 
 3. Solve $\lvert x-2\rvert>\lvert x+1\rvert$.
-4. Find $\sup$ and $\inf$ of $B=\{\tfrac{n}{n+1}\mid n\ge1\}$. Do they belong to $B$?
+4. Find $\sup$ and $\inf$ of $B=\lbrace \tfrac{n}{n+1}\mid n\ge1\rbrace $. Do they belong to $B$?
 
 <details>
 <summary>Answers</summary>
@@ -180,7 +180,7 @@ Absolute errors add up; the relative error stays $10/200=5\%$.
 **Advanced.**
 
 5. Prove $\big\lvert\lvert a\rvert-\lvert b\rvert\big\rvert\le\lvert a-b\rvert$.
-6. Let $A,B$ be nonempty and bounded above, and $A+B=\{a+b\mid a\in A,\ b\in B\}$. Prove $\sup(A+B)=\sup A+\sup B$.
+6. Let $A,B$ be nonempty and bounded above, and $A+B=\lbrace a+b\mid a\in A,\ b\in B\rbrace $. Prove $\sup(A+B)=\sup A+\sup B$.
 
 <details>
 <summary>Hints</summary>

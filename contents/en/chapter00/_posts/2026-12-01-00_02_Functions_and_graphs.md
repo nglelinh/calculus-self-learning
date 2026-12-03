@@ -29,7 +29,7 @@ On a sunny day in Ho Chi Minh City the outdoor temperature runs from about 22°C
 ## Functions, domain, range
 
 <div class="textbook-definition" markdown="1">
-**Definition 1 (Function).** A *function* $f$ from a set $D\subset\mathbb{R}$ to $\mathbb{R}$ is a rule assigning to each $x\in D$ exactly one number $f(x)$. $D$ is the *domain*. The set $f(D)=\{f(x)\mid x\in D\}$ is the *range*. The *graph* of $f$ is the set of points $\{(x,f(x))\mid x\in D\}$ in the plane.
+**Definition 1 (Function).** A *function* $f$ from a set $D\subset\mathbb{R}$ to $\mathbb{R}$ is a rule assigning to each $x\in D$ exactly one number $f(x)$. $D$ is the *domain*. The set $f(D)=\lbrace f(x)\mid x\in D\rbrace $ is the *range*. The *graph* of $f$ is the set of points $\lbrace (x,f(x))\mid x\in D\rbrace $ in the plane.
 </div>
 
 When a function is given only by a formula, its domain is the set of $x$ for which the formula makes sense: denominators nonzero, even roots of nonnegative numbers, logarithms of positive numbers.
@@ -91,7 +91,7 @@ $$f^{-1}(f(x))=x\ \ (x\in D),\qquad f(f^{-1}(y))=y\ \ (y\in f(D)).$$
 <div class="textbook-example" markdown="1">
 **Example 3.** Find the inverse of $f(x)=\dfrac{2x+1}{x-3}$, $x\ne3$.
 
-Set $y=\dfrac{2x+1}{x-3}$ and solve for $x$: $y(x-3)=2x+1\iff x(y-2)=3y+1$. For $y\ne2$: $x=\dfrac{3y+1}{y-2}$. The value $y=2$ is never taken (it would give $0=7$), so the range of $f$ is $\mathbb{R}\setminus\{2\}$ and
+Set $y=\dfrac{2x+1}{x-3}$ and solve for $x$: $y(x-3)=2x+1\iff x(y-2)=3y+1$. For $y\ne2$: $x=\dfrac{3y+1}{y-2}$. The value $y=2$ is never taken (it would give $0=7$), so the range of $f$ is $\mathbb{R}\setminus\lbrace 2\rbrace $ and
 
 $$f^{-1}(x)=\frac{3x+1}{x-2},\qquad x\ne2 .$$
 

@@ -102,7 +102,7 @@ Nghiệm: $x=-3$ hoặc $x=2$. Ý nghĩa hình học: tổng khoảng cách từ
 
 ## Cận trên đúng và cận dưới đúng
 
-Tập $A=\{1-\tfrac1n \mid n=1,2,3,\dots\}=\{0,\ \tfrac12,\ \tfrac23,\ \tfrac34,\dots\}$ không có phần tử lớn nhất: phần tử nào cũng còn phần tử lớn hơn. Nhưng mọi phần tử đều nhỏ hơn 1, và 1 là "chặn trên sát nhất". Khái niệm sup mô tả đúng điều đó.
+Tập $A=\lbrace 1-\tfrac1n \mid n=1,2,3,\dots\rbrace =\lbrace 0,\ \tfrac12,\ \tfrac23,\ \tfrac34,\dots\rbrace $ không có phần tử lớn nhất: phần tử nào cũng còn phần tử lớn hơn. Nhưng mọi phần tử đều nhỏ hơn 1, và 1 là "chặn trên sát nhất". Khái niệm sup mô tả đúng điều đó.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (Cận trên, cận trên đúng).** Cho $A\subset\mathbb{R}$ khác rỗng.
@@ -117,7 +117,7 @@ Cận dưới và cận dưới đúng $\inf A$ định nghĩa tương tự, đ�
 **Tiên đề về cận trên đúng (tính đầy đủ của $\mathbb{R}$).** Mọi tập con khác rỗng, bị chặn trên của $\mathbb{R}$ đều có cận trên đúng trong $\mathbb{R}$.
 </div>
 
-Tập số hữu tỉ $\mathbb{Q}$ không có tính chất này: tập $\{q\in\mathbb{Q}\mid q^2<2\}$ bị chặn trên nhưng "cận trên đúng" của nó là $\sqrt2\notin\mathbb{Q}$. Mọi định lý lớn của Giải tích 1 (giá trị trung gian, Weierstrass, hội tụ dãy đơn điệu) đều dựa vào tiên đề này.
+Tập số hữu tỉ $\mathbb{Q}$ không có tính chất này: tập $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace $ bị chặn trên nhưng "cận trên đúng" của nó là $\sqrt2\notin\mathbb{Q}$. Mọi định lý lớn của Giải tích 1 (giá trị trung gian, Weierstrass, hội tụ dãy đơn điệu) đều dựa vào tiên đề này.
 
 <div class="textbook-lemma" markdown="1">
 **Bổ đề 1 (Tiêu chuẩn ε cho sup).** Cho $s$ là một cận trên của $A$. Khi đó $s=\sup A$ khi và chỉ khi với mọi $\varepsilon>0$ tồn tại $x\in A$ sao cho $x>s-\varepsilon$.
@@ -130,7 +130,7 @@ Tập số hữu tỉ $\mathbb{Q}$ không có tính chất này: tập $\{q\in\m
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3.** Với $A=\{1-\tfrac1n\mid n\ge1\}$, chứng minh $\sup A=1$ và $\inf A=0$.
+**Ví dụ 3.** Với $A=\lbrace 1-\tfrac1n\mid n\ge1\rbrace $, chứng minh $\sup A=1$ và $\inf A=0$.
 
 - $1$ là cận trên vì $1-\tfrac1n<1$.
 - Cho $\varepsilon>0$. Chọn số nguyên $n>\tfrac1\varepsilon$, khi đó $\tfrac1n<\varepsilon$ nên $1-\tfrac1n>1-\varepsilon$. Theo Bổ đề 1, $\sup A=1$. Số 1 không thuộc $A$: sup không nhất thiết đạt được.
@@ -154,7 +154,7 @@ Sai số tuyệt đối cộng dồn, sai số tương đối vẫn là $10/200=
 **Mức cơ bản.**
 
 1. Giải $\lvert x+4\rvert<3$.
-2. Viết tập $\{x\mid \lvert x-7\rvert\le 0{,}5\}$ dưới dạng đoạn.
+2. Viết tập $\lbrace x\mid \lvert x-7\rvert\le 0{,}5\rbrace $ dưới dạng đoạn.
 
 <details>
 <summary>Đáp án</summary>
@@ -167,7 +167,7 @@ Sai số tuyệt đối cộng dồn, sai số tương đối vẫn là $10/200=
 **Mức vận dụng.**
 
 3. Giải $\lvert x-2\rvert>\lvert x+1\rvert$.
-4. Tìm $\sup$ và $\inf$ của $B=\{\tfrac{n}{n+1}\mid n\ge1\}$. Chúng có thuộc $B$ không?
+4. Tìm $\sup$ và $\inf$ của $B=\lbrace \tfrac{n}{n+1}\mid n\ge1\rbrace $. Chúng có thuộc $B$ không?
 
 <details>
 <summary>Đáp án</summary>
@@ -180,7 +180,7 @@ Sai số tuyệt đối cộng dồn, sai số tương đối vẫn là $10/200=
 **Mức nâng cao.**
 
 5. Chứng minh $\big\lvert\lvert a\rvert-\lvert b\rvert\big\rvert\le\lvert a-b\rvert$.
-6. Cho $A,B$ khác rỗng, bị chặn trên, và $A+B=\{a+b\mid a\in A,\ b\in B\}$. Chứng minh $\sup(A+B)=\sup A+\sup B$.
+6. Cho $A,B$ khác rỗng, bị chặn trên, và $A+B=\lbrace a+b\mid a\in A,\ b\in B\rbrace $. Chứng minh $\sup(A+B)=\sup A+\sup B$.
 
 <details>
 <summary>Gợi ý</summary>
