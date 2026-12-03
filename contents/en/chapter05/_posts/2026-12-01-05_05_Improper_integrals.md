@@ -106,9 +106,7 @@ Theorem 3 follows from theorem 2: for large $x$, $\tfrac L2g\le f\le2Lg$. Theore
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 5, priority): gabriel-horn. Rotate y = 1/x (x ≥ 1) about the x-axis: the volume π∫_1^∞ dx/x² = π is finite, but the surface area is ≥ 2π∫_1^∞ dx/x = ∞. 3D style. Render on the Mac, then embed with include reel.html src="gabriel-horn.mp4". -->
-
-The "Gabriel's horn" video will be added.
+{% include reel.html src="gabriel-horn.mp4" caption="Gabriel's horn: finite volume π but infinite surface area, plus the paint-thickness paradox resolved (silent video, about 2 minutes)." %}
 
 ## Applications
 

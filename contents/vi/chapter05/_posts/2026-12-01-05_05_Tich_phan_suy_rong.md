@@ -105,9 +105,7 @@ Nhớ: ở vô cùng, hàm phải giảm **nhanh hơn** $1/x$; gần 0, hàm ph�
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 5, ưu tiên): gabriel-horn. Quay y = 1/x (x ≥ 1) quanh trục hoành: thể tích π∫_1^∞ dx/x² = π hữu hạn, nhưng diện tích mặt ≥ 2π∫_1^∞ dx/x = ∞. Phong cách 3D. Render trên Mac, sau đó nhúng bằng include reel.html src="gabriel-horn.mp4". -->
-
-Video "Sừng Gabriel" sẽ được bổ sung.
+{% include reel.html src="gabriel-horn.mp4" caption="Sừng Gabriel: thể tích hữu hạn bằng π nhưng diện tích mặt vô hạn, cùng lời giải nghịch lý lớp sơn (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 
