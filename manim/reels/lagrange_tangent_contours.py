@@ -132,7 +132,7 @@ class LagrangeTangentContours(Scene):
             return gr
 
         lv = always_redraw(live)
-        cl = always_redraw(lambda: Text(f"c = {cc.get_value():.2f}", font=FONT, font_size=28, color=F_C).move_to([-2.7, -0.2, 0]))
+        cl = always_redraw(lambda: Text(f"c = {cc.get_value():.2f}", font=FONT, font_size=28, color=F_C).move_to([-2.9, 4.1, 0]))
         cline = always_redraw(lambda: DashedLine(PP(0, cc.get_value()), PP(2 * np.pi, cc.get_value()), dash_length=0.08,
                                                  color=F_C, stroke_width=1.6).set_opacity(0.8))
         self.add(lv, cl, cline)
@@ -160,7 +160,10 @@ class LagrangeTangentContours(Scene):
         def arrows_at(p, k=0.75):
             q = W(*p)
             gf, gg = gradf(p), gradg(p)
-            return VGroup(Arrow(q, q + k * S * np.array([*gf / np.linalg.norm(gf), 0]), buff=0, color=F_C, stroke_width=6,
+            nf = gf / np.linalg.norm(gf)
+            off = 0.09 * np.array([-nf[1], nf[0], 0])      # tách hai mũi tên song song cho dễ nhìn
+            qf, q = q + off, q - off
+            return VGroup(Arrow(qf, qf + k * S * np.array([*gf / np.linalg.norm(gf), 0]), buff=0, color=F_C, stroke_width=6,
                                 max_tip_length_to_length_ratio=0.25),
                           Arrow(q, q + 1.25 * k * S * np.array([*gg / np.linalg.norm(gg), 0]), buff=0, color=G_C, stroke_width=4,
                                 max_tip_length_to_length_ratio=0.2))
