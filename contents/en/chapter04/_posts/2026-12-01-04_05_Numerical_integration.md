@@ -93,7 +93,7 @@ $f\'\'=\dfrac2{x^3}\le2$ on $[1,2]$. Trapezoidal: $\lvert E_T\rvert\le\dfrac{2\c
 $f^{(4)}=\dfrac{24}{x^5}\le24$. Simpson: $\lvert E_S\rvert\le\dfrac{24}{180n^4}=\dfrac2{15n^4}<10^{-4}$ when $n^4>1334$, i.e. $n\ge7$; $n$ must be even, so $n=8$.
 </div>
 
-<!-- TODO New illustration (not yet in interactive_math): numerical-integration. Pick a function and n; compare left, midpoint, trapezoidal and Simpson; log-log plot of error against n with slopes −2 and −4. -->
+{% include interactive-frame.html path="interactives/chapter04/numerical-integration.html" title="Comparing the numerical rules" description="Left, midpoint, trapezoid and Simpson, with the error against n on log–log axes (UI in Vietnamese)." height="680px" %}
 
 ## Applications
 

@@ -101,7 +101,7 @@ Nhớ: ở vô cùng, hàm phải giảm **nhanh hơn** $1/x$; gần 0, hàm ph�
 - $\int_1^\infty\dfrac{\sin x}{x^2}\,dx$ hội tụ tuyệt đối: $\left\lvert\dfrac{\sin x}{x^2}\right\rvert\le\dfrac1{x^2}$.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): improper-integral. Kéo cận b ra xa, hiển thị ∫_1^b f và giới hạn; so sánh với 1/x^p, thanh trượt p qua ngưỡng 1. -->
+{% include interactive-frame.html path="interactives/chapter05/improper-integral.html" title="Tích phân suy rộng của 1/xᵖ" description="Kéo cận ra xa và kéo p qua ngưỡng 1." height="680px" %}
 
 ## Video ngắn
 

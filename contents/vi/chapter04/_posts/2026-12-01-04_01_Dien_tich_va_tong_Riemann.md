@@ -66,7 +66,7 @@ Tăng $n$:
 Cả ba cột tiến về $1/3$. Tổng giữa chính xác hơn hẳn với cùng $n$.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): riemann-sum. Chọn hàm, n, kiểu điểm mẫu (trái, phải, giữa, ngẫu nhiên); hiển thị các hình chữ nhật, giá trị tổng và sai số so với giá trị đúng. -->
+{% include interactive-frame.html path="interactives/chapter04/riemann-sum.html" title="Tổng Riemann" description="Chọn hàm, số đoạn n và kiểu điểm mẫu; so tổng với tích phân đúng." height="720px" %}
 
 ## Tính giới hạn bằng công thức tổng
 

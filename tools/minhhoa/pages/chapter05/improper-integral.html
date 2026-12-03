@@ -1,0 +1,49 @@
+<!--title:Tích phân suy rộng của 1/xᵖ-->
+<div class="ctl">
+  <label>Loại
+    <select id="t"><option value="inf">∫₁^b 1/xᵖ dx, cho b → ∞</option><option value="zero">∫ε^1 1/xᵖ dx, cho ε → 0⁺</option></select></label>
+  <label>p <input type="range" id="p" min="0.2" max="2.5" step="0.05" value="1.5"><output id="p_v"></output></label>
+  <label>Cận <input type="range" id="s" min="0" max="1" step="0.002" value="0.4"><output id="sv"></output></label>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> diện tích dưới $y=1/x^p$ đến cận đang chọn. <b>Phải:</b> giá trị tích phân theo cận. Tích phân suy rộng hội tụ khi đường bên phải tiến tới một đường nằm ngang.</p>
+<p>Trên $[1,\infty)$: hội tụ khi $p>1$, với giá trị $\dfrac{1}{p-1}$. Trên $(0,1]$: ngược lại, hội tụ khi $p<1$, với giá trị $\dfrac{1}{1-p}$. Tại $p=1$ cả hai đều phân kỳ, vì $\ln b\to\infty$ và $-\ln\varepsilon\to\infty$, dù rất chậm. Kéo $p$ qua ngưỡng 1 để thấy đường bên phải đổi từ có trần sang không có trần.</p>
+</div>
+<script>
+const P = new Plot('cv'), Q = new Plot('cv2', {xlabel: 'cận', ylabel: 'tích phân'});
+const prim = (p, u, v) => p === 1 ? Math.log(v / u) : (Math.pow(v, 1 - p) - Math.pow(u, 1 - p)) / (1 - p);
+function draw() {
+  const t = str('t'), p = Math.round(num('p') * 100) / 100, s = num('s'), f = x => Math.pow(x, -p);
+  if (t === 'inf') {
+    const b = Math.pow(10, s * 3) * 1 + 0.0001; el('sv').textContent = 'b = ' + fmt(b, 1);
+    const xb = Math.min(b, 60);
+    P.view(0, Math.max(10, Math.min(60, b * 1.2)), -0.1, 1.3); P.begin();
+    P.between(f, x => 0, 1, xb, {color: C.blue, alpha: 0.3});
+    P.fn(f, {color: C.ink, width: 2.5, a: 0.3});
+    const I = prim(p, 1, b), lim = p > 1 ? 1 / (p - 1) : Infinity;
+    Q.view(-0.1, 3.1, 0, Math.max(6, p > 1 ? lim * 1.4 : 8)); Q.xlabel = 'log₁₀ b'; Q.begin();
+    Q.fn(L => prim(p, 1, Math.pow(10, L)), {color: C.purple, width: 2.5, a: 0, b: 3.1});
+    if (p > 1) Q.hline(lim, {color: C.green, width: 1.5, dash: [5, 4]});
+    Q.dot(Math.log10(b), I, {color: C.red});
+    el('ro').innerHTML = `<span>∫₁^b = <b>${fmt(I, 5)}</b></span><span>Khi b → ∞: ${p > 1 ? `<span class="ok">hội tụ về ${fmt(lim, 5)}</span>` : '<span class="bad">phân kỳ (→ ∞)</span>'}</span>`;
+  } else {
+    const e = Math.pow(10, -s * 4); el('sv').textContent = 'ε = ' + fmt(e, 5);
+    P.view(-0.05, 1.3, -0.5, 12); P.begin();
+    P.between(f, x => 0, Math.max(e, 1e-4), 1, {color: C.blue, alpha: 0.3});
+    P.fn(f, {color: C.ink, width: 2.5, a: 1e-4, b: 1.3});
+    P.vline(e, {color: C.red, width: 1, dash: [3, 3]});
+    const I = prim(p, e, 1), lim = p < 1 ? 1 / (1 - p) : Infinity;
+    Q.view(-4.2, 0.1, 0, Math.max(6, p < 1 ? lim * 1.4 : 10)); Q.xlabel = 'log₁₀ ε'; Q.begin();
+    Q.fn(L => prim(p, Math.pow(10, L), 1), {color: C.purple, width: 2.5, a: -4.2, b: 0});
+    if (p < 1) Q.hline(lim, {color: C.green, width: 1.5, dash: [5, 4]});
+    Q.dot(Math.log10(e), I, {color: C.red});
+    el('ro').innerHTML = `<span>∫ε^1 = <b>${fmt(I, 5)}</b></span><span>Khi ε → 0⁺: ${p < 1 ? `<span class="ok">hội tụ về ${fmt(lim, 5)}</span>` : '<span class="bad">phân kỳ (→ ∞)</span>'}</span>`;
+  }
+}
+ui(draw);
+</script>

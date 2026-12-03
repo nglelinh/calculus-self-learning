@@ -61,7 +61,7 @@ Greedy algorithm: take positive terms until the sum exceeds $L$; then negative t
 The oscillations around $1.5$ shrink because the terms shrink.
 </div>
 
-<!-- TODO New illustration (not yet in interactive_math): rearrangement. Choose L with a slider; plot the partial sums of the greedy algorithm on the alternating harmonic series, oscillating around L. -->
+{% include interactive-frame.html path="interactives/chapter07/rearrangement.html" title="Rearranging to reach a sum L" description="Choose L; the greedy rearrangement drives the partial sums to L (UI in Vietnamese)." height="700px" %}
 
 <!-- REEL: riemann-rearrangement. Partial sums jump back and forth around the target L; change L and the same terms converge to a different number. -->
 

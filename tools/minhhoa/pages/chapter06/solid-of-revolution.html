@@ -1,0 +1,72 @@
+<!--title:Vật thể tròn xoay: phương pháp đĩa và vỏ trụ-->
+<!--plotly-->
+<div class="ctl">
+  <label>Hàm y = f(x) trên [a, b]
+    <select id="f"><option value="0">√x trên [0, 4]</option><option value="1">x² / 4 trên [0, 2]</option><option value="2">sin x + 0,2 trên [0, π]</option><option value="3">2 − x²/2 trên [0, 2]</option></select></label>
+  <label>Quay quanh
+    <select id="ax"><option value="x">trục Ox (đĩa)</option><option value="y">trục Oy (vỏ trụ)</option></select></label>
+  <label>Số lát n <input type="range" id="n" min="1" max="30" step="1" value="6" data-d="0"><output id="n_v"></output></label>
+  <label><input type="checkbox" id="sk" checked> Hiện mặt tròn xoay</label>
+</div>
+<div class="grid2">
+  <div id="p3" class="plotly"></div>
+  <canvas class="plot" id="cv" style="height:380px"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Quay quanh Ox, phương pháp đĩa:</b> mỗi lát là một đĩa bán kính $f(x_i^*)$ ($x_i^*$ là đầu trái của lát), dày $\Delta x$, thể tích $\pi f(x_i^*)^2\Delta x$. Tổng Riemann tiến tới $V=\pi\int_a^b f(x)^2\,dx$.</p>
+<p><b>Quay quanh Oy, phương pháp vỏ trụ:</b> mỗi lát là một vỏ trụ bán kính $x_i^*$, cao $f(x_i^*)$, dày $\Delta x$, thể tích $2\pi x_i^* f(x_i^*)\Delta x$. Tổng tiến tới $V=2\pi\int_a^b x f(x)\,dx$. Kéo chuột trên hình 3D để xoay, tăng $n$ để thấy tổng gần giá trị đúng.</p>
+</div>
+<script>
+const FS = [
+  {f: x => Math.sqrt(x), a: 0, b: 4}, {f: x => x * x / 4, a: 0, b: 2}, {f: x => Math.sin(x) + 0.2, a: 0, b: Math.PI}, {f: x => 2 - x * x / 2, a: 0, b: 2},
+];
+const P = new Plot('cv');
+const TH = Array.from({length: 33}, (_, k) => 2 * Math.PI * k / 32);
+let camera = null;
+function cyl(axis, r, h0, h1, color, op) { // side of a cylinder around the given axis
+  const xs = [], ys = [], zs = [];
+  [h0, h1].forEach(h => {
+    if (axis === 'x') { xs.push(TH.map(() => h)); ys.push(TH.map(t => r * Math.cos(t))); zs.push(TH.map(t => r * Math.sin(t))); }
+    else { xs.push(TH.map(t => r * Math.cos(t))); ys.push(TH.map(t => r * Math.sin(t))); zs.push(TH.map(() => h)); }
+  });
+  return {type: 'surface', x: xs, y: ys, z: zs, showscale: false, opacity: op, colorscale: [[0, color], [1, color]], hoverinfo: 'skip'};
+}
+function disk(axis, r, h, color) { // flat cap
+  const xs = [], ys = [], zs = [];
+  [0, r].forEach(rr => {
+    if (axis === 'x') { xs.push(TH.map(() => h)); ys.push(TH.map(t => rr * Math.cos(t))); zs.push(TH.map(t => rr * Math.sin(t))); }
+    else { xs.push(TH.map(t => rr * Math.cos(t))); ys.push(TH.map(t => rr * Math.sin(t))); zs.push(TH.map(() => h)); }
+  });
+  return {type: 'surface', x: xs, y: ys, z: zs, showscale: false, opacity: 0.9, colorscale: [[0, color], [1, color]], hoverinfo: 'skip'};
+}
+function draw() {
+  const F = FS[num('f')], f = F.f, a = F.a, b = F.b, n = num('n'), ax = str('ax'), dx = (b - a) / n;
+  let S = 0; const tr = [];
+  P.view(a - 0.3, b + 0.3, -0.3, 2.6); P.begin();
+  for (let i = 0; i < n; i++) {
+    const x0 = a + i * dx, xm = x0, r = f(xm);
+    P.rect(x0, 0, x0 + dx, r, {color: C.orange, fill: C.orange, alpha: 0.3, width: 1});
+    if (ax === 'x') { S += Math.PI * r * r * dx; tr.push(cyl('x', r, x0, x0 + dx, '#dd6b20', 0.85), disk('x', r, x0, '#f6ad55'), disk('x', r, x0 + dx, '#f6ad55')); }
+    else { S += 2 * Math.PI * xm * r * dx; tr.push(cyl('y', xm, 0, r, '#dd6b20', 0.55)); }
+  }
+  P.fn(f, {color: C.ink, width: 2.5, a: a, b: b});
+  if (ax === 'x') P.hline(0, {color: C.red, width: 2.5}); else P.vline(0, {color: C.red, width: 2.5});
+  if (el('sk').checked) {
+    const M = 40, xs = [], ys = [], zs = [];
+    for (let i = 0; i <= M; i++) {
+      const x = a + (b - a) * i / M, r = f(x);
+      if (ax === 'x') { xs.push(TH.map(() => x)); ys.push(TH.map(t => r * Math.cos(t))); zs.push(TH.map(t => r * Math.sin(t))); }
+      else { xs.push(TH.map(t => x * Math.cos(t))); ys.push(TH.map(t => x * Math.sin(t))); zs.push(TH.map(() => r)); }
+    }
+    tr.push({type: 'surface', x: xs, y: ys, z: zs, showscale: false, opacity: 0.25, colorscale: [[0, '#2b6cb0'], [1, '#2b6cb0']], hoverinfo: 'skip'});
+  }
+  const exact = ax === 'x' ? Math.PI * simpson(x => f(x) ** 2, a, b) : 2 * Math.PI * simpson(x => x * f(x), a, b);
+  const div = el('p3');
+  const layout = {margin: {l: 0, r: 0, t: 0, b: 0}, showlegend: false, scene: {aspectmode: 'data', xaxis: {title: 'x'}, yaxis: {title: ax === 'x' ? 'y' : 'z'}, zaxis: {title: ax === 'x' ? 'z' : 'y'}}};
+  if (div._fullLayout && div._fullLayout.scene) layout.scene.camera = div._fullLayout.scene.camera;
+  Plotly.react(div, tr, layout, {displayModeBar: false, responsive: true});
+  el('ro').innerHTML = `<span>Tổng Riemann (điểm đầu trái): <b>${fmt(S, 5)}</b></span><span>Thể tích đúng: <b>${fmt(exact, 5)}</b></span><span>Sai số: <b>${fmt(S - exact, 5)}</b></span>`;
+}
+ui(draw);
+</script>

@@ -1,0 +1,47 @@
+<!--title:Các tiêu chuẩn hội tụ cho chuỗi số dương-->
+<div class="ctl">
+  <label>Số hạng aₙ =
+    <select id="pre"><option value="1/n^p">1/nᵖ</option><option value="n/2^n">n/2ⁿ</option><option value="fact(n)/n^n">n!/nⁿ</option><option value="1/(n*log(n+1))">1/(n·ln(n+1))</option><option value="(2*n/(3*n+1))^n">(2n/(3n+1))ⁿ</option><option value="1/sqrt(n*n+1)">1/√(n² + 1)</option><option value="3^n/fact(n)">3ⁿ/n!</option><option value="custom">tự nhập…</option></select></label>
+  <label><input type="text" id="ex" value="1/n^p" size="16"></label>
+  <label>p <input type="range" id="p" min="0.3" max="3" step="0.05" value="2"><output id="p_v"></output></label>
+  <label>N <input type="range" id="N" min="5" max="200" step="1" value="60" data-d="0"><output id="N_v"></output></label>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> tổng riêng $S_N$ (tím) và các số hạng $a_n$ (cột xám). <b>Phải:</b> tỉ số $a_{n+1}/a_n$ (cam), căn bậc $n$ $\sqrt[n]{a_n}$ (xanh lá) và đường mức 1. Giới hạn nhỏ hơn 1 thì chuỗi hội tụ, lớn hơn 1 thì phân kỳ, bằng 1 thì hai tiêu chuẩn này không kết luận được.</p>
+<p>Khi tỉ số và căn đều tiến về 1 (như $1/n^p$), dùng so sánh: cột cuối readout là $a_n\cdot n^p$. Nếu nó tiến tới một số dương hữu hạn thì $\sum a_n$ cùng tính chất với $\sum 1/n^p$, hội tụ khi và chỉ khi $p>1$. Ô nhập dùng cú pháp JavaScript: <code>^</code>, <code>sqrt</code>, <code>log</code>, <code>fact(n)</code>, biến <code>n</code> và <code>p</code>.</p>
+</div>
+<script>
+function fact(n) { let r = 1; for (let k = 2; k <= n; k++) r *= k; return r; }
+const P = new Plot('cv', {xlabel: 'n', ylabel: 'Sₙ'}), Q = new Plot('cv2', {xlabel: 'n'});
+el('pre').addEventListener('input', () => { if (str('pre') !== 'custom') el('ex').value = str('pre'); });
+function compile(src) {
+  const js = src.replace(/\^/g, '**').replace(/\b(sqrt|log|exp|sin|cos|tan|abs|atan|PI|E)\b/g, 'Math.$1');
+  return new Function('n', 'p', 'fact', 'return (' + js + ');');
+}
+function draw() {
+  const N = num('N'), p = num('p'); let a;
+  try { const g = compile(str('ex')); a = n => g(n, p, fact); a(1); el('ex').style.borderColor = ''; } catch (e) { el('ex').style.borderColor = 'red'; return; }
+  const A = [], S = []; let s = 0;
+  for (let n = 1; n <= N + 1; n++) { const v = a(n); A.push(v); s += v; S.push(s); }
+  const smax = Math.max(...S.slice(0, N).filter(isFinite), 1);
+  P.view(0, N + 1, -0.05 * smax, smax * 1.15); P.begin();
+  for (let n = 1; n <= N; n++) P.rect(n - 0.4, 0, n + 0.4, A[n - 1], {color: '#a0aec0', fill: '#cbd5e0', alpha: 0.7, stroke: false});
+  P.path(S.slice(0, N).map((v, i) => [i + 1, v]), {color: C.purple, width: 2.5});
+  const R = [], T = [];
+  for (let n = 1; n <= N; n++) { R.push([n, A[n] / A[n - 1]]); T.push([n, Math.pow(A[n - 1], 1 / n)]); }
+  Q.view(0, N + 1, 0, 2); Q.begin();
+  Q.hline(1, {color: C.ink, width: 1.5, dash: [5, 4]});
+  Q.path(R.filter(q => isFinite(q[1])), {color: C.orange, width: 2.5}); Q.path(T.filter(q => isFinite(q[1])), {color: C.green, width: 2.5});
+  const r = R[N - 1][1], t = T[N - 1][1], cmp = A[N - 1] * Math.pow(N, p);
+  const h = Math.max(2, Math.floor(N / 2));
+  // heuristic: if |1 − value| keeps shrinking as n doubles, the limit is 1 and the test is inconclusive
+  const verdict = (x, xh) => Math.abs(1 - x) < 0.7 * Math.abs(1 - xh) || Math.abs(1 - x) < 0.01 ? '<span>dần về 1: chưa kết luận</span>' : x < 1 ? '<span class="ok">giới hạn &lt; 1: hội tụ</span>' : '<span class="bad">giới hạn &gt; 1: phân kỳ</span>';
+  el('ro').innerHTML = `<span>S<sub>${N}</sub> = <b>${fmt(S[N - 1], 6)}</b></span><span>a<sub>N+1</sub>/a<sub>N</sub> = <b>${fmt(r, 4)}</b> ${verdict(r, R[h - 1][1])}</span><span>ⁿ√aₙ = <b>${fmt(t, 4)}</b> ${verdict(t, T[h - 1][1])}</span><span>aₙ·nᵖ = <b>${fmt(cmp, 4)}</b> (p = ${fmt(p, 2)})</span>`;
+}
+ui(draw);
+</script>

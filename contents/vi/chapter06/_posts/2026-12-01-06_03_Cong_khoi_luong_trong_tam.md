@@ -97,7 +97,7 @@ với $\bar r$ là khoảng cách từ trọng tâm đến trục.
 
 Kiểm tra với ví dụ 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\int_0^1x^4\,dx$. Với hình xuyến (bài 06_01, bài tập 5): $V=2\pi R\cdot\pi r^2$, không cần tích phân.
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): centroid. Vẽ miền phẳng, chia thành lát mỏng có trọng lượng, hiển thị điểm cân bằng; kéo trục quay để minh hoạ định lý Pappus. -->
+{% include interactive-frame.html path="interactives/chapter06/centroid.html" title="Trọng tâm và định lý Pappus" description="Kéo điểm tựa tìm chỗ cân bằng; kéo trục quay để kiểm tra Pappus." height="760px" %}
 
 ## Ứng dụng
 

@@ -61,7 +61,7 @@ Thuật toán tham lam: lấy các số hạng dương cho đến khi tổng vư
 Các dao động quanh $1.5$ nhỏ dần vì các số hạng nhỏ dần.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): rearrangement. Chọn L bằng thanh trượt; vẽ tổng riêng của thuật toán tham lam trên chuỗi điều hoà đan dấu, dao động quanh L. -->
+{% include interactive-frame.html path="interactives/chapter07/rearrangement.html" title="Sắp xếp lại để được tổng L" description="Chọn L, thuật toán tham lam đưa tổng riêng về L." height="700px" %}
 
 <!-- REEL: riemann-rearrangement. Tổng riêng nhảy qua lại quanh mục tiêu L; đổi L thì cùng các số hạng hội tụ đến số khác. -->
 

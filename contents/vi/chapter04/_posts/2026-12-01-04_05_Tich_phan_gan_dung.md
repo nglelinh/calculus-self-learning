@@ -93,7 +93,7 @@ $f\'\'=\dfrac2{x^3}\le2$ trên $[1,2]$. Hình thang: $\lvert E_T\rvert\le\dfrac{
 $f^{(4)}=\dfrac{24}{x^5}\le24$. Simpson: $\lvert E_S\rvert\le\dfrac{24}{180n^4}=\dfrac2{15n^4}<10^{-4}$ khi $n^4>1334$, tức $n\ge7$; $n$ phải chẵn nên $n=8$.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): numerical-integration. Chọn hàm và n; so sánh trái, giữa, hình thang, Simpson; đồ thị log-log sai số theo n với độ dốc −2 và −4. -->
+{% include interactive-frame.html path="interactives/chapter04/numerical-integration.html" title="So sánh các công thức gần đúng" description="Trái, giữa, hình thang, Simpson và sai số theo n trên thang log–log." height="680px" %}
 
 ## Ứng dụng
 

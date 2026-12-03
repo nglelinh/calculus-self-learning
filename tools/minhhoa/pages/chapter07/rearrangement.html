@@ -1,0 +1,31 @@
+<!--title:Sắp xếp lại chuỗi điều hoà đan dấu-->
+<div class="ctl">
+  <label>Tổng mong muốn L <input type="range" id="L" min="-2" max="3" step="0.01" value="1.5"><output id="L_v"></output></label>
+  <label>Số số hạng <input type="range" id="N" min="20" max="3000" step="10" value="300" data-d="0"><output id="N_v"></output></label>
+  <label><input type="checkbox" id="orig" checked> Hiện thứ tự gốc</label>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Chuỗi $1-\tfrac12+\tfrac13-\tfrac14+\dots$ hội tụ về $\ln 2\approx 0{,}693$ (đường xám) nhưng không hội tụ tuyệt đối. Thuật toán tham lam: lấy các số hạng dương $1, \tfrac13, \tfrac15, \dots$ cho tới khi tổng vượt $L$, rồi lấy các số hạng âm $-\tfrac12, -\tfrac14, \dots$ cho tới khi tổng xuống dưới $L$, cứ thế lặp lại.</p>
+<p>Mỗi số hạng được dùng đúng một lần, và vì số hạng tiến về 0 nên dao động quanh $L$ ngày càng nhỏ: chuỗi sắp xếp lại hội tụ về $L$ (định lý Riemann). Với chuỗi hội tụ tuyệt đối thì mọi cách sắp xếp cho cùng một tổng.</p>
+</div>
+<script>
+const P = new Plot('cv', {xlabel: 'số số hạng', ylabel: 'tổng riêng'});
+function draw() {
+  const L = num('L'), N = num('N');
+  let s = 0, pos = 1, neg = 2, np = 0, nn = 0; const pts = [[0, 0]];
+  for (let k = 1; k <= N; k++) {
+    if (s <= L) { s += 1 / pos; pos += 2; np++; } else { s -= 1 / neg; neg += 2; nn++; }
+    pts.push([k, s]);
+  }
+  P.view(0, N, Math.min(-0.3, L - 0.6), Math.max(1.3, L + 0.6)); P.begin();
+  P.hline(Math.LN2, {color: C.gray, width: 1.5, dash: [5, 4]});
+  P.hline(L, {color: C.red, width: 1.5, dash: [5, 4]});
+  if (el('orig').checked) { const o = []; let t = 0; for (let k = 1; k <= N; k++) { t += (k % 2 ? 1 : -1) / k; o.push([k, t]); } P.path(o, {color: '#a0aec0', width: 1.5}); }
+  P.path(pts, {color: C.blue, width: 1.8});
+  P.text('L', 0, L, {dx: 4, dy: -4, color: C.red, bold: true}); P.text('ln 2', N, Math.LN2, {dx: -32, dy: -4, color: C.gray});
+  el('ro').innerHTML = `<span>Tổng sau ${N} số hạng: <b>${fmt(s, 6)}</b></span><span>Chênh với L: <b>${fmt(s - L, 6)}</b></span><span>Đã dùng <b>${np}</b> số hạng dương, <b>${nn}</b> số hạng âm</span>`;
+}
+ui(draw);
+</script>

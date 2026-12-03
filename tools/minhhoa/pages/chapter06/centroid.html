@@ -1,0 +1,52 @@
+<!--title:Trọng tâm miền phẳng và định lý Pappus-->
+<div class="ctl">
+  <label>Miền
+    <select id="f"><option value="0">dưới y = √x, 0 ≤ x ≤ 4</option><option value="1">nửa hình tròn bán kính 2</option><option value="2">tam giác vuông</option><option value="3">giữa y = x² và y = 2x</option></select></label>
+  <label>Số lát n <input type="range" id="n" min="2" max="40" step="1" value="8" data-d="0"><output id="n_v"></output></label>
+  <label>Điểm tựa p <input type="range" id="p" min="-3" max="5" step="0.01" value="1"><output id="p_v"></output></label>
+  <label>Trục quay x = c <input type="range" id="c" min="-4" max="7" step="0.05" value="-1.5"><output id="c_v"></output></label>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Mỗi lát dọc có khối lượng tỉ lệ với diện tích của nó (mật độ đều). Đặt miền lên một điểm tựa tại $x=p$: tổng mômen $\sum (x_i-p)\,m_i$ cho biết miền nghiêng về bên nào. Miền cân bằng khi $p=\bar x=\dfrac{\int x\,(f-g)\,dx}{A}$. Kéo điểm tựa (tam giác đen) để tìm chỗ cân.</p>
+<p><b>Pappus:</b> quay miền quanh trục $x=c$ (đường đỏ, không cắt miền) thì thể tích bằng diện tích nhân quãng đường trọng tâm đi được: $V = A\cdot 2\pi d$, với $d$ là khoảng cách từ trọng tâm tới trục. Readout so sánh với thể tích tính bằng vỏ trụ.</p>
+</div>
+<script>
+const FS = [
+  {f: x => Math.sqrt(x), g: x => 0, a: 0, b: 4, v: [-4.5, 7.5, -1.2, 3.2]},
+  {f: x => Math.sqrt(Math.max(0, 4 - x * x)), g: x => 0, a: -2, b: 2, v: [-4.5, 7.5, -1.2, 3.2]},
+  {f: x => 3 - 1.5 * x, g: x => 0, a: 0, b: 2, v: [-4.5, 7.5, -1.2, 3.6]},
+  {f: x => 2 * x, g: x => x * x, a: 0, b: 2, v: [-4.5, 7.5, -0.8, 4.4]},
+];
+const P = new Plot('cv');
+function draw() {
+  const F = FS[num('f')], n = num('n'), dx = (F.b - F.a) / n, h = x => F.f(x) - F.g(x);
+  const A = simpson(h, F.a, F.b, 2000), xb = simpson(x => x * h(x), F.a, F.b, 2000) / A, yb = simpson(x => (F.f(x) ** 2 - F.g(x) ** 2) / 2, F.a, F.b, 2000) / A;
+  const p = num('p'), c = num('c');
+  P.view(...F.v); P.begin();
+  let M = 0;
+  for (let i = 0; i < n; i++) {
+    const x0 = F.a + i * dx, xm = x0 + dx / 2, m = h(xm) * dx;
+    M += (xm - p) * m;
+    P.rect(x0, F.g(xm), x0 + dx, F.f(xm), {color: xm < p ? C.blue : C.orange, fill: xm < p ? '#90cdf4' : '#fbd38d', alpha: 0.6, width: 1});
+  }
+  P.fn(F.f, {color: C.ink, width: 2, a: F.a, b: F.b}); P.fn(F.g, {color: C.ink, width: 2, a: F.a, b: F.b});
+  // seesaw: board tilts with the moment
+  const ang = Math.max(-0.2, Math.min(0.2, M * 0.08)), y0 = P.ymin + 0.35, half = (F.b - F.a) / 2 + 0.6, yb0 = y0 + 0.25;
+  P.seg(p - half * Math.cos(ang), yb0 + half * Math.sin(ang), p + half * Math.cos(ang), yb0 - half * Math.sin(ang), {color: '#8b5a2b', width: 4});
+  P.path([[p, y0 + 0.22], [p - 0.18, y0 - 0.15], [p + 0.18, y0 - 0.15]], {color: C.ink, fill: C.ink, close: true, alpha: 1});
+  // Pappus axis
+  const inside = c > F.a + 1e-9 && c < F.b - 1e-9;
+  P.vline(c, {color: C.red, width: 2, dash: inside ? [3, 3] : []});
+  P.arrow(c, yb, xb, yb, {color: C.red, width: 1.5});
+  P.dot(xb, yb, {color: C.red, r: 7});
+  P.text('G', xb, yb, {dx: 8, dy: -8, bold: true, color: C.red});
+  const Vp = A * 2 * Math.PI * Math.abs(xb - c), Vs = 2 * Math.PI * simpson(x => Math.abs(x - c) * h(x), F.a, F.b, 2000);
+  el('ro').innerHTML = `<span>Diện tích A = <b>${fmt(A, 4)}</b></span><span>Trọng tâm G = <b>(${fmt(xb, 4)}; ${fmt(yb, 4)})</b></span>` +
+    `<span>Mômen quanh p: <b>${fmt(M, 3)}</b> ${Math.abs(M) < 0.02 ? '<span class="ok">cân bằng</span>' : M > 0 ? '(nghiêng phải)' : '(nghiêng trái)'}</span>` +
+    `<span>Pappus: A·2πd = <b>${fmt(Vp, 4)}</b></span><span>Vỏ trụ: <b>${fmt(Vs, 4)}</b> ${inside ? '<span class="bad">trục cắt miền, Pappus không áp dụng</span>' : ''}</span>`;
+}
+draggable(P, () => [{x: num('p'), y: P.ymin + 0.2, set: x => { el('p').value = clamp(x, -3, 5); el('p').dispatchEvent(new Event('input')); }}, {x: num('c'), y: (P.ymin + P.ymax) / 2, set: x => { el('c').value = clamp(x, -4, 7); el('c').dispatchEvent(new Event('input')); }}], () => {});
+ui(draw);
+</script>

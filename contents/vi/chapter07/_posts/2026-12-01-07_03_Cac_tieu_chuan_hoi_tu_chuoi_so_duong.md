@@ -96,7 +96,7 @@ Với chuỗi $p$, $\tfrac{a_{n+1}}{a_n}=\left(\tfrac n{n+1}\right)^p\to1$ với
 5. Số hạng là $f(n)$ với $f$ dễ lấy tích phân (như $\tfrac1{n\ln n}$)? Tiêu chuẩn tích phân.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): series-tests. Nhập số hạng tổng quát; hiển thị tổng riêng, tỉ số a_{n+1}/a_n, căn bậc n, so sánh với 1/n^p và kết luận. -->
+{% include interactive-frame.html path="interactives/chapter07/series-tests.html" title="Các tiêu chuẩn hội tụ" description="Tổng riêng, tỉ số, căn bậc n và so sánh với 1/nᵖ." height="700px" %}
 
 ## Ứng dụng
 

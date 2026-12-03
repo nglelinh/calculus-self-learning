@@ -87,7 +87,7 @@ $$V=\pi\int_{-R}^R(R^2-x^2)\,dx=\pi\Big[R^2x-\tfrac{x^3}3\Big]_{-R}^R=\frac43\pi
 Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính ngoài $\sqrt y$, bán kính trong $y$, nên $V=\pi\int_0^1(y-y^2)\,dy=\tfrac\pi6$. Khớp.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): solid-of-revolution. Chọn hàm và trục quay; dựng vật thể 3D bằng đĩa hoặc vỏ trụ, thanh trượt số lát, hiển thị tổng Riemann của thể tích. -->
+{% include interactive-frame.html path="interactives/chapter06/solid-of-revolution.html" title="Vật thể tròn xoay" description="Dựng vật thể bằng đĩa hoặc vỏ trụ, tăng số lát để tổng gần thể tích đúng." height="720px" %}
 
 ## Video ngắn
 

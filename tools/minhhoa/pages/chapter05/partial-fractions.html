@@ -1,0 +1,60 @@
+<!--title:Phân tích thành phân thức đơn giản-->
+<div class="ctl">
+  <span>Tử số P(x) = d·x³ + a·x² + b·x + c:</span>
+  <label>d <input type="number" id="d" value="0" step="1"></label>
+  <label>a <input type="number" id="a" value="1" step="1"></label>
+  <label>b <input type="number" id="b" value="0" step="1"></label>
+  <label>c <input type="number" id="c" value="5" step="1"></label>
+</div>
+<div class="ctl">
+  <span>Mẫu số Q(x) = (x − r₁)(x − r₂)(x − r₃):</span>
+  <label>r₁ <input type="number" id="r1" value="-1" step="1"></label>
+  <label>r₂ <input type="number" id="r2" value="1" step="1"></label>
+  <label>r₃ <input type="number" id="r3" value="2" step="1"></label>
+</div>
+<div class="grid2">
+  <div id="steps" style="font-size:14px"></div>
+  <canvas class="plot" id="cv"></canvas>
+</div>
+<div class="note">
+<p>Các bước: (1) nếu bậc tử $\ge$ bậc mẫu thì chia đa thức trước; (2) phân tích mẫu thành nhân tử; (3) viết $\dfrac{R(x)}{Q(x)}=\dfrac{A}{x-r_1}+\dfrac{B}{x-r_2}+\dfrac{C}{x-r_3}$; (4) tìm hệ số: nhân hai vế với $x-r_1$ rồi thay $x=r_1$ cho $A=\dfrac{R(r_1)}{(r_1-r_2)(r_1-r_3)}$, tương tự cho $B, C$.</p>
+<p>Đồ thị: đường đen là phân thức ban đầu, các đường màu là từng phân thức đơn giản. Cộng chúng lại (cùng phần đa thức) được đúng đường đen. Mẫu ở đây có ba nghiệm phân biệt; nghiệm trùng cần thêm các hạng tử $\dfrac{B}{(x-r)^2}$.</p>
+</div>
+<script>
+const P = new Plot('cv');
+const sgn = (v, first) => (v < 0 ? (first ? '−' : ' − ') : (first ? '' : ' + ')) + fmt(Math.abs(v), 4);
+function poly(cs) { // [c0, c1, c2, c3] -> string
+  const t = []; for (let k = cs.length - 1; k >= 0; k--) { const v = cs[k]; if (Math.abs(v) < 1e-12) continue; const mon = k === 0 ? '' : k === 1 ? 'x' : 'x' + '⁰¹²³'[k]; const coef = Math.abs(v) === 1 && k > 0 ? '' : fmt(Math.abs(v), 4); t.push((v < 0 ? (t.length ? ' − ' : '−') : (t.length ? ' + ' : '')) + coef + mon); }
+  return t.length ? t.join('') : '0';
+}
+function draw() {
+  const d = num('d'), a = num('a'), b = num('b'), c = num('c'), r = [num('r1'), num('r2'), num('r3')];
+  // Q = x³ − s1 x² + s2 x − s3
+  const s1 = r[0] + r[1] + r[2], s2 = r[0] * r[1] + r[0] * r[2] + r[1] * r[2], s3 = r[0] * r[1] * r[2];
+  const Q = [-s3, s2, -s1, 1], Pc = [c, b, a, d];
+  const q = d, R = [c - q * Q[0], b - q * Q[1], a - q * Q[2]]; // remainder of degree ≤ 2
+  const Rv = x => R[0] + R[1] * x + R[2] * x * x, Qv = x => (x - r[0]) * (x - r[1]) * (x - r[2]);
+  let h = `<p><b>1. Chia đa thức.</b> ${d !== 0 ? `Bậc tử bằng 3 = bậc mẫu nên chia: P(x) = ${fmt(q, 4)}·Q(x) + (${poly(R)}).` : 'Bậc tử nhỏ hơn bậc mẫu, không cần chia.'}</p>`;
+  h += `<p><b>2. Mẫu số.</b> Q(x) = ${poly(Q)} = (x ${sgn(-r[0])})(x ${sgn(-r[1])})(x ${sgn(-r[2])})</p>`.replace(/\(x  ?\+ 0\)/g, 'x');
+  if (r[0] === r[1] || r[0] === r[2] || r[1] === r[2]) {
+    el('steps').innerHTML = h + '<p class="bad">Mẫu có nghiệm trùng. Hãy chọn r₁, r₂, r₃ khác nhau (với nghiệm trùng cần dạng A/(x − r) + B/(x − r)²).</p>';
+    P.view(-4, 4, -6, 6); P.begin(); return;
+  }
+  const A = r.map((ri, i) => Rv(ri) / r.filter((_, j) => j !== i).reduce((p, rj) => p * (ri - rj), 1));
+  const L = ['A', 'B', 'C'];
+  h += `<p><b>3. Dạng cần tìm.</b> ${poly(R)} chia Q(x) = A/(x − r₁) + B/(x − r₂) + C/(x − r₃)</p>`;
+  h += '<p><b>4. Thay nghiệm (che nhân tử).</b><br>' + r.map((ri, i) => `x = ${fmt(ri)}: ${L[i]} = R(${fmt(ri)}) / ${r.filter((_, j) => j !== i).map(rj => `(${fmt(ri)} − ${fmt(rj)})`).join('')} = ${fmt(Rv(ri), 4)} / ${fmt(r.filter((_, j) => j !== i).reduce((p, rj) => p * (ri - rj), 1), 4)} = <b>${fmt(A[i], 4)}</b>`).join('<br>') + '</p>';
+  const terms = r.map((ri, i) => `${fmt(A[i], 4)}/(x ${sgn(-ri)})`).join(' + ').replace(/\+ −/g, '− ');
+  h += `<p><b>Kết quả.</b> P(x)/Q(x) = ${q !== 0 ? fmt(q, 4) + ' + ' : ''}${terms}</p>`;
+  const integ = r.map((ri, i) => `${fmt(A[i], 4)}·ln|x ${sgn(-ri)}|`).join(' + ').replace(/\+ −/g, '− ');
+  h += `<p><b>Tích phân.</b> ∫ P/Q dx = ${q !== 0 ? fmt(q, 4) + 'x + ' : ''}${integ} + C</p>`;
+  el('steps').innerHTML = h;
+  const lo = Math.min(...r) - 2, hi = Math.max(...r) + 2;
+  P.view(lo, hi, -8, 8); P.begin();
+  r.forEach(ri => P.vline(ri, {color: '#cbd5e0', width: 1, dash: [4, 4]}));
+  const cols = [C.red, C.green, C.orange];
+  r.forEach((ri, i) => P.fn(x => A[i] / (x - ri), {color: cols[i], width: 1.8, dash: [6, 4]}));
+  P.fn(x => (Pc[0] + Pc[1] * x + Pc[2] * x * x + Pc[3] * x ** 3) / Qv(x), {color: C.ink, width: 2.5});
+}
+ui(draw);
+</script>

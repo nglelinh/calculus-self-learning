@@ -97,7 +97,7 @@ where $\bar r$ is the distance from the centroid to the axis.
 
 Check with example 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\int_0^1x^4\,dx$. For the torus (lesson 06_01, exercise 5): $V=2\pi R\cdot\pi r^2$, with no integration.
 
-<!-- TODO New illustration (not yet in interactive_math): centroid. Draw a plane region, cut it into weighted thin slices and show the balance point; drag the axis of rotation to illustrate Pappus's theorem. -->
+{% include interactive-frame.html path="interactives/chapter06/centroid.html" title="Centroids and the theorem of Pappus" description="Drag the fulcrum to find the balance point; drag the axis to check Pappus (UI in Vietnamese)." height="760px" %}
 
 ## Applications
 

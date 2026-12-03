@@ -1,0 +1,46 @@
+<!--title:Tổng Riemann-->
+<div class="ctl">
+  <label>Hàm
+    <select id="f"><option value="0">x²</option><option value="1">sin x + 1,5</option><option value="2">eˣ / 3</option><option value="3">√x</option><option value="4">x³ − 3x + 3</option></select></label>
+  <label>a <input type="range" id="a" min="-2" max="2" step="0.1" value="0"><output id="a_v"></output></label>
+  <label>b <input type="range" id="b" min="0.5" max="4" step="0.1" value="2"><output id="b_v"></output></label>
+  <label>n <input type="range" id="n" min="1" max="100" step="1" value="6" data-d="0"><output id="n_v"></output></label>
+  <label>Điểm mẫu
+    <select id="m"><option value="l">đầu trái</option><option value="r">đầu phải</option><option value="c">trung điểm</option><option value="x">ngẫu nhiên</option><option value="lo">nhỏ nhất (tổng dưới)</option><option value="hi">lớn nhất (tổng trên)</option></select></label>
+  <button class="alt" id="rnd">Gieo lại</button>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Chia $[a,b]$ thành $n$ đoạn bằng nhau, độ rộng $\Delta x=(b-a)/n$. Trên mỗi đoạn chọn một điểm mẫu $x_i^*$ và dựng hình chữ nhật cao $f(x_i^*)$. Tổng Riemann là $\sum f(x_i^*)\,\Delta x$; phần dưới trục hoành được tính âm (tô đỏ).</p>
+<p>Tăng $n$: dù chọn điểm mẫu kiểu nào, tổng cũng tiến tới cùng một số, đó là $\int_a^b f(x)\,dx$. Tổng dưới và tổng trên kẹp tích phân ở giữa; với điểm mẫu trung điểm, sai số giảm nhanh hơn hẳn.</p>
+</div>
+<script>
+const FS = [
+  {f: x => x * x, lo: -9}, {f: x => Math.sin(x) + 1.5, lo: -9}, {f: x => Math.exp(x) / 3, lo: -9}, {f: x => x >= 0 ? Math.sqrt(x) : NaN, lo: 0}, {f: x => x ** 3 - 3 * x + 3, lo: -9},
+];
+const P = new Plot('cv');
+let seed = [];
+function rnd(i) { while (seed.length <= i) seed.push(Math.random()); return seed[i]; }
+function draw() {
+  const F = FS[num('f')], n = num('n'), m = str('m');
+  let a = Math.max(num('a'), F.lo), b = num('b'); if (b <= a + 0.05) b = a + 0.1;
+  const f = F.f, dx = (b - a) / n;
+  let ymax = 0, ymin = 0; for (let i = 0; i <= 200; i++) { const y = f(a - 0.5 + (b - a + 1) * i / 200); if (isFinite(y)) { ymax = Math.max(ymax, y); ymin = Math.min(ymin, y); } }
+  P.view(a - 0.5, b + 0.5, ymin - 0.15 * (ymax - ymin + 1), ymax + 0.15 * (ymax - ymin + 1)); P.begin();
+  let S = 0;
+  for (let i = 0; i < n; i++) {
+    const x0 = a + i * dx, x1 = x0 + dx; let xs;
+    if (m === 'l') xs = x0; else if (m === 'r') xs = x1; else if (m === 'c') xs = x0 + dx / 2; else if (m === 'x') xs = x0 + rnd(i) * dx;
+    else { let best = x0, bv = f(x0); for (let k = 1; k <= 40; k++) { const t = x0 + dx * k / 40, v = f(t); if (m === 'lo' ? v < bv : v > bv) { bv = v; best = t; } } xs = best; }
+    const y = f(xs); S += y * dx;
+    P.rect(x0, 0, x1, y, {color: y >= 0 ? C.blue : C.red, fill: y >= 0 ? '#90cdf4' : '#feb2b2', alpha: 0.55, width: n > 40 ? 0.5 : 1});
+    if (n <= 40) P.dot(xs, y, {color: C.orange, r: 3});
+  }
+  P.fn(f, {color: C.ink, width: 2.5});
+  const I = simpson(f, a, b, 2000);
+  el('ro').innerHTML = `<span>Δx = <b>${fmt(dx, 4)}</b></span><span>Tổng Riemann = <b>${fmt(S, 6)}</b></span><span>Tích phân đúng ≈ <b>${fmt(I, 6)}</b></span><span>Sai số = <b>${fmt(S - I, 6)}</b></span>`;
+}
+el('rnd').onclick = () => { seed = []; draw(); };
+ui(draw);
+</script>

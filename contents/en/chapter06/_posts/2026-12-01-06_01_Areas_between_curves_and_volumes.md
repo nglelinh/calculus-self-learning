@@ -87,7 +87,7 @@ $$V=\pi\int_{-R}^R(R^2-x^2)\,dx=\pi\Big[R^2x-\tfrac{x^3}3\Big]_{-R}^R=\frac43\pi
 Check the second with washers in $y$: for $y\in[0,1]$ the outer radius is $\sqrt y$ and the inner radius $y$, so $V=\pi\int_0^1(y-y^2)\,dy=\tfrac\pi6$. It matches.
 </div>
 
-<!-- TODO New illustration (not yet in interactive_math): solid-of-revolution. Pick a function and an axis; build the 3D solid from discs or shells, with a slider for the number of slices and the Riemann sum of the volume. -->
+{% include interactive-frame.html path="interactives/chapter06/solid-of-revolution.html" title="Solids of revolution" description="Build the solid from disks or shells and add slices until the sum approaches the volume (UI in Vietnamese)." height="720px" %}
 
 ## Short video
 

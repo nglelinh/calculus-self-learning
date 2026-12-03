@@ -73,7 +73,7 @@ $$\int\frac{x^2+1}{x(x-1)^2}\,dx=\ln\lvert x\rvert-\frac2{x-1}+C .$$
 - $\displaystyle\int\frac{x^3}{x^2+1}\,dx$: chia được $x-\dfrac x{x^2+1}$, nên tích phân bằng $\dfrac{x^2}2-\dfrac12\ln(x^2+1)+C$.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): partial-fractions. Nhập phân thức, hiển thị từng bước: chia đa thức, phân tích mẫu, hệ thức tìm hệ số, đồ thị phân thức và các số hạng. -->
+{% include interactive-frame.html path="interactives/chapter05/partial-fractions.html" title="Phân tích thành phân thức đơn giản" description="Đổi tử số và các nghiệm của mẫu, xem từng bước tìm hệ số." height="760px" %}
 
 ## Ứng dụng
 
