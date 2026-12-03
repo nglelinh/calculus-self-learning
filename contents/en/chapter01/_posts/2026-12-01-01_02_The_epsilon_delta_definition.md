@@ -105,9 +105,7 @@ Suppose the limit were $L$. Take $\varepsilon=1$. For any $\delta>0$ the points 
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 1, priority): epsilon-delta-game. One player offers an ε band around L, the other answers with δ; the ε band shrinks and δ follows. Render on the Mac, then embed with include reel.html src="epsilon-delta-game.mp4". -->
-
-The "ε–δ game" video will be added.
+{% include reel.html src="epsilon-delta-game.mp4" caption="The ε–δ game for x² at 2: each round ε shrinks and δ follows; for a jump no δ wins (silent video, about 2 minutes)." %}
 
 ## Applications
 

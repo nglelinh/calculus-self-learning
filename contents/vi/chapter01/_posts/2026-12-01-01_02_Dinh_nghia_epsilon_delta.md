@@ -105,9 +105,7 @@ Giả sử giới hạn là $L$. Chọn $\varepsilon=1$. Với mọi $\delta>0$,
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 1, ưu tiên): epsilon-delta-game. Người chơi đưa ra dải ε quanh L, đối thủ đáp lại bằng δ; dải ε co dần, δ co theo. Render trên Mac, rồi nhúng bằng include reel.html src="epsilon-delta-game.mp4". -->
-
-Video "trò chơi ε–δ" sẽ được bổ sung.
+{% include reel.html src="epsilon-delta-game.mp4" caption="Trò chơi ε–δ với x² tại 2: mỗi vòng ε nhỏ hơn, δ co theo; hàm nhảy thì không δ nào thắng (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 
