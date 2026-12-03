@@ -116,9 +116,7 @@ With $\Delta t=10$: $L_5=10(0+6+10+13+15)=440$ m, $R_5=10(6+10+13+15+16)=600$ m.
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 4, priority): riemann-sums. Increase n from 4 to a few thousand; the rectangles fill in the shaded region; compare left, right and midpoint sums. Render on the Mac, then embed with include reel.html src="riemann-sums.mp4". -->
-
-The "Riemann sums" video will be added.
+{% include reel.html src="riemann-sums.mp4" caption="Left, right and midpoint Riemann sums of x² on [0, 2] for n from 4 to 2048, converging to 8/3 (silent video, about 2 minutes)." %}
 
 ## Applications
 

@@ -116,9 +116,7 @@ Với $\Delta t=10$: $L_5=10(0+6+10+13+15)=440$ m, $R_5=10(6+10+13+15+16)=600$ m
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 4, ưu tiên): riemann-sums. Tăng n từ 4 đến vài nghìn, các hình chữ nhật mịn dần thành vùng tô; so sánh tổng trái, phải, giữa. Render trên Mac, sau đó nhúng bằng include reel.html src="riemann-sums.mp4". -->
-
-Video "Tổng Riemann" sẽ được bổ sung.
+{% include reel.html src="riemann-sums.mp4" caption="Tổng Riemann trái, phải, giữa của x² trên [0, 2] với n từ 4 tới 2048, hội tụ về 8/3 (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 

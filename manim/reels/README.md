@@ -25,3 +25,4 @@ Dựng nhanh trên sg1 (12 nhân): `render_chunks.sh` dựng song song theo đo�
 ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 6`. Nén: `BLOOM_VF`, `-crf 24 -preset medium`.
 | `secant_to_tangent.py` | `SecantToTangent` | `secant-to-tangent.mp4` (2:10, không lời) | 02_01 |
 | `newton_method.py` | `NewtonMethod` | `newton-method.mp4` (2:00, không lời) | 03_05 |
+| `riemann_sums.py` | `RiemannSums` | `riemann-sums.mp4` (2:00, không lời) | 04_01 |
