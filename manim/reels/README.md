@@ -27,3 +27,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `newton_method.py` | `NewtonMethod` | `newton-method.mp4` (2:00, không lời) | 03_05 |
 | `riemann_sums.py` | `RiemannSums` | `riemann-sums.mp4` (2:00, không lời) | 04_01 |
 | `gabriel_horn.py` | `GabrielHorn` | `gabriel-horn.mp4` (2:01, không lời) | 05_05 |
+| `solids_of_revolution.py` | `SolidsOfRevolution` | `solids-of-revolution.mp4` (2:03, không lời) | 06_01 |

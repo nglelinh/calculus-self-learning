@@ -91,9 +91,7 @@ Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 6, ưu tiên): solids-of-revolution. Một đường cong quay quanh trục, dựng vật thể bằng các đĩa mỏng rồi so với vỏ trụ (3D, camera quay). Render trên Mac, sau đó nhúng bằng include reel.html src="solids-of-revolution.mp4". -->
-
-Video "Vật thể tròn xoay" sẽ được bổ sung.
+{% include reel.html src="solids-of-revolution.mp4" caption="Vật thể tròn xoay của y = √x trên [0, 4]: cắt thành đĩa hay cuộn thành vỏ trụ đều ra 8π (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 

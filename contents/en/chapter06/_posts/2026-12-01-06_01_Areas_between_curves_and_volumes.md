@@ -91,9 +91,7 @@ Check the second with washers in $y$: for $y\in[0,1]$ the outer radius is $\sqrt
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 6, priority): solids-of-revolution. A curve rotates about an axis; build the solid from thin discs, then compare with shells (3D, rotating camera). Render on the Mac, then embed with include reel.html src="solids-of-revolution.mp4". -->
-
-The "Solids of revolution" video will be added.
+{% include reel.html src="solids-of-revolution.mp4" caption="Solid of revolution of y = √x on [0, 4]: slicing into disks or rolling into shells both give 8π (silent video, about 2 minutes)." %}
 
 ## Applications
 
