@@ -5,7 +5,7 @@ Trạng thái: mới có khung (Jekyll, hai ngôn ngữ). Chưa có bài học n
 
 ## 1. Mục tiêu và điều kiện đầu vào
 
-**Đối tượng.** Sinh viên năm nhất, năm hai khối kỹ thuật và công nghệ (mức IUH). Học theo hai học phần: Giải tích 1 (chương 0–8) và Giải tích 2 (chương 9–15).
+**Đối tượng.** Sinh viên năm nhất, năm hai khối kỹ thuật và công nghệ. Học theo hai học phần: Giải tích 1 (chương 0–8) và Giải tích 2 (chương 9–15).
 
 **Mục tiêu.** Học xong, người học:
 1. Tính được giới hạn, đạo hàm, tích phân (xác định, bất định, suy rộng), tổng chuỗi và khai triển Taylor của các hàm thường gặp.
@@ -63,7 +63,7 @@ Tổng: 16 chương, 86 bài (Giải tích 1: chương 0–8, 48 bài; Giải t�
 - **Reel:** (1) `graph-transform`: một đồ thị sin được dịch, co, hợp với hàm khác; mỗi phép biến đổi là một "nút" sáng điều khiển đường cong. (2) `unit-circle-trig`: điểm chạy trên đường tròn đơn vị sinh ra đồ thị sin và cos.
 - **Minh hoạ:** xây mới `graph-transform` (kéo thanh trượt a, b, c, d trong $y=a f(bx+c)+d$).
 - **Bài tập, ứng dụng:** mô hình hoá nhiệt độ ngày đêm bằng $A\sin(\omega t+\varphi)+B$; hàm sigmoid, ReLU trong học máy là những hàm sơ cấp nào.
-- **Liên kết:** Toán rời rạc (quy nạp, lượng từ, `discrete-mathematics-for-computer-science-iuh` chương 3).
+- **Liên kết:** Toán rời rạc (quy nạp, lượng từ, chương 3).
 
 ### Chương 1. Giới hạn và liên tục
 
@@ -358,7 +358,7 @@ Lưu ý khi chuyển: trang `taylor_series.html` và `fourier_series_vs_transfor
 | Phương trình vi phân (`differential-equation-self-learning`) | Chương 4–5 (tích phân, từng phần, suy rộng cho biến đổi Laplace), 7–8 (nghiệm chuỗi, Fourier), 10, 14, 15 (đạo hàm riêng, Green, Gauss cho các phương trình nhiệt, sóng, Laplace). Khoá này giả định học viên đã biết giải tích. |
 | Xác suất và thống kê (`probability-and-statistics-self-learning`) | Chương 4–6 (hàm mật độ, kỳ vọng), 7 (chuỗi hình học), 13 (phân phối đồng thời, chuẩn hoá Gauss). |
 | Đại số tuyến tính (`linear-algebra-self-learning`, đang lập kế hoạch) | Chương 9 (vectơ, định thức), 11 (Jacobian, Hessian), 12 (trị riêng, bình phương tối thiểu), 13 (Jacobian là định thức). Nên học song song từ chương 9. |
-| Toán rời rạc (`discrete-mathematics-for-computer-science-iuh`) | Chương 0 và 7 (quy nạp, lượng từ, hệ thức truy hồi). |
+| Toán rời rạc (`discrete-mathematics-for-computer-science`) | Chương 0 và 7 (quy nạp, lượng từ, hệ thức truy hồi). |
 | Học sâu (`deep-learning-self-learning`) | Bài 11_05 (backpropagation là quy tắc chuỗi), 12_04 (hồi quy), 08_06 (xấp xỉ). |
 | Hình học vi phân, Tô-pô | Chương 9 (đường cong, mặt), 15 (định lý Stokes tổng quát). |
 
@@ -377,6 +377,6 @@ Quy tắc chung: mỗi giai đoạn kết thúc bằng một lần `bundle exec 
 ## 7. Việc còn mở
 
 - Chốt tên chương và thứ tự với Linh trước khi tạo thư mục chương và `index.html` (hiện chỉ có chương 0).
-- Xác nhận phạm vi: chuỗi Fourier và phương trình vi phân cấp một có nằm trong Giải tích 2 của IUH hay chỉ ở khoá Phương trình vi phân (kế hoạch này để ở khoá riêng).
+- Xác nhận phạm vi: chuỗi Fourier và phương trình vi phân cấp một có nằm trong Giải tích 2 hay chỉ ở khoá Phương trình vi phân (kế hoạch này để ở khoá riêng).
 - Quyết định nhúng Minh hoạ cũ bằng `<iframe>` trong giai đoạn đầu hay chuyển hẳn sang Svelte ngay.
 - Cùng Linh chốt khung khoá Đại số tuyến tính để chương 9 không lặp nội dung.

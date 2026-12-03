@@ -2,7 +2,7 @@
 alwaysApply: true
 ---
 
-Khoá Giải tích 1 và 2 (một biến, nhiều biến, tích phân bội, giải tích vectơ) cho sinh viên đại học kỹ thuật (mức IUH).
+Khoá Giải tích 1 và 2 (một biến, nhiều biến, tích phân bội, giải tích vectơ) cho sinh viên đại học kỹ thuật.
 Đọc `PLAN.md` trước khi viết bài. Mỗi bài có hai bản: `contents/vi/chapterXX/_posts/` và `contents/en/chapterXX/_posts/`.
 
 - Tiếng Việt tự nhiên, trực tiếp, đúng thuật ngữ; không văn hoa.
