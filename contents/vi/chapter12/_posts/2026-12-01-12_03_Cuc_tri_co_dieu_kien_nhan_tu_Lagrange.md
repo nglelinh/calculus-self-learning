@@ -42,7 +42,7 @@ Trong ba biến, lập luận tương tự cho mọi đường cong trên mặt 
 
 Hình ảnh: đi dọc đường ràng buộc, giá trị $f$ tăng hay giảm khi ta cắt ngang các đường mức của $f$. Tại cực trị, đường ràng buộc *tiếp xúc* với một đường mức, nên hai pháp tuyến $\nabla f$ và $\nabla g$ song song.
 
-<!-- REEL (PLAN.md, chương 12): lagrange-tangent-contours. Các đường mức của f phồng lên cho đến khi vừa chạm đường ràng buộc, tại điểm tiếp xúc hai gradient song song. Render trên Mac, sau đó nhúng bằng include reel.html src="lagrange-tangent-contours.mp4". -->
+{% include reel.html src="lagrange-tangent-contours.mp4" caption="Đường mức xy = c phồng dần cho tới khi vừa chạm elip x²/4 + y² = 1; tại điểm chạm ∇f song song ∇g (video không lời, khoảng 2 phút)." %}
 
 {% include interactive-frame.html path="interactives/chapter12/lagrange.html" title="Nhân tử Lagrange" description="Đi dọc ràng buộc; tại cực trị ∇f song song với ∇g." height="700px" %}
 
