@@ -1,0 +1,142 @@
+---
+layout: post
+title: "Chuỗi lũy thừa và bán kính hội tụ"
+chapter: '08'
+order: 2
+owner: Nguyen Le Linh
+lang: vi
+categories:
+- chapter08
+lesson_type: required
+excerpt: "Chuỗi lũy thừa, bổ đề Abel, bán kính và khoảng hội tụ; cách xét hai đầu mút; vì sao 1/(1+x²) chỉ khai triển được khi |x|<1."
+---
+
+<div class="textbook-objectives" markdown="1">
+
+**Mục tiêu.** Sau bài này bạn có thể:
+
+- nhận dạng chuỗi lũy thừa tâm $a$;
+- chứng minh tập hội tụ của chuỗi lũy thừa là một khoảng (bổ đề Abel);
+- tìm bán kính hội tụ bằng tiêu chuẩn tỉ số hoặc căn;
+- xét riêng hai đầu mút để có khoảng hội tụ.
+
+</div>
+
+## Vì sao cần bài này
+
+Bài 08_01 dùng đa thức Taylor bậc hữu hạn. Cho bậc tiến ra vô cùng, ta được một **chuỗi lũy thừa**, một "đa thức bậc vô hạn". Khác với đa thức, chuỗi lũy thừa có thể chỉ hội tụ với một số giá trị của $x$. Trước khi dùng một khai triển, ta phải biết nó đúng ở đâu.
+
+## Chuỗi lũy thừa
+
+<div class="textbook-definition" markdown="1">
+**Định nghĩa.** **Chuỗi lũy thừa tâm $a$** là chuỗi dạng
+
+$$\sum_{n=0}^\infty c_n(x-a)^n=c_0+c_1(x-a)+c_2(x-a)^2+\cdots$$
+
+với các hệ số $c_n$ là hằng số. Với mỗi $x$ ta được một chuỗi số; tập các $x$ làm chuỗi hội tụ là **miền hội tụ**.
+</div>
+
+Ví dụ quen thuộc: chuỗi hình học $\sum x^n=\tfrac1{1-x}$ hội tụ đúng khi $|x|<1$ (bài 07_02).
+
+<div class="textbook-theorem" markdown="1">
+**Định lý 1 (Bổ đề Abel).** Nếu $\sum c_nx_0^n$ hội tụ với một $x_0\ne0$ thì $\sum c_nx^n$ hội tụ tuyệt đối với mọi $|x|<|x_0|$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh.** Chuỗi $\sum c_nx_0^n$ hội tụ nên $c_nx_0^n\to0$, do đó bị chặn: $|c_nx_0^n|\le M$. Với $|x|<|x_0|$, đặt $q=\tfrac{|x|}{|x_0|}<1$. Khi đó $|c_nx^n|=|c_nx_0^n|\,q^n\le Mq^n$. Chuỗi hình học $\sum Mq^n$ hội tụ; dùng tiêu chuẩn so sánh.
+</div>
+
+<div class="textbook-theorem" markdown="1">
+**Hệ quả (Bán kính hội tụ).** Với mỗi chuỗi lũy thừa $\sum c_n(x-a)^n$ có một số $R\in[0,\infty]$, gọi là **bán kính hội tụ**, sao cho chuỗi hội tụ tuyệt đối khi $|x-a|<R$ và phân kỳ khi $|x-a|>R$. Tại hai đầu mút $x=a\pm R$, chuỗi có thể hội tụ hoặc phân kỳ.
+</div>
+
+Thật vậy, đặt $R$ là cận trên đúng của các $|x-a|$ mà chuỗi hội tụ; bổ đề Abel cho hội tụ bên trong, còn bên ngoài thì phân kỳ theo định nghĩa của $R$.
+
+## Tìm bán kính hội tụ
+
+Áp dụng tiêu chuẩn tỉ số cho $|c_n(x-a)^n|$: tỉ số là $\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert|x-a|$. Vậy
+
+$$\text{nếu }\left\lvert\frac{c_{n+1}}{c_n}\right\rvert\to L\text{ thì }R=\frac1L\qquad(R=\infty\text{ khi }L=0,\ R=0\text{ khi }L=\infty).$$
+
+Tương tự, nếu $\sqrt[n]{|c_n|}\to L$ thì $R=\tfrac1L$ (công thức Cauchy–Hadamard dùng $\limsup$ và luôn đúng).
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 1.**
+
+- $\sum\dfrac{x^n}{n!}$: $\tfrac{c_{n+1}}{c_n}=\tfrac1{n+1}\to0$, $R=\infty$: hội tụ với mọi $x$.
+- $\sum n!\,x^n$: tỉ số $n+1\to\infty$, $R=0$: chỉ hội tụ tại $x=0$.
+- $\sum\dfrac{x^n}{n}$: $R=1$. Tại $x=1$: chuỗi điều hoà, phân kỳ. Tại $x=-1$: đan dấu, hội tụ. Miền hội tụ $[-1,1)$.
+- $\sum\dfrac{x^n}{n^2}$: $R=1$, hội tụ tuyệt đối tại cả hai đầu mút. Miền hội tụ $[-1,1]$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 2 (Tâm khác 0).** $\displaystyle\sum_{n\ge1}\frac{(x-2)^n}{n\,3^n}$. Tỉ số $\tfrac{n}{3(n+1)}\to\tfrac13$, nên $R=3$: hội tụ khi $-1<x<5$. Tại $x=5$: $\sum\tfrac1n$ phân kỳ. Tại $x=-1$: $\sum\tfrac{(-1)^n}n$ hội tụ. Miền hội tụ $[-1,5)$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 3 (Chỉ có lũy thừa chẵn).** $\sum\dfrac{x^{2n}}{4^n}$. Hệ số lẻ bằng 0 nên không dùng tỉ số $\tfrac{c_{n+1}}{c_n}$ được; ta áp dụng tiêu chuẩn tỉ số cho chính các số hạng: $\tfrac{x^2}4<1$ khi $|x|<2$. Đây là chuỗi hình học công bội $\tfrac{x^2}4$, tổng $\tfrac4{4-x^2}$; tại $x=\pm2$ số hạng bằng 1, phân kỳ. Miền hội tụ $(-2,2)$.
+</div>
+
+<!-- TODO Minh hoạ mới (chưa có trong interactive_math): radius-of-convergence. Chọn chuỗi; vẽ tổng riêng S_N(x) với N tăng dần, tô khoảng hội tụ và hai đầu mút. -->
+
+<!-- TODO Minh hoạ: có thể dùng interactive_math/complex-analysis/power_series_laurent.html (chuỗi lũy thừa trong mặt phẳng phức, Plotly) để giải thích bán kính hội tụ. Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh. -->
+
+## Ứng dụng
+
+**Vì sao $\tfrac1{1+x^2}$ chỉ khai triển được khi $|x|<1$.** Hàm $\tfrac1{1+x^2}=\sum(-1)^nx^{2n}$ trơn trên cả $\mathbb R$, vậy mà chuỗi chỉ hội tụ khi $|x|<1$. Lý do nằm trong số phức: $1+x^2=0$ tại $x=\pm i$, cách tâm 0 đúng 1 đơn vị. Bán kính hội tụ bằng khoảng cách từ tâm đến "điểm xấu" gần nhất trong mặt phẳng phức. Trong tính toán số, điều này giải thích vì sao đa thức Taylor của $\tfrac1{1+x^2}$ bậc càng cao lại càng sai khi $|x|>1$.
+
+**Xác suất: hàm sinh.** Với biến ngẫu nhiên nhận giá trị $0,1,2,\dots$ với xác suất $p_n$, hàm sinh xác suất $G(s)=\sum p_ns^n$ có bán kính hội tụ ít nhất 1 vì $\sum p_n=1$. Ví dụ phân phối hình học $p_n=(1-p)p^n$ cho $G(s)=\tfrac{1-p}{1-ps}$, với $R=\tfrac1p>1$.
+
+## Bài tập
+
+**Cơ bản.**
+
+1. Tìm miền hội tụ: $\sum\dfrac{x^n}{2^n}$, $\sum n x^n$.
+2. Tìm miền hội tụ: $\sum\dfrac{(x+1)^n}{\sqrt n}$.
+
+<details markdown="1">
+<summary>Đáp án</summary>
+
+1. $(-2,2)$; $(-1,1)$ (tại $\pm1$ số hạng không dần về 0).
+2. $R=1$, tâm $-1$. Tại $x=0$: $\sum\tfrac1{\sqrt n}$ phân kỳ; tại $x=-2$: đan dấu, hội tụ. Miền $[-2,0)$.
+
+</details>
+
+**Trung bình.**
+
+3. Tìm bán kính hội tụ của $\sum\dfrac{(2n)!}{(n!)^2}x^n$ và $\sum\dfrac{n^n}{n!}x^n$.
+4. Chứng minh rằng nếu $\sum c_nx^n$ có bán kính $R$ thì $\sum c_nx^{2n}$ có bán kính $\sqrt R$.
+{: start="3"}
+
+<details markdown="1">
+<summary>Đáp án</summary>
+
+3. Tỉ số $\tfrac{(2n+2)(2n+1)}{(n+1)^2}\to4$, $R=\tfrac14$. Tỉ số $\left(1+\tfrac1n\right)^n\to e$, $R=\tfrac1e$.
+4. $\sum c_n(x^2)^n$ hội tụ khi $x^2<R$ và phân kỳ khi $x^2>R$.
+{: start="3"}
+
+</details>
+
+**Nâng cao.**
+
+5. Cho ví dụ chuỗi lũy thừa có miền hội tụ lần lượt là $(-1,1)$, $(-1,1]$, $[-1,1]$.
+6. Tìm bán kính hội tụ của khai triển $\tfrac1{x^2-4x+5}$ tại tâm $a=0$ mà không cần tính hệ số.
+{: start="5"}
+
+<details markdown="1">
+<summary>Gợi ý</summary>
+
+5. $\sum x^n$; $\sum\tfrac{(-1)^nx^n}{n}$; $\sum\tfrac{x^n}{n^2}$.
+6. Mẫu bằng 0 tại $x=2\pm i$, cách 0 một khoảng $\sqrt5$. Vậy $R=\sqrt5$.
+{: start="5"}
+
+</details>
+
+## Tóm tắt
+
+<div class="content-box summary-box textbook-block" markdown="1">
+- Chuỗi lũy thừa $\sum c_n(x-a)^n$ hội tụ tuyệt đối khi $|x-a|<R$, phân kỳ khi $|x-a|>R$ (bổ đề Abel).
+- $R=\tfrac1L$ với $L=\lim\left\lvert\tfrac{c_{n+1}}{c_n}\right\rvert$ hoặc $L=\lim\sqrt[n]{|c_n|}$.
+- Hai đầu mút phải xét riêng bằng các tiêu chuẩn của chương 7.
+- $R$ bằng khoảng cách từ tâm đến điểm kỳ dị gần nhất trong mặt phẳng phức.
+</div>

@@ -1,0 +1,164 @@
+---
+layout: post
+title: "Khai triển Maclaurin của các hàm sơ cấp"
+chapter: '08'
+order: 3
+owner: Nguyen Le Linh
+lang: vi
+categories:
+- chapter08
+lesson_type: required
+excerpt: "Chuỗi Taylor, khi nào chuỗi bằng hàm; khai triển của e^x, sin x, cos x, ln(1+x), (1+x)^α; công thức Euler và các ứng dụng tính toán."
+---
+
+<div class="textbook-objectives" markdown="1">
+
+**Mục tiêu.** Sau bài này bạn có thể:
+
+- viết chuỗi Taylor của một hàm và biết khi nào chuỗi hội tụ về đúng hàm đó;
+- nhớ và chứng minh khai triển của $e^x$, $\sin x$, $\cos x$, $\ln(1+x)$, $(1+x)^\alpha$;
+- kết hợp các khai triển có sẵn bằng thay biến, nhân và cộng;
+- dùng khai triển để tính giá trị gần đúng.
+
+</div>
+
+## Vì sao cần bài này
+
+Máy tính bỏ túi không "biết" $\sin$ hay $\ln$; nó chỉ cộng và nhân. Khai triển Maclaurin biến các hàm sơ cấp thành chuỗi lũy thừa, và năm khai triển trong bài này là bảng tra mà mọi kỹ sư dùng thường xuyên.
+
+## Chuỗi Taylor
+
+<div class="textbook-definition" markdown="1">
+**Định nghĩa.** Nếu $f$ có đạo hàm mọi cấp tại $a$, **chuỗi Taylor** của $f$ tại $a$ là $\displaystyle\sum_{n=0}^\infty\frac{f^{(n)}(a)}{n!}(x-a)^n$. Khi $a=0$ gọi là **chuỗi Maclaurin**.
+</div>
+
+Chuỗi Taylor bằng $f(x)$ đúng khi phần dư $R_n(x)\to0$ (bài 08_01). Điều này không tự động đúng: hàm $f(x)=e^{-1/x^2}$ (với $f(0)=0$) có mọi đạo hàm tại 0 bằng 0, nên chuỗi Maclaurin của nó là chuỗi 0, khác $f$ tại mọi $x\ne0$.
+
+<div class="textbook-theorem" markdown="1">
+**Định lý 1.** Nếu có $M$ sao cho $|f^{(n)}(t)|\le M$ với mọi $n$ và mọi $t$ trong khoảng $I$ chứa $a$, thì chuỗi Taylor của $f$ hội tụ về $f(x)$ với mọi $x\in I$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh.** Theo định lý 1 bài 08_01, $|R_n(x)|\le\dfrac{M|x-a|^{n+1}}{(n+1)!}$. Với mọi số $r$, $\tfrac{r^{n}}{n!}\to0$ (đây là số hạng của chuỗi hội tụ $\sum\tfrac{r^n}{n!}$, bài 07_03). Vậy $R_n(x)\to0$.
+</div>
+
+## Năm khai triển cơ bản
+
+<div class="content-box insight-box textbook-block" markdown="1">
+**Bảng khai triển Maclaurin.**
+
+$$e^x=\sum_{n=0}^\infty\frac{x^n}{n!}=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots\qquad(x\in\mathbb R)$$
+
+$$\sin x=\sum_{n=0}^\infty\frac{(-1)^nx^{2n+1}}{(2n+1)!}=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots\qquad(x\in\mathbb R)$$
+
+$$\cos x=\sum_{n=0}^\infty\frac{(-1)^nx^{2n}}{(2n)!}=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\cdots\qquad(x\in\mathbb R)$$
+
+$$\ln(1+x)=\sum_{n=1}^\infty\frac{(-1)^{n+1}x^n}{n}=x-\frac{x^2}2+\frac{x^3}3-\cdots\qquad(-1<x\le1)$$
+
+$$(1+x)^\alpha=\sum_{n=0}^\infty\binom\alpha nx^n=1+\alpha x+\frac{\alpha(\alpha-1)}{2!}x^2+\cdots\qquad(|x|<1)$$
+
+với $\binom\alpha n=\dfrac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}$.
+</div>
+
+**Lý do.** Với $e^x$: trên $[-r,r]$ mọi đạo hàm bị chặn bởi $e^r$, dùng định lý 1. Với $\sin$, $\cos$: mọi đạo hàm bị chặn bởi 1. Với $\ln(1+x)$: các đạo hàm $f^{(n)}(0)=(-1)^{n+1}(n-1)!$ cho các hệ số; chứng minh hội tụ về đúng hàm dễ nhất là tích phân chuỗi hình học, ở bài 08_04. Với $(1+x)^\alpha$: hệ số suy từ $f^{(n)}(0)=\alpha(\alpha-1)\cdots(\alpha-n+1)$; tỉ số hệ số $\tfrac{\alpha-n}{n+1}\to-1$ nên $R=1$ (khi $\alpha$ không phải số tự nhiên). Khi $\alpha$ là số tự nhiên, chuỗi dừng lại và ta được công thức nhị thức Newton.
+
+<!-- TODO Minh hoạ: nhúng interactive_math/calculus/taylor_series.html (đa thức Taylor của sin, e^x… với bậc n chọn được). Đã kiểm tra 2026-12-03: không còn polyfill.io; trang tiếng Anh, cần Việt hoá. -->
+
+## Ví dụ
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 1 (Tính $\cos0.2$).** $\cos0.2\approx1-\tfrac{0.04}2+\tfrac{0.0016}{24}=0.9800667$. Chuỗi đan dấu với số hạng giảm, nên sai số không quá số hạng kế tiếp $\tfrac{0.2^6}{720}=8.9\times10^{-8}$ (bài 07_04). Giá trị thật $0.98006658$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 2 (Tính $\ln2$ nhanh).** Chuỗi $1-\tfrac12+\tfrac13-\cdots$ hội tụ rất chậm: 10 số hạng chỉ cho $0.6456$. Trừ hai khai triển:
+
+$$\ln\frac{1+x}{1-x}=\ln(1+x)-\ln(1-x)=2\left(x+\frac{x^3}3+\frac{x^5}5+\cdots\right).$$
+
+Chọn $x=\tfrac13$ để $\tfrac{1+x}{1-x}=2$: bốn số hạng $2\left(\tfrac13+\tfrac1{81}+\tfrac1{1215}+\tfrac1{15309}\right)=0.693135$, sai số $1.2\times10^{-5}$ so với $\ln2=0.693147$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 3 (Kết hợp khai triển).** Thay biến: $e^{-x^2}=1-x^2+\tfrac{x^4}{2}-\tfrac{x^6}6+\cdots$. Nhân: đến bậc 3,
+
+$$e^x\sin x=\left(1+x+\tfrac{x^2}2+\tfrac{x^3}6\right)\left(x-\tfrac{x^3}6\right)+o(x^3)=x+x^2+\tfrac{x^3}3+o(x^3).$$
+
+</div>
+
+## Công thức Euler
+
+Thay $x$ bằng $ix$ (với $i^2=-1$) trong chuỗi $e^x$ và tách phần chẵn, phần lẻ:
+
+$$e^{ix}=\left(1-\frac{x^2}{2!}+\frac{x^4}{4!}-\cdots\right)+i\left(x-\frac{x^3}{3!}+\frac{x^5}{5!}-\cdots\right)=\cos x+i\sin x .$$
+
+Với $x=\pi$: $e^{i\pi}+1=0$. Công thức này là nền tảng của dòng điện xoay chiều, xử lý tín hiệu và chuỗi Fourier (bài 08_05).
+
+## Video ngắn
+
+<!-- REEL (PLAN.md, chương 8): taylor-hugs-sine. Các đa thức bậc 1, 3, 5, … lần lượt "ôm" đồ thị sin, vùng khớp mở rộng dần. Render trên Mac, sau đó nhúng bằng include reel.html src="taylor-hugs-sine.mp4". -->
+
+<!-- REEL (PLAN.md, chương 8): euler-formula-series. Các số hạng của e^{ix} xếp thành đường gấp khúc trong mặt phẳng phức; phần thực ra cos, phần ảo ra sin, điểm cuối quay trên đường tròn. Render trên Mac, sau đó nhúng bằng include reel.html src="euler-formula-series.mp4". -->
+
+## Ứng dụng
+
+**Vật lý: động năng tương đối tính.** Động năng của vật khối lượng $m$ vận tốc $v$ là $mc^2(\gamma-1)$ với $\gamma=(1-v^2/c^2)^{-1/2}$. Khai triển nhị thức với $\alpha=-\tfrac12$:
+
+$$\gamma=1+\frac12\frac{v^2}{c^2}+\frac38\frac{v^4}{c^4}+\cdots\quad\Rightarrow\quad mc^2(\gamma-1)=\frac12mv^2+\frac38m\frac{v^4}{c^2}+\cdots$$
+
+Số hạng đầu là động năng Newton. Với $v=0.1c$: $\gamma-1=0.0050378$, hai số hạng cho $0.0050375$.
+
+**Học máy: hàm kích hoạt gần 0.** Gần 0, $\tanh x=x-\tfrac{x^3}3+\cdots$ và hàm sigmoid $\sigma(x)=\tfrac12+\tfrac x4-\tfrac{x^3}{48}+\cdots$ gần như tuyến tính. Vì vậy khi khởi tạo trọng số quá nhỏ, mạng nhiều lớp với các hàm này hoạt động gần như một ánh xạ tuyến tính.
+
+## Bài tập
+
+**Cơ bản.**
+
+1. Viết khai triển Maclaurin của $x\cos x$ và $\dfrac1{1+x}$.
+2. Viết 4 số hạng đầu của $\sqrt{1+x}$.
+
+<details markdown="1">
+<summary>Đáp án</summary>
+
+1. $x-\tfrac{x^3}2+\tfrac{x^5}{24}-\cdots$; $1-x+x^2-x^3+\cdots$ ($|x|<1$).
+2. $1+\tfrac x2-\tfrac{x^2}8+\tfrac{x^3}{16}$.
+
+</details>
+
+**Trung bình.**
+
+3. Tính $\displaystyle\lim_{x\to0}\frac{x-\ln(1+x)}{x^2}$ và $\displaystyle\lim_{x\to0}\frac{\sin x-x\cos x}{x^3}$.
+4. Tính $e^{-0.5}$ với sai số dưới $10^{-3}$.
+{: start="3"}
+
+<details markdown="1">
+<summary>Đáp án</summary>
+
+3. $\tfrac12$; $-\tfrac16+\tfrac12=\tfrac13$.
+4. Chuỗi đan dấu: $1-0.5+0.125-0.020833+0.002604=0.60677$, số hạng kế tiếp $0.00026$. Giá trị thật $0.60653$.
+{: start="3"}
+
+</details>
+
+**Nâng cao.**
+
+5. Chứng minh mọi đạo hàm của $f(x)=e^{-1/x^2}$ ($f(0)=0$) tại 0 bằng 0.
+6. Dùng công thức Euler để suy ra $\cos(a+b)$ và $\sin(a+b)$ từ $e^{i(a+b)}=e^{ia}e^{ib}$.
+{: start="5"}
+
+<details markdown="1">
+<summary>Gợi ý</summary>
+
+5. Với $x\ne0$, quy nạp: $f^{(n)}(x)=P_n(1/x)e^{-1/x^2}$ với $P_n$ là đa thức. Với $t=1/x$, $t^ke^{-t^2}\to0$. Tại 0 dùng định nghĩa đạo hàm và cùng giới hạn.
+6. Nhân $(\cos a+i\sin a)(\cos b+i\sin b)$ và so sánh phần thực, phần ảo.
+{: start="5"}
+
+</details>
+
+## Tóm tắt
+
+<div class="content-box summary-box textbook-block" markdown="1">
+- Chuỗi Taylor bằng hàm khi $R_n\to0$; đủ khi mọi đạo hàm bị chặn đều.
+- $e^x$, $\sin x$, $\cos x$ hội tụ trên $\mathbb R$; $\ln(1+x)$ trên $(-1,1]$; $(1+x)^\alpha$ khi $|x|<1$.
+- Thay biến, nhân, trừ các khai triển có sẵn thay vì tính đạo hàm.
+- $e^{ix}=\cos x+i\sin x$.
+</div>
