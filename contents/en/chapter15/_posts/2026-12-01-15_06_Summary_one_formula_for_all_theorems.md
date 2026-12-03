@@ -1,0 +1,130 @@
+---
+layout: post
+title: "Summary: one formula for all the theorems"
+chapter: '15'
+order: 6
+owner: Nguyen Le Linh
+lang: en
+categories:
+- chapter15
+lesson_type: required
+excerpt: "Comparing Newton–Leibniz, the fundamental theorem for line integrals, Green, Stokes and Gauss; the general form: the integral of ω over the boundary equals the integral of dω; d² = 0 and the boundary of a boundary is empty; Maxwell's four equations."
+---
+
+<div class="textbook-objectives" markdown="1">
+
+**Learning objectives.** After this lesson you can:
+
+- fit the five big theorems of calculus into one pattern, "the integral of a derivative over a region equals an integral over its boundary";
+- read the general form $\int_{\partial\Omega}\omega=\int_\Omega d\omega$ at an introductory level;
+- relate $\operatorname{curl}\nabla=0$ and $\operatorname{div}\operatorname{curl}=0$ to $d^2=0$;
+- write Maxwell's four equations in integral and differential form.
+
+</div>
+
+## Why this lesson
+
+From chapter 4 until now we have met five theorems that look very different. In fact they are one: each says that adding up a "derivative" inside a region equals adding up a function on its boundary, because the contributions inside cancel. Seeing this helps you remember them, check signs, and opens the way to differential geometry.
+
+## Summary table
+
+| Theorem | Region $\Omega$ | Boundary $\partial\Omega$ | Formula |
+|---|---|---|---|
+| Newton–Leibniz (lesson 04_03) | interval $[a,b]$ | two points $a$, $b$ | $\int_a^bf\'\,dx=f(b)-f(a)$ |
+| Line integral of a gradient (lesson 14_04) | curve $C$ | two endpoints $A$, $B$ | $\int_C\nabla f\cdot dr=f(B)-f(A)$ |
+| Green (lesson 14_05) | plane region $D$ | closed curve | $\oint P\,dx+Q\,dy=\iint(Q_x-P_y)\,dA$ |
+| Stokes (lesson 15_04) | surface $S$ | closed curve | $\oint F\cdot dr=\iint\operatorname{curl}F\cdot n\,dS$ |
+| Gauss (lesson 15_05) | solid $E$ | closed surface | $\iint F\cdot n\,dS=\iiint\operatorname{div}F\,dV$ |
+
+In each row, the left side is an integral over the (oriented) boundary and the right side is an integral of a "derivative" ($f\'$, $\nabla$, curl, div) over the region. Every proof has the same idea: cut the region into small cells, apply the fundamental theorem of calculus on each cell, and the shared faces cancel.
+
+## Differential forms and the general formula
+
+Without going into technical detail, the unifying language can be described as follows.
+
+- A **0-form** is a function $f$. A **1-form** is an expression $P\,dx+Q\,dy+R\,dz$, the thing we integrate over curves. A **2-form** is $A\,dy\wedge dz+B\,dz\wedge dx+C\,dx\wedge dy$, the thing we integrate over surfaces (it corresponds to the flux of $(A,B,C)$). A **3-form** is $g\,dx\wedge dy\wedge dz$, the thing we integrate over solids.
+- The **exterior derivative** $d$ turns a $k$-form into a $(k+1)$-form: $df=f_xdx+f_ydy+f_zdz$ (the gradient); $d$ of a 1-form gives the 2-form corresponding to curl; $d$ of a 2-form gives the 3-form corresponding to div. Computation rules: $dx\wedge dx=0$ and $dy\wedge dx=-dx\wedge dy$.
+
+<div class="textbook-theorem" markdown="1">
+**Theorem 1 (General Stokes, stated without proof).** If $\Omega$ is a bounded oriented $k$-dimensional "manifold" whose boundary $\partial\Omega$ has the compatible orientation, and $\omega$ is a smooth $(k-1)$-form, then
+
+$$\int_{\partial\Omega}\omega=\int_\Omega d\omega.$$
+
+</div>
+
+<div class="textbook-example" markdown="1">
+**Example 1 (Green is the case $k=2$).** $\omega=P\,dx+Q\,dy$. Then $d\omega=dP\wedge dx+dQ\wedge dy=(P_y\,dy)\wedge dx+(Q_x\,dx)\wedge dy=(Q_x-P_y)\,dx\wedge dy$ (the terms $dx\wedge dx$, $dy\wedge dy$ vanish). The general formula gives exactly Green's theorem.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Example 2 ($d^2=0$).** For a function $f$ of two variables: $d(df)=d(f_x\,dx+f_y\,dy)=(f_{xy}-f_{yx})\,dx\wedge dy=0$ by Schwarz. In three dimensions, $d^2=0$ is exactly the two identities $\operatorname{curl}\nabla f=0$ and $\operatorname{div}\operatorname{curl}F=0$ of lesson 14_01. The geometric dual: **the boundary of a boundary is empty** ($\partial\partial\Omega=\varnothing$); for example, the boundary of a ball is a sphere, and a sphere has no boundary. Combined with theorem 1: $\int_\Omega d(d\omega)=\int_{\partial\Omega}d\omega=\int_{\partial\partial\Omega}\omega=0$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Example 3 (One computation, two ways).** The flux of $\operatorname{curl}F$ out of a sphere: by Gauss it is $\iiint\operatorname{div}\operatorname{curl}F=0$; by Stokes, the sphere has no boundary, so it is 0. The two ways are two faces of $d^2=0$ and $\partial^2=\varnothing$.
+</div>
+
+## Application: Maxwell's four equations
+
+| Law | Integral form | Differential form (via Gauss or Stokes) |
+|---|---|---|
+| Gauss for electricity | $\iint_SE\cdot n\,dS=Q/\varepsilon_0$ | $\operatorname{div}E=\rho/\varepsilon_0$ |
+| No magnetic monopoles | $\iint_SB\cdot n\,dS=0$ | $\operatorname{div}B=0$ |
+| Faraday | $\oint_CE\cdot dr=-\tfrac{d}{dt}\iint_SB\cdot n\,dS$ | $\operatorname{curl}E=-\partial_tB$ |
+| Ampère–Maxwell | $\oint_CB\cdot dr=\mu_0I+\mu_0\varepsilon_0\tfrac{d}{dt}\iint_SE\cdot n\,dS$ | $\operatorname{curl}B=\mu_0J+\mu_0\varepsilon_0\partial_tE$ |
+
+From the differential form, taking the curl of Faraday's equation and using $\operatorname{curl}\operatorname{curl}=\nabla\operatorname{div}-\Delta$ (lesson 14_01, exercise 5) in a vacuum gives the wave equation $\partial_t^2E=\tfrac1{\mu_0\varepsilon_0}\Delta E$ with speed $1/\sqrt{\mu_0\varepsilon_0}\approx3\times10^8$ m/s: light is an electromagnetic wave.
+
+## Exercises
+
+**Basic.**
+
+1. Which theorem suits each integral? (a) $\oint_C$ over a circle in the plane; (b) the flux out of the surface of a cube; (c) the circulation along the rim of an umbrella.
+2. Compute $d\omega$ for $\omega=x\,dy-y\,dx$ and deduce the area formula of lesson 14_05.
+
+<details markdown="1">
+<summary>Answers</summary>
+
+1. (a) Green; (b) Gauss; (c) Stokes (the rim is the boundary of the umbrella's surface).
+2. $d\omega=dx\wedge dy-dy\wedge dx=2\,dx\wedge dy$, so $\oint\omega=2\cdot$ area.
+
+</details>
+
+**Intermediate.**
+
+3. For $\omega=P\,dx+Q\,dy+R\,dz$, compute $d\omega$ and recognise its coefficients as the three components of $\operatorname{curl}F$.
+4. Use Ampère's law to find the magnetic field inside a cylindrical wire of radius $a$ carrying a uniformly distributed current $I$, at distance $r<a$ from the axis.
+{: start="3"}
+
+<details markdown="1">
+<summary>Answers</summary>
+
+3. $d\omega=(R_y-Q_z)\,dy\wedge dz+(P_z-R_x)\,dz\wedge dx+(Q_x-P_y)\,dx\wedge dy$.
+4. The current through the disc of radius $r$ is $I\,r^2/a^2$, so $B\cdot2\pi r=\mu_0Ir^2/a^2$, $B=\dfrac{\mu_0Ir}{2\pi a^2}$.
+{: start="3"}
+
+</details>
+
+**Advanced.**
+
+5. Check $\partial\partial=\varnothing$ for the oriented triangle $[A,B,C]$: its boundary is $[B,C]-[A,C]+[A,B]$; compute the boundary of the boundary using $\partial[P,Q]=Q-P$.
+6. Take the divergence of the Ampère–Maxwell equation and use Gauss's law to deduce $\partial_t\rho+\operatorname{div}J=0$. What does it mean physically?
+{: start="5"}
+
+<details markdown="1">
+<summary>Hints</summary>
+
+5. $(C-B)-(C-A)+(B-A)=0$.
+6. $\operatorname{div}\operatorname{curl}B=0$ gives $0=\mu_0\operatorname{div}J+\mu_0\varepsilon_0\partial_t\operatorname{div}E=\mu_0(\operatorname{div}J+\partial_t\rho)$: conservation of charge, the same form as the continuity equation of lesson 15_05. Maxwell's term is needed for this to hold.
+{: start="5"}
+
+</details>
+
+## Summary
+
+<div class="content-box summary-box textbook-block" markdown="1">
+- The five theorems (Newton–Leibniz, gradient, Green, Stokes, Gauss) all say: the integral of a derivative over a region equals an integral over its boundary.
+- The common language: $\int_{\partial\Omega}\omega=\int_\Omega d\omega$.
+- $d^2=0$ corresponds to $\operatorname{curl}\nabla=0$ and $\operatorname{div}\operatorname{curl}=0$; the boundary of a boundary is empty.
+- Maxwell's equations pass between integral and differential form via Gauss and Stokes.
+</div>

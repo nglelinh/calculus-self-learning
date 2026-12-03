@@ -1,0 +1,130 @@
+---
+layout: post
+title: "Tổng kết: một công thức cho mọi định lý"
+chapter: '15'
+order: 6
+owner: Nguyen Le Linh
+lang: vi
+categories:
+- chapter15
+lesson_type: required
+excerpt: "So sánh Newton–Leibniz, định lý cơ bản cho tích phân đường, Green, Stokes và Gauss; dạng chung ∫ trên biên của ω bằng ∫ của dω; d² = 0 và biên của biên là rỗng; bốn phương trình Maxwell."
+---
+
+<div class="textbook-objectives" markdown="1">
+
+**Mục tiêu bài học.** Sau bài này bạn có thể:
+
+- xếp năm định lý lớn của giải tích vào cùng một khuôn "tích phân của đạo hàm trên miền bằng tích phân trên biên";
+- đọc dạng chung $\int_{\partial\Omega}\omega=\int_\Omega d\omega$ ở mức giới thiệu;
+- liên hệ $\operatorname{curl}\nabla=0$, $\operatorname{div}\operatorname{curl}=0$ với $d^2=0$;
+- viết bốn phương trình Maxwell ở dạng tích phân và dạng vi phân.
+
+</div>
+
+## Vì sao cần bài này
+
+Từ chương 4 tới đây ta đã gặp năm định lý trông rất khác nhau. Thật ra chúng là một: mỗi định lý nói rằng cộng "đạo hàm" bên trong một miền thì bằng cộng hàm trên biên của miền, vì các đóng góp bên trong triệt tiêu nhau. Nhìn thấy điều này giúp nhớ, giúp kiểm tra dấu, và mở đường sang hình học vi phân.
+
+## Bảng tổng kết
+
+| Định lý | Miền $\Omega$ | Biên $\partial\Omega$ | Công thức |
+|---|---|---|---|
+| Newton–Leibniz (bài 04_03) | đoạn $[a,b]$ | hai điểm $a$, $b$ | $\int_a^bf\'\,dx=f(b)-f(a)$ |
+| Tích phân đường của gradient (bài 14_04) | đường cong $C$ | hai đầu $A$, $B$ | $\int_C\nabla f\cdot dr=f(B)-f(A)$ |
+| Green (bài 14_05) | miền phẳng $D$ | đường cong kín | $\oint P\,dx+Q\,dy=\iint(Q_x-P_y)\,dA$ |
+| Stokes (bài 15_04) | mặt $S$ | đường cong kín | $\oint F\cdot dr=\iint\operatorname{curl}F\cdot n\,dS$ |
+| Gauss (bài 15_05) | khối $E$ | mặt kín | $\iint F\cdot n\,dS=\iiint\operatorname{div}F\,dV$ |
+
+Trong mỗi dòng: bên trái là tích phân trên biên (có hướng), bên phải là tích phân của một "đạo hàm" ($f\'$, $\nabla$, curl, div) trên miền. Chứng minh của mọi định lý đều cùng một ý: chia miền thành ô nhỏ, áp dụng định lý cơ bản của giải tích trên mỗi ô, các mặt chung triệt tiêu.
+
+## Dạng vi phân và công thức chung
+
+Không đi vào chi tiết kỹ thuật, ta có thể mô tả ngôn ngữ thống nhất như sau.
+
+- **Dạng 0** là hàm $f$. **Dạng 1** là biểu thức $P\,dx+Q\,dy+R\,dz$, thứ ta tích phân trên đường cong. **Dạng 2** là $A\,dy\wedge dz+B\,dz\wedge dx+C\,dx\wedge dy$, thứ ta tích phân trên mặt (tương ứng với thông lượng của $(A,B,C)$). **Dạng 3** là $g\,dx\wedge dy\wedge dz$, thứ ta tích phân trên khối.
+- **Đạo hàm ngoài** $d$ biến dạng $k$ thành dạng $k+1$: $df=f_xdx+f_ydy+f_zdz$ (gradient); $d$ của một dạng 1 cho dạng 2 ứng với curl; $d$ của một dạng 2 cho dạng 3 ứng với div. Quy tắc tính: $dx\wedge dx=0$ và $dy\wedge dx=-dx\wedge dy$.
+
+<div class="textbook-theorem" markdown="1">
+**Định lý 1 (Stokes tổng quát, phát biểu không chứng minh).** Với $\Omega$ là "đa tạp" có hướng, bị chặn, chiều $k$, với biên $\partial\Omega$ định hướng tương thích, và $\omega$ là dạng $k-1$ trơn:
+
+$$\int_{\partial\Omega}\omega=\int_\Omega d\omega.$$
+
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 1 (Green là trường hợp $k=2$).** $\omega=P\,dx+Q\,dy$. Khi đó $d\omega=dP\wedge dx+dQ\wedge dy=(P_y\,dy)\wedge dx+(Q_x\,dx)\wedge dy=(Q_x-P_y)\,dx\wedge dy$ (các số hạng $dx\wedge dx$, $dy\wedge dy$ bằng 0). Công thức chung cho đúng định lý Green.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 2 ($d^2=0$).** Với hàm $f$ hai biến: $d(df)=d(f_x\,dx+f_y\,dy)=(f_{xy}-f_{yx})\,dx\wedge dy=0$ theo Schwarz. Trong ba chiều, $d^2=0$ chính là hai đồng nhất thức $\operatorname{curl}\nabla f=0$ và $\operatorname{div}\operatorname{curl}F=0$ của bài 14_01. Đối ngẫu hình học: **biên của biên là rỗng** ($\partial\partial\Omega=\varnothing$), ví dụ biên của quả cầu là mặt cầu, và mặt cầu không có biên. Kết hợp với định lý 1: $\int_\Omega d(d\omega)=\int_{\partial\Omega}d\omega=\int_{\partial\partial\Omega}\omega=0$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 3 (Một phép tính, hai cách).** Thông lượng của $\operatorname{curl}F$ ra khỏi mặt cầu: theo Gauss bằng $\iiint\operatorname{div}\operatorname{curl}F=0$; theo Stokes, mặt cầu không có biên nên bằng 0. Hai cách là hai mặt của $d^2=0$ và $\partial^2=\varnothing$.
+</div>
+
+## Ứng dụng: bốn phương trình Maxwell
+
+| Định luật | Dạng tích phân | Dạng vi phân (qua Gauss hoặc Stokes) |
+|---|---|---|
+| Gauss cho điện | $\iint_SE\cdot n\,dS=Q/\varepsilon_0$ | $\operatorname{div}E=\rho/\varepsilon_0$ |
+| Không có đơn cực từ | $\iint_SB\cdot n\,dS=0$ | $\operatorname{div}B=0$ |
+| Faraday | $\oint_CE\cdot dr=-\tfrac{d}{dt}\iint_SB\cdot n\,dS$ | $\operatorname{curl}E=-\partial_tB$ |
+| Ampère–Maxwell | $\oint_CB\cdot dr=\mu_0I+\mu_0\varepsilon_0\tfrac{d}{dt}\iint_SE\cdot n\,dS$ | $\operatorname{curl}B=\mu_0J+\mu_0\varepsilon_0\partial_tE$ |
+
+Từ dạng vi phân, lấy curl của phương trình Faraday và dùng $\operatorname{curl}\operatorname{curl}=\nabla\operatorname{div}-\Delta$ (bài 14_01, bài tập 5) trong chân không, ta được phương trình sóng $\partial_t^2E=\tfrac1{\mu_0\varepsilon_0}\Delta E$ với tốc độ $1/\sqrt{\mu_0\varepsilon_0}\approx3\times10^8$ m/s: ánh sáng là sóng điện từ.
+
+## Bài tập
+
+**Cơ bản.**
+
+1. Mỗi tích phân sau nên dùng định lý nào? (a) $\oint_C$ trên đường tròn trong mặt phẳng; (b) thông lượng ra khỏi mặt khối lập phương; (c) lưu thông dọc mép một chiếc ô.
+2. Tính $d\omega$ với $\omega=x\,dy-y\,dx$, và suy ra công thức diện tích của bài 14_05.
+
+<details markdown="1">
+<summary>Đáp án</summary>
+
+1. (a) Green; (b) Gauss; (c) Stokes (mép ô là biên của mặt ô).
+2. $d\omega=dx\wedge dy-dy\wedge dx=2\,dx\wedge dy$, nên $\oint\omega=2\cdot$ diện tích.
+
+</details>
+
+**Trung bình.**
+
+3. Với $\omega=P\,dx+Q\,dy+R\,dz$, tính $d\omega$ và nhận ra các hệ số là ba thành phần của $\operatorname{curl}F$.
+4. Dùng Ampère tính từ trường bên trong một dây dẫn hình trụ bán kính $a$ mang dòng $I$ phân bố đều, ở khoảng cách $r<a$ tới trục.
+{: start="3"}
+
+<details markdown="1">
+<summary>Đáp án</summary>
+
+3. $d\omega=(R_y-Q_z)\,dy\wedge dz+(P_z-R_x)\,dz\wedge dx+(Q_x-P_y)\,dx\wedge dy$.
+4. Dòng qua đĩa bán kính $r$ là $I\,r^2/a^2$, nên $B\cdot2\pi r=\mu_0Ir^2/a^2$, $B=\dfrac{\mu_0Ir}{2\pi a^2}$.
+{: start="3"}
+
+</details>
+
+**Nâng cao.**
+
+5. Kiểm tra $\partial\partial=\varnothing$ cho tam giác có hướng $[A,B,C]$: biên là $[B,C]-[A,C]+[A,B]$; tính biên của biên với $\partial[P,Q]=Q-P$.
+6. Lấy div của phương trình Ampère–Maxwell và dùng định luật Gauss để suy ra $\partial_t\rho+\operatorname{div}J=0$. Ý nghĩa vật lý?
+{: start="5"}
+
+<details markdown="1">
+<summary>Gợi ý</summary>
+
+5. $(C-B)-(C-A)+(B-A)=0$.
+6. $\operatorname{div}\operatorname{curl}B=0$ cho $0=\mu_0\operatorname{div}J+\mu_0\varepsilon_0\partial_t\operatorname{div}E=\mu_0(\operatorname{div}J+\partial_t\rho)$: bảo toàn điện tích, cùng dạng phương trình liên tục ở bài 15_05. Số hạng của Maxwell là cần thiết để điều này đúng.
+{: start="5"}
+
+</details>
+
+## Tóm tắt
+
+<div class="content-box summary-box textbook-block" markdown="1">
+- Năm định lý (Newton–Leibniz, gradient, Green, Stokes, Gauss) đều có dạng: tích phân đạo hàm trên miền bằng tích phân trên biên.
+- Ngôn ngữ chung: $\int_{\partial\Omega}\omega=\int_\Omega d\omega$.
+- $d^2=0$ ứng với $\operatorname{curl}\nabla=0$, $\operatorname{div}\operatorname{curl}=0$; biên của biên là rỗng.
+- Phương trình Maxwell chuyển qua lại giữa dạng tích phân và dạng vi phân nhờ Gauss và Stokes.
+</div>
