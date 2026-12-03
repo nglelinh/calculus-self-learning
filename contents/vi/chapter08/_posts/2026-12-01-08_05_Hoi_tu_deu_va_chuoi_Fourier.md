@@ -90,7 +90,7 @@ Tại $x=\tfrac\pi2$: $1=\tfrac4\pi\left(1-\tfrac13+\tfrac15-\cdots\right)$, l�
 
 **Hiện tượng Gibbs.** Mỗi tổng riêng là hàm liên tục, còn sóng vuông nhảy tại $x=0$. Theo định lý 1, chuỗi không thể hội tụ đều trên một khoảng chứa điểm nhảy. Điều thấy được trên đồ thị: gần điểm nhảy, tổng riêng luôn vọt lên khoảng $1.179$ (vượt khoảng $9\%$ của bước nhảy 2), dù lấy bao nhiêu số hạng. Chỗ vọt chỉ hẹp lại, không thấp đi. (Tính số với 50 số hạng lẻ cho giá trị cực đại $1.1790$.)
 
-<!-- TODO Minh hoạ: nhúng interactive_math/fourier-analysis/fourier_series_vs_transform.html (số hài, sóng vuông). Đã kiểm tra 2026-12-03: không còn polyfill.io; trang đã tiếng Việt. -->
+{% include interactive-frame.html path="interactives/chapter08/fourier-partial-sums.html" title="Tổng riêng Fourier và hiện tượng Gibbs" description="Tăng số hài; so sóng vuông (hội tụ không đều) với sóng tam giác (hội tụ đều)." height="720px" %}
 
 ## Ứng dụng
 

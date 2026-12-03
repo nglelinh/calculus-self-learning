@@ -90,7 +90,7 @@ At $x=\tfrac\pi2$: $1=\tfrac4\pi\left(1-\tfrac13+\tfrac15-\cdots\right)$, the Le
 
 **The Gibbs phenomenon.** Every partial sum is continuous while the square wave jumps at $x=0$. By theorem 1 the series cannot converge uniformly on an interval containing the jump. What the graph shows: near the jump the partial sums always overshoot to about $1.179$ (about $9\%$ of the jump of 2), however many terms we take. The overshoot gets narrower, not lower. (A computation with 50 odd terms gives a maximum of $1.1790$.)
 
-<!-- TODO Illustration: embed interactive_math/fourier-analysis/fourier_series_vs_transform.html (harmonics, square wave). Checked 2026-12-03: no longer uses polyfill.io; the page is in Vietnamese. -->
+{% include interactive-frame.html path="interactives/chapter08/fourier-partial-sums.html" title="Fourier partial sums and the Gibbs phenomenon" description="Add harmonics; compare the square wave (not uniform) with the triangle wave (uniform) (UI in Vietnamese)." height="720px" %}
 
 ## Applications
 

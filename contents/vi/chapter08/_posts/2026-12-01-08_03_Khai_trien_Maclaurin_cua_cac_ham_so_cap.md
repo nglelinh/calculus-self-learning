@@ -62,7 +62,7 @@ với $\binom\alpha n=\dfrac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}$.
 
 **Lý do.** Với $e^x$: trên $[-r,r]$ mọi đạo hàm bị chặn bởi $e^r$, dùng định lý 1. Với $\sin$, $\cos$: mọi đạo hàm bị chặn bởi 1. Với $\ln(1+x)$: các đạo hàm $f^{(n)}(0)=(-1)^{n+1}(n-1)!$ cho các hệ số; chứng minh hội tụ về đúng hàm dễ nhất là tích phân chuỗi hình học, ở bài 08_04. Với $(1+x)^\alpha$: hệ số suy từ $f^{(n)}(0)=\alpha(\alpha-1)\cdots(\alpha-n+1)$; tỉ số hệ số $\tfrac{\alpha-n}{n+1}\to-1$ nên $R=1$ (khi $\alpha$ không phải số tự nhiên). Khi $\alpha$ là số tự nhiên, chuỗi dừng lại và ta được công thức nhị thức Newton.
 
-<!-- TODO Minh hoạ: nhúng interactive_math/calculus/taylor_series.html (đa thức Taylor của sin, e^x… với bậc n chọn được). Đã kiểm tra 2026-12-03: không còn polyfill.io; trang tiếng Anh, cần Việt hoá. -->
+{% include interactive-frame.html path="interactives/chapter08/taylor-polynomial.html" title="Đa thức Maclaurin của các hàm sơ cấp" description="Để a = 0, tăng bậc n và so sánh sin x, eˣ với ln(1 + x), arctan x." height="720px" %}
 
 ## Ví dụ
 

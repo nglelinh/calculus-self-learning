@@ -77,9 +77,7 @@ Tương tự, nếu $\sqrt[n]{\vert c_n\vert }\to L$ thì $R=\tfrac1L$ (công th
 **Ví dụ 3 (Chỉ có lũy thừa chẵn).** $\sum\dfrac{x^{2n}}{4^n}$. Hệ số lẻ bằng 0 nên không dùng tỉ số $\tfrac{c_{n+1}}{c_n}$ được; ta áp dụng tiêu chuẩn tỉ số cho chính các số hạng: $\tfrac{x^2}4<1$ khi $\vert x\vert <2$. Đây là chuỗi hình học công bội $\tfrac{x^2}4$, tổng $\tfrac4{4-x^2}$; tại $x=\pm2$ số hạng bằng 1, phân kỳ. Miền hội tụ $(-2,2)$.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): radius-of-convergence. Chọn chuỗi; vẽ tổng riêng S_N(x) với N tăng dần, tô khoảng hội tụ và hai đầu mút. -->
-
-<!-- TODO Minh hoạ: có thể dùng interactive_math/complex-analysis/power_series_laurent.html (chuỗi lũy thừa trong mặt phẳng phức, Plotly) để giải thích bán kính hội tụ. Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh. -->
+{% include interactive-frame.html path="interactives/chapter08/radius-of-convergence.html" title="Bán kính và khoảng hội tụ" description="Tăng N: trong khoảng hội tụ các tổng riêng dồn lại, ngoài khoảng thì bùng nổ." height="720px" %}
 
 ## Ứng dụng
 

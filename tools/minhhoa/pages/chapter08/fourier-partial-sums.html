@@ -1,0 +1,36 @@
+<!--title:Chuỗi Fourier: tổng riêng và hiện tượng Gibbs-->
+<div class="ctl">
+  <label>Hàm tuần hoàn chu kỳ 2π
+    <select id="f"><option value="sq">sóng vuông</option><option value="saw">răng cưa</option><option value="tri">sóng tam giác</option><option value="par">x² trên [−π, π]</option></select></label>
+  <label>Số hài N <input type="range" id="N" min="1" max="80" step="1" value="5" data-d="0"><output id="N_v"></output></label>
+  <label><input type="checkbox" id="hm"> Hiện từng hài</label>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Tổng riêng $S_N(x)=\dfrac{a_0}{2}+\sum_{k=1}^{N}(a_k\cos kx+b_k\sin kx)$ (xanh) xấp xỉ hàm gốc (đen). Với sóng tam giác và $x^2$ (hàm liên tục, tuần hoàn), các hệ số giảm như $1/k^2$, $S_N$ hội tụ đều: sai số lớn nhất giảm về 0.</p>
+<p>Với sóng vuông và răng cưa (có bước nhảy), hệ số chỉ giảm như $1/k$. Gần bước nhảy luôn có một chỏm vượt quá khoảng 9% độ cao bước nhảy, dù $N$ lớn đến đâu (hiện tượng Gibbs). Chỏm hẹp dần nhưng không thấp đi, nên hội tụ không đều.</p>
+</div>
+<script>
+const FS = {
+  sq: {f: x => Math.sign(Math.sin(x)), a0: 0, a: k => 0, b: k => k % 2 ? 4 / (Math.PI * k) : 0, jump: 2},
+  saw: {f: x => { const t = ((x + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI; return t; }, a0: 0, a: k => 0, b: k => 2 * Math.pow(-1, k + 1) / k, jump: 2 * Math.PI},
+  tri: {f: x => { const t = ((x + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI; return Math.abs(t); }, a0: Math.PI, a: k => k % 2 ? -4 / (Math.PI * k * k) : 0, b: k => 0, jump: 0},
+  par: {f: x => { const t = ((x + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI; return t * t; }, a0: 2 * Math.PI * Math.PI / 3, a: k => 4 * Math.pow(-1, k) / (k * k), b: k => 0, jump: 0},
+};
+const P = new Plot('cv');
+function draw() {
+  const F = FS[str('f')], N = num('N');
+  const S = x => { let s = F.a0 / 2; for (let k = 1; k <= N; k++) s += F.a(k) * Math.cos(k * x) + F.b(k) * Math.sin(k * x); return s; };
+  const ymin = str('f') === 'par' ? -1.5 : str('f') === 'saw' ? -4.5 : -1.8, ymax = str('f') === 'par' ? 11 : str('f') === 'saw' ? 4.5 : str('f') === 'tri' ? 3.8 : 1.8;
+  P.view(-2 * Math.PI, 2 * Math.PI, ymin, ymax); P.begin();
+  if (el('hm').checked) for (let k = 1; k <= Math.min(N, 12); k++) P.fn(x => F.a(k) * Math.cos(k * x) + F.b(k) * Math.sin(k * x), {color: C.orange, width: 1, alpha: 0.5});
+  P.fn(F.f, {color: C.ink, width: 2});
+  P.fn(S, {color: C.blue, width: 2.5});
+  let mx = 0; for (let i = 1; i < 4000; i++) { const x = -Math.PI + 2 * Math.PI * i / 4000; if (Math.abs(Math.abs(x) - Math.PI) < 1e-3 || Math.abs(x) < 1e-3) continue; const e = Math.abs(S(x) - F.f(x)); if (e > mx) mx = e; }
+  let over = '';
+  if (F.jump) { let pk = -1e9; for (let i = 1; i < 4000; i++) { const x = (str('f') === 'sq' ? Math.PI : 2 * Math.PI) * i / 4000 - (str('f') === 'sq' ? 0 : Math.PI); pk = Math.max(pk, S(x)); } const top = str('f') === 'sq' ? 1 : Math.PI; over = `<span>Chỏm vượt: <b>${fmt((pk - top) / F.jump * 100, 2)}%</b> độ cao bước nhảy</span>`; }
+  el('ro').innerHTML = `<span>Sai số lớn nhất trên một chu kỳ: <b>${fmt(mx, 4)}</b></span>` + over;
+}
+ui(draw);
+</script>

@@ -18,3 +18,13 @@ SPEC += [
  ('07_05', r'rearrangement', 'interactives/chapter07/rearrangement.html', 'Sắp xếp lại để được tổng L', 'Rearranging to reach a sum L',
   'Chọn L, thuật toán tham lam đưa tổng riêng về L.', 'Choose L; the greedy rearrangement drives the partial sums to L' + U, '700px'),
 ]
+SPEC += [
+ ('08_01', r'taylor_series', 'interactives/chapter08/taylor-polynomial.html', 'Đa thức Taylor và phần dư', 'Taylor polynomials and the remainder',
+  'Chọn hàm, tâm a và bậc n; đoạn đỏ là phần dư tại x.', 'Pick a function, the centre a and the degree n; the red segment is the remainder at x' + U, '720px'),
+ ('08_02', r'radius-of-convergence|power_series_laurent', 'interactives/chapter08/radius-of-convergence.html', 'Bán kính và khoảng hội tụ', 'Radius and interval of convergence',
+  'Tăng N: trong khoảng hội tụ các tổng riêng dồn lại, ngoài khoảng thì bùng nổ.', 'Increase N: inside the interval the partial sums settle, outside they blow up' + U, '720px'),
+ ('08_03', r'taylor_series', 'interactives/chapter08/taylor-polynomial.html', 'Đa thức Maclaurin của các hàm sơ cấp', 'Maclaurin polynomials of elementary functions',
+  'Để a = 0, tăng bậc n và so sánh sin x, eˣ với ln(1 + x), arctan x.', 'Keep a = 0, raise n and compare sin x, eˣ with ln(1 + x), arctan x' + U, '720px'),
+ ('08_05', r'fourier_series_vs_transform', 'interactives/chapter08/fourier-partial-sums.html', 'Tổng riêng Fourier và hiện tượng Gibbs', 'Fourier partial sums and the Gibbs phenomenon',
+  'Tăng số hài; so sóng vuông (hội tụ không đều) với sóng tam giác (hội tụ đều).', 'Add harmonics; compare the square wave (not uniform) with the triangle wave (uniform)' + U, '720px'),
+]

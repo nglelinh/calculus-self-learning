@@ -1,0 +1,46 @@
+<!--title:Chuỗi lũy thừa: bán kính và khoảng hội tụ-->
+<div class="ctl">
+  <label>Chuỗi
+    <select id="s">
+      <option value="0">Σ xⁿ</option><option value="1">Σ xⁿ / n</option><option value="2">Σ xⁿ / n²</option>
+      <option value="3">Σ (x − 1)ⁿ / 2ⁿ</option><option value="4">Σ xⁿ / n!</option><option value="5">Σ (−1)ⁿ x²ⁿ</option><option value="6">Σ n!·xⁿ</option>
+    </select></label>
+  <label>Số hạng N <input type="range" id="N" min="1" max="60" step="1" value="8" data-d="0"><output id="N_v"></output></label>
+  <label><input type="checkbox" id="tr" checked> Hiện các tổng riêng trước</label>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Đường xanh đậm là tổng riêng $S_N(x)$, các đường nhạt là $S_1, S_2, \dots$ trước đó; đường đen đứt nét là tổng của chuỗi (nếu biết công thức). Dải xanh lá là khoảng hội tụ: bên trong, các tổng riêng dồn về một đường; bên ngoài, chúng tách ra và bùng nổ.</p>
+<p>Ở hai đầu mút phải xét riêng: chấm đặc là hội tụ, chấm rỗng là phân kỳ. Ba chuỗi $\sum x^n$, $\sum x^n/n$, $\sum x^n/n^2$ có cùng $R=1$ nhưng khác nhau ở đầu mút. $\sum x^n/n!$ có $R=\infty$, còn $\sum n!\,x^n$ có $R=0$.</p>
+</div>
+<script>
+function fact(n) { let r = 1; for (let k = 2; k <= n; k++) r *= k; return r; }
+const SS = [
+  {t: (n, x) => Math.pow(x, n), n0: 0, c: 0, R: 1, ends: [false, false], sum: x => 1 / (1 - x), name: '1/(1 − x)'},
+  {t: (n, x) => Math.pow(x, n) / n, n0: 1, c: 0, R: 1, ends: [true, false], sum: x => -Math.log(1 - x), name: '−ln(1 − x)'},
+  {t: (n, x) => Math.pow(x, n) / (n * n), n0: 1, c: 0, R: 1, ends: [true, true], sum: null},
+  {t: (n, x) => Math.pow((x - 1) / 2, n), n0: 0, c: 1, R: 2, ends: [false, false], sum: x => 2 / (3 - x), name: '2/(3 − x)'},
+  {t: (n, x) => Math.pow(x, n) / fact(n), n0: 0, c: 0, R: Infinity, ends: [true, true], sum: Math.exp, name: 'eˣ'},
+  {t: (n, x) => Math.pow(-1, n) * Math.pow(x, 2 * n), n0: 0, c: 0, R: 1, ends: [false, false], sum: x => 1 / (1 + x * x), name: '1/(1 + x²)'},
+  {t: (n, x) => fact(n) * Math.pow(x, n), n0: 0, c: 0, R: 0, ends: [false, false], sum: null},
+];
+const P = new Plot('cv');
+function draw() {
+  const S = SS[num('s')], N = num('N');
+  const SN = (M, x) => { let s = 0; for (let n = S.n0; n < S.n0 + M; n++) s += S.t(n, x); return s; };
+  P.view(-3, 4, -4, 6); P.begin();
+  if (S.R > 0) {
+    const lo = S.R === Infinity ? -10 : S.c - S.R, hi = S.R === Infinity ? 10 : S.c + S.R;
+    P.rect(lo, P.ymin, hi, P.ymax, {color: C.green, fill: '#c6f6d5', alpha: 0.45, stroke: false});
+    if (S.R !== Infinity) { P.dot(lo, 0, {color: C.green, r: 6, hollow: !S.ends[0]}); P.dot(hi, 0, {color: C.green, r: 6, hollow: !S.ends[1]}); }
+  } else P.dot(S.c, 0, {color: C.green, r: 6});
+  if (el('tr').checked) for (let M = 1; M < N; M++) P.fn(x => SN(M, x), {color: C.blue, width: 1, alpha: 0.12 + 0.3 * M / N});
+  if (S.sum) P.fn(x => (S.R === Infinity || Math.abs(x - S.c) < S.R) ? S.sum(x) : NaN, {color: C.ink, width: 2, dash: [6, 4]});
+  P.fn(x => SN(N, x), {color: C.blue, width: 3});
+  el('ro').innerHTML = `<span>Bán kính hội tụ R = <b>${S.R === Infinity ? '∞' : fmt(S.R)}</b></span><span>Tâm: <b>${fmt(S.c)}</b></span>` +
+    `<span>Khoảng hội tụ: <b>${S.R === Infinity ? '(−∞, ∞)' : S.R === 0 ? 'chỉ tại x = ' + fmt(S.c) : (S.ends[0] ? '[' : '(') + fmt(S.c - S.R) + '; ' + fmt(S.c + S.R) + (S.ends[1] ? ']' : ')')}</b></span>` +
+    (S.sum ? `<span>Tổng: <b>${S.name}</b></span>` : '');
+}
+ui(draw);
+</script>

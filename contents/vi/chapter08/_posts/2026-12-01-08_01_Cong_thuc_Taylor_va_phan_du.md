@@ -89,7 +89,7 @@ Với $f$ có đạo hàm cấp $n+1$ bị chặn, điều này suy ngay từ đ
 
 $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=-\frac16 .$$
 
-<!-- TODO Minh hoạ: nhúng interactive_math/calculus/taylor_series.html (chọn hàm và bậc n). Đã kiểm tra 2026-12-03: không còn polyfill.io; trang còn tiếng Anh, cần Việt hoá trước khi nhúng. -->
+{% include interactive-frame.html path="interactives/chapter08/taylor-polynomial.html" title="Đa thức Taylor và phần dư" description="Chọn hàm, tâm a và bậc n; đoạn đỏ là phần dư tại x." height="720px" %}
 
 ## Ứng dụng
 

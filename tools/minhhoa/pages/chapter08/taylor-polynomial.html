@@ -1,0 +1,48 @@
+<!--title:Đa thức Taylor và phần dư-->
+<div class="ctl">
+  <label>Hàm
+    <select id="f"><option value="0">sin x</option><option value="1">cos x</option><option value="2">eˣ</option><option value="3">ln(1 + x)</option><option value="4">1/(1 − x)</option><option value="5">arctan x</option></select></label>
+  <label>Tâm a <input type="range" id="a" min="-2" max="2" step="0.1" value="0"><output id="a_v"></output></label>
+  <label>Bậc n <input type="range" id="n" min="0" max="25" step="1" value="3" data-d="0"><output id="n_v"></output></label>
+  <label>x <input type="range" id="x" min="-6" max="6" step="0.01" value="1.5"><output id="x_v"></output></label>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Đường đen là $f$, đường xanh là đa thức Taylor bậc $n$ tại $a$: $T_n(x)=\sum_{k=0}^{n}\dfrac{f^{(k)}(a)}{k!}(x-a)^k$. Đoạn đỏ tại $x$ là phần dư $R_n(x)=f(x)-T_n(x)$. Tăng $n$: vùng mà $T_n$ bám sát $f$ rộng dần.</p>
+<p>Với $\sin x$, $\cos x$, $e^x$ vùng này lan ra cả trục số. Với $\ln(1+x)$, $\dfrac{1}{1-x}$, $\arctan x$, dù tăng $n$ bao nhiêu, $T_n$ vẫn tách khỏi $f$ khi $|x-a|$ vượt quá khoảng cách tới điểm kỳ dị (thực hoặc phức), đó là bán kính hội tụ.</p>
+</div>
+<script>
+// derivatives of order k at a
+const FS = [
+  {f: Math.sin, d: (k, a) => [Math.sin(a), Math.cos(a), -Math.sin(a), -Math.cos(a)][k % 4], dom: x => true},
+  {f: Math.cos, d: (k, a) => [Math.cos(a), -Math.sin(a), -Math.cos(a), Math.sin(a)][k % 4], dom: x => true},
+  {f: Math.exp, d: (k, a) => Math.exp(a), dom: x => true},
+  {f: x => Math.log(1 + x), d: (k, a) => k === 0 ? Math.log(1 + a) : Math.pow(-1, k - 1) * fact(k - 1) / Math.pow(1 + a, k), dom: x => x > -1},
+  {f: x => 1 / (1 - x), d: (k, a) => fact(k) / Math.pow(1 - a, k + 1), dom: x => x !== 1},
+  {f: Math.atan, d: null, dom: x => true},
+];
+function fact(n) { let r = 1; for (let k = 2; k <= n; k++) r *= k; return r; }
+// arctan derivatives via series of 1/(1+t²) is messy; use complex form: f^(k)(a) = (k−1)! (−1)^(k−1) Im[(a − i)^(−k)]·... use numeric recurrence instead
+function atanCoeffs(a, n) { // Taylor coefficients of arctan at a: c0 = atan a, and g = 1/(1+x²) coefficients from (1+x²) g = 1
+  const b = [1 + a * a, 2 * a, 1], g = [];
+  for (let k = 0; k < n; k++) { let s = k === 0 ? 1 : 0; if (k >= 1) s -= b[1] * g[k - 1]; if (k >= 2) s -= b[2] * g[k - 2]; g.push(s / b[0]); }
+  return [Math.atan(a), ...g.map((v, k) => v / (k + 1))];
+}
+const P = new Plot('cv');
+function draw() {
+  const i = num('f'), F = FS[i], n = num('n'); let a = num('a');
+  if (i === 3 && a <= -0.9) a = -0.9; if (i === 4 && Math.abs(a - 1) < 0.1) a = 0.9;
+  const c = i === 5 ? atanCoeffs(a, n) : Array.from({length: n + 1}, (_, k) => F.d(k, a) / fact(k));
+  const T = x => { let s = 0, p = 1; for (let k = 0; k <= n; k++) { s += c[k] * p; p *= (x - a); } return s; };
+  P.view(-6, 6, -4, 4); P.begin();
+  P.vline(a, {color: '#cbd5e0', width: 1, dash: [4, 4]});
+  P.fn(x => F.dom(x) ? F.f(x) : NaN, {color: C.ink, width: 2.5});
+  P.fn(T, {color: C.blue, width: 2.5});
+  const x = num('x'), fx = F.dom(x) ? F.f(x) : NaN, tx = T(x);
+  if (isFinite(fx)) { P.seg(x, fx, x, clamp(tx, -50, 50), {color: C.red, width: 3}); P.dot(x, fx, {color: C.ink, r: 4}); }
+  P.dot(x, clamp(tx, -50, 50), {color: C.blue, r: 4}); P.dot(a, F.f(a), {color: C.orange, r: 5});
+  el('ro').innerHTML = `<span>f(x) = <b>${fmt(fx, 6)}</b></span><span>Tₙ(x) = <b>${fmt(tx, 6)}</b></span><span>|Rₙ(x)| = <b>${fmt(Math.abs(fx - tx), 6)}</b></span>`;
+}
+ui(draw);
+</script>
