@@ -30,14 +30,14 @@ Phương trình $x^3-2x-5=0$ có nghiệm giữa 2 và 3 (định lý giá trị
 
 ## Phương pháp Newton
 
-Tại $x_n$, tiếp tuyến của đồ thị là $y=f(x_n)+f'(x_n)(x-x_n)$. Cho $y=0$ được điểm tiếp theo.
+Tại $x_n$, tiếp tuyến của đồ thị là $y=f(x_n)+f\'(x_n)(x-x_n)$. Cho $y=0$ được điểm tiếp theo.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Lặp Newton).** Cho $f$ khả vi và điểm xuất phát $x_0$. Dãy Newton là
 
 $$x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)},\qquad n=0,1,2,\dots$$
 
-với điều kiện $f'(x_n)\ne0$.
+với điều kiện $f\'(x_n)\ne0$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -55,7 +55,7 @@ Số chữ số đúng gần như gấp đôi sau mỗi bước. Đây chính l�
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1 (Hội tụ bậc hai).** Giả sử $f$ có đạo hàm cấp hai liên tục gần $r$, $f(r)=0$ và $f'(r)\ne0$. Khi đó với $x_n$ đủ gần $r$,
+**Định lý 1 (Hội tụ bậc hai).** Giả sử $f$ có đạo hàm cấp hai liên tục gần $r$, $f(r)=0$ và $f\'(r)\ne0$. Khi đó với $x_n$ đủ gần $r$,
 
 $$x_{n+1}-r=\frac{f''(\xi_n)}{2f'(x_n)}(x_n-r)^2$$
 
@@ -67,24 +67,24 @@ với $\xi_n$ nằm giữa $x_n$ và $r$. Do đó tồn tại $\delta>0$ và $M$
 
 $$0=f(r)=f(x_n)+f'(x_n)(r-x_n)+\tfrac12f''(\xi_n)(r-x_n)^2 .$$
 
-Chia cho $f'(x_n)$ và chuyển vế: $x_n-\dfrac{f(x_n)}{f'(x_n)}-r=\dfrac{f''(\xi_n)}{2f'(x_n)}(x_n-r)^2$, vế trái là $x_{n+1}-r$.
+Chia cho $f\'(x_n)$ và chuyển vế: $x_n-\dfrac{f(x_n)}{f\'(x_n)}-r=\dfrac{f\'\'(\xi_n)}{2f\'(x_n)}(x_n-r)^2$, vế trái là $x_{n+1}-r$.
 
-Vì $f'(r)\ne0$ và $f',f''$ liên tục, có $\delta>0$ để trên $[r-\delta,r+\delta]$ ta có $\lvert f'\rvert\ge m>0$ và $\lvert f''\rvert\le K$. Đặt $M=K/(2m)$ và thu nhỏ $\delta$ để $M\delta<1$. Nếu $\lvert x_n-r\rvert<\delta$ thì $\lvert x_{n+1}-r\rvert\le M\lvert x_n-r\rvert^2\le (M\delta)\lvert x_n-r\rvert<\delta$. Quy nạp, sai số giảm ít nhất theo cấp số nhân công bội $M\delta<1$, nên dãy hội tụ về $r$.
+Vì $f\'(r)\ne0$ và $f\',f\'\'$ liên tục, có $\delta>0$ để trên $[r-\delta,r+\delta]$ ta có $\lvert f\'\rvert\ge m>0$ và $\lvert f\'\'\rvert\le K$. Đặt $M=K/(2m)$ và thu nhỏ $\delta$ để $M\delta<1$. Nếu $\lvert x_n-r\rvert<\delta$ thì $\lvert x_{n+1}-r\rvert\le M\lvert x_n-r\rvert^2\le (M\delta)\lvert x_n-r\rvert<\delta$. Quy nạp, sai số giảm ít nhất theo cấp số nhân công bội $M\delta<1$, nên dãy hội tụ về $r$.
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **Khi nào Newton thất bại.**
 
-- $f'(x_n)=0$ hoặc rất nhỏ: tiếp tuyến gần nằm ngang, bước nhảy rất xa.
+- $f\'(x_n)=0$ hoặc rất nhỏ: tiếp tuyến gần nằm ngang, bước nhảy rất xa.
 - Xuất phát quá xa nghiệm: dãy có thể dao động hoặc chạy sang nghiệm khác.
-- $f'(r)$ không tồn tại: với $f(x)=x^{1/3}$, $x_{n+1}=x_n-\dfrac{x_n^{1/3}}{\tfrac13x_n^{-2/3}}=-2x_n$, dãy phân kỳ với mọi $x_0\ne0$.
-- Nghiệm bội ($f'(r)=0$): vẫn hội tụ nhưng chỉ tuyến tính (bài tập 6).
+- $f\'(r)$ không tồn tại: với $f(x)=x^{1/3}$, $x_{n+1}=x_n-\dfrac{x_n^{1/3}}{\tfrac13x_n^{-2/3}}=-2x_n$, dãy phân kỳ với mọi $x_0\ne0$.
+- Nghiệm bội ($f\'(r)=0$): vẫn hội tụ nhưng chỉ tuyến tính (bài tập 6).
 </div>
 
 <!-- TODO Minh hoạ: nhúng interactive_math/optimization/newtons_method_demo.html (đã kiểm tra: không dùng polyfill.io). Có thể dùng thêm optimization/newton_method_illustration.html. -->
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2.** Giải $x^3-2x-5=0$ với $x_0=2$: $f'(x)=3x^2-2$.
+**Ví dụ 2.** Giải $x^3-2x-5=0$ với $x_0=2$: $f\'(x)=3x^2-2$.
 
 $x_1=2-\dfrac{-1}{10}=2.1$, $x_2=2.1-\dfrac{0.061}{11.23}\approx2.094568$, $x_3\approx2.0945515$. Nghiệm $r\approx2.0945515$ (đúng 7 chữ số sau 3 bước).
 </div>
@@ -129,13 +129,13 @@ $$\frac{dh}{dt}=\frac{4\cdot2}{9\pi}=\frac{8}{9\pi}\approx0.283\ \text{m/phút}.
 
 ## Ứng dụng
 
-**Học máy: bước Newton trong tối ưu.** Tìm cực tiểu của $f$ là tìm nghiệm của $f'(x)=0$. Áp dụng Newton cho $f'$:
+**Học máy: bước Newton trong tối ưu.** Tìm cực tiểu của $f$ là tìm nghiệm của $f\'(x)=0$. Áp dụng Newton cho $f\'$:
 
 $$x_{n+1}=x_n-\frac{f'(x_n)}{f''(x_n)} .$$
 
-Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f'=1-\tfrac1x$, $f''=\tfrac1{x^2}$, nên $x_{n+1}=2x_n-x_n^2$ và $1-x_{n+1}=(1-x_n)^2$. Từ $x_0=0.5$: $0.75,\ 0.9375,\ 0.99609,\dots\to1$, sai số bình phương lên mỗi bước. So với gradient descent $x_{n+1}=x_n-\eta f'(x_n)$, bước Newton tự chọn "tốc độ học" $\eta=1/f''(x_n)$. Trong nhiều biến, $f''$ được thay bằng ma trận Hessian (chương 12).
+Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2}$, nên $x_{n+1}=2x_n-x_n^2$ và $1-x_{n+1}=(1-x_n)^2$. Từ $x_0=0.5$: $0.75,\ 0.9375,\ 0.99609,\dots\to1$, sai số bình phương lên mỗi bước. So với gradient descent $x_{n+1}=x_n-\eta f\'(x_n)$, bước Newton tự chọn "tốc độ học" $\eta=1/f\'\'(x_n)$. Trong nhiều biến, $f\'\'$ được thay bằng ma trận Hessian (chương 12).
 
-**Kinh tế: chi phí thay đổi theo thời gian.** Chi phí $C(q)=0.01q^2+5q+200$ và sản lượng tăng $10$ đơn vị/tuần. Khi $q=100$: $\dfrac{dC}{dt}=C'(q)\dfrac{dq}{dt}=(0.02\cdot100+5)\cdot10=70$ (nghìn đồng/tuần).
+**Kinh tế: chi phí thay đổi theo thời gian.** Chi phí $C(q)=0.01q^2+5q+200$ và sản lượng tăng $10$ đơn vị/tuần. Khi $q=100$: $\dfrac{dC}{dt}=C\'(q)\dfrac{dq}{dt}=(0.02\cdot100+5)\cdot10=70$ (nghìn đồng/tuần).
 
 ## Bài tập
 
@@ -160,7 +160,7 @@ Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f'=1-\tfrac1x$, $f''=\tfrac1{x^2}$,
 <details>
 <summary>Đáp án</summary>
 
-3. $f'(x)=-\tfrac1{x^2}$, $x_{n+1}=x_n+x_n^2\left(\tfrac1{x_n}-a\right)=2x_n-ax_n^2$.
+3. $f\'(x)=-\tfrac1{x^2}$, $x_{n+1}=x_n+x_n^2\left(\tfrac1{x_n}-a\right)=2x_n-ax_n^2$.
 4. Gọi $x$ là khoảng cách đến cột, $s$ là chiều dài bóng. Tam giác đồng dạng: $\dfrac{s}{1.8}=\dfrac{x+s}{6}$, nên $s=\tfrac37x$. $\dfrac{ds}{dt}=\tfrac37\cdot1.2\approx0.514$ m/s. Đầu bóng ở vị trí $x+s$, tốc độ $1.2+0.514\approx1.714$ m/s, không phụ thuộc $x$.
 
 </details>
@@ -174,16 +174,16 @@ Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f'=1-\tfrac1x$, $f''=\tfrac1{x^2}$,
 <summary>Gợi ý</summary>
 
 5. $x_{n+1}=x_n-(1+x_n^2)\arctan x_n$. Từ $x_0=1$: $x_1\approx-0.571$, $x_2\approx0.117$, $x_3\approx-0.001$, hội tụ về 0. Từ $x_0=1.5$: $x_1\approx-1.694$, $x_2\approx2.321$, dãy đổi dấu và $\lvert x_n\rvert$ tăng, phân kỳ. Ngưỡng chuyển là $x_0\approx1.39$.
-6. $x_n-\dfrac{x_n^2}{2x_n}=\dfrac{x_n}2$: hội tụ tuyến tính. Định lý 1 cần $f'(r)\ne0$. Với nghiệm bội $m$, dùng $x_{n+1}=x_n-m\dfrac{f(x_n)}{f'(x_n)}$ (với $f=x^2$, $m=2$ cho nghiệm đúng sau một bước).
+6. $x_n-\dfrac{x_n^2}{2x_n}=\dfrac{x_n}2$: hội tụ tuyến tính. Định lý 1 cần $f\'(r)\ne0$. Với nghiệm bội $m$, dùng $x_{n+1}=x_n-m\dfrac{f(x_n)}{f\'(x_n)}$ (với $f=x^2$, $m=2$ cho nghiệm đúng sau một bước).
 
 </details>
 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Newton: $x_{n+1}=x_n-f(x_n)/f'(x_n)$, là nghiệm của tiếp tuyến.
+- Newton: $x_{n+1}=x_n-f(x_n)/f\'(x_n)$, là nghiệm của tiếp tuyến.
 - Gần nghiệm đơn, sai số bước sau tỉ lệ với bình phương sai số bước trước: số chữ số đúng gần gấp đôi mỗi bước.
-- Newton có thể thất bại khi $f'$ gần 0, khi xuất phát xa nghiệm, hoặc khi $f'(r)$ không tồn tại; nghiệm bội chỉ hội tụ tuyến tính.
+- Newton có thể thất bại khi $f\'$ gần 0, khi xuất phát xa nghiệm, hoặc khi $f\'(r)$ không tồn tại; nghiệm bội chỉ hội tụ tuyến tính.
 - Tốc độ liên quan: viết hệ thức đúng mọi lúc, đạo hàm theo $t$, rồi mới thay số.
-- Tối ưu: Newton cho $f'$ là $x_{n+1}=x_n-f'(x_n)/f''(x_n)$.
+- Tối ưu: Newton cho $f\'$ là $x_{n+1}=x_n-f\'(x_n)/f\'\'(x_n)$.
 </div>

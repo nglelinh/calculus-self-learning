@@ -33,23 +33,23 @@ Bài 01_01 đã tính vận tốc tức thời của viên bi rơi: lấy vận 
 
 $$f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}$$
 
-tồn tại (hữu hạn) thì ta nói $f$ *khả vi* tại $a$ và gọi $f'(a)$ là *đạo hàm* của $f$ tại $a$. Tỉ số $\dfrac{f(a+h)-f(a)}h$ gọi là *tỉ số sai phân*. Nếu giới hạn chỉ lấy khi $h\to0^+$ (hoặc $h\to0^-$) thì ta có *đạo hàm phải* $f'_+(a)$ (hoặc *đạo hàm trái* $f'_-(a)$).
+tồn tại (hữu hạn) thì ta nói $f$ *khả vi* tại $a$ và gọi $f\'(a)$ là *đạo hàm* của $f$ tại $a$. Tỉ số $\dfrac{f(a+h)-f(a)}h$ gọi là *tỉ số sai phân*. Nếu giới hạn chỉ lấy khi $h\to0^+$ (hoặc $h\to0^-$) thì ta có *đạo hàm phải* $f\'_+(a)$ (hoặc *đạo hàm trái* $f\'_-(a)$).
 </div>
 
-Viết $x=a+h$ ta được dạng tương đương $f'(a)=\lim_{x\to a}\dfrac{f(x)-f(a)}{x-a}$. Ký hiệu khác: $\dfrac{df}{dx}(a)$, $\dfrac{dy}{dx}\Big\vert_{x=a}$.
+Viết $x=a+h$ ta được dạng tương đương $f\'(a)=\lim_{x\to a}\dfrac{f(x)-f(a)}{x-a}$. Ký hiệu khác: $\dfrac{df}{dx}(a)$, $\dfrac{dy}{dx}\Big\vert_{x=a}$.
 
 **Ý nghĩa hình học.** Tỉ số sai phân là hệ số góc của cát tuyến qua $(a,f(a))$ và $(a+h,f(a+h))$. Khi $h\to0$, cát tuyến quay về *tiếp tuyến*, có phương trình
 
 $$y=f(a)+f'(a)(x-a).$$
 
-**Ý nghĩa vật lý.** Nếu $s(t)$ là vị trí thì $s'(t)$ là vận tốc tức thời.
+**Ý nghĩa vật lý.** Nếu $s(t)$ là vị trí thì $s\'(t)$ là vận tốc tức thời.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Tính đạo hàm của $f(x)=x^2$ tại điểm $x$ bất kỳ.
 
 $$\frac{(x+h)^2-x^2}{h}=\frac{2xh+h^2}{h}=2x+h\ \xrightarrow{h\to0}\ 2x .$$
 
-Vậy $(x^2)'=2x$. Tiếp tuyến tại $(3,9)$: $y=9+6(x-3)=6x-9$.
+Vậy $(x^2)\'=2x$. Tiếp tuyến tại $(3,9)$: $y=9+6(x-3)=6x-9$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -58,7 +58,7 @@ Vậy $(x^2)'=2x$. Tiếp tuyến tại $(3,9)$: $y=9+6(x-3)=6x-9$.
 - $f(x)=\dfrac1x$, $x\ne0$: $\dfrac{\frac1{x+h}-\frac1x}{h}=\dfrac{-h}{h\,x(x+h)}=\dfrac{-1}{x(x+h)}\to-\dfrac1{x^2}$.
 - $f(x)=\sqrt x$, $x>0$: nhân liên hợp, $\dfrac{\sqrt{x+h}-\sqrt x}{h}=\dfrac{1}{\sqrt{x+h}+\sqrt x}\to\dfrac1{2\sqrt x}$.
 
-Cả ba kết quả $x^2$, $x^{-1}$, $x^{1/2}$ đều khớp với công thức $(x^n)'=nx^{n-1}$ sẽ chứng minh ở bài sau.
+Cả ba kết quả $x^2$, $x^{-1}$, $x^{1/2}$ đều khớp với công thức $(x^n)\'=nx^{n-1}$ sẽ chứng minh ở bài sau.
 </div>
 
 ## Khả vi và liên tục
@@ -68,13 +68,13 @@ Cả ba kết quả $x^2$, $x^{-1}$, $x^{1/2}$ đều khớp với công thức 
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Với $h\ne0$, $f(a+h)-f(a)=\dfrac{f(a+h)-f(a)}h\cdot h$. Khi $h\to0$, thừa số đầu tiến tới $f'(a)$, thừa số sau tiến tới $0$. Theo quy tắc tích, $f(a+h)-f(a)\to f'(a)\cdot0=0$, tức $\lim_{h\to0}f(a+h)=f(a)$.
+**Chứng minh.** Với $h\ne0$, $f(a+h)-f(a)=\dfrac{f(a+h)-f(a)}h\cdot h$. Khi $h\to0$, thừa số đầu tiến tới $f\'(a)$, thừa số sau tiến tới $0$. Theo quy tắc tích, $f(a+h)-f(a)\to f\'(a)\cdot0=0$, tức $\lim_{h\to0}f(a+h)=f(a)$.
 </div>
 
 Chiều ngược lại sai.
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3.** $f(x)=\lvert x\rvert$ liên tục tại 0 nhưng không khả vi tại 0. Tỉ số sai phân là $\dfrac{\lvert h\rvert}h$, bằng $1$ khi $h>0$ và $-1$ khi $h<0$. Vậy $f'_+(0)=1\ne f'_-(0)=-1$. Đồ thị có một "góc" tại gốc toạ độ, không có tiếp tuyến duy nhất.
+**Ví dụ 3.** $f(x)=\lvert x\rvert$ liên tục tại 0 nhưng không khả vi tại 0. Tỉ số sai phân là $\dfrac{\lvert h\rvert}h$, bằng $1$ khi $h>0$ và $-1$ khi $h<0$. Vậy $f\'_+(0)=1\ne f\'_-(0)=-1$. Đồ thị có một "góc" tại gốc toạ độ, không có tiếp tuyến duy nhất.
 </div>
 
 ## Minh hoạ
@@ -92,9 +92,9 @@ Video "cát tuyến thành tiếp tuyến" sẽ được bổ sung.
 
 ## Ứng dụng
 
-**Kinh tế: chi phí biên.** Chi phí sản xuất $q$ sản phẩm là $C(q)=0{,}01q^2+5q+100$ (nghìn đồng). Chi phí biên $C'(q)=0{,}02q+5$. Tại $q=100$: $C'(100)=7$. Chi phí thật để làm thêm sản phẩm thứ 101 là $C(101)-C(100)=7{,}01$. Đạo hàm cho một xấp xỉ rất sát mà không phải tính hai giá trị.
+**Kinh tế: chi phí biên.** Chi phí sản xuất $q$ sản phẩm là $C(q)=0{,}01q^2+5q+100$ (nghìn đồng). Chi phí biên $C\'(q)=0{,}02q+5$. Tại $q=100$: $C\'(100)=7$. Chi phí thật để làm thêm sản phẩm thứ 101 là $C(101)-C(100)=7{,}01$. Đạo hàm cho một xấp xỉ rất sát mà không phải tính hai giá trị.
 
-**Học máy: đạo hàm số.** Khi không có công thức, người ta xấp xỉ $f'(a)$ bằng sai phân. Với $f(x)=e^x$, $a=0$, $h=0{,}1$ (đạo hàm đúng bằng 1):
+**Học máy: đạo hàm số.** Khi không có công thức, người ta xấp xỉ $f\'(a)$ bằng sai phân. Với $f(x)=e^x$, $a=0$, $h=0{,}1$ (đạo hàm đúng bằng 1):
 
 - sai phân tiến $\dfrac{f(h)-f(0)}h\approx1{,}05171$, sai số khoảng $0{,}05$, cỡ $h$;
 - sai phân trung tâm $\dfrac{f(h)-f(-h)}{2h}\approx1{,}001668$, sai số khoảng $0{,}0017$, cỡ $h^2$.
@@ -106,7 +106,7 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 **Mức cơ bản.**
 
 1. Dùng định nghĩa tính đạo hàm của $f(x)=3x^2-x$.
-2. Viết phương trình tiếp tuyến của $y=x^3$ tại $x=1$ (dùng $(x^3)'=3x^2$).
+2. Viết phương trình tiếp tuyến của $y=x^3$ tại $x=1$ (dùng $(x^3)\'=3x^2$).
 
 <details>
 <summary>Đáp án</summary>
@@ -125,19 +125,19 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 <summary>Đáp án</summary>
 
 3. $-\dfrac1{(x+2)^2}$.
-4. Có: $\dfrac{h\lvert h\rvert}{h}=\lvert h\rvert\to0$, nên $f'(0)=0$.
+4. Có: $\dfrac{h\lvert h\rvert}{h}=\lvert h\rvert\to0$, nên $f\'(0)=0$.
 
 </details>
 
 **Mức nâng cao.**
 
-5. Cho $f(x)=x^2\sin\tfrac1x$ khi $x\ne0$, $f(0)=0$. Chứng minh $f'(0)=0$, nhưng $f'$ không liên tục tại 0.
-6. Chứng minh: nếu $f$ khả vi tại $a$ thì $\lim_{h\to0}\dfrac{f(a+h)-f(a-h)}{2h}=f'(a)$. Điều ngược lại có đúng không?
+5. Cho $f(x)=x^2\sin\tfrac1x$ khi $x\ne0$, $f(0)=0$. Chứng minh $f\'(0)=0$, nhưng $f\'$ không liên tục tại 0.
+6. Chứng minh: nếu $f$ khả vi tại $a$ thì $\lim_{h\to0}\dfrac{f(a+h)-f(a-h)}{2h}=f\'(a)$. Điều ngược lại có đúng không?
 
 <details>
 <summary>Gợi ý</summary>
 
-5. $\dfrac{f(h)}h=h\sin\tfrac1h\to0$ (kẹp). Với $x\ne0$: $f'(x)=2x\sin\tfrac1x-\cos\tfrac1x$, số hạng $\cos\tfrac1x$ không có giới hạn.
+5. $\dfrac{f(h)}h=h\sin\tfrac1h\to0$ (kẹp). Với $x\ne0$: $f\'(x)=2x\sin\tfrac1x-\cos\tfrac1x$, số hạng $\cos\tfrac1x$ không có giới hạn.
 6. Tách thành trung bình của $\dfrac{f(a+h)-f(a)}h$ và $\dfrac{f(a-h)-f(a)}{-h}$. Ngược lại sai: $\lvert x\rvert$ tại 0 cho giới hạn 0 nhưng không khả vi.
 
 </details>
@@ -145,8 +145,8 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $f'(a)=\lim_{h\to0}\dfrac{f(a+h)-f(a)}h$: hệ số góc tiếp tuyến, tốc độ biến thiên tức thời.
-- Tiếp tuyến: $y=f(a)+f'(a)(x-a)$.
-- Đã có: $(x^2)'=2x$, $\left(\tfrac1x\right)'=-\tfrac1{x^2}$, $(\sqrt x)'=\tfrac1{2\sqrt x}$.
+- $f\'(a)=\lim_{h\to0}\dfrac{f(a+h)-f(a)}h$: hệ số góc tiếp tuyến, tốc độ biến thiên tức thời.
+- Tiếp tuyến: $y=f(a)+f\'(a)(x-a)$.
+- Đã có: $(x^2)\'=2x$, $\left(\tfrac1x\right)\'=-\tfrac1{x^2}$, $(\sqrt x)\'=\tfrac1{2\sqrt x}$.
 - Khả vi kéo theo liên tục; $\lvert x\rvert$ cho thấy chiều ngược lại sai.
 </div>

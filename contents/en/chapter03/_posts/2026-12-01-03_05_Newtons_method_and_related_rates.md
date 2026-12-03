@@ -30,14 +30,14 @@ The second idea of the lesson: when quantities are related and change over time,
 
 ## Newton's method
 
-At $x_n$ the tangent line is $y=f(x_n)+f'(x_n)(x-x_n)$. Setting $y=0$ gives the next point.
+At $x_n$ the tangent line is $y=f(x_n)+f\'(x_n)(x-x_n)$. Setting $y=0$ gives the next point.
 
 <div class="textbook-definition" markdown="1">
 **Definition 1 (Newton iteration).** Given a differentiable $f$ and a starting point $x_0$, the Newton sequence is
 
 $$x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)},\qquad n=0,1,2,\dots$$
 
-provided $f'(x_n)\ne0$.
+provided $f\'(x_n)\ne0$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -55,7 +55,7 @@ The number of correct digits roughly doubles at each step. This is the "Babyloni
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 1 (Quadratic convergence).** Suppose $f''$ is continuous near $r$, $f(r)=0$ and $f'(r)\ne0$. Then for $x_n$ close enough to $r$,
+**Theorem 1 (Quadratic convergence).** Suppose $f\'\'$ is continuous near $r$, $f(r)=0$ and $f\'(r)\ne0$. Then for $x_n$ close enough to $r$,
 
 $$x_{n+1}-r=\frac{f''(\xi_n)}{2f'(x_n)}(x_n-r)^2$$
 
@@ -67,24 +67,24 @@ for some $\xi_n$ between $x_n$ and $r$. Hence there are $\delta>0$ and $M$ such 
 
 $$0=f(r)=f(x_n)+f'(x_n)(r-x_n)+\tfrac12f''(\xi_n)(r-x_n)^2 .$$
 
-Divide by $f'(x_n)$ and rearrange: $x_n-\dfrac{f(x_n)}{f'(x_n)}-r=\dfrac{f''(\xi_n)}{2f'(x_n)}(x_n-r)^2$, and the left side is $x_{n+1}-r$.
+Divide by $f\'(x_n)$ and rearrange: $x_n-\dfrac{f(x_n)}{f\'(x_n)}-r=\dfrac{f\'\'(\xi_n)}{2f\'(x_n)}(x_n-r)^2$, and the left side is $x_{n+1}-r$.
 
-Since $f'(r)\ne0$ and $f',f''$ are continuous, there is $\delta>0$ with $\lvert f'\rvert\ge m>0$ and $\lvert f''\rvert\le K$ on $[r-\delta,r+\delta]$. Put $M=K/(2m)$ and shrink $\delta$ so that $M\delta<1$. If $\lvert x_n-r\rvert<\delta$, then $\lvert x_{n+1}-r\rvert\le M\lvert x_n-r\rvert^2\le (M\delta)\lvert x_n-r\rvert<\delta$. By induction the error shrinks at least geometrically with ratio $M\delta<1$, so the sequence converges to $r$.
+Since $f\'(r)\ne0$ and $f\',f\'\'$ are continuous, there is $\delta>0$ with $\lvert f\'\rvert\ge m>0$ and $\lvert f\'\'\rvert\le K$ on $[r-\delta,r+\delta]$. Put $M=K/(2m)$ and shrink $\delta$ so that $M\delta<1$. If $\lvert x_n-r\rvert<\delta$, then $\lvert x_{n+1}-r\rvert\le M\lvert x_n-r\rvert^2\le (M\delta)\lvert x_n-r\rvert<\delta$. By induction the error shrinks at least geometrically with ratio $M\delta<1$, so the sequence converges to $r$.
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **When Newton fails.**
 
-- $f'(x_n)=0$ or very small: the tangent is nearly horizontal and the step is huge.
+- $f\'(x_n)=0$ or very small: the tangent is nearly horizontal and the step is huge.
 - Starting too far from the root: the sequence can oscillate or run to another root.
-- $f'(r)$ does not exist: for $f(x)=x^{1/3}$, $x_{n+1}=x_n-\dfrac{x_n^{1/3}}{\tfrac13x_n^{-2/3}}=-2x_n$, which diverges for every $x_0\ne0$.
-- Multiple root ($f'(r)=0$): still converges, but only linearly (exercise 6).
+- $f\'(r)$ does not exist: for $f(x)=x^{1/3}$, $x_{n+1}=x_n-\dfrac{x_n^{1/3}}{\tfrac13x_n^{-2/3}}=-2x_n$, which diverges for every $x_0\ne0$.
+- Multiple root ($f\'(r)=0$): still converges, but only linearly (exercise 6).
 </div>
 
 <!-- TODO Illustration: embed interactive_math/optimization/newtons_method_demo.html (checked: does not use polyfill.io). optimization/newton_method_illustration.html could also be used. -->
 
 <div class="textbook-example" markdown="1">
-**Example 2.** Solve $x^3-2x-5=0$ from $x_0=2$, with $f'(x)=3x^2-2$.
+**Example 2.** Solve $x^3-2x-5=0$ from $x_0=2$, with $f\'(x)=3x^2-2$.
 
 $x_1=2-\dfrac{-1}{10}=2.1$, $x_2=2.1-\dfrac{0.061}{11.23}\approx2.094568$, $x_3\approx2.0945515$. The root is $r\approx2.0945515$ (7 correct digits after 3 steps).
 </div>
@@ -129,13 +129,13 @@ $$\frac{dh}{dt}=\frac{4\cdot2}{9\pi}=\frac{8}{9\pi}\approx0.283\ \text{m/min}.$$
 
 ## Applications
 
-**Machine learning: the Newton step in optimisation.** Minimising $f$ means solving $f'(x)=0$. Newton applied to $f'$:
+**Machine learning: the Newton step in optimisation.** Minimising $f$ means solving $f\'(x)=0$. Newton applied to $f\'$:
 
 $$x_{n+1}=x_n-\frac{f'(x_n)}{f''(x_n)} .$$
 
-Example $f(x)=x-\ln x$ on $(0,\infty)$: $f'=1-\tfrac1x$, $f''=\tfrac1{x^2}$, so $x_{n+1}=2x_n-x_n^2$ and $1-x_{n+1}=(1-x_n)^2$. From $x_0=0.5$: $0.75,\ 0.9375,\ 0.99609,\dots\to1$, the error squaring at each step. Compared with gradient descent $x_{n+1}=x_n-\eta f'(x_n)$, the Newton step picks its own "learning rate" $\eta=1/f''(x_n)$. In several variables $f''$ becomes the Hessian matrix (chapter 12).
+Example $f(x)=x-\ln x$ on $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2}$, so $x_{n+1}=2x_n-x_n^2$ and $1-x_{n+1}=(1-x_n)^2$. From $x_0=0.5$: $0.75,\ 0.9375,\ 0.99609,\dots\to1$, the error squaring at each step. Compared with gradient descent $x_{n+1}=x_n-\eta f\'(x_n)$, the Newton step picks its own "learning rate" $\eta=1/f\'\'(x_n)$. In several variables $f\'\'$ becomes the Hessian matrix (chapter 12).
 
-**Economics: cost changing over time.** Cost $C(q)=0.01q^2+5q+200$ and output rises by $10$ units/week. At $q=100$: $\dfrac{dC}{dt}=C'(q)\dfrac{dq}{dt}=(0.02\cdot100+5)\cdot10=70$ (thousand VND/week).
+**Economics: cost changing over time.** Cost $C(q)=0.01q^2+5q+200$ and output rises by $10$ units/week. At $q=100$: $\dfrac{dC}{dt}=C\'(q)\dfrac{dq}{dt}=(0.02\cdot100+5)\cdot10=70$ (thousand VND/week).
 
 ## Exercises
 
@@ -160,7 +160,7 @@ Example $f(x)=x-\ln x$ on $(0,\infty)$: $f'=1-\tfrac1x$, $f''=\tfrac1{x^2}$, so 
 <details>
 <summary>Answers</summary>
 
-3. $f'(x)=-\tfrac1{x^2}$, $x_{n+1}=x_n+x_n^2\left(\tfrac1{x_n}-a\right)=2x_n-ax_n^2$.
+3. $f\'(x)=-\tfrac1{x^2}$, $x_{n+1}=x_n+x_n^2\left(\tfrac1{x_n}-a\right)=2x_n-ax_n^2$.
 4. Let $x$ be the distance to the post and $s$ the shadow length. Similar triangles: $\dfrac{s}{1.8}=\dfrac{x+s}{6}$, so $s=\tfrac37x$. $\dfrac{ds}{dt}=\tfrac37\cdot1.2\approx0.514$ m/s. The tip is at $x+s$ and moves at $1.2+0.514\approx1.714$ m/s, independent of $x$.
 
 </details>
@@ -174,16 +174,16 @@ Example $f(x)=x-\ln x$ on $(0,\infty)$: $f'=1-\tfrac1x$, $f''=\tfrac1{x^2}$, so 
 <summary>Hints</summary>
 
 5. $x_{n+1}=x_n-(1+x_n^2)\arctan x_n$. From $x_0=1$: $x_1\approx-0.571$, $x_2\approx0.117$, $x_3\approx-0.001$, converging to 0. From $x_0=1.5$: $x_1\approx-1.694$, $x_2\approx2.321$; the signs alternate and $\lvert x_n\rvert$ grows, so it diverges. The threshold is $x_0\approx1.39$.
-6. $x_n-\dfrac{x_n^2}{2x_n}=\dfrac{x_n}2$: linear convergence. Theorem 1 needs $f'(r)\ne0$. For a root of multiplicity $m$ use $x_{n+1}=x_n-m\dfrac{f(x_n)}{f'(x_n)}$ (for $f=x^2$, $m=2$ gives the exact root in one step).
+6. $x_n-\dfrac{x_n^2}{2x_n}=\dfrac{x_n}2$: linear convergence. Theorem 1 needs $f\'(r)\ne0$. For a root of multiplicity $m$ use $x_{n+1}=x_n-m\dfrac{f(x_n)}{f\'(x_n)}$ (for $f=x^2$, $m=2$ gives the exact root in one step).
 
 </details>
 
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Newton: $x_{n+1}=x_n-f(x_n)/f'(x_n)$, the root of the tangent line.
+- Newton: $x_{n+1}=x_n-f(x_n)/f\'(x_n)$, the root of the tangent line.
 - Near a simple root the new error is proportional to the square of the old one: correct digits roughly double each step.
-- Newton can fail when $f'$ is near 0, when the start is far from the root, or when $f'(r)$ does not exist; multiple roots converge only linearly.
+- Newton can fail when $f\'$ is near 0, when the start is far from the root, or when $f\'(r)$ does not exist; multiple roots converge only linearly.
 - Related rates: write a relation valid at all times, differentiate in $t$, then substitute.
-- Optimisation: Newton for $f'$ is $x_{n+1}=x_n-f'(x_n)/f''(x_n)$.
+- Optimisation: Newton for $f\'$ is $x_{n+1}=x_n-f\'(x_n)/f\'\'(x_n)$.
 </div>

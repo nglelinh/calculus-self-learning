@@ -77,7 +77,7 @@ Check: $2^{-1.260}\approx0.418$ and $5\cdot3^{-2.260}\approx5\cdot0.0835\approx0
 
 On the unit circle, the point at angle $t$ (radians) is $(\cos t,\sin t)$. Hence $\sin^2t+\cos^2t=1$, both functions have period $2\pi$, and $\tan t=\sin t/\cos t$ has period $\pi$ and is undefined at $t=\tfrac\pi2+k\pi$.
 
-In calculus angles are always in radians. Only in radians is $(\sin x)'=\cos x$ (chapter 2).
+In calculus angles are always in radians. Only in radians is $(\sin x)\'=\cos x$ (chapter 2).
 
 $\sin$ is not injective on $\mathbb{R}$, so its domain must be restricted before inverting.
 

@@ -24,7 +24,7 @@ excerpt: "Chứng minh sin x / x tiến tới 1, giới hạn (1 + 1/x)^x = e, v
 
 ## Vì sao cần bài này
 
-Phương trình con lắc đơn là $\theta''=-\tfrac gL\sin\theta$. Sách vật lý phổ thông thay $\sin\theta$ bằng $\theta$ và được dao động điều hoà với chu kỳ $2\pi\sqrt{L/g}$. Phép thay đó đúng đến mức nào? Với $\theta=10^\circ\approx0{,}17453$ rad, $\sin\theta\approx0{,}17365$, sai lệch khoảng $0{,}5\%$. Lý do sâu xa là $\sin\theta/\theta\to1$ khi $\theta\to0$: hai đại lượng là *vô cùng bé tương đương*. Bài này chứng minh giới hạn đó và xây dựng cách tính dựa trên nó.
+Phương trình con lắc đơn là $\theta\'\'=-\tfrac gL\sin\theta$. Sách vật lý phổ thông thay $\sin\theta$ bằng $\theta$ và được dao động điều hoà với chu kỳ $2\pi\sqrt{L/g}$. Phép thay đó đúng đến mức nào? Với $\theta=10^\circ\approx0{,}17453$ rad, $\sin\theta\approx0{,}17365$, sai lệch khoảng $0{,}5\%$. Lý do sâu xa là $\sin\theta/\theta\to1$ khi $\theta\to0$: hai đại lượng là *vô cùng bé tương đương*. Bài này chứng minh giới hạn đó và xây dựng cách tính dựa trên nó.
 
 ## Giới hạn sin x / x
 

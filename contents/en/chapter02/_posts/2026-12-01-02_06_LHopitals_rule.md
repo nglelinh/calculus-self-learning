@@ -29,7 +29,7 @@ Relativistic kinetic energy is $K=mc^2\left(\dfrac1{\sqrt{1-v^2/c^2}}-1\right)$.
 ## L'Hôpital's rule
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 1 (L'Hôpital).** Let $f,g$ be differentiable on an interval around $a$ (except possibly at $a$), with $g'(x)\ne0$ there. Suppose $\lim_{x\to a}f(x)=\lim_{x\to a}g(x)=0$, or both tend to $\pm\infty$. If $\lim_{x\to a}\dfrac{f'(x)}{g'(x)}=L$ (finite or $\pm\infty$), then
+**Theorem 1 (L'Hôpital).** Let $f,g$ be differentiable on an interval around $a$ (except possibly at $a$), with $g\'(x)\ne0$ there. Suppose $\lim_{x\to a}f(x)=\lim_{x\to a}g(x)=0$, or both tend to $\pm\infty$. If $\lim_{x\to a}\dfrac{f\'(x)}{g\'(x)}=L$ (finite or $\pm\infty$), then
 
 $$\lim_{x\to a}\frac{f(x)}{g(x)}=L .$$
 
@@ -85,15 +85,15 @@ Reduce to $\tfrac00$ or $\tfrac\infty\infty$:
 **Caution.**
 
 1. *The form must be indeterminate.* $\lim_{x\to0}\dfrac{x+1}{x+2}=\dfrac12$, but differentiating numerator and denominator would give $1$, which is wrong.
-2. *The limit of $f'/g'$ may fail to exist while the limit of $f/g$ exists.* $\lim_{x\to\infty}\dfrac{x+\sin x}{x}=1$ (divide by $x$), but $\dfrac{1+\cos x}{1}$ oscillates. The rule is only a sufficient condition.
-3. *Circular reasoning.* Using L'Hôpital on $\lim\dfrac{\sin x}x$ needs $(\sin x)'=\cos x$, whose proof (lesson 02_02) uses $\lim\dfrac{\sin x}x=1$. For the standard limits, use the direct proofs of lesson 01_04.
+2. *The limit of $f\'/g\'$ may fail to exist while the limit of $f/g$ exists.* $\lim_{x\to\infty}\dfrac{x+\sin x}{x}=1$ (divide by $x$), but $\dfrac{1+\cos x}{1}$ oscillates. The rule is only a sufficient condition.
+3. *Circular reasoning.* Using L'Hôpital on $\lim\dfrac{\sin x}x$ needs $(\sin x)\'=\cos x$, whose proof (lesson 02_02) uses $\lim\dfrac{\sin x}x=1$. For the standard limits, use the direct proofs of lesson 01_04.
 </div>
 
 ## Interactive
 
 <!-- TODO Minh hoạ (new, per PLAN.md): interactives/chapter02/lhopital-limit.html, the graphs of f and g near a and the ratio f/g compared with f'/g'. Not yet in interactive_math. -->
 
-An interactive comparing $f/g$ with $f'/g'$ near $a$ is being built.
+An interactive comparing $f/g$ with $f\'/g\'$ near $a$ is being built.
 
 ## Applications
 
@@ -138,14 +138,14 @@ An interactive comparing $f/g$ with $f'/g'$ near $a$ is being built.
 <summary>Hints</summary>
 
 5. The logarithm is $\dfrac{\ln(\sin x/x)}{x^2}$. Use $\ln(1+u)\sim u$ with $u=\tfrac{\sin x}x-1\sim-\tfrac{x^2}6$: you get $-\tfrac16$, so the limit is $e^{-1/6}\approx0.846$.
-6. $F(t)=f(1/t)$, $G(t)=g(1/t)$, $t\to0^+$. $\dfrac{F'(t)}{G'(t)}=\dfrac{-f'(1/t)/t^2}{-g'(1/t)/t^2}=\dfrac{f'(x)}{g'(x)}$.
+6. $F(t)=f(1/t)$, $G(t)=g(1/t)$, $t\to0^+$. $\dfrac{F\'(t)}{G\'(t)}=\dfrac{-f\'(1/t)/t^2}{-g\'(1/t)/t^2}=\dfrac{f\'(x)}{g\'(x)}$.
 
 </details>
 
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\tfrac00$ or $\tfrac\infty\infty$: $\lim\tfrac fg=\lim\tfrac{f'}{g'}$ if the right side exists. Proved with Cauchy's theorem.
+- $\tfrac00$ or $\tfrac\infty\infty$: $\lim\tfrac fg=\lim\tfrac{f\'}{g\'}$ if the right side exists. Proved with Cauchy's theorem.
 - $0\cdot\infty$: rewrite as a quotient. $\infty-\infty$: common denominator. $1^\infty$, $0^0$, $\infty^0$: write $f^g=e^{g\ln f}$.
 - $\ln x\ll x^a\ll e^x$ as $x\to\infty$.
 - Check the form before each use; the rule is only sufficient; avoid circular arguments with the standard limits.

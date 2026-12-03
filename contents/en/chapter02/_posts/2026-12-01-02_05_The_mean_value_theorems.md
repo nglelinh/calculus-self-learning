@@ -17,7 +17,7 @@ excerpt: "The theorems of Fermat, Rolle, Lagrange and Cauchy with proofs; conseq
 
 - state and prove the theorems of Fermat, Rolle, Lagrange and Cauchy;
 - find the point $c$ of the mean value theorem for a given function;
-- deduce: $f'=0$ on an interval means $f$ is constant, $f'>0$ means $f$ is increasing;
+- deduce: $f\'=0$ on an interval means $f$ is constant, $f\'>0$ means $f$ is increasing;
 - prove inequalities such as $\lvert\sin a-\sin b\rvert\le\lvert a-b\rvert$ and $\ln(1+x)<x$ with the mean value theorem.
 
 </div>
@@ -29,19 +29,19 @@ A 15 km stretch of expressway has average-speed cameras at both ends. A car cove
 ## Fermat's and Rolle's theorems
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 1 (Fermat).** If $f$ has a local maximum or minimum at an interior point $c$ and $f$ is differentiable at $c$, then $f'(c)=0$.
+**Theorem 1 (Fermat).** If $f$ has a local maximum or minimum at an interior point $c$ and $f$ is differentiable at $c$, then $f\'(c)=0$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** Suppose $f$ has a local maximum at $c$: $f(c+h)\le f(c)$ for small $\lvert h\rvert$. For $h>0$, $\dfrac{f(c+h)-f(c)}h\le0$, so $f'(c)=f'_+(c)\le0$. For $h<0$ the quotient is $\ge0$, so $f'(c)=f'_-(c)\ge0$. Hence $f'(c)=0$. Minima are similar.
+**Proof.** Suppose $f$ has a local maximum at $c$: $f(c+h)\le f(c)$ for small $\lvert h\rvert$. For $h>0$, $\dfrac{f(c+h)-f(c)}h\le0$, so $f\'(c)=f\'_+(c)\le0$. For $h<0$ the quotient is $\ge0$, so $f\'(c)=f\'_-(c)\ge0$. Hence $f\'(c)=0$. Minima are similar.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 2 (Rolle).** If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $f(a)=f(b)$, then there is $c\in(a,b)$ with $f'(c)=0$.
+**Theorem 2 (Rolle).** If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $f(a)=f(b)$, then there is $c\in(a,b)$ with $f\'(c)=0$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** By the Weierstrass theorem (lesson 01_06), $f$ attains a maximum $M$ and minimum $m$ on $[a,b]$. If $M=m$, $f$ is constant and $f'=0$ everywhere. If $M>m$, at least one of them differs from $f(a)=f(b)$ and is attained at an interior point $c\in(a,b)$. By Theorem 1, $f'(c)=0$.
+**Proof.** By the Weierstrass theorem (lesson 01_06), $f$ attains a maximum $M$ and minimum $m$ on $[a,b]$. If $M=m$, $f$ is constant and $f\'=0$ everywhere. If $M>m$, at least one of them differs from $f(a)=f(b)$ and is attained at an interior point $c\in(a,b)$. By Theorem 1, $f\'(c)=0$.
 </div>
 
 ## Lagrange's mean value theorem
@@ -54,10 +54,10 @@ $$f'(c)=\frac{f(b)-f(a)}{b-a} .$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** Subtract the chord: let $g(x)=f(x)-f(a)-\dfrac{f(b)-f(a)}{b-a}(x-a)$. Then $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)=0$. Rolle gives $c$ with $g'(c)=0$, i.e. $f'(c)=\dfrac{f(b)-f(a)}{b-a}$.
+**Proof.** Subtract the chord: let $g(x)=f(x)-f(a)-\dfrac{f(b)-f(a)}{b-a}(x-a)$. Then $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)=0$. Rolle gives $c$ with $g\'(c)=0$, i.e. $f\'(c)=\dfrac{f(b)-f(a)}{b-a}$.
 </div>
 
-Geometrically: some tangent is parallel to the chord joining the endpoints. Common form: $f(b)-f(a)=f'(c)(b-a)$.
+Geometrically: some tangent is parallel to the chord joining the endpoints. Common form: $f(b)-f(a)=f\'(c)(b-a)$.
 
 <div class="textbook-example" markdown="1">
 **Example 1.** For $f(x)=x^3$ on $[0,2]$: chord slope $\tfrac{8-0}{2}=4$. Solve $3c^2=4$: $c=\tfrac2{\sqrt3}\approx1.1547\in(0,2)$.
@@ -66,13 +66,13 @@ Geometrically: some tangent is parallel to the chord joining the endpoints. Comm
 <div class="textbook-theorem" markdown="1">
 **Corollary 1.** Let $f$ be differentiable on an interval $I$.
 
-1. If $f'(x)=0$ for all $x\in I$, then $f$ is constant on $I$.
-2. If $f'(x)>0$ for all $x\in I$, then $f$ is strictly increasing on $I$ (similarly $f'<0$ gives strictly decreasing).
-3. If $\lvert f'(x)\rvert\le K$ on $I$, then $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$ for all $x,y\in I$.
+1. If $f\'(x)=0$ for all $x\in I$, then $f$ is constant on $I$.
+2. If $f\'(x)>0$ for all $x\in I$, then $f$ is strictly increasing on $I$ (similarly $f\'<0$ gives strictly decreasing).
+3. If $\lvert f\'(x)\rvert\le K$ on $I$, then $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$ for all $x,y\in I$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** For $x<y$ in $I$, Theorem 3 gives $f(y)-f(x)=f'(c)(y-x)$ with $c\in(x,y)$. If $f'=0$ then $f(y)=f(x)$. If $f'>0$ then $f(y)>f(x)$. If $\lvert f'\rvert\le K$ then $\lvert f(y)-f(x)\rvert\le K(y-x)$.
+**Proof.** For $x<y$ in $I$, Theorem 3 gives $f(y)-f(x)=f\'(c)(y-x)$ with $c\in(x,y)$. If $f\'=0$ then $f(y)=f(x)$. If $f\'>0$ then $f(y)>f(x)$. If $\lvert f\'\rvert\le K$ then $\lvert f(y)-f(x)\rvert\le K(y-x)$.
 </div>
 
 Corollary 1.1 is why two antiderivatives of the same function differ by a constant (chapter 4).
@@ -80,7 +80,7 @@ Corollary 1.1 is why two antiderivatives of the same function differ by a consta
 <div class="textbook-example" markdown="1">
 **Example 2 (Inequalities).**
 
-- $\lvert\sin a-\sin b\rvert\le\lvert a-b\rvert$: since $\lvert(\sin)'\rvert=\lvert\cos\rvert\le1$, by Corollary 1.3.
+- $\lvert\sin a-\sin b\rvert\le\lvert a-b\rvert$: since $\lvert(\sin)\'\rvert=\lvert\cos\rvert\le1$, by Corollary 1.3.
 - For $x>0$: $\dfrac x{1+x}<\ln(1+x)<x$. Apply the mean value theorem to $\ln$ on $[1,1+x]$: $\ln(1+x)-\ln1=\dfrac1c\cdot x$ with $1<c<1+x$. Since $\dfrac1{1+x}<\dfrac1c<1$, the inequality follows. For $x=0.5$: $0.333<0.405<0.5$.
 - $e^x\ge1+x$ for all $x$: for $x>0$, $e^x-1=e^cx>x$; for $x<0$, $e^x-1=e^cx$ with $c\in(x,0)$, $e^c<1$ and $x<0$, so $e^cx>x$.
 </div>
@@ -88,14 +88,14 @@ Corollary 1.1 is why two antiderivatives of the same function differ by a consta
 ## Cauchy's mean value theorem
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 4 (Cauchy).** If $f,g$ are continuous on $[a,b]$, differentiable on $(a,b)$, and $g'(x)\ne0$ on $(a,b)$, then there is $c\in(a,b)$ with
+**Theorem 4 (Cauchy).** If $f,g$ are continuous on $[a,b]$, differentiable on $(a,b)$, and $g\'(x)\ne0$ on $(a,b)$, then there is $c\in(a,b)$ with
 
 $$\frac{f(b)-f(a)}{g(b)-g(a)}=\frac{f'(c)}{g'(c)} .$$
 
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** $g(b)\ne g(a)$, otherwise Rolle would give a zero of $g'$. Let $h(x)=\big(f(b)-f(a)\big)g(x)-\big(g(b)-g(a)\big)f(x)$. Directly, $h(a)=f(b)g(a)-g(b)f(a)=h(b)$. Rolle gives $c$ with $h'(c)=0$, i.e. $\big(f(b)-f(a)\big)g'(c)=\big(g(b)-g(a)\big)f'(c)$. Divide by $g'(c)\big(g(b)-g(a)\big)$.
+**Proof.** $g(b)\ne g(a)$, otherwise Rolle would give a zero of $g\'$. Let $h(x)=\big(f(b)-f(a)\big)g(x)-\big(g(b)-g(a)\big)f(x)$. Directly, $h(a)=f(b)g(a)-g(b)f(a)=h(b)$. Rolle gives $c$ with $h\'(c)=0$, i.e. $\big(f(b)-f(a)\big)g\'(c)=\big(g(b)-g(a)\big)f\'(c)$. Divide by $g\'(c)\big(g(b)-g(a)\big)$.
 </div>
 
 Lagrange is the special case $g(x)=x$. Cauchy is the key to proving L'Hôpital's rule in the next lesson.
@@ -108,9 +108,9 @@ An (optional) video on the mean value theorem will be added.
 
 ## Applications
 
-**Traffic: average-speed cameras.** As at the start: position $s(t)$ is differentiable, $s(9\text{ min})-s(0)=15$ km, so some $c$ has $s'(c)=\tfrac{15}{0.15}=100$ km/h.
+**Traffic: average-speed cameras.** As at the start: position $s(t)$ is differentiable, $s(9\text{ min})-s(0)=15$ km, so some $c$ has $s\'(c)=\tfrac{15}{0.15}=100$ km/h.
 
-**Machine learning: Lipschitz constants from derivatives.** Corollary 1.3 gives the Lipschitz constant used in lesson 01_02: $K=\sup\lvert f'\rvert$. For example $\lvert\sigma'\rvert\le\tfrac14$, so $\lvert\sigma(x)-\sigma(y)\rvert\le\tfrac14\lvert x-y\rvert$. A multilayer network has Lipschitz constant at most the product of the layers' constants; "spectral normalization" keeps this product small to stabilise training.
+**Machine learning: Lipschitz constants from derivatives.** Corollary 1.3 gives the Lipschitz constant used in lesson 01_02: $K=\sup\lvert f\'\rvert$. For example $\lvert\sigma\'\rvert\le\tfrac14$, so $\lvert\sigma(x)-\sigma(y)\rvert\le\tfrac14\lvert x-y\rvert$. A multilayer network has Lipschitz constant at most the product of the layers' constants; "spectral normalization" keeps this product small to stabilise training.
 
 ## Exercises
 
@@ -123,7 +123,7 @@ An (optional) video on the mean value theorem will be added.
 <summary>Answers</summary>
 
 1. Chord: $\tfrac{4-(-2)}{3}=2$. $2c-3=2$, $c=2.5$.
-2. $f$ is not differentiable at 0; there is no $c$ with $f'(c)=0$. Differentiability is needed.
+2. $f$ is not differentiable at 0; there is no $c$ with $f\'(c)=0$. Differentiability is needed.
 
 </details>
 
@@ -135,29 +135,29 @@ An (optional) video on the mean value theorem will be added.
 <details>
 <summary>Answers</summary>
 
-3. $\lvert(\arctan x)'\rvert=\tfrac1{1+x^2}\le1$.
-4. A root exists by the intermediate value theorem ($f(0)=-1$, $f(1)=1$). Two roots would give, by Rolle, $f'(c)=5c^4+1=0$, impossible.
+3. $\lvert(\arctan x)\'\rvert=\tfrac1{1+x^2}\le1$.
+4. A root exists by the intermediate value theorem ($f(0)=-1$, $f(1)=1$). Two roots would give, by Rolle, $f\'(c)=5c^4+1=0$, impossible.
 
 </details>
 
 **Advanced.**
 
 5. Prove $\sqrt{1+x}<1+\dfrac x2$ for $x>0$.
-6. Let $f$ be differentiable on $\mathbb{R}$ with $f'(x)=f(x)$ for all $x$. Prove $f(x)=Ce^x$.
+6. Let $f$ be differentiable on $\mathbb{R}$ with $f\'(x)=f(x)$ for all $x$. Prove $f(x)=Ce^x$.
 
 <details>
 <summary>Hints</summary>
 
 5. Mean value theorem for $\sqrt t$ on $[1,1+x]$: $\sqrt{1+x}-1=\dfrac{x}{2\sqrt c}<\dfrac x2$.
-6. Let $g(x)=f(x)e^{-x}$: $g'=f'e^{-x}-fe^{-x}=0$, so $g$ is constant.
+6. Let $g(x)=f(x)e^{-x}$: $g\'=f\'e^{-x}-fe^{-x}=0$, so $g$ is constant.
 
 </details>
 
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Fermat: an interior extremum where $f$ is differentiable has $f'=0$.
-- Rolle: $f(a)=f(b)$ gives $c$ with $f'(c)=0$. Lagrange: $f(b)-f(a)=f'(c)(b-a)$. Cauchy: $\dfrac{f(b)-f(a)}{g(b)-g(a)}=\dfrac{f'(c)}{g'(c)}$.
-- Consequences: $f'=0$ means constant; $f'>0$ means strictly increasing; $\lvert f'\rvert\le K$ means $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$.
-- To prove an inequality: apply the mean value theorem, then bound $f'(c)$.
+- Fermat: an interior extremum where $f$ is differentiable has $f\'=0$.
+- Rolle: $f(a)=f(b)$ gives $c$ with $f\'(c)=0$. Lagrange: $f(b)-f(a)=f\'(c)(b-a)$. Cauchy: $\dfrac{f(b)-f(a)}{g(b)-g(a)}=\dfrac{f\'(c)}{g\'(c)}$.
+- Consequences: $f\'=0$ means constant; $f\'>0$ means strictly increasing; $\lvert f\'\rvert\le K$ means $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$.
+- To prove an inequality: apply the mean value theorem, then bound $f\'(c)$.
 </div>

@@ -15,7 +15,7 @@ excerpt: "Intervals of increase and decrease from the sign of f', critical point
 
 **Learning objectives.** After this lesson you can:
 
-- find where a function increases and decreases from the sign of $f'$;
+- find where a function increases and decreases from the sign of $f\'$;
 - find critical points and classify maxima and minima with the first or second derivative test;
 - find the largest and smallest values of a continuous function on a closed interval;
 - apply this to drug concentration in the blood and to profit.
@@ -28,51 +28,51 @@ After a dose, the drug concentration in the blood over time (hours) is modelled 
 
 ## Monotonicity
 
-Corollary 1 of lesson 02_05: on an interval, $f'>0$ means $f$ is strictly increasing and $f'<0$ means strictly decreasing. So to see where a function rises or falls, study the sign of $f'$.
+Corollary 1 of lesson 02_05: on an interval, $f\'>0$ means $f$ is strictly increasing and $f\'<0$ means strictly decreasing. So to see where a function rises or falls, study the sign of $f\'$.
 
 <div class="textbook-definition" markdown="1">
-**Definition 1 (Extrema, critical points).** $f$ has a *local maximum* at $c$ if $f(c)\ge f(x)$ for all $x$ near $c$, a *local minimum* if $f(c)\le f(x)$. An interior point $c$ of the domain is a *critical point* if $f'(c)=0$ or $f'(c)$ does not exist.
+**Definition 1 (Extrema, critical points).** $f$ has a *local maximum* at $c$ if $f(c)\ge f(x)$ for all $x$ near $c$, a *local minimum* if $f(c)\le f(x)$. An interior point $c$ of the domain is a *critical point* if $f\'(c)=0$ or $f\'(c)$ does not exist.
 </div>
 
-By Fermat's theorem (lesson 02_05), interior local extrema occur only at critical points. The converse fails: $f(x)=x^3$ has $f'(0)=0$ but is increasing on all of $\mathbb{R}$, with no extremum.
+By Fermat's theorem (lesson 02_05), interior local extrema occur only at critical points. The converse fails: $f(x)=x^3$ has $f\'(0)=0$ but is increasing on all of $\mathbb{R}$, with no extremum.
 
 <div class="textbook-theorem" markdown="1">
 **Theorem 1 (First derivative test).** Let $f$ be continuous at a critical point $c$ and differentiable near $c$ (except possibly at $c$).
 
-- If $f'$ changes from $+$ to $-$ at $c$, $f$ has a local maximum at $c$.
-- If $f'$ changes from $-$ to $+$, $f$ has a local minimum.
-- If $f'$ does not change sign, $c$ is not an extremum.
+- If $f\'$ changes from $+$ to $-$ at $c$, $f$ has a local maximum at $c$.
+- If $f\'$ changes from $-$ to $+$, $f$ has a local minimum.
+- If $f\'$ does not change sign, $c$ is not an extremum.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof (first case).** There is $\delta>0$ with $f'>0$ on $(c-\delta,c)$ and $f'<0$ on $(c,c+\delta)$. For $x\in(c-\delta,c)$, the mean value theorem gives $f(c)-f(x)=f'(\xi)(c-x)>0$. For $x\in(c,c+\delta)$, $f(x)-f(c)=f'(\xi)(x-c)<0$. So $f(x)<f(c)$ for all $x\ne c$ near $c$.
+**Proof (first case).** There is $\delta>0$ with $f\'>0$ on $(c-\delta,c)$ and $f\'<0$ on $(c,c+\delta)$. For $x\in(c-\delta,c)$, the mean value theorem gives $f(c)-f(x)=f\'(\xi)(c-x)>0$. For $x\in(c,c+\delta)$, $f(x)-f(c)=f\'(\xi)(x-c)<0$. So $f(x)<f(c)$ for all $x\ne c$ near $c$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Theorem 2 (Second derivative test).** If $f'(c)=0$ and $f''(c)$ exists: $f''(c)<0$ gives a local maximum; $f''(c)>0$ gives a local minimum. If $f''(c)=0$ the test is inconclusive.
+**Theorem 2 (Second derivative test).** If $f\'(c)=0$ and $f\'\'(c)$ exists: $f\'\'(c)<0$ gives a local maximum; $f\'\'(c)>0$ gives a local minimum. If $f\'\'(c)=0$ the test is inconclusive.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** Suppose $f''(c)<0$. Since $f''(c)=\lim_{h\to0}\dfrac{f'(c+h)-f'(c)}h=\lim_{h\to0}\dfrac{f'(c+h)}h<0$, sign preservation gives $\dfrac{f'(c+h)}h<0$ for small nonzero $h$. So $f'(c+h)<0$ for $h>0$ and $>0$ for $h<0$: $f'$ changes from $+$ to $-$. Apply Theorem 1.
+**Proof.** Suppose $f\'\'(c)<0$. Since $f\'\'(c)=\lim_{h\to0}\dfrac{f\'(c+h)-f\'(c)}h=\lim_{h\to0}\dfrac{f\'(c+h)}h<0$, sign preservation gives $\dfrac{f\'(c+h)}h<0$ for small nonzero $h$. So $f\'(c+h)<0$ for $h>0$ and $>0$ for $h<0$: $f\'$ changes from $+$ to $-$. Apply Theorem 1.
 </div>
 
-The functions $x^4$, $-x^4$, $x^3$ all have $f'(0)=f''(0)=0$ but give a minimum, a maximum and no extremum. When $f''(c)=0$, go back to the first derivative test.
+The functions $x^4$, $-x^4$, $x^3$ all have $f\'(0)=f\'\'(0)=0$ but give a minimum, a maximum and no extremum. When $f\'\'(c)=0$, go back to the first derivative test.
 
 <div class="textbook-example" markdown="1">
 **Example 1.** Study $f(x)=x^3-3x^2-9x+5$.
 
-$f'(x)=3x^2-6x-9=3(x+1)(x-3)$. Sign table:
+$f\'(x)=3x^2-6x-9=3(x+1)(x-3)$. Sign table:
 
 | $x$ | $(-\infty,-1)$ | $-1$ | $(-1,3)$ | $3$ | $(3,\infty)$ |
 |---|---|---|---|---|---|
-| $f'$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+| $f\'$ | $+$ | $0$ | $-$ | $0$ | $+$ |
 | $f$ | increasing | max $10$ | decreasing | min $-22$ | increasing |
 
-Check with the second derivative test: $f''(x)=6x-6$, $f''(-1)=-12<0$ (maximum), $f''(3)=12>0$ (minimum).
+Check with the second derivative test: $f\'\'(x)=6x-6$, $f\'\'(-1)=-12<0$ (maximum), $f\'\'(3)=12>0$ (minimum).
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 2.** $f(x)=\lvert x^2-1\rvert$ has critical points at $x=\pm1$ (not differentiable) and $x=0$ ($f'(0)=0$). It has minima 0 at $\pm1$ and a local maximum 1 at $0$. Points of non-differentiability must be checked too.
+**Example 2.** $f(x)=\lvert x^2-1\rvert$ has critical points at $x=\pm1$ (not differentiable) and $x=0$ ($f\'(0)=0$). It has minima 0 at $\pm1$ and a local maximum 1 at $0$. Points of non-differentiability must be checked too.
 </div>
 
 ## Maximum and minimum on a closed interval
@@ -87,9 +87,9 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 
 ## Applications
 
-**Medicine: peak concentration.** $C'(t)=5e^{-0.5t}(1-0.5t)$ vanishes at $t=2$; $C'>0$ for $t<2$ and $<0$ for $t>2$. The peak is at 2 hours, with $C(2)=10e^{-1}\approx3.68$ mg/L.
+**Medicine: peak concentration.** $C\'(t)=5e^{-0.5t}(1-0.5t)$ vanishes at $t=2$; $C\'>0$ for $t<2$ and $<0$ for $t>2$. The peak is at 2 hours, with $C(2)=10e^{-1}\approx3.68$ mg/L.
 
-**Economics: maximum profit.** Profit $P(q)=-0.5q^2+80q-500$ (million VND, $q$ in thousands of units) has $P'(q)=-q+80$, changing from $+$ to $-$ at $q=80$. Maximum profit $P(80)=2700$. There marginal revenue equals marginal cost: the "MR = MC" rule of economics.
+**Economics: maximum profit.** Profit $P(q)=-0.5q^2+80q-500$ (million VND, $q$ in thousands of units) has $P\'(q)=-q+80$, changing from $+$ to $-$ at $q=80$. Maximum profit $P(80)=2700$. There marginal revenue equals marginal cost: the "MR = MC" rule of economics.
 
 ## Exercises
 
@@ -101,7 +101,7 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 <details>
 <summary>Answers</summary>
 
-1. $f'=4x(x-1)(x+1)$. Decreasing on $(-\infty,-1)$ and $(0,1)$, increasing on $(-1,0)$ and $(1,\infty)$. Minimum $-1$ at $\pm1$, maximum $0$ at $0$.
+1. $f\'=4x(x-1)(x+1)$. Decreasing on $(-\infty,-1)$ and $(0,1)$, increasing on $(-1,0)$ and $(1,\infty)$. Minimum $-1$ at $\pm1$, maximum $0$ at $0$.
 2. $f(0)=1$, $f(2)=-3$, $f(5)=6$. Maximum $6$, minimum $-3$.
 
 </details>
@@ -114,8 +114,8 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 <details>
 <summary>Answers</summary>
 
-3. $f'=\dfrac{5(x-2)}{3x^{1/3}}$. Critical points $0$ (not differentiable) and $2$. Maximum $0$ at $x=0$; minimum $f(2)=-3\cdot2^{2/3}\approx-4.76$.
-4. $f'=\ln x+1=0$ at $x=\tfrac1e$; minimum $-\tfrac1e$.
+3. $f\'=\dfrac{5(x-2)}{3x^{1/3}}$. Critical points $0$ (not differentiable) and $2$. Maximum $0$ at $x=0$; minimum $f(2)=-3\cdot2^{2/3}\approx-4.76$.
+4. $f\'=\ln x+1=0$ at $x=\tfrac1e$; minimum $-\tfrac1e$.
 
 </details>
 
@@ -127,15 +127,15 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 <details>
 <summary>Hints</summary>
 
-5. $g(x)=e^x-1-x-\tfrac{x^2}2$ has $g(0)=0$ and $g'(x)=e^x-1-x>0$ for $x>0$ (lesson 02_05).
-6. Need $f'=3x^2+2ax+3\ge0$ for all $x$: $a^2-9\le0$, i.e. $\lvert a\rvert\le3$.
+5. $g(x)=e^x-1-x-\tfrac{x^2}2$ has $g(0)=0$ and $g\'(x)=e^x-1-x>0$ for $x>0$ (lesson 02_05).
+6. Need $f\'=3x^2+2ax+3\ge0$ for all $x$: $a^2-9\le0$, i.e. $\lvert a\rvert\le3$.
 
 </details>
 
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- The sign of $f'$ gives the intervals of increase and decrease. Interior local extrema occur only at critical points ($f'=0$ or undefined).
-- First derivative test: $+\to-$ is a maximum, $-\to+$ a minimum. Second: $f''(c)<0$ maximum, $>0$ minimum, $=0$ inconclusive.
+- The sign of $f\'$ gives the intervals of increase and decrease. Interior local extrema occur only at critical points ($f\'=0$ or undefined).
+- First derivative test: $+\to-$ is a maximum, $-\to+$ a minimum. Second: $f\'\'(c)<0$ maximum, $>0$ minimum, $=0$ inconclusive.
 - Extremes on a closed interval: compare values at critical points and both endpoints.
 </div>

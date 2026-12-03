@@ -133,7 +133,7 @@ With numbers: $\varepsilon=0.03$ gives $\delta=0.01$. Take $x=2.009$: $\lvert3x-
 
 **Machine learning: one counterexample refutes a "for all".** The claim "gradient descent decreases the loss for every learning rate $\eta>0$" has the form $\forall\eta$. One $\eta$ is enough to refute it.
 
-Take $f(x)=x^2$. The update is $x_{k+1}=x_k-\eta f'(x_k)=x_k-2\eta x_k=(1-2\eta)x_k$. With $\eta=1.5$ the factor is $-2$: from $x_0=1$ we get $-2,\ 4,\ -8,\dots$ and $f(x_k)=4^k$ grows without bound. The correct statement needs a condition: for $0<\eta<1$, $\lvert1-2\eta\rvert<1$ and $x_k\to0$.
+Take $f(x)=x^2$. The update is $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\eta)x_k$. With $\eta=1.5$ the factor is $-2$: from $x_0=1$ we get $-2,\ 4,\ -8,\dots$ and $f(x_k)=4^k$ grows without bound. The correct statement needs a condition: for $0<\eta<1$, $\lvert1-2\eta\rvert<1$ and $x_k\to0$.
 
 **Engineering: tolerance specifications.** "For every allowed output error $\varepsilon$ there is an input tolerance $\delta$" is how an engineer says a system is stable. If the output is $y=3x$, the input tolerance must be three times smaller than the output tolerance, exactly as in Example 3.
 

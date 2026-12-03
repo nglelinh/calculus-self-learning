@@ -29,7 +29,7 @@ excerpt: "Khử các dạng 0/0 và ∞/∞ bằng đạo hàm, đưa các dạn
 ## Quy tắc L'Hôpital
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1 (L'Hôpital).** Cho $f,g$ khả vi trên một khoảng quanh $a$ (có thể trừ $a$), $g'(x)\ne0$ ở đó. Giả sử $\lim_{x\to a}f(x)=\lim_{x\to a}g(x)=0$, hoặc cả hai cùng tiến ra $\pm\infty$. Nếu $\lim_{x\to a}\dfrac{f'(x)}{g'(x)}=L$ (hữu hạn hoặc $\pm\infty$) thì
+**Định lý 1 (L'Hôpital).** Cho $f,g$ khả vi trên một khoảng quanh $a$ (có thể trừ $a$), $g\'(x)\ne0$ ở đó. Giả sử $\lim_{x\to a}f(x)=\lim_{x\to a}g(x)=0$, hoặc cả hai cùng tiến ra $\pm\infty$. Nếu $\lim_{x\to a}\dfrac{f\'(x)}{g\'(x)}=L$ (hữu hạn hoặc $\pm\infty$) thì
 
 $$\lim_{x\to a}\frac{f(x)}{g(x)}=L .$$
 
@@ -85,15 +85,15 @@ Vậy khi $x\to\infty$: $\ln x\ll x^a\ll e^x$ (mọi lũy thừa dương thắng
 **Lưu ý.**
 
 1. *Phải là dạng vô định.* $\lim_{x\to0}\dfrac{x+1}{x+2}=\dfrac12$, nhưng nếu đạo hàm tử và mẫu sẽ ra $1$, sai.
-2. *Giới hạn của $f'/g'$ có thể không tồn tại trong khi giới hạn của $f/g$ vẫn tồn tại.* $\lim_{x\to\infty}\dfrac{x+\sin x}{x}=1$ (chia cho $x$), nhưng $\dfrac{1+\cos x}{1}$ dao động. Quy tắc chỉ là điều kiện đủ.
-3. *Lập luận vòng.* Dùng L'Hôpital cho $\lim\dfrac{\sin x}x$ cần $(\sin x)'=\cos x$, mà chứng minh của đẳng thức này (bài 02_02) lại dùng $\lim\dfrac{\sin x}x=1$. Với các giới hạn cơ bản, dùng chứng minh trực tiếp ở bài 01_04.
+2. *Giới hạn của $f\'/g\'$ có thể không tồn tại trong khi giới hạn của $f/g$ vẫn tồn tại.* $\lim_{x\to\infty}\dfrac{x+\sin x}{x}=1$ (chia cho $x$), nhưng $\dfrac{1+\cos x}{1}$ dao động. Quy tắc chỉ là điều kiện đủ.
+3. *Lập luận vòng.* Dùng L'Hôpital cho $\lim\dfrac{\sin x}x$ cần $(\sin x)\'=\cos x$, mà chứng minh của đẳng thức này (bài 02_02) lại dùng $\lim\dfrac{\sin x}x=1$. Với các giới hạn cơ bản, dùng chứng minh trực tiếp ở bài 01_04.
 </div>
 
 ## Minh hoạ
 
 <!-- TODO Minh hoạ (xây mới theo PLAN.md): interactives/chapter02/lhopital-limit.html, hai đồ thị f, g gần a và tỉ số f/g so với f'/g'. Chưa có trong interactive_math. -->
 
-Minh hoạ so sánh tỉ số $f/g$ với $f'/g'$ gần điểm $a$ đang được xây.
+Minh hoạ so sánh tỉ số $f/g$ với $f\'/g\'$ gần điểm $a$ đang được xây.
 
 ## Ứng dụng
 
@@ -138,14 +138,14 @@ Minh hoạ so sánh tỉ số $f/g$ với $f'/g'$ gần điểm $a$ đang đư�
 <summary>Gợi ý</summary>
 
 5. $\ln$ của biểu thức là $\dfrac{\ln(\sin x/x)}{x^2}$. Dùng $\ln(1+u)\sim u$ với $u=\tfrac{\sin x}x-1\sim-\tfrac{x^2}6$: được $-\tfrac16$, nên giới hạn bằng $e^{-1/6}\approx0{,}846$.
-6. $F(t)=f(1/t)$, $G(t)=g(1/t)$, $t\to0^+$. $\dfrac{F'(t)}{G'(t)}=\dfrac{-f'(1/t)/t^2}{-g'(1/t)/t^2}=\dfrac{f'(x)}{g'(x)}$.
+6. $F(t)=f(1/t)$, $G(t)=g(1/t)$, $t\to0^+$. $\dfrac{F\'(t)}{G\'(t)}=\dfrac{-f\'(1/t)/t^2}{-g\'(1/t)/t^2}=\dfrac{f\'(x)}{g\'(x)}$.
 
 </details>
 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Dạng $\tfrac00$ hoặc $\tfrac\infty\infty$: $\lim\tfrac fg=\lim\tfrac{f'}{g'}$ nếu vế phải tồn tại. Chứng minh bằng định lý Cauchy.
+- Dạng $\tfrac00$ hoặc $\tfrac\infty\infty$: $\lim\tfrac fg=\lim\tfrac{f\'}{g\'}$ nếu vế phải tồn tại. Chứng minh bằng định lý Cauchy.
 - $0\cdot\infty$: chuyển thành thương. $\infty-\infty$: quy đồng. $1^\infty$, $0^0$, $\infty^0$: viết $f^g=e^{g\ln f}$.
 - $\ln x\ll x^a\ll e^x$ khi $x\to\infty$.
 - Kiểm tra dạng vô định trước mỗi lần dùng; quy tắc chỉ là điều kiện đủ; tránh lập luận vòng với giới hạn cơ bản.

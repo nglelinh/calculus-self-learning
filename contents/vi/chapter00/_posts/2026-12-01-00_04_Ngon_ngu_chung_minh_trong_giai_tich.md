@@ -133,7 +133,7 @@ Với số cụ thể: $\varepsilon=0{,}03$ cho $\delta=0{,}01$. Lấy $x=2{,}00
 
 **Học máy: một phản ví dụ đủ bác bỏ câu "với mọi".** Câu "gradient descent làm hàm mất mát giảm với mọi tốc độ học $\eta>0$" có dạng $\forall\eta$. Muốn bác bỏ chỉ cần một $\eta$.
 
-Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f'(x_k)=x_k-2\eta x_k=(1-2\eta)x_k$. Với $\eta=1{,}5$, hệ số là $-2$: từ $x_0=1$ ta được $-2,\ 4,\ -8,\dots$ và $f(x_k)=4^k$ tăng mãi. Câu đúng phải có điều kiện: với $0<\eta<1$ thì $\lvert1-2\eta\rvert<1$ và $x_k\to0$.
+Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\eta)x_k$. Với $\eta=1{,}5$, hệ số là $-2$: từ $x_0=1$ ta được $-2,\ 4,\ -8,\dots$ và $f(x_k)=4^k$ tăng mãi. Câu đúng phải có điều kiện: với $0<\eta<1$ thì $\lvert1-2\eta\rvert<1$ và $x_k\to0$.
 
 **Kỹ thuật: đặc tả dung sai.** "Với mọi sai số đầu ra cho phép $\varepsilon$, tồn tại dung sai đầu vào $\delta$" là cách một kỹ sư nói rằng hệ thống ổn định. Nếu đầu ra là $y=3x$ thì dung sai đầu vào phải nhỏ gấp 3 lần dung sai đầu ra, đúng như Ví dụ 3.
 

@@ -24,7 +24,7 @@ excerpt: "Proof that sin x / x tends to 1, the limit (1 + 1/x)^x = e, equivalent
 
 ## Why this lesson
 
-The pendulum equation is $\theta''=-\tfrac gL\sin\theta$. High-school physics replaces $\sin\theta$ by $\theta$ and gets simple harmonic motion with period $2\pi\sqrt{L/g}$. How good is that replacement? For $\theta=10^\circ\approx0.17453$ rad, $\sin\theta\approx0.17365$, an error of about $0.5\%$. The underlying reason is $\sin\theta/\theta\to1$ as $\theta\to0$: the two are *equivalent infinitesimals*. This lesson proves that limit and builds a computing method on it.
+The pendulum equation is $\theta\'\'=-\tfrac gL\sin\theta$. High-school physics replaces $\sin\theta$ by $\theta$ and gets simple harmonic motion with period $2\pi\sqrt{L/g}$. How good is that replacement? For $\theta=10^\circ\approx0.17453$ rad, $\sin\theta\approx0.17365$, an error of about $0.5\%$. The underlying reason is $\sin\theta/\theta\to1$ as $\theta\to0$: the two are *equivalent infinitesimals*. This lesson proves that limit and builds a computing method on it.
 
 ## The limit sin x / x
 
