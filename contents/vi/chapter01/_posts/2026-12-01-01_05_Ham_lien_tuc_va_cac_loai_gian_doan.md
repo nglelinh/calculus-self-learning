@@ -123,7 +123,7 @@ Minh hoạ về liên tục theo ε–δ sẽ được nhúng ở đây.
 1. Hàm $f(x)=\dfrac{x^2-x}{x}$ gián đoạn ở đâu, thuộc loại nào?
 2. Tìm $a$ để $f(x)=\begin{cases}ax+1, & x<1\\\\ x^2+2, & x\ge1\end{cases}$ liên tục tại 1.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. Tại $x=0$, khử được (giới hạn bằng $-1$).
@@ -135,12 +135,14 @@ Minh hoạ về liên tục theo ε–δ sẽ được nhúng ở đây.
 
 3. Phân loại điểm gián đoạn của $f(x)=\dfrac{1}{1+e^{1/x}}$ tại $x=0$.
 4. Tìm $a,b$ để $f(x)=\begin{cases}x+a, & x<0\\\\ \cos x, & 0\le x\le\pi\\\\ bx, & x>\pi\end{cases}$ liên tục trên $\mathbb{R}$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $x\to0^+$: $e^{1/x}\to\infty$, $f\to0$. $x\to0^-$: $e^{1/x}\to0$, $f\to1$. Loại một, bước nhảy $-1$.
 4. Tại 0: $a=1$. Tại $\pi$: $b\pi=-1$, $b=-\tfrac1\pi$.
+{: start="3"}
 
 </details>
 
@@ -148,12 +150,14 @@ Minh hoạ về liên tục theo ε–δ sẽ được nhúng ở đây.
 
 5. Chứng minh hàm Dirichlet $D(x)=1$ khi $x$ hữu tỉ, $0$ khi $x$ vô tỉ, gián đoạn tại mọi điểm.
 6. Chứng minh $g(x)=x\,D(x)$ chỉ liên tục tại đúng một điểm.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Mọi khoảng đều chứa cả số hữu tỉ và vô tỉ. Chọn $\varepsilon=\tfrac12$: mọi $\delta$ đều có $x$ trong $(a-\delta,a+\delta)$ với $\lvert D(x)-D(a)\rvert=1$.
 6. Tại 0: $\lvert g(x)\rvert\le\lvert x\rvert$, chọn $\delta=\varepsilon$. Tại $a\ne0$: các điểm hữu tỉ gần $a$ cho giá trị gần $a$, các điểm vô tỉ cho 0, nên không có giới hạn.
+{: start="5"}
 
 </details>
 

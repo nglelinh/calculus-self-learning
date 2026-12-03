@@ -120,7 +120,7 @@ Tích phân này không tính được bằng hàm sơ cấp; giá trị gần �
 1. Tính $\int_0^3\lvert x-1\rvert\,dx$ bằng hình học.
 2. Biết $\int_0^2f=3$ và $\int_0^5f=7$. Tính $\int_2^5f$ và $\int_5^22f$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. Hai tam giác: diện tích $\tfrac12\cdot1\cdot1+\tfrac12\cdot2\cdot2=2.5$.
@@ -132,12 +132,14 @@ Tích phân này không tính được bằng hàm sơ cấp; giá trị gần �
 
 3. Chứng minh $\dfrac12\le\int_1^2\dfrac{dx}x\le1$.
 4. Tính $\int_{-\pi}^{\pi}x^2\sin x\,dx$ và $\int_{-1}^1(x^5+3)\,dx$ không cần tính nguyên hàm.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. Trên $[1,2]$, $\tfrac12\le\tfrac1x\le1$; dùng tính chất chặn với $b-a=1$. (Giá trị đúng $\ln2\approx0.693$.)
 4. $x^2\sin x$ lẻ nên tích phân bằng 0. $\int_{-1}^1x^5=0$, $\int_{-1}^13=6$, tổng bằng 6.
+{: start="3"}
 
 </details>
 
@@ -145,12 +147,14 @@ Tích phân này không tính được bằng hàm sơ cấp; giá trị gần �
 
 5. Chứng minh $\left\lvert\int_a^bf\right\rvert\le\int_a^b\lvert f\rvert$ (giả sử $f$ và $\lvert f\rvert$ khả tích).
 6. Cho $f$ liên tục, $f\ge0$ trên $[a,b]$ và $\int_a^bf=0$. Chứng minh $f\equiv0$ trên $[a,b]$. Kết luận còn đúng nếu bỏ giả thiết liên tục không?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $-\lvert f\rvert\le f\le\lvert f\rvert$, dùng so sánh.
 6. Nếu $f(c)>0$ thì do liên tục có đoạn $[c-\delta,c+\delta]\cap[a,b]$ (độ dài $\ell>0$) trên đó $f\ge f(c)/2$; cộng khoảng và so sánh cho $\int_a^bf\ge\ell f(c)/2>0$. Bỏ liên tục thì sai: hàm bằng 1 tại một điểm và 0 ở nơi khác có tích phân 0.
+{: start="5"}
 
 </details>
 

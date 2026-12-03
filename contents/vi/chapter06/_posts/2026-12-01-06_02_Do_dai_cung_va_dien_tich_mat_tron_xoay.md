@@ -117,7 +117,7 @@ dài hơn tầm xa 20 m khoảng 15%.
 1. Tính độ dài đoạn $y=2x+1$, $0\le x\le3$, bằng tích phân và kiểm tra bằng Pythagoras.
 2. Tính chu vi đường tròn bán kính $r$ bằng $x=r\cos t$, $y=r\sin t$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\int_0^3\sqrt5\,dx=3\sqrt5$; đoạn nối $(0,1)$ và $(3,7)$ dài $\sqrt{9+36}=3\sqrt5$.
@@ -129,12 +129,14 @@ dài hơn tầm xa 20 m khoảng 15%.
 
 3. Tính độ dài của $y=\tfrac{x^2}4-\tfrac{\ln x}2$, $1\le x\le e$.
 4. Tính độ dài toàn bộ đường astroid $x=\cos^3t$, $y=\sin^3t$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $1+f\'^2=\left(\tfrac x2+\tfrac1{2x}\right)^2$, nên $L=\int_1^e\left(\tfrac x2+\tfrac1{2x}\right)dx=\dfrac{e^2+1}4\approx2.097$.
 4. $\sqrt{x\'^2+y\'^2}=3\lvert\sin t\cos t\rvert$; bốn phần bằng nhau: $4\int_0^{\pi/2}3\sin t\cos t\,dt=6$.
+{: start="3"}
 
 </details>
 
@@ -142,12 +144,14 @@ dài hơn tầm xa 20 m khoảng 15%.
 
 5. Tính diện tích mặt tạo bởi quay $y=\sqrt x$, $0\le x\le2$, quanh trục $x$.
 6. Chứng minh khẳng định của Archimedes trong ví dụ 4: đới cầu giữa $x=c$ và $x=c+h$ ($-R\le c<c+h\le R$) có diện tích $2\pi Rh$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $f\sqrt{1+f\'^2}=\sqrt{x+\tfrac14}$: $S=2\pi\cdot\tfrac23\Big[(x+\tfrac14)^{3/2}\Big]_0^2=\tfrac{4\pi}3\left(\tfrac{27}8-\tfrac18\right)=\tfrac{13\pi}3\approx13.61$.
 6. Như ví dụ 4, hàm dưới dấu tích phân là hằng số $R$: $2\pi\int_c^{c+h}R\,dx=2\pi Rh$.
+{: start="5"}
 
 </details>
 

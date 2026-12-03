@@ -97,7 +97,7 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 1. Tính $\int x\cos x\,dx$ và $\int\arctan x\,dx$.
 2. Tính $\int_1^ex\ln x\,dx$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $x\sin x+\cos x+C$; $x\arctan x-\tfrac12\ln(1+x^2)+C$.
@@ -109,12 +109,14 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 3. Tính $\int e^{2x}\cos x\,dx$.
 4. Tính $\int(\ln x)^2\,dx$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. Quay vòng như ví dụ 3: $\dfrac{e^{2x}(2\cos x+\sin x)}5+C$.
 4. $u=(\ln x)^2$, $dv=dx$, rồi dùng ví dụ 1: $x(\ln x)^2-2x\ln x+2x+C$.
+{: start="3"}
 
 </details>
 
@@ -122,12 +124,14 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 5. Với $J_n=\int_0^1x^ne^x\,dx$, chứng minh $J_n=e-nJ_{n-1}$ và tính $J_3$.
 6. Dùng $I_{2n+1}\le I_{2n}\le I_{2n-1}$ (vì $0\le\sin x\le1$) và ví dụ 4 để chứng minh công thức Wallis $\dfrac\pi2=\displaystyle\lim_{n\to\infty}\frac{2\cdot2\cdot4\cdot4\cdots2n\cdot2n}{1\cdot3\cdot3\cdot5\cdots(2n-1)(2n+1)}$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $u=x^n$, $dv=e^xdx$. $J_0=e-1$, $J_1=1$, $J_2=e-2$, $J_3=6-2e\approx0.563$.
 6. Chia bất đẳng thức cho $I_{2n+1}$: $1\le\dfrac{I_{2n}}{I_{2n+1}}\le\dfrac{I_{2n-1}}{I_{2n+1}}=\dfrac{2n+1}{2n}\to1$. Viết $I_{2n}$, $I_{2n+1}$ dưới dạng tích từ công thức truy hồi.
+{: start="5"}
 
 </details>
 

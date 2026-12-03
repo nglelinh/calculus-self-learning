@@ -144,7 +144,7 @@ Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\et
 1. Phủ định câu: "Mọi sinh viên trong lớp đều có ít nhất một bài đạt điểm 10."
 2. Câu $\forall x\in\mathbb{R}\ \exists y\in\mathbb{R}:\ x+y=0$ đúng hay sai? Còn $\exists y\ \forall x:\ x+y=0$?
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. Có một sinh viên trong lớp không có bài nào đạt điểm 10.
@@ -156,12 +156,14 @@ Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\et
 
 3. Viết phủ định của: $\forall\varepsilon>0\ \exists\delta>0\ \forall x:\ \lvert x-a\rvert<\delta\Rightarrow\lvert f(x)-L\rvert<\varepsilon$.
 4. Chứng minh bằng quy nạp: $1+2+\dots+n=\dfrac{n(n+1)}2$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\exists\varepsilon>0\ \forall\delta>0\ \exists x:\ \lvert x-a\rvert<\delta$ và $\lvert f(x)-L\rvert\ge\varepsilon$.
 4. Cơ sở $n=1$ đúng. Bước quy nạp: $\dfrac{n(n+1)}2+(n+1)=\dfrac{(n+1)(n+2)}2$.
+{: start="3"}
 
 </details>
 
@@ -169,12 +171,14 @@ Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\et
 
 5. Chứng minh $\sqrt3$ là số vô tỉ.
 6. Chứng minh: $\forall\varepsilon>0\ \exists\delta>0:\ \lvert x-1\rvert<\delta\Rightarrow\lvert x^2-1\rvert<\varepsilon$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Làm như Định lý 2, dùng: nếu $3\mid p^2$ thì $3\mid p$ (xét $p=3k+1$, $p=3k+2$).
 6. $\lvert x^2-1\rvert=\lvert x-1\rvert\,\lvert x+1\rvert$. Nếu $\lvert x-1\rvert<1$ thì $0<x<2$ nên $\lvert x+1\rvert<3$. Chọn $\delta=\min(1,\varepsilon/3)$.
+{: start="5"}
 
 </details>
 

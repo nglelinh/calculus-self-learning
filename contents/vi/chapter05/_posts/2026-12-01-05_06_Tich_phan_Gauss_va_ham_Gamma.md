@@ -113,7 +113,7 @@ Vậy $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ có tổng xá
 1. Tính $\Gamma(5)$ và $\Gamma(\tfrac72)$.
 2. Tính $\int_0^\infty x^4e^{-x}\,dx$ và $\int_0^\infty\sqrt x\,e^{-x}\,dx$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $4!=24$; $\tfrac52\cdot\tfrac32\cdot\tfrac12\sqrt\pi=\tfrac{15}8\sqrt\pi\approx3.323$.
@@ -125,12 +125,14 @@ Vậy $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ có tổng xá
 
 3. Tính $\int_0^\infty e^{-x^2/2}\,dx$ và $\int_0^\infty x^3e^{-x^2}\,dx$.
 4. Chứng minh $\int_0^1\left(\ln\dfrac1x\right)^n\,dx=n!$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $x=\sqrt2u$: $\sqrt2\cdot\tfrac{\sqrt\pi}2=\sqrt{\tfrac\pi2}\approx1.2533$. $\tfrac12\Gamma(2)=\tfrac12$.
 4. Đặt $x=e^{-t}$, $dx=-e^{-t}dt$, $x:0\to1$ ứng với $t:\infty\to0$: được $\int_0^\infty t^ne^{-t}\,dt=\Gamma(n+1)=n!$.
+{: start="3"}
 
 </details>
 
@@ -138,12 +140,14 @@ Vậy $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ có tổng xá
 
 5. Chứng minh biến chuẩn tắc $Z$ có $E[Z^2]=\dfrac1{\sqrt{2\pi}}\int_{-\infty}^\infty x^2e^{-x^2/2}\,dx=1$.
 6. Chứng minh phân phối Gamma ở phần ứng dụng có tổng xác suất 1 và kỳ vọng $k\theta$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Hàm chẵn: $\tfrac2{\sqrt{2\pi}}\int_0^\infty x^2e^{-x^2/2}\,dx$. Đặt $x=\sqrt2u$ và dùng ví dụ 3: $\tfrac2{\sqrt{2\pi}}\cdot2\sqrt2\cdot\tfrac{\sqrt\pi}4=1$.
 6. Đặt $t=x/\theta$: $\int_0^\infty p=\tfrac{\Gamma(k)}{\Gamma(k)}=1$ và $\int_0^\infty xp=\theta\tfrac{\Gamma(k+1)}{\Gamma(k)}=k\theta$.
+{: start="5"}
 
 </details>
 

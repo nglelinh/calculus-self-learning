@@ -103,7 +103,7 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. Với $f=\sin$, $a=\tfrac\pi6$, $h=\tfra
 1. Tính $f\'\'$ của $f(x)=x\ln x$ và $f(x)=e^{-x^2}$.
 2. Tính gần đúng $\sqrt[3]{8{,}06}$ và $\ln(1{,}02)$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\tfrac1x$; $(4x^2-2)e^{-x^2}$.
@@ -115,12 +115,14 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. Với $f=\sin$, $a=\tfrac\pi6$, $h=\tfra
 
 3. Tìm công thức $(\ln x)^{(n)}$.
 4. Cạnh hình lập phương đo được 5 cm với sai số 0,1 mm. Ước lượng sai số tuyệt đối và tương đối của thể tích.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\dfrac{(-1)^{n-1}(n-1)!}{x^n}$.
 4. $dV=3\cdot25\cdot0{,}01=0{,}75$ cm³; tương đối $3\cdot0{,}2\%=0{,}6\%$.
+{: start="3"}
 
 </details>
 
@@ -128,12 +130,14 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. Với $f=\sin$, $a=\tfrac\pi6$, $h=\tfra
 
 5. Dùng công thức Leibniz tính $(x^3\sin x)^{(20)}$ tại $x=0$.
 6. Chứng minh nếu $f\'\'$ liên tục gần $a$ thì $\lim_{h\to0}\dfrac{f(a+h)-2f(a)+f(a-h)}{h^2}=f\'\'(a)$. Công thức này dùng để tính đạo hàm cấp hai bằng số.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Chỉ số hạng $k=3$ khác 0 tại $x=0$: $\binom{20}{3}\cdot6\cdot(\sin)^{(17)}(0)=1140\cdot6\cdot\sin\tfrac{17\pi}2=6840$.
 6. Dùng quy tắc L'Hôpital (bài 02_06) hai lần theo $h$, hoặc khai triển Taylor ở chương 8.
+{: start="5"}
 
 </details>
 

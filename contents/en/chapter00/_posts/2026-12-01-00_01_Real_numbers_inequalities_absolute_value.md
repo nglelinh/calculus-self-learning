@@ -156,7 +156,7 @@ Absolute errors add up; the relative error stays $10/200=5\%$.
 1. Solve $\lvert x+4\rvert<3$.
 2. Write $\lbrace x\mid \lvert x-7\rvert\le 0.5\rbrace $ as an interval.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $-3<x+4<3$, so $-7<x<-1$.
@@ -168,12 +168,14 @@ Absolute errors add up; the relative error stays $10/200=5\%$.
 
 3. Solve $\lvert x-2\rvert>\lvert x+1\rvert$.
 4. Find $\sup$ and $\inf$ of $B=\lbrace \tfrac{n}{n+1}\mid n\ge1\rbrace $. Do they belong to $B$?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. Both sides are nonnegative, so square: $x^2-4x+4>x^2+2x+1$, i.e. $-6x>-3$, $x<\tfrac12$. (Geometrically: $x$ is closer to $-1$ than to $2$, i.e. left of the midpoint $\tfrac12$.)
 4. $\inf B=\tfrac12\in B$ ($n=1$), $\sup B=1\notin B$. For $\varepsilon>0$ take $n>\tfrac1\varepsilon$, since $1-\tfrac{n}{n+1}=\tfrac1{n+1}<\varepsilon$.
+{: start="3"}
 
 </details>
 
@@ -181,12 +183,14 @@ Absolute errors add up; the relative error stays $10/200=5\%$.
 
 5. Prove $\big\lvert\lvert a\rvert-\lvert b\rvert\big\rvert\le\lvert a-b\rvert$.
 6. Let $A,B$ be nonempty and bounded above, and $A+B=\lbrace a+b\mid a\in A,\ b\in B\rbrace $. Prove $\sup(A+B)=\sup A+\sup B$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Write $a=(a-b)+b$ and use Theorem 2: $\lvert a\rvert-\lvert b\rvert\le\lvert a-b\rvert$. Swap $a,b$ to get $\lvert b\rvert-\lvert a\rvert\le\lvert a-b\rvert$.
 6. $\sup A+\sup B$ is an upper bound of $A+B$. Given $\varepsilon>0$ pick $a>\sup A-\varepsilon/2$, $b>\sup B-\varepsilon/2$; then $a+b>\sup A+\sup B-\varepsilon$. Use Lemma 1.
+{: start="5"}
 
 </details>
 

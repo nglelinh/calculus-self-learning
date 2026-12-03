@@ -139,7 +139,7 @@ Với hàm bậc nhất, tổng giữa cho đúng giá trị thật (bài tập 
 1. Tính $L_4$, $R_4$ cho $f(x)=x^3$ trên $[0,2]$. Diện tích thật bằng 4; giá trị này có nằm giữa hai tổng không?
 2. Tính $R_n$ cho $f(x)=x$ trên $[0,1]$ và lấy giới hạn.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\Delta x=0.5$. $L_4=0.5(0+0.125+1+3.375)=2.25$, $R_4=0.5(0.125+1+3.375+8)=6.25$. Có: $2.25\le4\le6.25$, vì $x^3$ tăng.
@@ -151,12 +151,14 @@ Với hàm bậc nhất, tổng giữa cho đúng giá trị thật (bài tập 
 
 3. Với $f(x)=x^2$ trên $[0,1]$, cần $n$ bao nhiêu để $R_n-L_n<0.01$?
 4. Viết giới hạn $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac1n\sqrt{\frac in}$ dưới dạng diện tích dưới một đồ thị và đoán giá trị (sẽ tính được ở bài 04_03).
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $R_n-L_n=\dfrac{(1-0)(1-0)}n=\dfrac1n<0.01$ khi $n\ge101$.
 4. Là $R_n$ của $f(x)=\sqrt x$ trên $[0,1]$. Giá trị $\tfrac23$.
+{: start="3"}
 
 </details>
 
@@ -164,12 +166,14 @@ Với hàm bậc nhất, tổng giữa cho đúng giá trị thật (bài tập 
 
 5. Chứng minh với $f(x)=px+q$, tổng giữa $M_n$ bằng diện tích thật với mọi $n$.
 6. Chứng minh $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac{n}{n^2+i^2}$ là diện tích dưới $y=\dfrac1{1+x^2}$ trên $[0,1]$. (Giá trị là $\pi/4$, bài 04_03.)
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Trên mỗi đoạn con, hình thang dưới đường thẳng có diện tích $\Delta x\cdot\dfrac{f(x_{i-1})+f(x_i)}2=\Delta x\,f(\text{điểm giữa})$ vì $f$ tuyến tính.
 6. $\dfrac{n}{n^2+i^2}=\dfrac1n\cdot\dfrac1{1+(i/n)^2}$: đây là $R_n$ của $\dfrac1{1+x^2}$.
+{: start="5"}
 
 </details>
 

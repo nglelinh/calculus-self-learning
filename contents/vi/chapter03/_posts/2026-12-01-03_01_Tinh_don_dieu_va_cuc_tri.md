@@ -98,7 +98,7 @@ Theo định lý Weierstrass, hàm liên tục trên $[a,b]$ có max và min. Ch
 1. Tìm khoảng đơn điệu và cực trị của $f(x)=x^4-2x^2$.
 2. Tìm max, min của $f(x)=x^2-4x+1$ trên $[0,5]$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $f\'=4x(x-1)(x+1)$. Giảm trên $(-\infty,-1)$ và $(0,1)$, tăng trên $(-1,0)$ và $(1,\infty)$. Cực tiểu $-1$ tại $\pm1$, cực đại $0$ tại $0$.
@@ -110,12 +110,14 @@ Theo định lý Weierstrass, hàm liên tục trên $[a,b]$ có max và min. Ch
 
 3. Tìm cực trị của $f(x)=x^{2/3}(x-5)$.
 4. Tìm cực trị của $f(x)=x\ln x$ trên $(0,\infty)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $f\'=\dfrac{5(x-2)}{3x^{1/3}}$. Điểm tới hạn $0$ (không khả vi) và $2$. Cực đại $0$ tại $x=0$; cực tiểu $f(2)=-3\cdot2^{2/3}\approx-4{,}76$.
 4. $f\'=\ln x+1=0$ tại $x=\tfrac1e$; cực tiểu $-\tfrac1e$.
+{: start="3"}
 
 </details>
 
@@ -123,12 +125,14 @@ Theo định lý Weierstrass, hàm liên tục trên $[a,b]$ có max và min. Ch
 
 5. Chứng minh $e^x>1+x+\dfrac{x^2}2$ với mọi $x>0$ bằng cách xét đơn điệu.
 6. Tìm $a$ để $f(x)=x^3+ax^2+3x$ tăng trên toàn $\mathbb{R}$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $g(x)=e^x-1-x-\tfrac{x^2}2$ có $g(0)=0$, $g\'(x)=e^x-1-x>0$ khi $x>0$ (bài 02_05).
 6. Cần $f\'=3x^2+2ax+3\ge0$ với mọi $x$: $\Delta\'=a^2-9\le0$, tức $\lvert a\rvert\le3$.
+{: start="5"}
 
 </details>
 

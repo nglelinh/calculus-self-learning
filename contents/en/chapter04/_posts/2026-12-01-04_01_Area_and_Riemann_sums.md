@@ -139,7 +139,7 @@ For a linear function the midpoint sum is exact (exercise 5).
 1. Compute $L_4$, $R_4$ for $f(x)=x^3$ on $[0,2]$. The true area is 4; is it between the two sums?
 2. Compute $R_n$ for $f(x)=x$ on $[0,1]$ and take the limit.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\Delta x=0.5$. $L_4=0.5(0+0.125+1+3.375)=2.25$, $R_4=0.5(0.125+1+3.375+8)=6.25$. Yes, $2.25\le4\le6.25$, because $x^3$ is increasing.
@@ -151,12 +151,14 @@ For a linear function the midpoint sum is exact (exercise 5).
 
 3. For $f(x)=x^2$ on $[0,1]$, how large must $n$ be for $R_n-L_n<0.01$?
 4. Write $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac1n\sqrt{\frac in}$ as the area under a graph and guess its value (computed in lesson 04_03).
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $R_n-L_n=\dfrac{(1-0)(1-0)}n=\dfrac1n<0.01$ when $n\ge101$.
 4. It is $R_n$ for $f(x)=\sqrt x$ on $[0,1]$. Value $\tfrac23$.
+{: start="3"}
 
 </details>
 
@@ -164,12 +166,14 @@ For a linear function the midpoint sum is exact (exercise 5).
 
 5. Show that for $f(x)=px+q$ the midpoint sum $M_n$ equals the true area for every $n$.
 6. Show that $\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\frac{n}{n^2+i^2}$ is the area under $y=\dfrac1{1+x^2}$ on $[0,1]$. (The value is $\pi/4$, lesson 04_03.)
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. On each subinterval the trapezoid under the line has area $\Delta x\cdot\dfrac{f(x_{i-1})+f(x_i)}2=\Delta x\,f(\text{midpoint})$ because $f$ is linear.
 6. $\dfrac{n}{n^2+i^2}=\dfrac1n\cdot\dfrac1{1+(i/n)^2}$: this is $R_n$ for $\dfrac1{1+x^2}$.
+{: start="5"}
 
 </details>
 

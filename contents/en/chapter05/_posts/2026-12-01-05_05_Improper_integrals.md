@@ -131,7 +131,7 @@ Setting the kinetic energy $\tfrac12mv^2=W$ and using $g=GM/R^2$: $v=\sqrt{2gR}=
 1. Compute $\int_1^\infty\dfrac{dx}{x^3}$ and $\int_0^1\dfrac{dx}{\sqrt x}$.
 2. Compute $\int_0^\infty xe^{-x^2}\,dx$. Decide whether $\int_2^\infty\dfrac{dx}{x\ln x}$ converges.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\tfrac12$; $2$.
@@ -143,12 +143,14 @@ Setting the kinetic energy $\tfrac12mv^2=W$ and using $g=GM/R^2$: $v=\sqrt{2gR}=
 
 3. Decide convergence: $\int_1^\infty\dfrac{dx}{x^2+\sqrt x}$ and $\int_1^\infty\dfrac{2+\cos x}{\sqrt x}\,dx$.
 4. Compute $\displaystyle\int_0^\infty\frac{dx}{\sqrt x\,(1+x)}$ (improper at both ends).
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. Converges, since the integrand is $\le\tfrac1{x^2}$. Diverges, since the integrand is $\ge\tfrac1{\sqrt x}$ ($p=\tfrac12$).
 4. $u=\sqrt x$, $dx=2u\,du$: $\int_0^\infty\dfrac{2\,du}{1+u^2}=\pi$.
+{: start="3"}
 
 </details>
 
@@ -156,12 +158,14 @@ Setting the kinetic energy $\tfrac12mv^2=W$ and using $g=GM/R^2$: $v=\sqrt{2gR}=
 
 5. For which $p$ does $\int_2^\infty\dfrac{dx}{x(\ln x)^p}$ converge?
 6. Show that $\mathcal L\lbrace t\rbrace(s)=\int_0^\infty te^{-st}\,dt=\dfrac1{s^2}$ for $s>0$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $u=\ln x$ gives $\int_{\ln2}^\infty\dfrac{du}{u^p}$: convergent exactly when $p>1$.
 6. By parts with $u=t$ (as for the mean of the exponential distribution in lesson 05_02), using $be^{-sb}\to0$.
+{: start="5"}
 
 </details>
 

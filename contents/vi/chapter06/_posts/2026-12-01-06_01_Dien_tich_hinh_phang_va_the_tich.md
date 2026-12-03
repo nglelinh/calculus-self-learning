@@ -110,7 +110,7 @@ Video "Vật thể tròn xoay" sẽ được bổ sung.
 1. Tính diện tích giới hạn bởi $y=x^2$ và $y=2x$.
 2. Quay miền dưới $y=\sqrt x$, $0\le x\le4$, quanh trục $x$. Tính thể tích.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. Giao điểm $x=0,2$: $\int_0^2(2x-x^2)\,dx=4-\tfrac83=\tfrac43$.
@@ -122,12 +122,14 @@ Video "Vật thể tròn xoay" sẽ được bổ sung.
 
 3. Tính diện tích miền giữa $y=\sin x$ và $y=\cos x$ với $\tfrac\pi4\le x\le\tfrac{5\pi}4$.
 4. Quay miền dưới $y=x^2$, $0\le x\le2$, quanh trục $y$. Tính thể tích bằng vỏ trụ.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\int_{\pi/4}^{5\pi/4}(\sin x-\cos x)\,dx=\Big[-\cos x-\sin x\Big]_{\pi/4}^{5\pi/4}=2\sqrt2$.
 4. $2\pi\int_0^2x\cdot x^2\,dx=8\pi$.
+{: start="3"}
 
 </details>
 
@@ -135,12 +137,14 @@ Video "Vật thể tròn xoay" sẽ được bổ sung.
 
 5. Hình xuyến: quay hình tròn $(x-R)^2+y^2\le r^2$ ($0<r<R$) quanh trục $y$. Chứng minh $V=2\pi^2Rr^2$.
 6. Vật thể có đáy là hình tròn $x^2+y^2\le1$, mọi thiết diện vuông góc với trục $x$ là hình vuông. Tính thể tích.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Vỏ trụ: $V=2\pi\int_{R-r}^{R+r}x\cdot2\sqrt{r^2-(x-R)^2}\,dx$. Đặt $u=x-R$: phần $\int u\sqrt{r^2-u^2}\,du=0$ (hàm lẻ), phần còn lại $2\pi R\cdot2\cdot\tfrac{\pi r^2}2$.
 6. Cạnh hình vuông $2\sqrt{1-x^2}$: $V=\int_{-1}^14(1-x^2)\,dx=\tfrac{16}3$.
+{: start="5"}
 
 </details>
 

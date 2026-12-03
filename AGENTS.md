@@ -58,7 +58,10 @@ excerpt: "One sentence for the chapter TOC."
 - The vi and en versions of a lesson share `chapter` and `order`; the language switch matches on them.
 - Chapter pages: `contents/{lang}/chapterCC/index.html` with `layout: page`, `lang`, `title`, `chapter: "CC"`, optional `summary`.
 - Structure of a lesson: objectives, short motivation, key ideas, definitions/theorems/proofs, worked examples with
-  checked numbers, Minh hoạ, short video (if any), exercises with answers in `<details>`, summary.
+  checked numbers, Minh hoạ, short video (if any), exercises with answers in `<details markdown="1">`, summary.
+  `tools/fix_math.sh` also runs `fix_lists.py`, which adds `markdown="1"` to `<details>` (otherwise the
+  answers are raw HTML and their lists collapse) and `{: start="N"}` after numbered lists that start
+  above 1 (kramdown ignores the typed first number).
 - See `contents/vi/chapter00/_posts/` for a lesson that uses every block.
 
 ## Conventions

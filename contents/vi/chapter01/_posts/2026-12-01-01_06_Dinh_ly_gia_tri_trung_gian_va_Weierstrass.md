@@ -127,7 +127,7 @@ Minh hoạ so sánh liên tục và liên tục đều sẽ được nhúng ở 
 1. Chứng minh $x^5-3x+1=0$ có nghiệm trong $(0,1)$.
 2. Hàm $f(x)=\tfrac1{x^2}$ trên $[-1,1]\setminus\lbrace 0\rbrace $ có max không? Vì sao không mâu thuẫn với Định lý 2?
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $f(0)=1>0$, $f(1)=-1<0$.
@@ -139,12 +139,14 @@ Minh hoạ so sánh liên tục và liên tục đều sẽ được nhúng ở 
 
 3. Thực hiện 4 bước chia đôi cho $\cos x=x$ trên $[0,1]$. Nghiệm nằm trong đoạn nào?
 4. Chứng minh mọi đa thức bậc lẻ có ít nhất một nghiệm thực.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. Các trung điểm: 0,5 ($g>0$), 0,75 ($g<0$), 0,625 ($g>0$), 0,6875 ($g>0$). Nghiệm trong $[0{,}6875;\,0{,}75]$ (nghiệm đúng $\approx0{,}7391$).
 4. Với $a_n>0$: $p(x)\to+\infty$ khi $x\to+\infty$ và $\to-\infty$ khi $x\to-\infty$. Chọn $b$ lớn với $p(b)>0$, $a$ nhỏ với $p(a)<0$, dùng Hệ quả 1.
+{: start="3"}
 
 </details>
 
@@ -152,12 +154,14 @@ Minh hoạ so sánh liên tục và liên tục đều sẽ được nhúng ở 
 
 5. Cho $f:[0,1]\to[0,1]$ liên tục. Chứng minh có $c$ với $f(c)=c$ (điểm bất động).
 6. Chứng minh $f(x)=\sqrt x$ liên tục đều trên $[0,\infty)$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Xét $g(x)=f(x)-x$: $g(0)=f(0)\ge0$, $g(1)=f(1)-1\le0$.
 6. Chứng minh $\lvert\sqrt x-\sqrt y\rvert\le\sqrt{\lvert x-y\rvert}$ (bình phương hai vế, giả sử $x\ge y$). Chọn $\delta=\varepsilon^2$.
+{: start="5"}
 
 </details>
 

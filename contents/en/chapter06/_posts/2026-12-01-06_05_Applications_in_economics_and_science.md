@@ -99,7 +99,7 @@ Flow is proportional to $R^4$: a vessel narrowed by 10% carries about 34% less b
 1. Demand $D(q)=50-q^2$, market price $p^*=25$. Find the consumer surplus.
 2. Demand $D(q)=120-2q$, supply $S(q)=3q$. Find the equilibrium, $CS$ and $PS$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $q^*=5$; $CS=\int_0^5(25-q^2)\,dq=125-\tfrac{125}3=\tfrac{250}3\approx83.3$.
@@ -111,12 +111,14 @@ Flow is proportional to $R^4$: a vessel narrowed by 10% carries about 34% less b
 
 3. A factory emits pollutant at the rate $r(t)=50e^{-0.1t}$ (tonnes/year). Find the total emitted in the first 10 years, and the total if it continues for ever.
 4. An income stream $R(t)=20e^{0.03t}$ (million VND/year) lasts 10 years, with continuous interest 8%. Find its present value.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\int_0^{10}50e^{-0.1t}\,dt=500(1-e^{-1})\approx316$ tonnes; for ever: $500$ tonnes.
 4. $PV=\int_0^{10}20e^{-0.05t}\,dt=400(1-e^{-0.5})\approx157.4$ million VND.
+{: start="3"}
 
 </details>
 
@@ -124,12 +126,14 @@ Flow is proportional to $R^4$: a vessel narrowed by 10% carries about 34% less b
 
 5. Lorenz curve $L(p)=p^2$. Find the Gini coefficient $G=1-2\int_0^1L$. What is the Gini coefficient for $L(p)=p^k$, and when is it 0?
 6. By Poiseuille's law, by what percentage must a vessel's radius grow to double the flow (same pressure difference)?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $G=1-\tfrac23=\tfrac13$. For $p^k$: $G=1-\tfrac2{k+1}=\tfrac{k-1}{k+1}$, which is 0 when $k=1$ (perfect equality).
 6. $R^4$ doubles, so $R$ grows by a factor $2^{1/4}\approx1.189$, about 19%.
+{: start="5"}
 
 </details>
 

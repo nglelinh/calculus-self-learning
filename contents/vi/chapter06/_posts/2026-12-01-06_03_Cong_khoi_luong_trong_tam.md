@@ -114,7 +114,7 @@ Kiểm tra với ví dụ 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\i
 1. Lực 6 N kéo lò xo giãn 3 cm. Tính công kéo lò xo từ trạng thái tự nhiên đến khi giãn 10 cm.
 2. Thanh trên $[0,3]$ có mật độ $\rho=3-x$. Tính khối lượng và khối tâm.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $k=200$ N/m, $W=\int_0^{0.1}200x\,dx=1$ J.
@@ -126,12 +126,14 @@ Kiểm tra với ví dụ 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\i
 
 3. Tìm trọng tâm tam giác dưới $y=x$, $0\le x\le1$.
 4. Bát hình bán cầu bán kính $R$ đầy nước. Tính công bơm hết nước qua miệng bát.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $A=\tfrac12$, $\bar x=2\int_0^1x^2\,dx=\tfrac23$, $\bar y=2\int_0^1\tfrac{x^2}2\,dx=\tfrac13$.
 4. Ở độ sâu $s$ dưới miệng, lớp nước có bán kính $\sqrt{R^2-s^2}$, nâng $s$ mét: $W=\rho g\pi\int_0^R(R^2-s^2)s\,ds=\dfrac{\rho g\pi R^4}4$.
+{: start="3"}
 
 </details>
 
@@ -139,12 +141,14 @@ Kiểm tra với ví dụ 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\i
 
 5. Chứng minh trọng tâm nửa hình tròn bán kính $R$ (phần $y\ge0$) có $\bar y=\dfrac{4R}{3\pi}$, rồi dùng Pappus để suy ra thể tích hình cầu.
 6. Dùng Pappus tính thể tích vật thể tạo bởi quay hình vuông cạnh 2, tâm $(5,0)$, cạnh song song với các trục, quanh trục $y$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $A=\tfrac{\pi R^2}2$, $\int_{-R}^R\tfrac{R^2-x^2}2\,dx=\tfrac{2R^3}3$, nên $\bar y=\tfrac{4R}{3\pi}$. Quay quanh trục $x$: $V=2\pi\cdot\tfrac{4R}{3\pi}\cdot\tfrac{\pi R^2}2=\tfrac43\pi R^3$.
 6. $A=4$, $\bar r=5$: $V=2\pi\cdot5\cdot4=40\pi$.
+{: start="5"}
 
 </details>
 

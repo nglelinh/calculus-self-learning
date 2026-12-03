@@ -108,7 +108,7 @@ An interactive comparing $f/g$ with $f\'/g\'$ near $a$ is being built.
 1. Compute $\lim_{x\to0}\dfrac{\tan x-x}{x^3}$.
 2. Compute $\lim_{x\to\infty}\dfrac{\ln(x^2+1)}{x}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\dfrac{1/\cos^2x-1}{3x^2}=\dfrac{\tan^2x}{3x^2}\to\dfrac13$.
@@ -120,12 +120,14 @@ An interactive comparing $f/g$ with $f\'/g\'$ near $a$ is being built.
 
 3. Compute $\lim_{x\to0^+}x^{\sin x}$.
 4. Compute $\lim_{x\to1}\left(\dfrac{x}{x-1}-\dfrac1{\ln x}\right)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\sin x\ln x\sim x\ln x\to0$, so the limit is $1$.
 4. Common denominator: $\dfrac{x\ln x-x+1}{(x-1)\ln x}$. L'Hôpital twice: $\dfrac{\ln x}{\ln x+1-1/x}\to\dfrac{1/x}{1/x+1/x^2}\to\dfrac12$.
+{: start="3"}
 
 </details>
 
@@ -133,12 +135,14 @@ An interactive comparing $f/g$ with $f\'/g\'$ near $a$ is being built.
 
 5. Compute $\lim_{x\to0}\left(\dfrac{\sin x}x\right)^{1/x^2}$.
 6. Prove L'Hôpital's rule for $x\to\infty$ (form $\tfrac00$) by substituting $x=\tfrac1t$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. The logarithm is $\dfrac{\ln(\sin x/x)}{x^2}$. Use $\ln(1+u)\sim u$ with $u=\tfrac{\sin x}x-1\sim-\tfrac{x^2}6$: you get $-\tfrac16$, so the limit is $e^{-1/6}\approx0.846$.
 6. $F(t)=f(1/t)$, $G(t)=g(1/t)$, $t\to0^+$. $\dfrac{F\'(t)}{G\'(t)}=\dfrac{-f\'(1/t)/t^2}{-g\'(1/t)/t^2}=\dfrac{f\'(x)}{g\'(x)}$.
+{: start="5"}
 
 </details>
 

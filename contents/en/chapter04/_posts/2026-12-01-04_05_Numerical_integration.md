@@ -116,7 +116,7 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 1. Compute $T_4$ and $S_4$ for $\int_0^2x^3\,dx$. Compare with the exact value 4.
 2. Compute $T_4$ and $S_4$ for $\int_0^\pi\sin x\,dx$. Compare with the exact value 2.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $h=0.5$, $y=0,\ 0.125,\ 1,\ 3.375,\ 8$. $T_4=0.5(0+0.125+1+3.375+4)=4.25$. $S_4=\tfrac{0.5}3(0+0.5+2+13.5+8)=4$: exact, by theorem 1.
@@ -128,12 +128,14 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 
 3. How large must $n$ be for the trapezoidal rule to compute $\int_0^1e^{-x^2}\,dx$ with error below $10^{-6}$? (Use $\lvert f\'\'\rvert=\lvert(4x^2-2)e^{-x^2}\rvert\le2$ on $[0,1]$.)
 4. Show that $T_n=\dfrac{L_n+R_n}2$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\dfrac{2h^2}{12}=\dfrac1{6n^2}<10^{-6}$ when $n\ge409$.
 4. $L_n=h(y_0+\dots+y_{n-1})$, $R_n=h(y_1+\dots+y_n)$. Their average is $h\bigl(\tfrac{y_0}2+y_1+\dots+y_{n-1}+\tfrac{y_n}2\bigr)$.
+{: start="3"}
 
 </details>
 
@@ -141,12 +143,14 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 
 5. Show that if $f$ is convex on $[a,b]$ then $T_n\ge\int_a^bf$ (the trapezoidal rule overestimates).
 6. Show that $S_{2n}=\dfrac{T_n+2M_n}3$ and check it numerically for $\int_0^1e^{-x^2}\,dx$, $n=4$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. A convex function lies below its chords (lesson 03_02), so on each piece the area under the graph is at most the area of the trapezoid.
 6. On $[x_{i-1},x_i]$ with midpoint $m_i$, $S_{2n}$ uses step $h/2$: $\tfrac{h}{6}\bigl(y_{i-1}+4f(m_i)+y_i\bigr)=\tfrac13\cdot\tfrac h2(y_{i-1}+y_i)+\tfrac23\cdot hf(m_i)$. Add up. Numerically: $\tfrac{0.742984+2\cdot0.748747}3\approx0.746826=S_8$.
+{: start="5"}
 
 </details>
 

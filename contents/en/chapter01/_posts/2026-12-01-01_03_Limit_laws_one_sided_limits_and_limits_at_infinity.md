@@ -116,7 +116,7 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 1. Compute $\lim_{x\to-1}\dfrac{x^2+3x+2}{x+1}$.
 2. Compute $\lim_{x\to\infty}\dfrac{5x^3-2}{x^3+4x}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\dfrac{(x+1)(x+2)}{x+1}=x+2\to1$.
@@ -128,12 +128,14 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 
 3. Compute $\lim_{x\to0}\dfrac{\sqrt{1+x}-\sqrt{1-x}}{x}$.
 4. Find the asymptotes of $f(x)=\dfrac{x^2}{x^2-4}$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. Multiply by the conjugate: $\dfrac{2x}{x(\sqrt{1+x}+\sqrt{1-x})}\to\dfrac22=1$.
 4. Horizontal asymptote $y=1$; vertical asymptotes $x=2$ and $x=-2$.
+{: start="3"}
 
 </details>
 
@@ -141,12 +143,14 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 
 5. Compute $\lim_{x\to\infty}\dfrac{\sin x}{x}$ and explain why it does not contradict $\lim_{x\to0}\dfrac{\sin x}x=1$.
 6. Prove the product rule in Theorem 1. Hint: first show that $f$ is bounded near $a$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $\left\lvert\tfrac{\sin x}x\right\rvert\le\tfrac1x\to0$, so the limit is 0. The two limits are taken at different places ($x\to\infty$ and $x\to0$).
 6. With $\varepsilon=1$, near $a$ we have $\lvert f(x)\rvert<\lvert L\rvert+1$. Then $\lvert fg-LM\rvert\le\lvert f\rvert\,\lvert g-M\rvert+\lvert M\rvert\,\lvert f-L\rvert$.
+{: start="5"}
 
 </details>
 

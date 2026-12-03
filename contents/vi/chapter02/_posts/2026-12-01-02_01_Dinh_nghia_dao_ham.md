@@ -108,7 +108,7 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 1. Dùng định nghĩa tính đạo hàm của $f(x)=3x^2-x$.
 2. Viết phương trình tiếp tuyến của $y=x^3$ tại $x=1$ (dùng $(x^3)\'=3x^2$).
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\dfrac{3(x+h)^2-(x+h)-3x^2+x}{h}=6x+3h-1\to6x-1$.
@@ -120,12 +120,14 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 
 3. Dùng định nghĩa tính đạo hàm của $f(x)=\dfrac1{x+2}$.
 4. Hàm $f(x)=x\lvert x\rvert$ có khả vi tại 0 không?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $-\dfrac1{(x+2)^2}$.
 4. Có: $\dfrac{h\lvert h\rvert}{h}=\lvert h\rvert\to0$, nên $f\'(0)=0$.
+{: start="3"}
 
 </details>
 
@@ -133,12 +135,14 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 
 5. Cho $f(x)=x^2\sin\tfrac1x$ khi $x\ne0$, $f(0)=0$. Chứng minh $f\'(0)=0$, nhưng $f\'$ không liên tục tại 0.
 6. Chứng minh: nếu $f$ khả vi tại $a$ thì $\lim_{h\to0}\dfrac{f(a+h)-f(a-h)}{2h}=f\'(a)$. Điều ngược lại có đúng không?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $\dfrac{f(h)}h=h\sin\tfrac1h\to0$ (kẹp). Với $x\ne0$: $f\'(x)=2x\sin\tfrac1x-\cos\tfrac1x$, số hạng $\cos\tfrac1x$ không có giới hạn.
 6. Tách thành trung bình của $\dfrac{f(a+h)-f(a)}h$ và $\dfrac{f(a-h)-f(a)}{-h}$. Ngược lại sai: $\lvert x\rvert$ tại 0 cho giới hạn 0 nhưng không khả vi.
+{: start="5"}
 
 </details>
 

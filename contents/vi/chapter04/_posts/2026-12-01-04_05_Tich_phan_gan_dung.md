@@ -116,7 +116,7 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 1. Tính $T_4$ và $S_4$ cho $\int_0^2x^3\,dx$. So với giá trị đúng 4.
 2. Tính $T_4$ và $S_4$ cho $\int_0^\pi\sin x\,dx$. So với giá trị đúng 2.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $h=0.5$, $y=0,\ 0.125,\ 1,\ 3.375,\ 8$. $T_4=0.5(0+0.125+1+3.375+4)=4.25$. $S_4=\tfrac{0.5}3(0+0.5+2+13.5+8)=4$: đúng tuyệt đối, theo định lý 1.
@@ -128,12 +128,14 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 
 3. Cần $n$ bao nhiêu để quy tắc hình thang tính $\int_0^1e^{-x^2}\,dx$ với sai số dưới $10^{-6}$? (Dùng $\lvert f\'\'\rvert=\lvert(4x^2-2)e^{-x^2}\rvert\le2$ trên $[0,1]$.)
 4. Chứng minh $T_n=\dfrac{L_n+R_n}2$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\dfrac{2h^2}{12}=\dfrac1{6n^2}<10^{-6}$ khi $n\ge409$.
 4. $L_n=h(y_0+\dots+y_{n-1})$, $R_n=h(y_1+\dots+y_n)$. Trung bình cộng cho $h\bigl(\tfrac{y_0}2+y_1+\dots+y_{n-1}+\tfrac{y_n}2\bigr)$.
+{: start="3"}
 
 </details>
 
@@ -141,12 +143,14 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 
 5. Chứng minh nếu $f$ lồi trên $[a,b]$ thì $T_n\ge\int_a^bf$ (hình thang ước lượng thừa).
 6. Chứng minh $S_{2n}=\dfrac{T_n+2M_n}3$ và kiểm tra bằng số với $\int_0^1e^{-x^2}\,dx$, $n=4$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Hàm lồi nằm dưới dây cung (bài 03_02), nên trên mỗi đoạn diện tích dưới đồ thị không vượt diện tích hình thang.
 6. Trên đoạn $[x_{i-1},x_i]$ với điểm giữa $m_i$, bước của $S_{2n}$ là $h/2$: $\tfrac{h}{6}\bigl(y_{i-1}+4f(m_i)+y_i\bigr)=\tfrac13\cdot\tfrac h2(y_{i-1}+y_i)+\tfrac23\cdot hf(m_i)$. Cộng lại. Bằng số: $\tfrac{0.742984+2\cdot0.748747}3\approx0.746826=S_8$.
+{: start="5"}
 
 </details>
 

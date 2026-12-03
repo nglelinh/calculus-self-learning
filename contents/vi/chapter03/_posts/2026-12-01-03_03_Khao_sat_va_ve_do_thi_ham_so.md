@@ -99,7 +99,7 @@ Minh hoạ "bảng biến thiên đồng bộ với đồ thị" đang được 
 1. Tìm các tiệm cận của $f(x)=\dfrac{2x^2+3x}{x+1}$.
 2. Lập bảng biến thiên của $f(x)=x^3-3x+2$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. Tiệm cận đứng $x=-1$; $f=2x+1-\dfrac1{x+1}$, tiệm cận xiên $y=2x+1$.
@@ -111,12 +111,14 @@ Minh hoạ "bảng biến thiên đồng bộ với đồ thị" đang được 
 
 3. Khảo sát $f(x)=\dfrac{\ln x}{x}$.
 4. Tìm tiệm cận xiên của $f(x)=\sqrt{x^2+2x}$ khi $x\to+\infty$ và $x\to-\infty$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. Miền $x>0$. $x\to0^+$: $f\to-\infty$ (tiệm cận đứng $x=0$). $x\to\infty$: $f\to0$. $f\'=\dfrac{1-\ln x}{x^2}$: CĐ $\tfrac1e$ tại $x=e$. $f\'\'=\dfrac{2\ln x-3}{x^3}$: điểm uốn tại $x=e^{3/2}$.
 4. $x\to+\infty$: $y=x+1$. $x\to-\infty$: $a=\lim\tfrac{f}{x}=-1$, $b=\lim(f+x)=-1$, nên $y=-x-1$.
+{: start="3"}
 
 </details>
 
@@ -124,12 +126,14 @@ Minh hoạ "bảng biến thiên đồng bộ với đồ thị" đang được 
 
 5. Khảo sát $f(x)=x^x$ trên $(0,\infty)$, kể cả giới hạn khi $x\to0^+$.
 6. Chứng minh đồ thị một đa thức bậc ba luôn có đúng một điểm uốn, và đồ thị đối xứng qua điểm đó.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $x^x\to1$ khi $x\to0^+$ (bài 02_06). CT tại $x=\tfrac1e$, giá trị $e^{-1/e}\approx0{,}692$. $f\'\'=x^x\left[(\ln x+1)^2+\tfrac1x\right]>0$: lồi trên toàn miền.
 6. $f\'\'=6ax+2b$ có đúng một nghiệm $x_0=-\tfrac b{3a}$. Dịch gốc về $(x_0,f(x_0))$, đa thức mới không còn hạng tử bậc hai nên có dạng $aX^3+pX$, là hàm lẻ.
+{: start="5"}
 
 </details>
 

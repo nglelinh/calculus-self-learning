@@ -103,7 +103,7 @@ Since $\ln$ is increasing: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. F
 1. Find the intervals of convexity and the inflection points of $f(x)=x^3-6x^2+5$.
 2. On which intervals is $f(x)=e^{-x^2}$ convex?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $f\'\'=6x-12$. Concave on $(-\infty,2)$, convex on $(2,\infty)$, inflection point $(2,-11)$.
@@ -115,12 +115,14 @@ Since $\ln$ is increasing: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. F
 
 3. Use Jensen for $f(x)=x^2$ to prove $\left(\dfrac{a+b+c}3\right)^2\le\dfrac{a^2+b^2+c^2}3$.
 4. Prove that the sigmoid $\sigma$ is convex on $(-\infty,0)$ and concave on $(0,\infty)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $x^2$ is convex; apply Jensen with $\lambda_i=\tfrac13$.
 4. $\sigma\'\'=\sigma(1-\sigma)(1-2\sigma)$. The sign of $1-2\sigma$ is positive for $x<0$ ($\sigma<\tfrac12$) and negative for $x>0$. Inflection point $(0,\tfrac12)$.
+{: start="3"}
 
 </details>
 
@@ -128,12 +130,14 @@ Since $\ln$ is increasing: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. F
 
 5. Prove: a differentiable convex function lies above each of its tangent lines, $f(y)\ge f(x)+f\'(x)(y-x)$.
 6. Deduce from exercise 5: if $f$ is convex and differentiable and $f\'(x^*)=0$, then $x^*$ is a global minimum.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. From the definition: $\dfrac{f(x+t(y-x))-f(x)}{t}\le f(y)-f(x)$ for $t\in(0,1]$; let $t\to0^+$.
 6. Put $x=x^*$ in exercise 5: $f(y)\ge f(x^*)$ for all $y$.
+{: start="5"}
 
 </details>
 

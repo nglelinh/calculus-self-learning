@@ -99,7 +99,7 @@ An interactive linking the variation table to the graph is being built.
 1. Find the asymptotes of $f(x)=\dfrac{2x^2+3x}{x+1}$.
 2. Make the variation table of $f(x)=x^3-3x+2$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Vertical asymptote $x=-1$; $f=2x+1-\dfrac1{x+1}$, oblique asymptote $y=2x+1$.
@@ -111,12 +111,14 @@ An interactive linking the variation table to the graph is being built.
 
 3. Study $f(x)=\dfrac{\ln x}{x}$.
 4. Find the oblique asymptotes of $f(x)=\sqrt{x^2+2x}$ as $x\to+\infty$ and $x\to-\infty$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. Domain $x>0$. $x\to0^+$: $f\to-\infty$ (vertical asymptote $x=0$). $x\to\infty$: $f\to0$. $f\'=\dfrac{1-\ln x}{x^2}$: maximum $\tfrac1e$ at $x=e$. $f\'\'=\dfrac{2\ln x-3}{x^3}$: inflection at $x=e^{3/2}$.
 4. $x\to+\infty$: $y=x+1$. $x\to-\infty$: $a=\lim\tfrac{f}{x}=-1$, $b=\lim(f+x)=-1$, so $y=-x-1$.
+{: start="3"}
 
 </details>
 
@@ -124,12 +126,14 @@ An interactive linking the variation table to the graph is being built.
 
 5. Study $f(x)=x^x$ on $(0,\infty)$, including the limit as $x\to0^+$.
 6. Prove that the graph of a cubic polynomial has exactly one inflection point and is symmetric about it.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $x^x\to1$ as $x\to0^+$ (lesson 02_06). Minimum at $x=\tfrac1e$, value $e^{-1/e}\approx0.692$. $f\'\'=x^x\left[(\ln x+1)^2+\tfrac1x\right]>0$: convex everywhere.
 6. $f\'\'=6ax+2b$ has exactly one root $x_0=-\tfrac b{3a}$. Moving the origin to $(x_0,f(x_0))$ removes the quadratic term, leaving $aX^3+pX$, an odd function.
+{: start="5"}
 
 </details>
 

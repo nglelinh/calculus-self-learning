@@ -110,7 +110,7 @@ The "Solids of revolution" video will be added.
 1. Find the area enclosed by $y=x^2$ and $y=2x$.
 2. Rotate the region under $y=\sqrt x$, $0\le x\le4$, about the $x$-axis. Find the volume.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Intersections $x=0,2$: $\int_0^2(2x-x^2)\,dx=4-\tfrac83=\tfrac43$.
@@ -122,12 +122,14 @@ The "Solids of revolution" video will be added.
 
 3. Find the area between $y=\sin x$ and $y=\cos x$ for $\tfrac\pi4\le x\le\tfrac{5\pi}4$.
 4. Rotate the region under $y=x^2$, $0\le x\le2$, about the $y$-axis. Find the volume with shells.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\int_{\pi/4}^{5\pi/4}(\sin x-\cos x)\,dx=\Big[-\cos x-\sin x\Big]_{\pi/4}^{5\pi/4}=2\sqrt2$.
 4. $2\pi\int_0^2x\cdot x^2\,dx=8\pi$.
+{: start="3"}
 
 </details>
 
@@ -135,12 +137,14 @@ The "Solids of revolution" video will be added.
 
 5. Torus: rotate the disc $(x-R)^2+y^2\le r^2$ ($0<r<R$) about the $y$-axis. Show $V=2\pi^2Rr^2$.
 6. A solid has the disc $x^2+y^2\le1$ as base, and every cross-section perpendicular to the $x$-axis is a square. Find its volume.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Shells: $V=2\pi\int_{R-r}^{R+r}x\cdot2\sqrt{r^2-(x-R)^2}\,dx$. Put $u=x-R$: the part $\int u\sqrt{r^2-u^2}\,du=0$ (odd), and the rest is $2\pi R\cdot2\cdot\tfrac{\pi r^2}2$.
 6. The square has side $2\sqrt{1-x^2}$: $V=\int_{-1}^14(1-x^2)\,dx=\tfrac{16}3$.
+{: start="5"}
 
 </details>
 

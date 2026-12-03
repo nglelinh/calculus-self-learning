@@ -124,7 +124,7 @@ The function $\ln(1+e^x)$ is called softplus, a smooth activation function close
 1. Compute $\int\left(5x^4-3\sqrt x+\dfrac2x\right)dx$.
 2. Compute $\int(2\sin x+3\cos x)\,dx$ and $\int\dfrac{dx}{2x+5}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $x^5-2x^{3/2}+2\ln\lvert x\rvert+C$.
@@ -136,12 +136,14 @@ The function $\ln(1+e^x)$ is called softplus, a smooth activation function close
 
 3. Compute $\int\dfrac{dx}{x^2(1+x^2)}$ (hint: $\dfrac1{x^2(1+x^2)}=\dfrac1{x^2}-\dfrac1{1+x^2}$).
 4. Compute $\int\sin^2x\,dx$ with the power-reduction formula.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $-\dfrac1x-\arctan x+C$.
 4. $\sin^2x=\dfrac{1-\cos2x}2$, so $\int\sin^2x\,dx=\dfrac x2-\dfrac{\sin2x}4+C$.
+{: start="3"}
 
 </details>
 
@@ -149,12 +151,14 @@ The function $\ln(1+e^x)$ is called softplus, a smooth activation function close
 
 5. Find $f$ with $f\'\'(x)=12x$, $f\'(0)=-2$, $f(0)=1$.
 6. Find $F$ on $\mathbb R\setminus\lbrace0\rbrace$ with $F\'(x)=\dfrac1x$, $F(1)=0$ and $F(-1)=5$. Why does this not contradict theorem 1?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $f\'(x)=6x^2-2$, $f(x)=2x^3-2x+1$.
 6. $F(x)=\ln x$ for $x>0$ and $F(x)=\ln(-x)+5$ for $x<0$. Theorem 1 applies only on an interval; this domain consists of two disjoint intervals, each with its own constant.
+{: start="5"}
 
 </details>
 

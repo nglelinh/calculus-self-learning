@@ -116,7 +116,7 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 1. Tính $\lim_{x\to-1}\dfrac{x^2+3x+2}{x+1}$.
 2. Tính $\lim_{x\to\infty}\dfrac{5x^3-2}{x^3+4x}$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\dfrac{(x+1)(x+2)}{x+1}=x+2\to1$.
@@ -128,12 +128,14 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 
 3. Tính $\lim_{x\to0}\dfrac{\sqrt{1+x}-\sqrt{1-x}}{x}$.
 4. Tìm các tiệm cận của $f(x)=\dfrac{x^2}{x^2-4}$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. Nhân liên hợp: $\dfrac{2x}{x(\sqrt{1+x}+\sqrt{1-x})}\to\dfrac22=1$.
 4. Tiệm cận ngang $y=1$; tiệm cận đứng $x=2$ và $x=-2$.
+{: start="3"}
 
 </details>
 
@@ -141,12 +143,14 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 
 5. Tính $\lim_{x\to\infty}\dfrac{\sin x}{x}$ và giải thích vì sao không mâu thuẫn với $\lim_{x\to0}\dfrac{\sin x}x=1$.
 6. Chứng minh quy tắc tích trong Định lý 1. Gợi ý: chứng minh trước rằng $f$ bị chặn gần $a$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $\left\lvert\tfrac{\sin x}x\right\rvert\le\tfrac1x\to0$, nên giới hạn bằng 0. Hai giới hạn ở hai nơi khác nhau ($x\to\infty$ và $x\to0$).
 6. Với $\varepsilon=1$, gần $a$ có $\lvert f(x)\rvert<\lvert L\rvert+1$. Rồi $\lvert fg-LM\rvert\le\lvert f\rvert\,\lvert g-M\rvert+\lvert M\rvert\,\lvert f-L\rvert$.
+{: start="5"}
 
 </details>
 

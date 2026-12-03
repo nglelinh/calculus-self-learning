@@ -144,7 +144,7 @@ Example $f(x)=x-\ln x$ on $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2}$, 
 1. Write Newton's iteration for $\sqrt[3]{5}$ and compute $x_1,x_2$ from $x_0=2$.
 2. A spherical balloon is inflated at 100 cm³/s. How fast is the radius increasing when $r=5$ cm?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $f(x)=x^3-5$: $x_{n+1}=x_n-\dfrac{x_n^3-5}{3x_n^2}=\dfrac{2x_n^3+5}{3x_n^2}$. $x_1=\tfrac{21}{12}=1.75$, $x_2\approx1.7109$ (true value $1.70998$).
@@ -156,12 +156,14 @@ Example $f(x)=x-\ln x$ on $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2}$, 
 
 3. Show that Newton's iteration for $f(x)=\tfrac1x-a$ ($a>0$) is $x_{n+1}=x_n(2-ax_n)$, which computes $1/a$ using only multiplication and subtraction.
 4. A 1.8 m tall person walks away from a 6 m lamp post at 1.2 m/s. How fast is the shadow lengthening? How fast does the tip of the shadow move?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $f\'(x)=-\tfrac1{x^2}$, $x_{n+1}=x_n+x_n^2\left(\tfrac1{x_n}-a\right)=2x_n-ax_n^2$.
 4. Let $x$ be the distance to the post and $s$ the shadow length. Similar triangles: $\dfrac{s}{1.8}=\dfrac{x+s}{6}$, so $s=\tfrac37x$. $\dfrac{ds}{dt}=\tfrac37\cdot1.2\approx0.514$ m/s. The tip is at $x+s$ and moves at $1.2+0.514\approx1.714$ m/s, independent of $x$.
+{: start="3"}
 
 </details>
 
@@ -169,12 +171,14 @@ Example $f(x)=x-\ln x$ on $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2}$, 
 
 5. For $f(x)=\arctan x$, run Newton from $x_0=1$ and from $x_0=1.5$. What happens?
 6. Apply Newton to $f(x)=x^2$ (double root $r=0$). Show $x_{n+1}=x_n/2$. Why does theorem 1 not apply? Suggest a fix for a root of multiplicity $m$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $x_{n+1}=x_n-(1+x_n^2)\arctan x_n$. From $x_0=1$: $x_1\approx-0.571$, $x_2\approx0.117$, $x_3\approx-0.001$, converging to 0. From $x_0=1.5$: $x_1\approx-1.694$, $x_2\approx2.321$; the signs alternate and $\lvert x_n\rvert$ grows, so it diverges. The threshold is $x_0\approx1.39$.
 6. $x_n-\dfrac{x_n^2}{2x_n}=\dfrac{x_n}2$: linear convergence. Theorem 1 needs $f\'(r)\ne0$. For a root of multiplicity $m$ use $x_{n+1}=x_n-m\dfrac{f(x_n)}{f\'(x_n)}$ (for $f=x^2$, $m=2$ gives the exact root in one step).
+{: start="5"}
 
 </details>
 

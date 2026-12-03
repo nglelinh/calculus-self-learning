@@ -87,7 +87,7 @@ $L\'\'=2\sum x_i^2>0$, nên đây là min toàn cục. Hồi quy tuyến tính n
 1. Hai số dương có tổng 20. Tích lớn nhất bằng bao nhiêu?
 2. Tìm điểm trên parabol $y=x^2$ gần điểm $(0,2)$ nhất.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $x(20-x)$ lớn nhất khi $x=10$: tích $100$.
@@ -99,12 +99,14 @@ $L\'\'=2\sum x_i^2>0$, nên đây là min toàn cục. Hồi quy tuyến tính n
 
 3. Từ tấm bìa vuông cạnh 12 cm, cắt bốn hình vuông cạnh $x$ ở bốn góc rồi gấp thành hộp không nắp. Tìm $x$ để thể tích lớn nhất.
 4. Một cửa sổ gồm hình chữ nhật và nửa hình tròn phía trên, chu vi 6 m. Tìm bán kính để cửa sổ có diện tích lớn nhất.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $V=x(12-2x)^2$, $x\in[0,6]$. $V\'=(12-2x)(12-6x)=0$ tại $x=2$. $V=128$ cm³.
 4. Chiều rộng $2r$, chiều cao $h$: $2r+2h+\pi r=6$. $A=2rh+\tfrac12\pi r^2=r(6-2r-\pi r)+\tfrac12\pi r^2$. $A\'=6-4r-\pi r=0$, $r=\tfrac6{4+\pi}\approx0{,}84$ m.
+{: start="3"}
 
 </details>
 
@@ -112,12 +114,14 @@ $L\'\'=2\sum x_i^2>0$, nên đây là min toàn cục. Hồi quy tuyến tính n
 
 5. Chứng minh rằng với lon có thể tích $V$ mà nắp và đáy dày gấp $k$ lần thân, lượng vật liệu nhỏ nhất khi $h=2kr$.
 6. Tổng quát hoá bài bình phương tối thiểu: tìm $b$ cực tiểu $\sum(y_i-b)^2$. Còn $\sum\lvert y_i-b\rvert$ thì sao?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Vật liệu tỉ lệ $M=2k\pi r^2+2\pi rh=2k\pi r^2+\tfrac{2V}r$. $M\'=0$ cho $r^3=\tfrac V{2k\pi}$, tức $\pi r^2h=V=2k\pi r^3$, $h=2kr$.
 6. $b=\bar y$ (trung bình). Với trị tuyệt đối, đạo hàm (khi tồn tại) là số điểm $y_i<b$ trừ số điểm $y_i>b$; cực tiểu tại trung vị.
+{: start="5"}
 
 </details>
 

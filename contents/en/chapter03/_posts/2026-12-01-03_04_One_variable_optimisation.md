@@ -87,7 +87,7 @@ $L\'\'=2\sum x_i^2>0$, so this is the global minimum. Multivariable linear regre
 1. Two positive numbers add up to 20. What is their largest possible product?
 2. Find the point on the parabola $y=x^2$ closest to $(0,2)$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $x(20-x)$ is largest at $x=10$: product $100$.
@@ -99,12 +99,14 @@ $L\'\'=2\sum x_i^2>0$, so this is the global minimum. Multivariable linear regre
 
 3. From a 12 cm square card, cut squares of side $x$ from the corners and fold into an open box. Which $x$ maximises the volume?
 4. A window is a rectangle topped by a semicircle, with perimeter 6 m. Which radius gives the largest area?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $V=x(12-2x)^2$, $x\in[0,6]$. $V\'=(12-2x)(12-6x)=0$ at $x=2$. $V=128$ cm³.
 4. Width $2r$, height $h$: $2r+2h+\pi r=6$. $A=2rh+\tfrac12\pi r^2=r(6-2r-\pi r)+\tfrac12\pi r^2$. $A\'=6-4r-\pi r=0$, $r=\tfrac6{4+\pi}\approx0.84$ m.
+{: start="3"}
 
 </details>
 
@@ -112,12 +114,14 @@ $L\'\'=2\sum x_i^2>0$, so this is the global minimum. Multivariable linear regre
 
 5. Show that for a can of volume $V$ whose lid and base are $k$ times as thick as the wall, material is minimised when $h=2kr$.
 6. Generalise least squares: find $b$ minimising $\sum(y_i-b)^2$. What about $\sum\lvert y_i-b\rvert$?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Material is proportional to $M=2k\pi r^2+2\pi rh=2k\pi r^2+\tfrac{2V}r$. $M\'=0$ gives $r^3=\tfrac V{2k\pi}$, i.e. $\pi r^2h=V=2k\pi r^3$, $h=2kr$.
 6. $b=\bar y$ (the mean). With absolute values, the derivative (where it exists) is the number of $y_i<b$ minus the number of $y_i>b$; the minimum is at the median.
+{: start="5"}
 
 </details>
 

@@ -156,7 +156,7 @@ Sai số tuyệt đối cộng dồn, sai số tương đối vẫn là $10/200=
 1. Giải $\lvert x+4\rvert<3$.
 2. Viết tập $\lbrace x\mid \lvert x-7\rvert\le 0{,}5\rbrace $ dưới dạng đoạn.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $-3<x+4<3$, tức $-7<x<-1$.
@@ -168,12 +168,14 @@ Sai số tuyệt đối cộng dồn, sai số tương đối vẫn là $10/200=
 
 3. Giải $\lvert x-2\rvert>\lvert x+1\rvert$.
 4. Tìm $\sup$ và $\inf$ của $B=\lbrace \tfrac{n}{n+1}\mid n\ge1\rbrace $. Chúng có thuộc $B$ không?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. Hai vế không âm nên bình phương được: $x^2-4x+4>x^2+2x+1$, tức $-6x>-3$, $x<\tfrac12$. (Hình học: $x$ gần $-1$ hơn gần $2$, tức nằm bên trái trung điểm $\tfrac12$.)
 4. $\inf B=\tfrac12\in B$ (khi $n=1$), $\sup B=1\notin B$. Với $\varepsilon>0$ chọn $n>\tfrac1\varepsilon$, vì $1-\tfrac{n}{n+1}=\tfrac1{n+1}<\varepsilon$.
+{: start="3"}
 
 </details>
 
@@ -181,12 +183,14 @@ Sai số tuyệt đối cộng dồn, sai số tương đối vẫn là $10/200=
 
 5. Chứng minh $\big\lvert\lvert a\rvert-\lvert b\rvert\big\rvert\le\lvert a-b\rvert$.
 6. Cho $A,B$ khác rỗng, bị chặn trên, và $A+B=\lbrace a+b\mid a\in A,\ b\in B\rbrace $. Chứng minh $\sup(A+B)=\sup A+\sup B$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Viết $a=(a-b)+b$, dùng Định lý 2: $\lvert a\rvert-\lvert b\rvert\le\lvert a-b\rvert$. Đổi vai $a,b$ được $\lvert b\rvert-\lvert a\rvert\le\lvert a-b\rvert$.
 6. $\sup A+\sup B$ là cận trên của $A+B$. Cho $\varepsilon>0$, lấy $a>\sup A-\varepsilon/2$, $b>\sup B-\varepsilon/2$ thì $a+b>\sup A+\sup B-\varepsilon$; dùng Bổ đề 1.
+{: start="5"}
 
 </details>
 

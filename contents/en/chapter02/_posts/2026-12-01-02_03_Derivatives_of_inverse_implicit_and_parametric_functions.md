@@ -109,7 +109,7 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 1. Differentiate $\arctan(2x)$ and $\ln(\cos x)$.
 2. Find $y\'$ if $xy+y^2=6$, and evaluate it at $(1,2)$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\dfrac{2}{1+4x^2}$; $-\tan x$.
@@ -121,12 +121,14 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 
 3. For the curve $x=\cos^3t$, $y=\sin^3t$, find $\dfrac{dy}{dx}$.
 4. Differentiate $y=(\sin x)^{x}$ on $(0,\pi)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\dfrac{3\sin^2t\cos t}{-3\cos^2t\sin t}=-\tan t$.
 4. $y\'=(\sin x)^x\left(\ln\sin x+x\cot x\right)$.
+{: start="3"}
 
 </details>
 
@@ -134,12 +136,14 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 
 5. Prove $(\arccos x)\'=-\dfrac1{\sqrt{1-x^2}}$ in two ways: with Theorem 1, and from $\arcsin x+\arccos x=\tfrac\pi2$.
 6. Let $f(x)=x^3+x$. Find $(f^{-1})\'(2)$ without finding a formula for $f^{-1}$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $y=\arccos x$, $x=\cos y$, $y\in(0,\pi)$, $\sin y>0$: $(\arccos x)\'=-\tfrac1{\sin y}$. Second way: differentiate the identity.
 6. $f(1)=2$, $f\'(1)=4$, so $(f^{-1})\'(2)=\tfrac14$.
+{: start="5"}
 
 </details>
 

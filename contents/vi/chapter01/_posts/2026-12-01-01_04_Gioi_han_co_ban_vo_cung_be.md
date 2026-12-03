@@ -133,7 +133,7 @@ Ghép lãi dày hơn có lợi hơn, nhưng lợi ích bị chặn bởi $e^r$.
 1. Tính $\lim_{x\to0}\dfrac{\tan 2x}{x}$.
 2. Tính $\lim_{x\to\infty}\left(1-\dfrac3x\right)^x$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $2$.
@@ -145,12 +145,14 @@ Ghép lãi dày hơn có lợi hơn, nhưng lợi ích bị chặn bởi $e^r$.
 
 3. Tính $\lim_{x\to0}\dfrac{\sqrt{1+x}-1}{\sin x}$.
 4. Tính $\lim_{x\to0}(1+\sin x)^{1/x}$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\sqrt{1+x}-1\sim\tfrac x2$, $\sin x\sim x$, nên giới hạn bằng $\tfrac12$.
 4. $\ln$ của biểu thức là $\dfrac{\ln(1+\sin x)}x\sim\dfrac{\sin x}x\to1$, nên giới hạn bằng $e$.
+{: start="3"}
 
 </details>
 
@@ -158,12 +160,14 @@ Ghép lãi dày hơn có lợi hơn, nhưng lợi ích bị chặn bởi $e^r$.
 
 5. Tính $\lim_{x\to0}\dfrac{x-\sin x}{x^3}$ bằng cách dùng $\sin x=3\sin\tfrac x3-4\sin^3\tfrac x3$. (Đáp số sẽ được kiểm tra lại bằng Taylor ở chương 8.)
 6. Chứng minh: nếu $\alpha\sim\beta$ khi $x\to a$ thì $\alpha-\beta=o(\beta)$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Chấp nhận giới hạn $L$ tồn tại. Viết $x-\sin x=3\left(\tfrac x3-\sin\tfrac x3\right)+4\sin^3\tfrac x3$ rồi chia cho $x^3$: số hạng đầu tiến tới $\tfrac L9$, số hạng sau tiến tới $\tfrac4{27}$. Vậy $L=\tfrac L9+\tfrac4{27}$, tức $L=\tfrac16$.
 6. $\dfrac{\alpha-\beta}\beta=\dfrac\alpha\beta-1\to0$.
+{: start="5"}
 
 </details>
 

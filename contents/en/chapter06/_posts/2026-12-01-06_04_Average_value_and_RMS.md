@@ -95,7 +95,7 @@ Vietnamese mains labelled 220 V is the RMS value; the peak is $220\sqrt2\approx3
 1. Find the average of $\sin x$ on $[0,\pi]$.
 2. Find the average of $\tfrac1x$ on $[1,e]$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\tfrac1\pi\cdot2=\tfrac2\pi\approx0.637$.
@@ -107,12 +107,14 @@ Vietnamese mains labelled 220 V is the RMS value; the peak is $220\sqrt2\approx3
 
 3. Find $c$ in theorem 1 for $f(x)=\sqrt x$ on $[0,4]$.
 4. Find the RMS value of the sawtooth $f(t)=t$ on $[0,1]$ and of a square wave taking the values $\pm V$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\bar f=\tfrac14\cdot\tfrac23\cdot8=\tfrac43$, so $\sqrt c=\tfrac43$, $c=\tfrac{16}9$.
 4. $\sqrt{\int_0^1t^2\,dt}=\tfrac1{\sqrt3}\approx0.577$; the square wave has $f^2=V^2$, so its RMS value is $V$.
+{: start="3"}
 
 </details>
 
@@ -120,12 +122,14 @@ Vietnamese mains labelled 220 V is the RMS value; the peak is $220\sqrt2\approx3
 
 5. Find the RMS value of $f(t)=1+2\sin t$ on $[0,2\pi]$. Why is it not $1+\tfrac2{\sqrt2}$?
 6. Show $\lvert\bar f\rvert\le f_{\text{rms}}$ (hint: $\int(f-\bar f)^2\ge0$). When does equality hold (for continuous $f$)?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $f^2=1+4\sin t+4\sin^2t$ averages $1+0+2=3$, so the RMS value is $\sqrt3\approx1.732$. RMS values do not add linearly: the DC and AC parts add in squares, $\sqrt{1^2+(\sqrt2)^2}$.
 6. Expand $\tfrac1{b-a}\int(f-\bar f)^2=f_{\text{rms}}^2-\bar f^2\ge0$. Equality when $f$ is constant (exercise 6 of lesson 04_02). This is "variance = mean of the square − square of the mean".
+{: start="5"}
 
 </details>
 

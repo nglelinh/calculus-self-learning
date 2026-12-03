@@ -126,7 +126,7 @@ Tại $x=0$: $\sigma\'(0)=\tfrac14$. Một nơ-ron $y=\sigma(wx+b)$ có $\dfrac{
 1. Tính đạo hàm của $x^3e^x$ và $\dfrac{x^2-1}{x^2+1}$.
 2. Tính đạo hàm của $\cos(5x-2)$ và $(1-x^2)^{10}$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $(3x^2+x^3)e^x$; $\dfrac{4x}{(x^2+1)^2}$.
@@ -138,12 +138,14 @@ Tại $x=0$: $\sigma\'(0)=\tfrac14$. Một nơ-ron $y=\sigma(wx+b)$ có $\dfrac{
 
 3. Tính đạo hàm của $e^{\sin x}\cos x$ và $\ln(x^2+1)$ (dùng $(\ln u)\'=\tfrac{u\'}u$).
 4. Tìm điểm trên đồ thị $y=x^3-3x$ mà tiếp tuyến nằm ngang.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $e^{\sin x}(\cos^2x-\sin x)$; $\dfrac{2x}{x^2+1}$.
 4. $3x^2-3=0$, $x=\pm1$: các điểm $(1,-2)$ và $(-1,2)$.
+{: start="3"}
 
 </details>
 
@@ -151,12 +153,14 @@ Tại $x=0$: $\sigma\'(0)=\tfrac14$. Một nơ-ron $y=\sigma(wx+b)$ có $\dfrac{
 
 5. Chứng minh quy tắc thương từ quy tắc tích và $(1/g)\'=-g\'/g^2$.
 6. Cho $\tanh x$. Chứng minh $(\tanh x)\'=1-\tanh^2x$ và giải thích vì sao hàm kích hoạt $\tanh$ "bão hoà" (gradient gần 0) khi $\lvert x\rvert$ lớn.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $(1/g)\'$: hàm hợp của $u\mapsto1/u$ với $g$. Rồi $(f\cdot\tfrac1g)\'=\tfrac{f\'}g-\tfrac{fg\'}{g^2}$.
 6. Quy tắc thương với $\sinh\'=\cosh$, $\cosh\'=\sinh$ và $\cosh^2-\sinh^2=1$. Khi $\lvert x\rvert$ lớn, $\tanh x\to\pm1$ nên đạo hàm $\to0$.
+{: start="5"}
 
 </details>
 

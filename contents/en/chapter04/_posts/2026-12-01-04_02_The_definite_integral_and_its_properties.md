@@ -120,7 +120,7 @@ This integral has no elementary antiderivative; its value is about $0.7468$ (les
 1. Compute $\int_0^3\lvert x-1\rvert\,dx$ geometrically.
 2. Given $\int_0^2f=3$ and $\int_0^5f=7$, find $\int_2^5f$ and $\int_5^22f$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Two triangles: $\tfrac12\cdot1\cdot1+\tfrac12\cdot2\cdot2=2.5$.
@@ -132,12 +132,14 @@ This integral has no elementary antiderivative; its value is about $0.7468$ (les
 
 3. Show that $\dfrac12\le\int_1^2\dfrac{dx}x\le1$.
 4. Find $\int_{-\pi}^{\pi}x^2\sin x\,dx$ and $\int_{-1}^1(x^5+3)\,dx$ without antiderivatives.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. On $[1,2]$, $\tfrac12\le\tfrac1x\le1$; use the bounds property with $b-a=1$. (The true value is $\ln2\approx0.693$.)
 4. $x^2\sin x$ is odd, so the integral is 0. $\int_{-1}^1x^5=0$ and $\int_{-1}^13=6$, total 6.
+{: start="3"}
 
 </details>
 
@@ -145,12 +147,14 @@ This integral has no elementary antiderivative; its value is about $0.7468$ (les
 
 5. Prove $\left\lvert\int_a^bf\right\rvert\le\int_a^b\lvert f\rvert$ (assume $f$ and $\lvert f\rvert$ are integrable).
 6. Let $f$ be continuous with $f\ge0$ on $[a,b]$ and $\int_a^bf=0$. Show $f\equiv0$ on $[a,b]$. Is this still true without continuity?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $-\lvert f\rvert\le f\le\lvert f\rvert$; use comparison.
 6. If $f(c)>0$, continuity gives an interval $[c-\delta,c+\delta]\cap[a,b]$ (length $\ell>0$) on which $f\ge f(c)/2$; additivity and comparison give $\int_a^bf\ge\ell f(c)/2>0$. Without continuity it fails: a function equal to 1 at one point and 0 elsewhere has integral 0.
+{: start="5"}
 
 </details>
 

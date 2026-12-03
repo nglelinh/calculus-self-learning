@@ -109,7 +109,7 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 1. Tính đạo hàm của $\arctan(2x)$ và $\ln(\cos x)$.
 2. Tìm $y\'$ nếu $xy+y^2=6$, tính tại $(1,2)$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\dfrac{2}{1+4x^2}$; $-\tan x$.
@@ -121,12 +121,14 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 
 3. Đường cong $x=\cos^3t$, $y=\sin^3t$. Tính $\dfrac{dy}{dx}$.
 4. Tính đạo hàm của $y=(\sin x)^{x}$ trên $(0,\pi)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\dfrac{3\sin^2t\cos t}{-3\cos^2t\sin t}=-\tan t$.
 4. $y\'=(\sin x)^x\left(\ln\sin x+x\cot x\right)$.
+{: start="3"}
 
 </details>
 
@@ -134,12 +136,14 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 
 5. Chứng minh $(\arccos x)\'=-\dfrac1{\sqrt{1-x^2}}$ bằng hai cách: Định lý 1, và từ $\arcsin x+\arccos x=\tfrac\pi2$.
 6. Cho $f(x)=x^3+x$. Tính $(f^{-1})\'(2)$ mà không tìm công thức của $f^{-1}$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $y=\arccos x$, $x=\cos y$, $y\in(0,\pi)$, $\sin y>0$: $(\arccos x)\'=-\tfrac1{\sin y}$. Cách hai: đạo hàm hằng đẳng thức.
 6. $f(1)=2$, $f\'(1)=4$, nên $(f^{-1})\'(2)=\tfrac14$.
+{: start="5"}
 
 </details>
 

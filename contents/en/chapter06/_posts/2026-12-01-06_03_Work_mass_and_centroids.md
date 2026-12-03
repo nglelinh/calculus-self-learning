@@ -114,7 +114,7 @@ Check with example 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\int_0^1x
 1. A force of 6 N stretches a spring 3 cm. Find the work to stretch it from its natural length to 10 cm.
 2. A rod on $[0,3]$ has density $\rho=3-x$. Find its mass and centre of mass.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $k=200$ N/m, $W=\int_0^{0.1}200x\,dx=1$ J.
@@ -126,12 +126,14 @@ Check with example 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\int_0^1x
 
 3. Find the centroid of the triangle under $y=x$, $0\le x\le1$.
 4. A hemispherical bowl of radius $R$ is full of water. Find the work to pump it all out over the rim.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $A=\tfrac12$, $\bar x=2\int_0^1x^2\,dx=\tfrac23$, $\bar y=2\int_0^1\tfrac{x^2}2\,dx=\tfrac13$.
 4. At depth $s$ below the rim the layer has radius $\sqrt{R^2-s^2}$ and is lifted $s$ metres: $W=\rho g\pi\int_0^R(R^2-s^2)s\,ds=\dfrac{\rho g\pi R^4}4$.
+{: start="3"}
 
 </details>
 
@@ -139,12 +141,14 @@ Check with example 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\int_0^1x
 
 5. Show that the centroid of a half disc of radius $R$ (the part $y\ge0$) has $\bar y=\dfrac{4R}{3\pi}$, then use Pappus to recover the volume of a ball.
 6. Use Pappus to find the volume of the solid obtained by rotating a square of side 2 centred at $(5,0)$, with sides parallel to the axes, about the $y$-axis.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $A=\tfrac{\pi R^2}2$, $\int_{-R}^R\tfrac{R^2-x^2}2\,dx=\tfrac{2R^3}3$, so $\bar y=\tfrac{4R}{3\pi}$. About the $x$-axis: $V=2\pi\cdot\tfrac{4R}{3\pi}\cdot\tfrac{\pi R^2}2=\tfrac43\pi R^3$.
 6. $A=4$, $\bar r=5$: $V=2\pi\cdot5\cdot4=40\pi$.
+{: start="5"}
 
 </details>
 

@@ -144,7 +144,7 @@ Take $f(x)=x^2$. The update is $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\eta
 1. Negate: "Every student in the class has at least one test scored 10."
 2. Is $\forall x\in\mathbb{R}\ \exists y\in\mathbb{R}:\ x+y=0$ true? What about $\exists y\ \forall x:\ x+y=0$?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Some student in the class has no test scored 10.
@@ -156,12 +156,14 @@ Take $f(x)=x^2$. The update is $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\eta
 
 3. Negate: $\forall\varepsilon>0\ \exists\delta>0\ \forall x:\ \lvert x-a\rvert<\delta\Rightarrow\lvert f(x)-L\rvert<\varepsilon$.
 4. Prove by induction: $1+2+\dots+n=\dfrac{n(n+1)}2$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\exists\varepsilon>0\ \forall\delta>0\ \exists x:\ \lvert x-a\rvert<\delta$ and $\lvert f(x)-L\rvert\ge\varepsilon$.
 4. Base case $n=1$ holds. Step: $\dfrac{n(n+1)}2+(n+1)=\dfrac{(n+1)(n+2)}2$.
+{: start="3"}
 
 </details>
 
@@ -169,12 +171,14 @@ Take $f(x)=x^2$. The update is $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\eta
 
 5. Prove that $\sqrt3$ is irrational.
 6. Prove: $\forall\varepsilon>0\ \exists\delta>0:\ \lvert x-1\rvert<\delta\Rightarrow\lvert x^2-1\rvert<\varepsilon$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. As in Theorem 2, using: if $3\mid p^2$ then $3\mid p$ (check $p=3k+1$ and $p=3k+2$).
 6. $\lvert x^2-1\rvert=\lvert x-1\rvert\,\lvert x+1\rvert$. If $\lvert x-1\rvert<1$ then $0<x<2$, so $\lvert x+1\rvert<3$. Choose $\delta=\min(1,\varepsilon/3)$.
+{: start="5"}
 
 </details>
 

@@ -111,7 +111,7 @@ $$P(X\le x)=\int_0^x\lambda e^{-\lambda t}\,dt=\Big[-e^{-\lambda t}\Big]_0^x=1-e
 1. Compute $\int_1^4\left(2x-\dfrac1{\sqrt x}\right)dx$ and $\int_0^{\pi/2}\cos x\,dx$.
 2. Find $\dfrac{d}{dx}\displaystyle\int_1^x\sqrt{1+t^3}\,dt$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\Big[x^2-2\sqrt x\Big]_1^4=(16-4)-(1-2)=13$; $\Big[\sin x\Big]_0^{\pi/2}=1$.
@@ -123,12 +123,14 @@ $$P(X\le x)=\int_0^x\lambda e^{-\lambda t}\,dt=\Big[-e^{-\lambda t}\Big]_0^x=1-e
 
 3. Find $\dfrac{d}{dx}\displaystyle\int_x^{x^3}e^{t^2}\,dt$.
 4. Find a continuous $f$ with $\int_0^xf(t)\,dt=x^2+\sin x$ for all $x$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $3x^2e^{x^6}-e^{x^2}$.
 4. Differentiate both sides: $f(x)=2x+\cos x$. (Check at $x=0$: both sides are 0.)
+{: start="3"}
 
 </details>
 
@@ -136,12 +138,14 @@ $$P(X\le x)=\int_0^x\lambda e^{-\lambda t}\,dt=\Big[-e^{-\lambda t}\Big]_0^x=1-e
 
 5. Find $\displaystyle\lim_{x\to0}\frac1x\int_0^x\cos(t^2)\,dt$.
 6. Find $\displaystyle\lim_{x\to0}\frac{\int_0^x\sin(t^2)\,dt}{x^3}$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. It is the difference quotient of $F(x)=\int_0^x\cos(t^2)\,dt$ at 0, so the limit is $F\'(0)=\cos0=1$.
 6. A $0/0$ form; L'Hôpital and theorem 1 give $\displaystyle\lim\frac{\sin(x^2)}{3x^2}=\frac13$.
+{: start="5"}
 
 </details>
 

@@ -112,7 +112,7 @@ Minh hoạ "bảng giới hạn" đang được xây. Trong lúc chờ, hãy t�
 1. Lập bảng với $x=\pm0{,}1;\ \pm0{,}01;\ \pm0{,}001$ để ước lượng $\lim_{x\to0}\dfrac{\sqrt{x+9}-3}{x}$.
 2. Tính $\lim_{x\to3}\dfrac{x^2-9}{x-3}$ bằng cách rút gọn.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. Với $x=0{,}001$ được $0{,}166662$. Giới hạn là $\tfrac16\approx0{,}1667$. Nhân liên hợp: $\dfrac{\sqrt{x+9}-3}{x}=\dfrac{1}{\sqrt{x+9}+3}\to\dfrac16$.
@@ -124,12 +124,14 @@ Minh hoạ "bảng giới hạn" đang được xây. Trong lúc chờ, hãy t�
 
 3. Ước lượng $\lim_{x\to0}\dfrac{2^x-1}{x}$ bằng bảng số, và so sánh với $\ln2$.
 4. Cho $f(x)=x^2$ khi $x\ne2$ và $f(2)=10$. Tính $\lim_{x\to2}f(x)$ và $f(2)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $x=0{,}001$ cho $0{,}69339$; giới hạn là $\ln2\approx0{,}69315$.
 4. Giới hạn bằng 4, còn $f(2)=10$. Giới hạn không quan tâm giá trị tại điểm.
+{: start="3"}
 
 </details>
 
@@ -137,12 +139,14 @@ Minh hoạ "bảng giới hạn" đang được xây. Trong lúc chờ, hãy t�
 
 5. Chứng tỏ $\lim_{x\to0}\cos\dfrac1x$ không tồn tại bằng cách chọn hai dãy $x_n\to0$ cho hai giá trị khác nhau.
 6. Bảng số với $x=10^{-1},\dots,10^{-6}$ cho $\dfrac{1-\cos x}{x^2}$ gần $0{,}5$. Vì sao với $x=10^{-9}$ máy tính lại cho $0$? Đề xuất cách tính ổn định.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $x_n=\tfrac1{2n\pi}$ cho $\cos=1$; $x_n=\tfrac1{(2n+1)\pi}$ cho $\cos=-1$.
 6. $\cos(10^{-9})=1-5\cdot10^{-19}$, nhỏ hơn độ chính xác khoảng $10^{-16}$ của số 64 bit, nên bị làm tròn thành 1. Dùng $\dfrac{2\sin^2(x/2)}{x^2}$.
+{: start="5"}
 
 </details>
 

@@ -119,7 +119,7 @@ An (optional) video on the mean value theorem will be added.
 1. Find $c$ in the mean value theorem for $f(x)=x^2-3x$ on $[1,4]$.
 2. Check the hypotheses of Rolle's theorem for $f(x)=\lvert x\rvert$ on $[-1,1]$. Does the conclusion hold?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Chord: $\tfrac{4-(-2)}{3}=2$. $2c-3=2$, $c=2.5$.
@@ -131,12 +131,14 @@ An (optional) video on the mean value theorem will be added.
 
 3. Prove $\lvert\arctan a-\arctan b\rvert\le\lvert a-b\rvert$.
 4. Prove that $x^5+x-1=0$ has exactly one real root.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\lvert(\arctan x)\'\rvert=\tfrac1{1+x^2}\le1$.
 4. A root exists by the intermediate value theorem ($f(0)=-1$, $f(1)=1$). Two roots would give, by Rolle, $f\'(c)=5c^4+1=0$, impossible.
+{: start="3"}
 
 </details>
 
@@ -144,12 +146,14 @@ An (optional) video on the mean value theorem will be added.
 
 5. Prove $\sqrt{1+x}<1+\dfrac x2$ for $x>0$.
 6. Let $f$ be differentiable on $\mathbb{R}$ with $f\'(x)=f(x)$ for all $x$. Prove $f(x)=Ce^x$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Mean value theorem for $\sqrt t$ on $[1,1+x]$: $\sqrt{1+x}-1=\dfrac{x}{2\sqrt c}<\dfrac x2$.
 6. Let $g(x)=f(x)e^{-x}$: $g\'=f\'e^{-x}-fe^{-x}=0$, so $g$ is constant.
+{: start="5"}
 
 </details>
 

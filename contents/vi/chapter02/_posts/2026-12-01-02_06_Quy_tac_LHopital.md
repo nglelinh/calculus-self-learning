@@ -108,7 +108,7 @@ Minh hoạ so sánh tỉ số $f/g$ với $f\'/g\'$ gần điểm $a$ đang đư
 1. Tính $\lim_{x\to0}\dfrac{\tan x-x}{x^3}$.
 2. Tính $\lim_{x\to\infty}\dfrac{\ln(x^2+1)}{x}$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\dfrac{1/\cos^2x-1}{3x^2}=\dfrac{\tan^2x}{3x^2}\to\dfrac13$.
@@ -120,12 +120,14 @@ Minh hoạ so sánh tỉ số $f/g$ với $f\'/g\'$ gần điểm $a$ đang đư
 
 3. Tính $\lim_{x\to0^+}x^{\sin x}$.
 4. Tính $\lim_{x\to1}\left(\dfrac{x}{x-1}-\dfrac1{\ln x}\right)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\sin x\ln x\sim x\ln x\to0$, nên giới hạn bằng $1$.
 4. Quy đồng: $\dfrac{x\ln x-x+1}{(x-1)\ln x}$. L'Hôpital hai lần: $\dfrac{\ln x}{\ln x+1-1/x}\to\dfrac{1/x}{1/x+1/x^2}\to\dfrac12$.
+{: start="3"}
 
 </details>
 
@@ -133,12 +135,14 @@ Minh hoạ so sánh tỉ số $f/g$ với $f\'/g\'$ gần điểm $a$ đang đư
 
 5. Tính $\lim_{x\to0}\left(\dfrac{\sin x}x\right)^{1/x^2}$.
 6. Chứng minh quy tắc L'Hôpital cho $x\to\infty$ (dạng $\tfrac00$) bằng cách đặt $x=\tfrac1t$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $\ln$ của biểu thức là $\dfrac{\ln(\sin x/x)}{x^2}$. Dùng $\ln(1+u)\sim u$ với $u=\tfrac{\sin x}x-1\sim-\tfrac{x^2}6$: được $-\tfrac16$, nên giới hạn bằng $e^{-1/6}\approx0{,}846$.
 6. $F(t)=f(1/t)$, $G(t)=g(1/t)$, $t\to0^+$. $\dfrac{F\'(t)}{G\'(t)}=\dfrac{-f\'(1/t)/t^2}{-g\'(1/t)/t^2}=\dfrac{f\'(x)}{g\'(x)}$.
+{: start="5"}
 
 </details>
 

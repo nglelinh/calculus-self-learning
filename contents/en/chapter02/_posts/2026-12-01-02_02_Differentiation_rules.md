@@ -126,7 +126,7 @@ At $x=0$: $\sigma\'(0)=\tfrac14$. A neuron $y=\sigma(wx+b)$ has $\dfrac{\partial
 1. Differentiate $x^3e^x$ and $\dfrac{x^2-1}{x^2+1}$.
 2. Differentiate $\cos(5x-2)$ and $(1-x^2)^{10}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $(3x^2+x^3)e^x$; $\dfrac{4x}{(x^2+1)^2}$.
@@ -138,12 +138,14 @@ At $x=0$: $\sigma\'(0)=\tfrac14$. A neuron $y=\sigma(wx+b)$ has $\dfrac{\partial
 
 3. Differentiate $e^{\sin x}\cos x$ and $\ln(x^2+1)$ (use $(\ln u)\'=\tfrac{u\'}u$).
 4. Find the points on $y=x^3-3x$ where the tangent is horizontal.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $e^{\sin x}(\cos^2x-\sin x)$; $\dfrac{2x}{x^2+1}$.
 4. $3x^2-3=0$, $x=\pm1$: the points $(1,-2)$ and $(-1,2)$.
+{: start="3"}
 
 </details>
 
@@ -151,12 +153,14 @@ At $x=0$: $\sigma\'(0)=\tfrac14$. A neuron $y=\sigma(wx+b)$ has $\dfrac{\partial
 
 5. Derive the quotient rule from the product rule and $(1/g)\'=-g\'/g^2$.
 6. Prove $(\tanh x)\'=1-\tanh^2x$ and explain why the $\tanh$ activation "saturates" (gradient near 0) for large $\lvert x\rvert$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $(1/g)\'$: chain rule for $u\mapsto1/u$ composed with $g$. Then $(f\cdot\tfrac1g)\'=\tfrac{f\'}g-\tfrac{fg\'}{g^2}$.
 6. Quotient rule with $\sinh\'=\cosh$, $\cosh\'=\sinh$ and $\cosh^2-\sinh^2=1$. For large $\lvert x\rvert$, $\tanh x\to\pm1$, so the derivative $\to0$.
+{: start="5"}
 
 </details>
 

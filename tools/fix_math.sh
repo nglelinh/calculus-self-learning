@@ -5,8 +5,11 @@
 #   otherwise kramdown renders it inline.
 # - fix_inline_math.py: protects \{ \} \\ \| \# inside $...$ from kramdown's escape
 #   handling and keeps ' as a prime (\' ). Idempotent.
+# - fix_lists.py: <details> -> <details markdown="1"> so answers render as markdown,
+#   and {: start="N"} after numbered lists that do not start at 1. Idempotent.
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
 [ $# -gt 0 ] || { echo "usage: $0 FILE.md..." >&2; exit 1; }
 python3 "$here/fix_display_math.py" "$@"
 python3 "$here/fix_inline_math.py" "$@"
+python3 "$here/fix_lists.py" "$@"

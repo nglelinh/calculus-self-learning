@@ -103,7 +103,7 @@ Vì $\ln$ tăng: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. Với $2,8$
 1. Tìm khoảng lồi, lõm và điểm uốn của $f(x)=x^3-6x^2+5$.
 2. Hàm $f(x)=e^{-x^2}$ lồi trên khoảng nào?
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $f\'\'=6x-12$. Lõm trên $(-\infty,2)$, lồi trên $(2,\infty)$, điểm uốn $(2,-11)$.
@@ -115,12 +115,14 @@ Vì $\ln$ tăng: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. Với $2,8$
 
 3. Dùng Jensen cho $f(x)=x^2$ chứng minh $\left(\dfrac{a+b+c}3\right)^2\le\dfrac{a^2+b^2+c^2}3$.
 4. Chứng minh hàm sigmoid $\sigma$ lồi trên $(-\infty,0)$ và lõm trên $(0,\infty)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $x^2$ lồi; áp dụng Jensen với $\lambda_i=\tfrac13$.
 4. $\sigma\'\'=\sigma(1-\sigma)(1-2\sigma)$. Dấu của $1-2\sigma$: dương khi $x<0$ ($\sigma<\tfrac12$), âm khi $x>0$. Điểm uốn $(0,\tfrac12)$.
+{: start="3"}
 
 </details>
 
@@ -128,12 +130,14 @@ Vì $\ln$ tăng: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. Với $2,8$
 
 5. Chứng minh: hàm lồi khả vi nằm trên mọi tiếp tuyến của nó, $f(y)\ge f(x)+f\'(x)(y-x)$.
 6. Suy ra từ bài 5: nếu $f$ lồi khả vi và $f\'(x^*)=0$ thì $x^*$ là cực tiểu toàn cục.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Từ định nghĩa: $\dfrac{f(x+t(y-x))-f(x)}{t}\le f(y)-f(x)$ với $t\in(0,1]$; cho $t\to0^+$.
 6. Đặt $x=x^*$ vào bài 5: $f(y)\ge f(x^*)$ với mọi $y$.
+{: start="5"}
 
 </details>
 

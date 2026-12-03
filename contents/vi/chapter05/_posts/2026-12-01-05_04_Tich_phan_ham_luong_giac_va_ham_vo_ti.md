@@ -112,7 +112,7 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 1. Tính $\int\cos^3x\,dx$ và $\int_0^\pi\sin^2x\,dx$.
 2. Tính $\int\dfrac{dx}{\sqrt{4-x^2}}$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\sin x-\dfrac{\sin^3x}3+C$; $\dfrac\pi2$.
@@ -124,12 +124,14 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 3. Tính $\int\dfrac{x^2}{\sqrt{1-x^2}}\,dx$.
 4. Tính $\int\dfrac{dx}{1+\sin x}$ bằng $t=\tan\frac x2$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $x=\sin t$: $\int\sin^2t\,dt=\tfrac t2-\tfrac{\sin2t}4$, tức $\dfrac{\arcsin x-x\sqrt{1-x^2}}2+C$.
 4. $\displaystyle\int\frac{2\,dt}{(1+t)^2}=-\frac2{1+\tan(x/2)}+C$.
+{: start="3"}
 
 </details>
 
@@ -137,12 +139,14 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 5. Chứng minh $\int_0^{2\pi}\cos mx\cos nx\,dx=0$ với $m\ne n$, và tính $\int_0^{2\pi}(3\sin x+4\cos2x)^2\,dx$.
 6. Chứng minh $\displaystyle\int_0^{2\pi}\frac{dx}{a+b\cos x}=\frac{2\pi}{\sqrt{a^2-b^2}}$ với $a>\lvert b\rvert$, và áp dụng với $a=5$, $b=3$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Biến tích thành tổng. Khai triển bình phương, các tích chéo có tích phân 0: $9\pi+16\pi=25\pi$.
 6. Làm như ví dụ 4 và lời cảnh báo: $t=\tan\frac x2$ cho $\displaystyle2\int_0^\infty\frac{2\,dt}{(a+b)+(a-b)t^2}=\frac{2\pi}{\sqrt{a^2-b^2}}$. Với $a=5$, $b=3$: $\dfrac\pi2$.
+{: start="5"}
 
 </details>
 

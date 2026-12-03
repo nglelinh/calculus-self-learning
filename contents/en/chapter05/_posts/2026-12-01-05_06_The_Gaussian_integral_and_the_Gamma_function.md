@@ -113,7 +113,7 @@ So $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ has total probabi
 1. Compute $\Gamma(5)$ and $\Gamma(\tfrac72)$.
 2. Compute $\int_0^\infty x^4e^{-x}\,dx$ and $\int_0^\infty\sqrt x\,e^{-x}\,dx$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $4!=24$; $\tfrac52\cdot\tfrac32\cdot\tfrac12\sqrt\pi=\tfrac{15}8\sqrt\pi\approx3.323$.
@@ -125,12 +125,14 @@ So $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ has total probabi
 
 3. Compute $\int_0^\infty e^{-x^2/2}\,dx$ and $\int_0^\infty x^3e^{-x^2}\,dx$.
 4. Show that $\int_0^1\left(\ln\dfrac1x\right)^n\,dx=n!$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $x=\sqrt2u$: $\sqrt2\cdot\tfrac{\sqrt\pi}2=\sqrt{\tfrac\pi2}\approx1.2533$. $\tfrac12\Gamma(2)=\tfrac12$.
 4. Put $x=e^{-t}$, $dx=-e^{-t}dt$; $x:0\to1$ corresponds to $t:\infty\to0$, giving $\int_0^\infty t^ne^{-t}\,dt=\Gamma(n+1)=n!$.
+{: start="3"}
 
 </details>
 
@@ -138,12 +140,14 @@ So $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ has total probabi
 
 5. Show that a standard normal $Z$ has $E[Z^2]=\dfrac1{\sqrt{2\pi}}\int_{-\infty}^\infty x^2e^{-x^2/2}\,dx=1$.
 6. Show that the Gamma distribution in the applications has total probability 1 and mean $k\theta$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Even integrand: $\tfrac2{\sqrt{2\pi}}\int_0^\infty x^2e^{-x^2/2}\,dx$. Put $x=\sqrt2u$ and use example 3: $\tfrac2{\sqrt{2\pi}}\cdot2\sqrt2\cdot\tfrac{\sqrt\pi}4=1$.
 6. Put $t=x/\theta$: $\int_0^\infty p=\tfrac{\Gamma(k)}{\Gamma(k)}=1$ and $\int_0^\infty xp=\theta\tfrac{\Gamma(k+1)}{\Gamma(k)}=k\theta$.
+{: start="5"}
 
 </details>
 

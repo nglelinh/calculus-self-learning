@@ -103,7 +103,7 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. With $f=\sin$, $a=\tfrac\pi6$, $h=\tfrac
 1. Find $f\'\'$ for $f(x)=x\ln x$ and $f(x)=e^{-x^2}$.
 2. Estimate $\sqrt[3]{8.06}$ and $\ln(1.02)$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\tfrac1x$; $(4x^2-2)e^{-x^2}$.
@@ -115,12 +115,14 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. With $f=\sin$, $a=\tfrac\pi6$, $h=\tfrac
 
 3. Find a formula for $(\ln x)^{(n)}$.
 4. A cube's edge is measured as 5 cm with error 0.1 mm. Estimate the absolute and relative error of its volume.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\dfrac{(-1)^{n-1}(n-1)!}{x^n}$.
 4. $dV=3\cdot25\cdot0.01=0.75$ cm³; relative $3\cdot0.2\%=0.6\%$.
+{: start="3"}
 
 </details>
 
@@ -128,12 +130,14 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. With $f=\sin$, $a=\tfrac\pi6$, $h=\tfrac
 
 5. Use the Leibniz formula to compute $(x^3\sin x)^{(20)}$ at $x=0$.
 6. Prove that if $f\'\'$ is continuous near $a$ then $\lim_{h\to0}\dfrac{f(a+h)-2f(a)+f(a-h)}{h^2}=f\'\'(a)$. This formula is used to compute second derivatives numerically.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Only the term $k=3$ is nonzero at $x=0$: $\binom{20}{3}\cdot6\cdot(\sin)^{(17)}(0)=1140\cdot6\cdot\sin\tfrac{17\pi}2=6840$.
 6. Apply L'Hôpital's rule (lesson 02_06) twice in $h$, or use Taylor expansion from chapter 8.
+{: start="5"}
 
 </details>
 

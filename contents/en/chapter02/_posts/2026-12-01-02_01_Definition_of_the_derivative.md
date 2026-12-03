@@ -108,7 +108,7 @@ Deep learning libraries use central differences to double-check gradients comput
 1. Use the definition to differentiate $f(x)=3x^2-x$.
 2. Write the tangent line to $y=x^3$ at $x=1$ (use $(x^3)\'=3x^2$).
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\dfrac{3(x+h)^2-(x+h)-3x^2+x}{h}=6x+3h-1\to6x-1$.
@@ -120,12 +120,14 @@ Deep learning libraries use central differences to double-check gradients comput
 
 3. Use the definition to differentiate $f(x)=\dfrac1{x+2}$.
 4. Is $f(x)=x\lvert x\rvert$ differentiable at 0?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $-\dfrac1{(x+2)^2}$.
 4. Yes: $\dfrac{h\lvert h\rvert}{h}=\lvert h\rvert\to0$, so $f\'(0)=0$.
+{: start="3"}
 
 </details>
 
@@ -133,12 +135,14 @@ Deep learning libraries use central differences to double-check gradients comput
 
 5. Let $f(x)=x^2\sin\tfrac1x$ for $x\ne0$, $f(0)=0$. Prove $f\'(0)=0$ but $f\'$ is not continuous at 0.
 6. Prove: if $f$ is differentiable at $a$ then $\lim_{h\to0}\dfrac{f(a+h)-f(a-h)}{2h}=f\'(a)$. Is the converse true?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $\dfrac{f(h)}h=h\sin\tfrac1h\to0$ (squeeze). For $x\ne0$: $f\'(x)=2x\sin\tfrac1x-\cos\tfrac1x$, and $\cos\tfrac1x$ has no limit.
 6. Write it as the average of $\dfrac{f(a+h)-f(a)}h$ and $\dfrac{f(a-h)-f(a)}{-h}$. The converse is false: $\lvert x\rvert$ at 0 gives limit 0 but is not differentiable.
+{: start="5"}
 
 </details>
 

@@ -92,7 +92,7 @@ $$P(t)=\frac{M}{1+Ae^{-kt}},\qquad A=\frac{M-P(0)}{P(0)} .$$
 1. Compute $\int\dfrac{dx}{x(x+1)}$.
 2. Compute $\displaystyle\int_2^3\frac{dx}{x^2-1}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\dfrac1x-\dfrac1{x+1}$: $\ln\left\lvert\dfrac x{x+1}\right\rvert+C$.
@@ -104,12 +104,14 @@ $$P(t)=\frac{M}{1+Ae^{-kt}},\qquad A=\frac{M-P(0)}{P(0)} .$$
 
 3. Compute $\int\dfrac{2x+3}{x^2+2x+2}\,dx$.
 4. Compute $\int\dfrac{dx}{x^3+x}$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $2x+3=(2x+2)+1$: $\ln(x^2+2x+2)+\arctan(x+1)+C$.
 4. $\dfrac1{x(x^2+1)}=\dfrac1x-\dfrac x{x^2+1}$: $\ln\lvert x\rvert-\tfrac12\ln(x^2+1)+C$.
+{: start="3"}
 
 </details>
 
@@ -117,12 +119,14 @@ $$P(t)=\frac{M}{1+Ae^{-kt}},\qquad A=\frac{M-P(0)}{P(0)} .$$
 
 5. Compute $\int\dfrac{dx}{x^4-1}$.
 6. In the logistic model with $M=1000$, $P(0)=100$, $P(5)=500$, find $k$ and the time when $P=900$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $x^4-1=(x-1)(x+1)(x^2+1)$ and $\dfrac1{x^4-1}=\dfrac14\cdot\dfrac1{x-1}-\dfrac14\cdot\dfrac1{x+1}-\dfrac12\cdot\dfrac1{x^2+1}$. Answer $\dfrac14\ln\left\lvert\dfrac{x-1}{x+1}\right\rvert-\dfrac12\arctan x+C$.
 6. $A=9$. $P(5)=500$ gives $9e^{-5k}=1$, $k=\tfrac{\ln9}5\approx0.439$. $P=900$ when $9e^{-kt}=\tfrac19$, i.e. $t=\tfrac{\ln81}k=10$.
+{: start="5"}
 
 </details>
 

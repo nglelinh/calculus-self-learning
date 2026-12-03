@@ -112,7 +112,7 @@ The "limit table" interactive is being built. Meanwhile, build the table for $\d
 1. Use $x=\pm0.1,\ \pm0.01,\ \pm0.001$ to estimate $\lim_{x\to0}\dfrac{\sqrt{x+9}-3}{x}$.
 2. Compute $\lim_{x\to3}\dfrac{x^2-9}{x-3}$ by simplifying.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $x=0.001$ gives $0.166662$. The limit is $\tfrac16\approx0.1667$. Multiply by the conjugate: $\dfrac{\sqrt{x+9}-3}{x}=\dfrac{1}{\sqrt{x+9}+3}\to\dfrac16$.
@@ -124,12 +124,14 @@ The "limit table" interactive is being built. Meanwhile, build the table for $\d
 
 3. Estimate $\lim_{x\to0}\dfrac{2^x-1}{x}$ with a table and compare with $\ln2$.
 4. Let $f(x)=x^2$ for $x\ne2$ and $f(2)=10$. Find $\lim_{x\to2}f(x)$ and $f(2)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $x=0.001$ gives $0.69339$; the limit is $\ln2\approx0.69315$.
 4. The limit is 4, while $f(2)=10$. The limit ignores the value at the point.
+{: start="3"}
 
 </details>
 
@@ -137,12 +139,14 @@ The "limit table" interactive is being built. Meanwhile, build the table for $\d
 
 5. Show that $\lim_{x\to0}\cos\dfrac1x$ does not exist by choosing two sequences $x_n\to0$ giving different values.
 6. A table with $x=10^{-1},\dots,10^{-6}$ shows $\dfrac{1-\cos x}{x^2}$ near $0.5$. Why does a computer give $0$ at $x=10^{-9}$? Propose a stable formula.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $x_n=\tfrac1{2n\pi}$ gives $\cos=1$; $x_n=\tfrac1{(2n+1)\pi}$ gives $\cos=-1$.
 6. $\cos(10^{-9})=1-5\cdot10^{-19}$, below the roughly $10^{-16}$ precision of 64-bit numbers, so it rounds to 1. Use $\dfrac{2\sin^2(x/2)}{x^2}$.
+{: start="5"}
 
 </details>
 

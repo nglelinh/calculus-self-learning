@@ -112,7 +112,7 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 1. Compute $\int\cos^3x\,dx$ and $\int_0^\pi\sin^2x\,dx$.
 2. Compute $\int\dfrac{dx}{\sqrt{4-x^2}}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\sin x-\dfrac{\sin^3x}3+C$; $\dfrac\pi2$.
@@ -124,12 +124,14 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 3. Compute $\int\dfrac{x^2}{\sqrt{1-x^2}}\,dx$.
 4. Compute $\int\dfrac{dx}{1+\sin x}$ with $t=\tan\frac x2$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $x=\sin t$: $\int\sin^2t\,dt=\tfrac t2-\tfrac{\sin2t}4$, i.e. $\dfrac{\arcsin x-x\sqrt{1-x^2}}2+C$.
 4. $\displaystyle\int\frac{2\,dt}{(1+t)^2}=-\frac2{1+\tan(x/2)}+C$.
+{: start="3"}
 
 </details>
 
@@ -137,12 +139,14 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 5. Show $\int_0^{2\pi}\cos mx\cos nx\,dx=0$ for $m\ne n$, and compute $\int_0^{2\pi}(3\sin x+4\cos2x)^2\,dx$.
 6. Show $\displaystyle\int_0^{2\pi}\frac{dx}{a+b\cos x}=\frac{2\pi}{\sqrt{a^2-b^2}}$ for $a>\lvert b\rvert$, and apply it with $a=5$, $b=3$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Product to sum. Expanding the square, the cross term integrates to 0: $9\pi+16\pi=25\pi$.
 6. As in example 4 and the warning: $t=\tan\frac x2$ gives $\displaystyle2\int_0^\infty\frac{2\,dt}{(a+b)+(a-b)t^2}=\frac{2\pi}{\sqrt{a^2-b^2}}$. With $a=5$, $b=3$: $\dfrac\pi2$.
+{: start="5"}
 
 </details>
 

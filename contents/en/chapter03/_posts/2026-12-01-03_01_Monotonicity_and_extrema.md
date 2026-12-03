@@ -98,7 +98,7 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 1. Find the intervals of monotonicity and the extrema of $f(x)=x^4-2x^2$.
 2. Find the maximum and minimum of $f(x)=x^2-4x+1$ on $[0,5]$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $f\'=4x(x-1)(x+1)$. Decreasing on $(-\infty,-1)$ and $(0,1)$, increasing on $(-1,0)$ and $(1,\infty)$. Minimum $-1$ at $\pm1$, maximum $0$ at $0$.
@@ -110,12 +110,14 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 
 3. Find the extrema of $f(x)=x^{2/3}(x-5)$.
 4. Find the extrema of $f(x)=x\ln x$ on $(0,\infty)$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $f\'=\dfrac{5(x-2)}{3x^{1/3}}$. Critical points $0$ (not differentiable) and $2$. Maximum $0$ at $x=0$; minimum $f(2)=-3\cdot2^{2/3}\approx-4.76$.
 4. $f\'=\ln x+1=0$ at $x=\tfrac1e$; minimum $-\tfrac1e$.
+{: start="3"}
 
 </details>
 
@@ -123,12 +125,14 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 
 5. Prove $e^x>1+x+\dfrac{x^2}2$ for all $x>0$ using monotonicity.
 6. Find $a$ such that $f(x)=x^3+ax^2+3x$ is increasing on all of $\mathbb{R}$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $g(x)=e^x-1-x-\tfrac{x^2}2$ has $g(0)=0$ and $g\'(x)=e^x-1-x>0$ for $x>0$ (lesson 02_05).
 6. Need $f\'=3x^2+2ax+3\ge0$ for all $x$: $a^2-9\le0$, i.e. $\lvert a\rvert\le3$.
+{: start="5"}
 
 </details>
 

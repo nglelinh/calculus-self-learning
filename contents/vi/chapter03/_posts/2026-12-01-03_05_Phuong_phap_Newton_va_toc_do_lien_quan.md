@@ -144,7 +144,7 @@ Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2
 1. Viết công thức lặp Newton tính $\sqrt[3]{5}$ và tính $x_1,x_2$ từ $x_0=2$.
 2. Bóng bay hình cầu được bơm với tốc độ 100 cm³/s. Bán kính tăng nhanh bao nhiêu khi $r=5$ cm?
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $f(x)=x^3-5$: $x_{n+1}=x_n-\dfrac{x_n^3-5}{3x_n^2}=\dfrac{2x_n^3+5}{3x_n^2}$. $x_1=\tfrac{21}{12}=1.75$, $x_2\approx1.7109$ (giá trị đúng $1.70998$).
@@ -156,12 +156,14 @@ Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2
 
 3. Chứng minh lặp Newton cho $f(x)=\tfrac1x-a$ ($a>0$) là $x_{n+1}=x_n(2-ax_n)$: tính $1/a$ chỉ bằng phép nhân và trừ.
 4. Một người cao 1.8 m đi ra xa cột đèn cao 6 m với tốc độ 1.2 m/s. Bóng người dài ra nhanh bao nhiêu? Đầu bóng di chuyển nhanh bao nhiêu?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $f\'(x)=-\tfrac1{x^2}$, $x_{n+1}=x_n+x_n^2\left(\tfrac1{x_n}-a\right)=2x_n-ax_n^2$.
 4. Gọi $x$ là khoảng cách đến cột, $s$ là chiều dài bóng. Tam giác đồng dạng: $\dfrac{s}{1.8}=\dfrac{x+s}{6}$, nên $s=\tfrac37x$. $\dfrac{ds}{dt}=\tfrac37\cdot1.2\approx0.514$ m/s. Đầu bóng ở vị trí $x+s$, tốc độ $1.2+0.514\approx1.714$ m/s, không phụ thuộc $x$.
+{: start="3"}
 
 </details>
 
@@ -169,12 +171,14 @@ Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2
 
 5. Với $f(x)=\arctan x$, thử Newton từ $x_0=1$ và $x_0=1.5$. Hiện tượng gì xảy ra?
 6. Áp dụng Newton cho $f(x)=x^2$ (nghiệm kép $r=0$). Chứng minh $x_{n+1}=x_n/2$. Vì sao định lý 1 không áp dụng được? Đề xuất một sửa đổi cho nghiệm bội $m$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $x_{n+1}=x_n-(1+x_n^2)\arctan x_n$. Từ $x_0=1$: $x_1\approx-0.571$, $x_2\approx0.117$, $x_3\approx-0.001$, hội tụ về 0. Từ $x_0=1.5$: $x_1\approx-1.694$, $x_2\approx2.321$, dãy đổi dấu và $\lvert x_n\rvert$ tăng, phân kỳ. Ngưỡng chuyển là $x_0\approx1.39$.
 6. $x_n-\dfrac{x_n^2}{2x_n}=\dfrac{x_n}2$: hội tụ tuyến tính. Định lý 1 cần $f\'(r)\ne0$. Với nghiệm bội $m$, dùng $x_{n+1}=x_n-m\dfrac{f(x_n)}{f\'(x_n)}$ (với $f=x^2$, $m=2$ cho nghiệm đúng sau một bước).
+{: start="5"}
 
 </details>
 

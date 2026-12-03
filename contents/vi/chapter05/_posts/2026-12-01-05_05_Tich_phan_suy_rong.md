@@ -130,7 +130,7 @@ Cho động năng $\tfrac12mv^2=W$ và dùng $g=GM/R^2$: $v=\sqrt{2gR}=\sqrt{2\c
 1. Tính $\int_1^\infty\dfrac{dx}{x^3}$ và $\int_0^1\dfrac{dx}{\sqrt x}$.
 2. Tính $\int_0^\infty xe^{-x^2}\,dx$. Xét hội tụ của $\int_2^\infty\dfrac{dx}{x\ln x}$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\tfrac12$; $2$.
@@ -142,12 +142,14 @@ Cho động năng $\tfrac12mv^2=W$ và dùng $g=GM/R^2$: $v=\sqrt{2gR}=\sqrt{2\c
 
 3. Xét hội tụ: $\int_1^\infty\dfrac{dx}{x^2+\sqrt x}$ và $\int_1^\infty\dfrac{2+\cos x}{\sqrt x}\,dx$.
 4. Tính $\displaystyle\int_0^\infty\frac{dx}{\sqrt x\,(1+x)}$ (tích phân suy rộng ở cả hai đầu).
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. Hội tụ, vì hàm $\le\tfrac1{x^2}$. Phân kỳ, vì hàm $\ge\tfrac1{\sqrt x}$ ($p=\tfrac12$).
 4. $u=\sqrt x$, $dx=2u\,du$: $\int_0^\infty\dfrac{2\,du}{1+u^2}=\pi$.
+{: start="3"}
 
 </details>
 
@@ -155,12 +157,14 @@ Cho động năng $\tfrac12mv^2=W$ và dùng $g=GM/R^2$: $v=\sqrt{2gR}=\sqrt{2\c
 
 5. Với giá trị nào của $p$ thì $\int_2^\infty\dfrac{dx}{x(\ln x)^p}$ hội tụ?
 6. Chứng minh $\mathcal L\lbrace t\rbrace(s)=\int_0^\infty te^{-st}\,dt=\dfrac1{s^2}$ với $s>0$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $u=\ln x$ đưa về $\int_{\ln2}^\infty\dfrac{du}{u^p}$: hội tụ khi và chỉ khi $p>1$.
 6. Từng phần với $u=t$ (như phần kỳ vọng của phân phối mũ ở bài 05_02), dùng $be^{-sb}\to0$.
+{: start="5"}
 
 </details>
 

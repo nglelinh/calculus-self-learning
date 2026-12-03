@@ -95,7 +95,7 @@ Lưới điện Việt Nam ghi 220 V là giá trị hiệu dụng; biên độ l
 1. Tính trung bình của $\sin x$ trên $[0,\pi]$.
 2. Tính trung bình của $\tfrac1x$ trên $[1,e]$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\tfrac1\pi\cdot2=\tfrac2\pi\approx0.637$.
@@ -107,12 +107,14 @@ Lưới điện Việt Nam ghi 220 V là giá trị hiệu dụng; biên độ l
 
 3. Tìm $c$ trong định lý 1 cho $f(x)=\sqrt x$ trên $[0,4]$.
 4. Tính giá trị hiệu dụng của sóng răng cưa $f(t)=t$ trên $[0,1]$ và của sóng vuông nhận giá trị $\pm V$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\bar f=\tfrac14\cdot\tfrac23\cdot8=\tfrac43$, nên $\sqrt c=\tfrac43$, $c=\tfrac{16}9$.
 4. $\sqrt{\int_0^1t^2\,dt}=\tfrac1{\sqrt3}\approx0.577$; sóng vuông có $f^2=V^2$ nên RMS bằng $V$.
+{: start="3"}
 
 </details>
 
@@ -120,12 +122,14 @@ Lưới điện Việt Nam ghi 220 V là giá trị hiệu dụng; biên độ l
 
 5. Tính giá trị hiệu dụng của $f(t)=1+2\sin t$ trên $[0,2\pi]$. Vì sao không bằng $1+\tfrac2{\sqrt2}$?
 6. Chứng minh $\lvert\bar f\rvert\le f_{\text{rms}}$ (gợi ý: $\int(f-\bar f)^2\ge0$). Khi nào dấu bằng xảy ra (với $f$ liên tục)?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $f^2=1+4\sin t+4\sin^2t$, trung bình $1+0+2=3$, RMS $\sqrt3\approx1.732$. Giá trị hiệu dụng không cộng tuyến tính: thành phần một chiều và xoay chiều cộng theo bình phương, $\sqrt{1^2+(\sqrt2)^2}$.
 6. Khai triển $\tfrac1{b-a}\int(f-\bar f)^2=f_{\text{rms}}^2-\bar f^2\ge0$. Dấu bằng khi $f$ là hằng số (bài tập 6 bài 04_02). Đây là "phương sai = trung bình bình phương − bình phương trung bình".
+{: start="5"}
 
 </details>
 

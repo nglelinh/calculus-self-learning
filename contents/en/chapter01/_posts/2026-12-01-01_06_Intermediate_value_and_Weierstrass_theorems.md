@@ -127,7 +127,7 @@ An interactive comparing continuity and uniform continuity will be embedded here
 1. Show that $x^5-3x+1=0$ has a root in $(0,1)$.
 2. Does $f(x)=\tfrac1{x^2}$ on $[-1,1]\setminus\lbrace 0\rbrace$ have a maximum? Why is there no contradiction with Theorem 2?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $f(0)=1>0$, $f(1)=-1<0$.
@@ -139,12 +139,14 @@ An interactive comparing continuity and uniform continuity will be embedded here
 
 3. Do 4 bisection steps for $\cos x=x$ on $[0,1]$. Which interval contains the root?
 4. Prove that every polynomial of odd degree has at least one real root.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. Midpoints: 0.5 ($g>0$), 0.75 ($g<0$), 0.625 ($g>0$), 0.6875 ($g>0$). The root is in $[0.6875,\,0.75]$ (true root $\approx0.7391$).
 4. With $a_n>0$: $p(x)\to+\infty$ as $x\to+\infty$ and $\to-\infty$ as $x\to-\infty$. Pick $b$ large with $p(b)>0$ and $a$ very negative with $p(a)<0$; apply Corollary 1.
+{: start="3"}
 
 </details>
 
@@ -152,12 +154,14 @@ An interactive comparing continuity and uniform continuity will be embedded here
 
 5. Let $f:[0,1]\to[0,1]$ be continuous. Prove there is $c$ with $f(c)=c$ (a fixed point).
 6. Prove that $f(x)=\sqrt x$ is uniformly continuous on $[0,\infty)$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Consider $g(x)=f(x)-x$: $g(0)=f(0)\ge0$, $g(1)=f(1)-1\le0$.
 6. Show $\lvert\sqrt x-\sqrt y\rvert\le\sqrt{\lvert x-y\rvert}$ (square both sides, assuming $x\ge y$). Choose $\delta=\varepsilon^2$.
+{: start="5"}
 
 </details>
 

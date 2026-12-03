@@ -124,7 +124,7 @@ Hàm $\ln(1+e^x)$ gọi là softplus, một hàm kích hoạt trơn gần với 
 1. Tính $\int\left(5x^4-3\sqrt x+\dfrac2x\right)dx$.
 2. Tính $\int(2\sin x+3\cos x)\,dx$ và $\int\dfrac{dx}{2x+5}$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $x^5-2x^{3/2}+2\ln\lvert x\rvert+C$.
@@ -136,12 +136,14 @@ Hàm $\ln(1+e^x)$ gọi là softplus, một hàm kích hoạt trơn gần với 
 
 3. Tính $\int\dfrac{dx}{x^2(1+x^2)}$ (gợi ý: $\dfrac1{x^2(1+x^2)}=\dfrac1{x^2}-\dfrac1{1+x^2}$).
 4. Tính $\int\sin^2x\,dx$ bằng công thức hạ bậc.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $-\dfrac1x-\arctan x+C$.
 4. $\sin^2x=\dfrac{1-\cos2x}2$, nên $\int\sin^2x\,dx=\dfrac x2-\dfrac{\sin2x}4+C$.
+{: start="3"}
 
 </details>
 
@@ -149,12 +151,14 @@ Hàm $\ln(1+e^x)$ gọi là softplus, một hàm kích hoạt trơn gần với 
 
 5. Tìm $f$ biết $f\'\'(x)=12x$, $f\'(0)=-2$, $f(0)=1$.
 6. Tìm $F$ xác định trên $\mathbb R\setminus\lbrace0\rbrace$ với $F\'(x)=\dfrac1x$, $F(1)=0$ và $F(-1)=5$. Vì sao điều này không mâu thuẫn với định lý 1?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $f\'(x)=6x^2-2$, $f(x)=2x^3-2x+1$.
 6. $F(x)=\ln x$ với $x>0$ và $F(x)=\ln(-x)+5$ với $x<0$. Định lý 1 chỉ áp dụng trên một khoảng; miền này gồm hai khoảng rời nhau, mỗi khoảng có hằng số riêng.
+{: start="5"}
 
 </details>
 

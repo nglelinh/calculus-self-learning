@@ -161,7 +161,7 @@ Check the minimum: $\tfrac{\pi}{12}\cdot 4-\tfrac{5\pi}6=-\tfrac\pi2$, $\sin(-\t
 1. Find the domain of $f(x)=\ln(x^2-9)$.
 2. With $f(x)=\sqrt x$, $g(x)=x^2-1$, compute $(f\circ g)(3)$ and $(g\circ f)(3)$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $x^2-9>0\iff x<-3$ or $x>3$.
@@ -173,12 +173,14 @@ Check the minimum: $\tfrac{\pi}{12}\cdot 4-\tfrac{5\pi}6=-\tfrac\pi2$, $\sin(-\t
 
 3. Find the inverse of $f(x)=e^{2x}+1$ and its domain.
 4. Which transformations take $y=\lvert x\rvert$ to $y=-\lvert x+2\rvert+3$? Where is the vertex?
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $y-1=e^{2x}$, $x=\tfrac12\ln(y-1)$. So $f^{-1}(x)=\tfrac12\ln(x-1)$ for $x>1$.
 4. Shift left 2, flip in the $x$-axis, shift up 3. Vertex $(-2,3)$, the highest point.
+{: start="3"}
 
 </details>
 
@@ -186,12 +188,14 @@ Check the minimum: $\tfrac{\pi}{12}\cdot 4-\tfrac{5\pi}6=-\tfrac\pi2$, $\sin(-\t
 
 5. Prove: if $f$ and $g$ are strictly increasing then so is $f\circ g$. What if $f$ is increasing and $g$ decreasing?
 6. Prove that every function $f$ defined on $\mathbb{R}$ is the sum of an even function and an odd function.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $x_1<x_2\Rightarrow g(x_1)<g(x_2)\Rightarrow f(g(x_1))<f(g(x_2))$. If $g$ is strictly decreasing, $f\circ g$ is strictly decreasing.
 6. $f(x)=\dfrac{f(x)+f(-x)}2+\dfrac{f(x)-f(-x)}2$. The first term is even, the second odd.
+{: start="5"}
 
 </details>
 

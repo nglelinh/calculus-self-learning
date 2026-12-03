@@ -125,7 +125,7 @@ The "ε–δ game" video will be added.
 1. Prove $\lim_{x\to2}(5x-2)=8$. What is $\delta$ for $\varepsilon=0.1$?
 2. Prove $\lim_{x\to a}c=c$ for a constant $c$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\lvert(5x-2)-8\rvert=5\lvert x-2\rvert$; choose $\delta=\varepsilon/5$. For $\varepsilon=0.1$: $\delta=0.02$.
@@ -137,12 +137,14 @@ The "ε–δ game" video will be added.
 
 3. Prove $\lim_{x\to2}\dfrac1x=\dfrac12$.
 4. Prove $\lim_{x\to-1}(x^2+x)=0$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\left\lvert\tfrac1x-\tfrac12\right\rvert=\dfrac{\lvert x-2\rvert}{2\lvert x\rvert}$. If $\lvert x-2\rvert<1$ then $x>1$, so this is $<\tfrac12\lvert x-2\rvert$. Choose $\delta=\min(1,2\varepsilon)$.
 4. $\lvert x^2+x\rvert=\lvert x+1\rvert\,\lvert x\rvert$. If $\lvert x+1\rvert<1$ then $\lvert x\rvert<2$. Choose $\delta=\min(1,\varepsilon/2)$.
+{: start="3"}
 
 </details>
 
@@ -150,12 +152,14 @@ The "ε–δ game" video will be added.
 
 5. Prove $\lim_{x\to4}\sqrt x=2$.
 6. Prove: if $\lim_{x\to a}f(x)=L>0$ then there is $\delta>0$ with $f(x)>\tfrac L2$ for all $0<\lvert x-a\rvert<\delta$ (sign preservation).
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $\lvert\sqrt x-2\rvert=\dfrac{\lvert x-4\rvert}{\sqrt x+2}\le\dfrac{\lvert x-4\rvert}2$. Choose $\delta=\min(4,2\varepsilon)$ so that $x>0$.
 6. Use the definition with $\varepsilon=\tfrac L2$: $f(x)>L-\tfrac L2$.
+{: start="5"}
 
 </details>
 

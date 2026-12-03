@@ -123,7 +123,7 @@ An interactive on ε–δ continuity will be embedded here.
 1. Where is $f(x)=\dfrac{x^2-x}{x}$ discontinuous, and of what kind?
 2. Find $a$ so that $f(x)=\begin{cases}ax+1, & x<1\\\\ x^2+2, & x\ge1\end{cases}$ is continuous at 1.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. At $x=0$, removable (the limit is $-1$).
@@ -135,12 +135,14 @@ An interactive on ε–δ continuity will be embedded here.
 
 3. Classify the discontinuity of $f(x)=\dfrac{1}{1+e^{1/x}}$ at $x=0$.
 4. Find $a,b$ so that $f(x)=\begin{cases}x+a, & x<0\\\\ \cos x, & 0\le x\le\pi\\\\ bx, & x>\pi\end{cases}$ is continuous on $\mathbb{R}$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $x\to0^+$: $e^{1/x}\to\infty$, $f\to0$. $x\to0^-$: $e^{1/x}\to0$, $f\to1$. First kind, jump $-1$.
 4. At 0: $a=1$. At $\pi$: $b\pi=-1$, $b=-\tfrac1\pi$.
+{: start="3"}
 
 </details>
 
@@ -148,12 +150,14 @@ An interactive on ε–δ continuity will be embedded here.
 
 5. Prove that the Dirichlet function $D(x)=1$ for rational $x$, $0$ for irrational $x$, is discontinuous everywhere.
 6. Prove that $g(x)=x\,D(x)$ is continuous at exactly one point.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Every interval contains rationals and irrationals. Take $\varepsilon=\tfrac12$: for every $\delta$ some $x$ in $(a-\delta,a+\delta)$ has $\lvert D(x)-D(a)\rvert=1$.
 6. At 0: $\lvert g(x)\rvert\le\lvert x\rvert$, take $\delta=\varepsilon$. At $a\ne0$: rationals near $a$ give values near $a$, irrationals give 0, so there is no limit.
+{: start="5"}
 
 </details>
 

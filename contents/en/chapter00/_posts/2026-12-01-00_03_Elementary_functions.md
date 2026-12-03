@@ -143,7 +143,7 @@ The inverse of the sigmoid is the logit: $\sigma^{-1}(p)=\ln\dfrac{p}{1-p}$, $0<
 1. Compute $\log_2 48-\log_2 3$ and $e^{2\ln3}$.
 2. Compute $\arccos(-\tfrac12)$ and $\arctan\tfrac1{\sqrt3}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\log_2 16=4$; $e^{\ln 9}=9$.
@@ -155,12 +155,14 @@ The inverse of the sigmoid is the logit: $\sigma^{-1}(p)=\ln\dfrac{p}{1-p}$, $0<
 
 3. Solve $e^{2x}-3e^x+2=0$.
 4. Simplify $\tan(\arccos x)$ for $0<x\le1$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. Let $u=e^x>0$: $u^2-3u+2=0$, so $u=1$ or $u=2$. Hence $x=0$ or $x=\ln2$.
 4. With $\theta=\arccos x\in[0,\tfrac\pi2)$: $\sin\theta=\sqrt{1-x^2}$, so $\tan\theta=\dfrac{\sqrt{1-x^2}}{x}$.
+{: start="3"}
 
 </details>
 
@@ -168,12 +170,14 @@ The inverse of the sigmoid is the logit: $\sigma^{-1}(p)=\ln\dfrac{p}{1-p}$, $0<
 
 5. Prove that $\sinh$ is injective and find its inverse: $\operatorname{arsinh}x=\ln\left(x+\sqrt{x^2+1}\right)$.
 6. Prove $\arctan x+\arctan\tfrac1x=\tfrac\pi2$ for $x>0$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $\sinh$ is the sum of the strictly increasing functions $\tfrac12e^x$ and $-\tfrac12e^{-x}$. Solve $y=\tfrac{e^x-e^{-x}}2$: with $u=e^x$, $u^2-2yu-1=0$; take the positive root $u=y+\sqrt{y^2+1}$.
 6. Let $\theta=\arctan x\in(0,\tfrac\pi2)$. Then $\tan(\tfrac\pi2-\theta)=\cot\theta=\tfrac1x$ and $\tfrac\pi2-\theta\in(0,\tfrac\pi2)$, so $\arctan\tfrac1x=\tfrac\pi2-\theta$.
+{: start="5"}
 
 </details>
 

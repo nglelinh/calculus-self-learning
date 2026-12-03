@@ -97,7 +97,7 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 1. Compute $\int x\cos x\,dx$ and $\int\arctan x\,dx$.
 2. Compute $\int_1^ex\ln x\,dx$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $x\sin x+\cos x+C$; $x\arctan x-\tfrac12\ln(1+x^2)+C$.
@@ -109,12 +109,14 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 3. Compute $\int e^{2x}\cos x\,dx$.
 4. Compute $\int(\ln x)^2\,dx$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. Loop as in example 3: $\dfrac{e^{2x}(2\cos x+\sin x)}5+C$.
 4. $u=(\ln x)^2$, $dv=dx$, then use example 1: $x(\ln x)^2-2x\ln x+2x+C$.
+{: start="3"}
 
 </details>
 
@@ -122,12 +124,14 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 5. For $J_n=\int_0^1x^ne^x\,dx$, show $J_n=e-nJ_{n-1}$ and compute $J_3$.
 6. Use $I_{2n+1}\le I_{2n}\le I_{2n-1}$ (since $0\le\sin x\le1$) and example 4 to prove Wallis's formula $\dfrac\pi2=\displaystyle\lim_{n\to\infty}\frac{2\cdot2\cdot4\cdot4\cdots2n\cdot2n}{1\cdot3\cdot3\cdot5\cdots(2n-1)(2n+1)}$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $u=x^n$, $dv=e^xdx$. $J_0=e-1$, $J_1=1$, $J_2=e-2$, $J_3=6-2e\approx0.563$.
 6. Divide by $I_{2n+1}$: $1\le\dfrac{I_{2n}}{I_{2n+1}}\le\dfrac{I_{2n-1}}{I_{2n+1}}=\dfrac{2n+1}{2n}\to1$. Write $I_{2n}$ and $I_{2n+1}$ as products using the reduction formula.
+{: start="5"}
 
 </details>
 

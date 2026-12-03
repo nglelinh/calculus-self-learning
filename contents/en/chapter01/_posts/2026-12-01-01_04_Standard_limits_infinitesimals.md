@@ -133,7 +133,7 @@ More frequent compounding pays more, but the gain is capped by $e^r$.
 1. Compute $\lim_{x\to0}\dfrac{\tan 2x}{x}$.
 2. Compute $\lim_{x\to\infty}\left(1-\dfrac3x\right)^x$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $2$.
@@ -145,12 +145,14 @@ More frequent compounding pays more, but the gain is capped by $e^r$.
 
 3. Compute $\lim_{x\to0}\dfrac{\sqrt{1+x}-1}{\sin x}$.
 4. Compute $\lim_{x\to0}(1+\sin x)^{1/x}$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $\sqrt{1+x}-1\sim\tfrac x2$ and $\sin x\sim x$, so the limit is $\tfrac12$.
 4. The logarithm of the expression is $\dfrac{\ln(1+\sin x)}x\sim\dfrac{\sin x}x\to1$, so the limit is $e$.
+{: start="3"}
 
 </details>
 
@@ -158,12 +160,14 @@ More frequent compounding pays more, but the gain is capped by $e^r$.
 
 5. Compute $\lim_{x\to0}\dfrac{x-\sin x}{x^3}$ using $\sin x=3\sin\tfrac x3-4\sin^3\tfrac x3$. (The answer is checked again with Taylor series in chapter 8.)
 6. Prove: if $\alpha\sim\beta$ as $x\to a$ then $\alpha-\beta=o(\beta)$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. Assume the limit $L$ exists. Write $x-\sin x=3\left(\tfrac x3-\sin\tfrac x3\right)+4\sin^3\tfrac x3$ and divide by $x^3$: the first term tends to $\tfrac L9$, the second to $\tfrac4{27}$. So $L=\tfrac L9+\tfrac4{27}$, i.e. $L=\tfrac16$.
 6. $\dfrac{\alpha-\beta}\beta=\dfrac\alpha\beta-1\to0$.
+{: start="5"}
 
 </details>
 

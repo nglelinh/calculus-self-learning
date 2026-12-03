@@ -99,7 +99,7 @@ Lưu lượng tỉ lệ với $R^4$: mạch hẹp đi 10% thì lưu lượng gi�
 1. Cầu $D(q)=50-q^2$, giá thị trường $p^*=25$. Tính thặng dư tiêu dùng.
 2. Cầu $D(q)=120-2q$, cung $S(q)=3q$. Tìm điểm cân bằng, $CS$ và $PS$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $q^*=5$; $CS=\int_0^5(25-q^2)\,dq=125-\tfrac{125}3=\tfrac{250}3\approx83.3$.
@@ -111,12 +111,14 @@ Lưu lượng tỉ lệ với $R^4$: mạch hẹp đi 10% thì lưu lượng gi�
 
 3. Một nhà máy thải chất ô nhiễm với tốc độ $r(t)=50e^{-0.1t}$ (tấn/năm). Tính tổng lượng thải trong 10 năm đầu, và tổng lượng nếu kéo dài mãi mãi.
 4. Một dòng thu nhập $R(t)=20e^{0.03t}$ (triệu đồng/năm) trong 10 năm, lãi suất liên tục 8%. Tính giá trị hiện tại.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\int_0^{10}50e^{-0.1t}\,dt=500(1-e^{-1})\approx316$ tấn; mãi mãi: $500$ tấn.
 4. $PV=\int_0^{10}20e^{-0.05t}\,dt=400(1-e^{-0.5})\approx157.4$ triệu đồng.
+{: start="3"}
 
 </details>
 
@@ -124,12 +126,14 @@ Lưu lượng tỉ lệ với $R^4$: mạch hẹp đi 10% thì lưu lượng gi�
 
 5. Đường cong Lorenz $L(p)=p^2$. Tính hệ số Gini $G=1-2\int_0^1L$. Với $L(p)=p^k$, Gini bằng bao nhiêu và khi nào bằng 0?
 6. Theo Poiseuille, cần tăng bán kính mạch bao nhiêu phần trăm để lưu lượng tăng gấp đôi (cùng chênh áp)?
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $G=1-\tfrac23=\tfrac13$. Với $p^k$: $G=1-\tfrac2{k+1}=\tfrac{k-1}{k+1}$, bằng 0 khi $k=1$ (bình đẳng hoàn toàn).
 6. $R^4$ gấp đôi nên $R$ tăng $2^{1/4}\approx1.189$ lần, tức khoảng 19%.
+{: start="5"}
 
 </details>
 

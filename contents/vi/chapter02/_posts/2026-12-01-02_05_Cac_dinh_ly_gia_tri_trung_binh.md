@@ -119,7 +119,7 @@ Video về định lý giá trị trung bình (tuỳ chọn) sẽ được bổ 
 1. Tìm $c$ trong định lý Lagrange cho $f(x)=x^2-3x$ trên $[1,4]$.
 2. Kiểm tra giả thiết định lý Rolle cho $f(x)=\lvert x\rvert$ trên $[-1,1]$. Kết luận có đúng không?
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. Dây cung: $\tfrac{4-(-2)}{3}=2$. $2c-3=2$, $c=2{,}5$.
@@ -131,12 +131,14 @@ Video về định lý giá trị trung bình (tuỳ chọn) sẽ được bổ 
 
 3. Chứng minh $\lvert\arctan a-\arctan b\rvert\le\lvert a-b\rvert$.
 4. Chứng minh phương trình $x^5+x-1=0$ có đúng một nghiệm thực.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\lvert(\arctan x)\'\rvert=\tfrac1{1+x^2}\le1$.
 4. Có nghiệm theo định lý giá trị trung gian ($f(0)=-1$, $f(1)=1$). Nếu có hai nghiệm, Rolle cho $f\'(c)=5c^4+1=0$, vô lý.
+{: start="3"}
 
 </details>
 
@@ -144,12 +146,14 @@ Video về định lý giá trị trung bình (tuỳ chọn) sẽ được bổ 
 
 5. Chứng minh $\sqrt{1+x}<1+\dfrac x2$ với $x>0$.
 6. Cho $f$ khả vi trên $\mathbb{R}$ với $f\'(x)=f(x)$ mọi $x$. Chứng minh $f(x)=Ce^x$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. Lagrange cho $\sqrt t$ trên $[1,1+x]$: $\sqrt{1+x}-1=\dfrac{x}{2\sqrt c}<\dfrac x2$.
 6. Xét $g(x)=f(x)e^{-x}$: $g\'=f\'e^{-x}-fe^{-x}=0$, nên $g$ hằng.
+{: start="5"}
 
 </details>
 

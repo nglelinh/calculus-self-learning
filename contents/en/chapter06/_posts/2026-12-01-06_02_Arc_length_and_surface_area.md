@@ -117,7 +117,7 @@ about 15% longer than the 20 m range.
 1. Find the length of $y=2x+1$, $0\le x\le3$, by integration and check it with Pythagoras.
 2. Find the circumference of a circle of radius $r$ using $x=r\cos t$, $y=r\sin t$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\int_0^3\sqrt5\,dx=3\sqrt5$; the segment from $(0,1)$ to $(3,7)$ has length $\sqrt{9+36}=3\sqrt5$.
@@ -129,12 +129,14 @@ about 15% longer than the 20 m range.
 
 3. Find the length of $y=\tfrac{x^2}4-\tfrac{\ln x}2$, $1\le x\le e$.
 4. Find the total length of the astroid $x=\cos^3t$, $y=\sin^3t$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 3. $1+f\'^2=\left(\tfrac x2+\tfrac1{2x}\right)^2$, so $L=\int_1^e\left(\tfrac x2+\tfrac1{2x}\right)dx=\dfrac{e^2+1}4\approx2.097$.
 4. $\sqrt{x\'^2+y\'^2}=3\lvert\sin t\cos t\rvert$; four equal pieces: $4\int_0^{\pi/2}3\sin t\cos t\,dt=6$.
+{: start="3"}
 
 </details>
 
@@ -142,12 +144,14 @@ about 15% longer than the 20 m range.
 
 5. Find the area of the surface obtained by rotating $y=\sqrt x$, $0\le x\le2$, about the $x$-axis.
 6. Prove Archimedes' claim in example 4: the zone between $x=c$ and $x=c+h$ ($-R\le c<c+h\le R$) has area $2\pi Rh$.
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Hints</summary>
 
 5. $f\sqrt{1+f\'^2}=\sqrt{x+\tfrac14}$: $S=2\pi\cdot\tfrac23\Big[(x+\tfrac14)^{3/2}\Big]_0^2=\tfrac{4\pi}3\left(\tfrac{27}8-\tfrac18\right)=\tfrac{13\pi}3\approx13.61$.
 6. As in example 4 the integrand is the constant $R$: $2\pi\int_c^{c+h}R\,dx=2\pi Rh$.
+{: start="5"}
 
 </details>
 

@@ -125,7 +125,7 @@ Video "trò chơi ε–δ" sẽ được bổ sung.
 1. Chứng minh $\lim_{x\to2}(5x-2)=8$. Với $\varepsilon=0{,}1$, $\delta$ bằng bao nhiêu?
 2. Chứng minh $\lim_{x\to a}c=c$ với hằng số $c$.
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 1. $\lvert(5x-2)-8\rvert=5\lvert x-2\rvert$; chọn $\delta=\varepsilon/5$. Với $\varepsilon=0{,}1$: $\delta=0{,}02$.
@@ -137,12 +137,14 @@ Video "trò chơi ε–δ" sẽ được bổ sung.
 
 3. Chứng minh $\lim_{x\to2}\dfrac1x=\dfrac12$.
 4. Chứng minh $\lim_{x\to-1}(x^2+x)=0$.
+{: start="3"}
 
-<details>
+<details markdown="1">
 <summary>Đáp án</summary>
 
 3. $\left\lvert\tfrac1x-\tfrac12\right\rvert=\dfrac{\lvert x-2\rvert}{2\lvert x\rvert}$. Nếu $\lvert x-2\rvert<1$ thì $x>1$, nên biểu thức $<\tfrac12\lvert x-2\rvert$. Chọn $\delta=\min(1,2\varepsilon)$.
 4. $\lvert x^2+x\rvert=\lvert x+1\rvert\,\lvert x\rvert$. Nếu $\lvert x+1\rvert<1$ thì $\lvert x\rvert<2$. Chọn $\delta=\min(1,\varepsilon/2)$.
+{: start="3"}
 
 </details>
 
@@ -150,12 +152,14 @@ Video "trò chơi ε–δ" sẽ được bổ sung.
 
 5. Chứng minh $\lim_{x\to4}\sqrt x=2$.
 6. Chứng minh: nếu $\lim_{x\to a}f(x)=L>0$ thì có $\delta>0$ sao cho $f(x)>\tfrac L2$ với mọi $0<\lvert x-a\rvert<\delta$ (giữ dấu).
+{: start="5"}
 
-<details>
+<details markdown="1">
 <summary>Gợi ý</summary>
 
 5. $\lvert\sqrt x-2\rvert=\dfrac{\lvert x-4\rvert}{\sqrt x+2}\le\dfrac{\lvert x-4\rvert}2$. Chọn $\delta=\min(4,2\varepsilon)$ để $x>0$.
 6. Dùng định nghĩa với $\varepsilon=\tfrac L2$: $f(x)>L-\tfrac L2$.
+{: start="5"}
 
 </details>
 
