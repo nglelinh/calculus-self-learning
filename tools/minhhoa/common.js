@@ -150,3 +150,38 @@ function draggable(plot, handles, redraw) {
 }
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 function simpson(f, a, b, n = 400) { if (n % 2) n++; const h = (b - a) / n; let s = f(a) + f(b); for (let i = 1; i < n; i++) s += (i % 2 ? 4 : 2) * f(a + i * h); return s * h / 3; }
+// Marching squares: segments of the curve F(x, y) = 0 inside [x0, x1] × [y0, y1].
+function contourSegs(F, x0, x1, y0, y1, N = 120) {
+  const hx = (x1 - x0) / N, hy = (y1 - y0) / N, segs = [], V = [];
+  for (let i = 0; i <= N; i++) { V.push([]); for (let j = 0; j <= N; j++) V[i].push(F(x0 + i * hx, y0 + j * hy)); }
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
+    const v = [V[i][j], V[i + 1][j], V[i + 1][j + 1], V[i][j + 1]], p = [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]], cut = [];
+    if (!v.every(isFinite)) continue;
+    for (let e = 0; e < 4; e++) { const a = v[e], b = v[(e + 1) % 4]; if ((a < 0) !== (b < 0)) { const t = a / (a - b), A = p[e], B = p[(e + 1) % 4]; cut.push([x0 + (A[0] + t * (B[0] - A[0])) * hx, y0 + (A[1] + t * (B[1] - A[1])) * hy]); } }
+    if (cut.length >= 2) segs.push([cut[0], cut[1]]); if (cut.length === 4) segs.push([cut[2], cut[3]]);
+  }
+  return segs;
+}
+// Level curves of f at the given levels, colored from blue (low) to orange (high).
+function levels(plot, f, lv, o = {}) {
+  const lo = Math.min(...lv), hi = Math.max(...lv);
+  lv.forEach(L => {
+    const t = hi > lo ? (L - lo) / (hi - lo) : 0.5, col = `hsl(${220 - 190 * t}, 70%, ${45 + 5 * Math.sin(t * 3)}%)`;
+    contourSegs((x, y) => f(x, y) - L, plot.xmin, plot.xmax, plot.ymin, plot.ymax, o.N || 110).forEach(([p, q]) => plot.seg(p[0], p[1], q[0], q[1], {color: o.color || col, width: o.width || 1.4}));
+  });
+}
+// Soft background shading by value (blue low, orange high).
+function heat(plot, f, lo, hi, step = 5) {
+  const g = plot.ctx;
+  for (let px = 0; px < plot.W; px += step) for (let py = 0; py < plot.H; py += step) {
+    const v = f(plot.ix(px + step / 2), plot.iy(py + step / 2)); if (!isFinite(v)) continue;
+    const t = clamp((v - lo) / (hi - lo), 0, 1);
+    g.fillStyle = `hsla(${220 - 190 * t}, 80%, 60%, 0.18)`; g.fillRect(px, py, step, step);
+  }
+}
+function linspace(a, b, n) { return Array.from({length: n}, (_, i) => a + (b - a) * i / (n - 1)); }
+// Plotly surface data for z = f(x, y) on a grid.
+function surfaceData(f, x0, x1, y0, y1, n = 40) {
+  const xs = linspace(x0, x1, n), ys = linspace(y0, y1, n);
+  return {x: xs, y: ys, z: ys.map(y => xs.map(x => { const v = f(x, y); return isFinite(v) ? v : null; }))};
+}

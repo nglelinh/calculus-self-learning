@@ -1,0 +1,39 @@
+<!--title:Giới hạn hàm hai biến: tiến về gốc theo nhiều đường-->
+<div class="ctl">
+  <label>Hàm
+    <select id="f"><option value="0">xy/(x² + y²)</option><option value="1">x²y/(x⁴ + y²)</option><option value="2">x²y/(x² + y²)</option><option value="3">(x² − y²)/(x² + y²)</option></select></label>
+  <label>Hệ số góc m (đường y = mx) <input type="range" id="m" min="-3" max="3" step="0.05" value="1"><output id="m_v"></output></label>
+  <label>Hệ số k (parabol y = kx²) <input type="range" id="k" min="-3" max="3" step="0.05" value="1"><output id="k_v"></output></label>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> nền màu là giá trị của $f$, ba đường đi về gốc: đường thẳng $y=mx$ (xanh), parabol $y=kx^2$ (cam) và xoắn ốc (tím). <b>Phải:</b> giá trị của $f$ dọc mỗi đường, theo khoảng cách tới gốc.</p>
+<p>Nếu hai đường cho hai giá trị khác nhau thì giới hạn không tồn tại. Với $\dfrac{x^2y}{x^4+y^2}$, mọi đường thẳng đều cho 0 nhưng parabol $y=kx^2$ cho $\dfrac{k}{1+k^2}$: kiểm tra trên đường thẳng là chưa đủ. Với $\dfrac{x^2y}{x^2+y^2}$, mọi đường đều về 0, và đúng là giới hạn bằng 0 vì $|f|\le|y|$.</p>
+</div>
+<script>
+const FS = [
+  (x, y) => x * y / (x * x + y * y), (x, y) => x * x * y / (x ** 4 + y * y), (x, y) => x * x * y / (x * x + y * y), (x, y) => (x * x - y * y) / (x * x + y * y),
+];
+const P = new Plot('cv', {equal: true}), Q = new Plot('cv2', {xlabel: 'khoảng cách tới gốc', ylabel: 'f'});
+function draw() {
+  const f = FS[num('f')], m = num('m'), k = num('k');
+  const paths = [
+    {p: s => [s / Math.hypot(1, m), m * s / Math.hypot(1, m)], c: C.blue},
+    {p: s => { let x = s; for (let i = 0; i < 20; i++) x = s / Math.sqrt(1 + k * k * x * x); return [x, k * x * x]; }, c: C.orange},
+    {p: s => [s * Math.cos(12 * s), s * Math.sin(12 * s)], c: C.purple},
+  ];
+  P.view(-1, 1, -1, 1); P.begin();
+  heat(P, f, -1, 1, 4);
+  paths.forEach(q => { const pts = []; for (let i = 1; i <= 200; i++) pts.push(q.p(i / 200)); P.path(pts, {color: q.c, width: 2.5}); });
+  P.dot(0, 0, {color: C.ink, hollow: true});
+  Q.view(0, 1, -1.1, 1.1); Q.begin();
+  const vals = paths.map(q => { const pts = []; for (let i = 1; i <= 300; i++) { const s = i / 300, [x, y] = q.p(s); pts.push([s, f(x, y)]); } Q.path(pts, {color: q.c, width: 2.5}); const [x, y] = q.p(1e-4); return f(x, y); });
+  el('ro').innerHTML = `<span><span class="legend" style="background:${C.blue}"></span>đường thẳng → <b>${fmt(vals[0], 4)}</b></span><span><span class="legend" style="background:${C.orange}"></span>parabol → <b>${fmt(vals[1], 4)}</b></span><span><span class="legend" style="background:${C.purple}"></span>xoắn ốc gần gốc: <b>${fmt(vals[2], 4)}</b></span>` +
+    (Math.max(...vals.slice(0, 2)) - Math.min(...vals.slice(0, 2)) > 0.01 ? '<span class="bad">Hai đường cho hai giá trị khác nhau: không có giới hạn</span>' : '');
+}
+ui(draw);
+</script>

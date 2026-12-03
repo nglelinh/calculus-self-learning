@@ -1,0 +1,55 @@
+<!--title:Lan truyền ngược trên đồ thị tính toán-->
+<div class="ctl">
+  <label>x <input type="range" id="x" min="-2" max="2" step="0.05" value="1.5"><output id="x_v"></output></label>
+  <label>w <input type="range" id="w" min="-2" max="2" step="0.05" value="0.8"><output id="w_v"></output></label>
+  <label>b <input type="range" id="b" min="-2" max="2" step="0.05" value="-0.5"><output id="b_v"></output></label>
+  <label>nhãn y <input type="range" id="y" min="0" max="1" step="0.05" value="1"><output id="y_v"></output></label>
+  <button id="fw">Lượt xuôi ▶</button><button id="bw">◀ Lượt ngược</button><button class="alt" id="rs">Đặt lại</button>
+</div>
+<canvas class="plot" id="cv" style="height:330px"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Mô hình một nơron: $u=w\,x$, $z=u+b$, $a=\sigma(z)=\dfrac{1}{1+e^{-z}}$, mất mát $L=(a-y)^2$. <b>Lượt xuôi</b> tính giá trị từng nút từ trái sang phải (số đen). <b>Lượt ngược</b> đi từ $L$ về trái, tính adjoint $\bar v=\partial L/\partial v$ (số đỏ) bằng quy tắc chuỗi: adjoint của một nút bằng adjoint của nút sau nhân đạo hàm cục bộ trên cạnh (ghi trên cạnh).</p>
+<p>Cuối cùng ta có $\partial L/\partial w$ và $\partial L/\partial b$, đúng thứ cần cho một bước gradient descent. Readout so sánh với đạo hàm tính bằng sai phân.</p>
+</div>
+<script>
+const P = new Plot('cv', {axes: false});
+let fstep = 0, bstep = 0;
+const sig = z => 1 / (1 + Math.exp(-z));
+function vals() {
+  const x = num('x'), w = num('w'), b = num('b'), y = num('y'), u = w * x, z = u + b, a = sig(z), L = (a - y) ** 2;
+  const La = 2 * (a - y), Lz = La * a * (1 - a), Lu = Lz, Lb = Lz, Lw = Lu * x, Lx = Lu * w;
+  return {x, w, b, y, u, z, a, L, La, Lz, Lu, Lb, Lw, Lx};
+}
+const N = {x: [0.6, 3.2], w: [0.6, 1.4], b: [3.4, 0.5], y: [5.2, 0.5], u: [2.2, 2.3], z: [4, 2.3], a: [5.8, 2.3], L: [7.6, 2.3]};
+const ORDER_F = ['u', 'z', 'a', 'L'], ORDER_B = ['L', 'a', 'z', 'u', 'b', 'w'];
+const EDGES = [['x', 'u', V => 'w = ' + fmt(V.w, 2)], ['w', 'u', V => 'x = ' + fmt(V.x, 2)], ['u', 'z', V => '1'], ['b', 'z', V => '1'], ['z', 'a', V => 'σ(1−σ) = ' + fmt(V.a * (1 - V.a), 3)], ['a', 'L', V => '2(a−y) = ' + fmt(V.La, 3)], ['y', 'L', V => '']];
+const LABEL = {x: 'x', w: 'w', b: 'b', y: 'y', u: 'u = w·x', z: 'z = u + b', a: 'a = σ(z)', L: 'L = (a − y)²'};
+const ADJ = {L: V => 1, a: V => V.La, z: V => V.Lz, u: V => V.Lu, b: V => V.Lb, w: V => V.Lw, x: V => V.Lx};
+function draw() {
+  const V = vals();
+  P.view(0, 8.2, 0, 4); P.begin();
+  const known = new Set(['x', 'w', 'b', 'y', ...ORDER_F.slice(0, fstep)]), adj = new Set(ORDER_B.slice(0, bstep));
+  EDGES.forEach(([s, t, lab]) => {
+    const [x1, y1] = N[s], [x2, y2] = N[t], k = 0.42 / Math.hypot(x2 - x1, y2 - y1);
+    const active = adj.has(t) && bstep > ORDER_B.indexOf(t);
+    P.arrow(x1 + (x2 - x1) * k, y1 + (y2 - y1) * k, x2 - (x2 - x1) * k, y2 - (y2 - y1) * k, {color: active ? C.red : '#a0aec0', width: active ? 2.5 : 1.5});
+    if (fstep >= 4 && bstep > 0) P.text(lab(V), (x1 + x2) / 2, (y1 + y2) / 2, {dy: -6, align: 'center', size: 11, color: C.gray});
+  });
+  Object.entries(N).forEach(([k, [x, y]]) => {
+    const g = P.style({color: known.has(k) ? C.blue : '#cbd5e0', width: 2.5});
+    g.beginPath(); g.arc(P.X(x), P.Y(y), 30, 0, 7); g.fillStyle = '#fff'; g.fill(); g.stroke(); P.done();
+    P.text(LABEL[k], x, y, {dy: -36, align: 'center', size: 12, bold: true});
+    if (known.has(k)) P.text(fmt(V[k], 3), x, y, {dy: 5, align: 'center', size: 13});
+    if (adj.has(k)) P.text('∂L/∂' + k + ' = ' + fmt(ADJ[k](V), 4), x, y, y < 1.6 ? {dx: 36, dy: 5, align: 'left', size: 12, color: C.red, bold: true} : {dy: 50, align: 'center', size: 12, color: C.red, bold: true});
+  });
+  const h = 1e-5, Lf = (w, b) => (sig(w * V.x + b) - V.y) ** 2;
+  el('ro').innerHTML = `<span>Lượt xuôi: ${fstep}/4 nút</span><span>Lượt ngược: ${bstep}/6 nút</span>` +
+    (bstep >= 6 ? `<span>Kiểm tra bằng sai phân: ∂L/∂w ≈ <b>${fmt((Lf(V.w + h, V.b) - Lf(V.w - h, V.b)) / (2 * h), 4)}</b>, ∂L/∂b ≈ <b>${fmt((Lf(V.w, V.b + h) - Lf(V.w, V.b - h)) / (2 * h), 4)}</b></span>` : '');
+}
+el('fw').onclick = () => { if (fstep < 4) fstep++; draw(); };
+el('bw').onclick = () => { if (fstep < 4) fstep = 4; else if (bstep < 6) bstep++; draw(); };
+if (location.hash === '#full') { fstep = 4; bstep = 6; }
+el('rs').onclick = () => { fstep = 0; bstep = 0; draw(); };
+ui(draw);
+</script>

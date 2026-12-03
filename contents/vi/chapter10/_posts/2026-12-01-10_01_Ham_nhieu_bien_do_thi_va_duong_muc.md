@@ -56,7 +56,7 @@ Trên bản đồ vẽ các đường mức cách đều về giá trị ($c,c+h
 
 Như vậy hàm tăng nhanh nhất theo hướng $(a,b)$, với tốc độ $\sqrt{a^2+b^2}$ mỗi đơn vị độ dài. Chương 11 sẽ thấy với hàm bất kỳ, hướng này là **gradient**, luôn vuông góc với đường mức.
 
-<!-- TODO Minh hoạ: nhúng interactive_math/calculus/level_curves.html (đường mức, gradient, điểm tới hạn của hàm mất mát). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang đã tiếng Việt. -->
+{% include interactive-frame.html path="interactives/chapter10/level-curves.html" title="Đồ thị và đường mức" description="Mặt z = f(x, y), mặt phẳng z = c và các đường mức tương ứng." height="700px" %}
 
 ## Hàm ba biến và mặt mức
 

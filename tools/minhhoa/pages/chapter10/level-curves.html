@@ -1,0 +1,39 @@
+<!--title:Đồ thị và đường mức của hàm hai biến-->
+<!--plotly-->
+<div class="ctl">
+  <label>Hàm z = f(x, y)
+    <select id="f"><option value="0">x² + y²</option><option value="1">x² − y²</option><option value="2">x² + 4y² (mất mát dạng elip)</option><option value="3">sin x · cos y</option><option value="4">x·e^(−x² − y²)</option><option value="5">(x² + y² − 1)² hình vành</option></select></label>
+  <label>Số đường mức <input type="range" id="n" min="3" max="20" step="1" value="10" data-d="0"><output id="n_v"></output></label>
+  <label>Mức c <input type="range" id="c" min="0" max="1" step="0.01" value="0.4"><output id="cv_"></output></label>
+</div>
+<div class="grid2">
+  <div id="p3" class="plotly"></div>
+  <canvas class="plot" id="cv" style="height:380px"></canvas>
+</div>
+<div class="note">
+<p>Trái: mặt $z=f(x,y)$ (kéo để xoay) và mặt phẳng $z=c$ (cam). Phải: các đường mức $f(x,y)=k$ nhìn từ trên xuống, đường cam đậm là giao của mặt với $z=c$.</p>
+<p>Đường mức dày đặc ở đâu thì mặt dốc ở đó. Hàm $x^2+4y^2$ có đường mức là các elip dẹt: đây là hình dạng quen thuộc của hàm mất mát khi các biến có thang đo khác nhau. Hàm $x^2-y^2$ có điểm yên ngựa: đường mức là các hyperbol.</p>
+</div>
+<script>
+const FS = [
+  {f: (x, y) => x * x + y * y, r: 2.5}, {f: (x, y) => x * x - y * y, r: 2.5}, {f: (x, y) => x * x + 4 * y * y, r: 2.5},
+  {f: (x, y) => Math.sin(x) * Math.cos(y), r: 4}, {f: (x, y) => x * Math.exp(-x * x - y * y), r: 2.2}, {f: (x, y) => (x * x + y * y - 1) ** 2, r: 1.6},
+];
+const P = new Plot('cv', {equal: true});
+function draw() {
+  const F = FS[num('f')], r = F.r, S = surfaceData(F.f, -r, r, -r, r, 46);
+  const flat = S.z.flat().filter(v => v !== null), zlo = Math.min(...flat), zhi = Math.max(...flat), n = num('n');
+  const c = zlo + num('c') * (zhi - zlo); el('cv_').textContent = fmt(c, 2);
+  const div = el('p3'), layout = {margin: {l: 0, r: 0, t: 0, b: 0}, scene: {aspectmode: 'cube'}};
+  if (div._fullLayout && div._fullLayout.scene) layout.scene.camera = div._fullLayout.scene.camera;
+  Plotly.react(div, [
+    {type: 'surface', ...S, colorscale: 'Viridis', showscale: false, opacity: 0.9, contours: {z: {show: true, usecolormap: true, project: {z: true}, start: zlo, end: zhi, size: (zhi - zlo) / n}}, hoverinfo: 'skip'},
+    {type: 'surface', x: [-r, r], y: [-r, r], z: [[c, c], [c, c]], showscale: false, opacity: 0.4, colorscale: [[0, '#dd6b20'], [1, '#dd6b20']], hoverinfo: 'skip'},
+  ], layout, {displayModeBar: false, responsive: true});
+  P.view(-r, r, -r, r); P.begin();
+  heat(P, F.f, zlo, zhi);
+  levels(P, F.f, linspace(zlo, zhi, n + 2).slice(1, -1));
+  levels(P, F.f, [c], {color: C.orange, width: 3.5});
+}
+ui(draw);
+</script>

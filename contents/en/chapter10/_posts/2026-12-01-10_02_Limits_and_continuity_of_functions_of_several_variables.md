@@ -56,7 +56,7 @@ The definition is exactly as in one variable, with $\vert x-a\vert $ replaced by
 **Example 2 (All lines are not enough).** $f(x,y)=\dfrac{x^2y}{x^4+y^2}$. Along $y=mx$: $f=\dfrac{mx^3}{x^4+m^2x^2}=\dfrac{mx}{x^2+m^2}\to0$; along the axis $x=0$ it is also 0. But along the parabola $y=x^2$: $f=\dfrac{x^4}{2x^4}=\tfrac12$. The limit does not exist, although every line gives 0.
 </div>
 
-<!-- TODO New illustration (not yet in interactive_math): limit-two-paths. Choose a function; draw several paths (lines, parabolas, spirals) to the origin and plot the values of f along each. -->
+{% include interactive-frame.html path="interactives/chapter10/limit-two-paths.html" title="Approaching the origin along several paths" description="Compare the limits along a line, a parabola and a spiral (UI in Vietnamese)." height="720px" %}
 
 ## Proving a limit exists: polar coordinates
 

@@ -70,7 +70,7 @@ Khi $f$ khả vi (bài 10_04), mặt phẳng này thật sự là xấp xỉ t�
 Với $f=e^x\sin y$ tại $\left(0,\tfrac\pi2\right)$: $f=1$, $f_x=1$, $f_y=0$, nên $z=1+x$. Xấp xỉ $f\left(0.1,\tfrac\pi2+0.1\right)\approx1.1$; giá trị thật $1.0996$.
 </div>
 
-<!-- TODO Minh hoạ: nhúng interactive_math/calculus/differentiation_multidimension.html (mặt và mặt phẳng tiếp xúc, Three.js). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh, cần Việt hoá. -->
+{% include interactive-frame.html path="interactives/chapter10/tangent-plane.html" title="Mặt phẳng tiếp xúc" description="Kéo (x₀, y₀); hai lát cắt cho f_x và f_y." height="720px" %}
 
 ## Video ngắn
 

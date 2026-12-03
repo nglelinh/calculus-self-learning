@@ -1,0 +1,40 @@
+<!--title:Đạo hàm riêng và mặt phẳng tiếp xúc-->
+<!--plotly-->
+<div class="ctl">
+  <label>Hàm
+    <select id="f"><option value="0">4 − x² − y²/2</option><option value="1">sin x · cos y + 2</option><option value="2">x² − y² + 2</option><option value="3">e^(−(x² + y²)/2)·3</option></select></label>
+  <label>x₀ <input type="range" id="x0" min="-1.8" max="1.8" step="0.05" value="0.8"><output id="x0_v"></output></label>
+  <label>y₀ <input type="range" id="y0" min="-1.8" max="1.8" step="0.05" value="0.5"><output id="y0_v"></output></label>
+  <label><input type="checkbox" id="sl" checked> Lát cắt x = x₀, y = y₀</label>
+</div>
+<div id="p3" class="plotly" style="height:420px"></div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Mặt cam là mặt phẳng tiếp xúc tại $(x_0,y_0)$: $z=f(x_0,y_0)+f_x(x_0,y_0)(x-x_0)+f_y(x_0,y_0)(y-y_0)$. Đường đỏ là lát cắt $y=y_0$; độ dốc của nó tại điểm là $f_x$. Đường xanh lá là lát cắt $x=x_0$, độ dốc là $f_y$.</p>
+<p>Kéo $(x_0,y_0)$ tới đỉnh của $4-x^2-y^2/2$: cả hai đạo hàm riêng bằng 0 và mặt phẳng tiếp xúc nằm ngang. Gần điểm tiếp xúc, mặt cong gần như trùng mặt phẳng: đó là xấp xỉ tuyến tính.</p>
+</div>
+<script>
+const FS = [
+  {f: (x, y) => 4 - x * x - y * y / 2, fx: (x, y) => -2 * x, fy: (x, y) => -y},
+  {f: (x, y) => Math.sin(x) * Math.cos(y) + 2, fx: (x, y) => Math.cos(x) * Math.cos(y), fy: (x, y) => -Math.sin(x) * Math.sin(y)},
+  {f: (x, y) => x * x - y * y + 2, fx: (x, y) => 2 * x, fy: (x, y) => -2 * y},
+  {f: (x, y) => 3 * Math.exp(-(x * x + y * y) / 2), fx: (x, y) => -3 * x * Math.exp(-(x * x + y * y) / 2), fy: (x, y) => -3 * y * Math.exp(-(x * x + y * y) / 2)},
+];
+function draw() {
+  const F = FS[num('f')], x0 = num('x0'), y0 = num('y0'), z0 = F.f(x0, y0), a = F.fx(x0, y0), b = F.fy(x0, y0), r = 2.2;
+  const tr = [{type: 'surface', ...surfaceData(F.f, -r, r, -r, r, 40), colorscale: 'Blues', reversescale: true, showscale: false, opacity: 0.85, hoverinfo: 'skip'}];
+  const d = 0.9, xs = [x0 - d, x0 + d], ys = [y0 - d, y0 + d];
+  tr.push({type: 'surface', x: xs, y: ys, z: ys.map(y => xs.map(x => z0 + a * (x - x0) + b * (y - y0))), colorscale: [[0, '#dd6b20'], [1, '#dd6b20']], showscale: false, opacity: 0.7, hoverinfo: 'skip'});
+  if (el('sl').checked) {
+    const t = linspace(-r, r, 60);
+    tr.push({type: 'scatter3d', mode: 'lines', x: t, y: t.map(() => y0), z: t.map(x => F.f(x, y0)), line: {color: '#c53030', width: 6}, hoverinfo: 'skip'});
+    tr.push({type: 'scatter3d', mode: 'lines', x: t.map(() => x0), y: t, z: t.map(y => F.f(x0, y)), line: {color: '#2f855a', width: 6}, hoverinfo: 'skip'});
+  }
+  tr.push({type: 'scatter3d', mode: 'markers', x: [x0], y: [y0], z: [z0], marker: {size: 5, color: '#1f2933'}, hoverinfo: 'skip'});
+  const div = el('p3'), layout = {margin: {l: 0, r: 0, t: 0, b: 0}, showlegend: false, scene: {aspectmode: 'cube', zaxis: {range: [-2.5, 5]}}};
+  if (div._fullLayout && div._fullLayout.scene) layout.scene.camera = div._fullLayout.scene.camera;
+  Plotly.react(div, tr, layout, {displayModeBar: false, responsive: true});
+  el('ro').innerHTML = `<span>f(x₀, y₀) = <b>${fmt(z0, 3)}</b></span><span>f<sub>x</sub> = <b>${fmt(a, 3)}</b></span><span>f<sub>y</sub> = <b>${fmt(b, 3)}</b></span><span>Mặt phẳng tiếp xúc: <b>z = ${fmt(z0, 3)} ${a >= 0 ? '+' : '−'} ${fmt(Math.abs(a), 3)}(x − ${fmt(x0, 2)}) ${b >= 0 ? '+' : '−'} ${fmt(Math.abs(b), 3)}(y − ${fmt(y0, 2)})</b></span>`;
+}
+ui(draw);
+</script>

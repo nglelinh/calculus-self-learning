@@ -44,7 +44,7 @@ trong đó $\partial w/\partial v$ là đạo hàm riêng *cục bộ* của ph�
 
 Mỗi cạnh chỉ được dùng một lần ở lượt ngược, nên chi phí lượt ngược cùng bậc với lượt xuôi, bất kể có bao nhiêu tham số. Nếu tính từng đạo hàm riêng theo chiều xuôi (forward mode) thì cần một lượt cho mỗi tham số.
 
-<!-- TODO Minh hoạ mới: computation-graph (PLAN.md, chương 11). Đồ thị 2–3 nút, bấm để chạy lượt xuôi (giá trị) rồi lượt ngược (adjoint) trên từng cạnh. -->
+{% include interactive-frame.html path="interactives/chapter11/computation-graph.html" title="Đồ thị tính toán: lượt xuôi và lượt ngược" description="Bấm từng bước để tính giá trị rồi adjoint của mỗi nút." height="720px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** $f=(x+y)z$ tại $(x,y,z)=(-2,5,-4)$. Lượt xuôi: $q=x+y=3$, $f=qz=-12$. Lượt ngược: $\bar f=1$; $\bar z=q=3$; $\bar q=z=-4$; $\bar x=\bar q\cdot1=-4$, $\bar y=-4$. Phép cộng "chia đều" gradient, phép nhân "đổi chéo" giá trị.

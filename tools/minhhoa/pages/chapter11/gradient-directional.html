@@ -1,0 +1,41 @@
+<!--title:Đạo hàm theo hướng và vectơ gradient-->
+<div class="ctl">
+  <label>Hàm
+    <select id="f"><option value="0">x² + 2y²</option><option value="1">x² − y²</option><option value="2">sin x + cos y</option><option value="3">x·y</option></select></label>
+  <label>Hướng u (góc) <input type="range" id="th" min="0" max="6.283" step="0.01" value="0.6" data-fmt="pi"><output id="th_v"></output></label>
+  <span class="hint">Kéo chấm đen để đổi điểm.</span>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> đường mức của $f$. Mũi tên đỏ là $\nabla f$ tại điểm, luôn vuông góc với đường mức đi qua điểm đó. Mũi tên xanh là hướng đơn vị $u$; đạo hàm theo hướng là $D_u f=\nabla f\cdot u=|\nabla f|\cos\theta$.</p>
+<p><b>Phải:</b> $D_u f$ theo góc của $u$. Lớn nhất bằng $|\nabla f|$ khi $u$ cùng hướng gradient, nhỏ nhất bằng $-|\nabla f|$ khi ngược hướng, và bằng 0 khi $u$ tiếp xúc với đường mức.</p>
+</div>
+<script>
+const FS = [
+  {f: (x, y) => x * x + 2 * y * y, g: (x, y) => [2 * x, 4 * y]}, {f: (x, y) => x * x - y * y, g: (x, y) => [2 * x, -2 * y]},
+  {f: (x, y) => Math.sin(x) + Math.cos(y), g: (x, y) => [Math.cos(x), -Math.sin(y)]}, {f: (x, y) => x * y, g: (x, y) => [y, x]},
+];
+const P = new Plot('cv', {equal: true}), Q = new Plot('cv2', {xlabel: 'góc của u (rad)', ylabel: 'D_u f'});
+let p = [1, 0.8];
+function draw() {
+  const F = FS[num('f')], th = num('th'), u = [Math.cos(th), Math.sin(th)], g = F.g(...p), ng = Math.hypot(...g), Du = g[0] * u[0] + g[1] * u[1];
+  P.view(-3, 3, -3, 3); P.begin();
+  levels(P, F.f, linspace(-6, 10, 17));
+  levels(P, F.f, [F.f(...p)], {color: C.ink, width: 2.5});
+  const s = 0.5 / Math.max(1, ng / 2);
+  P.arrow(p[0], p[1], p[0] + g[0] * s, p[1] + g[1] * s, {color: C.red, width: 3});
+  P.arrow(p[0], p[1], p[0] + u[0], p[1] + u[1], {color: C.blue, width: 3});
+  P.dot(...p, {color: C.ink, r: 6});
+  Q.view(0, 2 * Math.PI, -Math.max(1, ng) * 1.2, Math.max(1, ng) * 1.2); Q.begin();
+  Q.fn(t => g[0] * Math.cos(t) + g[1] * Math.sin(t), {color: C.purple, width: 2.5});
+  Q.hline(ng, {color: C.red, width: 1, dash: [4, 4]}); Q.hline(-ng, {color: C.red, width: 1, dash: [4, 4]});
+  Q.dot(th, Du, {color: C.blue, r: 6});
+  el('ro').innerHTML = `<span>Điểm (${fmt(p[0], 2)}; ${fmt(p[1], 2)})</span><span>∇f = <b>(${fmt(g[0], 3)}; ${fmt(g[1], 3)})</b></span><span>|∇f| = <b>${fmt(ng, 3)}</b></span><span>D<sub>u</sub>f = <b>${fmt(Du, 3)}</b></span>`;
+}
+draggable(P, () => [{x: p[0], y: p[1], set: (x, y) => { p = [clamp(x, -3, 3), clamp(y, -3, 3)]; }}], draw);
+ui(draw);
+</script>

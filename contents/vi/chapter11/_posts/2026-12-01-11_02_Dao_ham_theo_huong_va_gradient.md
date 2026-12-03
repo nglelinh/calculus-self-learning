@@ -63,7 +63,7 @@ $$D_uf(a)=\lim_{h\to0}\frac{f(a+hu)-f(a)}{h}.$$
 (2) Lấy đường cong khả vi $r(t)$ nằm trên mức $f=c$ với $r(0)=a$. Khi đó $f(r(t))=c$ với mọi $t$; lấy đạo hàm bằng quy tắc chuỗi: $\nabla f(r(t))\cdot r\'(t)=0$. Tại $t=0$, $\nabla f(a)$ vuông góc với vectơ tiếp tuyến $r\'(0)$. Điều này đúng với mọi đường cong như vậy, nên $\nabla f(a)$ vuông góc với mức.
 </div>
 
-<!-- TODO Minh hoạ: nhúng interactive_math/calculus/gradient_illustration.html (đường mức, gradient tại điểm). Đã kiểm tra 2026-12-03: không dùng polyfill.io; kiểm tra ngôn ngữ trang trước khi nhúng. -->
+{% include interactive-frame.html path="interactives/chapter11/gradient-directional.html" title="Đạo hàm theo hướng và gradient" description="Kéo điểm và xoay hướng u; D_u f lớn nhất theo hướng gradient." height="700px" %}
 
 <!-- REEL (PLAN.md, chương 11): gradient-steepest-ascent. Quả bóng trên mặt đồi, gradient là mũi tên vuông góc đường mức và hướng dốc nhất; xoay hướng để thấy đạo hàm theo hướng là grad f · u. Render trên Mac, sau đó nhúng bằng include reel.html src="gradient-steepest-ascent.mp4". -->
 
@@ -88,7 +88,7 @@ với $\eta>0$ là tốc độ học. Xét $L=(w_1-1)^2+10w_2^2$, $\nabla L=(2(w
 
 Đường mức dẹt (hệ số 1 và 10 chênh nhau) làm gradient descent khó chọn $\eta$; đây là lý do có các phương pháp như momentum, Adam, hay Newton (bài 11_04).
 
-<!-- TODO Minh hoạ: nhúng interactive_math/optimization/gradient_descent_demo.html (leo xuống theo gradient). Đã kiểm tra 2026-12-03: không dùng polyfill.io; trang tiếng Anh, cần Việt hoá. -->
+{% include interactive-frame.html path="interactives/chapter11/gradient-descent.html" title="Đi xuống theo gradient" description="Đổi tốc độ học và điểm xuất phát, xem đường đi và giá trị f." height="700px" %}
 
 ## Bài tập
 

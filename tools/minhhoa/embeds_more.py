@@ -40,3 +40,17 @@ SPEC += [
  ('09_06', r'kinematics_dynamics', 'interactives/chapter09/motion-in-space.html', 'Vận tốc và gia tốc', 'Velocity and acceleration',
   'Gia tốc tách thành phần tiếp tuyến và pháp tuyến.', 'Acceleration split into tangential and normal parts' + U, '700px'),
 ]
+SPEC += [
+ ('10_01', r'level_curves', 'interactives/chapter10/level-curves.html', 'Đồ thị và đường mức', 'Graphs and level curves',
+  'Mặt z = f(x, y), mặt phẳng z = c và các đường mức tương ứng.', 'The surface z = f(x, y), the plane z = c and the matching level curves' + U, '700px'),
+ ('10_02', r'limit-two-paths', 'interactives/chapter10/limit-two-paths.html', 'Tiến về gốc theo nhiều đường', 'Approaching the origin along several paths',
+  'So sánh giới hạn dọc đường thẳng, parabol và xoắn ốc.', 'Compare the limits along a line, a parabola and a spiral' + U, '720px'),
+ ('10_03', r'differentiation_multidimension', 'interactives/chapter10/tangent-plane.html', 'Mặt phẳng tiếp xúc', 'The tangent plane',
+  'Kéo (x₀, y₀); hai lát cắt cho f_x và f_y.', 'Move (x₀, y₀); the two slices give f_x and f_y' + U, '720px'),
+ ('11_02', r'gradient_illustration', 'interactives/chapter11/gradient-directional.html', 'Đạo hàm theo hướng và gradient', 'Directional derivative and gradient',
+  'Kéo điểm và xoay hướng u; D_u f lớn nhất theo hướng gradient.', 'Drag the point and turn u; D_u f peaks in the gradient direction' + U, '700px'),
+ ('11_02', r'gradient_descent_demo', 'interactives/chapter11/gradient-descent.html', 'Đi xuống theo gradient', 'Gradient descent',
+  'Đổi tốc độ học và điểm xuất phát, xem đường đi và giá trị f.', 'Change the learning rate and the start point; watch the path and f' + U, '700px'),
+ ('11_05', r'computation-graph', 'interactives/chapter11/computation-graph.html', 'Đồ thị tính toán: lượt xuôi và lượt ngược', 'Computation graph: forward and backward passes',
+  'Bấm từng bước để tính giá trị rồi adjoint của mỗi nút.', 'Step through the node values, then the adjoints' + U, '720px'),
+]

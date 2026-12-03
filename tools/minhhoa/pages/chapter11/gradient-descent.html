@@ -1,0 +1,46 @@
+<!--title:Đi xuống theo gradient-->
+<div class="ctl">
+  <label>Hàm mất mát
+    <select id="f"><option value="0">x² + y² (tròn)</option><option value="1">x² + 10y² (elip dẹt)</option><option value="2">Rosenbrock (thung lũng cong)</option><option value="3">hai hố</option></select></label>
+  <label>Tốc độ học η <input type="range" id="lr" min="-3" max="0" step="0.01" value="-1.2"><output id="lrv"></output></label>
+  <label>Số bước <input type="range" id="n" min="1" max="200" step="1" value="30" data-d="0"><output id="n_v"></output></label>
+  <span class="hint">Kéo chấm đen để đổi điểm xuất phát.</span>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Mỗi bước: $x_{k+1}=x_k-\eta\,\nabla f(x_k)$, tức đi một đoạn ngược hướng gradient, vuông góc với đường mức. <b>Phải:</b> giá trị $f$ theo số bước (thang log).</p>
+<p>Với elip dẹt $x^2+10y^2$, $\eta$ lớn làm đường đi nảy qua lại theo phương dốc, $\eta>0{,}1$ thì phân kỳ; $\eta$ nhỏ thì đi chậm theo phương thoải. Với "hai hố", điểm xuất phát quyết định rơi vào hố nào.</p>
+</div>
+<script>
+const FS = [
+  {f: (x, y) => x * x + y * y, g: (x, y) => [2 * x, 2 * y], v: [-3, 3, -3, 3], lv: [0.1, 0.3, 0.7, 1.2, 2, 3, 4.5, 6, 8]},
+  {f: (x, y) => x * x + 10 * y * y, g: (x, y) => [2 * x, 20 * y], v: [-3, 3, -3, 3], lv: [0.1, 0.4, 1, 2, 4, 7, 11, 16, 24]},
+  {f: (x, y) => (1 - x) ** 2 + 10 * (y - x * x) ** 2, g: (x, y) => [-2 * (1 - x) - 40 * x * (y - x * x), 20 * (y - x * x)], v: [-2, 2, -1, 3], lv: [0.05, 0.3, 1, 2.5, 5, 10, 20, 40]},
+  {f: (x, y) => (x * x - 1) ** 2 + 2 * y * y + 0.3 * x, g: (x, y) => [4 * x * (x * x - 1) + 0.3, 4 * y], v: [-2, 2, -2, 2], lv: [-0.3, -0.1, 0.2, 0.5, 1, 1.6, 2.5, 4]},
+];
+const P = new Plot('cv', {equal: true}), Q = new Plot('cv2', {xlabel: 'bước', ylabel: 'log₁₀ f'});
+let s = [-2.2, 1.6];
+function draw() {
+  const F = FS[num('f')], lr = Math.pow(10, num('lr')), n = num('n');
+  el('lrv').textContent = fmt(lr, 4);
+  P.view(...F.v); P.begin();
+  levels(P, F.f, F.lv);
+  let x = s.slice(); const path = [x.slice()], vals = [F.f(...x)];
+  for (let k = 0; k < n; k++) { const g = F.g(...x); x = [x[0] - lr * g[0], x[1] - lr * g[1]]; if (!isFinite(x[0]) || Math.abs(x[0]) > 1e6) break; path.push(x.slice()); vals.push(F.f(...x)); }
+  P.path(path, {color: C.red, width: 1.8});
+  path.forEach((q, i) => i && P.dot(q[0], q[1], {color: C.red, r: 2.5}));
+  P.dot(...s, {color: C.ink, r: 6});
+  const shift = num('f') === 3 ? 0.4 : 0;
+  const lg = vals.map(v => Math.log10(Math.max(1e-12, v + shift)));
+  Q.view(0, n, Math.min(-6, ...lg.filter(isFinite)), Math.max(2, ...lg.filter(isFinite)) + 0.5); Q.begin();
+  Q.path(lg.map((v, i) => [i, v]), {color: C.purple, width: 2.5});
+  const last = path[path.length - 1];
+  el('ro').innerHTML = `<span>η = <b>${fmt(lr, 4)}</b></span><span>Sau ${path.length - 1} bước: x = <b>(${fmt(last[0], 4)}; ${fmt(last[1], 4)})</b></span><span>f = <b>${fmt(vals[vals.length - 1], 6)}</b></span>` + (path.length - 1 < n ? '<span class="bad">phân kỳ</span>' : '');
+}
+draggable(P, () => [{x: s[0], y: s[1], set: (x, y) => { s = [x, y]; }}], draw);
+ui(draw);
+</script>

@@ -56,7 +56,7 @@ $$0<\sqrt{(x-a)^2+(y-b)^2}<\delta\ \Rightarrow\ |f(x,y)-L|<\varepsilon$$
 **Ví dụ 2 (Mọi đường thẳng chưa đủ).** $f(x,y)=\dfrac{x^2y}{x^4+y^2}$. Dọc $y=mx$: $f=\dfrac{mx^3}{x^4+m^2x^2}=\dfrac{mx}{x^2+m^2}\to0$; dọc trục $x=0$ cũng bằng 0. Nhưng dọc parabol $y=x^2$: $f=\dfrac{x^4}{2x^4}=\tfrac12$. Giới hạn không tồn tại, dù mọi đường thẳng cho 0.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): limit-two-paths. Chọn hàm; vẽ nhiều đường (thẳng, parabol, xoắn ốc) tiến về gốc và đồ thị giá trị của f dọc mỗi đường. -->
+{% include interactive-frame.html path="interactives/chapter10/limit-two-paths.html" title="Tiến về gốc theo nhiều đường" description="So sánh giới hạn dọc đường thẳng, parabol và xoắn ốc." height="720px" %}
 
 ## Chứng minh giới hạn tồn tại: toạ độ cực
 
