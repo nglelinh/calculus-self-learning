@@ -21,8 +21,8 @@ Từ chương 9 trở đi cần biết vectơ, ma trận và định thức. Ph�
 - Mỗi bài có hai bản: `contents/vi/chapterXX/_posts/` và `contents/en/chapterXX/_posts/`. Tên tệp `YYYY-MM-DD-XX_YY_Ten_bai.md`.
 - Khung bài: mục tiêu → kiến thức cần nhớ → ví dụ tính tay từng bước → minh hoạ/video → bài tập → tóm tắt.
 - Khối định nghĩa, định lý, bổ đề, chứng minh dùng `textbook-definition|theorem|lemma|proof` (chứng minh tự thêm ∎). Các khối này đã có sẵn trong `public/css/content-boxes.css`.
-- Mục con đánh số `### 1.`, `### 2.`, không kèm số bài.
-- Công thức trong markdown dùng `$$…$$` (cả inline), trong khối HTML dùng `$…$`. Trong công thức dùng `\vert` hoặc `\lvert…\rvert` thay cho `|`, tập hợp viết `\{x \mid …\}`.
+- Tiêu đề mục dùng `##` (mục con `###`), không gõ số; site tự đánh số, không kèm số bài.
+- Công thức trong dòng dùng `$…$`, công thức riêng dòng dùng `$$…$$` với dòng trống trước và sau, trong khối HTML dùng `$…$`. Chạy `tools/fix_math.sh` trước khi build. Trong công thức dùng `\vert` hoặc `\lvert…\rvert` thay cho `|`, tập hợp viết `\{x \mid …\}`.
 - Công cụ tương tác ghi nhãn "Minh hoạ", xây theo skill `course-explainer` (Svelte + D3, thư mục `explainers/`, bundle commit vào `public/js/explainers/`).
 - Reel làm theo skill `course-manim-reel` và `course-manim-voice`, phong cách bút phát sáng. Reel chỉ render trên máy Mac của Linh.
 

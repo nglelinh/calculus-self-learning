@@ -13,6 +13,7 @@ The course plan, if any, is in `PLAN.md`. Read it before writing lessons.
 
 ```bash
 bundle install
+tools/fix_math.sh contents/*/chapterCC/_posts/*.md   # normalise math (run before every build)
 bundle exec jekyll build -d /tmp/<repo>-site     # build check
 bundle exec jekyll serve --port 4002             # preview; never use ports 4000/4001
 ```
@@ -63,7 +64,11 @@ excerpt: "One sentence for the chapter TOC."
 ## Conventions
 
 - **Language**: natural, direct Vietnamese with correct mathematical terms. No flowery or promotional wording.
-- **Math**: `$...$` inline, `$$...$$` display (MathJax 3, `processEscapes`, write `\$` for a dollar sign).
+- **Math**: `$...$` inline, `$$...$$` display on its own lines with a blank line before and after
+  (MathJax 3, `processEscapes`, write `\$` for a dollar sign). Inside HTML blocks use `$...$`.
+  kramdown eats `\{`, `\}`, `\\` inside `$...$`, and a `$$` block without blank lines renders inline:
+  run `tools/fix_math.sh` on the lesson files you changed before every build (it fixes both;
+  `fix_display_math.py` adds the blank lines, `fix_inline_math.py` rewrites `\{`→`\lbrace`, `\\`→`\\\\`).
   In markdown tables avoid a bare `|`; use `\lvert`, `\rvert`, `\mid`.
 - **Blocks**: `<div class="textbook-definition|textbook-theorem|textbook-lemma|textbook-proof" markdown="1">`,
   first line a bold label (`**Định nghĩa 2 (Tên).**`). Corollary/proposition use `textbook-theorem`.

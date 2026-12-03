@@ -74,6 +74,7 @@ version:             0.0.1
 # Excluded from the site. "2026"/private hold student data and are also gitignored.
 exclude:
   - manim
+  - tools
   - explainers
   - PLAN.md
   - AGENTS.md

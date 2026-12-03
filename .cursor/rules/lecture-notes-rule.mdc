@@ -6,8 +6,8 @@ Khoá Giải tích 1 và 2 (một biến, nhiều biến, tích phân bội, gi�
 Đọc `PLAN.md` trước khi viết bài. Mỗi bài có hai bản: `contents/vi/chapterXX/_posts/` và `contents/en/chapterXX/_posts/`.
 
 - Tiếng Việt tự nhiên, trực tiếp, đúng thuật ngữ; không văn hoa.
-- Công thức trong markdown dùng `$$...$$` (cả inline); trong khối HTML dùng `$...$`.
+- Công thức trong dòng dùng `$...$`; công thức riêng dòng dùng `$$...$$`, có dòng trống trước và sau; trong khối HTML dùng `$...$`. Chạy `tools/fix_math.sh` cho các bài đã sửa trước khi build (xem AGENTS.md).
 - Định nghĩa, định lý, bổ đề, chứng minh dùng `<div class="textbook-definition|textbook-theorem|textbook-lemma|textbook-proof" markdown="1">`; chứng minh kết thúc bằng ∎.
-- Đánh số mục con không kèm số bài (### 1., ### 2., ...).
+- Tiêu đề mục dùng `##` (mục con `###`), không gõ số: site tự đánh số 1., 1.1, ... không kèm số bài.
 - Công cụ tương tác gọi là "Minh hoạ", không gọi là "Explainer".
 - Mỗi bài: mục tiêu, kiến thức cần nhớ, ví dụ tính tay từng bước, bài tập, tóm tắt, video ngắn (nếu có).
