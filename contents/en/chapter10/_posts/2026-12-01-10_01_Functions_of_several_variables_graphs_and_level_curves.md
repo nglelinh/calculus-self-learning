@@ -56,7 +56,7 @@ On a map with level curves equally spaced in value ($c,c+h,c+2h,\dots$), the **c
 
 So the function increases fastest in the direction $(a,b)$, at the rate $\sqrt{a^2+b^2}$ per unit length. Chapter 11 shows that for any function this direction is the **gradient**, always perpendicular to the level curve.
 
-{% include interactive-frame.html path="interactives/chapter10/level-curves.html" title="Graphs and level curves" description="The surface z = f(x, y), the plane z = c and the matching level curves (UI in Vietnamese)." height="700px" %}
+{% include interactive-frame.html path="interactives/chapter10/level-curves-en.html" title="Graphs and level curves" description="The surface z = f(x, y), the plane z = c and the matching level curves." height="700px" %}
 
 ## Functions of three variables and level surfaces
 

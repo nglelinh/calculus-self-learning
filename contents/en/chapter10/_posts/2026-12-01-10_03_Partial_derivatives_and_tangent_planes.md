@@ -70,7 +70,7 @@ When $f$ is differentiable (lesson 10_04), this plane really is the best approxi
 For $f=e^x\sin y$ at $\left(0,\tfrac\pi2\right)$: $f=1$, $f_x=1$, $f_y=0$, so $z=1+x$. The approximation $f\left(0.1,\tfrac\pi2+0.1\right)\approx1.1$; the true value is $1.0996$.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter10/tangent-plane.html" title="The tangent plane" description="Move (x₀, y₀); the two slices give f_x and f_y (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter10/tangent-plane-en.html" title="The tangent plane" description="Move (x₀, y₀); the two slices give f_x and f_y." height="720px" %}
 
 ## Short video
 

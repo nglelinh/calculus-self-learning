@@ -74,7 +74,7 @@ $$A=\frac12\int_\alpha^\beta f(\theta)^2\,d\theta .$$
 
 The arc length of a polar curve $r=f(\theta)$ is $\int\sqrt{r^2+(dr/d\theta)^2}\,d\theta$ (lesson 09_03 applied to $(f\cos\theta,f\sin\theta)$); the cardioid has length 8.
 
-{% include interactive-frame.html path="interactives/chapter09/polar-curves.html" title="Polar curves and area" description="Trace r = f(θ) and add up the areas of the sectors (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter09/polar-curves-en.html" title="Polar curves and area" description="Trace r = f(θ) and add up the areas of the sectors." height="720px" %}
 
 ## Cylindrical and spherical coordinates
 

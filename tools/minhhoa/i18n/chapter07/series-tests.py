@@ -1,0 +1,8 @@
+EN = {
+ '<b>Trái:</b> tổng riêng $S_N$ (tím) và các số hạng $a_n$ (cột xám). <b>Phải:</b> tỉ số $a_{n+1}/a_n$ (cam), căn bậc $n$ $\\sqrt[n]{a_n}$ (xanh lá) và đường mức 1. Giới hạn nhỏ hơn 1 thì chuỗi hội tụ, lớn hơn 1 thì phân kỳ, bằng 1 thì hai tiêu chuẩn này không kết luận được.':
+  r'<b>Left:</b> partial sums $S_N$ (purple) and terms $a_n$ (grey bars). <b>Right:</b> the ratio $a_{n+1}/a_n$ (orange), the $n$th root $\sqrt[n]{a_n}$ (green) and the level 1. A limit below 1 means the series converges, above 1 it diverges, and equal to 1 these two tests are inconclusive.',
+ 'Khi tỉ số và căn đều tiến về 1 (như $1/n^p$), dùng so sánh: cột cuối readout là $a_n\\cdot n^p$. Nếu nó tiến tới một số dương hữu hạn thì $\\sum a_n$ cùng tính chất với $\\sum 1/n^p$, hội tụ khi và chỉ khi $p>1$. Ô nhập dùng cú pháp JavaScript: <code>^</code>, <code>sqrt</code>, <code>log</code>, <code>fact(n)</code>, biến <code>n</code> và <code>p</code>.':
+  r'When both the ratio and the root tend to 1 (as for $1/n^p$), use comparison: the last readout column is $a_n\cdot n^p$. If it tends to a finite positive number, $\sum a_n$ behaves like $\sum 1/n^p$, converging if and only if $p>1$. The input box uses JavaScript syntax: <code>^</code>, <code>sqrt</code>, <code>log</code>, <code>fact(n)</code>, variables <code>n</code> and <code>p</code>.',
+ 'Các tiêu chuẩn hội tụ cho chuỗi số dương': 'Convergence tests for positive series', 'Số hạng aₙ =': 'Term aₙ =', 'tự nhập…': 'custom…',
+ 'dần về 1: chưa kết luận': 'tends to 1: inconclusive', 'giới hạn &lt; 1: hội tụ': 'limit &lt; 1: converges', 'giới hạn &gt; 1: phân kỳ': 'limit &gt; 1: diverges',
+}

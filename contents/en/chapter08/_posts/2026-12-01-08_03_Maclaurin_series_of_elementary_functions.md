@@ -62,7 +62,7 @@ with $\binom\alpha n=\dfrac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}$.
 
 **Why.** For $e^x$: on $[-r,r]$ every derivative is bounded by $e^r$; use theorem 1. For $\sin$, $\cos$: every derivative is bounded by 1. For $\ln(1+x)$: the derivatives $f^{(n)}(0)=(-1)^{n+1}(n-1)!$ give the coefficients; the easiest proof that the series converges to the function is by integrating the geometric series, in lesson 08_04. For $(1+x)^\alpha$: the coefficients come from $f^{(n)}(0)=\alpha(\alpha-1)\cdots(\alpha-n+1)$; the ratio of coefficients $\tfrac{\alpha-n}{n+1}\to-1$, so $R=1$ (when $\alpha$ is not a natural number). When $\alpha$ is a natural number the series stops and we get the binomial theorem.
 
-{% include interactive-frame.html path="interactives/chapter08/taylor-polynomial.html" title="Maclaurin polynomials of elementary functions" description="Keep a = 0, raise n and compare sin x, eˣ with ln(1 + x), arctan x (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter08/taylor-polynomial-en.html" title="Maclaurin polynomials of elementary functions" description="Keep a = 0, raise n and compare sin x, eˣ with ln(1 + x), arctan x." height="720px" %}
 
 ## Examples
 

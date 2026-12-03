@@ -77,7 +77,7 @@ Similarly, if $\sqrt[n]{\vert c_n\vert }\to L$ then $R=\tfrac1L$ (the Cauchy–H
 **Example 3 (Only even powers).** $\sum\dfrac{x^{2n}}{4^n}$. The odd coefficients are 0, so the ratio $\tfrac{c_{n+1}}{c_n}$ cannot be used; apply the ratio test to the terms themselves: $\tfrac{x^2}4<1$ when $\vert x\vert <2$. It is a geometric series with ratio $\tfrac{x^2}4$ and sum $\tfrac4{4-x^2}$; at $x=\pm2$ the terms equal 1 and it diverges. Domain $(-2,2)$.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter08/radius-of-convergence.html" title="Radius and interval of convergence" description="Increase N: inside the interval the partial sums settle, outside they blow up (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter08/radius-of-convergence-en.html" title="Radius and interval of convergence" description="Increase N: inside the interval the partial sums settle, outside they blow up." height="720px" %}
 
 ## Applications
 

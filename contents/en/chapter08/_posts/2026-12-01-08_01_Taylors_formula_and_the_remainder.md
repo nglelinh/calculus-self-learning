@@ -89,7 +89,7 @@ When $f^{(n+1)}$ is bounded this follows at once from theorem 1. The Peano form 
 
 $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=-\frac16 .$$
 
-{% include interactive-frame.html path="interactives/chapter08/taylor-polynomial.html" title="Taylor polynomials and the remainder" description="Pick a function, the centre a and the degree n; the red segment is the remainder at x (UI in Vietnamese)." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter08/taylor-polynomial-en.html" title="Taylor polynomials and the remainder" description="Pick a function, the centre a and the degree n; the red segment is the remainder at x." height="720px" %}
 
 ## Applications
 

@@ -96,7 +96,7 @@ For the $p$-series, $\tfrac{a_{n+1}}{a_n}=\left(\tfrac n{n+1}\right)^p\to1$ for 
 5. The term is $f(n)$ with $f$ easy to integrate (like $\tfrac1{n\ln n}$)? Integral test.
 </div>
 
-{% include interactive-frame.html path="interactives/chapter07/series-tests.html" title="Convergence tests" description="Partial sums, ratio, n-th root and comparison with 1/nᵖ (UI in Vietnamese)." height="700px" %}
+{% include interactive-frame.html path="interactives/chapter07/series-tests-en.html" title="Convergence tests" description="Partial sums, ratio, n-th root and comparison with 1/nᵖ." height="700px" %}
 
 ## Applications
 
