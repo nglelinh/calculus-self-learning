@@ -1,0 +1,145 @@
+---
+layout: post
+title: "Directional derivatives and the gradient"
+chapter: '11'
+order: 2
+owner: Nguyen Le Linh
+lang: en
+categories:
+- chapter11
+lesson_type: required
+excerpt: "Directional derivatives, the gradient vector, proofs that the gradient is the direction of steepest ascent and is perpendicular to level curves; tangent planes of level surfaces; gradient descent in machine learning."
+---
+
+<div class="textbook-objectives" markdown="1">
+
+**Learning objectives.** After this lesson you can:
+
+- compute directional derivatives with $D_uf=\nabla f\cdot u$;
+- prove that the gradient is the direction of steepest ascent and is perpendicular to level curves;
+- write the tangent plane of a level surface $F(x,y,z)=c$;
+- understand the gradient descent update.
+
+</div>
+
+## Why this lesson
+
+Partial derivatives only give rates of change along the two axes. A hiker wants to know how steep the path is in any direction, and which direction is steepest. The answer is the gradient vector. In machine learning, training a model means moving against the gradient of the loss.
+
+## Directional derivatives and the gradient
+
+<div class="textbook-definition" markdown="1">
+**Definition.** For a unit vector $u$, the **directional derivative** of $f$ at $a$ in the direction $u$ is
+
+$$D_uf(a)=\lim_{h\to0}\frac{f(a+hu)-f(a)}{h}.$$
+
+The **gradient** of $f$ is the vector of partial derivatives: $\nabla f=(f_x,f_y)$ (or $(f_x,f_y,f_z)$ in space).
+</div>
+
+<div class="textbook-theorem" markdown="1">
+**Theorem 1.** If $f$ is differentiable at $a$, then $D_uf(a)=\nabla f(a)\cdot u$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof.** Let $g(h)=f(a+hu)=f(a_1+hu_1,a_2+hu_2)$. By definition $D_uf(a)=g\'(0)$. By the chain rule (lesson 11_01), $g\'(0)=f_x(a)u_1+f_y(a)u_2=\nabla f(a)\cdot u$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Example 1.** $f=x^2+3xy$ at $(1,2)$ in the direction $(3,4)$. The unit vector is $u=(3,4)/5$ and $\nabla f=(2x+3y,3x)=(8,3)$. So $D_uf=(8\cdot3+3\cdot4)/5=36/5=7.2$.
+</div>
+
+## The direction of steepest ascent
+
+<div class="textbook-theorem" markdown="1">
+**Theorem 2.** Suppose $f$ is differentiable at $a$ and $\nabla f(a)\ne0$.
+
+1. The largest value of $D_uf(a)$ is $\lVert\nabla f(a)\rVert$, attained at $u=\nabla f(a)/\lVert\nabla f(a)\rVert$; the smallest is $-\lVert\nabla f(a)\rVert$, in the opposite direction.
+2. $\nabla f(a)$ is perpendicular to the level curve (level surface) of $f$ through $a$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof.** (1) Let $\theta$ be the angle between $\nabla f$ and $u$. Since $\lVert u\rVert=1$, $D_uf=\nabla f\cdot u=\lVert\nabla f\rVert\cos\theta$, largest at $\theta=0$ and smallest at $\theta=\pi$.
+
+(2) Take a differentiable curve $r(t)$ lying on the level set $f=c$ with $r(0)=a$. Then $f(r(t))=c$ for all $t$; differentiating with the chain rule gives $\nabla f(r(t))\cdot r\'(t)=0$. At $t=0$, $\nabla f(a)$ is perpendicular to the tangent vector $r\'(0)$. This holds for every such curve, so $\nabla f(a)$ is perpendicular to the level set.
+</div>
+
+<!-- TODO Illustration: embed interactive_math/calculus/gradient_illustration.html (level curves, gradient at a point). Checked 2026-12-03: no polyfill.io; check the page language before embedding. -->
+
+<!-- REEL (PLAN.md, chapter 11): gradient-steepest-ascent. A ball on a hill; the gradient is an arrow perpendicular to the level curves pointing uphill; rotating the direction shows the directional derivative is grad f · u. Render on the Mac, then embed with include reel.html src="gradient-steepest-ascent.mp4". -->
+
+<div class="textbook-example" markdown="1">
+**Example 2 (Temperature).** The temperature on a metal plate is $T=100e^{-(x^2+2y^2)}$. At $(1,1)$: $\nabla T=100e^{-3}(-2x,-4y)=100e^{-3}(-2,-4)$. An ant that wants to warm up fastest should walk in the direction $(-1,-2)/\sqrt5$, where the temperature rises at $100e^{-3}\sqrt{20}\approx22.3$ degrees per unit length.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Example 3 (Tangent plane of a level surface).** The sphere $x^2+y^2+z^2=14$ passes through $(1,2,3)$. The normal is $\nabla F=(2x,2y,2z)=(2,4,6)$, so the tangent plane is $2(x-1)+4(y-2)+6(z-3)=0$, that is $x+2y+3z=14$.
+</div>
+
+## Application: gradient descent (machine learning)
+
+To decrease a loss $L(w)$, move in the direction of steepest descent $-\nabla L$:
+
+$$w\leftarrow w-\eta\,\nabla L(w),$$
+
+where $\eta>0$ is the learning rate. Take $L=(w_1-1)^2+10w_2^2$, $\nabla L=(2(w_1-1),20w_2)$. Each step multiplies $w_2$ by $1-20\eta$ and $w_1-1$ by $1-2\eta$.
+
+- $\eta=0.05$ from $(0,1)$: one step reaches $(0.1,0)$. The $w_2$ component converges at once; $w_1$ is still slow.
+- $\eta=0.1$: $w_2$ is multiplied by $-1$ and oscillates $1,-1,1,\dots$ forever.
+
+Elongated level curves (coefficients 1 and 10) make $\eta$ hard to choose; this is why methods such as momentum, Adam and Newton's method (lesson 11_04) exist.
+
+<!-- TODO Illustration: embed interactive_math/optimization/gradient_descent_demo.html (descending along the gradient). Checked 2026-12-03: no polyfill.io; the page is in English. -->
+
+## Exercises
+
+**Basic.**
+
+1. $f=xe^y$. Find $\nabla f(2,0)$ and $D_uf(2,0)$ for $u=(1,1)/\sqrt2$.
+2. $f=\ln(x^2+y^2)$. Find the direction and rate of fastest increase at $(1,1)$.
+
+<details markdown="1">
+<summary>Answers</summary>
+
+1. $\nabla f=(e^y,xe^y)=(1,2)$; $D_uf=3/\sqrt2$.
+2. $\nabla f=\big(\tfrac{2x}{x^2+y^2},\tfrac{2y}{x^2+y^2}\big)=(1,1)$; direction $(1,1)/\sqrt2$, rate $\sqrt2$.
+
+</details>
+
+**Intermediate.**
+
+3. Using the gradient of $F=x^2+y^2-z$, write the tangent plane of $z=x^2+y^2$ at $(1,1,2)$.
+4. At $(2,1)$, in which directions is $f=x^2-y^2$ (instantaneously) unchanged?
+{: start="3"}
+
+<details markdown="1">
+<summary>Answers</summary>
+
+3. $\nabla F=(2,2,-1)$: $2(x-1)+2(y-1)-(z-2)=0$, that is $z=2x+2y-2$.
+4. $\nabla f=(4,-2)$; the perpendicular directions are $\pm(1,2)/\sqrt5$.
+{: start="3"}
+
+</details>
+
+**Advanced.**
+
+5. Prove that $\nabla(fg)=f\nabla g+g\nabla f$.
+6. For $L(w)=\lambda w^2$ with $\lambda>0$, show that gradient descent converges to 0 from every starting point if and only if $0<\eta<1/\lambda$.
+{: start="5"}
+
+<details markdown="1">
+<summary>Hints</summary>
+
+5. Apply the product rule to each partial derivative.
+6. $w_{k+1}=(1-2\eta\lambda)w_k$, so $w_k=(1-2\eta\lambda)^kw_0\to0$ if and only if $\lvert1-2\eta\lambda\rvert<1$, that is $0<\eta<1/\lambda$.
+{: start="5"}
+
+</details>
+
+## Summary
+
+<div class="content-box summary-box textbook-block" markdown="1">
+- $D_uf=\nabla f\cdot u=\lVert\nabla f\rVert\cos\theta$.
+- The gradient points in the direction of fastest increase, its length is that rate, and it is perpendicular to level curves.
+- A level surface $F=c$ has normal $\nabla F$.
+- Gradient descent: $w\leftarrow w-\eta\nabla L$; too large an $\eta$ causes oscillation or divergence.
+</div>
