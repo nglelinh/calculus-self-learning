@@ -108,9 +108,7 @@ $$\forall\varepsilon>0\ \exists\delta>0\ \forall x,y\in I:\ \lvert x-y\rvert<\de
 
 ## Minh hoạ
 
-<!-- TODO Minh hoạ (dùng lại theo PLAN.md, không gọi polyfill.io, đã kiểm tra 03/12/2026): interactive_math/calculus/continuity_uniform_continuity_demo.html (so sánh liên tục và liên tục đều, điểm thử x0). Chép vào interactives/chapter01/ rồi nhúng bằng include interactive-frame.html. -->
-
-Minh hoạ so sánh liên tục và liên tục đều sẽ được nhúng ở đây.
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Liên tục và liên tục đều" description="Chọn 1/x và xem δ lớn nhất sụt về 0 khi a tiến về 0 (đồ thị bên phải)." height="760px" %}
 
 ## Ứng dụng
 

@@ -101,10 +101,7 @@ Suppose the limit were $L$. Take $\varepsilon=1$. For any $\delta>0$ the points 
 
 ## Interactive
 
-<!-- TODO Minh hoạ (reuse per PLAN.md, no polyfill.io, checked 2026-12-03): interactive_math/calculus/continuity_uniform_continuity_demo.html (ε–δ, test point x0). Copy into interactives/chapter01/ and embed with include interactive-frame.html. -->
-<!-- TODO Minh hoạ (reuse per PLAN.md, no polyfill.io, checked 2026-12-03): interactive_math/real-analysis/continuity_differentiability.html (ε–δ, optimal δ). -->
-
-An ε–δ interactive will be embedded here: shrink $\varepsilon$ and watch the largest admissible $\delta$.
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Finding δ for a given ε" description="Shrink ε and watch the largest admissible δ (UI in Vietnamese)." height="760px" %}
 
 ## Short video
 

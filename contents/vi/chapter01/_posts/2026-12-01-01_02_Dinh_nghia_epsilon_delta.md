@@ -101,10 +101,7 @@ Giả sử giới hạn là $L$. Chọn $\varepsilon=1$. Với mọi $\delta>0$,
 
 ## Minh hoạ
 
-<!-- TODO Minh hoạ (dùng lại theo PLAN.md, không gọi polyfill.io, đã kiểm tra 03/12/2026): interactive_math/calculus/continuity_uniform_continuity_demo.html (ε–δ, điểm thử x0). Chép vào interactives/chapter01/ rồi nhúng bằng include interactive-frame.html. -->
-<!-- TODO Minh hoạ (dùng lại theo PLAN.md, không gọi polyfill.io, đã kiểm tra 03/12/2026): interactive_math/real-analysis/continuity_differentiability.html (ε–δ, tìm δ tối ưu). -->
-
-Minh hoạ ε–δ sẽ được nhúng ở đây: kéo $\varepsilon$ nhỏ dần và xem $\delta$ lớn nhất có thể chọn.
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Tìm δ cho một ε" description="Thu nhỏ ε và xem δ lớn nhất có thể chọn." height="760px" %}
 
 ## Video ngắn
 

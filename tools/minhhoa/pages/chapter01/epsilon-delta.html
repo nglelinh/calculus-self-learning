@@ -1,0 +1,65 @@
+<!--title:ε–δ: tìm δ cho một ε cho trước-->
+<div class="ctl">
+  <label>Hàm
+    <select id="f">
+      <option value="0">x²</option>
+      <option value="1">√x (x ≥ 0)</option>
+      <option value="2">1/x (x > 0)</option>
+      <option value="3">sin(1/x) với f(0) = 0</option>
+      <option value="4">hàm bậc thang (nhảy tại 1)</option>
+    </select></label>
+  <label>a <input type="range" id="a" min="0.05" max="3" step="0.01" value="1"><output id="a_v"></output></label>
+  <label>ε <input type="range" id="e" min="0.02" max="1.5" step="0.01" value="0.5"><output id="e_v"></output></label>
+  <label>δ <input type="range" id="d" min="0.002" max="1.5" step="0.002" value="0.3" data-d="3"><output id="d_v"></output></label>
+  <button id="best">δ lớn nhất</button>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> dải ngang vàng là $L\pm\varepsilon$ với $L=f(a)$, dải dọc xanh là $a\pm\delta$. δ đạt yêu cầu khi mọi điểm của đồ thị trong dải dọc đều nằm trong dải ngang (phần đồ thị tô xanh lá; phần đỏ là vi phạm). Thu nhỏ ε rồi tìm lại δ.</p>
+<p><b>Phải:</b> δ lớn nhất dùng được tại từng điểm $a$ khi giữ nguyên ε. Hàm <i>liên tục đều</i> khi đường này không sụt về 0: một δ dùng chung cho mọi $a$. Với $1/x$, δ tiến về 0 khi $a\to 0^+$, nên hàm liên tục nhưng không liên tục đều trên $(0,3]$. Với hàm bậc thang, tại $a=1$ không có δ nào.</p>
+</div>
+<script>
+const FS = [
+  {f: x => x * x, lo: -1, hi: 3.2, v: [-0.5, 3.2, -0.5, 9]},
+  {f: x => x >= 0 ? Math.sqrt(x) : NaN, lo: 0, hi: 3.2, v: [-0.3, 3.2, -0.3, 2]},
+  {f: x => x > 0 ? 1 / x : NaN, lo: 1e-6, hi: 3.2, v: [-0.2, 3.2, -0.5, 8]},
+  {f: x => x === 0 ? 0 : Math.sin(1 / x), lo: -0.5, hi: 3.2, v: [-0.3, 3.2, -1.5, 1.5]},
+  {f: x => x < 1 ? 0.5 : 1.5, lo: -1, hi: 3.2, v: [-0.3, 3.2, -0.3, 2]},
+];
+const P = new Plot('cv'), Q = new Plot('cv2', {xlabel: 'a', ylabel: 'δ lớn nhất'});
+// largest δ with |f(x) − f(a)| < ε for all x in the domain with |x − a| < δ
+function deltaMax(F, a, e) {
+  const L = F.f(a), cap = 1.5, n = 3000, h = cap / n;
+  for (let i = 1; i <= n; i++) {
+    for (const x of [a - i * h, a + i * h]) {
+      if (x < F.lo || x > F.hi) continue;
+      const y = F.f(x); if (isFinite(y) && Math.abs(y - L) >= e) return (i - 1) * h;
+    }
+  }
+  return cap;
+}
+function draw() {
+  const F = FS[num('f')], a = num('a'), e = num('e'), d = num('d'), L = F.f(a);
+  P.view(...F.v); P.begin();
+  P.rect(P.xmin, L - e, P.xmax, L + e, {color: '#e3b341', fill: '#f6e05e', alpha: 0.3, stroke: false});
+  P.rect(a - d, P.ymin, a + d, P.ymax, {color: C.blue, fill: '#90cdf4', alpha: 0.3, stroke: false});
+  P.fn(F.f, {color: '#a0aec0', width: 2, a: F.lo, b: F.hi});
+  P.fn(x => Math.abs(F.f(x) - L) < e ? F.f(x) : NaN, {color: C.green, width: 3, a: Math.max(F.lo, a - d), b: Math.min(F.hi, a + d)});
+  P.fn(x => Math.abs(F.f(x) - L) >= e ? F.f(x) : NaN, {color: C.red, width: 3, a: Math.max(F.lo, a - d), b: Math.min(F.hi, a + d)});
+  P.dot(a, L, {color: C.ink});
+  const dm = deltaMax(F, a, e), ok = d <= dm + 1e-9;
+  Q.view(0, 3.2, 0, 1.6); Q.begin();
+  const pts = []; for (let i = 1; i <= 160; i++) { const x = 3.2 * i / 160; if (x >= F.lo) pts.push([x, deltaMax(F, x, e)]); }
+  Q.path(pts, {color: C.purple, width: 2.5});
+  Q.dot(a, dm, {color: ok ? C.green : C.red});
+  el('ro').innerHTML = `<span>f(a) = <b>${fmt(L, 4)}</b></span><span>δ lớn nhất tại a: <b>${fmt(dm, 4)}</b></span>` +
+    `<span>δ đang chọn: ${ok ? '<span class="ok">đạt</span>' : '<span class="bad">quá lớn, có điểm ra ngoài dải ε</span>'}</span>`;
+  draw.dm = dm;
+}
+el('best').onclick = () => { el('d').value = Math.max(0.002, Math.floor(draw.dm / 0.002) * 0.002); el('d').dispatchEvent(new Event('input')); };
+ui(draw);
+</script>

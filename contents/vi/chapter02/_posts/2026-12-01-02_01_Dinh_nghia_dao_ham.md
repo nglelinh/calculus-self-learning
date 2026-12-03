@@ -79,10 +79,7 @@ Chiều ngược lại sai.
 
 ## Minh hoạ
 
-<!-- TODO Minh hoạ (dùng lại theo PLAN.md, không gọi polyfill.io, đã kiểm tra 03/12/2026): interactive_math/calculus/differentiation.html (tiếp tuyến, chia đôi màn hình f và f'). Chép vào interactives/chapter02/ rồi nhúng bằng include interactive-frame.html. -->
-<!-- TODO Minh hoạ (dùng lại theo PLAN.md, không gọi polyfill.io, đã kiểm tra 03/12/2026): interactive_math/real-analysis/continuity_differentiability.html (thương sai phân với bước h). -->
-
-Minh hoạ tiếp tuyến và tỉ số sai phân sẽ được nhúng ở đây.
+{% include interactive-frame.html path="interactives/chapter02/derivative-tangent.html" title="Cát tuyến, tiếp tuyến và đồ thị f′" description="Kéo h về 0 để cát tuyến thành tiếp tuyến; đồ thị dưới là f′." height="800px" %}
 
 ## Video ngắn
 

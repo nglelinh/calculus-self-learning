@@ -108,9 +108,7 @@ Cantor's theorem is proved in chapter 7 and is the reason continuous functions o
 
 ## Interactive
 
-<!-- TODO Minh hoạ (reuse per PLAN.md, no polyfill.io, checked 2026-12-03): interactive_math/calculus/continuity_uniform_continuity_demo.html (continuity vs uniform continuity, test point x0). Copy into interactives/chapter01/ and embed with include interactive-frame.html. -->
-
-An interactive comparing continuity and uniform continuity will be embedded here.
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Continuity and uniform continuity" description="Pick 1/x and watch the largest δ drop to 0 as a → 0 (right panel; UI in Vietnamese)." height="760px" %}
 
 ## Applications
 

@@ -132,9 +132,7 @@ Range $[-1,3]$. The maximum 3 occurs when $3x-\pi=\tfrac\pi2+2k\pi$, i.e. $x=\tf
 
 ## Interactive
 
-<!-- TODO Minh hoạ (new, per PLAN.md): interactives/chapter00/graph-transform.html, sliders a, b, c, d in y = a f(bx + c) + d. Not yet in interactive_math. -->
-
-The "graph transformation" interactive is being built. Meanwhile, plot $y=\sin x$, $y=\sin(x-1)$, $y=\sin(2x)$, $y=2\sin x+1$ on the same axes (Desmos or GeoGebra) and compare with the table above.
+{% include interactive-frame.html path="interactives/chapter00/graph-transform.html" title="Graph transformations" description="Drag a, b, c, d in y = a·f(bx + c) + d and compare with the original graph (UI in Vietnamese)." height="700px" %}
 
 ## Short video
 

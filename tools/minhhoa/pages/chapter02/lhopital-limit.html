@@ -1,0 +1,44 @@
+<!--title:Quy tắc L'Hôpital: f/g và f′/g′ gần a-->
+<div class="ctl">
+  <label>Cặp hàm
+    <select id="f">
+      <option value="0">sin x và x, a = 0</option>
+      <option value="1">eˣ − 1 và x, a = 0</option>
+      <option value="2">1 − cos x và x², a = 0</option>
+      <option value="3">ln x và x − 1, a = 1</option>
+      <option value="4">x² − 4 và x − 2, a = 2</option>
+    </select></label>
+  <label>Phóng to quanh a <input type="range" id="z" min="0" max="3" step="0.05" value="0"><output id="z_v"></output></label>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p><b>Trái:</b> $f$ (xanh) và $g$ (cam) cùng bằng 0 tại $a$. Phóng to (mỗi nấc ×10) thì hai đồ thị gần như hai đường thẳng qua $(a,0)$ với hệ số góc $f'(a)$ và $g'(a)$, nên $f/g$ gần bằng $f'(a)/g'(a)$.</p>
+<p><b>Phải:</b> tỉ số $f(x)/g(x)$ (tím) và $f'(x)/g'(x)$ (xanh lá) gần $a$. Hai đường khác nhau, nhưng cùng tiến tới một giới hạn: đó là nội dung của quy tắc L'Hôpital. Với cặp $1-\cos x$ và $x^2$, $f'/g'$ vẫn có dạng $0/0$; áp dụng thêm một lần nữa.</p>
+</div>
+<script>
+const FS = [
+  {f: Math.sin, g: x => x, fp: Math.cos, gp: x => 1, a: 0, L: 1},
+  {f: x => Math.exp(x) - 1, g: x => x, fp: Math.exp, gp: x => 1, a: 0, L: 1},
+  {f: x => 1 - Math.cos(x), g: x => x * x, fp: Math.sin, gp: x => 2 * x, a: 0, L: 0.5},
+  {f: Math.log, g: x => x - 1, fp: x => 1 / x, gp: x => 1, a: 1, L: 1},
+  {f: x => x * x - 4, g: x => x - 2, fp: x => 2 * x, gp: x => 1, a: 2, L: 4},
+];
+const P = new Plot('cv'), Q = new Plot('cv2', {ylabel: 'tỉ số'});
+function draw() {
+  const F = FS[num('f')], a = F.a, s = 1.5 * Math.pow(10, -num('z'));
+  P.view(a - s, a + s, -s * 2.2, s * 2.2); P.begin();
+  P.fn(F.f, {color: C.blue, width: 2.5}); P.fn(F.g, {color: C.orange, width: 2.5});
+  P.dot(a, 0, {color: C.ink});
+  Q.view(a - 1.5, a + 1.5, F.L - 1.2, F.L + 1.2); Q.begin();
+  Q.hline(F.L, {color: C.gray, width: 1, dash: [4, 4]});
+  Q.fn(x => Math.abs(x - a) < 1e-9 ? NaN : F.f(x) / F.g(x), {color: C.purple, width: 2.5});
+  Q.fn(x => Math.abs(x - a) < 1e-9 ? NaN : F.fp(x) / F.gp(x), {color: C.green, width: 2.5, dash: [6, 4]});
+  const x = a + s / 3;
+  el('ro').innerHTML = `<span>Tại x = a + ${fmt(s / 3, 5)}:</span><span>f/g = <b>${fmt(F.f(x) / F.g(x), 6)}</b></span><span>f′/g′ = <b>${fmt(F.fp(x) / F.gp(x), 6)}</b></span><span>Giới hạn: <b>${fmt(F.L, 4)}</b></span>`;
+}
+ui(draw);
+</script>

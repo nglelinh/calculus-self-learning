@@ -1,0 +1,44 @@
+<!--title:Tốc độ liên quan: cái thang trượt-->
+<div class="ctl">
+  <label>Chiều dài thang L <input type="range" id="L" min="3" max="8" step="0.1" value="5"><output id="L_v"></output></label>
+  <label>Tốc độ kéo chân thang dx/dt <input type="range" id="v" min="0.1" max="2" step="0.05" value="0.5"><output id="v_v"></output> m/s</label>
+  <button id="play">Chạy</button><button class="alt" id="back">Về đầu</button>
+  <span class="hint">Kéo chân thang (chấm cam).</span>
+</div>
+<div class="grid2">
+  <canvas class="plot" id="cv"></canvas>
+  <canvas class="plot" id="cv2"></canvas>
+</div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Thang dài $L$ tựa vào tường: $x^2+y^2=L^2$. Đạo hàm hai vế theo thời gian: $2x\,\dfrac{dx}{dt}+2y\,\dfrac{dy}{dt}=0$, nên $\dfrac{dy}{dt}=-\dfrac{x}{y}\,\dfrac{dx}{dt}$.</p>
+<p>Chân thang đi đều, nhưng đỉnh thang rơi ngày càng nhanh (đồ thị bên phải): khi $y\to 0$, tỉ số $x/y$ tăng vô hạn. Mô hình này hỏng gần cuối, vì thực tế đỉnh thang rời khỏi tường trước đó.</p>
+</div>
+<script>
+const P = new Plot('cv', {equal: true, xlabel: 'x (m)', ylabel: 'y (m)'}), Q = new Plot('cv2', {xlabel: 'x (m)', ylabel: '|dy/dt| (m/s)'});
+let x = 1.5, timer = null;
+function draw() {
+  const L = num('L'), v = num('v'); x = clamp(x, 0.05, L - 0.01);
+  const y = Math.sqrt(L * L - x * x), dy = -x / y * v;
+  P.view(-0.5, 8.5, -0.5, 8.5); P.begin();
+  P.rect(-0.5, 0, 0, 8.5, {color: '#a0aec0', fill: '#cbd5e0', alpha: 0.6, stroke: false});
+  P.seg(0, y, x, 0, {color: '#8b5a2b', width: 6});
+  P.arrow(x, 0, x + v * 1.5, 0, {color: C.orange, width: 2.5});
+  P.arrow(0, y, 0, Math.max(0, y + dy * 1.5), {color: C.red, width: 2.5});
+  P.dot(x, 0, {color: C.orange, r: 7}); P.dot(0, y, {color: C.red, r: 6});
+  P.text(`x = ${fmt(x, 2)}`, x, 0, {dy: 18, align: 'center'}); P.text(`y = ${fmt(y, 2)}`, 0, y, {dx: 8});
+  Q.view(0, L, 0, Math.max(3, v * 6)); Q.begin();
+  Q.fn(s => s / Math.sqrt(L * L - s * s) * v, {color: C.red, width: 2.5, a: 0, b: L - 1e-3});
+  Q.hline(v, {color: C.orange, width: 1.5, dash: [5, 4]});
+  Q.dot(x, -dy, {color: C.red});
+  el('ro').innerHTML = `<span>dx/dt = <b>${fmt(v, 2)}</b> m/s</span><span>dy/dt = −(x/y)·dx/dt = <b>${fmt(dy, 3)}</b> m/s</span><span>Đỉnh thang rơi ${-dy > v ? '<b>nhanh hơn</b>' : '<b>chậm hơn</b>'} chân thang trượt</span>`;
+}
+draggable(P, () => [{x: x, y: 0, set: nx => { x = nx; }}], draw);
+el('play').onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; el('play').textContent = 'Chạy'; return; }
+  el('play').textContent = 'Dừng';
+  timer = setInterval(() => { x += num('v') * 0.03; if (x >= num('L') - 0.05) { clearInterval(timer); timer = null; el('play').textContent = 'Chạy'; } draw(); }, 30);
+};
+el('back').onclick = () => { x = 0.5; draw(); };
+ui(draw);
+</script>

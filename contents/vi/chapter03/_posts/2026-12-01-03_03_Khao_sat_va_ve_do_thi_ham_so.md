@@ -82,9 +82,7 @@ $f\'\'(x)=(x^3-3x)e^{-x^2/2}=x(x^2-3)e^{-x^2/2}$: đổi dấu tại $0$, $\pm\s
 
 ## Minh hoạ
 
-<!-- TODO Minh hoạ (xây mới theo PLAN.md): interactives/chapter03/curve-sketch.html, bảng biến thiên và đồ thị đồng bộ. Chưa có trong interactive_math. -->
-
-Minh hoạ "bảng biến thiên đồng bộ với đồ thị" đang được xây.
+{% include interactive-frame.html path="interactives/chapter03/curve-sketch.html" title="Bảng biến thiên và đồ thị" description="Kéo k để cực trị xuất hiện hay biến mất; bảng biến thiên cập nhật theo." height="760px" %}
 
 ## Ứng dụng
 

@@ -95,9 +95,7 @@ Hàm chẵn nên phía âm cho cùng giá trị. Giới hạn có vẻ là 1. B�
 
 ## Minh hoạ
 
-<!-- TODO Minh hoạ (xây mới theo PLAN.md): interactives/chapter01/limit-table.html, bảng số tiến tới a từ hai phía. Chưa có trong interactive_math. -->
-
-Minh hoạ "bảng giới hạn" đang được xây. Trong lúc chờ, hãy tự lập bảng cho $\dfrac{\sqrt{x+9}-3}{x}$ ở bài tập 1 bằng máy tính cầm tay.
+{% include interactive-frame.html path="interactives/chapter01/limit-table.html" title="Bảng giá trị tiến tới a" description="Chọn hàm, xem giá trị f(x) khi x tiến tới a từ hai phía." height="640px" %}
 
 ## Ứng dụng
 

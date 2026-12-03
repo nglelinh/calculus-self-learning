@@ -95,9 +95,7 @@ The function is even, so negative $x$ give the same values. The limit looks like
 
 ## Interactive
 
-<!-- TODO Minh hoạ (new, per PLAN.md): interactives/chapter01/limit-table.html, a table of values approaching a from both sides. Not yet in interactive_math. -->
-
-The "limit table" interactive is being built. Meanwhile, build the table for $\dfrac{\sqrt{x+9}-3}{x}$ in exercise 1 with a calculator.
+{% include interactive-frame.html path="interactives/chapter01/limit-table.html" title="A table of values approaching a" description="Pick a function and watch f(x) as x approaches a from both sides (UI in Vietnamese)." height="640px" %}
 
 ## Applications
 

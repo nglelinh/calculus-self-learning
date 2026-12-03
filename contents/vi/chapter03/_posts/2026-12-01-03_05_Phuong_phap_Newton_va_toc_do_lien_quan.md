@@ -81,7 +81,7 @@ Vì $f\'(r)\ne0$ và $f\',f\'\'$ liên tục, có $\delta>0$ để trên $[r-\de
 - Nghiệm bội ($f\'(r)=0$): vẫn hội tụ nhưng chỉ tuyến tính (bài tập 6).
 </div>
 
-<!-- TODO Minh hoạ: nhúng interactive_math/optimization/newtons_method_demo.html (đã kiểm tra: không dùng polyfill.io). Có thể dùng thêm optimization/newton_method_illustration.html. -->
+{% include interactive-frame.html path="interactives/chapter03/newton-method.html" title="Phương pháp Newton" description="Kéo x₀, tăng số bước và xem sai số giảm." height="700px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2.** Giải $x^3-2x-5=0$ với $x_0=2$: $f\'(x)=3x^2-2$.
@@ -116,7 +116,7 @@ $$\frac{dy}{dt}=-\frac xy\frac{dx}{dt}=-\frac34\cdot0.5=-0.375\ \text{m/s}.$$
 Đỉnh thang đi xuống với tốc độ 0.375 m/s. Khi $y\to0$ thì $\lvert dy/dt\rvert\to\infty$: mô hình không còn đúng khi đỉnh thang rời tường.
 </div>
 
-<!-- TODO Minh hoạ mới (chưa có trong interactive_math): ladder-related-rates. Kéo chân thang, hiển thị x, y, dx/dt, dy/dt theo thời gian thực. -->
+{% include interactive-frame.html path="interactives/chapter03/ladder-related-rates.html" title="Cái thang trượt" description="Bấm Chạy hoặc kéo chân thang; so dx/dt với dy/dt." height="700px" %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 4 (Bể hình nón).** Bể hình nón ngược có bán kính đáy 2 m và cao 4 m. Nước chảy vào với tốc độ 2 m³/phút. Khi mực nước cao 3 m, mực nước dâng nhanh bao nhiêu?

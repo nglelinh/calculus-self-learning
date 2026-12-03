@@ -79,10 +79,7 @@ The converse is false.
 
 ## Interactive
 
-<!-- TODO Minh hoạ (reuse per PLAN.md, no polyfill.io, checked 2026-12-03): interactive_math/calculus/differentiation.html (tangent line, split view of f and f'). Copy into interactives/chapter02/ and embed with include interactive-frame.html. -->
-<!-- TODO Minh hoạ (reuse per PLAN.md, no polyfill.io, checked 2026-12-03): interactive_math/real-analysis/continuity_differentiability.html (difference quotient with step h). -->
-
-An interactive on tangent lines and difference quotients will be embedded here.
+{% include interactive-frame.html path="interactives/chapter02/derivative-tangent.html" title="Secant, tangent and the graph of f′" description="Drag h to 0 to turn the secant into the tangent; the lower graph is f′ (UI in Vietnamese)." height="800px" %}
 
 ## Short video
 

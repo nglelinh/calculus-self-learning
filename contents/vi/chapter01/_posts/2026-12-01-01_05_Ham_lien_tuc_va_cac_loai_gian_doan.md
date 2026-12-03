@@ -106,9 +106,7 @@ Một số sách gộp điểm khử được vào loại một, vì ở đó ha
 
 ## Minh hoạ
 
-<!-- TODO Minh hoạ (dùng lại theo PLAN.md, không gọi polyfill.io, đã kiểm tra 03/12/2026): interactive_math/real-analysis/continuity_differentiability.html (ε–δ cho liên tục). Chép vào interactives/chapter01/ rồi nhúng bằng include interactive-frame.html. -->
-
-Minh hoạ về liên tục theo ε–δ sẽ được nhúng ở đây.
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Liên tục theo ε–δ" description="Chọn hàm bậc thang để thấy tại điểm gián đoạn không có δ nào." height="760px" %}
 
 ## Ứng dụng
 

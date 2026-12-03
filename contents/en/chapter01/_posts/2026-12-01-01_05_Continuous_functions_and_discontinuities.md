@@ -106,9 +106,7 @@ Some books count removable discontinuities as first kind, since both one-sided l
 
 ## Interactive
 
-<!-- TODO Minh hoạ (reuse per PLAN.md, no polyfill.io, checked 2026-12-03): interactive_math/real-analysis/continuity_differentiability.html (ε–δ for continuity). Copy into interactives/chapter01/ and embed with include interactive-frame.html. -->
-
-An interactive on ε–δ continuity will be embedded here.
+{% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Continuity via ε–δ" description="Pick the step function to see that no δ works at a jump (UI in Vietnamese)." height="760px" %}
 
 ## Applications
 

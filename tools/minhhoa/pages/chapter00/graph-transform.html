@@ -1,0 +1,36 @@
+<!--title:Biến đổi đồ thị y = a·f(bx + c) + d-->
+<div class="ctl">
+  <label>Hàm gốc f
+    <select id="f"><option value="sin">sin x</option><option value="sq">x²</option><option value="abs">|x|</option><option value="sqrt">√x</option><option value="exp">eˣ</option><option value="cube">x³</option></select></label>
+  <label>a <input type="range" id="a" min="-3" max="3" step="0.1" value="2"><output id="a_v"></output></label>
+  <label>b <input type="range" id="b" min="-3" max="3" step="0.1" value="1"><output id="b_v"></output></label>
+  <label>c <input type="range" id="c" min="-4" max="4" step="0.1" value="0"><output id="c_v"></output></label>
+  <label>d <input type="range" id="d" min="-4" max="4" step="0.1" value="1"><output id="d_v"></output></label>
+  <button class="alt" id="reset">Đặt lại</button>
+</div>
+<canvas class="plot lg" id="cv"></canvas>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Đường xám nhạt là đồ thị gốc $y=f(x)$, đường xanh là $y=a\,f(bx+c)+d$. Thứ tự đọc: dịch ngang theo $c$, co giãn ngang theo $b$, co giãn dọc theo $a$, rồi dịch dọc theo $d$.</p>
+<p>Thử: $b=2$ làm đồ thị co lại một nửa theo phương ngang; $a<0$ lật đồ thị qua trục hoành; $b<0$ lật qua trục tung. Điểm đỏ là ảnh của một điểm mốc trên đồ thị gốc.</p>
+</div>
+<script>
+const F = {sin: Math.sin, sq: x => x * x, abs: Math.abs, sqrt: x => x >= 0 ? Math.sqrt(x) : NaN, exp: Math.exp, cube: x => x * x * x};
+const MARK = {sin: [Math.PI / 2, 'π/2'], sq: [1, '1'], abs: [1, '1'], sqrt: [1, '1'], exp: [0, '0'], cube: [1, '1']};
+const NAME = {sin: 'sin', sq: '(·)²', abs: '|·|', sqrt: '√', exp: 'exp', cube: '(·)³'};
+const P = new Plot('cv', {xmin: -7, xmax: 7, ymin: -5, ymax: 5});
+function draw() {
+  const f = F[str('f')], a = num('a'), b = num('b'), c = num('c'), d = num('d');
+  P.begin();
+  P.fn(f, {color: '#a0aec0', width: 2, dash: [5, 4]});
+  P.fn(x => a * f(b * x + c) + d, {color: C.blue, width: 3});
+  const [m, mn] = MARK[str('f')];
+  const fm = f(m);
+  P.dot(m, fm, {color: '#a0aec0'});
+  if (b !== 0) { const xm = (m - c) / b; P.dot(xm, a * fm + d, {color: C.red}); P.arrow(m, fm, xm, a * fm + d, {color: C.red, width: 1, dash: [3, 3]}); }
+  el('ro').innerHTML = `Hàm đang vẽ: <b>y = ${fmt(a, 2)}·${NAME[str('f')]}(${fmt(b, 2)}x ${c >= 0 ? '+' : '−'} ${fmt(Math.abs(c), 2)}) ${d >= 0 ? '+' : '−'} ${fmt(Math.abs(d), 2)}</b>` +
+    (b !== 0 ? ` &nbsp; Điểm mốc x = ${mn} chuyển tới <b>x = ${fmt((m - c) / b, 2)}</b>, độ cao nhân ${fmt(a, 2)} rồi cộng ${fmt(d, 2)}` : ' &nbsp; <span class="bad">b = 0: hàm thành hằng số</span>');
+}
+el('reset').onclick = () => { [['a', 1], ['b', 1], ['c', 0], ['d', 0]].forEach(([k, v]) => el(k).value = v); el('a').dispatchEvent(new Event('input')); };
+ui(draw);
+</script>

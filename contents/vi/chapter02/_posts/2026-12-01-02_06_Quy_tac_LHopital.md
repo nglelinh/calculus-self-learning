@@ -91,9 +91,7 @@ Vậy khi $x\to\infty$: $\ln x\ll x^a\ll e^x$ (mọi lũy thừa dương thắng
 
 ## Minh hoạ
 
-<!-- TODO Minh hoạ (xây mới theo PLAN.md): interactives/chapter02/lhopital-limit.html, hai đồ thị f, g gần a và tỉ số f/g so với f'/g'. Chưa có trong interactive_math. -->
-
-Minh hoạ so sánh tỉ số $f/g$ với $f\'/g\'$ gần điểm $a$ đang được xây.
+{% include interactive-frame.html path="interactives/chapter02/lhopital-limit.html" title="f/g và f′/g′ gần a" description="Phóng to quanh a: f và g gần như hai đường thẳng." height="700px" %}
 
 ## Ứng dụng
 

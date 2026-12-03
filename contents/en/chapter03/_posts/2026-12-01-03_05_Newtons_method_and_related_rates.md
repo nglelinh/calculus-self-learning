@@ -81,7 +81,7 @@ Since $f\'(r)\ne0$ and $f\',f\'\'$ are continuous, there is $\delta>0$ with $\lv
 - Multiple root ($f\'(r)=0$): still converges, but only linearly (exercise 6).
 </div>
 
-<!-- TODO Illustration: embed interactive_math/optimization/newtons_method_demo.html (checked: does not use polyfill.io). optimization/newton_method_illustration.html could also be used. -->
+{% include interactive-frame.html path="interactives/chapter03/newton-method.html" title="Newton's method" description="Drag x₀, add steps and watch the error shrink (UI in Vietnamese)." height="700px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 2.** Solve $x^3-2x-5=0$ from $x_0=2$, with $f\'(x)=3x^2-2$.
@@ -116,7 +116,7 @@ $$\frac{dy}{dt}=-\frac xy\frac{dx}{dt}=-\frac34\cdot0.5=-0.375\ \text{m/s}.$$
 The top moves down at 0.375 m/s. As $y\to0$, $\lvert dy/dt\rvert\to\infty$: the model breaks down once the top leaves the wall.
 </div>
 
-<!-- TODO New illustration (not yet in interactive_math): ladder-related-rates. Drag the foot of the ladder; show x, y, dx/dt, dy/dt live. -->
+{% include interactive-frame.html path="interactives/chapter03/ladder-related-rates.html" title="The sliding ladder" description="Press Run or drag the foot of the ladder; compare dx/dt with dy/dt (UI in Vietnamese)." height="700px" %}
 
 <div class="textbook-example" markdown="1">
 **Example 4 (Conical tank).** An inverted conical tank has top radius 2 m and height 4 m. Water flows in at 2 m³/min. How fast is the water level rising when it is 3 m deep?

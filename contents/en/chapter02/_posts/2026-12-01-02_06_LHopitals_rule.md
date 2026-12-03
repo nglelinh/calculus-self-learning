@@ -91,9 +91,7 @@ Reduce to $\tfrac00$ or $\tfrac\infty\infty$:
 
 ## Interactive
 
-<!-- TODO Minh hoạ (new, per PLAN.md): interactives/chapter02/lhopital-limit.html, the graphs of f and g near a and the ratio f/g compared with f'/g'. Not yet in interactive_math. -->
-
-An interactive comparing $f/g$ with $f\'/g\'$ near $a$ is being built.
+{% include interactive-frame.html path="interactives/chapter02/lhopital-limit.html" title="f/g and f′/g′ near a" description="Zoom in at a: f and g look like two lines (UI in Vietnamese)." height="700px" %}
 
 ## Applications
 

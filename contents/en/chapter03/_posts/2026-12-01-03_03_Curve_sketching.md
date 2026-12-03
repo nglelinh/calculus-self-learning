@@ -82,9 +82,7 @@ $f\'\'(x)=(x^3-3x)e^{-x^2/2}=x(x^2-3)e^{-x^2/2}$: sign changes at $0$, $\pm\sqrt
 
 ## Interactive
 
-<!-- TODO Minh hoạ (new, per PLAN.md): interactives/chapter03/curve-sketch.html, variation table synchronised with the graph. Not yet in interactive_math. -->
-
-An interactive linking the variation table to the graph is being built.
+{% include interactive-frame.html path="interactives/chapter03/curve-sketch.html" title="Variation table and graph" description="Drag k to create or remove extrema; the variation table follows (UI in Vietnamese)." height="760px" %}
 
 ## Applications
 

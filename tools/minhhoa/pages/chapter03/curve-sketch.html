@@ -1,0 +1,64 @@
+<!--title:Khảo sát hàm số: bảng biến thiên và đồ thị-->
+<div class="ctl">
+  <label>Họ hàm
+    <select id="f"><option value="0">x³ − kx</option><option value="1">x⁴ − kx²</option><option value="2">x/(x² + k)</option><option value="3">x·e^(−kx)</option></select></label>
+  <label>k <input type="range" id="k" min="-2" max="4" step="0.05" value="3"><output id="k_v"></output></label>
+  <label>x đang xét <input type="range" id="x" min="-3" max="3" step="0.01" value="-0.4"><output id="x_v"></output></label>
+</div>
+<canvas class="plot sm" id="cv"></canvas>
+<div style="overflow-x:auto;margin-top:6px"><table class="t" id="bbt"></table></div>
+<div class="readout" id="ro"></div>
+<div class="note">
+<p>Bảng biến thiên và đồ thị được tính cùng lúc. Chấm đỏ là cực trị ($f'=0$ và đổi dấu), chấm tím là điểm uốn ($f''$ đổi dấu). Kéo k để thấy cực trị xuất hiện hay biến mất: với $x^3-kx$, khi $k\le 0$ thì $f'\ge 0$ và hàm luôn đồng biến.</p>
+<p>Kéo "x đang xét" (hoặc kéo chấm đen): dấu của $f'$ cho biết đồ thị đi lên hay đi xuống, dấu của $f''$ cho biết đồ thị lõm lên hay lõm xuống.</p>
+</div>
+<script>
+const FS = [
+  {f: (x, k) => x * x * x - k * x, v: [-3, 3, -6, 6]},
+  {f: (x, k) => x ** 4 - k * x * x, v: [-2.5, 2.5, -5, 5]},
+  {f: (x, k) => x / (x * x + k), v: [-3, 3, -2, 2]},
+  {f: (x, k) => x * Math.exp(-k * x), v: [-3, 3, -3, 3]},
+];
+const P = new Plot('cv');
+const d1 = (f, x) => (f(x + 1e-4) - f(x - 1e-4)) / 2e-4, d2 = (f, x) => (f(x + 1e-3) - 2 * f(x) + f(x - 1e-3)) / 1e-6;
+function roots(g, a, b) { // sign changes of g on [a,b], refined by bisection
+  const out = [], n = 1200; let px = a, pg = g(a);
+  for (let i = 1; i <= n; i++) {
+    const x = a + (b - a) * (i + 0.37) / n, gx = g(x);
+    if (isFinite(gx) && isFinite(pg) && pg * gx < 0 && Math.abs(gx - pg) < 50) {
+      let lo = px, hi = x; for (let j = 0; j < 40; j++) { const m = (lo + hi) / 2; if (g(lo) * g(m) <= 0) hi = m; else lo = m; } out.push((lo + hi) / 2);
+    }
+    px = x; pg = gx;
+  }
+  return out;
+}
+function draw() {
+  const F = FS[num('f')], k = num('k'), f = x => F.f(x, k), x0 = num('x');
+  P.view(...F.v); P.begin();
+  P.fn(f, {color: C.blue, width: 2.5});
+  const [a, b] = [F.v[0], F.v[1]];
+  const crit = roots(x => d1(f, x), a, b), infl = roots(x => d2(f, x), a, b);
+  crit.forEach(c => P.dot(c, f(c), {color: C.red}));
+  infl.forEach(c => P.dot(c, f(c), {color: C.purple, r: 4}));
+  const m = d1(f, x0);
+  if (isFinite(m)) P.seg(x0 - 0.5, f(x0) - 0.5 * m, x0 + 0.5, f(x0) + 0.5 * m, {color: C.orange, width: 2});
+  P.dot(x0, f(x0), {color: C.ink, r: 6});
+  // variation table on the window [a, b]
+  const pts = [a, ...crit, b];
+  let r1 = '<tr><th>x</th>', r2 = '<tr><th>f′</th>', r3 = '<tr><th>f</th>';
+  pts.forEach((p, i) => {
+    r1 += `<td style="text-align:center">${i === 0 ? fmt(a, 1) + ' …' : i === pts.length - 1 ? '… ' + fmt(b, 1) : fmt(p, 3)}</td>`;
+    r2 += `<td style="text-align:center">${i === 0 || i === pts.length - 1 ? '' : '0'}</td>`;
+    r3 += `<td style="text-align:center">${fmt(f(p), 3)}</td>`;
+    if (i < pts.length - 1) {
+      const s = d1(f, (p + pts[i + 1]) / 2) > 0;
+      r1 += '<td></td>'; r2 += `<td style="text-align:center" class="${s ? 'ok' : 'bad'}">${s ? '+' : '−'}</td>`; r3 += `<td style="text-align:center;font-size:18px" class="${s ? 'ok' : 'bad'}">${s ? '↗' : '↘'}</td>`;
+    }
+  });
+  el('bbt').innerHTML = r1 + '</tr>' + r2 + '</tr>' + r3 + '</tr>';
+  const s2 = d2(f, x0);
+  el('ro').innerHTML = `<span>Tại x = ${fmt(x0, 2)}:</span><span>f′ = <b>${fmt(m, 3)}</b> (${m > 0 ? 'đồ thị đi lên' : 'đồ thị đi xuống'})</span><span>f″ = <b>${fmt(s2, 3)}</b> (${s2 > 0 ? 'lõm lên' : 'lõm xuống'})</span><span>Cực trị: <b>${crit.length}</b>, điểm uốn: <b>${infl.length}</b></span>`;
+}
+draggable(P, () => [{x: num('x'), y: FS[num('f')].f(num('x'), num('k')), set: x => { el('x').value = clamp(x, -3, 3); el('x').dispatchEvent(new Event('input')); }}], () => {});
+ui(draw);
+</script>
