@@ -38,3 +38,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `curl_circulation_square.py` | `CurlCirculationSquare` | `curl-circulation-square.mp4` (vi, 3:05, có lời), `curl-circulation-square-en.mp4` (en, 2:19, không lời) | 14_01 |
 | `stokes_soap_film.py` | `StokesSoapFilm` | `stokes-soap-film.mp4` (1:57, không lời) | 15_04 |
 | `jacobian_area_scaling.py` | `JacobianAreaScaling` | `jacobian-area-scaling.mp4` (1:48, không lời) | 13_03 |
+| `why_sin_prime_is_cos.py` | `WhySinPrimeIsCos` | `why-sin-prime-is-cos.mp4` (1:57, không lời) | 02_02 |

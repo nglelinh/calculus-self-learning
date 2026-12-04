@@ -105,9 +105,7 @@ Table of derivatives (the remaining rows are proved in lesson 02_03):
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 2): why-sin-prime-is-cos. The velocity of uniform circular motion gives (sin t)' = cos t. Render on the Mac, then embed with include reel.html src="why-sin-prime-is-cos.mp4". -->
-
-The "why the derivative of sine is cosine" video will be added.
+{% include reel.html src="why-sin-prime-is-cos.mp4" caption="Why the derivative of sin is cos: the velocity of a point in uniform circular motion; its vertical part is cos t (silent video, about 2 minutes)." %}
 
 ## Applications
 

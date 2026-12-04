@@ -105,9 +105,7 @@ Bảng đạo hàm (các dòng còn lại chứng minh ở bài 02_03):
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 2): why-sin-prime-is-cos. Vận tốc của điểm chuyển động tròn đều cho ra (sin t)' = cos t. Render trên Mac, rồi nhúng bằng include reel.html src="why-sin-prime-is-cos.mp4". -->
-
-Video "vì sao đạo hàm của sin là cos" sẽ được bổ sung.
+{% include reel.html src="why-sin-prime-is-cos.mp4" caption="Vì sao đạo hàm của sin là cos: vận tốc của điểm chuyển động tròn đều, phần dọc của vận tốc là cos t (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 
