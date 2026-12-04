@@ -63,7 +63,7 @@ Các dao động quanh $1.5$ nhỏ dần vì các số hạng nhỏ dần.
 
 {% include interactive-frame.html path="interactives/chapter07/rearrangement.html" title="Sắp xếp lại để được tổng L" description="Chọn L, thuật toán tham lam đưa tổng riêng về L." height="700px" %}
 
-<!-- REEL: riemann-rearrangement. Tổng riêng nhảy qua lại quanh mục tiêu L; đổi L thì cùng các số hạng hội tụ đến số khác. -->
+{% include reel.html src="riemann-rearrangement.mp4" caption="Sắp xếp lại chuỗi điều hoà đan dấu: tổng riêng nhảy qua lại quanh mục tiêu L; đổi L thì cùng các số hạng hội tụ đến số khác (video không lời, khoảng 1 phút 50 giây)." %}
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 2 (Dirichlet).** Nếu $\sum a_n$ hội tụ tuyệt đối thì mọi cách sắp xếp lại đều hội tụ và có cùng tổng.
