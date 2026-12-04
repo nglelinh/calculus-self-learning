@@ -60,6 +60,10 @@ $$\frac{\text{outward flux}}{\text{area}}\to P_x+Q_y=\operatorname{div}F\quad(h\
 
 Similarly the **circulation** (the total tangential component along the boundary, counter-clockwise) is $\big[Q(a+\tfrac h2,b)-Q(a-\tfrac h2,b)\big]h-\big[P(a,b+\tfrac h2)-P(a,b-\tfrac h2)\big]h\approx(Q_x-P_y)h^2$. Positive div: a source; negative div: a sink; nonzero curl: a swirl. Lesson 14_05 turns these approximations into an identity (Green's theorem).
 
+**Illustration: curl as circulation on a small square**
+
+{% include reel.html src="curl-circulation-square-en.mp4" caption="A glowing dot goes once around a small square, adding up the part of F along the path on each edge; as the square shrinks, the ratio circulation / area approaches $\operatorname{curl}F=\partial Q/\partial x-\partial P/\partial y$ (silent video, about 2 minutes 17 seconds)." %}
+
 ## Two identities
 
 <div class="textbook-theorem" markdown="1">

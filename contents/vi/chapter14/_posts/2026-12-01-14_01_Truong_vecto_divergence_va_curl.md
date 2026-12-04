@@ -60,6 +60,10 @@ $$\frac{\text{thông lượng ra}}{\text{diện tích}}\to P_x+Q_y=\operatorname
 
 Tương tự, **lưu thông** (tổng thành phần tiếp tuyến dọc biên, đi ngược chiều kim đồng hồ) là $\big[Q(a+\tfrac h2,b)-Q(a-\tfrac h2,b)\big]h-\big[P(a,b+\tfrac h2)-P(a,b-\tfrac h2)\big]h\approx(Q_x-P_y)h^2$. Div dương: nguồn; div âm: điểm hút; curl khác 0: xoáy. Bài 14_05 biến các xấp xỉ này thành đẳng thức (định lý Green).
 
+**Minh hoạ: curl là lưu thông trên một ô nhỏ**
+
+{% include reel.html src="curl-circulation-square.mp4" caption="Cho một chấm sáng đi một vòng quanh hình vuông nhỏ và cộng phần của F theo hướng đi trên từng cạnh; thu nhỏ ô thì tỉ số lưu thông / diện tích tiến tới $\operatorname{curl}F=\partial Q/\partial x-\partial P/\partial y$ (video không lời, khoảng 2 phút 17 giây)." %}
+
 ## Hai đồng nhất thức
 
 <div class="textbook-theorem" markdown="1">
