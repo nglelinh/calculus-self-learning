@@ -110,9 +110,7 @@ Equivalences as $x\to0$ that follow from the above:
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 1): squeeze-sinx-over-x. Squeeze sin x / x between two areas on the unit circle. Render on the Mac, then embed with include reel.html src="squeeze-sinx-over-x.mp4". -->
-
-A video on squeezing $\sin x/x$ between two areas will be added.
+{% include reel.html src="squeeze-sinx-over-x.mp4" caption="Squeezing sin x / x: three nested areas on the unit circle give cos x < sin x / x < 1, and both ends of the squeeze go to 1 as x → 0 (silent video, about 2 minutes)." %}
 
 ## Applications
 

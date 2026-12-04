@@ -110,9 +110,7 @@ Các tương đương khi $x\to0$ suy ra từ phần trên:
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 1): squeeze-sinx-over-x. Kẹp sin x / x giữa hai diện tích trên đường tròn đơn vị. Render trên Mac, rồi nhúng bằng include reel.html src="squeeze-sinx-over-x.mp4". -->
-
-Video về cách kẹp $\sin x/x$ giữa hai diện tích sẽ được bổ sung.
+{% include reel.html src="squeeze-sinx-over-x.mp4" caption="Kẹp sin x / x: ba diện tích trên đường tròn đơn vị lồng nhau cho cos x < sin x / x < 1, cả hai đầu kẹp cùng về 1 khi x → 0 (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 
