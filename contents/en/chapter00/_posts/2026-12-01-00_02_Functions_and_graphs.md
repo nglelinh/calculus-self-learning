@@ -136,9 +136,7 @@ Range $[-1,3]$. The maximum 3 occurs when $3x-\pi=\tfrac\pi2+2k\pi$, i.e. $x=\tf
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 0): graph-transform. A sine graph is shifted, compressed and composed with other functions; each transformation is a glowing "knob" driving the curve. Render on the Mac, then embed with include reel.html src="graph-transform.mp4". -->
-
-A short video on graph transformations will be added.
+{% include reel.html src="graph-transform.mp4" caption="Graph transformations y = a·f(b(x − c)) + d: knobs a, b, c, d shift and stretch the sine graph, then function composition through two machines in a row (silent video, about 2 minutes 20 seconds)." %}
 
 ## Applications
 

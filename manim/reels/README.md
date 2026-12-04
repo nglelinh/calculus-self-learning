@@ -42,3 +42,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `optimal_can.py` | `OptimalCan` | `optimal-can.mp4` (1:58, không lời) | 03_04 |
 | `mean_value_theorem.py` | `MeanValueTheorem` | `mean-value-theorem.mp4` (1:52, không lời) | 02_05 |
 | `squeeze_sinx_over_x.py` | `SqueezeSinxOverX` | `squeeze-sinx-over-x.mp4` (2:02, không lời) | 01_04 |
+| `graph_transform.py` | `GraphTransform` | `graph-transform.mp4` (2:20, không lời) | 00_02 |
