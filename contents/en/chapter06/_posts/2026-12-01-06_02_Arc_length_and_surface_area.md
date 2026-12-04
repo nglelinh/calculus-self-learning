@@ -94,9 +94,7 @@ $$S=2\pi\int_a^bf(x)\sqrt{1+f'(x)^2}\,dx .$$
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 6): arc-length-polyline. Polygonal paths with 4, 16, 64 pieces approach the arc length, with a cycloid as well. Render on the Mac, then embed with include reel.html src="arc-length-polyline.mp4". -->
-
-The "Arc length from polygons" video will be added.
+{% include reel.html src="arc-length-polyline.mp4" caption="Arc length by polygonal paths: a rolling wheel draws a cycloid, polygonal paths with 4, 16, 64 pieces hug the curve, and a small right triangle gives Δs = √(Δx² + Δy²) (silent video, about 1 minute 59 seconds)." %}
 
 ## Applications
 

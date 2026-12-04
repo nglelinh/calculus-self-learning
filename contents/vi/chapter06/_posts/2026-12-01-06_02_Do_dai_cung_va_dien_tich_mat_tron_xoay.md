@@ -94,9 +94,7 @@ $$S=2\pi\int_a^bf(x)\sqrt{1+f'(x)^2}\,dx .$$
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 6): arc-length-polyline. Đường gấp khúc 4, 16, 64 đoạn dần thành độ dài cung, kèm đường cycloid. Render trên Mac, sau đó nhúng bằng include reel.html src="arc-length-polyline.mp4". -->
-
-Video "Độ dài cung từ đường gấp khúc" sẽ được bổ sung.
+{% include reel.html src="arc-length-polyline.mp4" caption="Độ dài cung bằng đường gấp khúc: bánh xe lăn vẽ cycloid, đường gấp khúc 4, 16, 64 đoạn dần khít đường cong, tam giác vuông nhỏ cho Δs = √(Δx² + Δy²) (video không lời, khoảng 1 phút 59 giây)." %}
 
 ## Ứng dụng
 
