@@ -49,7 +49,7 @@ The boundary consists of: the bottom $y=g_1(x)$ from $a$ to $b$, giving $\int_a^
 Writing $D$ as type II and arguing the same way (now the right boundary goes up and the left one goes down) gives $\oint_CQ\,dy=\iint_DQ_x\,dA$. Add the two identities. More general regions are cut into such pieces; the integrals along the cuts are traversed twice in opposite directions and cancel.
 </div>
 
-<!-- REEL (PLAN.md, chapter 14): green-theorem-cancellation. A grid of small circulation loops; the inner edges cancel and only the outer loop remains. Render on the Mac, then embed with include reel.html src="green-theorem-cancellation.mp4". -->
+{% include reel.html src="green-theorem-cancellation.mp4" caption="Green's theorem: cancellation of inner edges. A grid of small loops, where the shared edge of two neighbouring cells is traversed in opposite directions and cancels, leaving only the outer loop; a staircase grid approximates a disk (silent video, about 1 minute 41 seconds)." %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $\oint_Cx^4\,dx+xy\,dy$, where $C$ is the triangle $(0,0)\to(1,0)\to(0,1)\to(0,0)$. $Q_x-P_y=y$, so the integral is $\int_0^1\int_0^{1-x}y\,dy\,dx=\int_0^1\tfrac{(1-x)^2}2\,dx=\tfrac16$, shorter than computing three edges.
