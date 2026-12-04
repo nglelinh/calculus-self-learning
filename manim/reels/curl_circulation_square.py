@@ -35,6 +35,9 @@ S = {
         puzzle="Đố bạn: với F = (2y, −x), tỉ số lưu thông / diện tích\ncủa ô vuông nhỏ tiến tới số nào?",
         leg_rot="F = (−y, x)", leg_shear="F = (y, 0)", dir="hướng đi", projlab="F·dr",
         lg_dr="dr: hướng đi trên cạnh", lg_F="F: trường vectơ tại điểm đó", lg_p="phần của F theo hướng đi (F·dr)",
+        hook_bot="Ba bánh xe quay cùng chiều, cùng tốc độ",
+        hook_ang="góc bánh xe",
+        loop_bot="Chấm sáng đi một vòng kín, ngược chiều kim đồng hồ",
         e1="cạnh 1 (đáy)", e2="cạnh 2 (phải)", e3="cạnh 3 (trên)", e4="cạnh 4 (trái)",
         circ="lưu thông ∮ F·dr", area="diện tích h²", ratio="lưu thông / diện tích",
         hlab="cạnh h",
@@ -60,6 +63,9 @@ S = {
         puzzle="Your turn: for F = (2y, −x), what number does the ratio\ncirculation / area of a small square approach?",
         leg_rot="F = (−y, x)", leg_shear="F = (y, 0)", dir="path", projlab="F·dr",
         lg_dr="dr: direction of travel along the edge", lg_F="F: the vector field at that point", lg_p="part of F along the path (F·dr)",
+        hook_bot="The three wheels spin the same way,\nat the same speed",
+        hook_ang="wheel angle",
+        loop_bot="The glowing dot traces a closed loop, counter-clockwise",
         e1="edge 1 (bottom)", e2="edge 2 (right)", e3="edge 3 (top)", e4="edge 4 (left)",
         circ="circulation ∮ F·dr", area="area h²", ratio="circulation / area",
         hlab="side h",
@@ -211,6 +217,16 @@ class CurlCirculationSquare(Scene):
         self.beat("hook")
         self.play(FadeIn(ar), FadeIn(legend), run_time=0.8)
         self.add(pt, wh)
+
+        def hook_readout():
+            ang = np.degrees(curl(self.cur_M) / 2 * t.get_value())
+            line1 = Text(S["hook_bot"], font=FONT, font_size=28, color=WHITE, line_spacing=1.1)
+            if line1.width > 8.0:
+                line1.scale_to_fit_width(8.0)
+            line2 = Text(f"{S['hook_ang']} = {ang:+.0f}°", font=FONT, font_size=32, color=MAGENTA)
+            return VGroup(line1, line2).arrange(DOWN, buff=0.28).move_to([0, -4.2, 0])
+        hook_rd = always_redraw(hook_readout)
+        self.add(hook_rd)
         self.wait(6.0)
 
         # ---------------- đi một vòng kín quanh hình vuông ----------------
@@ -218,7 +234,13 @@ class CurlCirculationSquare(Scene):
         self.swap(S["loop"])
         H = 2.2
         sq = self.square_outline(H, WHITE, 0.35)
-        self.play(Create(sq), run_time=1.2)
+        hook_rd.clear_updaters()
+        loop_bot = Text(S["loop_bot"], font=FONT, font_size=28, color=spectral(0.85))
+        if loop_bot.width > 8.0:
+            loop_bot.scale_to_fit_width(8.0)
+        loop_bot.move_to([0, -4.2, 0])
+        self.play(FadeOut(hook_rd), run_time=0.4)
+        self.play(Create(sq), FadeIn(loop_bot), run_time=1.2)
         pts = self.square_pts(H)
         seg_len = [np.linalg.norm(pts[k + 1] - pts[k]) for k in range(4)]
         total = sum(seg_len)
@@ -250,6 +272,7 @@ class CurlCirculationSquare(Scene):
         self.swap(S["proj"])
         pen.clear_updaters()
         self.remove(pen, trail)
+        self.play(FadeOut(loop_bot), run_time=0.4)
         proj_grp = VGroup()
         pleg = VGroup(
             VGroup(Line(LEFT * 0.25, RIGHT * 0.25, color=WHITE, stroke_width=3),
@@ -276,10 +299,10 @@ class CurlCirculationSquare(Scene):
             # dr: mũi tên trắng mảnh, ngay trên cạnh, quanh q
             g.add(Arrow(q - tang * 0.4, q + tang * 0.4, buff=0, color=WHITE, stroke_width=3,
                         max_tip_length_to_length_ratio=0.3))
-            # F: từ điểm b0 lệch vào trong 0.55, song song cạnh
-            b0 = q + inward * 0.42 - tang * 0.45
-            F3 = F3 * 1.3
-            proj = proj * 1.3
+            # F nằm sát mép ngoài của cạnh, song song hướng đi
+            b0 = q - inward * 0.16 - tang * 0.45
+            F3 = F3 * 1.15
+            proj = proj * 1.15
             tipF = b0 + F3
             col_p = GOLD if proj > 0 else RED
             if abs(proj) > 1e-3:
@@ -452,7 +475,10 @@ class CurlCirculationSquare(Scene):
         self.wait(11.0)
 
         self.beat("puzzle")
-        self.swap(S["puzzle"], color=GOLD)
+        self.play(FadeOut(lines), run_time=0.7)
+        puz = para(S["puzzle"], size=32, color=GOLD, y=1.3, w=8.2)
+        self.play(FadeTransform(self.capt, puz), run_time=0.6)
+        self.capt = puz
         self.wait(10.0)
         self.beat("end")
 

@@ -62,7 +62,7 @@ Similarly the **circulation** (the total tangential component along the boundary
 
 **Illustration: curl as circulation on a small square**
 
-{% include reel.html src="curl-circulation-square-en.mp4" caption="A glowing dot goes once around a small square, adding up the part of F along the path on each edge; as the square shrinks, the ratio circulation / area approaches $\operatorname{curl}F=\partial Q/\partial x-\partial P/\partial y$ (silent video, about 2 minutes 17 seconds)." %}
+{% include reel.html src="curl-circulation-square-en.mp4" caption="A glowing dot goes once around a small square, adding up the part of F along the path on each edge; as the square shrinks, the ratio circulation / area approaches $\operatorname{curl}F=\partial Q/\partial x-\partial P/\partial y$ (silent video, about 2 minutes 19 seconds)." %}
 
 ## Two identities
 

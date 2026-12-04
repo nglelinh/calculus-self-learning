@@ -1,4 +1,4 @@
-"""Lời dẫn tiếng Việt cho reel curl_circulation_square.py (bài 14_01, video curl-circulation-square.mp4, khoảng 2 phút 20 giây).
+"""Lời dẫn tiếng Việt cho reel curl_circulation_square.py (bài 14_01, video curl-circulation-square.mp4, khoảng 2 phút 19 giây).
 
 Bản phát hành đầu là video không tiếng. File này để thu âm và ghép lời sau,
 không dùng khi dựng video. Mốc giây lấy từ dòng "BEAT <tên> <giây>" khi render.
@@ -13,30 +13,30 @@ BEATS = [
      "Vì sao chúng quay? Và làm sao đo được độ xoáy ở một điểm?"),
     (6.8, "loop",
      "Ta lấy một hình vuông nhỏ và cho một chấm sáng đi một vòng quanh biên, ngược chiều kim đồng hồ."),
-    (18.3, "proj",
+    (18.7, "proj",
      "Trên mỗi đoạn nhỏ của đường đi, trường F có thể đẩy xuôi hoặc đẩy ngược hướng đi. "
      "Ta chỉ cộng phần của F nằm theo hướng đi, tức là F chấm d r. Tổng cả vòng gọi là lưu thông."),
-    (29.0, "sides",
+    (29.8, "sides",
      "Chia vòng thành bốn cạnh. Cạnh đáy: đi sang phải, F cũng đẩy sang phải, góp một phần dương. "
      "Cạnh bên phải: đi lên, F đẩy lên. Cạnh trên: đi sang trái, F đẩy sang trái. Cạnh bên trái: đi xuống, F đẩy xuống. "
      "Cạnh nào cũng góp phần dương."),
-    (58.8, "oppose",
+    (59.6, "oppose",
      "Cộng bốn cạnh lại, ta được lưu thông quanh hình vuông. Ở đây lưu thông dương."),
-    (64.3, "deriv",
+    (65.1, "deriv",
      "Vì sao? Thành phần ngang P của trường đổi theo y, nên cạnh trên và cạnh dưới khác nhau. "
      "Thành phần dọc Q đổi theo x, nên hai cạnh trái phải khác nhau. "
      "Chênh lệch đó cho lưu thông xấp xỉ đạo hàm của Q theo x trừ đạo hàm của P theo y, nhân với diện tích ô."),
-    (73.2, "shrink",
+    (74.0, "shrink",
      "Giờ thu nhỏ hình vuông lại. Lưu thông giảm, diện tích cũng giảm, nhưng tỉ số lưu thông chia diện tích vẫn đứng yên ở hai."),
-    (91.4, "shear",
+    (92.2, "shear",
      "Đổi sang dòng trượt F bằng y, không. Dòng chảy thẳng, nhưng bánh xe vẫn quay, và quay ngược chiều."),
-    (100.1, "shear2",
+    (100.9, "shear2",
      "Đi quanh hình vuông: cạnh trên bị đẩy ngược hướng đi, cạnh dưới cũng bị đẩy ngược. "
      "Hai cạnh trái phải không góp gì. Lưu thông âm, và tỉ số bằng trừ một."),
-    (111.2, "summary",
+    (112.0, "summary",
      "Tóm lại: lưu thông quanh biên ô vuông cạnh h xấp xỉ Q x trừ P y, nhân h bình phương. "
      "Cho ô nhỏ dần, tỉ số lưu thông trên diện tích tiến tới curl F, bằng đạo hàm của Q theo x trừ đạo hàm của P theo y. "
      "Với trường xoáy, curl bằng hai. Với dòng trượt, curl bằng trừ một."),
-    (126.5, "puzzle",
+    (127.3, "puzzle",
      "Đố bạn: với F bằng hai y, trừ x, tỉ số lưu thông trên diện tích của ô vuông nhỏ tiến tới số nào? Để lại đáp án nhé."),
 ]
