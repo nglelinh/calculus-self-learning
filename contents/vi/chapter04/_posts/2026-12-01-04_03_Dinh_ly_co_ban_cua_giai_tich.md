@@ -90,9 +90,7 @@ $$\frac{d}{dx}\int_{u(x)}^{v(x)}f(t)\,dt=f\bigl(v(x)\bigr)v'(x)-f\bigl(u(x)\bigr
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 4): fundamental-theorem. Một đồ thị vận tốc; diện tích tích luỹ vẽ thành đồ thị quãng đường, độ dốc của đồ thị này bằng chiều cao của đồ thị vận tốc. Render trên Mac, sau đó nhúng bằng include reel.html src="fundamental-theorem.mp4". -->
-
-Video "Định lý cơ bản của giải tích" sẽ được bổ sung.
+{% include reel.html src="fundamental-theorem.mp4" caption="Định lý cơ bản của giải tích: đồ thị vận tốc, diện tích tích luỹ được vẽ thành đồ thị quãng đường, độ dốc của đồ thị này bằng chiều cao đồ thị vận tốc (video không lời, khoảng 1 phút 55 giây)." %}
 
 ## Ứng dụng
 
