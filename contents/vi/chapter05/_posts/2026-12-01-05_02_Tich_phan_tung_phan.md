@@ -76,9 +76,7 @@ dùng $\cos^2x=1-\sin^2x$. Suy ra $I_n=\dfrac{n-1}nI_{n-2}$. Với $I_0=\tfrac\p
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 5): integration-by-parts-picture. Công thức từng phần là hai hình chữ nhật chồng nhau trong mặt phẳng (u, v): diện tích ∫u dv cộng ∫v du bằng hiệu hai hình chữ nhật uv. Render trên Mac, sau đó nhúng bằng include reel.html src="integration-by-parts-picture.mp4". -->
-
-Video "Hình ảnh của tích phân từng phần" sẽ được bổ sung.
+{% include reel.html src="integration-by-parts-picture.mp4" caption="Tích phân từng phần bằng hình: trong mặt phẳng (u, v), diện tích ∫u dv cộng ∫v du bằng hiệu hai hình chữ nhật uv (video không lời, khoảng 1 phút 36 giây)." %}
 
 ## Ứng dụng
 

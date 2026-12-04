@@ -76,9 +76,7 @@ using $\cos^2x=1-\sin^2x$. Hence $I_n=\dfrac{n-1}nI_{n-2}$. With $I_0=\tfrac\pi2
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 5): integration-by-parts-picture. Integration by parts as two stacked rectangles in the (u, v) plane: the areas ∫u dv plus ∫v du equal the difference of the two uv rectangles. Render on the Mac, then embed with include reel.html src="integration-by-parts-picture.mp4". -->
-
-The "Picture of integration by parts" video will be added.
+{% include reel.html src="integration-by-parts-picture.mp4" caption="Integration by parts as a picture: in the (u, v) plane, the areas ∫u dv plus ∫v du equal the difference of the two uv rectangles (silent video, about 1 minute 36 seconds)." %}
 
 ## Applications
 

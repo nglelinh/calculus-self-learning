@@ -44,3 +44,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `squeeze_sinx_over_x.py` | `SqueezeSinxOverX` | `squeeze-sinx-over-x.mp4` (2:02, không lời) | 01_04 |
 | `graph_transform.py` | `GraphTransform` | `graph-transform.mp4` (2:20, không lời) | 00_02 |
 | `fundamental_theorem.py` | `FundamentalTheorem` | `fundamental-theorem.mp4` (1:55, không lời) | 04_03 |
+| `integration_by_parts_picture.py` | `IntegrationByPartsPicture` | `integration-by-parts-picture.mp4` (1:36, không lời) | 05_02 |
