@@ -130,12 +130,12 @@ class CurlCirculationSquare(Scene):
         print(f"BEAT {name} {self.renderer.time:.2f}", flush=True)
 
     def swap(self, new_text, color=WHITE, rt=0.5):
-        new = para(new_text, size=27, color=color, y=5.45, w=8.2)
+        new = para(new_text, size=30, color=color, y=5.45, w=8.2)
         self.play(FadeTransform(self.capt, new), run_time=rt)
         self.capt = new
 
     # ---------------------------------------------------- trường vectơ nền
-    def arrows(self, M, opacity=0.55):
+    def arrows(self, M, opacity=0.8):
         gr = VGroup()
         for x in np.linspace(-2.1, 2.1, 9):
             for y in np.linspace(-1.95, 1.95, 9):
@@ -147,7 +147,7 @@ class CurlCirculationSquare(Scene):
                 q = W((x, y))
                 ang = (np.arctan2(v[1], v[0]) + np.pi) / (2 * np.pi)
                 gr.add(Arrow(q, q + L * np.array([*v / n, 0]), buff=0, color=spectral(0.15 + 0.7 * ang),
-                             stroke_width=2.2, max_tip_length_to_length_ratio=0.35).set_opacity(opacity))
+                             stroke_width=3.8, max_tip_length_to_length_ratio=0.35).set_opacity(opacity))
         return gr
 
     def particles(self, t):
@@ -165,8 +165,8 @@ class CurlCirculationSquare(Scene):
                 q = expm2(M, s * 6.0 - 0.25) @ P0[i]
                 if abs(q[0]) > BX or abs(q[1]) > BY:
                     continue
-                gr.add(Line(W(q), W(p), color=spectral(0.45), stroke_width=2.2).set_opacity(0.55))
-                gr.add(Dot(W(p), radius=0.03, color=WHITE))
+                gr.add(Line(W(q), W(p), color=spectral(0.45), stroke_width=3.6).set_opacity(0.8))
+                gr.add(Dot(W(p), radius=0.045, color=WHITE))
             return gr
         return always_redraw(parts)
 
@@ -177,14 +177,14 @@ class CurlCirculationSquare(Scene):
             for c0 in WHEELS:
                 c = W(c0)
                 r = 0.30
-                gr.add(Circle(radius=r, color=MAGENTA, stroke_width=2.5).move_to(c))
+                gr.add(Circle(radius=r, color=MAGENTA, stroke_width=4.5).move_to(c))
                 gr.add(Circle(radius=r, stroke_width=0, fill_color=MAGENTA, fill_opacity=0.18).move_to(c))
                 for k in range(4):
                     d = np.array([np.cos(ang + k * np.pi / 2), np.sin(ang + k * np.pi / 2), 0])
-                    gr.add(Line(c - 0.0 * d, c + r * d, color="#f3c6ff", stroke_width=3))
+                    gr.add(Line(c - 0.0 * d, c + r * d, color="#f3c6ff", stroke_width=5))
                     tip = c + r * d
                     side = np.array([-d[1], d[0], 0]) * 0.07
-                    gr.add(Line(tip, tip - 0.09 * d + side, color="#f3c6ff", stroke_width=3))
+                    gr.add(Line(tip, tip - 0.09 * d + side, color="#f3c6ff", stroke_width=5))
                 gr.add(Dot(c, radius=0.045, color=WHITE))
             return gr
         return always_redraw(wh)
@@ -194,16 +194,16 @@ class CurlCirculationSquare(Scene):
         a = h / 2
         return [W((-a, -a)), W((a, -a)), W((a, a)), W((-a, a)), W((-a, -a))]
 
-    def square_outline(self, h, color=WHITE, opacity=0.35):
-        return VMobject().set_points_as_corners(self.square_pts(h)).set_stroke(color, 2.0, opacity)
+    def square_outline(self, h, color=WHITE, opacity=0.6):
+        return VMobject().set_points_as_corners(self.square_pts(h)).set_stroke(color, 3.5, opacity)
 
     def construct(self):
         add_bg(self)
         title = Text(S["title"], font=TITLE_FONT, font_size=42, color=GOLD)
         fitw(title, 8.3).move_to([0, 6.45, 0])
-        self.capt = para(S["hook"], size=27, y=5.45, w=8.2)
+        self.capt = para(S["hook"], size=30, y=5.45, w=8.2)
         self.add(title, self.capt)
-        box = Rectangle(width=2 * BX * SC, height=2 * BY * SC, stroke_color=DIM, stroke_width=1.2).move_to(OC)
+        box = Rectangle(width=2 * BX * SC, height=2 * BY * SC, stroke_color=DIM, stroke_width=2.2).move_to(OC)
         self.add(box)
 
         self.cur_M = ROT
@@ -213,7 +213,7 @@ class CurlCirculationSquare(Scene):
         ar = self.arrows(ROT)
         pt = self.particles(t)
         wh = self.wheels(t)
-        legend = Text(S["leg_rot"], font=FONT, font_size=26, color=spectral(0.2)).move_to([-2.35, 4.15, 0])
+        legend = Text(S["leg_rot"], font=FONT, font_size=29, color=spectral(0.2)).move_to([-2.35, 4.15, 0])
         self.beat("hook")
         self.play(FadeIn(ar), FadeIn(legend), run_time=0.8)
         self.add(pt, wh)
@@ -233,7 +233,7 @@ class CurlCirculationSquare(Scene):
         self.beat("loop")
         self.swap(S["loop"])
         H = 2.2
-        sq = self.square_outline(H, WHITE, 0.35)
+        sq = self.square_outline(H, WHITE, 0.6)
         hook_rd.clear_updaters()
         loop_bot = Text(S["loop_bot"], font=FONT, font_size=28, color=spectral(0.85))
         if loop_bot.width > 8.0:
@@ -253,13 +253,13 @@ class CurlCirculationSquare(Scene):
             return pts[k] + (pts[k + 1] - pts[k]) * f
 
         u = ValueTracker(0.0)
-        pen = glow_dot(pts[0], color=spectral(0.1), radius=0.04, halo=0.2)
+        pen = glow_dot(pts[0], color=spectral(0.1), radius=0.058, halo=0.27)
         pen.add_updater(lambda m: m.move_to(pos_u(u.get_value())))
-        trail = comet_trail(lambda s: pos_u(s), u, color=spectral(0.1), length=0.12, n=14)
+        trail = comet_trail(lambda s: pos_u(s), u, color=spectral(0.1), length=0.12, n=14, width=(7.0, 0.8))
         # cạnh đã đi sáng lên theo màu riêng
         lit = VGroup()
         for k in range(4):
-            seg = Line(pts[k], pts[k + 1], color=SIDE_COL[k], stroke_width=6)
+            seg = Line(pts[k], pts[k + 1], color=SIDE_COL[k], stroke_width=9)
             seg.add_updater(lambda m, k=k: self._lit_update(m, k, pts, cum, u))
             lit.add(seg)
         self.add(lit, trail, pen)
@@ -275,12 +275,12 @@ class CurlCirculationSquare(Scene):
         self.play(FadeOut(loop_bot), run_time=0.4)
         proj_grp = VGroup()
         pleg = VGroup(
-            VGroup(Line(LEFT * 0.25, RIGHT * 0.25, color=WHITE, stroke_width=3),
-                   Text(S["lg_dr"], font=FONT, font_size=25, color=WHITE)).arrange(RIGHT, buff=0.18),
-            VGroup(Line(LEFT * 0.25, RIGHT * 0.25, color=spectral(0.35), stroke_width=5),
-                   Text(S["lg_F"], font=FONT, font_size=25, color=spectral(0.35))).arrange(RIGHT, buff=0.18),
-            VGroup(Line(LEFT * 0.25, RIGHT * 0.25, color=GOLD, stroke_width=10).set_opacity(0.6),
-                   Text(S["lg_p"], font=FONT, font_size=25, color=GOLD)).arrange(RIGHT, buff=0.18),
+            VGroup(Line(LEFT * 0.25, RIGHT * 0.25, color=WHITE, stroke_width=5),
+                   Text(S["lg_dr"], font=FONT, font_size=28, color=WHITE)).arrange(RIGHT, buff=0.18),
+            VGroup(Line(LEFT * 0.25, RIGHT * 0.25, color=spectral(0.35), stroke_width=8),
+                   Text(S["lg_F"], font=FONT, font_size=28, color=spectral(0.35))).arrange(RIGHT, buff=0.18),
+            VGroup(Line(LEFT * 0.25, RIGHT * 0.25, color=GOLD, stroke_width=14).set_opacity(0.8),
+                   Text(S["lg_p"], font=FONT, font_size=28, color=GOLD)).arrange(RIGHT, buff=0.18),
         ).arrange(DOWN, buff=0.22, aligned_edge=LEFT)
         fitw(pleg, 7.8).move_to([0, -3.9, 0])
 
@@ -297,7 +297,7 @@ class CurlCirculationSquare(Scene):
             inward = np.array([-tang[1], tang[0], 0.0])
             g = VGroup()
             # dr: mũi tên trắng mảnh, ngay trên cạnh, quanh q
-            g.add(Arrow(q - tang * 0.4, q + tang * 0.4, buff=0, color=WHITE, stroke_width=3,
+            g.add(Arrow(q - tang * 0.4, q + tang * 0.4, buff=0, color=WHITE, stroke_width=5,
                         max_tip_length_to_length_ratio=0.3))
             # F nằm sát mép ngoài của cạnh, song song hướng đi
             b0 = q - inward * 0.16 - tang * 0.45
@@ -306,12 +306,12 @@ class CurlCirculationSquare(Scene):
             tipF = b0 + F3
             col_p = GOLD if proj > 0 else RED
             if abs(proj) > 1e-3:
-                g.add(Line(b0, b0 + tang * proj, color=col_p, stroke_width=12).set_opacity(0.55))
-            g.add(Arrow(b0, tipF, buff=0, color=spectral(0.35), stroke_width=5, max_tip_length_to_length_ratio=0.22))
+                g.add(Line(b0, b0 + tang * proj, color=col_p, stroke_width=16).set_opacity(0.75))
+            g.add(Arrow(b0, tipF, buff=0, color=spectral(0.35), stroke_width=8, max_tip_length_to_length_ratio=0.22))
             # đường gióng vuông góc từ đầu F xuống đường thẳng của dr
             foot = b0 + tang * proj
             if np.linalg.norm(tipF - foot) > 1e-3:
-                g.add(DashedLine(tipF, foot, color=DIM, stroke_width=1.5, dash_length=0.06))
+                g.add(DashedLine(tipF, foot, color=DIM, stroke_width=2.6, dash_length=0.06))
             return g
 
         for k, f, pause in [(0, 0.5, 4.0), (1, 0.5, 4.0)]:
@@ -335,7 +335,7 @@ class CurlCirculationSquare(Scene):
         rows = VGroup()
         labels = [S["e1"], S["e2"], S["e3"], S["e4"]]
         for k in range(4):
-            rows.add(Text(f"{labels[k]}:  {contribs[k]:+.2f}", font=FONT, font_size=26, color=SIDE_COL[k]))
+            rows.add(Text(f"{labels[k]}:  {contribs[k]:+.2f}", font=FONT, font_size=29, color=SIDE_COL[k]))
         rows.arrange(DOWN, buff=0.22, aligned_edge=LEFT)
         tot_lab = Text(f"{S['circ']} = {sum(contribs):+.2f}", font=FONT, font_size=28, color=WHITE)
         tab = VGroup(rows, tot_lab).arrange(DOWN, buff=0.3, aligned_edge=LEFT).move_to([0, -3.9, 0])
@@ -369,10 +369,10 @@ class CurlCirculationSquare(Scene):
             nrm = np.array([-mx, -my, 0.0])
             nrm = nrm / max(np.linalg.norm(nrm), 1e-9) * 0.5      # lệch vào trong ô vuông
             base = q + nrm
-            cmp_grp.add(Arrow(base, base + F3, buff=0, color=col, stroke_width=7, max_tip_length_to_length_ratio=0.25))
+            cmp_grp.add(Arrow(base, base + F3, buff=0, color=col, stroke_width=10, max_tip_length_to_length_ratio=0.25))
             comp = "P" if abs(my) > 0 else "Q"
             val = Fv[0] if abs(my) > 0 else Fv[1]
-            comp_rows.append(Text(f"{labels[k_side]}:  {comp} = {val:+.1f}", font=FONT, font_size=26, color=col))
+            comp_rows.append(Text(f"{labels[k_side]}:  {comp} = {val:+.1f}", font=FONT, font_size=29, color=col))
         comp_tab = VGroup(*comp_rows).arrange_in_grid(rows=2, cols=2, buff=(0.9, 0.25), col_alignments="ll")
         fitw(comp_tab, 7.6).move_to([0, -5.75, 0])
         self.play(FadeIn(cmp_grp), FadeOut(VGroup(rows, tot_lab)), FadeIn(comp_tab), run_time=0.8)
@@ -388,12 +388,12 @@ class CurlCirculationSquare(Scene):
             pass
         dyn_sides = VGroup()
         for k in range(4):
-            seg = Line(ORIGIN, RIGHT, color=SIDE_COL[k], stroke_width=6)
+            seg = Line(ORIGIN, RIGHT, color=SIDE_COL[k], stroke_width=9)
 
             def upd(m, k=k):
                 p = self.square_pts(h_tr.get_value())
                 m.put_start_and_end_on(p[k], p[k + 1])
-                m.set_stroke(SIDE_COL[k], 6)
+                m.set_stroke(SIDE_COL[k], 9)
             seg.add_updater(upd)
             dyn_sides.add(seg)
         for m in lit:
@@ -405,8 +405,8 @@ class CurlCirculationSquare(Scene):
             h = h_tr.get_value()
             c = sum(side_contribs(ROT, h))
             return VGroup(
-                Text(f"{S['hlab']} = {h:.2f}     {S['area']} = {h * h:.2f}", font=FONT, font_size=26, color=spectral(0.85)),
-                Text(f"{S['circ']} = {c:+.2f}", font=FONT, font_size=26, color=WHITE),
+                Text(f"{S['hlab']} = {h:.2f}     {S['area']} = {h * h:.2f}", font=FONT, font_size=29, color=spectral(0.85)),
+                Text(f"{S['circ']} = {c:+.2f}", font=FONT, font_size=29, color=WHITE),
                 Text(f"{S['ratio']} = {c / (h * h):+.2f}", font=FONT, font_size=30, color=GOLD),
             ).arrange(DOWN, buff=0.24, aligned_edge=LEFT).move_to([0, -3.9, 0])
         st = always_redraw(stats)
@@ -422,9 +422,9 @@ class CurlCirculationSquare(Scene):
             k = min(int(uu * 4), 3)
             f = uu * 4 - k
             return p[k] + (p[k + 1] - p[k]) * f
-        pen2 = glow_dot(pos_dyn(0), color=WHITE, radius=0.04, halo=0.2)
+        pen2 = glow_dot(pos_dyn(0), color=WHITE, radius=0.058, halo=0.27)
         pen2.add_updater(lambda m: m.move_to(pos_dyn(loop_u.get_value())))
-        trail2 = comet_trail(lambda s: pos_dyn(s), loop_u, color=spectral(0.1), length=0.1, n=14)
+        trail2 = comet_trail(lambda s: pos_dyn(s), loop_u, color=spectral(0.1), length=0.1, n=14, width=(7.0, 0.8))
         self.remove(pen, trail)
         self.add(trail2, pen2)
         self.play(h_tr.animate.set_value(0.8), loop_u.animate.set_value(3.0), run_time=14.0, rate_func=linear)
@@ -434,7 +434,7 @@ class CurlCirculationSquare(Scene):
         self.beat("shear")
         self.cur_M = SHEAR
         ar2 = self.arrows(SHEAR)
-        legend2 = Text(S["leg_shear"], font=FONT, font_size=26, color=spectral(0.2)).move_to(legend)
+        legend2 = Text(S["leg_shear"], font=FONT, font_size=29, color=spectral(0.2)).move_to(legend)
         self.play(FadeTransform(ar, ar2), FadeTransform(legend, legend2), run_time=1.2)
         ar = ar2
         self.swap(S["shear"])
@@ -442,8 +442,8 @@ class CurlCirculationSquare(Scene):
             h = h_tr.get_value()
             c = sum(side_contribs(SHEAR, h))
             return VGroup(
-                Text(f"{S['hlab']} = {h:.2f}     {S['area']} = {h * h:.2f}", font=FONT, font_size=26, color=spectral(0.85)),
-                Text(f"{S['circ']} = {c:+.2f}", font=FONT, font_size=26, color=WHITE),
+                Text(f"{S['hlab']} = {h:.2f}     {S['area']} = {h * h:.2f}", font=FONT, font_size=29, color=spectral(0.85)),
+                Text(f"{S['circ']} = {c:+.2f}", font=FONT, font_size=29, color=WHITE),
                 Text(f"{S['ratio']} = {c / (h * h):+.2f}", font=FONT, font_size=30, color=RED),
             ).arrange(DOWN, buff=0.24, aligned_edge=LEFT).move_to([0, -3.9, 0])
         st2 = always_redraw(stats_shear)
@@ -452,7 +452,7 @@ class CurlCirculationSquare(Scene):
         self.play(h_tr.animate.set_value(2.0), loop_u.animate.set_value(5.0), run_time=7.0, rate_func=linear)
         # 4 cạnh của dòng trượt: đáy -, phải 0, trên -, trái 0
         cs = side_contribs(SHEAR, 2.0)
-        srows = VGroup(*[Text(f"{labels[k]}:  {cs[k]:+.2f}", font=FONT, font_size=26, color=SIDE_COL[k] if abs(cs[k]) > 1e-9 else DIM)
+        srows = VGroup(*[Text(f"{labels[k]}:  {cs[k]:+.2f}", font=FONT, font_size=29, color=SIDE_COL[k] if abs(cs[k]) > 1e-9 else DIM)
                          for k in range(4)]).arrange_in_grid(rows=2, cols=2, buff=(0.8, 0.25), col_alignments="ll")
         fitw(srows, 8.0).move_to([0, -5.75, 0])
         self.beat("shear2")
@@ -489,4 +489,4 @@ class CurlCirculationSquare(Scene):
             return
         f = min((uu - cum[k]) / (cum[k + 1] - cum[k]), 1.0)
         m.put_start_and_end_on(pts[k], pts[k] + (pts[k + 1] - pts[k]) * f)
-        m.set_stroke(SIDE_COL[k], 6, 1.0)
+        m.set_stroke(SIDE_COL[k], 9, 1.0)
