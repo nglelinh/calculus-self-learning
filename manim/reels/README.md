@@ -40,3 +40,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `jacobian_area_scaling.py` | `JacobianAreaScaling` | `jacobian-area-scaling.mp4` (1:48, không lời) | 13_03 |
 | `why_sin_prime_is_cos.py` | `WhySinPrimeIsCos` | `why-sin-prime-is-cos.mp4` (1:57, không lời) | 02_02 |
 | `optimal_can.py` | `OptimalCan` | `optimal-can.mp4` (1:58, không lời) | 03_04 |
+| `mean_value_theorem.py` | `MeanValueTheorem` | `mean-value-theorem.mp4` (1:52, không lời) | 02_05 |

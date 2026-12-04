@@ -102,9 +102,7 @@ Lagrange là trường hợp riêng $g(x)=x$. Cauchy là chìa khoá chứng min
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 2, tuỳ chọn): mean-value-theorem. Một xe bắt buộc đạt vận tốc trung bình ở một lúc nào đó. Render trên Mac, rồi nhúng bằng include reel.html src="mean-value-theorem.mp4". -->
-
-Video về định lý giá trị trung bình (tuỳ chọn) sẽ được bổ sung.
+{% include reel.html src="mean-value-theorem.mp4" caption="Định lý giá trị trung bình: xe đi 120 km hết 2 giờ, có lúc đồng hồ chỉ đúng 60 km/h, nơi tiếp tuyến song song với cát tuyến (video không lời, khoảng 1 phút 52 giây)." %}
 
 ## Ứng dụng
 

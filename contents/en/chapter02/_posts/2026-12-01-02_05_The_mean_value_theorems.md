@@ -102,9 +102,7 @@ Lagrange is the special case $g(x)=x$. Cauchy is the key to proving L'Hôpital's
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 2, optional): mean-value-theorem. A car must hit its average speed at some moment. Render on the Mac, then embed with include reel.html src="mean-value-theorem.mp4". -->
-
-An (optional) video on the mean value theorem will be added.
+{% include reel.html src="mean-value-theorem.mp4" caption="The mean value theorem: a car covers 120 km in 2 hours, so at some moment the speedometer reads exactly 60 km/h, where the tangent is parallel to the secant (silent video, about 1 minute 52 seconds)." %}
 
 ## Applications
 
