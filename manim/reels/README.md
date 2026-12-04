@@ -46,3 +46,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `fundamental_theorem.py` | `FundamentalTheorem` | `fundamental-theorem.mp4` (1:55, không lời) | 04_03 |
 | `integration_by_parts_picture.py` | `IntegrationByPartsPicture` | `integration-by-parts-picture.mp4` (1:36, không lời) | 05_02 |
 | `riemann_rearrangement.py` | `RiemannRearrangement` | `riemann-rearrangement.mp4` (1:50, không lời) | 07_05 |
+| `euler_formula_series.py` | `EulerFormulaSeries` | `euler-formula-series.mp4` (1:57, không lời) | 08_03 |
