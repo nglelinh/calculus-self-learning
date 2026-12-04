@@ -12,6 +12,10 @@ from reel_bg import add_bg, TITLE_FONT
 
 LANG = os.environ.get("REEL_LANG", "vi")
 
+def _t(vi, en):
+    """vi is timed to the voiceover; en keeps the silent-reel pace."""
+    return vi if LANG == "vi" else en
+
 # ---------------------------------------------------------------- chữ theo ngôn ngữ
 S = {
     "vi": dict(
@@ -227,7 +231,7 @@ class CurlCirculationSquare(Scene):
             return VGroup(line1, line2).arrange(DOWN, buff=0.28).move_to([0, -4.2, 0])
         hook_rd = always_redraw(hook_readout)
         self.add(hook_rd)
-        self.wait(6.0)
+        self.wait(_t(18.21, 6.0))
 
         # ---------------- đi một vòng kín quanh hình vuông ----------------
         self.beat("loop")
@@ -263,9 +267,9 @@ class CurlCirculationSquare(Scene):
             seg.add_updater(lambda m, k=k: self._lit_update(m, k, pts, cum, u))
             lit.add(seg)
         self.add(lit, trail, pen)
-        self.play(u.animate.set_value(1.0), run_time=8.0, rate_func=linear)
+        self.play(u.animate.set_value(1.0), run_time=_t(12.0, 8.0), rate_func=linear)
         self.play(flash(pts[0], color=WHITE, r_max=0.6), run_time=0.8)
-        self.wait(1.0)
+        self.wait(_t(1.17, 1.0))
 
         # ---------------- F·dr: chiếu F lên hướng đi ----------------
         self.beat("proj")
@@ -314,7 +318,7 @@ class CurlCirculationSquare(Scene):
                 g.add(DashedLine(tipF, foot, color=DIM, stroke_width=2.6, dash_length=0.06))
             return g
 
-        for k, f, pause in [(0, 0.5, 4.0), (1, 0.5, 4.0)]:
+        for k, f, pause in [(0, 0.5, _t(4.39, 4.0)), (1, 0.5, _t(4.39, 4.0))]:
             new = draw_proj(k, f)
             u.set_value(cum[k] + (cum[k + 1] - cum[k]) * f)
             if len(proj_grp):
@@ -347,13 +351,13 @@ class CurlCirculationSquare(Scene):
         for k in range(4):
             self.swap(S["sides"][k])
             self.play(u.animate.set_value(cum[k]), run_time=0.3)
-            self.play(u.animate.set_value(cum[k + 1]), run_time=4.2, rate_func=linear)
+            self.play(u.animate.set_value(cum[k + 1]), run_time=_t(3.2, 4.2), rate_func=linear)
             self.play(rows[k].animate.set_opacity(1), flash(pts[(k + 1) % 4], color=SIDE_COL[k], r_max=0.5), run_time=0.7)
-            self.wait(1.6)
+            self.wait(_t(0.3, 1.6))
         self.play(tot_lab.animate.set_opacity(1), run_time=0.6)
         self.beat("oppose")
         self.swap(S["oppose"], color=GOLD)
-        self.wait(5.0)
+        self.wait(_t(5.02, 5.0))
 
         # ---------------- vì sao: P đổi theo y, Q đổi theo x ----------------
         self.beat("deriv")
@@ -376,7 +380,7 @@ class CurlCirculationSquare(Scene):
         comp_tab = VGroup(*comp_rows).arrange_in_grid(rows=2, cols=2, buff=(0.9, 0.25), col_alignments="ll")
         fitw(comp_tab, 7.6).move_to([0, -5.75, 0])
         self.play(FadeIn(cmp_grp), FadeOut(VGroup(rows, tot_lab)), FadeIn(comp_tab), run_time=0.8)
-        self.wait(7.0)
+        self.wait(_t(27.34, 7.0))
         self.play(FadeOut(VGroup(cmp_grp, comp_tab)), run_time=0.6)
 
         # ---------------- thu nhỏ hình vuông ----------------
@@ -459,7 +463,7 @@ class CurlCirculationSquare(Scene):
         self.swap(S["shear2"])
         self.play(FadeIn(srows), run_time=0.6)
         self.play(loop_u.animate.set_value(7.0), run_time=7.0, rate_func=linear)
-        self.wait(3.0)
+        self.wait(_t(12.83, 3.0))
 
         # ---------------- tóm tắt ----------------
         self.beat("summary")
@@ -472,7 +476,7 @@ class CurlCirculationSquare(Scene):
         lines.arrange(DOWN, buff=0.5, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, 1.3, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
-        self.wait(11.0)
+        self.wait(_t(19.06, 11.0))
 
         self.beat("puzzle")
         self.play(FadeOut(lines), run_time=0.7)
