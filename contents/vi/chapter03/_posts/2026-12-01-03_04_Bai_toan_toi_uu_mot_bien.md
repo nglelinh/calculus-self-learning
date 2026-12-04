@@ -60,9 +60,7 @@ Kết luận: lon tốn ít vật liệu nhất có chiều cao bằng đường
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 3, ưu tiên): optimal-can. Lon hình trụ có thể tích cố định, kéo bán kính để tìm diện tích nhỏ nhất, đồ thị đạo hàm bằng 0 đúng lúc đó. Render trên Mac, rồi nhúng bằng include reel.html src="optimal-can.mp4". -->
-
-Video "lon nước tối ưu" sẽ được bổ sung.
+{% include reel.html src="optimal-can.mp4" caption="Lon nước tiết kiệm nhất: lon trụ thể tích 330 cm³, đổi bán kính; diện tích nhỏ nhất khi chiều cao bằng đường kính, lúc đó A′(r) = 0 (video không lời, khoảng 2 phút)." %}
 
 ## Ứng dụng
 

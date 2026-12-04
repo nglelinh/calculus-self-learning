@@ -60,9 +60,7 @@ Conclusion: the can using least material has height equal to its diameter. With 
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 3, priority): optimal-can. A cylinder of fixed volume; drag the radius to minimise the surface area, and the derivative graph hits 0 at that moment. Render on the Mac, then embed with include reel.html src="optimal-can.mp4". -->
-
-The "optimal can" video will be added.
+{% include reel.html src="optimal-can.mp4" caption="The most economical can: a cylinder of volume 330 cm³ with changing radius; the surface area is smallest when the height equals the diameter, where A′(r) = 0 (silent video, about 2 minutes)." %}
 
 ## Applications
 
