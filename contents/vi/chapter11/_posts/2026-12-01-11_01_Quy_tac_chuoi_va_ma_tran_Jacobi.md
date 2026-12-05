@@ -68,7 +68,7 @@ $$z_r=f_x\cos\theta+f_y\sin\theta,\qquad z_\theta=-f_x\,r\sin\theta+f_y\,r\cos\t
 Với $f=x^2+y^2$: $z_r=2x\cos\theta+2y\sin\theta=2r$, đúng với $z=r^2$.
 </div>
 
-<!-- REEL (PLAN.md, chương 11): chain-rule-jacobian. Một lưới nhỏ đi qua hai phép biến đổi liên tiếp; Jacobian của hợp là tích hai Jacobian. Render trên Mac, sau đó nhúng bằng include reel.html src="chain-rule-jacobian.mp4". -->
+{% include reel.html src="chain-rule-jacobian.mp4" caption="Quy tắc chuỗi và ma trận Jacobi: điểm chạy trên đường tròn, ô lưới nhỏ qua hai phép biến đổi G rồi F, hệ số phóng diện tích nhân với nhau, kiểm tra bằng số, sơ đồ đường đi, nhân ma trận, toạ độ cực và tốc độ tăng trưởng (video không lời, khoảng 3 phút 12 giây)." %}
 
 ## Ma trận Jacobi
 

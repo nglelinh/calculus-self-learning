@@ -51,3 +51,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `green_theorem_cancellation.py` | `GreenTheoremCancellation` | `green-theorem-cancellation.mp4` (1:41, không lời) | 14_05 |
 | `cross_product_right_hand.py` | `CrossProductRightHand` | `cross-product-right-hand.mp4` (1:26, không lời) | 09_01 |
 | `partial_derivatives_slices.py` | `PartialDerivativesSlices` | `partial-derivatives-slices.mp4` (3:12, không lời) | 10_03 |
+| `chain_rule_jacobian.py` | `ChainRuleJacobian` | `chain-rule-jacobian.mp4` (3:12, không lời) | 11_01 |

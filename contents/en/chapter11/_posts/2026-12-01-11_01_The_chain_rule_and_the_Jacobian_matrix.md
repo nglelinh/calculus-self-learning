@@ -68,7 +68,7 @@ $$z_r=f_x\cos\theta+f_y\sin\theta,\qquad z_\theta=-f_x\,r\sin\theta+f_y\,r\cos\t
 For $f=x^2+y^2$: $z_r=2x\cos\theta+2y\sin\theta=2r$, as expected from $z=r^2$.
 </div>
 
-<!-- REEL (PLAN.md, chapter 11): chain-rule-jacobian. A small grid goes through two successive maps; the Jacobian of the composition is the product of the two Jacobians. Render on the Mac, then embed with include reel.html src="chain-rule-jacobian.mp4". -->
+{% include reel.html src="chain-rule-jacobian.mp4" caption="The chain rule and the Jacobian matrix: a point moving on a circle, a small grid cell passing through G and then F, area scale factors multiplying, a numerical check, the path diagram, matrix multiplication, polar coordinates and growth rates (silent video, about 3 minutes 12 seconds)." %}
 
 ## The Jacobian matrix
 
