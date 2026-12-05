@@ -54,3 +54,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `chain_rule_jacobian.py` | `ChainRuleJacobian` | `chain-rule-jacobian.mp4` (3:12, không lời) | 11_01 |
 | `saddle_point_hessian.py` | `SaddlePointHessian` | `saddle-point-hessian.mp4` (3:04, không lời) | 12_01 |
 | `fubini_slicing.py` | `FubiniSlicing` | `fubini-slicing.mp4` (3:01, không lời) | 13_01 |
+| `gauss_source_flux.py` | `GaussSourceFlux` | `gauss-source-flux.mp4` (3:08, không lời) | 15_05 |

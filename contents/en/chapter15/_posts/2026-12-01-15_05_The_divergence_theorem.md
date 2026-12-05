@@ -45,7 +45,7 @@ $$\iiint_ER_z\,dV=\iint_D\big[R(x,y,u_2)-R(x,y,u_1)\big]\,dA.$$
 The boundary consists of the top $z=u_2$, with $n\,dS=(-u_{2x},-u_{2y},1)\,dA$ (upward is outward), giving $\iint_DR(x,y,u_2)\,dA$; the bottom $z=u_1$ with the outward normal pointing down, $n\,dS=(u_{1x},u_{1y},-1)\,dA$, giving $-\iint_DR(x,y,u_1)\,dA$; and the side (if any), which is vertical, so $n_z=0$. Adding these gives the claim.
 </div>
 
-<!-- REEL (PLAN.md, chapter 15): gauss-source-flux. A source inside a closed surface; the surface changes shape but the outward flux stays the same; a source outside gives total 0. Render on the Mac, then embed with include reel.html src="gauss-source-flux.mp4". -->
+{% include reel.html src="gauss-source-flux.mp4" caption="Gauss's theorem with point sources: the outward flux through a closed surface equals the total source inside, independent of the radius or the shape of the surface; an outside source gives 0, sinks and dipoles, a planet's gravity g(r), F = (x, y, z) with div = 3, and the continuity equation (silent video, about 3 minutes 8 seconds)." %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $F=(x,y,z)$ out of the ball of radius $R$: $\operatorname{div}F=3$, so the flux is $3\cdot\tfrac43\pi R^3=4\pi R^3$, matching example 1 of lesson 15_03.
