@@ -91,7 +91,7 @@ $x_1=2-\dfrac{-1}{10}=2.1$, $x_2=2.1-\dfrac{0.061}{11.23}\approx2.094568$, $x_3\
 
 ## Short video
 
-{% include reel.html src="newton-method.mp4" caption="Newton's method for √2 from x₀ = 3: the number of correct digits roughly doubles each step, compared with bisection (silent video, about 2 minutes)." %}
+{% include reel.html src="newton-method.mp4" caption="Newton's method for √2 from x₀ = 3: the number of correct digits roughly doubles each step, compared with bisection; the Babylonian way of computing √2 by averaging the sides of a rectangle, solving cos x = x to 7 decimal places in three steps, Newton stuck in the cycle 0 → 1 → 0 on x³ − 2x + 2, and the double root f(x) = x² slowing it down to bisection speed (silent video, about 3 minutes 11 seconds)." %}
 
 ## Related rates
 

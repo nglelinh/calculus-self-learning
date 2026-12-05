@@ -20,9 +20,21 @@ BEATS = [
     (69.6, "bisect",
      "So với cách chia đôi: kẹp căn hai trong đoạn một, hai, rồi mỗi lần bỏ đi một nửa. "
      "Mười bước chia đôi mới được ba chữ số, trong khi Newton năm bước đã được mười ba."),
-    (99.1, "summary",
+    (99.1, "babylon",
+     "Với x bình trừ hai, công thức là x mới bằng trung bình của x và hai chia x. Người Babylon đã dùng nó từ bốn nghìn năm trước: "
+     "lấy hình chữ nhật diện tích hai, cạnh x và hai chia x. Cạnh này dài quá thì cạnh kia ngắn quá, lấy trung bình hai cạnh thì được hình gần vuông hơn, và cạnh tiến về căn hai."),
+    (119.1, "cosx",
+     "Newton còn giải được cả những phương trình không có công thức, như cos x bằng x. Đặt f bằng cos x trừ x, xuất phát từ một phẩy năm. "
+     "Ba bước đã được không phẩy bảy ba chín không tám năm một, đúng bảy chữ số thập phân."),
+    (135.1, "fail",
+     "Nhưng Newton có thể thất bại. Với f bằng x mũ ba trừ hai x cộng hai, xuất phát từ không: tiếp tuyến đưa ta tới một, rồi quay về không, cứ thế kẹt vòng mãi mãi. "
+     "Điểm xuất phát rất quan trọng: bắt đầu từ trừ hai thì hội tụ nhanh về nghiệm thật, trừ một phẩy bảy sáu chín hai."),
+    (157.5, "double",
+     "Một trường hợp nữa làm Newton chậm lại: nghiệm kép. Với f x bằng x bình phương, đồ thị chỉ chạm trục tại không. "
+     "Công thức cho x mới bằng x cũ chia hai: mỗi bước sai số chỉ giảm một nửa, chậm như phương pháp chia đôi, vì đạo hàm cũng tiến về không."),
+    (170.7, "summary",
      "Tóm lại: x mới bằng x cũ trừ f chia f phẩy. Với x bình trừ hai, đó là trung bình của x và hai chia x. "
-     "Sai số mới cỡ bình phương sai số cũ, nên chữ số đúng tăng gấp đôi."),
-    (111.9, "puzzle",
+     "Sai số mới cỡ bình phương sai số cũ, nên chữ số đúng tăng gấp đôi, miễn là điểm xuất phát đủ tốt và nghiệm không phải nghiệm kép."),
+    (182.7, "puzzle",
      "Đố bạn: nếu muốn tìm căn bậc ba của hai bằng Newton, công thức lặp sẽ là gì? Để lại đáp án nhé."),
 ]

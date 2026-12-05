@@ -57,6 +57,40 @@ assert abs(ERR[3] - ERR[2] ** 2 / (2 * XS[2])) < 1e-9
 assert BIS[-1] == (1.4140625, 1.4150390625) and BIS_DIG[-1] == 3
 
 
+def newton_gen(g, dg, x0, n):
+    xs = [x0]
+    for _ in range(n):
+        xs.append(xs[-1] - g(xs[-1]) / dg(xs[-1]))
+    return xs
+
+
+def gc(x):
+    return np.cos(x) - x
+
+
+def dgc(x):
+    return -np.sin(x) - 1
+
+
+def gk(x):
+    return x ** 3 - 2 * x + 2
+
+
+def dgk(x):
+    return 3 * x * x - 2
+
+
+XC = newton_gen(gc, dgc, 1.5, 4)
+XK = newton_gen(gk, dgk, 0.0, 4)
+XK2 = newton_gen(gk, dgk, -2.0, 4)
+assert abs(XC[1] - 0.7844) < 1e-3 and abs(XC[4] - 0.7390851332) < 1e-9
+XD = newton_gen(lambda x: x * x, lambda x: 2 * x, 1.0, 4)
+assert np.allclose(XD, [1.0, 0.5, 0.25, 0.125, 0.0625])                     # nghiệm kép: chỉ chia đôi
+assert XK == [0.0, 1.0, 0.0, 1.0, 0.0]                                   # kẹt vòng 0 → 1 → 0
+assert abs(XK2[1] + 1.8) < 1e-12 and abs(XK2[4] + 1.7692923542) < 1e-9 and abs(gk(XK2[4])) < 1e-9
+assert abs(XS[2] - 1.4621212) < 1e-6 and abs(2 / XS[2] - 1.3678756) < 1e-6
+
+
 class NewtonMethod(Scene):
     def beat(self, name):
         print(f"BEAT {name} {self.renderer.time:.2f}", flush=True)
@@ -299,15 +333,127 @@ class NewtonMethod(Scene):
         self.play(Indicate(bar, color=GOLD, scale_factor=1.05), run_time=1.5)
         self.wait(3.0)
 
+        # ---------- người Babylon: hình chữ nhật thành hình vuông ----------
+        self.beat("babylon")
+        self.swap("Với x² − 2: xₙ₊₁ = (xₙ + 2/xₙ) / 2. Người Babylon\nđã dùng nó: trung bình hai cạnh của hình chữ nhật", color=GOLD)
+        self.play(FadeOut(VGroup(hdr, rows, bar, lab_n, lab_b, ivm)), run_time=0.8)
+        RS, RO = 1.3, np.array([-2.6, -5.7, 0.0])
+
+        def rect(x):
+            w, h = x * RS, 2 / x * RS
+            r = Rectangle(width=w, height=h, stroke_color=NEW_C, stroke_width=3.5, fill_color=NEW_C, fill_opacity=0.18)
+            r.move_to(RO + np.array([w / 2, h / 2, 0]))
+            lw = Text(f"x = {x:.4f}", font=FONT, font_size=22, color=NEW_C).next_to(r, DOWN, buff=0.12)
+            lh = Text(f"2/x = {2 / x:.4f}", font=FONT, font_size=22, color=BIS_C).next_to(r, RIGHT, buff=0.15)
+            return VGroup(r, lw, lh)
+        target = DashedVMobject(Square(R2 * RS, stroke_color=GOLD, stroke_width=2).move_to(RO + R2 * RS / 2 * np.array([1, 1, 0])), num_dashes=40)
+        area = Text("diện tích luôn = 2", font=FONT, font_size=24, color=WHITE).move_to([1.9, -1.8, 0])
+        rc = rect(XS[0])
+        self.play(FadeIn(rc), FadeIn(area), Create(target), run_time=1.2)
+        self.wait(2.5)
+        for n in (1, 2, 3):
+            self.play(Transform(rc, rect(XS[n])), run_time=1.8)
+            self.wait(1.5)
+        self.swap("Cạnh dài quá thì cạnh kia ngắn quá; trung bình\nhai cạnh cho hình gần vuông hơn, cạnh → √2", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(rc, target, area)), run_time=0.6)
+
+        # ---------- khung đồ thị nhỏ cho các ví dụ khác ----------
+        def mini(g, x_lo, x_hi, yc, wy, col):
+            xc, wx = (x_lo + x_hi) / 2, (x_hi - x_lo) / 2
+
+            def B(x, y):
+                return np.array([(x - xc) / wx * 3.6, -3.95 + (y - yc) / wy * 2.0, 0.0])
+            xs = np.linspace(x_lo, x_hi, 300)
+            pts = [B(x, g(x)) for x in xs if abs(g(x) - yc) <= wy]
+            fr = VGroup(Line(B(x_lo, 0), B(x_hi, 0), color=DIM, stroke_width=1.6),
+                        VMobject().set_points_smoothly(pts).set_stroke(col, 3.2))
+            return B, fr
+
+        def step(B, g, x, x1, label):
+            v = DashedLine(B(x, 0), B(x, g(x)), dash_length=0.07, stroke_width=1.6, color=DIM)
+            tg = Line(B(x, g(x)), B(x1, 0), color=TAN_C, stroke_width=3)
+            d = Dot(B(x1, 0), radius=0.05, color=NEW_C)
+            lb = Text(label, font=FONT, font_size=24, color=NEW_C).move_to([0, -1.55, 0])
+            return v, tg, d, lb
+
+        # ---------- cos x = x ----------
+        self.beat("cosx")
+        self.swap("Newton giải được cả phương trình không có\ncông thức: cos x = x, tức f(x) = cos x − x", color=CURVE_C)
+        B, fr = mini(gc, -0.2, 1.6, -0.15, 1.6, CURVE_C)
+        self.play(FadeIn(fr), run_time=0.8)
+        lb_old = None
+        mk = VGroup()
+        for n in range(3):
+            v, tg, d, lb = step(B, gc, XC[n], XC[n + 1], f"x{'₀₁₂₃₄'[n + 1]} = {XC[n + 1]:.10f}")
+            self.play(Create(v), run_time=0.6)
+            self.play(Create(tg), run_time=0.9)
+            self.play(FadeIn(d), FadeIn(lb) if lb_old is None else FadeTransform(lb_old, lb), run_time=0.5)
+            lb_old = lb
+            mk.add(v, tg, d)
+            self.wait(1.2)
+        self.swap("Từ x₀ = 1.5, ba bước đã được 0.7390851…:\nnghiệm của cos x = x, đúng 7 chữ số thập phân", color=NEW_C)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(fr, mk, lb_old)), run_time=0.6)
+
+        # ---------- khi Newton thất bại ----------
+        self.beat("fail")
+        self.swap("Nhưng Newton có thể thất bại: f(x) = x³ − 2x + 2,\nbắt đầu từ x₀ = 0", color=ROSE)
+        B, fr = mini(gk, -2.3, 1.7, 0.0, 3.4, ROSE)
+        self.play(FadeIn(fr), run_time=0.8)
+        mk = VGroup()
+        lb_old = None
+        for n in range(4):
+            v, tg, d, lb = step(B, gk, XK[n], XK[n + 1], f"x{'₀₁₂₃₄'[n + 1]} = {XK[n + 1]:.0f}")
+            self.play(Create(v), Create(tg), run_time=0.9 if n < 2 else 0.6)
+            self.play(FadeIn(d), FadeIn(lb) if lb_old is None else FadeTransform(lb_old, lb), run_time=0.4)
+            lb_old = lb
+            mk.add(v, tg, d)
+            self.wait(0.6)
+        self.swap("Kẹt vòng 0 → 1 → 0 → 1… mãi mãi.\nĐiểm xuất phát rất quan trọng", color=ROSE)
+        self.wait(3.0)
+        self.play(FadeOut(mk), run_time=0.5)
+        self.swap("Bắt đầu từ x₀ = −2 thì hội tụ\nvề nghiệm thật −1.7692923…", color=NEW_C)
+        mk = VGroup()
+        for n in range(3):
+            v, tg, d, lb = step(B, gk, XK2[n], XK2[n + 1], f"x{'₀₁₂₃₄'[n + 1]} = {XK2[n + 1]:.10f}")
+            self.play(Create(v), Create(tg), run_time=0.8)
+            self.play(FadeIn(d), FadeTransform(lb_old, lb), run_time=0.4)
+            lb_old = lb
+            mk.add(v, tg, d)
+            self.wait(0.8)
+        self.wait(3.0)
+        self.play(FadeOut(VGroup(fr, mk, lb_old)), run_time=0.6)
+
+        # ---------- nghiệm kép: Newton chậm lại ----------
+        self.beat("double")
+        self.swap("Nghiệm kép cũng làm Newton chậm: f(x) = x²,\nđồ thị chỉ chạm trục tại 0", color=BIS_C)
+        gd2 = lambda x: x * x
+        B, fr = mini(gd2, -0.3, 1.2, 0.55, 0.85, BIS_C)
+        self.play(FadeIn(fr), run_time=0.8)
+        lb_old = None
+        mk = VGroup()
+        for n in range(4):
+            v, tg, d, lb = step(B, gd2, XD[n], XD[n + 1], f"x{'₀₁₂₃₄'[n + 1]} = {XD[n + 1]:.4f}")
+            self.play(Create(v), Create(tg), run_time=0.8)
+            self.play(FadeIn(d), FadeIn(lb) if lb_old is None else FadeTransform(lb_old, lb), run_time=0.4)
+            lb_old = lb
+            mk.add(v, tg, d)
+            self.wait(0.5)
+        self.swap("xₙ₊₁ = xₙ − xₙ²/(2xₙ) = xₙ/2: mỗi bước chỉ giảm\nmột nửa, chậm như chia đôi, vì f′ cũng về 0", color=BIS_C)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(fr, mk, lb_old)), run_time=0.6)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
-        self.play(FadeOut(VGroup(hdr, rows, bar, lab_n, lab_b, ivm)), run_time=0.8)
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("xₙ₊₁ = xₙ − f(xₙ) / f′(xₙ)", TAN_C),
             ("với f(x) = x² − 2:  xₙ₊₁ = (xₙ + 2/xₙ) / 2", WHITE),
             ("sai số mới ≈ (sai số cũ)² / (2√2)", NEW_C),
-            ("chia đôi: mỗi bước sai số chỉ giảm một nửa", BIS_C)]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
+            ("chia đôi: mỗi bước sai số chỉ giảm một nửa", BIS_C),
+            ("cần điểm xuất phát tốt, nếu không có thể kẹt vòng", ROSE),
+            ("nghiệm kép (f′ = 0 tại nghiệm): chỉ còn chia đôi", BIS_C)]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -3.2, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(8.0)

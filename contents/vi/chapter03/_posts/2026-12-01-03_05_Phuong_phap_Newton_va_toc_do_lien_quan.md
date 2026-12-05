@@ -91,7 +91,7 @@ $x_1=2-\dfrac{-1}{10}=2.1$, $x_2=2.1-\dfrac{0.061}{11.23}\approx2.094568$, $x_3\
 
 ## Video ngắn
 
-{% include reel.html src="newton-method.mp4" caption="Phương pháp Newton tìm √2 từ x₀ = 3: số chữ số đúng gần như gấp đôi mỗi bước, so với chia đôi (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="newton-method.mp4" caption="Phương pháp Newton tìm √2 từ x₀ = 3: số chữ số đúng gần như gấp đôi mỗi bước, so với chia đôi; cách người Babylon tính √2 bằng trung bình hai cạnh hình chữ nhật, giải cos x = x đúng 7 chữ số thập phân sau ba bước, khi Newton kẹt vòng 0 → 1 → 0 với x³ − 2x + 2, và nghiệm kép f(x) = x² làm nó chậm như chia đôi (video không lời, khoảng 3 phút 11 giây)." %}
 
 ## Tốc độ liên quan
 
