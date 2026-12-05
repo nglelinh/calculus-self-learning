@@ -34,8 +34,34 @@ assert abs(saddle(0, 0) - 0.8) < 1e-12
 assert np.allclose(np.sqrt([1, 2, 3, 4]), [1, 1.41421356, 1.73205081, 2])
 
 
+def cone(x, y):
+    return 0.5 * np.hypot(x, y)
+
+
+def plane(x, y):
+    return 0.8 + 0.25 * x + 0.15 * y
+
+
+def egg(x, y):
+    return 0.8 + 0.45 * np.sin(1.4 * x) * np.cos(1.4 * y)
+
+
+def egg_grad(x, y):
+    return np.array([0.63 * np.cos(1.4 * x) * np.cos(1.4 * y), -0.63 * np.sin(1.4 * x) * np.sin(1.4 * y)])
+
+
+ZC, ZP, ZE = cone(XX, YY), plane(XX, YY), egg(XX, YY)
+assert np.allclose(np.array([0.25, 0.5, 0.75, 1.0]) / 0.5, [0.5, 1.0, 1.5, 2.0])      # nón: bán kính cách đều 0.5
+assert ZC.max() < 1.6 and -0.1 < ZP.min() and ZP.max() < 1.7 and 0.34 < ZE.min() and ZE.max() < 1.26
+_h = 1e-6
+for _x, _y in ((0.5, 0.4), (-0.6, 0.3), (1.6, 1.2)):
+    _g = np.array([(egg(_x + _h, _y) - egg(_x - _h, _y)), (egg(_x, _y + _h) - egg(_x, _y - _h))]) / (2 * _h)
+    assert np.allclose(_g, egg_grad(_x, _y), atol=1e-6)
+ZST = {"A": ZH, "B": ZS}
+
+
 def mix(m):
-    return (1 - m) * ZH + m * ZS
+    return (1 - m) * ZST["A"] + m * ZST["B"]
 
 
 def march(Z, c):
@@ -223,6 +249,55 @@ class SurfaceAndLevelCurves(Scene):
         self.swap("Mức c = 0.8 đi qua điểm yên ngựa:\nhai đường thẳng cắt nhau", color=spectral(0.85))
         self.wait(5.0)
 
+        # ---------- thêm vài mặt: nón, mặt phẳng, khay trứng ----------
+        def to_map(segs, col, w=2.4):
+            return seg_mob([(CM + SM * np.array([s[0], s[1], 0]), CM + SM * np.array([s[2], s[3], 0])) for s in segs], col, w)
+
+        def new_surface(Znew, levels, cap1, cap2, col_c, old_stamps):
+            self.swap(cap1, color=col_c)
+            self.play(FadeOut(old_stamps), run_time=0.6)
+            ZST["A"], ZST["B"] = mix(1.0), Znew
+            morph.set_value(0.0)
+            self.play(morph.animate.set_value(1.0), az.animate.increment_value(0.3), run_time=3.0)
+            st_ = VGroup()
+            self.add(st_)
+            for k, c in enumerate(levels):
+                self.play(lev.animate.set_value(c), az.animate.increment_value(0.15), run_time=1.3)
+                self.wait(0.6)
+                st_.add(to_map(march(Znew, c), spectral(0.1 + 0.8 * k / max(len(levels) - 1, 1))))
+            self.play(lev.animate.set_value(-1.0), run_time=0.01)
+            self.swap(cap2, color=col_c)
+            self.wait(4.5)
+            return st_
+
+        self.beat("cone")
+        stamps3 = new_surface(ZC, [0.25, 0.5, 0.75, 1.0],
+                              "Mặt nón z = 0.5 √(x² + y²):\nđường mức là các đường tròn",
+                              "Các vòng tròn cách đều nhau 0.5:\nđộ dốc như nhau ở mọi nơi trên sườn nón", spectral(0.45), stamps2)
+        self.beat("plane")
+        stamps4 = new_surface(ZP, [0.2, 0.5, 0.8, 1.1, 1.4],
+                              "Mặt phẳng nghiêng z = 0.8 + 0.25x + 0.15y:\nđường mức là các đường thẳng song song",
+                              "Song song và cách đều: mặt phẳng dốc\ny hệt nhau ở mọi điểm, cùng một hướng", spectral(0.7), stamps3)
+        self.beat("egg")
+        stamps5 = new_surface(ZE, [0.5, 0.65, 0.8, 0.95, 1.1],
+                              "Khay trứng z = 0.8 + 0.45 sin(1.4x) cos(1.4y):\nnhiều đỉnh, nhiều hố, nhiều yên ngựa",
+                              "Quanh đỉnh và hố: vòng kín. Mức 0.8 là lưới\nđường thẳng cắt nhau tại các điểm yên ngựa", spectral(0.95), stamps4)
+
+        # ---------- hướng dốc nhất vuông góc đường mức ----------
+        self.beat("perp")
+        self.swap("Hướng lên dốc nhất (mũi tên) luôn\nvuông góc với đường mức đi qua điểm đó", color=GOLD)
+        arrows = VGroup()
+        for x, y in ((0.5, 0.4), (-0.6, 0.3), (0.6, -1.0), (-1.5, -0.5), (1.6, 1.2), (0.2, 1.6), (-1.2, 1.5), (1.7, -0.4)):
+            g = egg_grad(x, y)
+            g = g / np.linalg.norm(g)
+            p0 = CM + SM * np.array([x, y, 0])
+            arrows.add(Arrow(p0, p0 + 0.55 * np.array([g[0], g[1], 0]), buff=0, color=GOLD, stroke_width=4, max_tip_length_to_length_ratio=0.3))
+        self.play(LaggedStart(*[GrowArrow(a) for a in arrows], lag_ratio=0.3), run_time=3.0)
+        self.wait(4.0)
+        self.swap("Đi dọc đường mức thì độ cao không đổi;\nđi vuông góc với nó thì độ cao đổi nhanh nhất", color=GOLD)
+        self.wait(5.0)
+        self.play(FadeOut(VGroup(arrows, stamps5)), run_time=0.6)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         surf.clear_updaters()
@@ -233,7 +308,9 @@ class SurfaceAndLevelCurves(Scene):
             ("đồ thị: mặt z = f(x, y) trong không gian", WHITE),
             ("đường mức: {(x, y) : f(x, y) = c}", GOLD),
             ("mức cách đều, đường sít nhau ⇒ dốc", spectral(0.3)),
-            ("đồi: vòng kín quanh đỉnh; yên ngựa: hyperbol", spectral(0.85))]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
+            ("đồi: vòng kín quanh đỉnh; yên ngựa: hyperbol", spectral(0.85)),
+            ("nón: vòng tròn cách đều; mặt phẳng: đường thẳng song song", spectral(0.45)),
+            ("hướng dốc nhất ⟂ đường mức", GOLD)]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, 1.4, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
         self.wait(12.0)

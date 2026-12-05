@@ -68,7 +68,7 @@ Với $f(x,y,z)$, đồ thị nằm trong $\mathbb R^4$ nên không vẽ đượ
 
 ## Video ngắn
 
-{% include reel.html src="surface-and-level-curves.mp4" caption="Mặt z = f(x, y) bị mặt phẳng ngang cắt, đường mức in xuống bản đồ; camera nâng lên nhìn từ trên xuống, rồi yên ngựa (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="surface-and-level-curves.mp4" caption="Mặt z = f(x, y) bị mặt phẳng ngang cắt, đường mức in xuống bản đồ; camera nâng lên nhìn từ trên xuống, rồi yên ngựa; mặt nón với các vòng tròn cách đều (độ dốc không đổi), mặt phẳng nghiêng với đường mức là các đường thẳng song song, mặt khay trứng nhiều đỉnh, hõm và yên ngựa, và hướng lên dốc nhất luôn vuông góc với đường mức (video không lời, khoảng 3 phút 6 giây)." %}
 
 ## Ứng dụng
 

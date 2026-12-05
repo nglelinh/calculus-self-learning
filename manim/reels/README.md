@@ -31,7 +31,7 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `harmonic_stacking.py` | `HarmonicStacking` | `harmonic-stacking.mp4` (2:03, không lời) | 07_02 |
 | `taylor_hugs_sine.py` | `TaylorHugsSine` | `taylor-hugs-sine.mp4` (3:08, không lời) | 08_03 |
 | `polar_grid_warp.py` | `PolarGridWarp` | `polar-grid-warp.mp4` (2:03, không lời) | 09_04 |
-| `surface_and_level_curves.py` | `SurfaceAndLevelCurves` | `surface-and-level-curves.mp4` (1:59, không lời) | 10_01 |
+| `surface_and_level_curves.py` | `SurfaceAndLevelCurves` | `surface-and-level-curves.mp4` (3:06, không lời) | 10_01 |
 | `gradient_steepest_ascent.py` | `GradientSteepestAscent` | `gradient-steepest-ascent.mp4` (3:03, không lời) | 11_02 |
 | `lagrange_tangent_contours.py` | `LagrangeTangentContours` | `lagrange-tangent-contours.mp4` (3:05, không lời) | 12_03 |
 | `field_flow_div_curl.py` | `FieldFlowDivCurl` | `field-flow-div-curl.mp4` (3:04, không lời) | 14_01 |
