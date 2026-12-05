@@ -90,7 +90,7 @@ $$\frac{d}{dx}\int_{u(x)}^{v(x)}f(t)\,dt=f\bigl(v(x)\bigr)v'(x)-f\bigl(u(x)\bigr
 
 ## Video ngắn
 
-{% include reel.html src="fundamental-theorem.mp4" caption="Định lý cơ bản của giải tích: đồ thị vận tốc, diện tích tích luỹ được vẽ thành đồ thị quãng đường, độ dốc của đồ thị này bằng chiều cao đồ thị vận tốc (video không lời, khoảng 1 phút 55 giây)." %}
+{% include reel.html src="fundamental-theorem.mp4" caption="Định lý cơ bản của giải tích: đồ thị vận tốc, diện tích tích luỹ được vẽ thành đồ thị quãng đường, độ dốc của đồ thị này bằng chiều cao đồ thị vận tốc; độ dời và quãng đường thật ∫|v|, tính ∫₀² x² dx bằng nguyên hàm thay cho tổng Riemann, hằng số C và giá trị trung bình của hàm (video không lời, khoảng 3 phút 2 giây)." %}
 
 ## Ứng dụng
 

@@ -90,7 +90,7 @@ $$\frac{d}{dx}\int_{u(x)}^{v(x)}f(t)\,dt=f\bigl(v(x)\bigr)v'(x)-f\bigl(u(x)\bigr
 
 ## Short video
 
-{% include reel.html src="fundamental-theorem.mp4" caption="The fundamental theorem of calculus: a velocity graph; the accumulated area is drawn as the distance graph, whose slope equals the height of the velocity graph (silent video, about 1 minute 55 seconds)." %}
+{% include reel.html src="fundamental-theorem.mp4" caption="The fundamental theorem of calculus: a velocity graph; the accumulated area is drawn as the distance graph, whose slope equals the height of the velocity graph; displacement versus total distance ∫|v|, computing ∫₀² x² dx with an antiderivative instead of Riemann sums, the constant C, and the average value of a function (silent video, about 3 minutes 2 seconds)." %}
 
 ## Applications
 

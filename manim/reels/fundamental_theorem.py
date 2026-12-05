@@ -34,6 +34,22 @@ assert abs(T_NEG0 - 3.367) < 1e-3 and abs(T_NEG1 - 5.2006) < 1e-3
 assert abs(v(T_NEG0)) < 1e-12 and abs(v(T_NEG1)) < 1e-12
 assert S(T_NEG1) < S(T_NEG0)
 # câu đố: v = 2t → S = t²
+# ví dụ ∫₀² x² dx = 8/3: tổng phải R_n = 8(n+1)(2n+1)/(6n²) → 8/3; giá trị trung bình 4/3 tại x = 2/√3
+NS = [4, 8, 16, 64, 256]
+
+
+def rsum(n):
+    return sum((2 * k / n) ** 2 * (2 / n) for k in range(1, n + 1))
+
+
+for n in NS:
+    assert abs(rsum(n) - 8 * (n + 1) * (2 * n + 1) / (6 * n * n)) < 1e-12
+assert abs(rsum(256) - 8 / 3) < 0.02 and abs(rsum(4) - 3.75) < 1e-12
+assert abs((2 / np.sqrt(3)) ** 2 - 4 / 3) < 1e-12
+DISP = S(T1)
+TOTAL = S(T_NEG0) + (S(T_NEG0) - S(T_NEG1)) + (S(T1) - S(T_NEG1))
+_u = np.linspace(0, T1, 600001)
+assert abs(np.trapezoid(np.abs(v(_u)), _u) - TOTAL) < 1e-6 and TOTAL > DISP
 
 
 def X(t):
@@ -191,17 +207,127 @@ class FundamentalTheorem(Scene):
         ivm.clear_updaters()
         self.play(FadeOut(ivm), run_time=0.5)
 
-        # ---------- tóm tắt + câu đố ----------
-        self.beat("summary")
+        # ---------- quãng đường thật vs độ dời ----------
+        self.beat("odometer")
+        self.swap("S(6) là độ dời: đoạn lùi bị trừ đi.\nCòn đồng hồ công tơ mét thì sao?", color=S_C)
+        dtx = Text(f"độ dời = ∫₀⁶ v dt = S(6) = {DISP:.2f}", font=FONT, font_size=25, color=S_C).move_to([0, 0.3, 0])
+        self.play(FadeIn(dtx), FadeOut(ro), FadeOut(ro2), run_time=0.6)
+        self.wait(2.5)
+        us = np.linspace(T_NEG0, T_NEG1, 80)
+        negp = Polygon(PV(T_NEG0, 0), *[PV(u, v(u)) for u in us], PV(T_NEG1, 0), stroke_width=0, fill_color=NEG_C, fill_opacity=0.6)
+        flip = Polygon(PV(T_NEG0, 0), *[PV(u, -v(u)) for u in us], PV(T_NEG1, 0), stroke_width=0, fill_color=POS_C, fill_opacity=0.6)
+        self.swap("Công tơ mét đếm cả đoạn lùi: lật phần âm\nlên trên, tính ∫|v| dt", color=POS_C)
+        self.play(FadeIn(negp), run_time=0.5)
+        self.play(Transform(negp, flip), run_time=2.0)
+        ttx = Text(f"quãng đường thật = ∫₀⁶ |v| dt = {TOTAL:.2f}", font=FONT, font_size=25, color=POS_C).move_to([0, -0.2, 0])
+        self.play(FadeIn(ttx), run_time=0.6)
+        self.swap(f"Chênh nhau {TOTAL - DISP:.2f} = 2 × phần lùi.\nTích phân có dấu, công tơ mét thì không", color=WHITE)
+        self.wait(5.0)
+        self.play(FadeOut(VGroup(negp, dtx, ttx)), run_time=0.5)
+
+        # ---------- tính tích phân bằng nguyên hàm ----------
+        self.beat("antideriv")
         for m in (ar, edge, trS, sd, link, ro, tg, ro2):
             m.clear_updaters()
-        self.play(FadeOut(VGroup(link, ro, ro2, tg, edge)), run_time=0.5)
+        self.play(FadeOut(VGroup(ar, edge, trS, sd, link, tg, pen_v, axV, axS)), run_time=0.7)
+
+        def Q(x, y):
+            return np.array([-3.0 + 3.0 * x, -2.6 + 1.35 * y, 0.0])
+
+        axQ = VGroup(Line(Q(0, 0), Q(2.25, 0), color=DIM, stroke_width=1.4), Line(Q(0, -0.6), Q(0, 4.2), color=DIM, stroke_width=1.4))
+        for x in (1, 2):
+            axQ.add(Text(str(x), font=FONT, font_size=20, color=DIM).move_to(Q(x, 0) + DOWN * 0.25))
+        for y in (1, 2, 3, 4):
+            axQ.add(Text(str(y), font=FONT, font_size=20, color=DIM).move_to(Q(0, y) + LEFT * 0.25))
+        par = ParametricFunction(lambda u: Q(u, u * u), t_range=[0, 2.05], color=V_C, stroke_width=3.4)
+        par_lab = Text("f(x) = x²", font=FONT, font_size=24, color=V_C).move_to(Q(1.55, 3.6))
+        self.swap("Ứng dụng: tính ∫₀² x² dx. Cách cũ:\ncộng diện tích các hình chữ nhật", color=V_C)
+        self.play(FadeIn(axQ), Create(par), FadeIn(par_lab), run_time=1.2)
+
+        def rects(n):
+            g = VGroup()
+            for k in range(1, n + 1):
+                x0, x1 = 2 * (k - 1) / n, 2 * k / n
+                g.add(Polygon(Q(x0, 0), Q(x0, x1 * x1), Q(x1, x1 * x1), Q(x1, 0), stroke_color=POS_C, stroke_width=1.5 if n < 32 else 0.6,
+                              fill_color=POS_C, fill_opacity=0.35))
+            return g
+
+        def rtxt(n):
+            return Text(f"n = {n}:  tổng = {rsum(n):.4f}", font=FONT, font_size=26, color=POS_C).move_to([0, -3.7, 0])
+        rc, rt = rects(NS[0]), rtxt(NS[0])
+        self.play(FadeIn(rc), FadeIn(rt), run_time=0.8)
+        self.wait(1.5)
+        for n in NS[1:]:
+            self.play(Transform(rc, rects(n)), Transform(rt, rtxt(n)), run_time=1.0)
+            self.wait(1.5)
+        self.swap("Cách mới: tìm S với S' = x², chẳng hạn\nS(x) = x³/3. Rồi lấy S(2) − S(0)", color=S_C)
+        ex = Text("S(2) − S(0) = 8/3 − 0 ≈ 2.6667: một phép trừ thay cho vô hạn phép cộng", font=FONT, font_size=26, color=S_C)
+        fitw(ex, 8.3).move_to([0, -4.5, 0])
+        self.play(FadeIn(ex, shift=UP * 0.12), run_time=0.8)
+        self.wait(4.0)
+        ex2 = Text("tương tự: ∫₁³ 2x dx = 3² − 1² = 8", font=FONT, font_size=26, color=S_C).move_to([0, -5.2, 0])
+        self.play(FadeIn(ex2, shift=UP * 0.12), run_time=0.6)
+        self.wait(3.0)
+
+        # ---------- hằng số C ----------
+        self.beat("constant")
+        self.play(FadeOut(VGroup(rc, rt, ex, ex2)), run_time=0.5)
+        self.swap("Nhưng x³/3 + 1, x³/3 − 0.5 cũng có đạo hàm x².\nNguyên hàm chỉ xác định sai khác hằng số C", color=S_C)
+        fam = VGroup(*[ParametricFunction(lambda u, C=C: Q(u, u ** 3 / 3 + C), t_range=[0, 2.0], color=spectral(0.2 + 0.2 * i), stroke_width=3)
+                       for i, C in enumerate((-0.5, 0.0, 0.5, 1.0))])
+        self.play(FadeOut(par), FadeOut(par_lab), LaggedStart(*[Create(c_) for c_ in fam], lag_ratio=0.25), run_time=2.0)
+        xt = ValueTracker(0.6)
+
+        def fam_tan():
+            a = xt.get_value()
+            g = VGroup()
+            for i, C in enumerate((-0.5, 0.0, 0.5, 1.0)):
+                p = Q(a, a ** 3 / 3 + C)
+                d = Q(a + 0.01, a ** 3 / 3 + C + a * a * 0.01) - Q(a, a ** 3 / 3 + C)
+                d = d / np.linalg.norm(d)
+                g.add(Line(p - 0.55 * d, p + 0.55 * d, color=spectral(0.95), stroke_width=2.4))
+            g.add(Text(f"x = {a:.2f}: mọi đường cùng độ dốc x² = {a * a:.2f}", font=FONT, font_size=25, color=spectral(0.95)).move_to([0, -3.75, 0]))
+            return g
+        ft = always_redraw(fam_tan)
+        self.add(ft)
+        self.play(xt.animate.set_value(1.7), run_time=5.0, rate_func=linear)
+        ft.clear_updaters()
+        cx = Text("S(2) − S(0) không đổi: hằng số C triệt tiêu khi trừ", font=FONT, font_size=25, color=S_C)
+        fitw(cx, 8.3).move_to([0, -4.45, 0])
+        self.swap("Các đường song song theo chiều dọc,\nchỉ khác điểm xuất phát S(0)", color=S_C)
+        self.play(FadeIn(cx), run_time=0.6)
+        self.wait(4.0)
+        self.swap("Biết thêm điểm xuất phát, ví dụ S(0) = 1,\nthì chọn được đúng một đường: S = x³/3 + 1", color=GOLD)
+        self.play(*[c_.animate.set_stroke(opacity=0.25) for i, c_ in enumerate(fam) if i != 3], fam[3].animate.set_stroke(width=5), run_time=1.0)
+        self.wait(4.0)
+
+        # ---------- giá trị trung bình ----------
+        self.beat("average")
+        self.play(FadeOut(VGroup(fam, ft, cx)), FadeIn(par), FadeIn(par_lab), run_time=0.8)
+        self.swap("Giá trị trung bình của f trên [0, 2]:\n(1/2)·∫₀² x² dx = (8/3)/2 = 4/3", color=spectral(0.75))
+        under = Polygon(Q(0, 0), *[Q(u, u * u) for u in np.linspace(0, 2, 80)], Q(2, 0), stroke_width=0, fill_color=POS_C, fill_opacity=0.35)
+        self.play(FadeIn(under), run_time=0.8)
+        avg = Polygon(Q(0, 0), Q(0, 4 / 3), Q(2, 4 / 3), Q(2, 0), stroke_color=spectral(0.75), stroke_width=3, fill_color=spectral(0.75), fill_opacity=0.25)
+        self.play(Transform(under, avg), run_time=2.5)
+        cpt = glow_dot(Q(2 / np.sqrt(3), 4 / 3), color=GOLD, radius=0.06, halo=0.24)
+        atx = VGroup(*[Text(t_, font=FONT, font_size=25, color=c_) for t_, c_ in [
+            ("hình chữ nhật cao 4/3, rộng 2: cùng diện tích 8/3", spectral(0.75)),
+            ("f(c) = 4/3 tại c = 2/√3 ≈ 1.155", GOLD)]]).arrange(DOWN, buff=0.25, aligned_edge=LEFT)
+        fitw(atx, 8.3).move_to([0, -4.0, 0])
+        self.play(FadeIn(cpt), FadeIn(atx), run_time=0.8)
+        self.swap("Có điểm c mà f(c) bằng đúng trung bình:\nđịnh lý giá trị trung bình cho tích phân", color=GOLD)
+        self.wait(6.0)
+        self.play(FadeOut(VGroup(axQ, par, par_lab, under, cpt, atx)), run_time=0.6)
+
+        # ---------- tóm tắt + câu đố ----------
+        self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(s, font=FONT, font_size=29, color=c) for s, c in [
             ("S(t) = ∫₀ᵗ v(u) du  (diện tích có dấu)", S_C),
             ("S'(t) = v(t)", spectral(0.95)),
             ("∫ₐᵇ v dt = S(b) − S(a)", POS_C),
-            ("tích phân và đạo hàm là hai phép ngược nhau", WHITE)]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
+            ("tích phân và đạo hàm là hai phép ngược nhau", WHITE),
+            ("nguyên hàm sai khác C;  trung bình = (1/(b − a))∫ₐᵇ f", spectral(0.75))]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
         bg = BackgroundRectangle(lines, color="#0e0e10", fill_opacity=0.85, buff=0.25)
         fitw(VGroup(bg, lines), 8.3).move_to([0, 0.35, 0])
         self.play(FadeIn(bg), LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
