@@ -54,7 +54,7 @@ $$\Big\lvert\sum_jf(x_i^*,y_j^*)\Delta y_j-F(x_i^*)\Big\rvert=\Big\lvert\sum_j\i
 Nhân với $\Delta x_i$ rồi cộng: tổng Riemann kép khác $\sum_iF(x_i^*)\Delta x_i$ không quá $\varepsilon(d-c)(b-a)$. Khi lưới mịn dần, tổng Riemann kép tiến tới $\iint_Rf\,dA$ còn $\sum_iF(x_i^*)\Delta x_i$ tiến tới $\int_a^bF\,dx$. Vì $\varepsilon$ tuỳ ý, hai giới hạn bằng nhau. Thứ tự còn lại chứng minh tương tự.
 </div>
 
-<!-- REEL (PLAN.md, chương 13): fubini-slicing. Thể tích dưới mặt được cắt thành lát theo x rồi theo y, hai cách cắt cho cùng kết quả. Render trên Mac, sau đó nhúng bằng include reel.html src="fubini-slicing.mp4". -->
+{% include reel.html src="fubini-slicing.mp4" caption="Định lý Fubini bằng lát cắt: thể tích dưới z = x²y được xấp xỉ bằng các cột rồi cắt thành lát theo x hoặc theo y, cả hai cho cùng kết quả 4; ví dụ sin(x + y), giá trị trung bình, chọn thứ tự, miền tam giác, xác suất, nguyên lý Cavalieri và một phản ví dụ (video không lời, khoảng 3 phút 1 giây)." %}
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** $\iint_{[0,2]\times[1,2]}x^2y\,dA=\int_0^2x^2dx\cdot\int_1^2y\,dy=\dfrac83\cdot\dfrac32=4.$ Khi $f(x,y)=g(x)h(y)$, tích phân kép tách thành tích hai tích phân.

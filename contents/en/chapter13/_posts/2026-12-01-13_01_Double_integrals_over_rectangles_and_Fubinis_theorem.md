@@ -54,7 +54,7 @@ $$\Big\lvert\sum_jf(x_i^*,y_j^*)\Delta y_j-F(x_i^*)\Big\rvert=\Big\lvert\sum_j\i
 Multiply by $\Delta x_i$ and add: the double Riemann sum differs from $\sum_iF(x_i^*)\Delta x_i$ by at most $\varepsilon(d-c)(b-a)$. As the grid is refined, the double Riemann sum tends to $\iint_Rf\,dA$ and $\sum_iF(x_i^*)\Delta x_i$ tends to $\int_a^bF\,dx$. Since $\varepsilon$ is arbitrary, the two limits are equal. The other order is proved the same way.
 </div>
 
-<!-- REEL (PLAN.md, chapter 13): fubini-slicing. The volume under a surface is cut into slices along x, then along y; both ways give the same result. Render on the Mac, then embed with include reel.html src="fubini-slicing.mp4". -->
+{% include reel.html src="fubini-slicing.mp4" caption="Fubini's theorem by slicing: the volume under z = x²y approximated by columns, then sliced along x or along y, both giving 4; the example sin(x + y), average value, choosing the order, a triangular region, probability, Cavalieri's principle and a counterexample (silent video, about 3 minutes 1 second)." %}
 
 <div class="textbook-example" markdown="1">
 **Example 1.** $\iint_{[0,2]\times[1,2]}x^2y\,dA=\int_0^2x^2dx\cdot\int_1^2y\,dy=\dfrac83\cdot\dfrac32=4.$ When $f(x,y)=g(x)h(y)$, the double integral splits into a product of two integrals.
