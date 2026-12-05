@@ -34,6 +34,10 @@ assert np.allclose(f(xs + 4 * np.pi, 1, 0.5, 0, 0), f(xs, 1, 0.5, 0, 0))        
 assert np.allclose(f(xs, -1, 1, 0, 0), np.sin(-xs))                              # a = −1: lật, sin lẻ
 assert np.allclose(np.sin(2 * xs - np.pi), f(xs, 1, 2, np.pi / 2, 0))             # câu đố: dịch π/2, không phải π
 assert not np.allclose(np.sin(xs ** 2), np.sin(xs) ** 2)
+assert np.allclose(np.abs(np.sin(xs)), np.where(np.sin(xs) >= 0, np.sin(xs), -np.sin(xs)))
+_tg = lambda x: 1.5 * np.sin(2 * (x - np.pi / 4)) - 0.5                           # đọc tham số
+assert abs(_tg(np.pi / 2) - 1.0) < 1e-12 and abs(_tg(np.pi / 4) + 0.5) < 1e-12 and np.allclose(_tg(xs + np.pi), _tg(xs))
+assert abs(np.log(3.3) - 1.194) < 1e-3
 
 
 def curve(fn, color, width=3.2, x0=-XR, x1=XR, n=400, clip=3.3):
@@ -44,6 +48,17 @@ def curve(fn, color, width=3.2, x0=-XR, x1=XR, n=400, clip=3.3):
     core = VMobject().set_points_as_corners(pts).set_stroke(color, width)
     halo = core.copy().set_stroke(color, width * 4, opacity=0.18)
     return VGroup(halo, core)
+
+
+def curve_cut(fn, color, width=3.2, n=500, lim=3.3):
+    pts = [P(x, fn(x)) for x in np.linspace(-XR, XR, n) if abs(fn(x)) <= lim]
+    core = VMobject().set_points_as_corners(pts).set_stroke(color, width)
+    halo = core.copy().set_stroke(color, width * 4, opacity=0.18)
+    return VGroup(halo, core)
+
+
+def sg(v):
+    return ("+ " if v >= 0 else "− ") + f"{abs(v):.2f}"
 
 
 class GraphTransform(Scene):
@@ -233,6 +248,89 @@ class GraphTransform(Scene):
                       "Trị tuyệt đối trước: nửa phải được\nsoi gương sang nửa trái")
         self.play(FadeOut(VGroup(g1[2], g2[2], g3)), run_time=0.7)
 
+        # ---------- núm vặn cho hàm bất kỳ: parabol ----------
+        self.beat("parabola")
+        pcol = spectral(0.75)
+        self.swap("Bốn núm dùng được cho mọi hàm. Parabol\ny = a(x − c)² + d: đỉnh dời tới (c, d)", color=pcol)
+        pa = {n: ValueTracker(v) for n, v in (("a", 0.25), ("c", 0.0), ("d", -1.5))}
+        pv = lambda n: pa[n].get_value()
+        pfn = lambda x: pv("a") * (x - pv("c")) ** 2 + pv("d")
+        pg = always_redraw(lambda: curve_cut(pfn, pcol))
+        vtx = always_redraw(lambda: glow_dot(P(pv("c"), pv("d")), color=WHITE, radius=0.05, halo=0.2))
+        pfm = always_redraw(lambda: fitw(Text(f"y = {pv('a'):.2f}(x {sg(-pv('c'))})² {sg(pv('d'))}".replace("-", "−"), font=FONT, font_size=30, color=pcol), 8.0).move_to([0, -2.4, 0]))
+        vlab = always_redraw(lambda: Text(f"đỉnh ({pv('c'):.2f}, {pv('d'):.2f})".replace("-", "−"), font=FONT, font_size=26, color=WHITE).move_to([0, -3.2, 0]))
+        self.play(FadeIn(VGroup(pg, vtx, pfm, vlab)), run_time=0.8)
+        self.play(pa["c"].animate.set_value(2.0), run_time=2.0)
+        self.play(pa["d"].animate.set_value(-0.5), run_time=1.5)
+        self.play(pa["a"].animate.set_value(0.8), run_time=1.5)
+        self.swap("a âm: parabol úp xuống, vẫn quanh đỉnh (c, d)", color=pcol)
+        self.play(pa["a"].animate.set_value(-0.4), pa["d"].animate.set_value(2.0), pa["c"].animate.set_value(-1.5), run_time=2.5)
+        self.wait(2.0)
+        for m in (pg, vtx, pfm, vlab):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(pg, vtx, pfm, vlab)), run_time=0.6)
+
+        # ---------- |f(x)|: gập phần âm ----------
+        self.beat("abs_f")
+        acol = spectral(0.3)
+        self.swap("Còn |sin x|: phần âm được gập lên trên.\nKhác sin|x| (soi gương trái phải)", color=acol)
+        kk = ValueTracker(1.0)
+        fold = always_redraw(lambda: curve(lambda x: np.sin(x) if np.sin(x) >= 0 else np.sin(x) * (2 * kk.get_value() - 1), acol))
+        alab = Text("y = |sin x|", font=FONT, font_size=30, color=acol).move_to([0, -2.4, 0])
+        self.play(FadeIn(fold), FadeIn(alab), run_time=0.6)
+        self.play(kk.animate.set_value(0.0), run_time=3.0)
+        self.swap("|f(x)| gập theo trục ngang (giá trị y),\nf(|x|) gập theo trục dọc (giá trị x)", color=acol)
+        self.wait(3.5)
+        fold.clear_updaters()
+        self.play(FadeOut(VGroup(fold, alab)), run_time=0.6)
+
+        # ---------- −f(x) và f(−x) ----------
+        self.beat("mirror")
+        ecol, mcol = GOLD, spectral(0.15)
+        self.swap("Hai tấm gương với y = eˣ:\n−f(x) lật dọc, f(−x) lật ngang", color=ecol)
+        e1 = curve_cut(np.exp, ecol)
+        el = Text("y = eˣ", font=FONT, font_size=30, color=ecol).move_to([-2.2, -2.4, 0])
+        self.play(Create(e1), FadeIn(el), run_time=1.5)
+        e2 = curve_cut(lambda x: -np.exp(x), mcol)
+        l2 = Text("y = −eˣ", font=FONT, font_size=30, color=mcol).move_to([2.2, -2.4, 0])
+        self.play(TransformFromCopy(e1, e2), FadeIn(l2), run_time=2.0)
+        self.wait(1.5)
+        e3 = curve_cut(lambda x: np.exp(-x), spectral(0.5))
+        l3 = Text("y = e^(−x)  (f(−x))", font=FONT, font_size=30, color=spectral(0.5)).move_to([0, -3.2, 0])
+        self.play(TransformFromCopy(e1, e3), FadeIn(l3), run_time=2.0)
+        self.swap("Dấu trừ ngoài hàm: lật qua trục x.\nDấu trừ trong ngoặc: lật qua trục y", color=ecol)
+        self.wait(3.0)
+        self.play(FadeOut(VGroup(e1, e2, e3, el, l2, l3)), run_time=0.6)
+
+        # ---------- đọc ngược tham số từ đồ thị ----------
+        self.beat("read")
+        rcol = spectral(0.62)
+        self.swap("Ngược lại: nhìn đồ thị, đọc ra a, b, c, d", color=rcol)
+        tgt = curve(_tg, rcol)
+        tdash = DashedVMobject(tgt[1], num_dashes=90).set_stroke(rcol, 2.4)
+        self.play(Create(tdash), run_time=1.5)
+        mid = DashedLine(P(-XR, -0.5), P(XR, -0.5), dash_length=0.1, color=KN["d"][2], stroke_width=2)
+        amp = Line(P(np.pi / 2, -0.5), P(np.pi / 2, 1.0), color=KN["a"][2], stroke_width=4)
+        per = Line(P(np.pi / 4, -2.3), P(5 * np.pi / 4, -2.3), color=KN["b"][2], stroke_width=4)
+        notes = VGroup(*[Text(s_, font=FONT, font_size=26, color=c_) for s_, c_ in [
+            ("đường giữa y = −0.5  →  d = −0.5", KN["d"][2]),
+            ("đường giữa tới đỉnh = 1.5  →  a = 1.5", KN["a"][2]),
+            ("một chu kỳ dài π  →  b = 2π/π = 2", KN["b"][2]),
+            ("bắt đầu đi lên tại x = π/4  →  c = π/4", KN["c"][2])]]).arrange(DOWN, buff=0.28, aligned_edge=LEFT)
+        fitw(notes, 8.0).move_to([0, -2.9, 0])
+        for vis, nt in zip((mid, amp, per, None), notes):
+            anims = [FadeIn(nt, shift=UP * 0.1)]
+            if vis is not None:
+                anims.append(Create(vis))
+            else:
+                anims.append(flash(P(np.pi / 4, -0.5), color=KN["c"][2], r_max=0.5))
+            self.play(*anims, run_time=1.0)
+            self.wait(1.2)
+        self.swap("y = 1.5 sin(2(x − π/4)) − 0.5:\nđường liền phủ kín đường đứt", color=rcol)
+        self.play(Create(tgt), run_time=2.0)
+        self.wait(2.5)
+        self.play(FadeOut(VGroup(tdash, tgt, mid, amp, per, notes)), run_time=0.6)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
@@ -241,8 +339,9 @@ class GraphTransform(Scene):
             ("d: lên/xuống     c: sang phải (c > 0)", KN["d"][2]),
             ("b: co ngang, chu kỳ 2π/b", KN["b"][2]),
             ("a: giãn dọc, a < 0 thì lật", KN["a"][2]),
-            ("f(g(x)) ≠ g(f(x)): thứ tự máy quan trọng", spectral(0.5))]]).arrange(DOWN, buff=0.38, aligned_edge=LEFT)
-        fitw(lines, 8.0).move_to([0, -2.6, 0])
+            ("f(g(x)) ≠ g(f(x)): thứ tự máy quan trọng", spectral(0.5)),
+            ("−f(x) lật dọc, f(−x) lật ngang, |f| gập lên", spectral(0.15))]]).arrange(DOWN, buff=0.34, aligned_edge=LEFT)
+        fitw(lines, 8.0).move_to([0, -2.8, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(9.0)
         self.beat("puzzle")

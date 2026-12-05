@@ -1,4 +1,4 @@
-"""Lời dẫn tiếng Việt cho reel graph_transform.py (bài 00_02, video graph-transform.mp4, khoảng 2 phút).
+"""Lời dẫn tiếng Việt cho reel graph_transform.py (bài 00_02, video graph-transform.mp4, khoảng 3 phút).
 
 Bản phát hành đầu là video không tiếng. File này để thu âm và ghép lời sau,
 không dùng khi dựng video. Mốc giây lấy từ dòng "BEAT <tên> <giây>" khi render.
@@ -24,8 +24,20 @@ BEATS = [
      "Hợp hàm là cho x đi qua hai cỗ máy nối tiếp. Bình phương trước rồi mới lấy sin, ta được sin x bình phương: sóng dày dần khi ra xa gốc. "
      "Đổi thứ tự, lấy sin trước rồi bình phương: đồ thị không bao giờ âm và chu kỳ chỉ còn pi. "
      "Lấy trị tuyệt đối trước: nửa bên phải được soi gương sang nửa bên trái."),
-    (116.3, "summary",
-     "Tóm lại: y bằng a nhân f của b nhân x trừ c, cộng d. d dịch dọc, c dịch ngang, b co ngang, a giãn dọc và lật khi âm. Và với hợp hàm, thứ tự các cỗ máy rất quan trọng."),
-    (129.3, "puzzle",
+    (116.3, "parabola",
+     "Bốn núm này dùng được cho mọi hàm, không riêng gì sin. Với parabol y bằng a nhân x trừ c bình phương cộng d, "
+     "đỉnh dời đúng tới điểm c, d. a lớn thì parabol hẹp lại, a âm thì nó úp xuống."),
+    (128.2, "abs_f",
+     "Còn trị tuyệt đối bên ngoài, trị tuyệt đối của sin x: phần nằm dưới trục được gập lên trên. "
+     "Khác hẳn sin của trị tuyệt đối x lúc nãy, nơi nửa phải được soi gương sang trái."),
+    (136.9, "mirror",
+     "Hai tấm gương với hàm e mũ x. Dấu trừ đặt ngoài hàm lật đồ thị qua trục hoành. "
+     "Dấu trừ đặt trong ngoặc, e mũ trừ x, lật đồ thị qua trục tung."),
+    (148.5, "read",
+     "Và làm ngược lại: nhìn một đồ thị, đọc ra bốn tham số. Đường giữa cho d, khoảng từ đường giữa tới đỉnh cho a, "
+     "độ dài một chu kỳ cho b, còn chỗ sóng bắt đầu đi lên cho c. Ghép lại, đường liền phủ kín đường đứt."),
+    (164.9, "summary",
+     "Tóm lại: y bằng a nhân f của b nhân x trừ c, cộng d. d dịch dọc, c dịch ngang, b co ngang, a giãn dọc và lật khi âm. Với hợp hàm, thứ tự các cỗ máy rất quan trọng; dấu trừ và trị tuyệt đối là những tấm gương."),
+    (177.9, "puzzle",
      "Đố bạn: đồ thị y bằng sin của hai x trừ pi là đồ thị sin hai x dịch sang phải bao nhiêu? Pi, hay một số khác? Để lại đáp án nhé."),
 ]
