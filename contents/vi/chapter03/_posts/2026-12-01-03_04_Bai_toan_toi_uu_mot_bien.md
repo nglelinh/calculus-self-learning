@@ -60,7 +60,7 @@ Kết luận: lon tốn ít vật liệu nhất có chiều cao bằng đường
 
 ## Video ngắn
 
-{% include reel.html src="optimal-can.mp4" caption="Lon nước tiết kiệm nhất: lon trụ thể tích 330 cm³, đổi bán kính; diện tích nhỏ nhất khi chiều cao bằng đường kính, lúc đó A′(r) = 0 (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="optimal-can.mp4" caption="Lon nước tiết kiệm nhất: lon trụ thể tích 330 cm³, đổi bán kính; diện tích nhỏ nhất khi chiều cao bằng đường kính, lúc đó A′(r) = 0; A'' > 0 xác nhận cực tiểu, nắp đắt gấp đôi cho h = 4r, đổi thể tích mà h = 2r vẫn giữ, so với hộp lập phương và quả cầu, và đáy phẳng: lệch bán kính 10% chỉ tốn thêm khoảng 1% (video không lời, khoảng 3 phút 12 giây)." %}
 
 ## Ứng dụng
 

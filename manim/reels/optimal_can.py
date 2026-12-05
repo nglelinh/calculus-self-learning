@@ -19,8 +19,8 @@ DY0, DS = -4.95, 1.0 / 95          # A' = 0 → y −4.95
 CAP_C, SIDE_C, A_C, D_C = spectral(0.15), spectral(0.55), GOLD, spectral(0.95)
 
 
-def h_of(r):
-    return V / (np.pi * r * r)
+def h_of(r, Vv=V):
+    return Vv / (np.pi * r * r)
 
 
 def A(r):
@@ -40,6 +40,28 @@ assert abs(A(R0) - 330.4) < 0.1 and abs(A(R1) - 367.0) < 0.2
 # câu đố (lon không nắp): A = πr² + 2V/r → A' = 0 khi h = r
 
 
+def d2A(r):
+    return 4 * np.pi + 4 * V / r ** 3
+
+
+def Ac(r):                      # nắp giá gấp đôi
+    return 4 * np.pi * r * r + 2 * V / r
+
+
+R_COST = (V / (4 * np.pi)) ** (1 / 3)
+assert np.all(d2A(rs) > 0) and abs(d2A(R_STAR) - 12 * np.pi) < 1e-9
+assert abs(R_COST - 2.972) < 1e-3 and abs(h_of(R_COST) - 4 * R_COST) < 1e-9 and np.all(Ac(rs) >= Ac(R_COST) - 1e-9)
+for Vv in (330, 500, 1000):
+    rv = (Vv / (2 * np.pi)) ** (1 / 3)
+    assert abs(h_of(rv, Vv) - 2 * rv) < 1e-9
+CUBE = 6 * V ** (2 / 3)
+SPHERE = 4 * np.pi * (3 * V / (4 * np.pi)) ** (2 / 3)
+_q = lambda x: A(x * R_STAR) / A(R_STAR) - 1
+assert abs(_q(0.9) - 0.0108) < 2e-4 and abs(_q(1.1) - 0.0094) < 2e-4 and abs(_q(0.8) - 0.0467) < 2e-4
+assert abs(0.5 * d2A(R_STAR) * (0.1 * R_STAR) ** 2 / A(R_STAR) - 0.01) < 5e-4
+assert abs(CUBE - 286.5) < 0.1 and abs(SPHERE - 230.8) < 0.2 and SPHERE < A(R_STAR) < CUBE
+
+
 def GA(r, a):
     return np.array([GX0 + (r - 2.0) / 5.0 * (GX1 - GX0), AY0 + (a - 250) * AS, 0.0])
 
@@ -48,8 +70,8 @@ def GD(r, d):
     return np.array([GX0 + (r - 2.0) / 5.0 * (GX1 - GX0), DY0 + d * DS, 0.0])
 
 
-def cylinder(r):
-    h = h_of(r)
+def cylinder(r, Vv=V):
+    h = h_of(r, Vv)
     w, hh = r * CS, h * CS
     top, bot = CYL_C + UP * hh / 2, CYL_C + DOWN * hh / 2
     ew = 2 * w * TILT
@@ -188,17 +210,120 @@ class OptimalCan(Scene):
         self.play(r.animate.set_value(R_STAR), run_time=2.0)
         self.wait(2.0)
 
+        # ---------- đạo hàm cấp hai ----------
+        self.beat("second")
+        self.swap("Chắc chắn là nhỏ nhất? Đồ thị A' đi lên suốt:\nA'' > 0, đồ thị A cong lên như cái bát", color=D_C)
+        d2t = always_redraw(lambda: Text(f"A''(r) = 4π + 1320/r³ = {d2A(r.get_value()):.1f} > 0", font=FONT, font_size=25,
+                                         color=D_C).move_to([0, -6.6, 0]))
+        self.add(d2t)
+        self.play(r.animate.set_value(R0), run_time=3.0)
+        self.play(r.animate.set_value(R1), run_time=5.0, rate_func=linear)
+        self.swap("Tiếp tuyến quay ngược chiều kim đồng hồ đều đặn:\nchỉ có một đáy, và đó là cực tiểu", color=D_C)
+        self.play(r.animate.set_value(R_STAR), run_time=3.0)
+        self.wait(2.5)
+        for m in (dd, link, tg, d2t):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(axD, trD, dd, link, tg, d2t)), run_time=0.6)
+
+        # ---------- nắp đắt gấp đôi ----------
+        self.beat("cost")
+        self.swap("Nắp lon dày hơn thân: giả sử giá kim loại nắp\ngấp đôi. Chi phí ∝ 4πr² + 660/r", color=CAP_C)
+        trC = ParametricFunction(lambda u: GA(u, Ac(u)), t_range=[R0, 4.1], color=CAP_C, stroke_width=3)
+        self.play(Create(trC), run_time=2.0)
+        cdot = glow_dot(GA(R_COST, Ac(R_COST)), color=CAP_C, radius=0.06, halo=0.24)
+        self.play(FadeIn(cdot), flash(GA(R_COST, Ac(R_COST)), color=CAP_C), run_time=0.9)
+        ctx = VGroup(*[Text(t_, font=FONT, font_size=25, color=c_) for t_, c_ in [
+            ("đạo hàm = 0:  8πr = 660/r²  ⇒  r = (V/4π)^(1/3) ≈ 2.97 cm", CAP_C),
+            ("h ≈ 11.9 cm = 4r: lon cao gấp đôi đường kính", GOLD)]]).arrange(DOWN, buff=0.25, aligned_edge=LEFT)
+        fitw(ctx, 8.3).move_to([0, -4.6, 0])
+        self.play(FadeIn(ctx[0], shift=UP * 0.12), r.animate.set_value(R_COST), run_time=2.5)
+        self.play(FadeIn(ctx[1], shift=UP * 0.12), run_time=0.6)
+        self.swap("Đáy dịch sang trái, lon cao hẳn lên:\ngần với lon nước ngọt ngoài đời", color=CAP_C)
+        self.wait(5.0)
+        hm.clear_updaters()
+        ro.clear_updaters()
+        self.play(FadeOut(VGroup(trC, cdot, ctx, hm, ro)), r.animate.set_value(R_STAR), run_time=1.2)
+
+        # ---------- đổi thể tích ----------
+        self.beat("volume")
+        Vt = ValueTracker(V)
+        self.remove(cyl)
+        cyl.clear_updaters()
+
+        def rv_of(Vv):
+            return (Vv / (2 * np.pi)) ** (1 / 3)
+        cyl = always_redraw(lambda: cylinder(rv_of(Vt.get_value()), Vt.get_value()))
+        vtx = always_redraw(lambda: VGroup(*[Text(t_, font=FONT, font_size=25, color=c_) for t_, c_ in [
+            (f"V = {Vt.get_value():.0f} cm³", WHITE),
+            (f"r* = {rv_of(Vt.get_value()):.2f} cm", SIDE_C),
+            (f"h* = {h_of(rv_of(Vt.get_value()), Vt.get_value()):.2f} cm", SIDE_C),
+            ("h* / r* = 2.00", GOLD)]]).arrange(DOWN, buff=0.2, aligned_edge=LEFT).move_to([1.85, 2.7, 0]))
+        self.add(cyl, vtx)
+        self.swap("Đổi thể tích: 500 cm³, 1 lít. r* = (V/2π)^(1/3)\nthay đổi, nhưng h = 2r vẫn giữ nguyên", color=SIDE_C)
+        self.play(Vt.animate.set_value(500), run_time=2.5)
+        self.wait(1.5)
+        self.play(Vt.animate.set_value(1000), run_time=2.5)
+        self.wait(2.0)
+        self.swap("Hình dạng tối ưu không phụ thuộc kích cỡ:\nchỉ phóng to, thu nhỏ", color=GOLD)
+        self.play(Vt.animate.set_value(V), run_time=2.5)
+        self.wait(2.0)
+
+        # ---------- so với các hình khác ----------
+        self.beat("shapes")
+        self.swap("So với hình khác cùng 330 cm³: hộp lập phương\ntốn hơn, quả cầu tốn ít nhất", color=WHITE)
+        cmp_ = VGroup(*[Text(t_, font=FONT, font_size=26, color=c_) for t_, c_ in [
+            (f"lập phương cạnh 6.91 cm:  {CUBE:.1f} cm²", spectral(0.85)),
+            (f"lon tối ưu r = 3.74, h = 7.49:  {A(R_STAR):.1f} cm²", GOLD),
+            (f"quả cầu bán kính 4.29 cm:  {SPHERE:.1f} cm²", spectral(0.3))]]).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+        fitw(cmp_, 8.2).move_to([0, -4.7, 0])
+        for l_ in cmp_:
+            self.play(FadeIn(l_, shift=UP * 0.12), run_time=0.6)
+            self.wait(1.8)
+        self.swap("Cầu khó xếp, khó cầm. Lon trụ là thỏa hiệp\ngiữa ít kim loại và dễ chế tạo", color=GOLD)
+        self.wait(5.0)
+        cyl.clear_updaters()
+        vtx.clear_updaters()
+        self.play(FadeOut(VGroup(cmp_, vtx)), run_time=0.5)
+        hm = VGroup()
+        ro = VGroup()
+
+        # ---------- đáy phẳng: lệch nhỏ tốn rất ít ----------
+        self.beat("flat")
+        self.swap("Đáy bát rất phẳng: lệch bán kính 10%\nchỉ tốn thêm khoảng 1% kim loại", color=A_C)
+
+        def flat_txt():
+            rv = r.get_value()
+            s_ = f"r = {rv:.2f} cm ({100 * (rv / R_STAR - 1):+.0f}%)    A = {A(rv):.1f} cm² ({100 * (A(rv) / A(R_STAR) - 1):+.1f}%)"
+            return fitw(Text(s_.replace("-", "−"), font=FONT, font_size=26, color=A_C), 8.2).move_to([0, -4.6, 0])
+        ftx = always_redraw(flat_txt)
+        self.add(ftx)
+        self.play(r.animate.set_value(0.9 * R_STAR), run_time=2.0)
+        self.wait(1.0)
+        self.play(r.animate.set_value(1.1 * R_STAR), run_time=2.5)
+        marks = VGroup(*[DashedLine(GA(k * R_STAR, 250), GA(k * R_STAR, A(k * R_STAR)), dash_length=0.06, color=A_C, stroke_width=1.6) for k in (0.9, 1.1)])
+        self.play(Create(marks), run_time=0.6)
+        self.wait(1.0)
+        self.swap("Quanh đáy A ≈ A* + ½A''(r*)(r − r*)²:\nlệch x thì tốn thêm cỡ x², rất ít", color=A_C)
+        self.wait(3.0)
+        self.swap("Lệch 20% thì tốn thêm 4.7%:\ngấp đôi độ lệch, phần tốn gấp khoảng bốn", color=A_C)
+        self.play(r.animate.set_value(0.8 * R_STAR), run_time=2.0)
+        self.wait(2.5)
+        self.play(r.animate.set_value(R_STAR), run_time=1.5)
+        ftx.clear_updaters()
+        self.play(FadeOut(VGroup(ftx, marks)), run_time=0.5)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
-        for m in (hm, tg, gd, dd, link, ro):
+        for m in (gd,):
             m.clear_updaters()
-        self.play(FadeOut(VGroup(axA, axD, trA, trD, tg, gd, dd, link)), run_time=0.6)
+        self.play(FadeOut(VGroup(axA, trA, gd)), run_time=0.6)
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(s, font=FONT, font_size=28, color=c) for s, c in [
             ("ràng buộc πr²h = V ⇒ A(r) = 2πr² + 2V/r", WHITE),
             ("tối ưu khi A'(r) = 0: tiếp tuyến nằm ngang", D_C),
             ("A' đổi dấu từ âm sang dương: cực tiểu", D_C),
-            ("r* = (V/2π)^(1/3),  h = 2r*", GOLD)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
+            ("r* = (V/2π)^(1/3),  h = 2r*", GOLD),
+            ("nắp đắt gấp đôi ⇒ h = 4r;  A'' > 0 xác nhận cực tiểu", CAP_C)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -3.0, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(10.0)

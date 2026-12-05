@@ -60,7 +60,7 @@ Conclusion: the can using least material has height equal to its diameter. With 
 
 ## Short video
 
-{% include reel.html src="optimal-can.mp4" caption="The most economical can: a cylinder of volume 330 cm³ with changing radius; the surface area is smallest when the height equals the diameter, where A′(r) = 0 (silent video, about 2 minutes)." %}
+{% include reel.html src="optimal-can.mp4" caption="The most economical can: a cylinder of volume 330 cm³ with changing radius; the surface area is smallest when the height equals the diameter, where A′(r) = 0; A'' > 0 confirming the minimum, lids costing twice as much giving h = 4r, changing the volume while h = 2r stays, comparison with a cube and a sphere, and the flat bottom: a 10% error in the radius costs only about 1% more (silent video, about 3 minutes 12 seconds)." %}
 
 ## Applications
 

@@ -1,4 +1,4 @@
-"""Lời dẫn tiếng Việt cho reel optimal_can.py (bài 03_04, video optimal-can.mp4, khoảng 2 phút).
+"""Lời dẫn tiếng Việt cho reel optimal_can.py (bài 03_04, video optimal-can.mp4, khoảng 3 phút).
 
 Bản phát hành đầu là video không tiếng. File này để thu âm và ghép lời sau,
 không dùng khi dựng video. Mốc giây lấy từ dòng "BEAT <tên> <giây>" khi render.
@@ -24,9 +24,27 @@ BEATS = [
      "Giải A phẩy bằng bốn pi r trừ sáu trăm sáu mươi chia r bình phương bằng không, ta được r mũ ba bằng ba trăm ba mươi chia hai pi, r khoảng ba phẩy bảy bốn xăng ti mét. "
      "Khi đó h bằng bảy phẩy bốn chín, đúng bằng hai r: chiều cao bằng đường kính. "
      "Lon thật thường cao hơn một chút, vì mép gấp và nắp dày hơn cũng tốn kim loại, nên điểm tối ưu lệch đi."),
-    (93.0, "summary",
+    (93.0, "second",
+     "Làm sao chắc đó là nhỏ nhất? Đồ thị A phẩy đi lên suốt, tức A hai phẩy luôn dương: đồ thị A cong lên như một cái bát. "
+     "Tiếp tuyến quay ngược chiều kim đồng hồ đều đặn, nên chỉ có một đáy, và đó là cực tiểu."),
+    (108.1, "cost",
+     "Thực tế nắp lon dày hơn thân. Giả sử kim loại làm nắp đắt gấp đôi: chi phí tỉ lệ với bốn pi r bình cộng sáu trăm sáu mươi chia r. "
+     "Cho đạo hàm bằng không, ta được r bằng căn bậc ba của V chia bốn pi, khoảng hai phẩy chín bảy xăng ti mét, và chiều cao khoảng mười một phẩy chín, gấp bốn lần bán kính. "
+     "Đáy dịch sang trái, lon cao hẳn lên, rất gần với lon nước ngọt ngoài đời."),
+    (121.3, "volume",
+     "Đổi thể tích: năm trăm xăng ti mét khối, rồi một lít. Bán kính tối ưu thay đổi theo căn bậc ba của V chia hai pi, nhưng chiều cao vẫn luôn bằng hai lần bán kính. "
+     "Hình dạng tối ưu không phụ thuộc kích cỡ, chỉ phóng to hay thu nhỏ."),
+    (135.3, "shapes",
+     "So với các hình khác cùng ba trăm ba mươi xăng ti mét khối: hộp lập phương tốn khoảng hai trăm tám mươi sáu xăng ti mét vuông, lon tối ưu hai trăm sáu mươi tư, còn quả cầu chỉ khoảng hai trăm ba mươi mốt. "
+     "Nhưng quả cầu khó xếp, khó cầm: lon hình trụ là thỏa hiệp giữa ít kim loại và dễ chế tạo."),
+    (149.0, "flat",
+     "Một điều dễ chịu: đáy của đồ thị rất phẳng. Lệch bán kính mười phần trăm, lon chỉ tốn thêm khoảng một phần trăm kim loại. "
+     "Lý do là quanh đáy, A gần như một parabol: lệch một khoảng x thì phần tốn thêm cỡ x bình phương. "
+     "Lệch hai mươi phần trăm thì tốn thêm bốn phẩy bảy phần trăm, gấp khoảng bốn lần."),
+    (167.1, "summary",
      "Tóm lại: dùng ràng buộc để đưa diện tích về một biến, A của r. Điểm tối ưu là nơi A phẩy bằng không, tiếp tuyến nằm ngang; "
-     "A phẩy đổi dấu từ âm sang dương nên đó là cực tiểu, và lúc ấy h bằng hai r."),
-    (107.6, "puzzle",
+     "A phẩy đổi dấu từ âm sang dương nên đó là cực tiểu, và lúc ấy h bằng hai r. "
+     "Nếu nắp đắt gấp đôi thì h bằng bốn r, và đạo hàm cấp hai dương xác nhận đó là cực tiểu."),
+    (181.7, "puzzle",
      "Đố bạn: một cái cốc hình trụ không có nắp, thể tích cố định. Tỉ số h chia r tốt nhất bằng bao nhiêu? Để lại đáp án nhé."),
 ]
