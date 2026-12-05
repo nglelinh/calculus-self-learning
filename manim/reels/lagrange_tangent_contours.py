@@ -39,6 +39,13 @@ vals = 2 * np.cos(ts) * np.sin(ts)
 assert abs(vals.max() - 1) < 1e-9 and abs(ts[np.argmax(vals)] - np.pi / 4) < 1e-4
 assert np.allclose(ell(np.pi / 4), TANG) and np.allclose(gradf(TANG), gradg(TANG))      # λ = 1
 assert abs(np.sqrt(2) - max(np.cos(ts) + np.sin(ts))) < 1e-9                             # câu đố: √2
+assert abs(vals.min() + 1) < 1e-9
+PMIN = np.array([np.sqrt(2), -1 / np.sqrt(2)])
+assert np.allclose(gradf(PMIN), -1 * gradg(PMIN))                                          # λ = −1 ở cực tiểu
+for k in (1.0, 1.2, 1.5):                                                                  # max xy trên x²/4 + y² = k là k
+    assert abs((2 * np.sqrt(k) * np.cos(ts) * np.sqrt(k) * np.sin(ts)).max() - k) < 1e-6
+xl = np.linspace(-1, 3, 400001)                                                            # max xy trên x + 2y = 2
+assert abs((xl * (2 - xl) / 2).max() - 0.5) < 1e-9 and abs(xl[np.argmax(xl * (2 - xl) / 2)] - 1) < 1e-4
 
 
 def W(x, y):
@@ -51,10 +58,10 @@ def PP(t, v):
 
 def hyper(c, color, width=3.0, opacity=1.0):
     gr = VGroup()
-    if c <= 0:
+    if abs(c) < 1e-3:
         return gr
     for sg in (1, -1):
-        xs = np.linspace(c / YB, XB, 160)
+        xs = np.linspace(abs(c) / YB, XB, 160)
         gr.add(VMobject().set_points_smoothly([W(sg * x, sg * c / x) for x in xs]).set_stroke(color, width, opacity))
     return gr
 
@@ -187,17 +194,113 @@ class LagrangeTangentContours(Scene):
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.12) for l in sys_txt], lag_ratio=0.5), run_time=2.5)
         self.wait(8.0)
 
+        # ---------- cực tiểu: λ âm ----------
+        self.beat("minimum")
+        self.play(FadeOut(sys_txt), FadeOut(ga), FadeOut(ghosts), run_time=0.6)
+        self.swap("Còn nhỏ nhất? Cho c giảm qua 0 xuống âm:\nđường mức xy = c chuyển sang góc phần tư II, IV", color=G_C)
+        self.play(cc.animate.set_value(-0.5), run_time=4.0)
+        self.wait(1.0)
+        self.play(cc.animate.set_value(-1.0), run_time=2.5)
+        self.play(flash(W(*PMIN), color=GOLD, r_max=0.6), flash(W(*-PMIN), color=GOLD, r_max=0.6), run_time=0.8)
+        gm = arrows_at(PMIN)
+        self.play(GrowArrow(gm[0]), GrowArrow(gm[1]), run_time=1.0)
+        mtxt = VGroup(*[Text(t_, font=FONT, font_size=26, color=c_) for t_, c_ in [
+            ("tại (√2, −1/√2):  ∇f = (−1/√2, √2),  ∇g = (1/√2, −√2)", WHITE),
+            ("∇f = −1 · ∇g:  λ = −1,  f nhỏ nhất = −1", G_C)]]).arrange(DOWN, buff=0.25, aligned_edge=LEFT)
+        fitw(mtxt, 8.2).move_to([0, -1.25, 0])
+        self.play(FadeIn(mtxt, shift=UP * 0.12), run_time=0.8)
+        self.swap("Lại tiếp xúc ở c = −1, hai mũi tên ngược chiều:\nλ âm. Cùng một phương trình cho cả max lẫn min", color=GOLD)
+        self.wait(6.0)
+        self.play(FadeOut(gm), FadeOut(mtxt), cc.animate.set_value(1.0), run_time=2.0)
+
+        # ---------- ý nghĩa của λ ----------
+        self.beat("lambda")
+        kk = ValueTracker(1.0)
+        self.remove(road)
+        kroad = always_redraw(lambda: ParametricFunction(lambda u: W(2 * np.sqrt(kk.get_value()) * np.cos(u), np.sqrt(kk.get_value()) * np.sin(u)),
+                                                         t_range=[0, 2 * np.pi], color=G_C, stroke_width=4.0))
+        self.add(kroad)
+        lv.clear_updaters()
+        cl.clear_updaters()
+        self.remove(lv, cl)
+        lv = always_redraw(lambda: hyper(kk.get_value(), F_C, 3.4))
+        tp = always_redraw(lambda: glow_dot(W(*(np.sqrt(kk.get_value()) * TANG)), color=GOLD, radius=0.06, halo=0.24))
+        ktx = always_redraw(lambda: VGroup(
+            Text(f"ràng buộc x²/4 + y² = k,   k = {kk.get_value():.2f}", font=FONT, font_size=26, color=G_C),
+            Text(f"max f = {kk.get_value():.2f}     Δ(max f) / Δk = λ = 1", font=FONT, font_size=26, color=GOLD),
+        ).arrange(DOWN, buff=0.25, aligned_edge=LEFT).move_to([0, -1.25, 0]))
+        self.add(lv, tp, ktx)
+        self.swap("λ có nghĩa gì? Nới ràng buộc: x²/4 + y² = k.\nElip to ra, đường mức chạm ở c lớn hơn", color=G_C)
+        self.play(kk.animate.set_value(1.5), run_time=5.0)
+        self.swap("max f = k: tăng k thêm 1 thì max f tăng thêm 1,\nđúng bằng λ = 1. λ là \"giá\" của ràng buộc", color=GOLD)
+        self.wait(2.0)
+        self.play(kk.animate.set_value(0.5), run_time=3.5)
+        self.swap("Thắt chặt: k = 0.5 thì max f = 0.5.\nKinh tế học gọi λ là giá bóng (shadow price)", color=G_C)
+        self.wait(3.0)
+        self.swap("k → 0: elip co về gốc, max f → 0.\nĐồ thị max f theo k là đường thẳng dốc λ = 1", color=G_C)
+        self.play(kk.animate.set_value(0.15), run_time=2.0)
+        self.wait(2.0)
+        self.play(kk.animate.set_value(1.0), run_time=2.5)
+        self.wait(2.0)
+        for m in (kroad, lv, tp, ktx):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(kroad, lv, tp, ktx)), run_time=0.6)
+
+        # ---------- ràng buộc thẳng: hàng rào ----------
+        self.beat("fence")
+        LN_C = spectral(0.75)
+        fence = Line(W(-0.6, 1.3), W(2.6, -0.3), color=LN_C, stroke_width=4)
+        self.swap("Ràng buộc thẳng: x + 2y = 2 (x, y > 0).\nTìm hình chữ nhật x × y có diện tích lớn nhất", color=LN_C)
+        self.play(Create(fence), run_time=1.0)
+        fc = ValueTracker(0.1)
+
+        def fence_live():
+            c = fc.get_value()
+            gr = hyper(c, F_C, 3.2)
+            # giao điểm x(2 − x)/2 = c
+            if c < 0.5:
+                r = np.sqrt(1 - 2 * c)
+                for x in (1 - r, 1 + r):
+                    gr.add(Dot(W(x, (2 - x) / 2), radius=0.06, color=WHITE))
+            x0 = 1 - np.sqrt(max(1 - 2 * min(c, 0.5), 0)) if c < 0.5 else 1.0
+            gr.add(Rectangle(width=S * x0, height=S * (2 - x0) / 2, stroke_color=GOLD, stroke_width=2, fill_color=GOLD,
+                             fill_opacity=0.15).move_to(W(x0 / 2, (2 - x0) / 4)))
+            gr.add(Text(f"xy = c = {c:.2f}", font=FONT, font_size=26, color=F_C).move_to([2.3, -0.75, 0]))
+            return gr
+
+        fl = always_redraw(fence_live)
+        self.add(fl)
+        self.play(fc.animate.set_value(0.3), run_time=3.0)
+        self.swap("c = 0.3: cắt đường thẳng tại 2 điểm,\nhình chữ nhật còn to thêm được", color=WHITE)
+        self.wait(3.0)
+        self.play(fc.animate.set_value(0.5), run_time=2.5)
+        fl.clear_updaters()
+        self.play(flash(W(1, 0.5), color=GOLD, r_max=0.6), run_time=0.8)
+        ftx = VGroup(*[Text(t_, font=FONT, font_size=26, color=c_) for t_, c_ in [
+            ("∇f = (y, x),  ∇g = (1, 2):  y = λ,  x = 2λ", GOLD),
+            ("x + 2y = 4λ = 2  ⇒  λ = 1/2,  x = 1,  y = 1/2", WHITE),
+            ("diện tích lớn nhất = 1/2", F_C),
+            ("kiểm tra: x = 0.8 hay 1.2 → diện tích 0.48 < 0.5", DIM)]]).arrange(DOWN, buff=0.25, aligned_edge=LEFT)
+        fitw(ftx, 8.0).move_to([0, -2.45, 0])
+        self.swap("Chạm ở c = 1/2, tại (1, 1/2):\nhai điểm cắt nhập làm một", color=GOLD)
+        self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.12) for l in ftx], lag_ratio=0.5), run_time=3.0)
+        self.wait(5.0)
+        self.swap("Đời thường: rào 2 m lưới cho chuồng tựa tường,\nmột cạnh x, hai cạnh y. Chuồng to nhất 1 × 1/2", color=LN_C)
+        self.wait(5.0)
+        self.play(FadeOut(VGroup(fence, fl, ftx)), run_time=0.6)
+        road = ParametricFunction(lambda u: W(*ell(u)), t_range=[0, 2 * np.pi], color=G_C, stroke_width=4.0)
+        cl = hyper(1.0, F_C, 3.4)
+        self.play(FadeIn(road), FadeIn(cl), run_time=0.6)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
-        for m in (lv, cl):
-            m.clear_updaters()
-        self.play(FadeOut(VGroup(sys_txt, ghosts, cl, ga)), run_time=0.5)
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("cực trị f(x, y) với ràng buộc g(x, y) = k", WHITE),
             ("tại cực trị, đường mức của f tiếp xúc g = k", F_C),
             ("nên ∇f = λ ∇g  và  g = k", GOLD),
-            ("ví dụ: max xy trên x²/4 + y² = 1 là 1", G_C)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
+            ("ví dụ: max xy trên x²/4 + y² = 1 là 1, min là −1", G_C),
+            ("λ = tốc độ đổi của giá trị tối ưu theo k", spectral(0.75))]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -2.4, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
         self.wait(12.0)

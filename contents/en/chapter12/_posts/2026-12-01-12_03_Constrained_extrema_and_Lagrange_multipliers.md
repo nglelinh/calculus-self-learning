@@ -42,7 +42,7 @@ In three variables the same argument for every curve on the surface $g=c$ throug
 
 The picture: moving along the constraint curve, $f$ increases or decreases as we cross level curves of $f$. At an extremum the constraint curve is *tangent* to a level curve, so the two normals $\nabla f$ and $\nabla g$ are parallel.
 
-{% include reel.html src="lagrange-tangent-contours.mp4" caption="Level curves xy = c swell until they just touch the ellipse x²/4 + y² = 1; at the touching point ∇f is parallel to ∇g (silent video, about 2 minutes)." %}
+{% include reel.html src="lagrange-tangent-contours.mp4" caption="Level curves xy = c swell until they just touch the ellipse x²/4 + y² = 1; at the touching point ∇f is parallel to ∇g; the minimum −1 with negative λ, the meaning of λ when the constraint is relaxed (shadow price), and the fence problem x + 2y = 2 (silent video, about 3 minutes 5 seconds)." %}
 
 {% include interactive-frame.html path="interactives/chapter12/lagrange-en.html" title="Lagrange multipliers" description="Move along the constraint; at an extremum ∇f is parallel to ∇g." height="700px" %}
 
