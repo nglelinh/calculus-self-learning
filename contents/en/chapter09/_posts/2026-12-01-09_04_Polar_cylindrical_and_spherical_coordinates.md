@@ -94,7 +94,7 @@ The surface $\rho=a$ is a sphere; $\varphi=\alpha$ is a cone; $\theta=\alpha$ is
 
 ## Short video
 
-{% include reel.html src="polar-grid-warp.mp4" caption="A (θ, r) grid sheet rolls up into the polar grid, cells of area r dr dθ, roses r = cos kθ, and the spherical grid (silent video, about 2 minutes)." %}
+{% include reel.html src="polar-grid-warp.mp4" caption="A (θ, r) grid sheet rolls up into the polar grid, cells of area r dr dθ, roses r = cos kθ, and the spherical grid; the disk area by peeling rings, the cardioid with area 3π/2, Archimedean and logarithmic spirals, converting equations to polar form, and the Gaussian integral ∫ e^(−x²) dx = √π (silent video, about 3 minutes 10 seconds)." %}
 
 ## Applications
 

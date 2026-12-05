@@ -29,6 +29,16 @@ for r1 in (0.1, 0.5, 0.9):
 # diện tích một cánh hoa r = cos 3θ: π/12
 th = np.linspace(-np.pi / 6, np.pi / 6, 200001)
 assert abs(np.trapezoid(np.cos(3 * th) ** 2 / 2, th) - np.pi / 12) < 1e-9
+_t2 = np.linspace(0, 2 * np.pi, 200001)
+assert abs(np.trapezoid((1 + np.cos(_t2)) ** 2 / 2, _t2) - 3 * np.pi / 2) < 1e-9      # cardioid: 3π/2
+assert abs(sum(2 * np.pi * (i + 0.5) / 6 * (1 / 6) for i in range(6)) - np.pi) < 1e-12  # 6 vành, R = 1: tổng đúng π
+_tc = np.linspace(-np.pi / 2, np.pi / 2, 101)
+_rc = 2 * np.cos(_tc)
+assert np.allclose((_rc * np.cos(_tc)) ** 2 + (_rc * np.sin(_tc)) ** 2, 2 * _rc * np.cos(_tc))  # r = 2cos θ ⇔ x² + y² = 2x
+_gx = np.linspace(-8, 8, 20001)
+assert abs(np.trapezoid(np.exp(-_gx ** 2), _gx) - np.sqrt(np.pi)) < 1e-9 and abs(np.sqrt(np.pi) - 1.7725) < 1e-4
+_gr = np.linspace(0, 8, 20001)
+assert abs(2 * np.pi * np.trapezoid(np.exp(-_gr ** 2) * _gr, _gr) - np.pi) < 1e-6           # ∫∫ e^(−r²) r dr dθ = π
 
 
 def warp(t, r, s):
@@ -193,15 +203,138 @@ class PolarGridWarp(Scene):
         sp.clear_updaters()
         self.wait(2.0)
 
+        # ---------- diện tích hình tròn: bóc vành ----------
+        self.beat("disk")
+        self.play(FadeOut(sp), run_time=0.6)
+        self.swap("Diện tích hình tròn bằng dA = r dr dθ: bóc từng vành\nmỏng, vành bán kính r dài 2πr, dày dr", color=spectral(0.35))
+        CC2, RR2, NN = np.array([0.0, 2.3, 0.0]), 1.1, 6
+        anns = VGroup()
+        for i in range(NN):
+            col_i = spectral(0.1 + 0.8 * i / NN)
+            if i == 0:
+                anns.add(Circle(radius=RR2 / NN, stroke_width=0, fill_color=col_i, fill_opacity=0.8).move_to(CC2))
+            else:
+                anns.add(Annulus(inner_radius=RR2 * i / NN, outer_radius=RR2 * (i + 1) / NN, stroke_width=0,
+                                 fill_color=col_i, fill_opacity=0.8).move_to(CC2))
+        self.play(LaggedStart(*[FadeIn(a, scale=0.8) for a in anns], lag_ratio=0.2), run_time=2.0)
+        self.wait(1.0)
+        base_y, dr_ = -2.6, RR2 / NN
+        strips = VGroup(*[Rectangle(width=2 * PI * RR2 * (i + 0.5) / NN, height=dr_, stroke_width=0,
+                                    fill_color=spectral(0.1 + 0.8 * i / NN), fill_opacity=0.8)
+                          .move_to([0, base_y + (NN - 1 - i + 0.5) * dr_, 0]) for i in range(NN)])
+        self.play(*[ReplacementTransform(anns[i].copy(), strips[i]) for i in range(NN)], run_time=3.5)
+        tri = DashedVMobject(Polygon([-PI * RR2, base_y, 0], [PI * RR2, base_y, 0], [0, base_y + RR2, 0], stroke_color=GOLD, stroke_width=2.5),
+                             num_dashes=50)
+        self.play(Create(tri), run_time=1.0)
+        dl = VGroup(Text("vành duỗi thẳng xếp thành tam giác: đáy 2πR, cao R", font=FONT, font_size=24, color=WHITE),
+                    Text("diện tích = ½ · 2πR · R = ∫₀^R 2πr dr = πR²", font=FONT, font_size=27, color=GOLD)).arrange(DOWN, buff=0.2)
+        fitw(dl, 8.0).move_to([0, -3.9, 0])
+        self.play(FadeIn(dl), run_time=0.8)
+        self.wait(5.0)
+        self.play(FadeOut(VGroup(anns, strips, tri, dl)), run_time=0.6)
+
+        # ---------- cardioid ----------
+        self.beat("cardioid")
+        CARD_C = spectral(0.95)
+        self.swap("Đường tim r = 1 + cos θ. Diện tích miền cực:\n½ ∫ r² dθ (mỗi lát quạt mỏng là ½ r² dθ)", color=CARD_C)
+        CS, CO = 1.6, np.array([-1.3, 1.2, 0.0])
+
+        def PC(t):
+            th_ = 2 * PI * t
+            r = 1 + np.cos(th_)
+            return CO + CS * r * np.array([np.cos(th_), np.sin(th_), 0])
+        u2 = ValueTracker(0.0)
+        cpath = always_redraw(lambda: VMobject().set_points_as_corners([PC(v) for v in np.linspace(0, max(u2.get_value(), 1e-4), 300)])
+                              .set_stroke(CARD_C, 3.6))
+        cpen = glow_dot(color=CARD_C, radius=0.05, halo=0.22).add_updater(lambda m: m.move_to(PC(u2.get_value())))
+        wedge = always_redraw(lambda: Polygon(CO, PC(u2.get_value()), PC(min(u2.get_value() + 0.012, 1)), stroke_width=0,
+                                              fill_color=GOLD, fill_opacity=0.6))
+        self.add(cpath, wedge, cpen)
+        self.play(u2.animate.set_value(1.0), run_time=5.0, rate_func=linear)
+        cpath.clear_updaters()
+        cpen.clear_updaters()
+        self.remove(wedge, cpen)
+        cfill = Polygon(*[PC(v) for v in np.linspace(0, 1, 200)], stroke_width=0, fill_color=CARD_C, fill_opacity=0.3)
+        cl = Text("½ ∫₀^2π (1 + cos θ)² dθ = 3π/2 ≈ 4.712", font=FONT, font_size=27, color=GOLD)
+        fitw(cl, 8.0).move_to([0, -2.6, 0])
+        self.play(FadeIn(cfill), FadeIn(cl), run_time=0.8)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(cpath, cfill, cl)), run_time=0.6)
+
+        # ---------- hai đường xoắn ốc ----------
+        self.beat("spirals")
+        A_C, L_C = spectral(0.3), spectral(0.7)
+        self.swap("Xoắn ốc Archimedes r = aθ:\ncác vòng cách đều nhau, như rãnh đĩa than", color=A_C)
+
+        def spiral_mob(fr, col_s):
+            pts = [np.array([CX + RS * fr(v) * np.cos(v), CY + RS * fr(v) * np.sin(v), 0]) for v in np.linspace(0, 4 * PI, 500)]
+            return VMobject().set_points_smoothly(pts).set_stroke(col_s, 3.4)
+        arch = spiral_mob(lambda v: v / (4 * PI), A_C)
+        self.play(Create(arch), run_time=3.5, rate_func=linear)
+        self.wait(2.0)
+        self.swap("Xoắn ốc lô-ga-rít r = e^(0.24θ): mỗi vòng to gấp\ne^(0.24·2π) ≈ 4.5 lần, như vỏ ốc anh vũ", color=L_C)
+        logs = spiral_mob(lambda v: 0.05 * np.exp(0.24 * v), L_C)
+        self.play(arch.animate.set_stroke(opacity=0.3), Create(logs), run_time=3.5, rate_func=linear)
+        self.wait(3.5)
+        self.play(FadeOut(VGroup(arch, logs)), run_time=0.6)
+
+        # ---------- đổi phương trình sang toạ độ cực ----------
+        self.beat("convert")
+        V_C = spectral(0.5)
+        self.swap("Đổi phương trình: x² + y² = 2x thành r² = 2r cos θ,\ntức r = 2 cos θ: đường tròn đi qua gốc", color=V_C)
+        KS = 1.5
+
+        def PK(v):
+            r = 2 * np.cos(v)
+            return np.array([CX - 1.5 + KS * r * np.cos(v), CY + KS * r * np.sin(v), 0])
+        orig = Dot([CX - 1.5, CY, 0], radius=0.06, color=WHITE)
+        u3 = ValueTracker(-PI / 2)
+        kpath = always_redraw(lambda: VMobject().set_points_as_corners([PK(v) for v in np.linspace(-PI / 2, max(u3.get_value(), -PI / 2 + 1e-3), 200)])
+                              .set_stroke(V_C, 3.6))
+        kray = always_redraw(lambda: Line([CX - 1.5, CY, 0], PK(u3.get_value()), color=DIM, stroke_width=1.6))
+        self.add(orig, kpath, kray)
+        self.play(u3.animate.set_value(PI / 2), run_time=4.0, rate_func=linear)
+        kpath.clear_updaters()
+        kray.clear_updaters()
+        self.wait(1.5)
+        self.swap("Đường thẳng y = 1 thì thành r = 1 / sin θ.\nMỗi kiểu toạ độ hợp với một kiểu hình", color=V_C)
+        hline = Line([CX - 3.6, CY + KS, 0], [CX + 3.6, CY + KS, 0], color=spectral(0.85), stroke_width=3)
+        self.play(Create(hline), FadeOut(kray), run_time=1.5)
+        self.wait(3.5)
+        self.play(FadeOut(VGroup(orig, kpath, hline)), run_time=0.6)
+
+        # ---------- tích phân Gauss: ∫ e^(−x²) dx = √π ----------
+        self.beat("gauss")
+        G_C = spectral(0.15)
+        self.swap("Mẹo nổi tiếng nhất của toạ độ cực: ∫ e^(−x²) dx\ntrên cả trục số không có nguyên hàm sơ cấp", color=G_C)
+        rings = VGroup(*[Annulus(inner_radius=RS * 0.9 * k / 14, outer_radius=RS * 0.9 * (k + 1) / 14, stroke_width=0,
+                                 fill_color=G_C, fill_opacity=0.85 * np.exp(-(2.2 * (k + 0.5) / 14) ** 2)).move_to([CX, CY, 0]) for k in range(14)])
+        bell = VMobject().set_points_smoothly([np.array([CX + 3.6 * v / 2.2, -2.2 + 1.3 * np.exp(-v * v), 0]) for v in np.linspace(-2.2, 2.2, 120)]).set_stroke(G_C, 3)
+        bax = Line([CX - 3.7, -2.2, 0], [CX + 3.7, -2.2, 0], color=DIM, stroke_width=1.3)
+        self.play(FadeIn(bax), Create(bell), run_time=1.5)
+        self.play(LaggedStart(*[FadeIn(r_, scale=0.9) for r_ in rings], lag_ratio=0.08), run_time=2.0)
+        gl = VGroup(*[Text(s_, font=FONT, font_size=26, color=c_) for s_, c_ in [
+            ("I² = ∫∫ e^(−x² − y²) dx dy  (cả mặt phẳng)", WHITE),
+            ("= ∫₀^2π ∫₀^∞ e^(−r²) · r dr dθ", spectral(0.25)),
+            ("= 2π · ½ = π   ⇒   I = √π ≈ 1.7725", GOLD)]]).arrange(DOWN, buff=0.25, aligned_edge=LEFT)
+        fitw(gl, 8.0).move_to([0, -3.7, 0])
+        for l in gl:
+            self.play(FadeIn(l, shift=RIGHT * 0.2), run_time=0.6)
+            self.wait(1.4)
+        self.swap("Thừa số r trong dA = r dr dθ chính là chìa khoá:\nr e^(−r²) có nguyên hàm −½ e^(−r²)", color=G_C)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(rings, bell, bax, gl)), run_time=0.6)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
-        self.play(FadeOut(sp), run_time=0.6)
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(t, font=FONT, font_size=30, color=c) for t, c in [
             ("x = r cos θ,   y = r sin θ,   r² = x² + y²", WHITE),
             ("dA = r dr dθ  (ô phình theo r)", spectral(0.25)),
             ("r = cos kθ: k cánh nếu k lẻ, 2k cánh nếu k chẵn", ROSE_C),
-            ("cầu: dV = ρ² sin φ dρ dθ dφ", spectral(0.6))]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
+            ("diện tích miền cực: ½ ∫ r² dθ;  đường tim: 3π/2", spectral(0.95)),
+            ("cầu: dV = ρ² sin φ dρ dθ dφ", spectral(0.6)),
+            ("∫ e^(−x²) dx = √π  nhờ toạ độ cực", spectral(0.15))]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, 1.0, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
         self.wait(11.0)

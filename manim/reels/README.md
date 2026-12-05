@@ -30,7 +30,7 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `solids_of_revolution.py` | `SolidsOfRevolution` | `solids-of-revolution.mp4` (2:03, không lời) | 06_01 |
 | `harmonic_stacking.py` | `HarmonicStacking` | `harmonic-stacking.mp4` (2:03, không lời) | 07_02 |
 | `taylor_hugs_sine.py` | `TaylorHugsSine` | `taylor-hugs-sine.mp4` (3:08, không lời) | 08_03 |
-| `polar_grid_warp.py` | `PolarGridWarp` | `polar-grid-warp.mp4` (2:03, không lời) | 09_04 |
+| `polar_grid_warp.py` | `PolarGridWarp` | `polar-grid-warp.mp4` (3:10, không lời) | 09_04 |
 | `surface_and_level_curves.py` | `SurfaceAndLevelCurves` | `surface-and-level-curves.mp4` (3:06, không lời) | 10_01 |
 | `gradient_steepest_ascent.py` | `GradientSteepestAscent` | `gradient-steepest-ascent.mp4` (3:03, không lời) | 11_02 |
 | `lagrange_tangent_contours.py` | `LagrangeTangentContours` | `lagrange-tangent-contours.mp4` (3:05, không lời) | 12_03 |

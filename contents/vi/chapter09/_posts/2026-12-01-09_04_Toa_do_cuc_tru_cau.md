@@ -94,7 +94,7 @@ Mặt $\rho=a$ là mặt cầu; $\varphi=\alpha$ là mặt nón; $\theta=\alpha$
 
 ## Video ngắn
 
-{% include reel.html src="polar-grid-warp.mp4" caption="Tờ giấy kẻ ô (θ, r) cuộn thành lưới cực, ô diện tích r dr dθ, hoa hồng r = cos kθ và lưới cầu (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="polar-grid-warp.mp4" caption="Tờ giấy kẻ ô (θ, r) cuộn thành lưới cực, ô diện tích r dr dθ, hoa hồng r = cos kθ và lưới cầu; diện tích hình tròn bằng cách bóc vành, đường tim với diện tích 3π/2, xoắn ốc Archimedes và lô-ga-rít, đổi phương trình sang toạ độ cực, và tích phân Gauss ∫ e^(−x²) dx = √π (video không lời, khoảng 3 phút 10 giây)." %}
 
 ## Ứng dụng
 

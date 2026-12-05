@@ -22,10 +22,26 @@ BEATS = [
     (81.5, "sphere",
      "Lên ba chiều, thêm một góc phi đo từ trục đứng: đó là toạ độ cầu, rô, thê-ta, phi. "
      "Kinh tuyến là thê-ta bằng hằng, vĩ tuyến là phi bằng hằng, và thể tích một ô xấp xỉ rô bình sin phi, nhân d rô d thê-ta d phi."),
-    (97.1, "summary",
+    (97.1, "disk",
+     "Dùng d A bằng r d r d thê-ta để tính diện tích hình tròn. Bóc hình tròn thành từng vành mỏng: vành bán kính r dài hai pi r, dày d r. "
+     "Duỗi thẳng các vành rồi xếp chồng lên, ta được gần đúng một tam giác, đáy hai pi R, cao R. Diện tích bằng một nửa đáy nhân cao, tức tích phân hai pi r d r, bằng pi R bình."),
+    (112.1, "cardioid",
+     "Đường tim r bằng một cộng cos thê-ta. Mỗi lát quạt mỏng có diện tích một nửa r bình d thê-ta, nên diện tích miền cực là một nửa tích phân r bình. "
+     "Với đường tim, kết quả là ba pi chia hai, khoảng bốn phẩy bảy một hai."),
+    (123.5, "spirals",
+     "Hai đường xoắn ốc. Xoắn ốc Archimedes, r bằng a thê-ta: các vòng cách đều nhau, như rãnh đĩa than. "
+     "Xoắn ốc lô-ga-rít, r bằng e mũ không phẩy hai bốn thê-ta: mỗi vòng to gấp khoảng bốn phẩy năm lần vòng trước, như vỏ ốc anh vũ."),
+    (137.6, "convert",
+     "Đổi phương trình sang toạ độ cực: x bình cộng y bình bằng hai x trở thành r bình bằng hai r cos thê-ta, tức r bằng hai cos thê-ta, một đường tròn đi qua gốc. "
+     "Còn đường thẳng y bằng một thì thành r bằng một chia sin thê-ta. Mỗi kiểu toạ độ hợp với một kiểu hình."),
+    (149.7, "gauss",
+     "Và mẹo nổi tiếng nhất của toạ độ cực: tích phân e mũ trừ x bình trên cả trục số. Hàm này không có nguyên hàm sơ cấp. "
+     "Bình phương nó lên thành tích phân kép trên cả mặt phẳng, đổi sang toạ độ cực thì xuất hiện thêm thừa số r, "
+     "và r nhân e mũ trừ r bình lại có nguyên hàm. Kết quả bằng pi, nên tích phân ban đầu bằng căn pi."),
+    (164.8, "summary",
      "Tóm lại: x bằng r cos thê-ta, y bằng r sin thê-ta, r bình bằng x bình cộng y bình. "
-     "Diện tích ô cực là r d r d thê-ta. Hoa hồng cos k thê-ta có k cánh nếu k lẻ, hai k cánh nếu k chẵn. "
+     "Diện tích ô cực là r d r d thê-ta. Hoa hồng cos k thê-ta có k cánh nếu k lẻ, hai k cánh nếu k chẵn. Diện tích miền cực là một nửa tích phân r bình d thê-ta. "
      "Với toạ độ cầu, d V bằng rô bình sin phi d rô d thê-ta d phi."),
-    (112.2, "puzzle",
+    (179.3, "puzzle",
      "Đố bạn: một cánh của hoa hồng r bằng cos ba thê-ta có diện tích bao nhiêu? Để lại đáp án nhé."),
 ]
