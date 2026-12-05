@@ -97,7 +97,7 @@ With $x=\pi$: $e^{i\pi}+1=0$. This formula underlies alternating current, signal
 
 {% include reel.html src="taylor-hugs-sine.mp4" caption="Maclaurin polynomials of degree 1, 3, 5, …, 17 hug the sine graph in turn, the matching region widening (silent video, about 2 minutes)." %}
 
-{% include reel.html src="euler-formula-series.mp4" caption="Euler's formula from series: the terms of e^(ix) form a polyline in the complex plane, the real part gives cos, the imaginary part sin, and the end point rotates on the unit circle (silent video, about 1 minute 57 seconds)." %}
+{% include reel.html src="euler-formula-series.mp4" caption="Euler's formula from series: the terms of e^(ix) form a polyline in the complex plane, the real part gives cos, the imaginary part sin, and the end point rotates on the unit circle; multiplication adds angles (giving the angle-sum formulas), the spiral e^((a + i)t) and damped oscillation, the n-th roots of unity, and e^(iπ) + 1 = 0 (silent video, about 3 minutes 3 seconds)." %}
 
 ## Applications
 

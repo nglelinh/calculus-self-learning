@@ -35,6 +35,16 @@ for x in (1.0, 2.0, PI):
     t = terms(x)
     assert all(abs(t[k].imag) < 1e-12 for k in range(0, NMAX, 2)) and all(abs(t[k].real) < 1e-12 for k in range(1, NMAX, 2))
 
+# cộng góc, xoắn ốc, căn bậc n của 1
+A1, B1 = 0.7, 1.1
+assert abs(np.exp(1j * A1) * np.exp(1j * B1) - np.exp(1j * (A1 + B1))) < 1e-12
+assert abs(np.cos(A1 + B1) - (np.cos(A1) * np.cos(B1) - np.sin(A1) * np.sin(B1))) < 1e-12
+DAMP = -0.15
+for n in (3, 5, 8):
+    assert abs(sum(np.exp(2j * np.pi * k / n) for k in range(n))) < 1e-12
+    assert all(abs(np.exp(2j * np.pi * k / n) ** n - 1) < 1e-9 for k in range(n))
+assert abs(np.exp(1j * np.pi) + 1) < 1e-15
+
 # ---------- mặt phẳng phức ----------
 SC = 0.92
 OC = np.array([0.0, 1.35, 0.0])
@@ -266,12 +276,105 @@ class EulerFormulaSeries(Scene):
         self.play(xv.animate.set_value(PI + TAU), run_time=16.0, rate_func=linear)
         self.wait(1.5)
 
-        # ---------- tóm tắt ----------
-        self.beat("summary")
+        # ---------- nhân = cộng góc ----------
+        self.beat("angles")
         for m in (dot_re, dot_im, vline, xlab):
             m.clear_updaters()
         pt.clear_updaters()
         self.play(*[FadeOut(m) for m in (pt, dot_re, dot_im, vline, xlab, trace, plane, unit, gaxes, cosc, sinc, gl)], run_time=0.8)
+        R2, O2 = 2.0, np.array([0.0, 1.0, 0.0])
+
+        def Cn(z):
+            return O2 + R2 * np.array([z.real, z.imag, 0.0])
+
+        pl2 = VGroup(Line(Cn(-1.4), Cn(1.4), color=DIM, stroke_width=1.4), Line(Cn(-1.4j), Cn(1.4j), color=DIM, stroke_width=1.4),
+                     Circle(radius=R2, color=CIRC_C, stroke_width=1.6).move_to(O2))
+        self.swap("Vì sao công thức này quý? Nhân hai số\ne^(ia) · e^(ib) = e^(i(a + b)): góc cộng lại", color=PT_C)
+        self.play(FadeIn(pl2), run_time=0.6)
+        ta, tb = ValueTracker(A1), ValueTracker(B1)
+
+        def ang_parts():
+            a, b = ta.get_value(), tb.get_value()
+            g = VGroup()
+            for z, col, lab, off in ((np.exp(1j * a), RE_C, "e^(ia)", 0.35), (np.exp(1j * b), IM_C, "e^(ib)", 0.35),
+                                     (np.exp(1j * (a + b)), PT_C, "e^(i(a+b))", 0.55)):
+                g.add(Arrow(Cn(0), Cn(z), buff=0, color=col, stroke_width=5, max_tip_length_to_length_ratio=0.12),
+                      Text(lab, font=FONT, font_size=22, color=col).move_to(Cn(z * (1 + off / R2 * 1.4))))
+            g.add(Arc(radius=0.55, start_angle=0, angle=a, arc_center=O2, color=RE_C, stroke_width=3),
+                  Arc(radius=0.8, start_angle=a, angle=b, arc_center=O2, color=IM_C, stroke_width=3))
+            g.add(Text(f"a = {vn(a)},  b = {vn(b)},  a + b = {vn(a + b)}", font=FONT, font_size=25, color=WHITE).move_to([0, -1.75, 0]))
+            return g
+        ap = always_redraw(ang_parts)
+        self.add(ap)
+        self.wait(2.5)
+        self.play(ta.animate.set_value(1.6), tb.animate.set_value(0.6), run_time=3.0)
+        self.play(ta.animate.set_value(A1), tb.animate.set_value(B1), run_time=2.0)
+        ap.clear_updaters()
+        trig = VGroup(*[Text(t_, font=FONT, font_size=25, color=c_) for t_, c_ in [
+            ("(cos a + i sin a)(cos b + i sin b) = cos(a+b) + i sin(a+b)", WHITE),
+            ("phần thực:  cos(a+b) = cos a cos b − sin a sin b", RE_C),
+            ("phần ảo:  sin(a+b) = sin a cos b + cos a sin b", IM_C)]]).arrange(DOWN, buff=0.28, aligned_edge=LEFT)
+        fitw(trig, 8.3).move_to([0, -3.4, 0])
+        self.swap("Khai triển tích, so phần thực và phần ảo:\nra luôn công thức cộng lượng giác", color=GOLD)
+        for l_ in trig:
+            self.play(FadeIn(l_, shift=UP * 0.12), run_time=0.6)
+            self.wait(2.2)
+        self.wait(2.0)
+        self.play(FadeOut(ap), FadeOut(trig), run_time=0.6)
+
+        # ---------- xoắn ốc: e^((a + i)t) ----------
+        self.beat("spiral")
+        self.swap("Thêm phần thực: e^((−0,15 + i)t) = e^(−0,15t)·e^(it).\nVừa quay vừa co: xoắn ốc vào gốc", color=RE_C)
+        tt = ValueTracker(0.0)
+        sp = always_redraw(lambda: VMobject().set_points_smoothly(
+            [Cn(np.exp((DAMP + 1j) * u)) for u in np.linspace(0, max(tt.get_value(), 0.02), 240)]).set_stroke(RE_C, 3))
+        sdot = always_redraw(lambda: glow_dot(Cn(np.exp((DAMP + 1j) * tt.get_value())), color=PT_C, radius=0.06, halo=0.24))
+        DX0, DXS, DY0, DYS = -3.5, 7.0 / (4 * PI), -3.6, 1.0
+        dax = VGroup(Line([DX0, DY0, 0], [DX0 + 7.1, DY0, 0], color=DIM, stroke_width=1.2),
+                     Text("phần thực theo t: dao động tắt dần", font=FONT, font_size=22, color=DIM).move_to([0, DY0 + 1.35, 0]))
+        dcv = always_redraw(lambda: VMobject().set_points_smoothly(
+            [np.array([DX0 + u * DXS, DY0 + DYS * np.exp(DAMP * u) * np.cos(u), 0]) for u in np.linspace(0, max(tt.get_value(), 0.02), 240)])
+            .set_stroke(RE_C, 3))
+        env = VGroup(*[ParametricFunction(lambda u, sg=sg: np.array([DX0 + u * DXS, DY0 + sg * DYS * np.exp(DAMP * u), 0]), t_range=[0, 4 * PI],
+                                          color=DIM, stroke_width=1.4).set_stroke(opacity=0.6) for sg in (1, -1)])
+        self.play(FadeIn(dax), FadeIn(env), run_time=0.6)
+        self.add(sp, sdot, dcv)
+        self.play(tt.animate.set_value(4 * PI), run_time=9.0, rate_func=linear)
+        for m in (sp, sdot, dcv):
+            m.clear_updaters()
+        self.swap("Phần thực là e^(−0,15t)·cos t: lò xo có ma sát,\nmạch điện RLC. Euler biến dao động thành quay", color=RE_C)
+        self.wait(5.5)
+        grow = ParametricFunction(lambda u: Cn(np.exp((0.08 + 1j) * u)), t_range=[0, TAU], color=spectral(0.95), stroke_width=3)
+        self.swap("Phần thực dương, e^((0,08 + i)t): xoắn ốc ra,\ndao động lớn dần, hệ mất ổn định", color=spectral(0.95))
+        self.play(Create(grow), run_time=3.0)
+        self.wait(2.5)
+        self.play(FadeOut(VGroup(sp, sdot, dcv, dax, env, grow)), run_time=0.6)
+
+        # ---------- căn bậc n của 1 ----------
+        self.beat("roots")
+        self.swap("Giải zⁿ = 1: các nghiệm là e^(2πik/n),\nchia đều đường tròn", color=PT_C)
+
+        def roots_mob(n):
+            pts = [Cn(np.exp(2j * PI * k / n)) for k in range(n)]
+            return VGroup(Polygon(*pts, stroke_color=PT_C, stroke_width=3, fill_color=PT_C, fill_opacity=0.12),
+                          *[glow_dot(p, color=PT_C, radius=0.06, halo=0.22) for p in pts],
+                          Text(f"n = {n}:  {n} nghiệm, tổng = 0", font=FONT, font_size=26, color=PT_C).move_to([0, -1.75, 0]))
+        rm = roots_mob(3)
+        self.play(FadeIn(rm), run_time=0.8)
+        self.wait(2.5)
+        for n in (5, 8):
+            self.play(Transform(rm, roots_mob(n)), run_time=1.2)
+            self.wait(2.5)
+        self.swap("Mỗi nghiệm quay góc 2π/n; nhân với nó n lần\nlà quay đủ một vòng, về lại 1", color=GOLD)
+        self.wait(4.0)
+        eip = Text("x = π:  e^(iπ) + 1 = 0", font=FONT, font_size=34, color=GOLD).move_to([0, -3.2, 0])
+        self.swap("Và trường hợp đẹp nhất, nửa vòng quay:", color=GOLD)
+        self.play(Transform(rm, roots_mob(2)), FadeIn(eip, shift=UP * 0.15), run_time=1.0)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(rm, eip, pl2)), run_time=0.6)
+
+        # ---------- tóm tắt ----------
+        self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
         lines = [
             ("e^(ix) = 1 + ix + (ix)²/2! + (ix)³/3! + …", WHITE),
@@ -279,11 +382,12 @@ class EulerFormulaSeries(Scene):
             ("số hạng chẵn (thực) → cos x", RE_C),
             ("số hạng lẻ (ảo) → sin x", IM_C),
             ("e^(ix) = cos x + i sin x,  điểm quay trên đường tròn", PT_C),
+            ("nhân ⇔ cộng góc;  nghiệm zⁿ = 1: e^(2πik/n)", spectral(0.85)),
         ]
         sm = VGroup(*[Text(s, font=FONT, font_size=29, color=c) for s, c in lines]).arrange(DOWN, buff=0.45, aligned_edge=LEFT)
         for m in sm:
             fitw(m, 8.2)
-        sm.move_to([0, 0.6, 0])
+        sm.arrange(DOWN, buff=0.45, aligned_edge=LEFT).move_to([0, 0.6, 0])
         for m in sm:
             self.play(FadeIn(m, shift=RIGHT * 0.3), run_time=0.6)
             self.wait(1.6)
