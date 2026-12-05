@@ -38,6 +38,34 @@ def cyc_len(n):
 
 assert abs(cyc_len(4000) - 8) < 1e-5
 
+PAR_L = 1.4789428575445975     # ∫₀¹ √(1 + 4x²) dx = √5/2 + asinh(2)/4
+assert abs(PAR_L - (np.sqrt(5) / 2 + np.arcsinh(2) / 4)) < 1e-12
+assert poly_len(np.square, 0, 1, 2) < poly_len(np.square, 0, 1, 4) < poly_len(np.square, 0, 1, 16) < PAR_L
+assert abs(poly_len(np.square, 0, 1, 2) - 1.4604) < 1e-3
+
+
+def ngon(n):
+    return 2 * n * np.sin(np.pi / n)          # chu vi đa giác đều nội tiếp đường tròn bán kính 1
+
+
+assert abs(ngon(6) - 6) < 1e-12 and abs(ngon(96) - 6.2821) < 1e-4
+_ts = np.linspace(0, 2 * np.pi, 20001)
+assert np.allclose(np.hypot(1 - np.cos(_ts), np.sin(_ts)), 2 * np.sin(_ts / 2), atol=1e-12)   # tốc độ cycloid
+assert abs(np.trapezoid(2 * np.sin(_ts / 2), _ts) - 8) < 1e-6
+assert abs((4 / 3) ** 5 - 4.214) < 1e-3
+
+
+def koch(pts, d):
+    rot = np.array([[0.5, -np.sqrt(3) / 2, 0], [np.sqrt(3) / 2, 0.5, 0], [0, 0, 1]])
+    for _ in range(d):
+        new = []
+        for a, b in zip(pts[:-1], pts[1:]):
+            v = (b - a) / 3
+            new += [a, a + v, a + v + rot @ v, a + 2 * v]
+        new.append(pts[-1])
+        pts = new
+    return pts
+
 
 def fmt(v, k=3):
     return f"{v:.{k}f}".replace(".", ",")
@@ -273,15 +301,127 @@ class ArcLengthPolyline(Scene):
         self.swap("Vì các bậc đi ngang rồi đi dọc,\nkhông nằm ép theo hướng của đường chéo", color=WHITE)
         self.wait(3.5)
 
+        # ---------- parabol y = x² ----------
+        self.beat("parabola")
+        self.play(FadeOut(stair), FadeOut(sro), FadeOut(sq), FadeOut(diag), FadeOut(dlab), run_time=0.7)
+        self.swap("Thử công thức với y = x² trên [0, 1]:\nL = ∫₀¹ √(1 + 4x²) dx ≈ 1,479", color=SINE_C)
+        PO, PS = np.array([-2.75, -3.6, 0.0]), 5.0
+
+        def Pq(x, y):
+            return PO + PS * np.array([x, y, 0.0])
+        pax = VGroup(Line(Pq(-0.05, 0), Pq(1.1, 0), color=DIM, stroke_width=1.6), Line(Pq(0, -0.05), Pq(0, 1.1), color=DIM, stroke_width=1.6),
+                     Text("1", font=FONT, font_size=20, color=DIM).next_to(Pq(1, 0), DOWN, buff=0.12),
+                     Text("1", font=FONT, font_size=20, color=DIM).next_to(Pq(0, 1), LEFT, buff=0.12))
+        pcur = VMobject().set_points_smoothly([Pq(x, x * x) for x in np.linspace(0, 1, 80)]).set_stroke(SINE_C, 4.5)
+        plab = Text("y = x²", font=FONT, font_size=24, color=SINE_C).move_to(Pq(0.45, 0.62))
+        self.play(FadeIn(pax), Create(pcur), FadeIn(plab), run_time=1.5)
+
+        def ppoly(n):
+            xs = np.linspace(0, 1, n + 1)
+            return VGroup(VMobject().set_points_as_corners([Pq(x, x * x) for x in xs]).set_stroke(POLY_C, 4.5),
+                          VGroup(*[Dot(Pq(x, x * x), radius=0.045, color=POLY_C) for x in xs]))
+
+        def pro(n):
+            g = VGroup(Text(f"n = {n} đoạn:  gấp khúc ≈ {fmt(poly_len(np.square, 0, 1, n), 4)}", font=FONT, font_size=26, color=POLY_C),
+                       Text(f"tích phân:  L ≈ {fmt(PAR_L, 4)}", font=FONT, font_size=24, color=SINE_C)).arrange(DOWN, buff=0.16)
+            return g.move_to([0, -4.75, 0])
+        pp, pr = ppoly(2), pro(2)
+        self.play(Create(pp[0]), FadeIn(pp[1]), FadeIn(pr), run_time=1.5)
+        self.wait(2.0)
+        for n in (4, 16):
+            npp, npr = ppoly(n), pro(n)
+            self.play(Transform(pp, npp), FadeTransform(pr, npr), run_time=1.5)
+            pr = npr
+            self.wait(2.0)
+        self.swap("Gấp khúc 1,4604 → 1,4743 → 1,4787:\ntiến về đúng con số tích phân cho", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(pax, pcur, plab, pp, pr)), run_time=0.6)
+
+        # ---------- đường tròn: Archimedes ----------
+        self.beat("circle")
+        self.swap("Kiểm tra với đường tròn bán kính 1: đa giác đều\nnội tiếp 6, 12, 24, 96 cạnh (cách của Archimedes)", color=CYC_C)
+        CC, CR = np.array([0.0, -1.3, 0.0]), 2.4
+        circ = Circle(radius=CR, color=SINE_C, stroke_width=4).move_to(CC)
+        self.play(Create(circ), run_time=1.2)
+
+        def gon(n):
+            pts = [CC + CR * np.array([np.cos(2 * PI * k / n + PI / 2), np.sin(2 * PI * k / n + PI / 2), 0]) for k in range(n + 1)]
+            return VMobject().set_points_as_corners(pts).set_stroke(POLY_C, 4)
+
+        def gro(n):
+            return Text(f"{n} cạnh:  chu vi = {fmt(ngon(n), 4)}   (2π ≈ 6,2832)", font=FONT, font_size=26, color=POLY_C).move_to([0, -4.4, 0])
+        gp, gr_ = gon(6), gro(6)
+        self.play(Create(gp), FadeIn(gr_), run_time=1.5)
+        self.wait(1.5)
+        for n in (12, 24, 96):
+            ngp, ngr = gon(n), gro(n)
+            self.play(Transform(gp, ngp), FadeTransform(gr_, ngr), run_time=1.2)
+            gr_ = ngr
+            self.wait(1.5)
+        self.swap("Chu vi tiến về 2π: cùng một ý tưởng,\nđã dùng từ hơn 2000 năm trước", color=GOLD)
+        self.wait(3.5)
+        self.play(FadeOut(VGroup(circ, gp, gr_)), run_time=0.6)
+
+        # ---------- dạng tham số: chứng minh vòm cycloid dài 8 ----------
+        self.beat("speed")
+        self.swap("Đường cong tham số: L = ∫ √(x′² + y′²) dt.\nCycloid: x′ = 1 − cos t,  y′ = sin t", color=CYC_C)
+        VO_, VSX, VSY = np.array([-3.4, -4.3, 0.0]), 6.8 / (2 * PI), 1.4
+
+        def V(tt, y):
+            return VO_ + np.array([tt * VSX, y * VSY, 0.0])
+        vax = VGroup(Line(V(-0.05, 0), V(2 * PI + 0.2, 0), color=DIM, stroke_width=1.6), Line(V(0, -0.05), V(0, 2.3), color=DIM, stroke_width=1.6))
+        for tt, lab in ((PI, "π"), (2 * PI, "2π")):
+            vax.add(Text(lab, font=FONT, font_size=20, color=DIM).next_to(V(tt, 0), DOWN, buff=0.12))
+        vax.add(Text("2", font=FONT, font_size=20, color=DIM).next_to(V(0, 2), LEFT, buff=0.12))
+        vcur = VMobject().set_points_smoothly([V(tt, 2 * np.sin(tt / 2)) for tt in np.linspace(0, 2 * PI, 120)]).set_stroke(CYC_C, 4.5)
+        vlab = Text("tốc độ  √(x′² + y′²) = 2 sin(t/2)", font=FONT, font_size=25, color=CYC_C).move_to([0, -0.8, 0])
+        self.play(FadeIn(vax), run_time=0.6)
+        self.play(Create(vcur), FadeIn(vlab), run_time=2.0)
+        self.wait(3.0)
+        self.swap("Độ dài = diện tích dưới đường tốc độ:\n∫₀^2π 2 sin(t/2) dt = [−4 cos(t/2)] = 4 + 4 = 8", color=GOLD)
+        fa = ValueTracker(1e-3)
+        area = always_redraw(lambda: VMobject().set_points_as_corners(
+            [V(0, 0)] + [V(tt, 2 * np.sin(tt / 2)) for tt in np.linspace(0, fa.get_value(), 80)] + [V(fa.get_value(), 0), V(0, 0)])
+            .set_stroke(width=0).set_fill(GOLD, opacity=0.3))
+        aro = always_redraw(lambda: Text(f"diện tích ≈ {fmt(4 - 4 * np.cos(fa.get_value() / 2), 2)}", font=FONT, font_size=26, color=GOLD).move_to([0, -5.5, 0]))
+        self.add(area, aro)
+        self.play(fa.animate.set_value(2 * PI), run_time=5.0, rate_func=linear)
+        area.clear_updaters()
+        aro.clear_updaters()
+        self.play(flash(V(PI, 1.0), color=GOLD, r_max=0.6), run_time=0.6)
+        self.wait(3.5)
+        self.play(FadeOut(VGroup(vax, vcur, vlab, area, aro)), run_time=0.6)
+
+        # ---------- bông tuyết Koch: dài vô hạn ----------
+        self.beat("koch")
+        self.swap("Có đường cong dài vô hạn: đường Koch.\nMỗi bước, mỗi đoạn thay bằng 4 đoạn dài 1/3", color=STAIR_C)
+        KA, KB = np.array([-3.6, -3.4, 0.0]), np.array([3.6, -3.4, 0.0])
+
+        def kmob(d):
+            return VMobject().set_points_as_corners(koch([KA, KB], d)).set_stroke(STAIR_C, 3.5 if d < 4 else 2.2)
+
+        def kro(d):
+            return Text(f"bước {d}:  độ dài = (4/3)^{d} ≈ {fmt((4 / 3) ** d, 3)}", font=FONT, font_size=26, color=STAIR_C).move_to([0, -4.6, 0])
+        km, kr = kmob(0), kro(0)
+        self.play(Create(km), FadeIn(kr), run_time=1.0)
+        self.wait(1.0)
+        for d in range(1, 6):
+            nkm, nkr = kmob(d), kro(d)
+            self.play(Transform(km, nkm), FadeTransform(kr, nkr), run_time=1.2)
+            kr = nkr
+            self.wait(1.0)
+        self.swap("Gấp khúc dài mãi không dừng: (4/3)ⁿ → ∞.\nĐường Koch không có độ dài hữu hạn", color=GOLD)
+        self.wait(4.0)
+
         # ---------- tóm tắt ----------
         self.beat("summary")
-        self.play(FadeOut(stair), FadeOut(sro), FadeOut(sq), FadeOut(diag), FadeOut(dlab), run_time=0.7)
+        self.play(FadeOut(km), FadeOut(kr), run_time=0.7)
         self.swap("Tóm tắt", color=GOLD)
         lines = [
             ("chia đường cong thành n đoạn thẳng nhỏ", WHITE),
             ("mỗi đoạn: Δs = √(Δx² + Δy²) = √(1 + (Δy/Δx)²) Δx", GOLD),
             ("n → ∞: độ dài cung L = ∫ √(1 + f′(x)²) dx", spectral(0.45)),
-            ("vòm cycloid bán kính r dài 8r", CYC_C),
+            ("tham số: L = ∫ √(x′² + y′²) dt;  vòm cycloid dài 8r", CYC_C),
             ("gấp khúc phải nằm ép theo hướng đường cong", STAIR_C),
         ]
         sm = VGroup(*[Text(s, font=FONT, font_size=28, color=c) for s, c in lines]).arrange(DOWN, buff=0.45, aligned_edge=LEFT)

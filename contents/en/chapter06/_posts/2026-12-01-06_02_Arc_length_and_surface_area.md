@@ -94,7 +94,7 @@ $$S=2\pi\int_a^bf(x)\sqrt{1+f'(x)^2}\,dx .$$
 
 ## Short video
 
-{% include reel.html src="arc-length-polyline.mp4" caption="Arc length by polygonal paths: a rolling wheel draws a cycloid, polygonal paths with 4, 16, 64 pieces hug the curve, and a small right triangle gives Δs = √(Δx² + Δy²) (silent video, about 1 minute 59 seconds)." %}
+{% include reel.html src="arc-length-polyline.mp4" caption="Arc length by polygonal paths: a rolling wheel draws a cycloid, polygonal paths with 4, 16, 64 pieces hug the curve, and a small right triangle gives Δs = √(Δx² + Δy²); the staircase trap (length always 2, never √2), y = x² on [0, 1] with L ≈ 1.4789, Archimedes' inscribed polygons approaching 2π, the cycloid length as the area under the speed curve, and the Koch curve with infinite length (silent video, about 3 minutes 9 seconds)." %}
 
 ## Applications
 

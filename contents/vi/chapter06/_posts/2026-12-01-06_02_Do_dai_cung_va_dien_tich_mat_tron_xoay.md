@@ -94,7 +94,7 @@ $$S=2\pi\int_a^bf(x)\sqrt{1+f'(x)^2}\,dx .$$
 
 ## Video ngắn
 
-{% include reel.html src="arc-length-polyline.mp4" caption="Độ dài cung bằng đường gấp khúc: bánh xe lăn vẽ cycloid, đường gấp khúc 4, 16, 64 đoạn dần khít đường cong, tam giác vuông nhỏ cho Δs = √(Δx² + Δy²) (video không lời, khoảng 1 phút 59 giây)." %}
+{% include reel.html src="arc-length-polyline.mp4" caption="Độ dài cung bằng đường gấp khúc: bánh xe lăn vẽ cycloid, đường gấp khúc 4, 16, 64 đoạn dần khít đường cong, tam giác vuông nhỏ cho Δs = √(Δx² + Δy²); cái bẫy bậc thang (độ dài luôn 2, không về √2), y = x² trên [0, 1] với L ≈ 1,4789, đa giác nội tiếp của Archimedes tiến về 2π, độ dài cycloid bằng diện tích dưới đường tốc độ, và đường Koch dài vô hạn (video không lời, khoảng 3 phút 9 giây)." %}
 
 ## Ứng dụng
 
