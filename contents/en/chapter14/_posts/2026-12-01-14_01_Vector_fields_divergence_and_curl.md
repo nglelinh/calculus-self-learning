@@ -36,7 +36,7 @@ $$\operatorname{div}F=\nabla\cdot F=P_x+Q_y+R_z,\qquad\operatorname{curl}F=\nabl
 In the plane, $F=(P,Q)$ has $\operatorname{div}F=P_x+Q_y$ and **scalar curl** $Q_x-P_y$ (the $z$ component of the curl).
 </div>
 
-{% include reel.html src="field-flow-div-curl.mp4" caption="Particles drift in three vector fields (rotation, source, shear); a small paddle wheel measures curl and a fluid loop measures div (silent video, about 2 minutes)." %}
+{% include reel.html src="field-flow-div-curl.mp4" caption="Particles drift in three vector fields (rotation, source, shear); a small paddle wheel measures curl and a fluid loop measures div; plus a sink (negative div), an inward spiral (rotating and shrinking) and a saddle flow (deforming with div = curl = 0), with the shortcut div = trace of M (silent video, about 3 minutes 4 seconds)." %}
 
 {% include interactive-frame.html path="interactives/chapter14/vector-field-en.html" title="Vector fields, divergence and curl" description="Release particles to see streamlines; drag the small circle to measure div and curl." height="720px" %}
 

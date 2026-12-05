@@ -36,7 +36,7 @@ $$\operatorname{div}F=\nabla\cdot F=P_x+Q_y+R_z,\qquad\operatorname{curl}F=\nabl
 Trong mặt phẳng, $F=(P,Q)$ có $\operatorname{div}F=P_x+Q_y$ và **curl vô hướng** $Q_x-P_y$ (thành phần $z$ của curl).
 </div>
 
-{% include reel.html src="field-flow-div-curl.mp4" caption="Hạt trôi trong ba trường vectơ (xoáy, nguồn, trượt); bánh xe nhỏ đo curl, vòng chất lỏng đo div (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="field-flow-div-curl.mp4" caption="Hạt trôi trong ba trường vectơ (xoáy, nguồn, trượt); bánh xe nhỏ đo curl, vòng chất lỏng đo div; thêm trường giếng (div âm), xoắn ốc (vừa xoáy vừa co) và yên ngựa (biến dạng mà div = curl = 0), cùng mẹo div = vết của M (video không lời, khoảng 3 phút 4 giây)." %}
 
 {% include interactive-frame.html path="interactives/chapter14/vector-field.html" title="Trường vectơ, divergence và curl" description="Thả hạt để xem đường dòng; kéo vòng tròn nhỏ để đo div và curl." height="720px" %}
 

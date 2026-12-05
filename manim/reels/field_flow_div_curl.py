@@ -15,6 +15,9 @@ FIELDS = {
     "rot": np.array([[0.0, -1.0], [1.0, 0.0]]),
     "src": np.array([[0.6, 0.0], [0.0, 0.6]]),
     "shear": np.array([[0.0, 1.0], [0.0, 0.0]]),
+    "sink": np.array([[-0.5, 0.0], [0.0, -0.5]]),
+    "spiral": np.array([[-0.3, -1.0], [1.0, -0.3]]),
+    "hyper": np.array([[0.6, 0.0], [0.0, -0.6]]),
 }
 WHEEL = np.array([1.1, 0.9])
 RING_C, RING_R = np.array([-1.0, -0.6]), 0.42
@@ -54,6 +57,9 @@ for name, M in FIELDS.items():
     E = expm2(M, 1.0)
     assert abs(shoelace(ring0 @ E.T) / shoelace(ring0) - np.exp(div(M))) < 1e-9
 assert abs(np.linalg.det(expm2(FIELDS["shear"], 2.0)) - 1) < 1e-12
+assert (div(FIELDS["sink"]), curl(FIELDS["sink"])) == (-1.0, 0.0)
+assert abs(div(FIELDS["spiral"]) + 0.6) < 1e-12 and curl(FIELDS["spiral"]) == 2.0
+assert (div(FIELDS["hyper"]), curl(FIELDS["hyper"])) == (0.0, 0.0)
 # câu đố: F = (x − y, x + y): div 2, curl 2
 
 
@@ -182,6 +188,28 @@ class FieldFlowDivCurl(Scene):
             ("Bánh xe quay vì nước phía trên đẩy mạnh hơn\nphía dưới: curl đo chênh lệch đó", GOLD),
         ], clamp=1.2, ring_c=np.array([0.8, -0.9]))
 
+        self.beat("sink")
+        self.run_field(FIELDS["sink"], 3.0, 4.0, [
+            ("Trường giếng F = −0.5·(x, y): mọi hạt\nchảy dồn về gốc", WHITE),
+            ("Vòng co lại theo e^(−t): div = −1 < 0.\nBánh xe vẫn đứng yên: curl = 0", spectral(0.85)),
+            ("div âm: chất lỏng bị hút vào (giếng).\ndiv dương: chất lỏng phun ra (nguồn)", WHITE),
+            ("Lượng chảy ra khỏi một vòng nhỏ ≈ div × diện tích:\nở đây âm, chất lỏng chỉ chảy vào", spectral(0.85)),
+        ], clamp=1.4, ring_c=np.array([-1.0, -0.6]))
+
+        self.beat("spiral")
+        self.run_field(FIELDS["spiral"], 2 * np.pi, 6.0, [
+            ("Ghép cả hai: F = (−0.3x − y, x − 0.3y).\nHạt xoắn ốc vào gốc", WHITE),
+            ("Bánh xe quay: curl = 2. Vòng vừa xoay\nvừa co: div = −0.6", GOLD),
+            ("Trường tuyến tính F = M·p:\ndiv = vết của M, curl = M₂₁ − M₁₂", spectral(0.5)),
+        ], clamp=2.0, ring_c=np.array([1.0, -0.8]))
+
+        self.beat("hyper")
+        self.run_field(FIELDS["hyper"], 2.5, 3.0, [
+            ("Trường yên ngựa F = (0.6x, −0.6y): kéo dãn\ntheo x, ép lại theo y", WHITE),
+            ("Vòng bị kéo dài thành elip, nhưng diện tích\ngiữ nguyên: div = 0.6 − 0.6 = 0", spectral(0.85)),
+            ("Bánh xe không quay: curl = 0.\nBiến dạng mạnh mà không giãn, không xoáy", GOLD),
+        ], clamp=1.5, ring_c=np.array([-0.3, 1.0]))
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.play(FadeOut(box), run_time=0.5)
@@ -190,10 +218,11 @@ class FieldFlowDivCurl(Scene):
             ("F = (P, Q)", WHITE),
             ("div F = ∂P/∂x + ∂Q/∂y: tốc độ giãn diện tích", spectral(0.85)),
             ("curl F = ∂Q/∂x − ∂P/∂y: 2 × tốc độ quay", GOLD),
-            ("xoáy: (0, 2);  nguồn: (1.2, 0);  trượt: (0, −1)", spectral(0.5))]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
+            ("xoáy: (0, 2);  nguồn: (1.2, 0);  trượt: (0, −1)", spectral(0.5)),
+            ("giếng: (−1, 0);  xoắn ốc: (−0.6, 2);  yên ngựa: (0, 0)", spectral(0.3))]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, 1.4, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
-        self.wait(12.0)
+        self.wait(10.0)
         self.beat("puzzle")
         self.swap("Đố bạn: với F = (x − y, x + y), vòng chất lỏng\ngiãn hay co, bánh xe quay chiều nào?", color=GOLD)
         self.wait(10.0)
