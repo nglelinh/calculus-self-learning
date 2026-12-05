@@ -36,7 +36,9 @@ for a, b in ((0.3, 1.0), (0.0, 1.0), (0.2, 0.7)):
     assert abs(num_udv - udv(a, b)) < 1e-7 and abs(num_vdu - vdu(a, b)) < 1e-7
     assert abs(udv(a, b) + vdu(a, b) - (b * np.exp(b) - a * np.exp(a))) < 1e-12
 assert abs(udv(0, 1) - 1) < 1e-12 and abs(vdu(0, 1) - (E - 1)) < 1e-12
-# câu đố: ∫₁ᵉ ln x dx = 1 (u = ln x, v = x: hình chữ nhật e·1 − 1·0, trừ ∫₀¹ eᵘ du = e − 1)
+# ví dụ ln: ∫₁ᵉ ln x dx = 1 (u = ln x, v = x: hình chữ nhật e·1 − 1·0, trừ ∫₀¹ eᵘ du = e − 1)
+# câu đố: ∫₀¹ arctan x dx = π/4 − ln2/2 ≈ 0,439
+assert abs(np.trapezoid(np.arctan(np.linspace(0, 1, 20001)), np.linspace(0, 1, 20001)) - (PI / 4 - np.log(2) / 2)) < 1e-8
 
 
 class IntegrationByPartsPicture(Scene):
@@ -167,21 +169,137 @@ class IntegrationByPartsPicture(Scene):
         self.wait(4.5)
         self.play(FadeOut(VGroup(stripU, stripV, corner)), run_time=0.5)
 
-        # ---------- tóm tắt + câu đố ----------
-        self.beat("summary")
+        # ---------- bỏ hình cũ ----------
         for m in (pen_c, pen, ends, bl, rd, big, small, nm):
             m.clear_updaters()
-        self.play(FadeOut(nm), FadeOut(ends), FadeOut(pen), run_time=0.5)
+        self.play(FadeOut(VGroup(pen_c, pen, ends, bl, rd, big, small, nm, axes)), run_time=0.6)
+
+        def picture(fu, fv, t0, t1, O2, US2, VS2, caps, nums_txt, ulab="u", vlab="v"):
+            """Vẽ đường cong (u, v) = (fu(t), fv(t)), quét miền xanh ∫v du, miền đỏ ∫u dv, rồi hai hình chữ nhật."""
+            Q = lambda u, v: O2 + np.array([u * US2, v * VS2, 0.0])
+            u1, v1 = fu(t1), fv(t1)
+            ax = VGroup(Line(Q(0, 0) + LEFT * 0.15, Q(u1, 0) + RIGHT * 0.5, color=DIM, stroke_width=1.5),
+                        Line(Q(0, 0) + DOWN * 0.15, Q(0, v1) + UP * 0.5, color=DIM, stroke_width=1.5),
+                        Text(ulab, font=FONT, font_size=24, color=DIM).move_to(Q(u1, 0) + RIGHT * 0.7 + DOWN * 0.25),
+                        Text(vlab, font=FONT, font_size=24, color=DIM).move_to(Q(0, v1) + UP * 0.75 + LEFT * 0.3))
+            ts = np.linspace(t0, t1, 100)
+            cur = VMobject().set_points_smoothly([Q(fu(t), fv(t)) for t in ts]).set_stroke(CUR_C, 3.2)
+            self.swap(caps[0], color=WHITE)
+            self.play(FadeIn(ax), Create(cur), run_time=1.8)
+            self.wait(2.0)
+            sw1, sw2 = ValueTracker(0.0), ValueTracker(0.0)
+
+            def blue_():
+                hi = t0 + (t1 - t0) * sw1.get_value()
+                if hi - t0 < 1e-3:
+                    return VGroup()
+                xs = np.linspace(t0, hi, 60)
+                return Polygon(Q(fu(t0), 0), *[Q(fu(x), fv(x)) for x in xs], Q(fu(hi), 0), stroke_width=0, fill_color=VDU_C, fill_opacity=0.45)
+
+            def red_():
+                hi = t0 + (t1 - t0) * sw2.get_value()
+                if hi - t0 < 1e-3:
+                    return VGroup()
+                xs = np.linspace(t0, hi, 60)
+                return Polygon(Q(0, fv(t0)), *[Q(fu(x), fv(x)) for x in xs], Q(0, fv(hi)), stroke_width=0, fill_color=UDV_C, fill_opacity=0.45)
+
+            b_, r_ = always_redraw(blue_), always_redraw(red_)
+            self.add(b_, r_)
+            self.swap(caps[1], color=VDU_C)
+            self.play(sw1.animate.set_value(1.0), run_time=2.5, rate_func=linear)
+            self.wait(1.5)
+            self.swap(caps[2], color=UDV_C)
+            self.play(sw2.animate.set_value(1.0), run_time=2.5, rate_func=linear)
+            self.wait(1.0)
+            bg_ = Polygon(Q(0, 0), Q(u1, 0), Q(u1, v1), Q(0, v1), stroke_color=GOLD, stroke_width=3, fill_opacity=0)
+            self.play(Create(bg_), run_time=1.0)
+            self.swap(caps[3], color=GOLD)
+            nt = VGroup(*[Text(t, font=FONT, font_size=26, color=c) for t, c in nums_txt]).arrange(DOWN, buff=0.22, aligned_edge=LEFT)
+            fitw(nt, 8.2).move_to([0, 2.75, 0])
+            self.play(LaggedStart(*[FadeIn(m, shift=UP * 0.1) for m in nt], lag_ratio=0.4), run_time=2.0)
+            self.wait(3.5)
+            b_.clear_updaters()
+            r_.clear_updaters()
+            return VGroup(ax, cur, b_, r_, bg_, nt)
+
+        # ---------- ví dụ x cos x ----------
+        self.beat("xcos")
+        g1 = picture(lambda t: t, np.sin, 0.0, PI / 2, np.array([-3.0, -3.0, 0.0]), 3.6, 3.6,
+                     ["Ví dụ 2: ∫ x cos x dx từ 0 đến π/2.\nĐặt u = x, v = sin x: đường cong (x, sin x)",
+                      "Miền xanh ∫v du = ∫ sin x dx = 1",
+                      "Miền đỏ là thứ cần tìm: ∫u dv = ∫ x cos x dx",
+                      "Hình chữ nhật (π/2) · 1, góc nhỏ bằng 0\n⇒ miền đỏ = π/2 − 1 ≈ 0,571"],
+                     [("∫v du = 1", VDU_C), ("u₂v₂ − u₁v₁ = π/2 · 1 − 0 = 1,571", GOLD), ("∫ x cos x dx = 1,571 − 1 = 0,571", UDV_C)])
+        self.play(FadeOut(g1), run_time=0.6)
+
+        # ---------- ví dụ x² eˣ ----------
+        self.beat("x2ex")
+        g2 = picture(lambda t: t * t, np.exp, 0.0, 1.0, np.array([-3.0, -3.4, 0.0]), 5.4, 1.55,
+                     ["Ví dụ 3: ∫₀¹ x² eˣ dx. Đặt u = x², v = eˣ:\nđường cong (x², eˣ)",
+                      "Miền xanh ∫v du = ∫₀¹ eˣ · 2x dx = 2 · 1 = 2\n(dùng lại kết quả ví dụ đầu!)",
+                      "Miền đỏ: ∫u dv = ∫₀¹ x² eˣ dx",
+                      "Hình chữ nhật 1 · e, góc nhỏ 0 ⇒ miền đỏ = e − 2.\nTừng phần hai lần liên tiếp"],
+                     [("∫v du = 2", VDU_C), ("u₂v₂ − u₁v₁ = 1 · e − 0 = 2,718", GOLD), ("∫₀¹ x² eˣ dx = e − 2 ≈ 0,718", UDV_C)])
+        self.play(FadeOut(g2), run_time=0.6)
+
+        # ---------- vòng lặp ----------
+        self.beat("loop")
+        self.swap("Mẹo vòng lặp: I = ∫ eˣ sin x dx.\nTừng phần hai lần thì I quay lại chính nó", color=WHITE)
+        lp = VGroup(
+            Text("I = eˣ sin x − ∫ eˣ cos x dx", font=FONT, font_size=30, color=WHITE),
+            Text("  = eˣ sin x − (eˣ cos x + ∫ eˣ sin x dx)", font=FONT, font_size=30, color=WHITE),
+            Text("  = eˣ (sin x − cos x) − I", font=FONT, font_size=30, color=UDV_C),
+            Text("⇒  2I = eˣ (sin x − cos x)", font=FONT, font_size=31, color=GOLD),
+            Text("⇒  I = eˣ (sin x − cos x) / 2 + C", font=FONT, font_size=32, color=GOLD),
+        ).arrange(DOWN, buff=0.45, aligned_edge=LEFT).move_to([0, 0.8, 0])
+        for m in lp:
+            fitw(m, 8.2)
+        for m in lp:
+            self.play(FadeIn(m, shift=RIGHT * 0.2), run_time=0.6)
+            self.wait(2.2)
+        self.wait(1.5)
+        self.play(FadeOut(lp), run_time=0.6)
+
+        # ---------- chọn u sai ----------
+        self.beat("choice")
+        self.swap("Chọn u, v quan trọng: thử ∫ x eˣ dx\nvới u = eˣ, v = x²/2 (chọn ngược)", color=WHITE)
+        ch = VGroup(
+            Text("∫ x eˣ dx = (x²/2) eˣ − ∫ (x²/2) eˣ dx", font=FONT, font_size=29, color=spectral(0.95)),
+            Text("tích phân mới còn khó hơn (x² thay vì x)", font=FONT, font_size=28, color=spectral(0.95)),
+            Text("quy tắc gợi ý: u là hàm đơn giản hơn khi lấy đạo hàm", font=FONT, font_size=28, color=WHITE),
+            Text("log → lượng giác ngược → đa thức → lượng giác → mũ", font=FONT, font_size=28, color=GOLD),
+        ).arrange(DOWN, buff=0.5).move_to([0, 0.8, 0])
+        for m in ch:
+            fitw(m, 8.2)
+        for m in ch:
+            self.play(FadeIn(m, shift=UP * 0.15), run_time=0.6)
+            self.wait(2.3)
+        self.wait(1.0)
+        self.play(FadeOut(ch), run_time=0.6)
+
+        # ---------- ln x: cùng một bức tranh ----------
+        self.beat("lnx")
+        g3 = picture(np.log, lambda t: t, 1.0, E, O, US, VS,
+                     ["∫₁ᵉ ln x dx: đặt u = ln x, v = x.\nĐường cong (ln x, x) chính là đường cong v = eᵘ ban đầu!",
+                      "Miền xanh ∫v du = ∫ x · (1/x) dx = e − 1",
+                      "Miền đỏ: ∫u dv = ∫₁ᵉ ln x dx",
+                      "Hình chữ nhật e · 1 − 1 · 0 = e\n⇒ ∫₁ᵉ ln x dx = e − (e − 1) = 1"],
+                     [("∫v du = e − 1 = 1,718", VDU_C), ("u₂v₂ − u₁v₁ = 1 · e − 0 · 1 = 2,718", GOLD), ("∫₁ᵉ ln x dx = 1", UDV_C)])
+        self.play(FadeOut(g3[5]), run_time=0.5)
+
+        # ---------- tóm tắt + câu đố ----------
+        self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(s, font=FONT, font_size=28, color=c) for s, c in [
             ("∫u dv + ∫v du = u₂v₂ − u₁v₁", GOLD),
             ("⇒  ∫u dv = [uv] − ∫v du", WHITE),
             ("miền đỏ + miền xanh = hiệu hai hình chữ nhật", UDV_C),
-            ("chọn u, v sao cho miền xanh dễ tính", VDU_C)]]).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
-        fitw(lines, 8.0).move_to([0, 2.8, 0])
+            ("chọn u, v sao cho miền xanh dễ tính", VDU_C),
+            ("có thể lặp lại, hoặc vòng về chính tích phân cũ", WHITE)]]).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+        fitw(lines, 8.0).move_to([0, 2.7, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
-        self.wait(10.0)
+        self.wait(8.0)
         self.beat("puzzle")
-        self.swap("Đố bạn: vẽ bức tranh này cho ∫₁ᵉ ln x dx\n(u = ln x, v = x). Kết quả bằng bao nhiêu?", color=GOLD)
+        self.swap("Đố bạn: vẽ bức tranh này cho ∫₀¹ arctan x dx\n(u = arctan x, v = x). Kết quả bằng bao nhiêu?", color=GOLD)
         self.wait(10.0)
         self.beat("end")

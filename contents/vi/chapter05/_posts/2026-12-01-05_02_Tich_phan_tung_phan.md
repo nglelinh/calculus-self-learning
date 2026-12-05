@@ -76,7 +76,7 @@ dùng $\cos^2x=1-\sin^2x$. Suy ra $I_n=\dfrac{n-1}nI_{n-2}$. Với $I_0=\tfrac\p
 
 ## Video ngắn
 
-{% include reel.html src="integration-by-parts-picture.mp4" caption="Tích phân từng phần bằng hình: trong mặt phẳng (u, v), diện tích ∫u dv cộng ∫v du bằng hiệu hai hình chữ nhật uv (video không lời, khoảng 1 phút 36 giây)." %}
+{% include reel.html src="integration-by-parts-picture.mp4" caption="Tích phân từng phần bằng hình: trong mặt phẳng (u, v), diện tích ∫u dv cộng ∫v du bằng hiệu hai hình chữ nhật uv; ví dụ ∫x cos x, ∫x²eˣ (dùng hai lần), vòng lặp ∫eˣ sin x, chọn u theo LIATE và ∫ln x (video không lời, khoảng 3 phút 6 giây)." %}
 
 ## Ứng dụng
 
