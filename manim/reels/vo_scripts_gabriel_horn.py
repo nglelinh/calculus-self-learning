@@ -21,10 +21,27 @@ BEATS = [
      "Nghe như nghịch lý: đổ đầy sừng chỉ tốn pi lít sơn, mà lại không đủ sơn để quét mặt trong? "
      "Mấu chốt là lớp sơn thật có độ dày. Tới chỗ sừng còn mảnh hơn lớp sơn, sơn đã lấp kín cả lòng sừng. "
      "Nên công thức diện tích nhân độ dày không còn đúng nữa, và chẳng có mâu thuẫn nào cả."),
-    (99.9, "summary",
+    (99.9, "slices",
+     "Vì sao thể tích bằng pi? Lát cắt tại x là một cái đĩa bán kính một chia x, diện tích pi chia x bình. "
+     "Cộng dồn từ một tới X được pi nhân một trừ một chia X: X bằng hai cho nửa pi, X bằng mười cho không phẩy chín pi, X bằng một trăm cho không phẩy chín chín pi. Khi X ra vô cùng, thể tích tiến về pi."),
+    (116.3, "pfamily",
+     "Ranh giới nằm ở đâu? So sánh tích phân của một chia x mũ p với p bằng một nửa, một và hai. "
+     "Khi X tăng tới một triệu, p bằng một nửa cho gần hai nghìn, p bằng một cho lô-ga-rít, khoảng mười ba phẩy tám, vẫn tăng mãi, còn p bằng hai dừng ở một. "
+     "p lớn hơn một thì hội tụ, p nhỏ hơn hoặc bằng một thì phân kỳ. Thể tích dùng một chia x bình nên hữu hạn, diện tích cỡ một chia x nên vô hạn."),
+    (133.4, "fat",
+     "Thử một cái sừng béo hơn một chút: quay y bằng một chia căn x. Mỗi lát giờ có diện tích pi chia x, nên thể tích bằng pi nhân lô-ga-rít X, cũng vô hạn. "
+     "Chỉ béo hơn chút xíu mà thể tích không còn hữu hạn."),
+    (147.1, "slow",
+     "Diện tích của sừng Gabriel lớn cực kỳ chậm. Muốn diện tích vượt một trăm, cần X khoảng tám triệu. Muốn vượt một nghìn, cần X cỡ mười mũ sáu mươi chín. "
+     "Chậm đến thế, nhưng không bao giờ dừng."),
+    (159.0, "harmonic",
+     "Tích phân một trên x có một người họ hàng nổi tiếng: chuỗi điều hòa, một cộng một phần hai cộng một phần ba, cứ thế. "
+     "Mỗi cột cao một trên k phủ lên đồ thị một trên x, nên tổng luôn lớn hơn tích phân, và cũng tiến ra vô cùng. "
+     "Cộng một triệu số hạng mới được khoảng mười bốn phẩy bốn, gần bằng ln n cộng không phẩy năm bảy bảy."),
+    (171.8, "summary",
      "Tóm lại: thể tích bằng pi nhân tích phân một chia x bình, hội tụ về pi. "
      "Diện tích lớn hơn hai pi nhân tích phân một chia x, mà tích phân này phân kỳ. "
-     "Một chia x bình hội tụ, một chia x thì không."),
-    (113.7, "puzzle",
+     "Tổng quát, tích phân một chia x mũ p trên một tới vô cùng hội tụ khi và chỉ khi p lớn hơn một."),
+    (184.8, "puzzle",
      "Đố bạn: nếu quay đường y bằng một chia x bình thì diện tích mặt hữu hạn hay vô hạn? Để lại đáp án nhé."),
 ]

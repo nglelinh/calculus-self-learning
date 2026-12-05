@@ -105,7 +105,7 @@ Nhớ: ở vô cùng, hàm phải giảm **nhanh hơn** $1/x$; gần 0, hàm ph�
 
 ## Video ngắn
 
-{% include reel.html src="gabriel-horn.mp4" caption="Sừng Gabriel: thể tích hữu hạn bằng π nhưng diện tích mặt vô hạn, cùng lời giải nghịch lý lớp sơn (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="gabriel-horn.mp4" caption="Sừng Gabriel: thể tích hữu hạn bằng π nhưng diện tích mặt vô hạn, cùng lời giải nghịch lý lớp sơn; vì sao thể tích bằng π (lát đĩa π/x²), ranh giới p = 1 của họ 1/x^p, sừng béo hơn y = 1/√x có thể tích vô hạn, ln X lớn cực chậm (diện tích 100 cần X ≈ 8 triệu), và chuỗi điều hòa, họ hàng của ∫ dx/x (video không lời, khoảng 3 phút 12 giây)." %}
 
 ## Ứng dụng
 

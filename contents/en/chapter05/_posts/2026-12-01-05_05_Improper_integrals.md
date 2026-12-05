@@ -106,7 +106,7 @@ Theorem 3 follows from theorem 2: for large $x$, $\tfrac L2g\le f\le2Lg$. Theore
 
 ## Short video
 
-{% include reel.html src="gabriel-horn.mp4" caption="Gabriel's horn: finite volume π but infinite surface area, plus the paint-thickness paradox resolved (silent video, about 2 minutes)." %}
+{% include reel.html src="gabriel-horn.mp4" caption="Gabriel's horn: finite volume π but infinite surface area, plus the paint-thickness paradox resolved; why the volume is π (discs of area π/x²), the p = 1 boundary for 1/x^p, the fatter horn y = 1/√x with infinite volume, how slowly ln X grows (area 100 needs X ≈ 8 million), and the harmonic series, a relative of ∫ dx/x (silent video, about 3 minutes 12 seconds)." %}
 
 ## Applications
 

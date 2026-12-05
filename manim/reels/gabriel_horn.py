@@ -35,6 +35,13 @@ def area(X):
 assert abs(vol(1e6) - np.pi) < 1e-5
 assert all(area(X) >= 2 * np.pi * np.log(X) - 1e-9 for X in (2, 10, 1e3, 1e6))
 assert abs(area(1e6) - 2 * np.pi * np.log(1e6) - 1.0) < 0.3      # hằng số dư cỡ 0.9 (tích phân số)
+assert abs(vol(2) - np.pi / 2) < 1e-12 and abs(vol(10) - 2.827) < 1e-3 and abs(vol(100) - 3.110) < 1e-3
+assert abs(2 * (np.sqrt(1e6) - 1) - 1998) < 1e-9 and abs(np.log(1e6) - 13.8155) < 1e-4
+assert abs(np.exp(100 / (2 * np.pi)) - 8.1e6) < 0.1e6
+_H = {n: float(np.sum(1.0 / np.arange(1, n + 1))) for n in (10, 100, 1000, 10 ** 6)}
+assert abs(_H[10] - 2.929) < 1e-3 and abs(_H[100] - 5.187) < 1e-3 and abs(_H[1000] - 7.485) < 1e-3 and abs(_H[10 ** 6] - 14.393) < 1e-3
+assert all(abs(_H[n] - np.log(n) - 0.5772) < 0.05 for n in _H)                    # diện tích 100 cần X ≈ 8 triệu
+assert 68 < 1000 / (2 * np.pi) / np.log(10) < 70                          # diện tích 1000 cần X ≈ 10^69
 
 
 def sx(x):
@@ -194,17 +201,127 @@ class GabrielHorn(Scene):
         self.swap("Nên “diện tích × độ dày” không còn đúng:\nkhông có mâu thuẫn", color=GOLD)
         self.wait(4.0)
 
+        # ---------- vì sao thể tích là π ----------
+        self.beat("slices")
+        gz.clear_updaters()
+        pz.clear_updaters()
+        self.play(FadeOut(VGroup(gz, thick, clog, pz)), run_time=0.8)
+        self.remove(gz, pz)
+        self.swap("Vì sao thể tích bằng π? Lát tại x là đĩa\nbán kính 1/x, diện tích π/x², dày dx", color=VOL_C)
+        discs = VGroup(*[Ellipse(width=2 * HS / x * TILT, height=2 * HS / x, stroke_color=VOL_C, stroke_width=2,
+                                 fill_color=VOL_C, fill_opacity=0.45).move_to([sx(x), HCY, 0]) for x in (1.3, 2, 3, 4, 5.5, 7, 8.5)])
+        self.play(LaggedStart(*[FadeIn(d, scale=0.6) for d in discs], lag_ratio=0.25), run_time=2.5)
+        vl = VGroup(*[Text(s, font=FONT, font_size=27, color=c) for s, c in [
+            ("thể tích tới X = ∫₁^X π/x² dx = π(1 − 1/X)", VOL_C),
+            ("X = 2:  π/2 ≈ 1.571", WHITE),
+            ("X = 10:  0.9π ≈ 2.827", WHITE),
+            ("X = 100:  0.99π ≈ 3.110", WHITE),
+            ("X → ∞:  1/X → 0, thể tích → π", GOLD)]]).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+        fitw(vl, 8.0).move_to([0, -2.6, 0])
+        for l in vl:
+            self.play(FadeIn(l, shift=RIGHT * 0.2), run_time=0.6)
+            self.wait(1.2)
+        self.wait(3.0)
+        self.play(FadeOut(VGroup(discs, vl)), run_time=0.6)
+
+        # ---------- họ 1/x^p: ranh giới p = 1 ----------
+        self.beat("pfamily")
+        self.swap("Ranh giới ở đâu? So ∫₁^X dx/x^p với\np = 1/2, p = 1, p = 2 khi X tăng", color=WHITE)
+        P_C = {0.5: spectral(0.85), 1: AREA_C, 2: VOL_C}
+
+        def Fy(x, y):
+            return np.array([sx(x), -5.6 + y * 2.2, 0.0])
+        fax = VGroup(Line(Fy(1, 0), Fy(9.2, 0), color=DIM, stroke_width=1.4), Line(Fy(1, 0), Fy(1, 1.1), color=DIM, stroke_width=1.4),
+                     Text("1", font=FONT, font_size=20, color=DIM).next_to(Fy(1, 1), LEFT, buff=0.1),
+                     Text("x = 1", font=FONT, font_size=20, color=DIM).next_to(Fy(1, 0), DOWN, buff=0.1),
+                     Text("9", font=FONT, font_size=20, color=DIM).next_to(Fy(9, 0), DOWN, buff=0.1))
+        fcs = VGroup(*[VMobject().set_points_smoothly([Fy(x, x ** -pp) for x in np.linspace(1, 9, 80)]).set_stroke(P_C[pp], 3.2) for pp in (0.5, 1, 2)])
+        flab = VGroup(*[Text(s, font=FONT, font_size=22, color=P_C[pp]).move_to(Fy(xx, xx ** -pp) + UP * 0.25) for s, pp, xx in
+                        (("1/√x", 0.5, 7.5), ("1/x", 1, 5.2), ("1/x²", 2, 2.4))])
+        self.play(FadeIn(fax), Create(fcs), FadeIn(flab), run_time=1.5)
+        lx.set_value(0.0)
+
+        def pro():
+            Xv = 10 ** lx.get_value()
+            xs_txt = f"{Xv:,.0f}".replace(",", ".") if Xv >= 10 else f"{Xv:.2f}"
+            g = VGroup(Text(f"X = {xs_txt}", font=FONT, font_size=26, color=WHITE),
+                       Text(f"p = 1/2:  2(√X − 1) = {2 * (np.sqrt(Xv) - 1):.1f}", font=FONT, font_size=25, color=P_C[0.5]),
+                       Text(f"p = 1:  ln X = {np.log(Xv):.2f}", font=FONT, font_size=25, color=P_C[1]),
+                       Text(f"p = 2:  1 − 1/X = {1 - 1 / Xv:.4f}", font=FONT, font_size=25, color=P_C[2])).arrange(DOWN, buff=0.18, aligned_edge=LEFT)
+            return g.move_to([0, -1.6, 0])
+        pr = always_redraw(pro)
+        self.add(pr)
+        self.play(lx.animate.set_value(6.0), run_time=9.0, rate_func=linear)
+        pr.clear_updaters()
+        self.swap("p > 1: hội tụ.  p ≤ 1: phân kỳ, dù rất chậm.\nThể tích dùng 1/x² (hội tụ), diện tích cỡ 1/x (phân kỳ)", color=GOLD)
+        self.wait(5.0)
+        self.play(FadeOut(VGroup(fax, fcs, flab, pr)), run_time=0.6)
+
+        # ---------- sừng béo hơn: y = 1/√x ----------
+        self.beat("fat")
+        for m in (top, bot):
+            m.clear_updaters()
+        horn = VGroup(top, bot, rings, fade_tail)
+        self.swap("Sừng béo hơn một chút: quay y = 1/√x.\nLát có diện tích π/x: giờ thể tích cũng vô hạn", color=spectral(0.85))
+        FAT_C = spectral(0.85)
+        fat = VGroup(VMobject().set_points_smoothly([[sx(x), HCY + HS / np.sqrt(x), 0] for x in np.linspace(1, 9, 80)]).set_stroke(FAT_C, 3),
+                     VMobject().set_points_smoothly([[sx(x), HCY - HS / np.sqrt(x), 0] for x in np.linspace(1, 9, 80)]).set_stroke(FAT_C, 3),
+                     *[Ellipse(width=2 * HS / np.sqrt(x) * TILT, height=2 * HS / np.sqrt(x), color=FAT_C, stroke_width=1.6).move_to([sx(x), HCY, 0])
+                       .set_stroke(opacity=0.55) for x in xs_r])
+        self.play(FadeOut(horn), FadeIn(fat), run_time=1.5)
+        lx.set_value(0.0)
+        fro = always_redraw(lambda: Text(f"X = {10 ** lx.get_value():,.0f}:  thể tích = π ln X = {np.pi * np.log(10 ** lx.get_value()):.2f}".replace(",", "."),
+                                         font=FONT, font_size=26, color=FAT_C).move_to([0, -1.6, 0]))
+        self.add(fro)
+        self.play(lx.animate.set_value(6.0), run_time=6.0, rate_func=linear)
+        fro.clear_updaters()
+        self.swap("Chỉ béo hơn chút xíu mà thể tích không còn hữu hạn:\n1/x² và 1/x cách nhau cả một trời", color=FAT_C)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(fat, fro)), FadeIn(horn), run_time=1.2)
+
+        # ---------- ln X lớn cực chậm ----------
+        self.beat("slow")
+        self.swap("Diện tích sừng Gabriel lớn cực chậm:\nmuốn diện tích vượt 100 cần X bao nhiêu?", color=AREA_C)
+        sl = VGroup(*[Text(s, font=FONT, font_size=27, color=c) for s, c in [
+            ("2π ln X = 100  ⇒  X ≈ 8 triệu", AREA_C),
+            ("2π ln X = 1000  ⇒  X ≈ 10⁶⁹", AREA_C),
+            ("chậm đến thế, nhưng không bao giờ dừng", GOLD)]]).arrange(DOWN, buff=0.35, aligned_edge=LEFT)
+        fitw(sl, 8.0).move_to([0, -2.2, 0])
+        for l in sl:
+            self.play(FadeIn(l, shift=RIGHT * 0.2), run_time=0.6)
+            self.wait(2.0)
+        self.wait(3.0)
+        self.play(FadeOut(sl), run_time=0.6)
+
+        # ---------- họ hàng: chuỗi điều hòa ----------
+        self.beat("harmonic")
+        HC = spectral(0.4)
+        self.swap("Họ hàng của ∫ dx/x: chuỗi điều hòa 1 + 1/2 + 1/3 + …\nmỗi cột 1/k phủ lên đồ thị 1/x trên [k, k + 1]", color=HC)
+        bars = VGroup(*[Rectangle(width=Fy(k + 1, 0)[0] - Fy(k, 0)[0], height=Fy(k, 1 / k)[1] - Fy(k, 0)[1], stroke_color=HC, stroke_width=1.6,
+                                  fill_color=HC, fill_opacity=0.3).move_to((Fy(k, 0) + Fy(k + 1, 1 / k)) / 2) for k in range(1, 9)])
+        hax = VGroup(Line(Fy(1, 0), Fy(9.2, 0), color=DIM, stroke_width=1.4),
+                     VMobject().set_points_smoothly([Fy(x, 1 / x) for x in np.linspace(1, 9, 80)]).set_stroke(AREA_C, 3))
+        self.play(FadeIn(hax), LaggedStart(*[GrowFromEdge(b, DOWN) for b in bars], lag_ratio=0.15), run_time=2.0)
+        hl = VGroup(*[Text(s, font=FONT, font_size=26, color=c) for s, c in [
+            (f"n = 10:  tổng = {_H[10]:.3f}", WHITE),
+            (f"n = 1000:  tổng = {_H[1000]:.3f}", WHITE),
+            (f"n = 1 triệu:  tổng = {_H[10 ** 6]:.3f}  ≈ ln n + 0.577", WHITE),
+            ("tổng ≥ ∫₁^(n+1) dx/x → ∞: cũng phân kỳ", GOLD)]]).arrange(DOWN, buff=0.22, aligned_edge=LEFT)
+        fitw(hl, 8.0).move_to([0, -1.9, 0])
+        for l in hl:
+            self.play(FadeIn(l, shift=RIGHT * 0.2), run_time=0.5)
+            self.wait(1.3)
+        self.wait(2.5)
+        self.play(FadeOut(VGroup(bars, hax, hl)), run_time=0.6)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
-        gz.clear_updaters()
-        self.play(FadeOut(VGroup(gz, thick, clog)), run_time=0.8)
-        self.remove(gz)
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("thể tích = π · ∫ dx/x² trên [1, ∞) = π", VOL_C),
             ("diện tích = 2π · ∫ (1/x)√(1 + 1/x⁴) dx trên [1, ∞)", AREA_C),
             ("≥ 2π · ∫ dx/x trên [1, ∞) = ∞", AREA_C),
-            ("∫ 1/x² hội tụ, ∫ 1/x phân kỳ", WHITE)]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
+            ("∫ 1/x^p trên [1, ∞) hội tụ khi và chỉ khi p > 1", WHITE)]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
         lines[2].shift(RIGHT * (Text("diện tích = ", font=FONT, font_size=30).width + 0.12))     # thụt lề dưới "2π"
         fitw(lines, 8.0).move_to([0, -2.4, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
