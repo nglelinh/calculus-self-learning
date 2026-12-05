@@ -52,3 +52,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `cross_product_right_hand.py` | `CrossProductRightHand` | `cross-product-right-hand.mp4` (1:26, không lời) | 09_01 |
 | `partial_derivatives_slices.py` | `PartialDerivativesSlices` | `partial-derivatives-slices.mp4` (3:12, không lời) | 10_03 |
 | `chain_rule_jacobian.py` | `ChainRuleJacobian` | `chain-rule-jacobian.mp4` (3:12, không lời) | 11_01 |
+| `saddle_point_hessian.py` | `SaddlePointHessian` | `saddle-point-hessian.mp4` (3:04, không lời) | 12_01 |

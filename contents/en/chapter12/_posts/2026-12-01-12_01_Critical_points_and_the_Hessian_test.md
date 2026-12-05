@@ -65,7 +65,7 @@ $$Q=Ap^2+2Bpq+Cq^2=A\Big(p+\frac BAq\Big)^2+\frac DAq^2.$$
 
 In terms of eigenvalues: the symmetric $H$ has two real eigenvalues $\lambda_1$, $\lambda_2$ with $D=\lambda_1\lambda_2$. Both positive: minimum; both negative: maximum; opposite signs: saddle. This extends directly to $n$ variables.
 
-<!-- REEL (PLAN.md, chapter 12): saddle-point-hessian. A saddle surface, two slices curving in opposite directions, the two Hessian eigenvalues with opposite signs (3D). Render on the Mac, then embed with include reel.html src="saddle-point-hessian.mp4". -->
+{% include reel.html src="saddle-point-hessian.mp4" caption="Saddle points and the Hessian: z = x² − y² has a horizontal tangent plane yet curves up along x and down along y; curvature in every direction, the three kinds of critical points, the xy saddle, the D test, the example x³ − 3x + y² and a ball rolling off the saddle (silent video, about 3 minutes 4 seconds)." %}
 
 {% include interactive-frame.html path="interactives/chapter12/hessian-classifier-en.html" title="The Hessian and the type of a critical point" description="Drag the point to see the Hessian, its eigenvalues and the type; an all-green background means a convex function." height="720px" %}
 

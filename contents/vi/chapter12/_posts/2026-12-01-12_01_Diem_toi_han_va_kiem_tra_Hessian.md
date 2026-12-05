@@ -65,7 +65,7 @@ $$Q=Ap^2+2Bpq+Cq^2=A\Big(p+\frac BAq\Big)^2+\frac DAq^2.$$
 
 Theo ngôn ngữ trị riêng: $H$ đối xứng có hai trị riêng thực $\lambda_1$, $\lambda_2$ với $D=\lambda_1\lambda_2$. Cả hai dương: cực tiểu; cả hai âm: cực đại; trái dấu: yên ngựa. Cách này mở rộng ngay sang $n$ biến.
 
-<!-- REEL (PLAN.md, chương 12): saddle-point-hessian. Mặt yên ngựa, hai lát cắt cong ngược chiều, hai trị riêng của Hessian trái dấu (3D). Render trên Mac, sau đó nhúng bằng include reel.html src="saddle-point-hessian.mp4". -->
+{% include reel.html src="saddle-point-hessian.mp4" caption="Điểm yên ngựa và ma trận Hessian: z = x² − y² có mặt phẳng tiếp xúc nằm ngang nhưng cong lên theo x, cong xuống theo y; độ cong theo mọi hướng, ba loại điểm tới hạn, yên ngựa xy, kiểm tra D, ví dụ x³ − 3x + y² và viên bi lăn khỏi yên ngựa (video không lời, khoảng 3 phút 4 giây)." %}
 
 {% include interactive-frame.html path="interactives/chapter12/hessian-classifier.html" title="Hessian và loại điểm tới hạn" description="Kéo điểm, xem Hessian, hai trị riêng và màu theo loại; nền xanh lá phủ kín nghĩa là hàm lồi." height="720px" %}
 
