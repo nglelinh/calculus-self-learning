@@ -74,7 +74,7 @@ Với $f=e^x\sin y$ tại $\left(0,\tfrac\pi2\right)$: $f=1$, $f_x=1$, $f_y=0$, 
 
 ## Video ngắn
 
-<!-- REEL (PLAN.md, chương 10): partial-derivatives-slices. Hai lát cắt y = y0 và x = x0 qua cùng một điểm cho hai đạo hàm riêng, ghép thành mặt phẳng tiếp xúc. Render trên Mac, sau đó nhúng bằng include reel.html src="partial-derivatives-slices.mp4". -->
+{% include reel.html src="partial-derivatives-slices.mp4" caption="Đạo hàm riêng là độ dốc của hai lát cắt: cố định y thì được fₓ, cố định x thì được fᵧ; hai tiếp tuyến dựng nên mặt phẳng tiếp xúc, cát tuyến quay về tiếp tuyến, xấp xỉ tuyến tính, ví dụ eˣ sin y và độ dốc theo mọi hướng (video không lời, khoảng 3 phút 12 giây)." %}
 
 ## Ứng dụng
 

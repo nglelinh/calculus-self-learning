@@ -74,7 +74,7 @@ For $f=e^x\sin y$ at $\left(0,\tfrac\pi2\right)$: $f=1$, $f_x=1$, $f_y=0$, so $z
 
 ## Short video
 
-<!-- REEL (PLAN.md, chapter 10): partial-derivatives-slices. Two slices y = y0 and x = x0 through the same point give two partial derivatives, which combine into the tangent plane. Render on the Mac, then embed with include reel.html src="partial-derivatives-slices.mp4". -->
+{% include reel.html src="partial-derivatives-slices.mp4" caption="Partial derivatives as slopes of two slices: fix y to get fₓ, fix x to get fᵧ; the two tangent lines span the tangent plane, secants turn into tangents, linear approximation, the example eˣ sin y, and the slope in every direction (silent video, about 3 minutes 12 seconds)." %}
 
 ## Applications
 
