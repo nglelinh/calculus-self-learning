@@ -45,6 +45,27 @@ for h, w in ((0, 0), (0.8, 0), (1.4, 0), (1.0, 0.35)):
 # câu đố: mặt kín (không biên) → thông lượng curl = 0
 
 
+def flux_cubic(h, n=200):
+    """F = (−y³, x³, 0): curl F = (0, 0, 3(x² + y²)); thông lượng qua màng z = h(1 − r²) (tính số)."""
+    rs = (np.arange(n) + 0.5) / n
+    ts = (np.arange(n) + 0.5) / n * 2 * np.pi
+    R, T = np.meshgrid(rs, ts)
+    e = 1e-6
+    def P(r, t):
+        return np.stack([r * np.cos(t), r * np.sin(t), h * (1 - r * r)])
+    N = np.cross((P(R + e, T) - P(R - e, T)) / (2 * e), (P(R, T + e) - P(R, T - e)) / (2 * e), axis=0)
+    return float(np.sum(3 * R * R * N[2]) * (1 / n) * (2 * np.pi / n))
+
+
+circ3 = np.trapezoid(np.sin(ts) ** 4 + np.cos(ts) ** 4, ts)          # ∮ −y³ dx + x³ dy
+assert abs(circ3 - 1.5 * np.pi) < 1e-9
+for hh in (0.0, 0.7, 1.2):
+    assert abs(flux_cubic(hh) - 1.5 * np.pi) < 2e-3
+for al in (0.0, np.pi / 3, np.pi / 2, np.pi):                         # vòng nghiêng α: 2π cos α
+    nrm = np.array([0, -np.sin(al), np.cos(al)])
+    assert abs(np.dot([0, 0, 2], nrm) * np.pi - 2 * np.pi * np.cos(al)) < 1e-12
+
+
 class StokesSoapFilm(Scene):
     def beat(self, name):
         print(f"BEAT {name} {self.renderer.time:.2f}", flush=True)
@@ -184,17 +205,133 @@ class StokesSoapFilm(Scene):
         self.play(flash(pr(1, 0, 0), color=GOLD, r_max=0.6), run_time=0.8)
         self.wait(4.5)
 
+        # ---------- đổi bán kính ----------
+        self.beat("radius")
+        for m in (fm, frd, wr):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(fm, frd, cells, rd, wr)), el.animate.set_value(0.5), az.animate.set_value(0.3), run_time=1.5)
+        RR, AL = ValueTracker(1.0), ValueTracker(0.0)
+
+        def tp(x, y, R, al):
+            return pr(R * x, R * y * np.cos(al), R * y * np.sin(al))
+
+        def disk(color_fn=None, show_curl=True):
+            R, al = RR.get_value(), AL.get_value()
+            gr = VGroup()
+            for i in range(1, 7):
+                r = i / 6
+                col = color_fn(r) if color_fn else FILM_C
+                gr.add(VMobject().set_points_as_corners([tp(r * np.cos(t), r * np.sin(t), R, al) for t in np.linspace(0, 2 * np.pi, 50)])
+                       .set_stroke(col, 1.6, opacity=0.75))
+            for j in range(16):
+                t = j * np.pi / 8
+                gr.add(Line(tp(0, 0, R, al), tp(np.cos(t), np.sin(t), R, al), color=FILM_C, stroke_width=1.0).set_opacity(0.45))
+            gr.add(VMobject().set_points_as_corners([tp(np.cos(t), np.sin(t), R, al) for t in np.linspace(0, 2 * np.pi, 90)]).set_stroke(WIRE_C, 5))
+            if show_curl:
+                nrm = np.array([0, -np.sin(al), np.cos(al)])
+                a = tp(0, 0, R, al)
+                b = pr(*(0.6 * nrm))
+                gr.add(Arrow(a, b, buff=0, color=spectral(0.85), stroke_width=4, max_tip_length_to_length_ratio=0.25))
+                gr.add(Arrow(a, pr(0, 0, 0.9), buff=0, color=CURL_C, stroke_width=5, max_tip_length_to_length_ratio=0.25))
+            return gr
+
+        dk = always_redraw(disk)
+        rtx = always_redraw(lambda: VGroup(
+            Text(f"bán kính R = {RR.get_value():.2f}", font=FONT, font_size=26, color=WIRE_C),
+            Text(f"∮ F · dr = 2πR² = {2 * np.pi * RR.get_value() ** 2:.3f}", font=FONT, font_size=26, color=GOLD),
+        ).arrange(DOWN, buff=0.25, aligned_edge=LEFT).move_to([0, -3.3, 0]))
+        self.add(dk, rtx)
+        self.swap("Đổi vòng dây: bán kính R. curl đều = 2 nên\nthông lượng = 2 × πR², lưu số cũng vậy", color=WIRE_C)
+        self.play(RR.animate.set_value(0.6), run_time=3.0)
+        self.play(RR.animate.set_value(1.35), run_time=4.0)
+        self.wait(1.5)
+        self.play(RR.animate.set_value(1.0), run_time=2.0)
+        self.wait(1.0)
+
+        # ---------- nghiêng vòng dây ----------
+        self.beat("tilt")
+        rtx.clear_updaters()
+        ttx = always_redraw(lambda: VGroup(
+            Text(f"góc nghiêng α = {np.degrees(AL.get_value()):.0f}°", font=FONT, font_size=26, color=spectral(0.85)),
+            Text(f"curl F · n × π = 2π cos α = {round(2 * np.pi * np.cos(AL.get_value()), 3) + 0.0:.3f}", font=FONT, font_size=26, color=GOLD),
+        ).arrange(DOWN, buff=0.25, aligned_edge=LEFT).move_to([0, -3.3, 0]))
+        self.play(FadeOut(rtx), run_time=0.4)
+        self.add(ttx)
+        self.swap("Nghiêng vòng dây góc α. Pháp tuyến tím lệch khỏi\ncurl đỏ: chỉ phần curl dọc pháp tuyến đi qua", color=spectral(0.85))
+        self.play(AL.animate.set_value(np.pi / 3), run_time=3.5)
+        self.wait(2.0)
+        self.play(AL.animate.set_value(np.pi / 2), run_time=2.0)
+        self.swap("α = 90°: vòng dựng đứng, nước chảy ngang qua,\nlưu số = 0", color=WHITE)
+        self.wait(3.0)
+        self.play(AL.animate.set_value(np.pi), run_time=3.0)
+        self.swap("α = 180°: lật ngược, đi vòng theo chiều kia:\n−2π. Chiều của biên quyết định dấu", color=CURL_C)
+        self.wait(4.0)
+        self.play(AL.animate.set_value(0.0), run_time=2.5)
+        self.swap("Lưu số lớn nhất khi pháp tuyến trùng curl:\ncurl chỉ ra trục xoáy và độ mạnh của xoáy", color=GOLD)
+        self.wait(5.0)
+        ttx.clear_updaters()
+        dk.clear_updaters()
+        self.play(FadeOut(ttx), FadeOut(dk), FadeOut(fl), run_time=0.5)
+
+        # ---------- curl không đều ----------
+        self.beat("cubic")
+        self.swap("Trường khác: F = (−y³, x³, 0).\ncurl F = (0, 0, 3(x² + y²)): xoáy mạnh dần ra mép", color=CURL_C)
+        hc = ValueTracker(0.0)
+
+        def cubic_film():
+            hv = hc.get_value()
+            gr = VGroup()
+            for i in range(1, 9):
+                r = i / 8
+                gr.add(VMobject().set_points_as_corners([pr(r * np.cos(t), r * np.sin(t), hv * (1 - r * r)) for t in np.linspace(0, 2 * np.pi, 50)])
+                       .set_stroke(spectral(0.15 + 0.8 * r * r), 2.0, opacity=0.85))
+            for j in range(16):
+                t = j * np.pi / 8
+                gr.add(VMobject().set_points_as_corners([pr(r * np.cos(t), r * np.sin(t), hv * (1 - r * r)) for r in np.linspace(0, 1, 12)])
+                       .set_stroke(FILM_C, 1.0, opacity=0.45))
+            for r, t in ((0.3, 0.5), (0.65, 2.2), (0.95, 4.0), (0.95, 1.0)):
+                z = hv * (1 - r * r)
+                gr.add(Arrow(pr(r * np.cos(t), r * np.sin(t), z), pr(r * np.cos(t), r * np.sin(t), z + 0.15 + 0.6 * r * r), buff=0,
+                             color=CURL_C, stroke_width=4, max_tip_length_to_length_ratio=0.3))
+            gr.add(wire().set_stroke(WIRE_C, 5))
+            return gr
+        cf = always_redraw(cubic_film)
+        ctx = always_redraw(lambda: VGroup(
+            Text("∮ (−y³ dx + x³ dy) = ∫ (sin⁴t + cos⁴t) dt = 3π/2", font=FONT, font_size=24, color=GOLD),
+            Text(f"thông lượng curl qua màng = {flux_cubic(hc.get_value(), 60):.3f}", font=FONT, font_size=26, color=FILM_C),
+        ).arrange(DOWN, buff=0.25, aligned_edge=LEFT).move_to([0, -3.3, 0]))
+        self.play(FadeIn(cf), run_time=1.0)
+        self.add(ctx)
+        self.wait(4.0)
+        self.swap("Lưu số = 3π/2 ≈ 4.712, bằng thông lượng.\nThổi phồng màng: vẫn 4.712", color=GOLD)
+        self.play(hc.animate.set_value(1.1), az.animate.increment_value(0.6), run_time=5.0)
+        self.wait(2.0)
+        self.play(hc.animate.set_value(-0.8), run_time=3.5)
+        self.wait(1.0)
+        self.play(hc.animate.set_value(0.0), run_time=2.0)
+        self.swap("Màng phẳng nằm trong mặt z = 0: Stokes\nthu về đúng định lý Green trong mặt phẳng", color=WHITE)
+        self.wait(4.5)
+        cf.clear_updaters()
+        ctx.clear_updaters()
+        self.play(FadeOut(cf), FadeOut(ctx), run_time=0.5)
+        wr = wire().set_stroke(WIRE_C, 5)
+        rd = VGroup()
+        cells = VGroup()
+        fm = VGroup()
+        frd = VGroup()
+        fl = VGroup()
+        self.add(wr)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
-        for m in (fm, frd, fl, wr):
-            m.clear_updaters()
         self.play(FadeOut(VGroup(fm, frd, fl, cells, rd)), run_time=0.6)
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(t, font=FONT, font_size=30, color=c) for t, c in [
             ("Stokes:  ∬_S (curl F) · n dS = ∮_∂S F · dr", GOLD),
             ("F = (−y, x, 0):  curl F = (0, 0, 2)", CURL_C),
             ("mọi màng có biên là vòng tròn: 2π", FILM_C),
-            ("chỉ biên ∂S quyết định, không phải hình dạng S", WHITE)]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
+            ("chỉ biên ∂S quyết định, không phải hình dạng S", WHITE),
+            ("nghiêng α: 2π cos α;  đổi chiều biên thì đổi dấu", spectral(0.85))]]).arrange(DOWN, buff=0.42, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -2.6, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
         self.wait(13.0)
