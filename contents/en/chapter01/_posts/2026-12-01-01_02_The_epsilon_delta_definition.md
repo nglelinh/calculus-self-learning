@@ -105,7 +105,7 @@ Suppose the limit were $L$. Take $\varepsilon=1$. For any $\delta>0$ the points 
 
 ## Short video
 
-{% include reel.html src="epsilon-delta-game.mp4" caption="The ε–δ game for x² at 2: each round ε shrinks and δ follows; for a jump no δ wins (silent video, about 2 minutes)." %}
+{% include reel.html src="epsilon-delta-game.mp4" caption="The ε–δ game for x² at 2: each round ε shrinks and δ follows; for a jump no δ wins; a function with a hole (x² − 4)/(x − 2) that still has limit 4, the squeezed oscillation 4 + 2(x − 2) sin(1/(x − 2)) with δ = ε/2, the undamped oscillation 4 + sin(1/(x − 2)) with no limit, and a written proof with δ = min(1, ε/5) (silent video, about 3 minutes 11 seconds)." %}
 
 ## Applications
 

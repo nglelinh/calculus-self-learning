@@ -105,7 +105,7 @@ Giả sử giới hạn là $L$. Chọn $\varepsilon=1$. Với mọi $\delta>0$,
 
 ## Video ngắn
 
-{% include reel.html src="epsilon-delta-game.mp4" caption="Trò chơi ε–δ với x² tại 2: mỗi vòng ε nhỏ hơn, δ co theo; hàm nhảy thì không δ nào thắng (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="epsilon-delta-game.mp4" caption="Trò chơi ε–δ với x² tại 2: mỗi vòng ε nhỏ hơn, δ co theo; hàm nhảy thì không δ nào thắng; hàm có lỗ thủng (x² − 4)/(x − 2) vẫn có giới hạn 4, dao động bị kẹp 4 + 2(x − 2) sin(1/(x − 2)) với δ = ε/2, dao động không tắt 4 + sin(1/(x − 2)) không có giới hạn, và chứng minh bằng chữ với δ = min(1, ε/5) (video không lời, khoảng 3 phút 11 giây)." %}
 
 ## Ứng dụng
 

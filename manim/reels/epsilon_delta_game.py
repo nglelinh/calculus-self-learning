@@ -30,6 +30,15 @@ for e in ROUNDS:
     xs = np.linspace(A - d, A + d, 20001)[1:-1]
     assert np.all(np.abs(xs ** 2 - L) < e) and d < 2 - np.sqrt(4 - e) + 1e-12
 assert abs(ROUNDS[-1] / best_delta(ROUNDS[-1]) - 4.0) < 0.02
+_d = np.concatenate([-np.geomspace(1e-4, 1, 4000), np.geomspace(1e-4, 1, 4000)])
+assert np.all(np.abs(2 * _d * np.sin(1 / _d)) <= 2 * np.abs(_d))            # dao động bị kẹp: δ = ε/2 thắng
+assert abs(np.sqrt(4.05) - 2 - 0.01246) < 1e-5 and min(1, 0.05 / 5) < np.sqrt(4.05) - 2           # δ = min(1, ε/5) an toàn
+_xs = np.linspace(1.0, 3.0, 20001)
+assert np.all(np.abs(_xs + 2) <= 5 + 1e-12)                                                          # |x − 2| ≤ 1 ⇒ |x + 2| ≤ 5
+for _dd in (0.2, 0.05, 0.01):                                               # 4 + sin(1/d): trong mọi δ có điểm f = 5
+    _k = int(np.ceil((1 / _dd - np.pi / 2) / (2 * np.pi))) + 1
+    _x = 1 / (np.pi / 2 + 2 * np.pi * _k)
+    assert 0 < _x < _dd and abs(np.sin(1 / _x) - 1) < 1e-9
 
 
 class EpsilonDeltaGame(Scene):
@@ -55,8 +64,28 @@ class EpsilonDeltaGame(Scene):
         wx = lambda: 2.0 * z.get_value()
         wy = lambda: 5.0 * z.get_value()
 
+        FN = {"A": "sq", "B": "sq"}
+        mixv = ValueTracker(0.0)       # chuyển dần từ hàm FN["A"] sang FN["B"]
+
+        def base(k, x):
+            x = np.asarray(x, dtype=float)
+            d = x - A
+            ds = np.where(np.abs(d) < 1e-9, 1e-9, d)
+            if k == "sq":
+                return x ** 2 + mo.get_value() * (x >= A)
+            if k == "hole":
+                return x + 2
+            if k == "wig":
+                return 4 + 2 * d * np.sin(1 / ds)
+            return 4 + np.sin(1 / ds)
+
         def f(x):
-            return x ** 2 + mo.get_value() * (np.asarray(x) >= A)
+            m = mixv.get_value()
+            if m <= 0:
+                return base(FN["A"], x)
+            if m >= 1:
+                return base(FN["B"], x)
+            return (1 - m) * base(FN["A"], x) + m * base(FN["B"], x)
 
         def S(x, y):
             return np.array([(x - A) / wx() * HW, PY + (y - L) / wy() * HH, 0.0])
@@ -84,7 +113,7 @@ class EpsilonDeltaGame(Scene):
             return m
 
         def curve_m():
-            xs = np.linspace(A - wx(), A + wx(), 500)
+            xs = np.linspace(A - wx(), A + wx(), 500 if FN["A"] == FN["B"] == "sq" else 3000)
             ys = f(xs)
             ok = np.abs(ys - L) <= wy()
             if mo.get_value() > 0:          # tách tại điểm nhảy
@@ -277,6 +306,74 @@ class EpsilonDeltaGame(Scene):
         self.swap("Không có δ nào thắng:\nhàm này không có giới hạn tại 2", color=RED)
         self.wait(3.0)
 
+        def switch(k, zz, rt=2.5):
+            FN["A"], FN["B"] = FN["B"], k
+            mixv.set_value(0.0)
+            self.play(mixv.animate.set_value(1.0), z.animate.set_value(zz), run_time=rt)
+            FN["A"] = k
+            mixv.set_value(0.0)
+
+        def sweep_both(rt=2.4):
+            self.play(sw.animate.set_value(-1.0), run_time=rt / 2, rate_func=linear)
+            self.play(sw.animate.set_value(1.0), run_time=rt / 2, rate_func=linear)
+
+        # ---------- lỗ thủng: giới hạn không cần f(2) ----------
+        self.beat("hole")
+        self.swap("f(x) = (x² − 4)/(x − 2): không xác định tại 2,\nnhưng bằng x + 2 ở mọi chỗ khác", color=OK_C)
+        self.play(sw.animate.set_value(0.0), dl.animate.set_value(0.0), eps.animate.set_value(0.0), run_time=0.8)
+        switch("hole", 0.5)
+        self.play(eps.animate.set_value(1.0), run_time=1.2)
+        self.play(dl.animate.set_value(1.0), run_time=1.2)
+        sweep_both()
+        self.swap("Độ dốc 1 nên δ = ε là thắng. Giới hạn vẫn là 4,\ndù f(2) không tồn tại (chấm rỗng)", color=OK_C)
+        self.play(eps.animate.set_value(0.3), dl.animate.set_value(0.3), run_time=1.5)
+        sweep_both(2.0)
+        self.wait(2.5)
+
+        # ---------- dao động nhưng bị kẹp ----------
+        self.beat("wiggle")
+        self.swap("f(x) = 4 + 2(x − 2) sin(1/(x − 2)): dao động vô hạn\nlần gần 2, nhưng |f(x) − 4| ≤ 2|x − 2|", color=spectral(0.8))
+        self.play(sw.animate.set_value(0.0), dl.animate.set_value(0.0), eps.animate.set_value(0.0), run_time=0.8)
+        switch("wig", 0.3, rt=3.0)
+        self.play(eps.animate.set_value(0.6), run_time=1.2)
+        self.play(dl.animate.set_value(0.3), run_time=1.2)
+        sweep_both()
+        self.swap("Chọn δ = ε/2 thì luôn thắng, dù đồ thị\nlượn sóng dày đặc: giới hạn bằng 4", color=spectral(0.8))
+        self.play(sw.animate.set_value(0.0), eps.animate.set_value(0.2), dl.animate.set_value(0.1), z.animate.set_value(0.1), run_time=2.0)
+        sweep_both(2.0)
+        self.wait(2.5)
+
+        # ---------- dao động không tắt: không có giới hạn ----------
+        self.beat("osc")
+        self.swap("f(x) = 4 + sin(1/(x − 2)): dao động giữa 3 và 5\nmãi mãi, càng gần 2 càng nhanh", color=ROSE)
+        self.play(sw.animate.set_value(0.0), dl.animate.set_value(0.0), eps.animate.set_value(0.0), run_time=0.8)
+        switch("osc", 0.3, rt=3.0)
+        self.play(eps.animate.set_value(0.5), run_time=1.2)
+        for d in (0.2, 0.05):
+            self.play(dl.animate.set_value(d), run_time=1.2)
+            sweep_both(2.0)
+        self.swap("ε = 0.5: δ nhỏ đến đâu cũng chứa chỗ f = 5\nvà f = 3. Không có giới hạn tại 2", color=ROSE)
+        self.wait(3.0)
+        self.play(sw.animate.set_value(0.0), dl.animate.set_value(0.0), eps.animate.set_value(0.0), run_time=0.8)
+        switch("sq", 0.4, rt=1.5)
+
+        # ---------- chứng minh bằng chữ: δ = min(1, ε/5) ----------
+        self.beat("proof")
+        self.swap("Không cần vẽ cũng thắng được: tìm δ cho x² tại 2\nbằng một công thức dùng cho mọi ε", color=OK_C)
+        pf = VGroup(*[Text(s_, font=FONT, font_size=27, color=c_) for s_, c_ in [
+            ("|x² − 4| = |x − 2| · |x + 2|", WHITE),
+            ("nếu |x − 2| < 1 thì 1 < x < 3, nên |x + 2| < 5", DEL_C),
+            ("⇒ |x² − 4| < 5 |x − 2|", WHITE),
+            ("chọn δ = min(1, ε/5):  |x² − 4| < 5δ ≤ ε", EPS_C),
+            ("ε = 0.05 ⇒ δ = 0.01  (tốt nhất ≈ 0.01246)", OK_C)]]).arrange(DOWN, buff=0.26, aligned_edge=LEFT)
+        fitw(pf, 8.0).move_to([0, -5.1, 0])
+        for l in pf:
+            self.play(FadeIn(l, shift=RIGHT * 0.2), run_time=0.5)
+            self.wait(1.1)
+        self.swap("δ không cần tốt nhất, chỉ cần đủ nhỏ.\nMột công thức thắng mọi ε: đó là một chứng minh", color=OK_C)
+        self.wait(3.5)
+        self.play(FadeOut(pf), run_time=0.5)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt: luật của trò chơi", color=GOLD)
@@ -287,7 +384,8 @@ class EpsilonDeltaGame(Scene):
             ("lim f(x) = L khi x → a nghĩa là:", WHITE),
             ("với mọi ε > 0 có δ > 0 sao cho", EPS_C),
             ("0 < |x − a| < δ  ⇒  |f(x) − L| < ε", DEL_C),
-            ("với x² tại 2: δ = √(4 + ε) − 2 thắng mọi ε", OK_C)]]).arrange(DOWN, buff=0.32, aligned_edge=LEFT)
+            ("với x² tại 2: δ = √(4 + ε) − 2 thắng mọi ε", OK_C),
+            ("f(a) không cần tồn tại; dao động không tắt thì không có giới hạn", ROSE)]]).arrange(DOWN, buff=0.32, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -5.1, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(5.0)

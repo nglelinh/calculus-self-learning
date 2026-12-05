@@ -27,9 +27,22 @@ BEATS = [
     (86.5, "jump",
      "Giờ đổi sang một hàm nhảy lên một đơn vị tại x bằng hai. Với ép xi lon bằng không phẩy năm, "
      "đen ta nhỏ đến mấy thì nhánh bên phải vẫn nằm ngoài dải. Không đen ta nào thắng, nên hàm này không có giới hạn tại hai."),
-    (111.8, "summary",
+    (111.8, "hole",
+     "Thử hàm x bình trừ bốn, chia x trừ hai. Nó không xác định tại hai, nhưng ở mọi chỗ khác bằng x cộng hai. "
+     "Độ dốc bằng một, nên chọn đen ta bằng ép xi lon là thắng. Giới hạn vẫn là bốn, dù f của hai không tồn tại."),
+    (126.9, "wiggle",
+     "Hàm bốn cộng hai nhân x trừ hai nhân sin của một chia x trừ hai dao động vô hạn lần gần hai. "
+     "Nhưng nó luôn bị kẹp: cách bốn không quá hai lần khoảng cách từ x tới hai. Chọn đen ta bằng nửa ép xi lon là luôn thắng, nên giới hạn bằng bốn."),
+    (143.0, "osc",
+     "Còn hàm bốn cộng sin của một chia x trừ hai thì dao động giữa ba và năm mãi mãi, càng gần hai càng nhanh. "
+     "Với ép xi lon bằng không phẩy năm, đen ta nhỏ đến đâu cũng chứa chỗ f bằng năm và chỗ f bằng ba. Không có giới hạn tại hai."),
+    (160.7, "proof",
+     "Thật ra không cần vẽ cũng thắng được, bằng một công thức dùng cho mọi ép-xi-lon. x bình trừ bốn bằng x trừ hai nhân x cộng hai. "
+     "Nếu x cách hai chưa tới một thì x cộng hai nhỏ hơn năm. Vậy chọn đen-ta bằng số nhỏ hơn giữa một và ép-xi-lon chia năm là luôn thắng. "
+     "Với ép-xi-lon bằng không phẩy không năm, đen-ta bằng không phẩy không một, nhỏ hơn mức tốt nhất một chút nhưng vẫn đủ. Một công thức thắng mọi ép-xi-lon, đó chính là một chứng minh."),
+    (173.7, "summary",
      "Tóm lại: giới hạn bằng L nghĩa là với mọi ép xi lon dương, luôn có đen ta dương, "
-     "sao cho x cách a dưới đen ta thì f của x cách L dưới ép xi lon."),
-    (122.3, "puzzle",
+     "sao cho x cách a dưới đen ta thì f của x cách L dưới ép xi lon. f tại a không cần tồn tại, còn dao động không tắt thì không có giới hạn."),
+    (184.2, "puzzle",
      "Đố bạn: với f của x bằng ba x cộng một tại a bằng một, nên chọn đen ta theo ép xi lon thế nào? Để lại đáp án nhé."),
 ]

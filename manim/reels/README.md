@@ -19,7 +19,7 @@ Khoá API ở `~/.config/gemini/tts.env` trên máy dựng: không in, không co
 | file | Scene | video | bài |
 |---|---|---|---|
 | `unit_circle_trig.py` | `UnitCircleTrig` | `unit-circle-trig.mp4` (3:01, không lời) | 00_03 |
-| `epsilon_delta_game.py` | `EpsilonDeltaGame` | `epsilon-delta-game.mp4` (2:09, không lời) | 01_02 |
+| `epsilon_delta_game.py` | `EpsilonDeltaGame` | `epsilon-delta-game.mp4` (3:11, không lời) | 01_02 |
 
 Dựng nhanh trên sg1 (12 nhân): `render_chunks.sh` dựng song song theo đoạn hoạt cảnh (`manim -n`) rồi nối không mã hoá lại;
 ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 6`. Nén: `BLOOM_VF`, `-crf 24 -preset medium`.
