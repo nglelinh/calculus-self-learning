@@ -41,7 +41,7 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `why_sin_prime_is_cos.py` | `WhySinPrimeIsCos` | `why-sin-prime-is-cos.mp4` (3:11, không lời) | 02_02 |
 | `optimal_can.py` | `OptimalCan` | `optimal-can.mp4` (3:12, không lời) | 03_04 |
 | `mean_value_theorem.py` | `MeanValueTheorem` | `mean-value-theorem.mp4` (3:05, không lời) | 02_05 |
-| `squeeze_sinx_over_x.py` | `SqueezeSinxOverX` | `squeeze-sinx-over-x.mp4` (2:02, không lời) | 01_04 |
+| `squeeze_sinx_over_x.py` | `SqueezeSinxOverX` | `squeeze-sinx-over-x.mp4` (3:10, không lời) | 01_04 |
 | `graph_transform.py` | `GraphTransform` | `graph-transform.mp4` (3:08, không lời) | 00_02 |
 | `fundamental_theorem.py` | `FundamentalTheorem` | `fundamental-theorem.mp4` (3:02, không lời) | 04_03 |
 | `integration_by_parts_picture.py` | `IntegrationByPartsPicture` | `integration-by-parts-picture.mp4` (3:06, không lời) | 05_02 |

@@ -18,6 +18,20 @@ xs = np.linspace(1e-4, 1.5, 400)
 assert np.all(np.sin(xs) < xs) and np.all(xs < np.tan(xs))
 assert np.all(np.cos(xs) < np.sin(xs) / xs) and np.all(np.sin(xs) / xs < 1)
 assert abs(np.sin(0.01) / 0.01 - 0.99998) < 1e-5
+_w = np.geomspace(1e-4, 1, 5000)
+assert np.all(np.abs(_w * np.sin(1 / _w)) <= _w)                                    # −|x| ≤ x sin(1/x) ≤ |x|
+for _x, _v in ((0.5, 0.4897), (0.1, 0.49958), (0.01, 0.4999958)):
+    assert abs((1 - np.cos(_x)) / _x ** 2 - _v) < 1e-4
+    assert abs((np.sin(_x) / _x) ** 2 / (1 + np.cos(_x)) - (1 - np.cos(_x)) / _x ** 2) < 1e-12
+_big = np.linspace(1, 30, 3000)
+assert np.all(np.abs(np.sin(_big) / _big) <= 1 / _big)
+for _x in (0.5, 0.1, 0.01):
+    assert abs((_x - np.sin(_x)) / (_x ** 3 / 6) - 1) < 0.013
+
+
+for _x, _v in ((0.5, 1.0926), (0.1, 1.00335), (0.01, 1.0000333)):
+    assert abs(np.tan(_x) / _x - _v) < 1e-4 * _v
+assert np.tan(1.15) / 1.15 < 2.0 and np.all(np.sin(xs) / xs < np.tan(xs) / xs)
 
 
 def U(x, y):
@@ -192,18 +206,139 @@ class SqueezeSinxOverX(Scene):
         self.wait(2.0)
         self.play(FadeOut(dro), run_time=0.4)
 
-        # ---------- tóm tắt + câu đố ----------
-        self.beat("summary")
+        # ---------- kẹp một hàm dao động: x sin(1/x) ----------
+        self.beat("wiggle")
         for m in (gm, bs, sinc, dots, ro):
             m.clear_updaters()
         self.play(FadeOut(VGroup(gm, bs, sinc, dots, ro, gax, cosc, one, leg, axes, arc, lbl1)), run_time=0.7)
+        W_C = spectral(0.8)
+        self.swap("Định lý kẹp dùng được cả với hàm dao động\nđiên loạn: f(x) = x · sin(1/x)", color=W_C)
+
+        def H(x, y):
+            return np.array([3.6 * x, -1.2 + 2.4 * y, 0.0])
+        hax = VGroup(Line(H(-1.05, 0), H(1.05, 0), color=DIM, stroke_width=1.3), Line(H(0, -1.05), H(0, 1.05), color=DIM, stroke_width=1.3),
+                     Text("1", font=FONT, font_size=20, color=DIM).move_to(H(1, 0) + DOWN * 0.25),
+                     Text("−1", font=FONT, font_size=20, color=DIM).move_to(H(-1, 0) + DOWN * 0.25))
+        bnd = VGroup(Line(H(-1, 1), H(0, 0), color=RED, stroke_width=2.2), Line(H(0, 0), H(1, 1), color=RED, stroke_width=2.2),
+                     Line(H(-1, -1), H(0, 0), color=BLUE, stroke_width=2.2), Line(H(0, 0), H(1, -1), color=BLUE, stroke_width=2.2))
+        blab = VGroup(Text("|x|", font=FONT, font_size=22, color=RED).move_to(H(0.85, 1.0) + UP * 0.1 + LEFT * 0.5),
+                      Text("−|x|", font=FONT, font_size=22, color=BLUE).move_to(H(0.85, -1.0) + DOWN * 0.1 + LEFT * 0.5))
+        wx = np.geomspace(0.003, 1, 2500)
+        wig = VGroup(VMobject().set_points_as_corners([H(v, v * np.sin(1 / v)) for v in wx]).set_stroke(GOLD, 2.4),
+                     VMobject().set_points_as_corners([H(-v, v * np.sin(1 / v)) for v in wx]).set_stroke(GOLD, 2.4))
+        self.play(FadeIn(hax), Create(bnd), FadeIn(blab), run_time=1.2)
+        self.play(Create(wig), run_time=3.0)
+        xt = ValueTracker(0.0)
+        wd = always_redraw(lambda: glow_dot(H(10 ** xt.get_value(), 10 ** xt.get_value() * np.sin(10 ** -xt.get_value())), color=GOLD, radius=0.05))
+        wro = always_redraw(lambda: fitw(Text(f"x = {10 ** xt.get_value():.3f}:   −{10 ** xt.get_value():.3f} ≤ f(x) = "
+                                              f"{10 ** xt.get_value() * np.sin(10 ** -xt.get_value()):+.4f} ≤ {10 ** xt.get_value():.3f}",
+                                              font=FONT, font_size=23, color=W_C), 8.2).move_to([0, 2.3, 0]))
+        self.add(wd, wro)
+        self.play(xt.animate.set_value(-2.0), run_time=6.0, rate_func=linear)
+        wd.clear_updaters()
+        wro.clear_updaters()
+        self.swap("sin(1/x) không có giới hạn, nhưng hai đầu kẹp\n±|x| cùng về 0, nên x · sin(1/x) → 0", color=GOLD)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(hax, bnd, blab, wig, wd, wro)), run_time=0.6)
+
+        # ---------- dùng kết quả: (1 − cos x)/x² → 1/2 ----------
+        self.beat("cosine")
+        self.swap("Dùng kết quả vừa có: (1 − cos x) / x²\ntiến về đâu khi x → 0?", color=BLUE)
+        cl = VGroup(*[Text(s, font=FONT, font_size=28, color=c) for s, c in [
+            ("(1 − cos x) / x²  =  sin²x / (x²(1 + cos x))", WHITE),
+            ("=  (sin x / x)²  ·  1 / (1 + cos x)", spectral(0.55)),
+            ("→  1²  ·  1/2  =  1/2", GOLD)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
+        fitw(cl, 8.0).move_to([0, 2.0, 0])
+        for l in cl:
+            self.play(FadeIn(l, shift=RIGHT * 0.2), run_time=0.7)
+            self.wait(1.5)
+        tb = VGroup(*[Text(s, font=FONT, font_size=26, color=c) for s, c in [
+            ("x = 0.5:   (1 − cos x)/x² = 0.48971", WHITE),
+            ("x = 0.1:   0.49958", WHITE),
+            ("x = 0.01:  0.4999958", GOLD)]]).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+        fitw(tb, 7.5).move_to([0, -2.2, 0])
+        self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.1) for l in tb], lag_ratio=0.6), run_time=2.5)
+        self.swap("Nhân liên hợp 1 + cos x để đưa về sin x / x:\n1 − cos x ≈ x²/2 khi x nhỏ", color=BLUE)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(cl, tb)), run_time=0.6)
+
+        # ---------- kẹp ở vô cùng ----------
+        self.beat("infinity")
+        self.swap("Kẹp cả khi x → ∞: −1/x ≤ sin x / x ≤ 1/x,\nhai đầu kẹp cùng về 0", color=W_C)
+
+        def I(x, y):
+            return np.array([-3.6 + (x - 0.5) / 29.5 * 7.2, -1.6 + y * 3.2, 0.0])
+        iax = VGroup(Line(I(0.5, 0), I(30.5, 0), color=DIM, stroke_width=1.3), Line(I(0.5, -0.3), I(0.5, 1.05), color=DIM, stroke_width=1.3),
+                     *[Text(str(v), font=FONT, font_size=20, color=DIM).move_to(I(v, 0) + DOWN * 0.25) for v in (10, 20, 30)],
+                     Text("1", font=FONT, font_size=20, color=DIM).move_to(I(0.5, 1) + LEFT * 0.25))
+        xi = np.linspace(1, 30, 900)
+        up = VMobject().set_points_smoothly([I(v, 1 / v) for v in xi]).set_stroke(RED, 2.2)
+        dn = VMobject().set_points_as_corners([I(v, -1 / v) for v in xi if 1 / v <= 0.3]).set_stroke(BLUE, 2.2)
+        sc = VMobject().set_points_as_corners([I(v, np.sin(v) / v) for v in np.linspace(0.5, 30, 1500)]).set_stroke(GOLD, 2.8)
+        self.play(FadeIn(iax), Create(up), Create(dn), run_time=1.2)
+        self.play(Create(sc), run_time=4.0, rate_func=linear)
+        iro = Text("x = 30:   |sin x / x| ≤ 1/30 ≈ 0.033", font=FONT, font_size=26, color=W_C).move_to([0, 2.4, 0])
+        self.play(FadeIn(iro), run_time=0.5)
+        self.swap("Sóng sin x / x tắt dần, kẹt trong ống ±1/x:\nlim sin x / x = 0 khi x → ∞, khác hẳn khi x → 0", color=GOLD)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(iax, up, dn, sc, iro)), run_time=0.6)
+
+        # ---------- sin x ≈ x sai bao nhiêu ----------
+        self.beat("error")
+        self.swap("sin x ≈ x khi x nhỏ. Sai bao nhiêu?\nSo x − sin x với x³/6", color=TRI_C)
+        rows = [("x", "sin x", "x − sin x", "x³/6")]
+        for v in (0.5, 0.1, 0.01):
+            rows.append((f"{v}", f"{np.sin(v):.7f}", f"{v - np.sin(v):.3e}", f"{v ** 3 / 6:.3e}"))
+        cells = VGroup(*[Text(s_, font=FONT, font_size=25, color=(DIM if i == 0 else (GOLD if j >= 2 else WHITE)))
+                         for i, r in enumerate(rows) for j, s_ in enumerate(r)])
+        cells.arrange_in_grid(rows=4, cols=4, buff=(0.5, 0.35))
+        fitw(cells, 8.0).move_to([0, 0.6, 0])
+        self.play(FadeIn(cells[:4]), run_time=0.5)
+        for i in range(1, 4):
+            self.play(FadeIn(cells[4 * i: 4 * i + 4], shift=UP * 0.1), run_time=0.7)
+            self.wait(1.3)
+        self.swap("Sai số ≈ x³/6: góc 0.1 rad (5.7°) chỉ sai 0.00017.\nVì thế con lắc dao động nhỏ dùng sin θ ≈ θ", color=GOLD)
+        self.wait(5.0)
+        self.play(FadeOut(cells), run_time=0.6)
+
+        # ---------- hệ quả: tan x / x và sin 5x / sin 2x ----------
+        self.beat("tanx")
+        T_C = spectral(0.9)
+        self.swap("Hệ quả: tan x / x = (sin x / x) · 1 / cos x\n→ 1 · 1 = 1 khi x → 0", color=T_C)
+
+        def K(x, y):
+            return np.array([3.0 * x, -3.5 + (y - 0.5) * 2.667, 0.0])
+        kax = VGroup(Line(K(-1.2, 0.5), K(1.2, 0.5), color=DIM, stroke_width=1.3), Line(K(0, 0.5), K(0, 2.05), color=DIM, stroke_width=1.3),
+                     DashedLine(K(-1.2, 1), K(1.2, 1), dash_length=0.08, color=DIM, stroke_width=1.3),
+                     Text("1", font=FONT, font_size=20, color=DIM).move_to(K(0, 1) + LEFT * 0.25 + UP * 0.15))
+        kx = np.concatenate([np.linspace(-1.15, -0.01, 200), np.linspace(0.01, 1.15, 200)])
+        ks = VMobject().set_points_smoothly([K(v, np.sin(v) / v) for v in kx[:200]] + [K(v, np.sin(v) / v) for v in kx[200:]]).set_stroke(GOLD, 2.8)
+        kt = VMobject().set_points_smoothly([K(v, np.tan(v) / v) for v in kx[:200]] + [K(v, np.tan(v) / v) for v in kx[200:]]).set_stroke(T_C, 2.8)
+        klab = VGroup(Text("sin x / x", font=FONT, font_size=22, color=GOLD).move_to(K(1.0, 0.72)),
+                      Text("tan x / x", font=FONT, font_size=22, color=T_C).move_to(K(0.62, 1.85)))
+        self.play(FadeIn(kax), Create(ks), Create(kt), FadeIn(klab), run_time=2.0)
+        kv = VGroup(*[Text(s_, font=FONT, font_size=25, color=c_) for s_, c_ in [
+            ("x = 0.5:  tan x / x = 1.0926", WHITE), ("x = 0.1:  1.00335", WHITE), ("x = 0.01:  1.0000333", GOLD)]]).arrange(DOWN, buff=0.22, aligned_edge=LEFT)
+        fitw(kv, 7.5).move_to([0, 2.2, 0])
+        self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.1) for l in kv], lag_ratio=0.6), run_time=2.0)
+        self.play(flash(K(0, 1), color=GOLD, r_max=0.6), run_time=0.7)
+        self.wait(2.0)
+        self.swap("Hai đường cùng chạm 1 tại x = 0: sin x / x từ dưới,\ntan x / x từ trên, số 1 nằm kẹp ở giữa", color=T_C)
+        self.wait(4.0)
+        k2 = kv
+        self.play(FadeOut(VGroup(kax, ks, kt, klab, k2)), run_time=0.6)
+
+        # ---------- tóm tắt + câu đố ----------
+        self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(s, font=FONT, font_size=29, color=c) for s, c in [
             ("sin x / 2  <  x / 2  <  tan x / 2", WHITE),
             ("⇒  cos x  <  sin x / x  <  1", spectral(0.55)),
             ("cos x → 1 khi x → 0", BLUE),
             ("định lý kẹp:  lim sin x / x = 1  (x → 0)", GOLD),
-            ("x đo bằng radian", DIM)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
+            ("x đo bằng radian;  sin x ≈ x, sai cỡ x³/6", DIM),
+            ("kẹp cũng cho x sin(1/x) → 0 và sin x / x → 0 khi x → ∞", W_C),
+            ("hệ quả: tan x / x → 1", spectral(0.9))]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, 1.0, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(10.0)

@@ -110,7 +110,7 @@ Equivalences as $x\to0$ that follow from the above:
 
 ## Short video
 
-{% include reel.html src="squeeze-sinx-over-x.mp4" caption="Squeezing sin x / x: three nested areas on the unit circle give cos x < sin x / x < 1, and both ends of the squeeze go to 1 as x → 0 (silent video, about 2 minutes)." %}
+{% include reel.html src="squeeze-sinx-over-x.mp4" caption="Squeezing sin x / x: three nested areas on the unit circle give cos x < sin x / x < 1, and both ends of the squeeze go to 1 as x → 0; squeezing the wild oscillation x · sin(1/x), using the result to get (1 − cos x)/x² → 1/2, squeezing at infinity sin x / x → 0, the error of sin x ≈ x being about x³/6, and the corollary tan x / x → 1 (silent video, about 3 minutes 10 seconds)." %}
 
 ## Applications
 

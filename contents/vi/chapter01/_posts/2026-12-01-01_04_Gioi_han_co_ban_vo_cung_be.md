@@ -110,7 +110,7 @@ Các tương đương khi $x\to0$ suy ra từ phần trên:
 
 ## Video ngắn
 
-{% include reel.html src="squeeze-sinx-over-x.mp4" caption="Kẹp sin x / x: ba diện tích trên đường tròn đơn vị lồng nhau cho cos x < sin x / x < 1, cả hai đầu kẹp cùng về 1 khi x → 0 (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="squeeze-sinx-over-x.mp4" caption="Kẹp sin x / x: ba diện tích trên đường tròn đơn vị lồng nhau cho cos x < sin x / x < 1, cả hai đầu kẹp cùng về 1 khi x → 0; kẹp hàm dao động x · sin(1/x), dùng kết quả để có (1 − cos x)/x² → 1/2, kẹp ở vô cùng sin x / x → 0, sai số sin x ≈ x cỡ x³/6, và hệ quả tan x / x → 1 (video không lời, khoảng 3 phút 10 giây)." %}
 
 ## Ứng dụng
 
