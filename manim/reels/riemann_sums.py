@@ -45,6 +45,27 @@ for n in (4, 64, 2048):
 assert 4 / 4000 - 4 / (3 * 4000 ** 2) < 1e-3 < 4 / 3999 - 4 / (3 * 3999 ** 2)   # câu đố: n = 4000
 
 
+def tsum(n):
+    return (rsum(n, "L") + rsum(n, "R")) / 2
+
+
+for n in (4, 8, 16):
+    assert abs(tsum(n) - EXACT - 4 / (3 * n * n)) < 1e-12                  # hình thang: sai +4/(3n²)
+    assert abs((2 * rsum(n, "M") + tsum(n)) / 3 - EXACT) < 1e-12            # Simpson đúng tuyệt đối với x²
+    assert abs(rsum(n, "R") - 4 / 3 * (1 + 1 / n) * (2 + 1 / n)) < 1e-12
+assert abs(rsum(8, "M") - 2 - 0.65625) < 1e-12                               # x² − 1, tổng giữa n = 8
+RNG = np.random.default_rng(7)
+TAGS = {n: RNG.random(n) for n in (4, 16, 64, 256)}
+
+
+def tag_sum(n):
+    x = (np.arange(n) + TAGS[n]) * 2 / n
+    return float(np.sum(f(x)) * 2 / n)
+
+
+assert abs(tag_sum(256) - EXACT) < 0.02 and all(rsum(n, "L") <= tag_sum(n) <= rsum(n, "R") for n in TAGS)
+
+
 def P(x, y):
     return np.array([OX + x * SX, OY + y * SY, 0.0])
 
@@ -255,16 +276,119 @@ class RiemannSums(Scene):
         self.swap("n = 4 đã sai chưa tới 0.042;\nn = 64: chỉ 0.00016", color=M_C)
         self.wait(4.0)
 
+        # ---------- hình thang và Simpson ----------
+        self.beat("trap")
+        T_C = spectral(0.75)
+        st["M"].update(on=False)
+        self.play(FadeOut(VGroup(chart, exact_line, exact_lab, chart_lines, ro)), run_time=0.8)
+        self.remove(chart_lines, ro)
+        self.swap("Nối các điểm trên đồ thị bằng đoạn thẳng:\nhình thang = (tổng trái + tổng phải) / 2", color=T_C)
+
+        def trap(n):
+            xs = np.linspace(0, 2, n + 1)
+            g = VGroup(Polygon(P(0, 0), *[P(x, f(x)) for x in xs], P(2, 0), stroke_color=T_C, stroke_width=2, fill_color=T_C, fill_opacity=0.35))
+            g.add(*[Line(P(x, 0), P(x, f(x)), color=T_C, stroke_width=1.2).set_opacity(0.6) for x in xs[1:-1]])
+            return g
+
+        def tro(n):
+            return VGroup(Text(f"n = {n}:  hình thang = {tsum(n):.4f}", font=FONT, font_size=27, color=T_C),
+                          Text(f"sai {tsum(n) - EXACT:+.4f} = +4/(3n²)", font=FONT, font_size=24, color=DIM)).arrange(DOWN, buff=0.15).move_to([0, -1.6, 0])
+        tp, tr_ = trap(4), tro(4)
+        self.play(FadeIn(tp), FadeIn(tr_), run_time=1.0)
+        self.wait(2.5)
+        for n in (8, 16):
+            ntp, ntr = trap(n), tro(n)
+            self.play(Transform(tp, ntp), FadeTransform(tr_, ntr), run_time=1.2)
+            tr_ = ntr
+            self.wait(1.5)
+        self.swap("Sai số hình thang +4/(3n²), tổng giữa −2/(3n²):\ngấp đôi và ngược dấu", color=T_C)
+        self.wait(3.5)
+        simp = VGroup(Text("Simpson = (2 × giữa + hình thang) / 3", font=FONT, font_size=27, color=GOLD),
+                      Text("n = 4:  (2 × 2.625 + 2.75) / 3 = 8/3 đúng tuyệt đối", font=FONT, font_size=24, color=GOLD)).arrange(DOWN, buff=0.15)
+        fitw(simp, 8.0).move_to([0, -3.3, 0])
+        self.swap("Trộn cho hai sai số triệt tiêu nhau:\nquy tắc Simpson", color=GOLD)
+        self.play(FadeIn(simp, shift=UP * 0.1), run_time=0.8)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(tp, tr_, simp)), run_time=0.6)
+
+        # ---------- tính đúng giới hạn bằng đại số ----------
+        self.beat("algebra")
+        self.swap("Tính đúng giới hạn: tổng phải với n hình,\nchiều cao (2k/n)², bề rộng 2/n", color=R_C)
+        st["R"].update(on=True, old=8, new=8)
+        steps = VGroup(*[Text(s, font=FONT, font_size=27, color=c) for s, c in [
+            ("Rₙ = Σ (2k/n)² · (2/n),  k = 1 … n", WHITE),
+            ("   = (8/n³) · (1² + 2² + … + n²)", WHITE),
+            ("   = (8/n³) · n(n + 1)(2n + 1) / 6", WHITE),
+            ("   = (4/3)(1 + 1/n)(2 + 1/n)", R_C),
+            ("n → ∞:  (4/3) · 1 · 2 = 8/3", GOLD)]]).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+        fitw(steps, 8.0).move_to([0, -3.6, 0])
+        for s_ in steps:
+            self.play(FadeIn(s_, shift=RIGHT * 0.2), run_time=0.7)
+            self.wait(1.6)
+        self.swap("Kiểm tra n = 4: (4/3)(1.25)(2.25) = 3.75,\nđúng tổng phải lúc đầu", color=R_C)
+        self.play(Indicate(steps[3], color=GOLD, scale_factor=1.05), run_time=1.2)
+        self.wait(3.5)
+        st["R"].update(on=False)
+        self.play(FadeOut(steps), run_time=0.6)
+
+        # ---------- phần dưới trục tính âm ----------
+        self.beat("signed")
+        self.swap("Nếu đồ thị xuống dưới trục? f(x) = x² − 1:\nhình dưới trục có chiều cao âm, tính trừ", color=spectral(0.9))
+
+        def Q(x, y):
+            return np.array([-3.4 + 3.4 * x, -5.0 + y * 0.85, 0.0])
+        qax = VGroup(Line(Q(0, 0), Q(2.08, 0), color=DIM, stroke_width=1.6), Line(Q(0, -1.1), Q(0, 3.1), color=DIM, stroke_width=1.6),
+                     Text("2", font=FONT, font_size=22, color=DIM).move_to(Q(2, 0) + DOWN * 0.28))
+        qc = VMobject().set_points_smoothly([Q(x, x * x - 1) for x in np.linspace(0, 2, 60)]).set_stroke(CURVE_C, 3.4)
+        self.play(FadeIn(qax), Create(qc), run_time=1.2)
+        xs8 = np.linspace(0, 2, 9)
+        rects = VGroup()
+        for i in range(8):
+            h = ((xs8[i] + xs8[i + 1]) / 2) ** 2 - 1
+            c = M_C if h >= 0 else spectral(0.9)
+            rects.add(Polygon(Q(xs8[i], 0), Q(xs8[i], h), Q(xs8[i + 1], h), Q(xs8[i + 1], 0), stroke_color=c, stroke_width=1.5, fill_color=c, fill_opacity=0.5))
+        self.play(LaggedStart(*[FadeIn(r) for r in rects], lag_ratio=0.3), run_time=2.5)
+        sro = Text("tổng giữa n = 8:  0.6563     ∫₀² (x² − 1) dx = 8/3 − 2 = 2/3", font=FONT, font_size=24, color=WHITE)
+        fitw(sro, 8.2).move_to([0, -1.6, 0])
+        self.play(FadeIn(sro), run_time=0.6)
+        self.wait(3.0)
+        self.swap("Tích phân là diện tích có dấu:\nphần trên trục trừ phần dưới trục", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(qax, qc, rects, sro)), run_time=0.6)
+
+        # ---------- điểm chọn ngẫu nhiên ----------
+        self.beat("tags")
+        self.swap("Chọn chiều cao tại một điểm bất kỳ trong\nmỗi khoảng (chấm trắng), kể cả ngẫu nhiên", color=WHITE)
+
+        def tagged(n):
+            x0 = np.arange(n) * 2 / n
+            xt = x0 + TAGS[n] * 2 / n
+            g = VGroup(*[Polygon(P(a, 0), P(a, f(c)), P(a + 2 / n, f(c)), P(a + 2 / n, 0), stroke_color=L_C, stroke_width=1.2 if n > 16 else 2,
+                                 fill_color=L_C, fill_opacity=0.4) for a, c in zip(x0, xt)])
+            if n <= 16:
+                g.add(*[Dot(P(c, f(c)), radius=0.05, color=WHITE) for c in xt])
+            lab = Text(f"n = {n}:  tổng = {tag_sum(n):.4f}   (8/3 ≈ 2.6667)", font=FONT, font_size=26, color=WHITE)
+            return g, fitw(lab, 8.2).move_to([0, -1.6, 0])
+        tg, tl = tagged(4)
+        self.play(FadeIn(tg), FadeIn(tl), run_time=1.0)
+        self.wait(2.0)
+        for n in (16, 64, 256):
+            ntg, ntl = tagged(n)
+            self.play(FadeOut(tg), FadeIn(ntg), FadeTransform(tl, ntl), run_time=1.2)
+            tg, tl = ntg, ntl
+            self.wait(1.5)
+        self.swap("Cách chọn nào cũng bị kẹp giữa tổng trái và\ntổng phải, nên cùng hội tụ về 8/3", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(tg, tl)), run_time=0.6)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
-        self.play(FadeOut(VGroup(chart, exact_line, exact_lab, chart_lines, ro)), run_time=0.8)
-        self.remove(chart_lines, ro)
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("tổng Riemann = Σ f(xᵢ*) · Δx,  Δx = (b − a)/n", WHITE),
             ("x² tăng: tổng trái < diện tích < tổng phải", L_C),
             ("phải − trái = (f(b) − f(a)) · Δx = 8/n → 0", R_C),
-            ("sai số tổng giữa = 2/(3n²)", M_C),
+            ("sai số tổng giữa = 2/(3n²); hình thang 4/(3n²); Simpson 0", M_C),
             ("diện tích = ∫₀² x² dx = 8/3 ≈ 2.6667", GOLD)]]).arrange(DOWN, buff=0.34, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -3.9, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=4.0)

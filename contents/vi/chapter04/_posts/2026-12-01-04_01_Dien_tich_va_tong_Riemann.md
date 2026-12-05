@@ -116,7 +116,7 @@ Với $\Delta t=10$: $L_5=10(0+6+10+13+15)=440$ m, $R_5=10(6+10+13+15+16)=600$ m
 
 ## Video ngắn
 
-{% include reel.html src="riemann-sums.mp4" caption="Tổng Riemann trái, phải, giữa của x² trên [0, 2] với n từ 4 tới 2048, hội tụ về 8/3 (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="riemann-sums.mp4" caption="Tổng Riemann trái, phải, giữa của x² trên [0, 2] với n từ 4 tới 2048, hội tụ về 8/3; quy tắc hình thang và Simpson (hai sai số triệt tiêu), tính đúng giới hạn 8/3 bằng tổng bình phương, diện tích có dấu với f(x) = x² − 1, và điểm lấy mẫu bất kỳ vẫn bị kẹp giữa tổng trái và tổng phải (video không lời, khoảng 3 phút 8 giây)." %}
 
 ## Ứng dụng
 

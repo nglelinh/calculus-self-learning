@@ -116,7 +116,7 @@ With $\Delta t=10$: $L_5=10(0+6+10+13+15)=440$ m, $R_5=10(6+10+13+15+16)=600$ m.
 
 ## Short video
 
-{% include reel.html src="riemann-sums.mp4" caption="Left, right and midpoint Riemann sums of x² on [0, 2] for n from 4 to 2048, converging to 8/3 (silent video, about 2 minutes)." %}
+{% include reel.html src="riemann-sums.mp4" caption="Left, right and midpoint Riemann sums of x² on [0, 2] for n from 4 to 2048, converging to 8/3; the trapezoid rule and Simpson's rule (two errors cancelling), computing the exact limit 8/3 with the sum of squares, signed area with f(x) = x² − 1, and arbitrary sample points still squeezed between the left and right sums (silent video, about 3 minutes 8 seconds)." %}
 
 ## Applications
 
