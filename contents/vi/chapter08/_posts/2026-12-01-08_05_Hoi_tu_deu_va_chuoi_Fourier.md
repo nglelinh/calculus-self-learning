@@ -66,7 +66,9 @@ $$|f(x)-f(x_0)|\le|f(x)-f_n(x)|+|f_n(x)-f_n(x_0)|+|f_n(x_0)-f(x_0)|<\varepsilon 
 **Chứng minh.** Chuỗi hội tụ tuyệt đối tại mỗi $x$ theo tiêu chuẩn so sánh. Phần dư thoả $\left\lvert\sum_{n>N}u_n(x)\right\rvert\le\sum_{n>N}M_n$, một số không phụ thuộc $x$ và dần về 0.
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả cho chuỗi lũy thừa.** Nếu $\sum c_nx^n$ có bán kính $R$ và $0<r<R$, thì trên $[-r,r]$ ta có $\vert c_nx^n\vert \le\vert c_n\vert r^n=M_n$ và $\sum M_n$ hội tụ. Vậy chuỗi lũy thừa hội tụ đều trên mọi đoạn con nằm trong khoảng hội tụ: đây là lý do các phép tính của bài 08_04 hợp lệ.
+</div>
 
 ## Chuỗi Fourier của sóng vuông
 
