@@ -48,7 +48,7 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `riemann_rearrangement.py` | `RiemannRearrangement` | `riemann-rearrangement.mp4` (1:50, không lời) | 07_05 |
 | `euler_formula_series.py` | `EulerFormulaSeries` | `euler-formula-series.mp4` (1:57, không lời) | 08_03 |
 | `arc_length_polyline.py` | `ArcLengthPolyline` | `arc-length-polyline.mp4` (1:59, không lời) | 06_02 |
-| `green_theorem_cancellation.py` | `GreenTheoremCancellation` | `green-theorem-cancellation.mp4` (1:41, không lời) | 14_05 |
+| `green_theorem_cancellation.py` | `GreenTheoremCancellation` | `green-theorem-cancellation.mp4` (3:02, không lời) | 14_05 |
 | `cross_product_right_hand.py` | `CrossProductRightHand` | `cross-product-right-hand.mp4` (1:26, không lời) | 09_01 |
 | `partial_derivatives_slices.py` | `PartialDerivativesSlices` | `partial-derivatives-slices.mp4` (3:12, không lời) | 10_03 |
 | `chain_rule_jacobian.py` | `ChainRuleJacobian` | `chain-rule-jacobian.mp4` (3:12, không lời) | 11_01 |

@@ -201,9 +201,168 @@ class GreenTheoremCancellation(Scene):
         self.swap("Cạnh trong lại triệt tiêu, chỉ còn biên bậc thang\nbám theo đường tròn", color=OUT_C)
         self.wait(4.0)
 
+        self.play(FadeOut(outer_c), FadeOut(circ), FadeOut(rd), run_time=0.7)
+
+        # ---------- công cụ: đi quanh một vòng, cộng dồn F·dr ----------
+        def nz(v):
+            v = round(float(v), 2)
+            return 0.0 if v == 0 else v
+
+        def loop_walk(gamma, Fw, T, color, origin, fan=None, flux=False):
+            """gamma(ts) -> (N, 2) toạ độ thế giới; Fw(x, y) -> (Fx, Fy); origin = điểm màn hình của gốc thế giới."""
+            ts = np.linspace(0, 1, 721)
+            W = gamma(ts)
+            mid = (W[1:] + W[:-1]) / 2
+            dr = W[1:] - W[:-1]
+            Fm = np.array([Fw(x, y) for x, y in mid])
+            if flux:
+                dr = np.stack([dr[:, 1], -dr[:, 0]], axis=1)      # n ds = (dy, −dx) cho vòng ngược chiều kim đồng hồ
+            cum = np.concatenate([[0.0], np.cumsum(np.sum(Fm * dr, axis=1))])
+            scr = [origin + np.array([x, y, 0.0]) for x, y in W]
+
+            def idx():
+                return max(1, int(round(T.get_value() * 720)))
+
+            def path_():
+                k = idx()
+                g = VGroup()
+                if fan is not None:
+                    g.add(Polygon(origin + np.array([*fan, 0.0]), *scr[:k + 1], stroke_width=0, fill_color=color, fill_opacity=0.25))
+                g.add(VMobject().set_points_as_corners(scr[:k + 1]).set_stroke(color, 5))
+                g.add(glow_dot(color=WHITE, radius=0.06, halo=0.22).move_to(scr[k]))
+                return g
+
+            return always_redraw(path_), (lambda: cum[idx()])
+
+        def field_arrows(Fw, origin, rng_x, rng_y, step=0.8, L=0.26, col=FIELD_C, skip=None):
+            g = VGroup()
+            for x in np.arange(rng_x[0], rng_x[1] + 1e-6, step):
+                for y in np.arange(rng_y[0], rng_y[1] + 1e-6, step):
+                    v = np.array([*Fw(x, y), 0.0])
+                    nv = np.linalg.norm(v)
+                    if nv < 1e-6 or (skip is not None and skip(x, y)):
+                        continue
+                    p = origin + np.array([x, y, 0.0])
+                    v = v / nv * L
+                    g.add(Arrow(p - v / 2, p + v / 2, buff=0, color=col, stroke_width=1.6, tip_length=0.08,
+                                max_tip_length_to_length_ratio=0.4).set_opacity(0.35))
+            return g
+
+        C0 = np.array([0.0, 1.0, 0.0])
+
+        # ---------- đi quanh đường tròn, bánh xe nhỏ ----------
+        self.beat("walk")
+        self.swap("Kiểm tra trực tiếp: đi quanh đường tròn bán kính 2,\ncộng dồn F · dr dọc đường", color=WHITE)
+        T1 = ValueTracker(0.0)
+        w1, c1 = loop_walk(lambda t: np.stack([2 * np.cos(TAU * t), 2 * np.sin(TAU * t)], axis=1),
+                           lambda x, y: (-y, x), T1, OUT_C, C0)
+        rd1 = always_redraw(lambda: Text(f"∮ F · dr đã cộng dồn = {vn(c1(), 2)}", font=FONT, font_size=28, color=OUT_C).move_to([0, -2.6, 0]))
+        wheel = always_redraw(lambda: VGroup(*[Line(C0 + 0.35 * np.array([np.cos(a), np.sin(a), 0]), C0 - 0.35 * np.array([np.cos(a), np.sin(a), 0]),
+                                                    color=CELL_C, stroke_width=4)
+                                               for a in (T1.get_value() * TAU, T1.get_value() * TAU + PI / 2)]))
+        self.add(w1, rd1, wheel)
+        self.play(T1.animate.set_value(1.0), run_time=8.0, rate_func=linear)
+        res1 = para("= 2π · 2² = 8π ≈ 25,13  =  2 × diện tích hình tròn (4π)", size=27, color=GOLD, y=-3.5, w=8.2)
+        self.play(FadeIn(res1), run_time=0.6)
+        self.swap("Bánh xe nhỏ đặt ở đâu cũng quay đều:\nđộ xoáy Qₓ − Pᵧ = 2 ở mọi nơi, nên ∮ = 2 × diện tích", color=CELL_C)
+        self.wait(4.5)
+        for m in (w1, rd1, wheel):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(w1, rd1, wheel, res1)), run_time=0.6)
+
+        # ---------- công thức diện tích ----------
+        self.beat("area")
+        self.swap("Green cho công thức diện tích: P = −y/2, Q = x/2\nthì Qₓ − Pᵧ = 1, nên diện tích = ½∮(x dy − y dx)", color=WHITE)
+        T2 = ValueTracker(0.0)
+        a_, b_ = 3.0, 2.0
+        w2, c2 = loop_walk(lambda t: np.stack([a_ * np.cos(TAU * t), b_ * np.sin(TAU * t)], axis=1),
+                           lambda x, y: (-y / 2, x / 2), T2, spectral(0.4), C0, fan=(0.0, 0.0))
+        rd2 = always_redraw(lambda: Text(f"½∮(x dy − y dx) đã cộng dồn = {vn(c2(), 2)}", font=FONT, font_size=27, color=spectral(0.4)).move_to([0, -2.6, 0]))
+        self.play(FadeOut(field), run_time=0.5)
+        self.add(w2, rd2)
+        self.play(T2.animate.set_value(1.0), run_time=8.0, rate_func=linear)
+        res2 = para("elip a = 3, b = 2:  x = 3cos t, y = 2sin t\n½∫ (3·2) dt từ 0 đến 2π = πab = 6π ≈ 18,85", size=27, color=GOLD, y=-3.8, w=8.2)
+        self.play(FadeIn(res2), run_time=0.6)
+        self.swap("Đi một vòng quanh biên là đo được diện tích:\nnguyên lý của máy đo diện tích (planimeter)", color=GOLD)
+        self.wait(4.5)
+        for m in (w2, rd2):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(w2, rd2, res2)), run_time=0.6)
+
+        # ---------- trường không xoáy ----------
+        self.beat("gradient")
+        FO = np.array([-1.8, 0.6, 0.0])
+        self.swap("Trường không xoáy F = (x, y): Qₓ − Pᵧ = 0.\nĐi quanh hình vuông, tổng phải bằng 0", color=WHITE)
+        fld3 = field_arrows(lambda x, y: (x, y), FO, (-2.4, 5.6), (-3.2, 3.2))
+        self.play(FadeIn(fld3), run_time=0.8)
+        T3 = ValueTracker(0.0)
+
+        def sq_loop(t):
+            P4 = np.array([[0.6, -1.2], [3.2, -1.2], [3.2, 1.4], [0.6, 1.4], [0.6, -1.2]])
+            u = (t * 4)
+            k = np.minimum(u.astype(int), 3)
+            f = (u - k)[:, None]
+            return P4[k] * (1 - f) + P4[k + 1] * f
+
+        w3, c3 = loop_walk(sq_loop, lambda x, y: (x, y), T3, spectral(0.75), FO)
+        rd3 = always_redraw(lambda: Text(f"∮ F · dr đã cộng dồn = {vn(nz(c3()), 2)}", font=FONT, font_size=28, color=spectral(0.75)).move_to([0, -3.0, 0]))
+        self.add(w3, rd3)
+        self.play(T3.animate.set_value(1.0), run_time=8.0, rate_func=linear)
+        self.swap("Lúc tăng, lúc giảm (= ½|r|² − ½|r₀|²),\nvề lại điểm xuất phát thì đúng bằng 0 = ∬ 0 dA", color=spectral(0.75))
+        self.wait(4.5)
+        for m in (w3, rd3):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(w3, rd3, fld3)), run_time=0.6)
+
+        # ---------- miền có lỗ ----------
+        self.beat("hole")
+        HO = np.array([-0.8, 0.8, 0.0])
+        self.swap("Cẩn thận với lỗ: F = (−y, x)/(x² + y²).\nQₓ − Pᵧ = 0 ở mọi nơi, trừ gốc (F không xác định)", color=CANCEL_C)
+        fld4 = field_arrows(lambda x, y: (-y / (x * x + y * y), x / (x * x + y * y)), HO, (-3.2, 4.8), (-3.2, 3.2),
+                            skip=lambda x, y: x * x + y * y < 0.1)
+        hole = VGroup(Circle(radius=0.12, color=CANCEL_C, stroke_width=3), Dot(radius=0.04, color=CANCEL_C)).move_to(HO)
+        self.play(FadeIn(fld4), FadeIn(hole), run_time=0.8)
+        T4, T5 = ValueTracker(0.0), ValueTracker(0.0)
+        Fh = lambda x, y: (-y / (x * x + y * y), x / (x * x + y * y))
+        w4, c4 = loop_walk(lambda t: np.stack([1.5 * np.cos(TAU * t), 1.5 * np.sin(TAU * t)], axis=1), Fh, T4, OUT_C, HO)
+        w5, c5 = loop_walk(lambda t: np.stack([3.0 + 0.9 * np.cos(TAU * t), 0.9 * np.sin(TAU * t)], axis=1), Fh, T5, spectral(0.4), HO)
+        rd4 = always_redraw(lambda: VGroup(
+            Text(f"vòng quanh lỗ: {vn(c4(), 2)}", font=FONT, font_size=27, color=OUT_C),
+            Text(f"vòng không chứa lỗ: {vn(nz(c5()), 2)}", font=FONT, font_size=27, color=spectral(0.4))).arrange(DOWN, buff=0.25).move_to([0, -3.0, 0]))
+        self.add(w4, w5, rd4)
+        self.play(T4.animate.set_value(1.0), run_time=5.0, rate_func=linear)
+        self.play(T5.animate.set_value(1.0), run_time=4.0, rate_func=linear)
+        self.swap("Vòng quanh lỗ cho 2π ≈ 6,28, không phải 0:\nGreen chỉ đúng khi F trơn trên cả miền bên trong", color=CANCEL_C)
+        self.wait(5.0)
+        for m in (w4, w5, rd4):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(w4, w5, rd4, fld4, hole)), run_time=0.6)
+
+        # ---------- dạng thông lượng ----------
+        self.beat("flux")
+        self.swap("Dạng thông lượng của Green: lượng chảy ra qua biên\n∮ F · n ds = ∬ (Pₓ + Qᵧ) dA = ∬ div F dA", color=spectral(0.4))
+        FO2 = np.array([0.0, 1.0, 0.0])
+        fld6 = field_arrows(lambda x, y: (x, y), FO2, (-3.2, 3.2), (-3.2, 3.2))
+        self.play(FadeIn(fld6), run_time=0.8)
+        T6 = ValueTracker(0.0)
+        w6, c6 = loop_walk(lambda t: np.stack([2 * np.cos(TAU * t), 2 * np.sin(TAU * t)], axis=1),
+                           lambda x, y: (x, y), T6, spectral(0.4), FO2, flux=True)
+        nrm = always_redraw(lambda: Arrow(FO2 + 2 * np.array([np.cos(TAU * T6.get_value()), np.sin(TAU * T6.get_value()), 0]),
+                                          FO2 + 2.7 * np.array([np.cos(TAU * T6.get_value()), np.sin(TAU * T6.get_value()), 0]),
+                                          buff=0, color=WHITE, stroke_width=4, tip_length=0.15))
+        rd6 = always_redraw(lambda: Text(f"∮ F · n ds đã cộng dồn = {vn(nz(c6()), 2)}", font=FONT, font_size=28, color=spectral(0.4)).move_to([0, -2.8, 0]))
+        self.add(w6, nrm, rd6)
+        self.play(T6.animate.set_value(1.0), run_time=8.5, rate_func=linear)
+        res6 = para("F = (x, y): div F = 2,  ∬ 2 dA = 2 · π · 2² = 8π ≈ 25,13", size=27, color=GOLD, y=-3.7, w=8.2)
+        self.play(FadeIn(res6), run_time=0.6)
+        self.swap("Cùng một ý tưởng: thông lượng của các ô nhỏ\nqua cạnh chung cũng triệt tiêu, chỉ còn biên ngoài", color=GOLD)
+        self.wait(5.5)
+        for m in (w6, nrm, rd6):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(w6, nrm, rd6, res6, fld6)), run_time=0.6)
+
         # ---------- tóm tắt ----------
         self.beat("summary")
-        self.play(FadeOut(outer_c), FadeOut(circ), FadeOut(rd), FadeOut(field), run_time=0.7)
         self.swap("Tóm tắt", color=GOLD)
         lines = [
             ("chia miền D thành nhiều ô nhỏ", WHITE),
@@ -211,10 +370,12 @@ class GreenTheoremCancellation(Scene):
             ("cạnh chung của hai ô kề nhau: đi ngược chiều → triệt tiêu", CANCEL_C),
             ("chỉ còn biên ngoài C", OUT_C),
             ("∮C P dx + Q dy = ∬D (Qₓ − Pᵧ) dA", GOLD),
+            ("diện tích = ½∮(x dy − y dx);  cần F trơn, không có lỗ", spectral(0.4)),
         ]
         sm = VGroup(*[Text(s, font=FONT, font_size=28, color=c) for s, c in lines]).arrange(DOWN, buff=0.45, aligned_edge=LEFT)
         for m in sm:
             fitw(m, 8.2)
+        sm.arrange(DOWN, buff=0.45, aligned_edge=LEFT)
         sm.move_to([0, 0.6, 0])
         for m in sm:
             self.play(FadeIn(m, shift=RIGHT * 0.3), run_time=0.6)
