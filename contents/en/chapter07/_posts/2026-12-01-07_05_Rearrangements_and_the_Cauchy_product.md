@@ -63,7 +63,7 @@ The oscillations around $1.5$ shrink because the terms shrink.
 
 {% include interactive-frame.html path="interactives/chapter07/rearrangement-en.html" title="Rearranging to reach a sum L" description="Choose L; the greedy rearrangement drives the partial sums to L." height="700px" %}
 
-{% include reel.html src="riemann-rearrangement.mp4" caption="Rearranging the alternating harmonic series: partial sums jump back and forth around the target L; change L and the same terms converge to a different number (silent video, about 1 minute 50 seconds)." %}
+{% include reel.html src="riemann-rearrangement.mp4" caption="Rearranging the alternating harmonic series: partial sums jump back and forth around the target L; change L and the same terms converge to a different number; the pattern of p positive and q negative terms giving ln 2 + ½ ln(p/q), partial sums climbing to infinity, why the positive and negative parts both diverge, and the absolutely convergent series 1 − 1/4 + 1/9 − … whose sum does not change (silent video, about 3 minutes 30 seconds)." %}
 
 <div class="textbook-theorem" markdown="1">
 **Theorem 2 (Dirichlet).** If $\sum a_n$ converges absolutely, every rearrangement converges to the same sum.
