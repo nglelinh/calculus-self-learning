@@ -21,9 +21,25 @@ BEATS = [
      "Càng nhiều vỏ, tổng càng sát."),
     (88.1, "same",
      "Hai cách cắt khác nhau, nhưng cùng một đáp số: tám pi, khoảng hai mươi lăm phẩy một ba."),
-    (99.1, "summary",
+    (99.1, "sphere",
+     "Cùng cách cắt đĩa cho hình cầu bán kính hai: quay nửa đường tròn, đĩa tại x có bán kính căn bốn trừ x trừ hai bình. "
+     "Tám, mười sáu, sáu mươi tư đĩa cho tổng tiến về ba mươi hai pi chia ba, khoảng ba mươi ba phẩy năm một. Đúng công thức bốn phần ba pi R mũ ba: công thức thể tích cầu đến từ tích phân."),
+    (115.0, "cone",
+     "Quay đường thẳng y bằng x chia hai thì được hình nón bán kính hai, cao bốn. Thể tích là mười sáu pi chia ba, đúng một phần ba pi r bình h. "
+     "Thừa số một phần ba đến từ tích phân của x bình."),
+    (124.2, "washer",
+     "Giờ quay miền nằm giữa y bằng căn x và y bằng x chia hai. Mỗi lát là một vòng đệm: đĩa lớn bị khoét một đĩa nhỏ. "
+     "Thể tích bằng tám pi trừ mười sáu pi chia ba, bằng tám pi chia ba: thể tích cái loa trừ đi hình nón."),
+    (136.9, "pappus",
+     "Cách thứ ba là định lý Pappus: thể tích bằng diện tích miền nhân quãng đường mà trọng tâm của nó đi được. "
+     "Miền dưới căn x có diện tích mười sáu phần ba, trọng tâm ở độ cao không phẩy bảy lăm, đi một vòng dài một phẩy năm pi. Nhân lại: tám pi, khớp với hai cách trước."),
+    (148.4, "torus",
+     "Pappus còn biến bài khó thành dễ. Quay một hình tròn bán kính không phẩy năm, tâm cách trục một phẩy hai, ta được hình xuyến, giống chiếc bánh donut. "
+     "Diện tích hình tròn là pi trên bốn, tâm đi một vòng dài hai pi nhân một phẩy hai, nên thể tích bằng không phẩy sáu pi bình, khoảng năm phẩy chín hai. "
+     "Tổng quát là hai pi bình nhân R nhân a bình. Làm bằng vòng đệm thì phải tính một tích phân, còn Pappus chỉ cần một phép nhân."),
+    (160.0, "summary",
      "Tóm lại: theo đĩa, thể tích là tích phân pi f x bình, bằng tích phân pi x từ không tới bốn, bằng tám pi. "
      "Theo vỏ trụ, là tích phân hai pi y nhân bốn trừ y bình, y từ không tới hai, cũng bằng tám pi."),
-    (113.4, "puzzle",
+    (173.5, "puzzle",
      "Đố bạn: nếu quay cùng miền đó quanh trục tung thì thể tích bằng bao nhiêu? Để lại đáp án nhé."),
 ]

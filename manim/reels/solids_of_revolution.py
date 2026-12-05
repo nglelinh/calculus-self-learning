@@ -38,6 +38,32 @@ assert abs(shell_sum(4) - 8.25 * np.pi) < 1e-9 and abs(shell_sum(256) - EXACT) <
 assert abs(2 * np.pi * 2 / 5 * 4 ** 2.5 - 128 * np.pi / 5) < 1e-9          # câu đố: quanh trục tung
 
 
+def mid_disks(fr, a, b, n):
+    xm = a + (np.arange(n) + 0.5) * (b - a) / n
+    return float(np.sum(np.pi * fr(xm) ** 2) * (b - a) / n)
+
+
+def sph(x):
+    return np.sqrt(np.maximum(4 - (x - 2) ** 2, 0))
+
+
+def cone(x):
+    return x / 2
+
+
+assert abs(mid_disks(sph, 0, 4, 4096) - 32 * np.pi / 3) < 1e-4 and abs(32 * np.pi / 3 - 33.51) < 1e-2
+assert abs(mid_disks(cone, 0, 4, 4096) - 16 * np.pi / 3) < 1e-4 and abs(16 * np.pi / 3 - np.pi * 4 * 4 / 3) < 1e-12
+assert abs(EXACT - 16 * np.pi / 3 - 8 * np.pi / 3) < 1e-12 and np.all(cone(np.linspace(0, 4, 50)) <= g(np.linspace(0, 4, 50)) + 1e-12)
+AREA_R = 16 / 3
+YBAR = 0.5 * 8 / AREA_R                     # ȳ = (1/A) ∫ ½ f² dx = 0.75
+XBAR = (2 / 5 * 4 ** 2.5) / AREA_R          # x̄ = 2.4
+assert abs(YBAR - 0.75) < 1e-12 and abs(XBAR - 2.4) < 1e-12 and abs(2 * np.pi * YBAR * AREA_R - EXACT) < 1e-12   # Pappus
+TOR_R, TOR_A, TOR_X = 1.2, 0.5, 2.0                 # xuyến: tâm vòng cách trục 1.2, bán kính ống 0.5
+_tx = np.linspace(-TOR_A, TOR_A, 200001)
+assert abs(np.trapezoid(4 * np.pi * TOR_R * np.sqrt(TOR_A ** 2 - _tx ** 2), _tx) - 0.6 * np.pi ** 2) < 1e-6   # vòng đệm
+assert abs(np.pi * TOR_A ** 2 * 2 * np.pi * TOR_R - 0.6 * np.pi ** 2) < 1e-12 and abs(0.6 * np.pi ** 2 - 5.922) < 1e-3   # Pappus
+
+
 def sx(x):
     return X0S + SXS * x
 
@@ -250,15 +276,144 @@ class SolidsOfRevolution(Scene):
         self.play(tilt.animate.set_value(0.32), run_time=3.0)
         self.wait(3.5)
 
+        # ---------- khung chung: đĩa với bán kính bất kỳ ----------
+        def stack(fr, n, col, inner=None):
+            xs = np.linspace(0, 4, n + 1)
+            gr = VGroup()
+            for i in range(n):
+                xm = (xs[i] + xs[i + 1]) / 2
+                r = float(fr(xm))
+                ri = float(inner(xm)) if inner else 0.0
+                w = (xs[i + 1] - xs[i]) * SXS
+                if inner is None:
+                    gr.add(Rectangle(width=w, height=2 * r * RS, stroke_color=col, stroke_width=1.2, fill_color=col, fill_opacity=0.35)
+                           .move_to([sx(xm), HCY, 0]))
+                else:
+                    for sgn in (1, -1):
+                        gr.add(Rectangle(width=w, height=(r - ri) * RS + 1e-3, stroke_color=col, stroke_width=1.2, fill_color=col, fill_opacity=0.4)
+                               .move_to([sx(xm), HCY + sgn * (r + ri) / 2 * RS, 0]))
+                    gr.add(Ellipse(width=2 * ri * RS * T() + 1e-3, height=2 * ri * RS + 1e-3, stroke_color=WHITE, stroke_width=1.0)
+                           .move_to([sx(xs[i + 1]), HCY, 0]).set_stroke(opacity=0.5))
+                gr.add(Ellipse(width=2 * r * RS * T() + 1e-3, height=2 * r * RS + 1e-3, stroke_color=col, stroke_width=1.4,
+                               fill_color=col, fill_opacity=0.25 if inner else 0.5).move_to([sx(xs[i + 1]), HCY, 0]))
+            return gr
+
+        def ro_text(lines_):
+            g_ = VGroup(*[Text(s_, font=FONT, font_size=26, color=c_) for s_, c_ in lines_]).arrange(DOWN, buff=0.2, aligned_edge=LEFT)
+            return fitw(g_, 8.0).move_to([0, -2.2, 0])
+
+        # ---------- hình cầu ----------
+        self.beat("sphere")
+        shz.clear_updaters()
+        gz.clear_updaters()
+        solid.clear_updaters()
+        self.play(FadeOut(VGroup(shz, gz)), solid.animate.set_opacity(0.15), run_time=0.8)
+        SPH_C = spectral(0.6)
+        self.swap("Cùng cách đó cho hình cầu bán kính 2: quay nửa\nđường tròn, đĩa tại x có bán kính √(4 − (x − 2)²)", color=SPH_C)
+        sp_out = VGroup(VMobject().set_points_smoothly([[sx(x), HCY + RS * sph(x), 0] for x in np.linspace(0, 4, 80)]).set_stroke(SPH_C, 3),
+                        VMobject().set_points_smoothly([[sx(x), HCY - RS * sph(x), 0] for x in np.linspace(0, 4, 80)]).set_stroke(SPH_C, 3))
+        self.play(Create(sp_out), run_time=1.2)
+        st_ = stack(sph, 8, SPH_C)
+        rt_ = ro_text([(f"8 đĩa: {mid_disks(sph, 0, 4, 8):.3f}", WHITE), ("V = ∫₀⁴ π(4 − (x − 2)²) dx = 32π/3 ≈ 33.510", SPH_C)])
+        self.play(LaggedStart(*[FadeIn(m) for m in st_], lag_ratio=0.05), FadeIn(rt_), run_time=2.0)
+        self.wait(1.5)
+        for n in (16, 64):
+            nst, nrt = stack(sph, n, SPH_C), ro_text([(f"{n} đĩa: {mid_disks(sph, 0, 4, n):.3f}", WHITE),
+                                                      ("V = ∫₀⁴ π(4 − (x − 2)²) dx = 32π/3 ≈ 33.510", SPH_C)])
+            self.play(FadeOut(st_), FadeIn(nst), FadeTransform(rt_, nrt), run_time=1.2)
+            st_, rt_ = nst, nrt
+            self.wait(1.2)
+        self.swap("Đúng công thức quen thuộc 4/3 πR³ với R = 2.\nCông thức thể tích cầu đến từ tích phân", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(sp_out, st_, rt_)), run_time=0.6)
+
+        # ---------- hình nón ----------
+        self.beat("cone")
+        CONE_C = spectral(0.4)
+        self.swap("Quay đường thẳng y = x/2 thì được hình nón:\nbán kính 2, cao 4", color=CONE_C)
+        co_out = VGroup(Line([sx(0), HCY, 0], [sx(4), HCY + 2 * RS, 0], color=CONE_C, stroke_width=3),
+                        Line([sx(0), HCY, 0], [sx(4), HCY - 2 * RS, 0], color=CONE_C, stroke_width=3))
+        self.play(Create(co_out), run_time=1.0)
+        st_ = stack(cone, 16, CONE_C)
+        rt_ = ro_text([("V = ∫₀⁴ π (x/2)² dx = 16π/3 ≈ 16.755", CONE_C), ("= 1/3 · π · 2² · 4: đúng 1/3 πr²h", GOLD)])
+        self.play(LaggedStart(*[FadeIn(m) for m in st_], lag_ratio=0.03), run_time=2.0)
+        self.play(FadeIn(rt_), run_time=0.6)
+        self.swap("Vì sao hình nón bằng 1/3 hình trụ? Vì ∫ x² dx\nđem lại thừa số 1/3", color=CONE_C)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(st_, rt_)), run_time=0.6)
+
+        # ---------- vòng đệm: miền giữa hai đường ----------
+        self.beat("washer")
+        W_C = spectral(0.95)
+        self.swap("Quay miền nằm giữa y = √x và y = x/2:\nmỗi lát là một vòng đệm, đĩa lớn khoét đĩa nhỏ", color=W_C)
+        self.play(solid.animate.set_opacity(0.6), run_time=0.5)
+        st_ = stack(g, 12, W_C, inner=cone)
+        self.play(LaggedStart(*[FadeIn(m) for m in st_], lag_ratio=0.03), run_time=2.0)
+        rt_ = ro_text([("V = ∫₀⁴ π(x − x²/4) dx = 8π − 16π/3 = 8π/3 ≈ 8.378", W_C), ("= thể tích cái loa − thể tích hình nón", GOLD)])
+        self.play(FadeIn(rt_), run_time=0.6)
+        self.wait(2.0)
+        self.play(tilt.animate.set_value(0.75), run_time=2.0)
+        self.play(tilt.animate.set_value(0.32), run_time=2.0)
+        self.wait(2.5)
+        self.play(FadeOut(VGroup(st_, rt_, co_out)), run_time=0.6)
+
+        # ---------- định lý Pappus ----------
+        self.beat("pappus")
+        PA_C = GOLD
+        self.swap("Cách thứ ba (Pappus): thể tích = diện tích miền\n× quãng đường trọng tâm đi được", color=PA_C)
+        reg = Polygon(*([[sx(x), HCY + RS * g(x), 0] for x in np.linspace(0, 4, 60)] + [[sx(4), HCY, 0]]),
+                      stroke_width=0, fill_color=GOLD, fill_opacity=0.3)
+        self.play(FadeIn(reg), run_time=0.8)
+        ph2 = ValueTracker(0.0)
+        cdot = always_redraw(lambda: glow_dot(proj(XBAR, YBAR, ph2.get_value(), T()), color=WHITE, radius=0.05, halo=0.22))
+        cpath = always_redraw(lambda: ParametricFunction(lambda s_: proj(XBAR, YBAR, s_, T()), t_range=[0, max(ph2.get_value(), 1e-3)],
+                                                         color=WHITE, stroke_width=2))
+        self.add(cpath, cdot)
+        self.play(ph2.animate.set_value(2 * np.pi), run_time=4.0, rate_func=linear)
+        cdot.clear_updaters()
+        cpath.clear_updaters()
+        rt_ = ro_text([("diện tích A = ∫₀⁴ √x dx = 16/3;  trọng tâm cao 0.75", WHITE),
+                       ("V = A · 2π · 0.75 = 16/3 · 1.5π = 8π", GOLD)])
+        self.play(FadeIn(rt_), run_time=0.6)
+        self.wait(5.0)
+        self.play(FadeOut(VGroup(reg, cdot, cpath, rt_)), solid.animate.set_opacity(1.0), run_time=0.6)
+
+        # ---------- Pappus cho hình xuyến (bánh donut) ----------
+        self.beat("torus")
+        TO_C = spectral(0.45)
+        self.swap("Pappus làm bài khó thành dễ: quay hình tròn bán kính 0.5,\ntâm cách trục 1.2, ta được hình xuyến", color=TO_C)
+        self.play(FadeOut(solid), run_time=0.6)
+
+        def tube(phi):
+            return Polygon(*[proj(TOR_X + TOR_A * np.cos(s_), TOR_R + TOR_A * np.sin(s_), phi, T()) for s_ in np.linspace(0, 2 * np.pi, 40)[:-1]],
+                           stroke_color=TO_C, stroke_width=2.2, fill_color=TO_C, fill_opacity=0.25)
+        disc0 = tube(0.0)
+        self.play(FadeIn(disc0), run_time=0.6)
+        ph3 = ValueTracker(0.0)
+        tcen = always_redraw(lambda: glow_dot(proj(TOR_X, TOR_R, ph3.get_value(), T()), color=WHITE, radius=0.05, halo=0.22))
+        tpath = always_redraw(lambda: ParametricFunction(lambda s_: proj(TOR_X, TOR_R, s_, T()), t_range=[0, max(ph3.get_value(), 1e-3)],
+                                                         color=WHITE, stroke_width=2))
+        ghosts = VGroup(*[tube(k * np.pi / 8).set_fill(opacity=0.0).set_stroke(opacity=0.35) for k in range(1, 16)])
+        self.add(tpath, tcen)
+        self.play(ph3.animate.set_value(2 * np.pi), LaggedStart(*[FadeIn(g_) for g_ in ghosts], lag_ratio=0.3), run_time=4.0, rate_func=linear)
+        tcen.clear_updaters()
+        tpath.clear_updaters()
+        tt_ = ro_text([("diện tích hình tròn = π · 0.5² = π/4;  tâm đi 2π · 1.2", WHITE),
+                       ("V = π/4 · 2.4π = 0.6π² ≈ 5.92", GOLD)])
+        self.play(FadeIn(tt_), run_time=0.6)
+        self.swap("Tổng quát: V = 2π² R a². Bằng vòng đệm phải tính\n∫ 4πR √(a² − x²) dx; Pappus chỉ cần một phép nhân", color=TO_C)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(disc0, ghosts, tcen, tpath, tt_)), FadeIn(solid), run_time=0.8)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
-        gz.clear_updaters()
-        self.play(FadeOut(gz), run_time=0.8)
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("đĩa:  V = ∫ π f(x)² dx = ∫₀⁴ π x dx = 8π", DISK_C),
             ("vỏ trụ:  V = ∫ 2π y (4 − y²) dy, y từ 0 tới 2 = 8π", SHELL_C),
-            ("tổng đĩa (mép trái) = 8π(1 − 1/n) → 8π", WHITE)]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
+            ("tổng đĩa (mép trái) = 8π(1 − 1/n) → 8π", WHITE),
+            ("cầu 32π/3,  nón 1/3 πr²h,  vòng đệm: lớn − nhỏ", GOLD),
+            ("Pappus: V = A · 2π · (độ cao trọng tâm);  xuyến 2π²Ra²", spectral(0.45))]]).arrange(DOWN, buff=0.36, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -2.0, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
         self.wait(10.0)

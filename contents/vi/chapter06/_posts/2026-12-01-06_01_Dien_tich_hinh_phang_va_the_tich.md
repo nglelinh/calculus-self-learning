@@ -91,7 +91,7 @@ Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính
 
 ## Video ngắn
 
-{% include reel.html src="solids-of-revolution.mp4" caption="Vật thể tròn xoay của y = √x trên [0, 4]: cắt thành đĩa hay cuộn thành vỏ trụ đều ra 8π (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="solids-of-revolution.mp4" caption="Vật thể tròn xoay của y = √x trên [0, 4]: cắt thành đĩa hay cuộn thành vỏ trụ đều ra 8π; thể tích quả cầu 32π/3 bằng đĩa, vì sao hình nón bằng 1/3 hình trụ, vòng đệm giữa y = √x và y = x/2, định lý Pappus (diện tích × quãng đường trọng tâm), và hình xuyến 0.6π² bằng Pappus (video không lời, khoảng 3 phút 3 giây)." %}
 
 ## Ứng dụng
 

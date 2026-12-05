@@ -91,7 +91,7 @@ Check the second with washers in $y$: for $y\in[0,1]$ the outer radius is $\sqrt
 
 ## Short video
 
-{% include reel.html src="solids-of-revolution.mp4" caption="Solid of revolution of y = √x on [0, 4]: slicing into disks or rolling into shells both give 8π (silent video, about 2 minutes)." %}
+{% include reel.html src="solids-of-revolution.mp4" caption="Solid of revolution of y = √x on [0, 4]: slicing into disks or rolling into shells both give 8π; the sphere volume 32π/3 by discs, why a cone is 1/3 of a cylinder, washers between y = √x and y = x/2, Pappus's theorem (area × distance travelled by the centroid), and a torus of volume 0.6π² by Pappus (silent video, about 3 minutes 3 seconds)." %}
 
 ## Applications
 
