@@ -102,7 +102,7 @@ Lagrange là trường hợp riêng $g(x)=x$. Cauchy là chìa khoá chứng min
 
 ## Video ngắn
 
-{% include reel.html src="mean-value-theorem.mp4" caption="Định lý giá trị trung bình: xe đi 120 km hết 2 giờ, có lúc đồng hồ chỉ đúng 60 km/h, nơi tiếp tuyến song song với cát tuyến (video không lời, khoảng 1 phút 52 giây)." %}
+{% include reel.html src="mean-value-theorem.mp4" caption="Định lý giá trị trung bình: xe đi 120 km hết 2 giờ, có lúc đồng hồ chỉ đúng 60 km/h, nơi tiếp tuyến song song với cát tuyến; với x² điểm c nằm chính giữa, |x| có góc nhọn nên định lý hỏng, ước lượng |sin b − sin a| ≤ |b − a| và tính nhẩm √101 (video không lời, khoảng 3 phút 5 giây)." %}
 
 ## Ứng dụng
 

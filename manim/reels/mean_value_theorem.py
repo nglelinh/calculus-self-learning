@@ -46,6 +46,21 @@ assert v(tt).min() > 20 and v(tt).max() < 130
 assert np.allclose((s(tt + 1e-6) - s(tt - 1e-6)) / 2e-6, v(tt), atol=1e-5)
 assert abs(s(C1) - 60 * C1 - 14.74) < 0.01                      # d(t) = s − 60t đạt max 14.74 km
 # câu đố: 150 km / 2 h = 75 km/h > 70 → chắc chắn có lúc vượt
+# √101 theo định lý: √101 − 10 = 1/(2√c), c ∈ (100, 101)
+assert 10 + 1 / (2 * np.sqrt(101)) < np.sqrt(101) < 10.05 and abs(10 + 1 / (2 * np.sqrt(101)) - 10.04975) < 1e-5
+_a, _b = np.meshgrid(np.linspace(0, 2 * np.pi, 60), np.linspace(0, 2 * np.pi, 60))
+assert np.all(np.abs(np.sin(_b) - np.sin(_a)) <= np.abs(_b - _a) + 1e-12)
+assert abs(np.sqrt(26) - 5.0990) < 1e-4 and 5 + 1 / (2 * np.sqrt(26)) < np.sqrt(26) < 5.1
+
+
+def mk_map(xr, yr):
+    def m(x, y):
+        return np.array([GX0 + (x - xr[0]) / (xr[1] - xr[0]) * (GX1 - GX0), GY0 + (y - yr[0]) / (yr[1] - yr[0]) * (GY1 - GY0), 0.0])
+    return m
+
+
+def nz(x, d=2):
+    return round(x, d) + 0.0
 
 
 def G(t, y):
@@ -197,10 +212,156 @@ class MeanValueTheorem(Scene):
         self.play(FadeOut(tops), lam.animate.set_value(0.0), run_time=3.0)
         self.wait(1.0)
 
-        # ---------- tóm tắt + câu đố ----------
-        self.beat("summary")
         tcurve.clear_updaters()
         tsec.clear_updaters()
+        self.play(FadeOut(VGroup(tcurve, tsec, ax)), run_time=0.6)
+
+        def frame(m, xr, yr, xt, yt):
+            g = VGroup(Line(m(xr[0], yr[0]), m(xr[1], yr[0]), color=DIM, stroke_width=1.4),
+                       Line(m(xr[0], yr[0]), m(xr[0], yr[1]), color=DIM, stroke_width=1.4))
+            for x, lab in xt:
+                g.add(Text(lab, font=FONT, font_size=19, color=DIM).move_to(m(x, yr[0]) + DOWN * 0.27))
+            for y, lab in yt:
+                g.add(Text(lab, font=FONT, font_size=19, color=DIM).move_to(m(xr[0], y) + LEFT * 0.32))
+            return g
+
+        def tan_line(m, f, df, c, L=1.2, col=TAN_C):
+            p = m(c, f(c))
+            d = m(c + 0.01, f(c) + df(c) * 0.01) - p
+            d = d / np.linalg.norm(d)
+            return Line(p - L * d, p + L * d, color=col, stroke_width=2.8)
+
+        # ---------- parabol: c luôn ở chính giữa ----------
+        self.beat("parabola")
+        xr, yr = (-2.2, 2.2), (-0.3, 4.6)
+        m = mk_map(xr, yr)
+        fr = frame(m, xr, yr, [(-2, "−2"), (0, "0"), (2, "2")], [(2, "2"), (4, "4")])
+        par = ParametricFunction(lambda u: m(u, u * u), t_range=[-2.1, 2.1], color=S_C, stroke_width=3.2)
+        self.swap("Thử với f(x) = x². Cát tuyến từ a tới b\ncó độ dốc (b² − a²)/(b − a) = a + b", color=S_C)
+        self.play(FadeIn(fr), Create(par), run_time=1.2)
+        A, B = ValueTracker(-1.6), ValueTracker(1.2)
+
+        def par_parts():
+            a, b = A.get_value(), B.get_value()
+            c = (a + b) / 2
+            return VGroup(Line(m(a, a * a), m(b, b * b), color=SEC_C, stroke_width=3),
+                          glow_dot(m(a, a * a), color=SEC_C, radius=0.045), glow_dot(m(b, b * b), color=SEC_C, radius=0.045),
+                          tan_line(m, lambda x: x * x, lambda x: 2 * x, c),
+                          glow_dot(m(c, c * c), color=TAN_C, radius=0.05))
+
+        def par_txt():
+            a, b = A.get_value(), B.get_value()
+            return VGroup(
+                Text(f"a = {nz(a):.2f}   b = {nz(b):.2f}   dốc cát tuyến = {nz(a + b):.2f}", font=FONT, font_size=25, color=SEC_C),
+                Text(f"c = (a + b)/2 = {nz((a + b) / 2):.2f}   f'(c) = 2c = {nz(a + b):.2f}", font=FONT, font_size=25, color=TAN_C),
+            ).arrange(DOWN, buff=0.25, aligned_edge=LEFT).move_to([0, -2.9, 0])
+        pp, pt = always_redraw(par_parts), always_redraw(par_txt)
+        self.add(pp, pt)
+        self.play(A.animate.set_value(-0.4), B.animate.set_value(1.9), run_time=4.0)
+        self.swap("Với parabol, điểm c luôn nằm\nđúng giữa a và b", color=TAN_C)
+        self.play(A.animate.set_value(-1.9), B.animate.set_value(-0.6), run_time=4.0)
+        self.play(A.animate.set_value(0.2), B.animate.set_value(2.0), run_time=3.0)
+        self.wait(2.5)
+        pp.clear_updaters()
+        pt.clear_updaters()
+        self.play(FadeOut(VGroup(fr, par, pp, pt)), run_time=0.6)
+
+        # ---------- góc nhọn: thiếu điều kiện khả vi ----------
+        self.beat("corner")
+        xr, yr = (-1.25, 1.25), (-0.3, 1.4)
+        m = mk_map(xr, yr)
+        fr = frame(m, xr, yr, [(-1, "−1"), (0, "0"), (1, "1")], [(1, "1")])
+        vee = VMobject().set_points_as_corners([m(-1, 1), m(0, 0), m(1, 1)]).set_stroke(S_C, 3.2)
+        flat = Line(m(-1, 1), m(1, 1), color=SEC_C, stroke_width=3)
+        self.swap("Cần điều kiện khả vi: f(x) = |x| trên [−1, 1].\nCát tuyến nằm ngang, độ dốc 0", color=WHITE)
+        self.play(FadeIn(fr), Create(vee), run_time=1.0)
+        self.play(Create(flat), run_time=0.8)
+        X = ValueTracker(-0.9)
+        ct = always_redraw(lambda: tan_line(m, abs, lambda x: 1.0 if x > 0 else -1.0, X.get_value() if abs(X.get_value()) > 0.02 else 0.02 * np.sign(X.get_value() + 1e-9), L=0.9))
+        cd = always_redraw(lambda: glow_dot(m(X.get_value(), abs(X.get_value())), color=TAN_C, radius=0.05))
+        ctx = always_redraw(lambda: Text(f"x = {nz(X.get_value()):.2f}    độ dốc tiếp tuyến = {'+1' if X.get_value() > 0 else '−1'}",
+                                         font=FONT, font_size=25, color=TAN_C).move_to([0, -2.6, 0]))
+        self.add(ct, cd, ctx)
+        self.play(X.animate.set_value(0.9), run_time=5.0, rate_func=linear)
+        self.swap("Độ dốc nhảy từ −1 sang +1, không bao giờ\nbằng 0: định lý sai vì |x| có góc nhọn ở 0", color=TAN_C)
+        self.wait(5.0)
+        for mo in (ct, cd, ctx):
+            mo.clear_updaters()
+        self.play(FadeOut(VGroup(fr, vee, flat, ct, cd, ctx)), run_time=0.6)
+
+        # ---------- ước lượng: |sin b − sin a| ≤ |b − a| ----------
+        self.beat("sine")
+        xr, yr = (-0.2, 2 * np.pi + 0.2), (-1.4, 1.4)
+        m = mk_map(xr, yr)
+        fr = frame(m, xr, yr, [(np.pi, "π"), (2 * np.pi, "2π")], [(1, "1"), (-1, "−1")])
+        fr.add(Line(m(xr[0], 0), m(xr[1], 0), color=DIM, stroke_width=1.0))
+        sn = ParametricFunction(lambda u: m(u, np.sin(u)), t_range=[0, 2 * np.pi], color=S_C, stroke_width=3.2)
+        self.swap("Dùng định lý để ước lượng: f(x) = sin x,\nf'(x) = cos x luôn nằm trong [−1, 1]", color=S_C)
+        self.play(FadeIn(fr), Create(sn), run_time=1.2)
+        A, B = ValueTracker(0.4), ValueTracker(2.2)
+
+        def sin_c(a, b):
+            k = (np.sin(b) - np.sin(a)) / (b - a)
+            us = np.linspace(a, b, 400)
+            return us[np.argmin(np.abs(np.cos(us) - k))], k
+
+        def sin_parts():
+            a, b = A.get_value(), B.get_value()
+            c, k = sin_c(a, b)
+            return VGroup(Line(m(a, np.sin(a)), m(b, np.sin(b)), color=SEC_C, stroke_width=3),
+                          glow_dot(m(a, np.sin(a)), color=SEC_C, radius=0.045), glow_dot(m(b, np.sin(b)), color=SEC_C, radius=0.045),
+                          tan_line(m, np.sin, np.cos, c, L=0.9), glow_dot(m(c, np.sin(c)), color=TAN_C, radius=0.05))
+
+        def sin_txt():
+            a, b = A.get_value(), B.get_value()
+            c, k = sin_c(a, b)
+            return VGroup(
+                Text(f"(sin b − sin a)/(b − a) = {nz(k):.2f} = cos c", font=FONT, font_size=25, color=SEC_C),
+                Text(f"|sin b − sin a| = {abs(np.sin(b) - np.sin(a)):.2f}  ≤  |b − a| = {abs(b - a):.2f}", font=FONT, font_size=25, color=GOLD),
+            ).arrange(DOWN, buff=0.25, aligned_edge=LEFT).move_to([0, -2.9, 0])
+        sp, st = always_redraw(sin_parts), always_redraw(sin_txt)
+        self.add(sp, st)
+        self.play(A.animate.set_value(2.6), B.animate.set_value(4.4), run_time=4.0)
+        self.play(A.animate.set_value(4.0), B.animate.set_value(6.0), run_time=3.5)
+        self.swap("Độ dốc cát tuyến bằng cos c, không vượt 1.\nVậy |sin b − sin a| ≤ |b − a| với mọi a, b", color=GOLD)
+        self.play(A.animate.set_value(0.2), B.animate.set_value(0.9), run_time=3.0)
+        self.wait(3.0)
+        self.swap("Lấy a = 0: sin x ≤ x với mọi x ≥ 0.\nTương tự |cos b − cos a| ≤ |b − a|", color=S_C)
+        self.play(A.animate.set_value(0.0), B.animate.set_value(1.6), run_time=2.0)
+        self.wait(2.5)
+        sp.clear_updaters()
+        st.clear_updaters()
+        self.play(FadeOut(VGroup(fr, sn, sp, st)), run_time=0.6)
+
+        # ---------- tính nhẩm √101 ----------
+        self.beat("sqrt")
+        xr, yr = (99.6, 101.4), (9.97, 10.08)
+        m = mk_map(xr, yr)
+        fr = frame(m, xr, yr, [(100, "100"), (101, "101")], [(10, "10"), (10.05, "10.05")])
+        rt = ParametricFunction(lambda u: m(u, np.sqrt(u)), t_range=[99.7, 101.3], color=S_C, stroke_width=3.2)
+        self.swap("Tính nhẩm √101: f(x) = √x trên [100, 101],\nf'(x) = 1/(2√x)", color=S_C)
+        self.play(FadeIn(fr), Create(rt), run_time=1.2)
+        sec2 = Line(m(100, 10), m(101, np.sqrt(101)), color=SEC_C, stroke_width=3)
+        d0 = VGroup(glow_dot(m(100, 10), color=SEC_C, radius=0.045), glow_dot(m(101, np.sqrt(101)), color=SEC_C, radius=0.045))
+        self.play(Create(sec2), FadeIn(d0), run_time=0.8)
+        steps = VGroup(*[Text(t_, font=FONT, font_size=25, color=c_) for t_, c_ in [
+            ("√101 − √100 = (101 − 100) · 1/(2√c),  100 < c < 101", SEC_C),
+            ("1/(2√101) < 1/(2√c) < 1/(2√100) = 0.05", TAN_C),
+            ("⇒ 10.0497 < √101 < 10.05   (thật ra 10.04988)", GOLD),
+            ("tương tự √26 ≈ 5 + 1/10 = 5.1   (thật ra 5.0990)", DIM)]]).arrange(DOWN, buff=0.28, aligned_edge=LEFT)
+        fitw(steps, 7.6).move_to([0, -3.35, 0])
+        for st_ in steps:
+            self.play(FadeIn(st_, shift=UP * 0.12), run_time=0.7)
+            self.wait(2.6)
+        self.swap("Không cần máy tính, sai số dưới 0.0003.\nĐịnh lý cho chặn trên và chặn dưới", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(fr, rt, sec2, d0, steps)), run_time=0.6)
+
+        # ---------- tóm tắt + câu đố ----------
+        self.beat("summary")
+        tcurve = ParametricFunction(lambda u: G(u, s(u)), t_range=[0, 2], color=S_C, stroke_width=3.2)
+        tsec = Line(G(0, 0), G(2, 120), color=SEC_C, stroke_width=3)
+        self.play(FadeIn(VGroup(ax, tcurve, tsec)), run_time=0.8)
         cr.clear_updaters()
         clock.clear_updaters()
         self.swap("Tóm tắt", color=GOLD)
@@ -208,8 +369,9 @@ class MeanValueTheorem(Scene):
             ("f liên tục trên [a, b], khả vi trên (a, b)", WHITE),
             ("⇒ có c ∈ (a, b):  f'(c) = (f(b) − f(a)) / (b − a)", SEC_C),
             ("tiếp tuyến tại c song song cát tuyến", TAN_C),
-            ("vận tốc tức thời = vận tốc trung bình", V_C)]]).arrange(DOWN, buff=0.38, aligned_edge=LEFT)
-        fitw(lines, 8.0).move_to([0, -4.2, 0])
+            ("vận tốc tức thời = vận tốc trung bình", V_C),
+            ("cần khả vi (|x| hỏng);  ứng dụng: |sin b − sin a| ≤ |b − a|", spectral(0.75))]]).arrange(DOWN, buff=0.34, aligned_edge=LEFT)
+        fitw(lines, 8.0).move_to([0, -4.0, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(10.0)
         self.beat("puzzle")
