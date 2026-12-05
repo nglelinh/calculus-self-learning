@@ -47,6 +47,25 @@ assert abs(P(9, math.pi)) < 0.007 and abs(P(11, math.pi)) < 5e-4
 assert abs(P(17, 2 * math.pi)) > 0.01 > abs(P(19, 2 * math.pi))      # câu đố: bậc 19
 
 
+def Q(m, x):
+    """đa thức Maclaurin bậc m (chẵn) của cos."""
+    return sum((-1) ** k * x ** (2 * k) / math.factorial(2 * k) for k in range(m // 2 + 1))
+
+
+def cterm(m, x):
+    k = m // 2
+    return (-1) ** k * x ** m / math.factorial(m)
+
+
+XE = np.linspace(0, 2, 401)
+assert np.all(np.abs(P(3, XE) - np.sin(XE)) <= XE ** 5 / 120 + 1e-12)          # sai số ≤ x⁵/5!
+assert abs(abs(P(3, 2.0) - math.sin(2.0)) - 0.2426) < 1e-3 and abs(32 / 120 - 0.2667) < 1e-3
+assert abs(abs(P(3, 1.0) - math.sin(1.0)) - 0.00814) < 1e-5 and abs(1 / 120 - 0.00833) < 1e-5
+assert np.allclose(np.gradient(P(9, XS), XS)[5:-5], Q(8, XS)[5:-5], atol=1e-3)       # (chuỗi sin)' = chuỗi cos
+TEN = [10.0 ** n / math.factorial(n) for n in range(31)]
+assert max(TEN) == TEN[9] == TEN[10] and abs(TEN[10] - 2755.7) < 0.1 and abs(TEN[30] - 0.00377) < 1e-5
+
+
 def G(x, y):
     return np.array([OX + x * SX, OY + y * SY, 0.0])
 
@@ -201,9 +220,123 @@ class TaylorHugsSine(Scene):
         self.play(flash(G(PI, 0), color=GOLD, r_max=0.7), run_time=0.8)
         self.wait(5.0)
 
+        # ---------- vì sao hệ số là ±1/n! ----------
+        self.beat("coeffs")
+        self.play(FadeOut(rows), FadeOut(probe), run_time=0.6)
+        self.swap("Hệ số từ đâu ra? Đạo hàm của sin tại 0\nlặp theo chu kỳ 4: 0, 1, 0, −1", color=col(5))
+        der = ["sin x", "cos x", "−sin x", "−cos x"]
+        at0 = ["0", "1", "0", "−1"]
+        coef = ["0", "1", "0", "−1/3!", "0", "1/5!", "0", "−1/7!"]
+        cells = [Text(s_, font=FONT, font_size=24, color=DIM) for s_ in ("n", "đạo hàm cấp n", "tại 0", "hệ số = (tại 0)/n!")]
+        for n in range(8):
+            c = col(min(n, 7) + (1 if n % 2 == 0 else 0)) if n % 2 else DIM
+            for s_ in (str(n), der[n % 4], at0[n % 4], coef[n]):
+                cells.append(Text(s_, font=FONT, font_size=24, color=c))
+        tab = VGroup(*cells).arrange_in_grid(rows=9, cols=4, buff=(0.55, 0.2), col_alignments="lccc")
+        fitw(tab, 8.0).move_to([0, -4.0, 0])
+        self.play(FadeIn(VGroup(*cells[:4])), run_time=0.5)
+        self.play(LaggedStart(*[FadeIn(VGroup(*cells[4 + 4 * n: 8 + 4 * n]), shift=UP * 0.1) for n in range(8)], lag_ratio=0.6), run_time=4.0)
+        self.wait(2.5)
+        self.swap("Pₙ được chọn để mọi đạo hàm tại 0 khớp sin:\nhệ số bậc n = (đạo hàm cấp n tại 0) / n!", color=GOLD)
+        boxes = VGroup(*[SurroundingRectangle(VGroup(*cells[4 + 4 * n: 8 + 4 * n]), color=GOLD, buff=0.06, stroke_width=1.6) for n in (1, 3, 5, 7)])
+        self.play(LaggedStart(*[Create(b) for b in boxes], lag_ratio=0.4), run_time=2.0)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(tab, boxes)), run_time=0.5)
+
+        # ---------- sai số thật và cận sai số ----------
+        self.beat("error")
+        self.swap("Sai bao nhiêu? Với P₃ trên [0, 2]: sai số thật\nluôn nằm dưới cận |x|⁵/5!", color=col(3))
+        EX0, EY0, ESX, ESY = -3.3, -5.7, 3.3, 11.0
+
+        def E(x, y):
+            return np.array([EX0 + x * ESX, EY0 + y * ESY, 0.0])
+        eax = VGroup(Line(E(0, 0), E(2.05, 0), color=DIM, stroke_width=1.4), Line(E(0, 0), E(0, 0.3), color=DIM, stroke_width=1.4))
+        for xv in (1, 2):
+            eax.add(Line(E(xv, -0.006), E(xv, 0.006), color=DIM, stroke_width=1.4),
+                    Text(str(xv), font=FONT, font_size=20, color=DIM).move_to(E(xv, 0) + DOWN * 0.3))
+        for yv in (0.1, 0.2):
+            eax.add(Line(E(-0.02, yv), E(0.02, yv), color=DIM, stroke_width=1.4),
+                    Text(f"{yv:.1f}", font=FONT, font_size=20, color=DIM).move_to(E(0, yv) + LEFT * 0.35))
+        leg = VGroup(Text("cận  |x|⁵/5!", font=FONT, font_size=24, color=GOLD),
+                     Text("sai thật  |P₃(x) − sin x|", font=FONT, font_size=24, color=col(5))).arrange(DOWN, buff=0.15, aligned_edge=LEFT)
+        leg.move_to([-0.6, -1.95, 0])
+        xe = ValueTracker(1e-3)
+        bnd = always_redraw(lambda: ParametricFunction(lambda x: E(x, x ** 5 / 120), t_range=[0, xe.get_value()], color=GOLD, stroke_width=3))
+        err = always_redraw(lambda: ParametricFunction(lambda x: E(x, abs(P(3, x) - np.sin(x))), t_range=[0, xe.get_value()], color=col(5), stroke_width=3.5))
+        self.play(FadeIn(eax), FadeIn(leg), run_time=0.7)
+        self.add(bnd, err)
+        self.play(xe.animate.set_value(2.0), run_time=5.0, rate_func=linear)
+        bnd.clear_updaters()
+        err.clear_updaters()
+        self.wait(1.5)
+        self.swap("Tại x = 2: sai 0.243, cận 0.267.\nTại x = 1: sai 0.00814, cận 1/120 ≈ 0.00833", color=GOLD)
+        dots = VGroup(glow_dot(E(2, 0.2426), color=col(5), radius=0.045, halo=0.18), glow_dot(E(2, 32 / 120), color=GOLD, radius=0.045, halo=0.18))
+        self.play(FadeIn(dots), run_time=0.5)
+        self.wait(5.0)
+        self.play(FadeOut(VGroup(eax, leg, bnd, err, dots)), run_time=0.5)
+
+        # ---------- cos: cùng cách, chỉ bậc chẵn ----------
+        self.beat("cosine")
+        pl.clear_updaters()
+        bd.clear_updaters()
+        self.swap("Với cos x: đạo hàm tại 0 là 1, 0, −1, 0, …\nnên chỉ còn bậc chẵn: 1 − x²/2! + x⁴/4! − …", color=col(3))
+        self.play(FadeOut(VGroup(pl, bd, sin_c)), run_time=0.6)
+        cos_c = VMobject().set_points_smoothly([G(x, np.cos(x)) for x in np.linspace(-XR, XR, 300)]).set_stroke(SIN_C, 3.0)
+        self.play(Create(cos_c), run_time=2.0)
+
+        def clip_curve(fy, c):
+            xs = np.linspace(-XR, XR, 500)
+            gr, run = VGroup(), []
+            for x in xs:
+                y = fy(x)
+                if abs(y) <= YCLIP:
+                    run.append(G(x, y))
+                else:
+                    if len(run) > 1:
+                        gr.add(VMobject().set_points_as_corners(run).set_stroke(c, 4.0))
+                    run = []
+            if len(run) > 1:
+                gr.add(VMobject().set_points_as_corners(run).set_stroke(c, 4.0))
+            return gr
+        cst = {"m": 0}
+        cs = ValueTracker(0.0)
+        cpoly = always_redraw(lambda: clip_curve(lambda x: Q(cst["m"], x) + cs.get_value() * cterm(cst["m"] + 2, x),
+                                                 interpolate_color(ManimColor(spectral(cst["m"] / 16)), ManimColor(spectral(min(cst["m"] + 2, 16) / 16)), cs.get_value())))
+        self.play(FadeIn(cpoly), run_time=0.6)
+        for m in range(0, 16, 2):
+            self.play(cs.animate.set_value(1.0), run_time=2.4 if m < 4 else 1.5)
+            cst["m"] = m + 2
+            cs.set_value(0.0)
+            self.wait(0.6 if m < 4 else 0.3)
+            if m == 4:
+                self.swap("Đạo hàm chuỗi sin từng số hạng ra đúng chuỗi cos:\n(x³/3!)' = x²/2!,  (x⁵/5!)' = x⁴/4!", color=GOLD)
+        self.wait(3.0)
+        cpoly.clear_updaters()
+        self.play(FadeOut(VGroup(cpoly, cos_c)), run_time=0.6)
+        self.play(FadeIn(VGroup(sin_c, pl, bd)), run_time=0.6)
+
+        # ---------- giai thừa thắng luỹ thừa ----------
+        self.beat("factorial")
+        self.swap("Ở xa thì sao? Tại x = 10, số hạng 10ⁿ/n! phình to\ntrước, lớn nhất ≈ 2756 ở n = 9 và 10", color=col(11))
+        FB0, FW, FH = -3.75, 0.25, 3.0
+        fax = VGroup(Line([FB0 - 0.15, -5.6, 0], [FB0 + 31 * FW, -5.6, 0], color=DIM, stroke_width=1.4))
+        for n in (0, 10, 20, 30):
+            fax.add(Text(f"n = {n}" if n == 0 else str(n), font=FONT, font_size=20, color=DIM).move_to([FB0 + FW * (n + 0.5), -5.9, 0]))
+        fbars = VGroup(*[Rectangle(width=FW * 0.75, height=max(TEN[n] / TEN[10] * FH, 0.004), stroke_width=0,
+                                   fill_color=spectral(n / 30), fill_opacity=0.85).move_to([FB0 + FW * (n + 0.5), -5.6, 0], aligned_edge=DOWN)
+                         for n in range(31)])
+        self.play(FadeIn(fax), run_time=0.5)
+        self.play(LaggedStart(*[GrowFromEdge(b, DOWN) for b in fbars], lag_ratio=0.25), run_time=5.0)
+        peak = Text("2756", font=FONT, font_size=22, color=GOLD).next_to(fbars[10], UP, buff=0.12)
+        self.play(FadeIn(peak), run_time=0.4)
+        self.wait(2.0)
+        self.swap("Rồi giai thừa thắng: tới n = 30 chỉ còn 0.0038.\nChuỗi vẫn hội tụ, chỉ cần nhiều số hạng hơn", color=GOLD)
+        self.play(flash(fbars[30].get_bottom() + UP * 0.05, color=GOLD, r_max=0.4), run_time=0.6)
+        self.wait(4.5)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
-        self.play(FadeOut(rows), FadeOut(probe), run_time=0.6)
+        self.play(FadeOut(VGroup(fax, fbars, peak)), run_time=0.6)
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(t, font=FONT, font_size=30, color=c) for t, c in [
             ("sin x = x − x³/3! + x⁵/5! − x⁷/7! + …", WHITE),

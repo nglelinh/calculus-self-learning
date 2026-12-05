@@ -19,10 +19,24 @@ BEATS = [
     (75.6, "probe",
      "Thử tại x bằng pi, nơi sin bằng không. Bậc một cho ba phẩy mười bốn, bậc ba cho trừ hai, "
      "rồi không phẩy năm hai, trừ không phẩy không bảy, và cứ thế dồn sát về không."),
-    (93.9, "summary",
+    (93.9, "coeffs",
+     "Các hệ số từ đâu ra? Đạo hàm của sin tại không lặp lại theo chu kỳ bốn: không, một, không, trừ một. "
+     "Đa thức được chọn để mọi đạo hàm tại không đều khớp với sin, nên hệ số bậc en bằng đạo hàm cấp en tại không chia cho en giai thừa. "
+     "Các bậc chẵn có hệ số bằng không, chỉ còn bậc lẻ với dấu đan xen."),
+    (109.5, "error",
+     "Sai bao nhiêu? Với P ba trên đoạn từ không đến hai, đường sai số thật luôn nằm dưới cận x mũ năm chia năm giai thừa. "
+     "Tại x bằng hai, sai không phẩy hai bốn ba, cận là không phẩy hai sáu bảy. Tại x bằng một, sai chỉ không phẩy không không tám một bốn, sát với cận một phần một trăm hai mươi."),
+    (123.7, "cosine",
+     "Với cos x cũng làm y hệt: đạo hàm tại không là một, không, trừ một, không, nên chỉ còn các bậc chẵn: một trừ x bình chia hai giai thừa cộng x mũ bốn chia bốn giai thừa. "
+     "Đạo hàm chuỗi sin từng số hạng sẽ ra đúng chuỗi cos, ví dụ đạo hàm của x mũ ba chia ba giai thừa là x bình chia hai giai thừa. "
+     "Các đa thức chẵn cũng lần lượt ôm lấy cos."),
+    (148.9, "factorial",
+     "Ở xa thì sao? Tại x bằng mười, các số hạng mười mũ en chia en giai thừa lúc đầu phình to, lớn nhất khoảng hai nghìn bảy trăm năm mươi sáu ở en bằng chín và mười. "
+     "Rồi giai thừa thắng: tới en bằng ba mươi chỉ còn không phẩy không không ba tám. Chuỗi vẫn hội tụ, chỉ là cần nhiều số hạng hơn."),
+    (162.9, "summary",
      "Tóm lại: sin x bằng x trừ x mũ ba trên ba giai thừa cộng x mũ năm trên năm giai thừa, và cứ thế. "
      "Mỗi đa thức khớp với sin về giá trị và các đạo hàm tại không. Sai số bị chặn bởi x mũ en cộng hai chia en cộng hai giai thừa: "
      "giai thừa lớn nhanh hơn luỹ thừa, nên chuỗi hội tụ về sin với mọi x."),
-    (108.0, "puzzle",
+    (177.0, "puzzle",
      "Đố bạn: tại x bằng hai pi, cần đa thức bậc nhỏ nhất là bao nhiêu để sai dưới không phẩy không một? Để lại đáp án nhé."),
 ]
