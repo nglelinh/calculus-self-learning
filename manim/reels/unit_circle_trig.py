@@ -22,6 +22,10 @@ LOOP = 16.0                      # giây cho một vòng
 
 # kiểm tra số liệu
 assert abs(np.cos(np.pi / 3) - 0.5) < 1e-12 and abs(np.sin(np.pi / 4) - np.cos(np.pi / 4)) < 1e-12
+assert abs(np.sin(np.pi / 6) - 0.5) < 1e-12 and abs(np.sin(np.pi / 3) - np.sqrt(3) / 2) < 1e-12 and abs(np.sqrt(2) / 2 - 0.7071) < 1e-4
+assert abs(np.tan(np.pi / 4) - 1) < 1e-12 and abs(np.arctan(1.5) - 0.9828) < 1e-4
+_th = np.linspace(0, TAU, 50)
+assert np.allclose(np.sin(-_th), -np.sin(_th)) and np.allclose(np.cos(-_th), np.cos(_th))
 
 
 def on_circle(a):
@@ -224,16 +228,91 @@ class UnitCircleTrig(Scene):
         self.play(tw.animate.set_value(TAU), run_time=LOOP, rate_func=linear)
         self.wait(1.0)
 
+        # ---------- tan θ: đoạn trên tiếp tuyến ----------
+        self.beat("tan")
+        TAN_C = spectral(0.85)
+        for m in (pen2, dot2):
+            m.clear_updaters()
+        tr2.clear_updaters()
+        self.play(FadeOut(VGroup(trail2, pen2, dot2, tr2)), VGroup(sin_full, cos_full).animate.set_stroke(opacity=1.0), dim.animate.set_value(1.0), run_time=0.8)
+        self.swap("tan θ = sin θ / cos θ: kéo dài bán kính tới\nđường tiếp tuyến x = 1, độ cao chỗ cắt là tan θ", color=TAN_C)
+        base = 4 * TAU
+        th.set_value(base)
+        tv = lambda: float(np.clip(np.tan(a()), -1.5, 1.5))
+        tline = DashedLine([C[0] + R, C[1] - 1.55 * R, 0], [C[0] + R, C[1] + 1.55 * R, 0], dash_length=0.08, stroke_width=1.4, color=TAN_C).set_opacity(0.6)
+        tseg = always_redraw(lambda: Line([C[0] + R, C[1], 0], [C[0] + R, C[1] + R * tv(), 0], color=TAN_C, stroke_width=5))
+        tray = always_redraw(lambda: Line(C, C + R * np.array([1, tv(), 0]), color=TAN_C, stroke_width=1.6).set_opacity(0.6))
+        bright = always_redraw(lambda: glow_dot(on_circle(a()), color=WHITE, radius=0.05, halo=0.2))
+        tro = always_redraw(lambda: Text(f"tan θ = {np.tan(a()):.2f}", font=FONT, font_size=28, color=TAN_C).move_to([2.0, -1.5, 0]))
+        self.play(Create(tline), run_time=0.6)
+        self.add(tray, tseg, bright, tro)
+        self.play(th.animate.set_value(base + np.arctan(1.5)), run_time=4.0, rate_func=linear)
+        self.play(th.animate.set_value(base + np.pi / 4), run_time=2.0)
+        self.play(flash([C[0] + R, C[1] + R, 0], color=TAN_C, r_max=0.6), run_time=0.7)
+        self.swap("45°: tan = 1. Gần 90° thì cos → 0,\ntan θ lớn vô hạn (tiếp tuyến không cắt nữa)", color=TAN_C)
+        self.wait(3.5)
+        for m in (tseg, tray, tro):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(tline, tseg, tray, tro)), run_time=0.6)
+
+        # ---------- góc đặc biệt ----------
+        self.beat("special")
+        self.swap("Góc đặc biệt 30°, 45°, 60°:\ntoạ độ điểm cho ngay cos và sin", color=GOLD)
+        rows = VGroup(*[Text(s_, font=FONT, font_size=26, color=c_) for s_, c_ in [
+            ("30° = π/6:  (√3/2, 1/2)", spectral(0.3)), ("45° = π/4:  (√2/2, √2/2)", spectral(0.55)), ("60° = π/3:  (1/2, √3/2)", spectral(0.8))]])
+        rows.arrange(DOWN, buff=0.3, aligned_edge=LEFT).move_to([1.9, -2.3, 0])
+        marks = VGroup()
+        for ang, r_ in zip((np.pi / 6, np.pi / 4, np.pi / 3), rows):
+            self.play(th.animate.set_value(base + ang), run_time=1.5)
+            mk = Dot(on_circle(ang), radius=0.06, color=r_.get_color())
+            marks.add(mk)
+            self.play(flash(on_circle(ang), color=r_.get_color(), r_max=0.5), FadeIn(mk), FadeIn(r_), run_time=0.7)
+            self.wait(1.0)
+        self.swap("Từ tam giác đều và hình vuông: sin 30° = 1/2,\nsin 45° = √2/2 ≈ 0.71, sin 60° = √3/2 ≈ 0.87", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(rows, marks)), run_time=0.6)
+
+        # ---------- biên độ và pha ----------
+        self.beat("amplitude")
+        self.swap("Kéo giãn sóng: y = A sin θ. A = 1.5 cao hơn,\nA = 0.5 thấp hơn, chu kỳ vẫn là 2π", color=SIN_C)
+        amp15 = curve(lambda p: sin_pt(p, lambda q: 1.5 * np.sin(q)), 0, TAU).set_stroke(spectral(0.75), 3.0)
+        amp05 = curve(lambda p: sin_pt(p, lambda q: 0.5 * np.sin(q)), 0, TAU).set_stroke(spectral(0.45), 3.0)
+        self.play(Create(amp15), run_time=2.0)
+        self.play(Create(amp05), run_time=2.0)
+        self.wait(2.0)
+        self.swap("Còn sin(θ − π/4): cả sóng dời sang phải π/4.\nĐó là đổi pha", color=ROSE)
+        ph_ = curve(lambda p: sin_pt(p, lambda q: np.sin(q - np.pi / 4)), 0, TAU).set_stroke(ROSE, 3.0)
+        self.play(FadeOut(VGroup(amp15, amp05)), Create(ph_), run_time=2.0)
+        self.wait(3.5)
+        self.play(FadeOut(ph_), run_time=0.6)
+
+        # ---------- góc âm: đối xứng ----------
+        self.beat("symmetry")
+        self.swap("Góc âm −θ: điểm đối xứng qua trục hoành.\nsin(−θ) = −sin θ,  cos(−θ) = cos θ", color=COS_C)
+        mir = always_redraw(lambda: glow_dot(on_circle(-a()), color=ROSE, radius=0.05, halo=0.2))
+        mline = always_redraw(lambda: DashedLine(on_circle(a()), on_circle(-a()), dash_length=0.07, stroke_width=1.6, color=ROSE).set_opacity(0.7))
+        mlab = Text("−θ", font=FONT, font_size=24, color=ROSE)
+        mlab.add_updater(lambda m: m.move_to(on_circle(-a()) + 0.35 * np.array([np.cos(-a()), np.sin(-a()), 0])))
+        self.add(mline, mir, mlab)
+        self.play(th.animate.set_value(base + 0.3), run_time=1.5)
+        self.play(th.animate.set_value(base + 2.6), run_time=5.0, rate_func=linear)
+        self.wait(2.5)
+        for m in (mir, mline, bright):
+            m.clear_updaters()
+        mlab.clear_updaters()
+        self.play(FadeOut(VGroup(mir, mline, mlab, bright)), run_time=0.6)
+
         # ---------- phần 7: tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
-        self.play(FadeOut(VGroup(trail2, pen2, dot2, tr2, nums, cos_full, cos_axis, cos_box, cticks, cos_pen)), dim.animate.set_value(0.0), run_time=0.8)
+        self.play(FadeOut(VGroup(nums, cos_full, cos_axis, cos_box, cticks, cos_pen)), dim.animate.set_value(0.0), run_time=0.8)
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("điểm trên đường tròn = (cos θ, sin θ)", WHITE),
             ("cos²θ + sin²θ = 1", WHITE),
             ("sin(θ + 2π) = sin θ,  cos(θ + 2π) = cos θ", WHITE),
             ("cos θ = sin(θ + π/2)", COS_C),
-            ("sin 2θ có chu kỳ π", ROSE)]]).arrange(DOWN, buff=0.32, aligned_edge=LEFT)
+            ("sin 2θ có chu kỳ π;  tan θ = sin θ / cos θ", ROSE),
+            ("sin(−θ) = −sin θ,  cos(−θ) = cos θ", COS_C)]]).arrange(DOWN, buff=0.32, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -1.9, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=4.0)
         self.wait(5.0)

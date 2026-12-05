@@ -118,7 +118,7 @@ The point $(\cosh t,\sinh t)$ runs along the branch of the hyperbola $x^2-y^2=1$
 
 ## Short video
 
-{% include reel.html src="unit-circle-trig.mp4" caption="A point moving on the unit circle traces the sine and cosine graphs (silent video, about 2 minutes)." %}
+{% include reel.html src="unit-circle-trig.mp4" caption="A point moving on the unit circle traces the sine and cosine graphs; tan θ as the height on the tangent line x = 1, the special angles 30°, 45°, 60°, amplitude A sin θ and the phase shift sin(θ − π/4), and negative angles: sin(−θ) = −sin θ, cos(−θ) = cos θ (silent video, about 3 minutes 1 second)." %}
 
 ## Applications
 
