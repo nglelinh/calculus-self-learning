@@ -38,7 +38,7 @@ $$\iint_Df(x,y)\,dx\,dy=\iint_Sf(T(u,v))\,\lvert J(u,v)\rvert\,du\,dv.$$
 **Ý chính của chứng minh.** Ô chữ nhật nhỏ $[u,u+\Delta u]\times[v,v+\Delta v]$ bị $T$ biến thành một miền gần với hình bình hành có cạnh $T_u\Delta u$ và $T_v\Delta v$ (xấp xỉ tuyến tính $T(a+h)\approx T(a)+J_T(a)h$, bài 11_01). Diện tích hình bình hành là $\lvert\det(T_u,T_v)\rvert\Delta u\Delta v=\lvert J\rvert\Delta u\Delta v$. Do đó tổng Riemann $\sum f(T(u_i,v_j))\lvert J\rvert\Delta u\Delta v$ trên $S$ xấp xỉ tổng Riemann của $f$ trên $D$; đánh giá sai số đều (nhờ đạo hàm riêng liên tục) cho thấy hai giới hạn bằng nhau.
 </div>
 
-{% include reel.html src="jacobian-area-scaling.mp4" caption="Định thức Jacobi là hệ số phóng diện tích: từ phép biến đổi tuyến tính, phép cong, đến tích phân Gauss bằng toạ độ cực (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="jacobian-area-scaling.mp4" caption="Định thức Jacobi là hệ số phóng diện tích: từ phép biến đổi tuyến tính, phép cong, đến tích phân Gauss bằng toạ độ cực; lưới cực với dA = r dr dθ, ví dụ ∬(x² + y²) dA và nửa cầu, định thức âm làm lật hướng, và phép đổi biến u = x + y, v = y − x (video không lời, khoảng 3 phút 1 giây)." %}
 
 {% include interactive-frame.html path="interactives/chapter13/change-of-variables.html" title="Lưới đổi biến và hệ số |J|" description="Toạ độ cực, phép tuyến tính, (u² − v², 2uv): so diện tích ô ảnh với |J|·ΔuΔv." height="720px" %}
 
