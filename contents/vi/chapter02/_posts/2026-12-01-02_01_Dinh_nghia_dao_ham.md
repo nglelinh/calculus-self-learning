@@ -83,7 +83,7 @@ Chiều ngược lại sai.
 
 ## Video ngắn
 
-{% include reel.html src="secant-to-tangent.mp4" caption="Cát tuyến quay về tiếp tuyến khi h → 0, cùng lúc với đồng hồ tốc độ của một xe chạy s = 1.5t² (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="secant-to-tangent.mp4" caption="Cát tuyến quay về tiếp tuyến khi h → 0, cùng lúc với đồng hồ tốc độ của một xe chạy s = 1.5t²; tính giới hạn bằng đại số ((6h + 1.5h²)/h = 6 + 1.5h → 6), xe phanh s = 12t − 1.5t² với tiếp tuyến nằm ngang khi dừng, góc nhọn s = 6 + 6|t − 2| không có đạo hàm, và bảng số cùng mẹo hiệu đối xứng (video không lời, khoảng 3 phút 11 giây)." %}
 
 ## Ứng dụng
 

@@ -23,7 +23,7 @@ Khoá API ở `~/.config/gemini/tts.env` trên máy dựng: không in, không co
 
 Dựng nhanh trên sg1 (12 nhân): `render_chunks.sh` dựng song song theo đoạn hoạt cảnh (`manim -n`) rồi nối không mã hoá lại;
 ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 6`. Nén: `BLOOM_VF`, `-crf 24 -preset medium`.
-| `secant_to_tangent.py` | `SecantToTangent` | `secant-to-tangent.mp4` (2:10, không lời) | 02_01 |
+| `secant_to_tangent.py` | `SecantToTangent` | `secant-to-tangent.mp4` (3:11, không lời) | 02_01 |
 | `newton_method.py` | `NewtonMethod` | `newton-method.mp4` (3:11, không lời) | 03_05 |
 | `riemann_sums.py` | `RiemannSums` | `riemann-sums.mp4` (3:08, không lời) | 04_01 |
 | `gabriel_horn.py` | `GabrielHorn` | `gabriel-horn.mp4` (3:12, không lời) | 05_05 |

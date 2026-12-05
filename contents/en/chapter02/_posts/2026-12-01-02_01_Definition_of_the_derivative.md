@@ -83,7 +83,7 @@ The converse is false.
 
 ## Short video
 
-{% include reel.html src="secant-to-tangent.mp4" caption="The secant turns into the tangent as h → 0, alongside the speedometer of a car with s = 1.5t² (silent video, about 2 minutes)." %}
+{% include reel.html src="secant-to-tangent.mp4" caption="The secant turns into the tangent as h → 0, alongside the speedometer of a car with s = 1.5t²; computing the limit by algebra ((6h + 1.5h²)/h = 6 + 1.5h → 6), a braking car s = 12t − 1.5t² whose tangent goes flat when it stops, the corner s = 6 + 6|t − 2| with no derivative, and a table of numbers with the symmetric-difference trick (silent video, about 3 minutes 11 seconds)." %}
 
 ## Applications
 

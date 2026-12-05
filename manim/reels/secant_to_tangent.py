@@ -22,8 +22,25 @@ TAN_C = spectral(0.62)
 ROSE = spectral(1.0)
 
 
+SM = {"k": "acc"}          # acc: tăng tốc 1.5t²; brake: phanh 12t − 1.5t²; corner: 6 + 6|t − 2|
+
+
 def s(t):
-    return 1.5 * t * t
+    k = SM["k"]
+    if k == "acc":
+        return 1.5 * t * t
+    if k == "brake":
+        return 12 * t - 1.5 * t * t
+    return 6 + 6 * abs(t - 2)
+
+
+def ds(t):
+    k = SM["k"]
+    if k == "acc":
+        return 3 * t
+    if k == "brake":
+        return 12 - 3 * t
+    return 6.0 * np.sign(t - 2)
 
 
 def avg(h):
@@ -34,6 +51,14 @@ def avg(h):
 for h in (2, 1, 0.5, 0.1, 0.01, -1, -0.1):
     assert abs(avg(h) - (6 + 1.5 * h)) < 1e-9
 assert abs(s(4) / 4 - 3 * 2) < 1e-12          # câu đố: trung bình trên [0, 4] bằng tốc độ lúc t = 2
+SM["k"] = "brake"
+assert abs(s(4) - 24) < 1e-12 and abs(ds(4)) < 1e-12 and abs((s(2.001) - s(1.999)) / 0.002 - ds(2)) < 1e-9
+SM["k"] = "corner"
+assert abs(avg(0.1) - 6) < 1e-9 and abs(avg(-0.1) + 6) < 1e-9 and abs(s(0) - 18) < 1e-12
+_q = lambda h_: (1.5 * (2 + h_) ** 2 - 1.5 * 4) / h_
+assert [round(_q(h_), 4) for h_ in (1, 0.1, 0.01, 0.001, -0.1)] == [7.5, 6.15, 6.015, 6.0015, 5.85]
+assert all(abs((1.5 * (2 + h_) ** 2 - 1.5 * (2 - h_) ** 2) / (2 * h_) - 6) < 1e-12 for h_ in (1, 0.5, 0.1))   # hiệu đối xứng
+SM["k"] = "acc"
 
 
 def G(t, y):
@@ -91,7 +116,7 @@ class SecantToTangent(Scene):
         def cur_speed():
             if speed_src["mode"] == "secant":
                 return avg(h.get_value())
-            return 3 * tt.get_value()
+            return ds(tt.get_value())
 
         def needle_m():
             a = needle_angle(cur_speed())
@@ -120,7 +145,7 @@ class SecantToTangent(Scene):
                 lines.append(Text(f"h = {hv:+.3f} s", font=FONT, font_size=26, color=SEC_C))
                 lines.append(Text(f"trung bình = {avg(hv):.3f} m/s", font=FONT, font_size=26, color=SEC_C))
             if tan_on.get_value() > 0.5:
-                lines.append(Text(f"độ dốc tiếp tuyến = {3 * tt.get_value():.2f}", font=FONT, font_size=26, color=TAN_C))
+                lines.append(Text(f"độ dốc tiếp tuyến = {ds(tt.get_value()):.2f}", font=FONT, font_size=26, color=TAN_C))
             g = VGroup(*lines).arrange(DOWN, aligned_edge=LEFT, buff=0.18)
             return g.move_to([-3.6 + g.width / 2, 2.6, 0])
         ro = always_redraw(readout)
@@ -147,7 +172,7 @@ class SecantToTangent(Scene):
                 return VGroup()
             t_ = tt.get_value()
             p = G(t_, s(t_))
-            d = np.array([SX, 3 * t_ * SY, 0])
+            d = np.array([SX, ds(t_) * SY, 0])
             d = d / np.linalg.norm(d)
             return Line(p - d * 1.6, p + d * 1.6, color=TAN_C, stroke_width=3.4).set_opacity(o)
         tan = always_redraw(tangent_m)
@@ -229,6 +254,76 @@ class SecantToTangent(Scene):
         self.play(tt.animate.set_value(1.0), run_time=8.0, rate_func=smooth)
         self.wait(2.0)
 
+        # ---------- tính bằng đại số ----------
+        self.beat("algebra")
+        self.swap("Tính đúng bằng đại số, không cần thử từng h:\n(s(2 + h) − s(2)) / h", color=SEC_C)
+        al = VGroup(*[Text(x, font=FONT, font_size=28, color=c) for x, c in [
+            ("(1.5(2 + h)² − 6) / h", WHITE),
+            ("= (6h + 1.5h²) / h  =  6 + 1.5h", SEC_C),
+            ("h → 0:  6 m/s.   Tổng quát: s′(t) = 3t", GOLD)]]).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+        fitw(al, 8.0).move_to([0, -5.0, 0])
+        for l in al:
+            self.play(FadeIn(l, shift=RIGHT * 0.2), run_time=0.7)
+            self.wait(1.5)
+        self.swap("Rút gọn h trước rồi mới cho h → 0:\nđáp số đúng tuyệt đối, 6 + 1.5h → 6", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(al), run_time=0.6)
+
+        # ---------- xe phanh ----------
+        self.beat("brake")
+        self.swap("Xe phanh: s(t) = 12t − 1.5t². Lúc đầu 12 m/s,\nchậm dần, dừng hẳn lúc t = 4", color=ROSE)
+        self.play(tt.animate.set_value(0.0), run_time=1.0)
+        SM["k"] = "brake"
+        graph_b = VMobject().set_points_smoothly([G(x, s(x)) for x in np.linspace(0, 4, 120)]).set_stroke(ROSE, 3.2)
+        self.play(FadeOut(graph_full), FadeIn(graph_b), run_time=1.0)
+        self.play(tt.animate.set_value(4.0), run_time=10.0, rate_func=linear)
+        self.swap("Tiếp tuyến thoải dần, kim tụt dần: v(t) = 12 − 3t.\nLúc t = 4 tiếp tuyến nằm ngang, v = 0", color=ROSE)
+        self.wait(4.5)
+
+        # ---------- góc nhọn: không có đạo hàm ----------
+        self.beat("corner")
+        self.swap("Xe lùi về mốc 6 m rồi lập tức chạy tiến:\ns(t) = 6 + 6|t − 2|, đồ thị có góc nhọn", color=SEC_C)
+        self.play(tan_on.animate.set_value(0.0), FadeOut(graph_b), run_time=0.8)
+        SM["k"] = "corner"
+        tt.set_value(0.0)
+        graph_c = VMobject().set_points_as_corners([G(0, 18), G(2, 6), G(4, 18)]).set_stroke(SEC_C, 3.2)
+        self.play(FadeIn(graph_c), run_time=0.6)
+        self.play(tt.animate.set_value(2.0), run_time=3.0, rate_func=linear)
+        h.set_value(1.0)
+        speed_src["mode"] = "secant"
+        self.add(sec)
+        self.play(sec_on.animate.set_value(1.0), run_time=0.8)
+        self.play(h.animate.set_value(0.05), run_time=2.5)
+        self.swap("Phía phải: trung bình luôn là +6", color=SEC_C)
+        self.wait(1.5)
+        self.play(sec_on.animate.set_value(0.0), run_time=0.4)
+        h.set_value(-1.0)
+        self.play(sec_on.animate.set_value(1.0), run_time=0.4)
+        self.play(h.animate.set_value(-0.05), run_time=2.5)
+        self.swap("Phía trái: luôn là −6. Hai phía không gặp nhau:\nkhông có tiếp tuyến, không có đạo hàm tại t = 2", color=ROSE)
+        self.wait(4.5)
+        self.play(sec_on.animate.set_value(0.0), run_time=0.6)
+        self.remove(sec)
+        speed_src["mode"] = "car"
+        SM["k"] = "acc"
+        self.play(FadeOut(graph_c), FadeIn(graph_full), tt.animate.set_value(2.0), tan_on.animate.set_value(1.0), run_time=1.2)
+
+        # ---------- bảng số: trung bình tiến về 6 ----------
+        self.beat("table")
+        self.swap("Làm bằng số với s = 1.5t² tại t = 2:\ntrung bình (s(2 + h) − s(2)) / h = 6 + 1.5h", color=TAN_C)
+        rows_ = [("h", "trung bình")] + [(f"{h_:g}".replace("-", "−"), f"{_q(h_):.4f}".rstrip("0").rstrip(".")) for h_ in (1, 0.1, 0.01, 0.001, -0.1)]
+        cells = VGroup(*[Text(x_, font=FONT, font_size=27, color=(DIM if i_ == 0 else (ROSE if r_[0].startswith("−") else WHITE)))
+                         for i_, r_ in enumerate(rows_) for x_ in r_])
+        cells.arrange_in_grid(rows=len(rows_), cols=2, buff=(1.6, 0.22))
+        fitw(cells, 6.0).move_to([0, -5.4, 0])
+        self.play(FadeIn(cells[:2]), run_time=0.4)
+        for k_ in range(1, len(rows_)):
+            self.play(FadeIn(cells[2 * k_: 2 * k_ + 2], shift=UP * 0.1), run_time=0.5)
+            self.wait(0.6)
+        self.swap("Mẹo: lấy đối xứng (s(2 + h) − s(2 − h)) / (2h)\nthì ra đúng 6 với mọi h (vì s là bậc hai)", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(cells), run_time=0.5)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
@@ -236,7 +331,8 @@ class SecantToTangent(Scene):
             ("trung bình trên [t, t + h] = (s(t + h) − s(t)) / h", SEC_C),
             ("vận tốc tức thời v(t) = giới hạn khi h → 0", TAN_C),
             ("s = 1.5t²  ⇒  trung bình = 6 + 1.5h → 6", WHITE),
-            ("đạo hàm = độ dốc tiếp tuyến = số chỉ đồng hồ", GOLD)]]).arrange(DOWN, buff=0.32, aligned_edge=LEFT)
+            ("đạo hàm = độ dốc tiếp tuyến = số chỉ đồng hồ", GOLD),
+            ("góc nhọn: trái ≠ phải, không có đạo hàm", ROSE)]]).arrange(DOWN, buff=0.32, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -5.0, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.wait(7.0)
