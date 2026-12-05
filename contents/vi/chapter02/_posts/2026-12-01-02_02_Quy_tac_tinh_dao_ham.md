@@ -105,7 +105,7 @@ Bảng đạo hàm (các dòng còn lại chứng minh ở bài 02_03):
 
 ## Video ngắn
 
-{% include reel.html src="why-sin-prime-is-cos.mp4" caption="Vì sao đạo hàm của sin là cos: vận tốc của điểm chuyển động tròn đều, phần dọc của vận tốc là cos t (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="why-sin-prime-is-cos.mp4" caption="Vì sao đạo hàm của sin là cos: vận tốc của điểm chuyển động tròn đều, phần dọc của vận tốc là cos t; vì sao sin t / t → 1 (và vì sao phải dùng radian), gia tốc cho (sin t)'' = −sin t, dịch pha π/2 với 4 lần đạo hàm quay về sin, và điểm chạy nhanh gấp đôi cho (sin 2t)' = 2 cos 2t (video không lời, khoảng 3 phút 11 giây)." %}
 
 ## Ứng dụng
 

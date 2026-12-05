@@ -21,6 +21,14 @@ assert np.allclose((np.sin(ts + h) - np.sin(ts - h)) / (2 * h), np.cos(ts), atol
 assert np.allclose((np.cos(ts + h) - np.cos(ts - h)) / (2 * h), -np.sin(ts), atol=1e-8)
 assert np.allclose(np.cos(ts) * (-np.sin(ts)) + np.sin(ts) * np.cos(ts), 0)        # vận tốc ⟂ bán kính
 assert np.allclose(np.hypot(-np.sin(ts), np.cos(ts)), 1)                            # tốc độ 1
+for tt_ in (0.5, 0.2, 0.05):                                                        # sin t / t → 1
+    assert 1 - tt_ * tt_ / 6 <= np.sin(tt_) / tt_ <= 1
+assert abs(np.sin(0.05) / 0.05 - 0.99958) < 1e-5
+assert np.allclose(np.cos(ts), np.sin(ts + np.pi / 2))                              # cos = sin dịch π/2
+assert np.allclose((np.sin(2 * (ts + h)) - np.sin(2 * (ts - h))) / (2 * h), 2 * np.cos(2 * ts), atol=1e-7)   # (sin 2t)' = 2 cos 2t
+h2 = 1e-4
+assert np.allclose((np.sin(ts + h2) - 2 * np.sin(ts) + np.sin(ts - h2)) / h2 ** 2, -np.sin(ts), atol=1e-5)   # (sin t)'' = −sin t
+assert abs(np.pi / 180 - 0.017453) < 1e-6
 
 
 def CP(t):
@@ -197,23 +205,120 @@ class WhySinPrimeIsCos(Scene):
         self.swap("Ở nửa trên, điểm chạy sang trái: âm.\nVậy (cos t)' = −sin t", color=X_C)
         self.wait(5.0)
 
+        # ---------- phóng to gần 0: sin t ≈ t ----------
+        self.beat("zoom")
+        for m in (trace3, ro2, ch):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(trace3, ro2, ch, ax2, ax2b)), t.animate.set_value(0.5), run_time=1.0)
+        self.swap("Vì sao tốc độ ở t = 0 đúng bằng 1? Phóng to\ngần 0: cung dài t, chiều cao sin t", color=GOLD)
+        zt = ValueTracker(0.5)
+        ZX, ZY = 3.3, -5.0
+
+        def zoom_mob():
+            a = zt.get_value()
+            Rz = 3.0 / a
+            c = np.array([ZX - Rz, ZY, 0.0])
+            q = c + Rz * np.array([np.cos(a), np.sin(a), 0])
+            g = VGroup(ParametricFunction(lambda u: c + Rz * np.array([np.cos(u), np.sin(u), 0]), t_range=[0, a], color=GOLD, stroke_width=5),
+                       Line(np.array([q[0], ZY, 0]), q, color=H_C, stroke_width=5),
+                       Line(np.array([ZX - 4.2, ZY, 0]), np.array([ZX + 0.4, ZY, 0]), color=DIM, stroke_width=1.3),
+                       Line(q, c, color=DIM, stroke_width=1.5).set_opacity(0.5),
+                       Text("cung = t", font=FONT, font_size=24, color=GOLD).move_to(np.array([ZX + 0.25, ZY + 1.5, 0]) + RIGHT * 0.5),
+                       Text("sin t", font=FONT, font_size=24, color=H_C).next_to(np.array([q[0], ZY + 1.2, 0]), LEFT, buff=0.15),
+                       Text(f"t = {a:.3f}    sin t = {np.sin(a):.4f}    sin t / t = {np.sin(a) / a:.5f}", font=FONT, font_size=24,
+                            color=WHITE).move_to([0, ZY - 0.7, 0]))
+            return g
+        zm = always_redraw(zoom_mob)
+        self.add(zm)
+        self.play(t.animate.set_value(0.05), zt.animate.set_value(0.05), run_time=8.0, rate_func=smooth)
+        self.swap("Càng gần 0, chiều cao càng bằng cung:\nsin t / t → 1. Đó là độ dốc 1 tại gốc", color=H_C)
+        self.wait(5.0)
+        self.swap("Chỉ đúng khi t đo bằng radian. Đo bằng độ thì\ncung dài π/180 mỗi độ: (sin x°)' = (π/180)·cos x°", color=DIM)
+        self.wait(6.0)
+        zm.clear_updaters()
+        self.play(FadeOut(zm), run_time=0.5)
+
+        # ---------- gia tốc ----------
+        self.beat("accel")
+        self.swap("Đạo hàm thêm lần nữa: gia tốc chỉ vào tâm,\ndài 1. Phần dọc của nó là −sin t", color=spectral(0.85))
+        A_C = spectral(0.85)
+        ax3 = self.axes(GY2, "gia tốc dọc  (sin t)'' = −sin t", A_C)
+
+        def acc():
+            a = t.get_value()
+            p = CP(a)
+            return VGroup(Arrow(p, p - RR * np.array([np.cos(a), np.sin(a), 0]), buff=0, color=A_C, stroke_width=5, max_tip_length_to_length_ratio=0.18),
+                          Arrow(p, p - RR * np.array([0, np.sin(a), 0]), buff=0, color=A_C, stroke_width=3, max_tip_length_to_length_ratio=0.25).set_opacity(0.6))
+        acm = always_redraw(acc)
+        t.set_value(0.0)
+        trace4 = always_redraw(lambda: ParametricFunction(lambda s_: GT(s_, -np.sin(s_), GY2), t_range=[0, max(min(t.get_value(), 2 * np.pi), 1e-3)],
+                                                          color=A_C, stroke_width=3))
+        self.play(FadeIn(ax3), FadeIn(acm), run_time=0.8)
+        self.add(trace4)
+        self.play(t.animate.set_value(2 * np.pi * 0.999), run_time=10.0, rate_func=linear)
+        self.swap("(sin t)'' = −sin t: gia tốc ngược chiều độ cao.\nĐó là phương trình của lò xo dao động", color=A_C)
+        self.wait(5.0)
+        for m in (acm, trace4):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(acm, trace4, ax3)), run_time=0.5)
+
+        # ---------- dịch pha ----------
+        self.beat("shift")
+        self.swap("Thêm một cách nhìn: dịch đồ thị sin sang trái\nmột phần tư chu kỳ (π/2) thì được cos", color=V_C)
+        ph = ValueTracker(0.0)
+        shf = always_redraw(lambda: ParametricFunction(lambda s_: GT(s_, np.sin(s_ + ph.get_value()), GY1), t_range=[0, 2 * np.pi * 0.999],
+                                                       color=V_C, stroke_width=3))
+        phx = always_redraw(lambda: Text(f"sin(t + {ph.get_value():.2f})", font=FONT, font_size=24, color=V_C).move_to([GX0 + GW * 0.7, GY1 - RR - 0.45, 0]))
+        self.add(shf, phx)
+        self.play(ph.animate.set_value(np.pi / 2), run_time=4.0)
+        self.swap("cos t = sin(t + π/2): lấy đạo hàm là đi trước\nmột phần tư vòng, vận tốc = bán kính quay 90°", color=V_C)
+        self.wait(5.0)
+        self.swap("Đạo hàm 4 lần thì quay đủ 4 × 90° = 360°:\nsin → cos → −sin → −cos → sin", color=GOLD)
+        self.wait(5.5)
+        for m in (shf, phx):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(shf, phx)), run_time=0.5)
+
+        # ---------- chạy nhanh gấp đôi ----------
+        self.beat("fast")
+        F_C = GOLD
+        self.swap("Nếu điểm chạy nhanh gấp đôi: góc là 2t.\nMỗi giây đi cung dài 2, tốc độ bằng 2", color=F_C)
+        u = ValueTracker(0.0)
+        ax5 = self.axes(GY2, "sin 2t (xanh)  và  (sin 2t)' = 2 cos 2t (hồng)", F_C)
+        ax5[-1].move_to([GX0 + GW / 2, GY2 - 2 * RR - 0.4, 0])
+        fdot = always_redraw(lambda: glow_dot(CP(2 * u.get_value()), color=F_C, radius=0.05, halo=0.22))
+        s2 = always_redraw(lambda: ParametricFunction(lambda s_: GT(s_, np.sin(2 * s_), GY2), t_range=[0, max(min(u.get_value(), 2 * np.pi * 0.999), 1e-3)],
+                                                      color=H_C, stroke_width=3))
+        d2 = always_redraw(lambda: ParametricFunction(lambda s_: GT(s_, 2 * np.cos(2 * s_), GY2), t_range=[0, max(min(u.get_value(), 2 * np.pi * 0.999), 1e-3)],
+                                                      color=V_C, stroke_width=3))
+        self.play(FadeIn(ax5), FadeIn(fdot), run_time=0.8)
+        self.add(s2, d2)
+        self.play(u.animate.set_value(2 * np.pi * 0.999), run_time=10.0, rate_func=linear)
+        self.swap("Chiều cao đổi nhanh gấp đôi: (sin 2t)' = 2 cos 2t.\nQuy tắc dây chuyền: nhân thêm đạo hàm của 2t", color=F_C)
+        self.wait(5.5)
+        for m in (fdot, s2, d2):
+            m.clear_updaters()
+        self.play(FadeOut(VGroup(ax5, fdot, s2, d2)), run_time=0.5)
+
         # ---------- tóm tắt + câu đố ----------
         self.beat("summary")
-        for m in (trace3, ro2, ch, va, hbar, trace1):
+        for m in (va, hbar, trace1):
             m.clear_updaters()
-        self.play(FadeOut(VGroup(trace3, ro2, ch, ax2, ax2b, ax1, trace1, hbar, va)), run_time=0.6)
+        self.play(FadeOut(VGroup(ax1, trace1, hbar, va)), run_time=0.6)
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(s, font=FONT, font_size=29, color=c) for s, c in [
             ("vị trí  P(t) = (cos t, sin t)", WHITE),
             ("vận tốc  (−sin t, cos t):  ⟂ bán kính, dài 1", X_C),
             ("(sin t)' = cos t", V_C),
             ("(cos t)' = −sin t", X_C),
-            ("t đo bằng radian", DIM)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
+            ("t đo bằng radian, vì sin t / t → 1", DIM),
+            ("(sin t)'' = −sin t;  4 lần đạo hàm quay về sin", spectral(0.85)),
+            ("(sin 2t)' = 2 cos 2t", GOLD)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, -2.3, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.5)
         self.play(t.animate.set_value(2 * np.pi), run_time=8.0, rate_func=linear)
         self.wait(2.0)
         self.beat("puzzle")
-        self.swap("Đố bạn: điểm chạy nhanh gấp đôi, góc là 2t.\nĐạo hàm của sin(2t) bằng gì?", color=GOLD)
+        self.swap("Đố bạn: điểm chạy ngược chiều, góc là −t.\nĐạo hàm của sin(−t) bằng gì?", color=GOLD)
         self.play(t.animate.set_value(4 * np.pi), run_time=10.0, rate_func=linear)
         self.beat("end")

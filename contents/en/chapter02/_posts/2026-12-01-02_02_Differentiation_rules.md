@@ -105,7 +105,7 @@ Table of derivatives (the remaining rows are proved in lesson 02_03):
 
 ## Short video
 
-{% include reel.html src="why-sin-prime-is-cos.mp4" caption="Why the derivative of sin is cos: the velocity of a point in uniform circular motion; its vertical part is cos t (silent video, about 2 minutes)." %}
+{% include reel.html src="why-sin-prime-is-cos.mp4" caption="Why the derivative of sin is cos: the velocity of a point in uniform circular motion; its vertical part is cos t; why sin t / t → 1 (and why radians are needed), acceleration giving (sin t)'' = −sin t, the π/2 phase shift with four derivatives returning to sin, and a point running twice as fast giving (sin 2t)' = 2 cos 2t (silent video, about 3 minutes 11 seconds)." %}
 
 ## Applications
 
