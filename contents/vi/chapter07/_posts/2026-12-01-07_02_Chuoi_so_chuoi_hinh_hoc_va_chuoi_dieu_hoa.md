@@ -81,7 +81,7 @@ Chuỗi điều hoà phân kỳ rất chậm: $S_N\approx\ln N+0.5772$ (hằng s
 
 ## Video ngắn
 
-{% include reel.html src="harmonic-stacking.mp4" caption="Chồng khối nhô khỏi mép bàn: độ nhô bằng nửa tổng điều hoà, lớn mãi không có trần (video không lời, khoảng 2 phút)." %}
+{% include reel.html src="harmonic-stacking.mp4" caption="Chồng khối nhô khỏi mép bàn: độ nhô bằng nửa tổng điều hoà, lớn mãi không có trần; so sánh với tích phân ∫ dx/x và hằng số Euler 0.5772, chuỗi 1/n² hội tụ về π²/6, chuỗi đan dấu về ln 2, bỏ mọi số có chữ số 9 thì hội tụ (≈ 22.92), và chỉ giữ 1/p nguyên tố thì vẫn phân kỳ như ln(ln n) (video không lời, khoảng 3 phút 5 giây)." %}
 
 ## Ứng dụng
 

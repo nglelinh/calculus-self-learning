@@ -81,7 +81,7 @@ The harmonic series diverges very slowly: $S_N\approx\ln N+0.5772$ (the Euler–
 
 ## Short video
 
-{% include reel.html src="harmonic-stacking.mp4" caption="Stacking blocks over a table edge: the overhang is half the harmonic sum and grows without bound (silent video, about 2 minutes)." %}
+{% include reel.html src="harmonic-stacking.mp4" caption="Stacking blocks over a table edge: the overhang is half the harmonic sum and grows without bound; the comparison with ∫ dx/x and Euler's constant 0.5772, the series 1/n² converging to π²/6, the alternating series converging to ln 2, dropping every number containing the digit 9 making it converge (≈ 22.92), and keeping only primes 1/p still diverging like ln(ln n) (silent video, about 3 minutes 5 seconds)." %}
 
 ## Applications
 

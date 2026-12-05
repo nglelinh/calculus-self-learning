@@ -38,6 +38,22 @@ for g in range(1, 6):
     assert sum(1 / k for k in range(2 ** (g - 1) + 1, 2 ** g + 1)) >= 0.5
 assert abs(H(32) - 4.0585) < 1e-3 and 1 + 5 / 2 <= H(32)
 assert 2.70e8 < np.exp(20 - 0.5772) < 2.73e8   # câu đố: nhô 10 khối cần Hₙ ≥ 20, n ≈ 2.7 × 10⁸
+assert abs(H(8) - 2.718) < 1e-3 and abs(np.log(9) - 2.197) < 1e-3 and all(H(n) >= np.log(n + 1) for n in (1, 8, 100, 10 ** 5))
+GAMMA = {n: HS[n - 1] - np.log(n) for n in (10, 100, 1000, 10 ** 6)}
+assert abs(GAMMA[10] - 0.6264) < 1e-4 and abs(GAMMA[100] - 0.5822) < 1e-4 and abs(GAMMA[1000] - 0.5777) < 1e-4 and abs(GAMMA[10 ** 6] - 0.57722) < 1e-5
+SQ = np.cumsum(1.0 / np.arange(1, 101) ** 2)
+assert abs(SQ[9] - 1.5498) < 1e-4 and abs(SQ[99] - 1.6350) < 1e-4 and abs(np.pi ** 2 / 6 - 1.6449) < 1e-4
+ALT = np.cumsum([(-1) ** (k + 1) / k for k in range(1, 11)])
+assert abs(ALT[9] - 0.6456) < 1e-4 and abs(np.log(2) - 0.6931) < 1e-4
+_sv = np.ones(10 ** 6 + 1, bool); _sv[:2] = False
+for _i in range(2, 1001):
+    if _sv[_i]:
+        _sv[_i * _i::_i] = False
+_PR = np.nonzero(_sv)[0]
+PSUM = {n: float((1.0 / _PR[_PR <= n]).sum()) for n in (100, 10 ** 4, 10 ** 6)}
+assert abs(PSUM[100] - 1.803) < 1e-3 and abs(PSUM[10 ** 4] - 2.483) < 1e-3 and abs(PSUM[10 ** 6] - 2.887) < 1e-3
+assert abs(np.log(np.log(10 ** 6)) + 0.2615 - PSUM[10 ** 6]) < 1e-3
+# Kempner (1914): bỏ mọi số hạng có chữ số 9 thì tổng hội tụ, ≈ 22.92 (giá trị Baillie 1979: 22.92067…)
 
 
 def right_edges(n):
@@ -258,16 +274,125 @@ class HarmonicStacking(Scene):
         self.swap("Nhóm thì vô hạn, mỗi nhóm thêm ≥ 1/2,\nnên tổng vượt mọi con số", color=SUM_C)
         self.wait(6.5)
 
-        # ---------- tóm tắt + câu đố ----------
-        self.beat("summary")
+        # ---------- so với diện tích dưới 1/x ----------
+        self.beat("integral")
         rest = [m for m in self.mobjects if m not in (title, self.capt) and m is not self.mobjects[0]]
         self.play(*[FadeOut(m) for m in rest], run_time=0.8)
+        self.swap("So với diện tích dưới y = 1/x: cột thứ k\ncao 1/k, rộng 1, nằm trùm lên đường cong", color=CURVE_C)
+
+        def Q(x, y):
+            return np.array([-3.4 + (x - 1) * 0.85, -3.4 + y * 4.0, 0.0])
+        qax = VGroup(Line(Q(1, 0), Q(9.3, 0), color=DIM, stroke_width=1.6), Line(Q(1, 0), Q(1, 1.08), color=DIM, stroke_width=1.6),
+                     *[Text(str(k), font=FONT, font_size=20, color=DIM).move_to(Q(k, 0) + DOWN * 0.28) for k in (1, 3, 5, 7, 9)],
+                     Text("1", font=FONT, font_size=20, color=DIM).move_to(Q(1, 1) + LEFT * 0.25))
+        hb = VGroup(*[Polygon(Q(k, 0), Q(k, 1 / k), Q(k + 1, 1 / k), Q(k + 1, 0), stroke_color=SUM_C, stroke_width=1.6,
+                              fill_color=SUM_C, fill_opacity=0.4) for k in range(1, 9)])
+        hc = VMobject().set_points_smoothly([Q(x, 1 / x) for x in np.linspace(1, 9.3, 120)]).set_stroke(GOLD, 3.4)
+        self.play(FadeIn(qax), run_time=0.6)
+        self.play(LaggedStart(*[FadeIn(b, shift=UP * 0.1) for b in hb], lag_ratio=0.3), run_time=2.5)
+        self.play(Create(hc), run_time=1.5)
+        ib = Text("H₈ = 2.718  ≥  ∫₁⁹ dx/x = ln 9 = 2.197", font=FONT, font_size=27, color=GOLD)
+        fitw(ib, 8.0).move_to([0, 2.6, 0])
+        self.play(FadeIn(ib), run_time=0.6)
+        self.wait(2.5)
+        self.swap("Hₙ ≥ ln(n + 1) → ∞. Còn hiệu Hₙ − ln n\ntiến về hằng số Euler γ ≈ 0.5772", color=CURVE_C)
+        gl = VGroup(*[Text(f"n = {lab}:  Hₙ − ln n = {GAMMA[n]:.5f}", font=FONT, font_size=25, color=WHITE if n < 10 ** 6 else GOLD)
+                      for n, lab in ((10, "10"), (100, "100"), (1000, "1000"), (10 ** 6, "10⁶"))]).arrange(DOWN, buff=0.18, aligned_edge=LEFT)
+        gl.move_to([0, -5.2, 0])
+        self.play(LaggedStart(*[FadeIn(l) for l in gl], lag_ratio=0.5), run_time=2.0)
+        self.wait(4.0)
+
+        # ---------- bình phương thì hội tụ ----------
+        self.beat("squares")
+        self.play(FadeOut(VGroup(ib, gl)), run_time=0.5)
+        self.swap("Bình phương thì khác: 1 + 1/4 + 1/9 + …\nhội tụ về π²/6 ≈ 1.645 (Euler, 1734)", color=spectral(0.95))
+        sb = VGroup(*[Polygon(Q(k, 0), Q(k, 1 / k ** 2), Q(k + 1, 1 / k ** 2), Q(k + 1, 0), stroke_color=spectral(0.95), stroke_width=1.6,
+                              fill_color=spectral(0.95), fill_opacity=0.5) for k in range(1, 9)])
+        self.play(hb.animate.set_fill(opacity=0.12).set_stroke(opacity=0.35), *[TransformFromCopy(hb[i], sb[i]) for i in range(8)], run_time=2.0)
+        sl = VGroup(*[Text(s, font=FONT, font_size=25, color=c) for s, c in [
+            ("n = 10:  1.5498", WHITE), ("n = 100:  1.6350", WHITE), ("π²/6 = 1.6449", GOLD)]]).arrange(DOWN, buff=0.18, aligned_edge=LEFT)
+        sl.move_to([0, 2.5, 0])
+        self.play(LaggedStart(*[FadeIn(l) for l in sl], lag_ratio=0.5), run_time=1.8)
+        self.wait(2.0)
+        self.swap("Số hạng phải nhỏ đi đủ nhanh:\n1/n thì chưa đủ, 1/n² thì đủ", color=GOLD)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(qax, hb, hc, sb, sl)), run_time=0.6)
+
+        # ---------- chuỗi đan dấu ----------
+        self.beat("alternating")
+        A_C = spectral(0.5)
+        self.swap("Đổi dấu xen kẽ: 1 − 1/2 + 1/3 − 1/4 + …\nthì lại hội tụ, về ln 2 ≈ 0.693", color=A_C)
+
+        def NL(v, y=-3.6):
+            return np.array([-3.4 + v * 6.0, y, 0.0])
+        nl = VGroup(Line(NL(-0.02), NL(1.1), color=DIM, stroke_width=1.6),
+                    *[VGroup(Line(NL(v) + DOWN * 0.08, NL(v) + UP * 0.08, color=DIM, stroke_width=1.4),
+                             Text(str(v), font=FONT, font_size=20, color=DIM).move_to(NL(v) + DOWN * 0.3)) for v in (0, 0.5, 1)])
+        self.play(FadeIn(nl), run_time=0.6)
+        prev = 0.0
+        arrs = VGroup()
+        for k in range(10):
+            yk = 2.6 - 0.58 * k
+            a = Arrow(NL(prev, yk), NL(ALT[k], yk), buff=0, color=spectral(0.2 + 0.07 * k), stroke_width=3.5, max_tip_length_to_length_ratio=0.2)
+            arrs.add(a)
+            self.play(GrowArrow(a), run_time=0.55 if k < 4 else 0.35)
+            prev = ALT[k]
+        ln2 = DashedLine(NL(np.log(2), 2.9), NL(np.log(2), -3.6), dash_length=0.1, color=GOLD, stroke_width=2)
+        lt = Text("S₁₀ = 0.6456     ln 2 = 0.6931", font=FONT, font_size=25, color=GOLD).move_to([0, -4.5, 0])
+        self.play(Create(ln2), FadeIn(lt), run_time=0.8)
+        self.swap("Mỗi bước nhỏ hơn bước trước và đổi chiều:\ntổng riêng zíc zắc, kẹp dần quanh ln 2", color=A_C)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(nl, arrs, ln2, lt)), run_time=0.6)
+
+        # ---------- bỏ các số có chữ số 9 ----------
+        self.beat("kempner")
+        K_C = spectral(0.15)
+        self.swap("Lạ hơn nữa: bỏ mọi 1/n mà n có chữ số 9\n(1/9, 1/19, 1/29, …, cả 1/90 … 1/99)", color=K_C)
+        nums = VGroup(*[Text(str(n), font=FONT, font_size=26, color=(DIM if "9" in str(n) else WHITE)) for n in range(1, 41)])
+        nums.arrange_in_grid(rows=5, cols=8, buff=(0.45, 0.35))
+        fitw(nums, 7.6).move_to([0, 0.2, 0])
+        self.play(LaggedStart(*[FadeIn(m) for m in nums], lag_ratio=0.04), run_time=1.6)
+        cross = VGroup(*[Line(m.get_corner(DL), m.get_corner(UR), color=RED, stroke_width=3) for n, m in zip(range(1, 41), nums) if "9" in str(n)])
+        self.play(LaggedStart(*[Create(c) for c in cross], lag_ratio=0.3), run_time=1.5)
+        kt = Text("phần còn lại hội tụ:  tổng ≈ 22.92", font=FONT, font_size=28, color=GOLD).move_to([0, -2.6, 0])
+        self.play(FadeIn(kt), run_time=0.6)
+        self.swap("Số càng nhiều chữ số càng dễ chứa số 9:\nhầu hết các số hạng bị bỏ, nên tổng hữu hạn", color=GOLD)
+        self.wait(4.5)
+        self.play(FadeOut(VGroup(nums, cross, kt)), run_time=0.6)
+
+        # ---------- chỉ giữ số nguyên tố: vẫn phân kỳ ----------
+        self.beat("primes")
+        P_C = spectral(0.6)
+        self.swap("Ngược lại: chỉ giữ 1/p với p nguyên tố\n(1/2 + 1/3 + 1/5 + 1/7 + …). Tổng có hữu hạn không?", color=P_C)
+        isp = lambda n: n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))
+        pn = VGroup(*[Text(str(n), font=FONT, font_size=26, color=(P_C if isp(n) else DIM)) for n in range(1, 41)])
+        pn.arrange_in_grid(rows=5, cols=8, buff=(0.45, 0.35))
+        fitw(pn, 7.6).move_to([0, 0.2, 0])
+        self.play(LaggedStart(*[FadeIn(m) for m in pn], lag_ratio=0.04), run_time=1.6)
+        rings_ = VGroup(*[Circle(radius=0.3, color=P_C, stroke_width=2).move_to(m) for n, m in zip(range(1, 41), pn) if isp(n)])
+        self.play(LaggedStart(*[Create(c) for c in rings_], lag_ratio=0.2), run_time=1.5)
+        pl = VGroup(*[Text(s_, font=FONT, font_size=26, color=c_) for s_, c_ in [
+            (f"p ≤ 100:  tổng = {PSUM[100]:.3f}", WHITE),
+            (f"p ≤ 10 000:  tổng = {PSUM[10 ** 4]:.3f}", WHITE),
+            (f"p ≤ 1 triệu:  tổng = {PSUM[10 ** 6]:.3f} ≈ ln(ln n) + 0.26", GOLD)]]).arrange(DOWN, buff=0.25, aligned_edge=LEFT)
+        fitw(pl, 7.8).move_to([0, -2.9, 0])
+        for l in pl:
+            self.play(FadeIn(l, shift=UP * 0.1), run_time=0.5)
+            self.wait(1.2)
+        self.swap("Vẫn phân kỳ, chỉ chậm hơn nữa: ln(ln n) → ∞.\nSố nguyên tố đủ dày để tổng không dừng", color=GOLD)
+        self.wait(4.0)
+        self.play(FadeOut(VGroup(pn, rings_, pl)), run_time=0.6)
+
+        # ---------- tóm tắt + câu đố ----------
+        self.beat("summary")
         self.swap("Tóm tắt", color=GOLD)
         lines = VGroup(*[Text(s, font=FONT, font_size=30, color=c) for s, c in [
             ("độ nhô của n khối = (1 + 1/2 + … + 1/n) / 2 = Hₙ / 2", SUM_C),
             ("Hₙ ≈ ln n + 0.577 → ∞: chuỗi điều hoà phân kỳ", CURVE_C),
             ("1/3 + 1/4 ≥ 1/2,  1/5 + … + 1/8 ≥ 1/2,  …", WHITE),
-            ("số hạng → 0 vẫn chưa đủ để chuỗi hội tụ", GOLD)]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
+            ("số hạng → 0 vẫn chưa đủ để chuỗi hội tụ", GOLD),
+            ("1/n² → π²/6;  đan dấu 1 − 1/2 + 1/3 − … → ln 2", spectral(0.95)),
+            ("bỏ số chứa 9: hội tụ;  chỉ 1/p: phân kỳ", spectral(0.6))]]).arrange(DOWN, buff=0.4, aligned_edge=LEFT)
         fitw(lines, 8.0).move_to([0, 1.2, 0])
         self.play(LaggedStart(*[FadeIn(l, shift=UP * 0.15) for l in lines], lag_ratio=0.5), run_time=3.0)
         self.wait(10.0)
