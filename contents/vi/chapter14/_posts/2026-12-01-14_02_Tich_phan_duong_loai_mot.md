@@ -36,6 +36,10 @@ $$\int_Cf\,ds=\int_a^bf(r(t))\,\lVert r'(t)\rVert\,dt.$$
 
 Đó là giới hạn của tổng $\sum f(r(t_i^*))\,\Delta s_i$, với $\Delta s_i\approx\lVert r\'(t_i)\rVert\Delta t$ là độ dài một đoạn cung nhỏ (bài 06_02 và 09_03). Với $f=1$ ta được độ dài của $C$.
 
+<div class="textbook-statement" markdown="1">
+**Ý nghĩa hình học.** Nếu $f\ge0$ thì $\int_Cf\,ds$ là diện tích của "bức rèm" dựng thẳng đứng trên $C$, cao $f(x,y)$ tại mỗi điểm. Mỗi mẩu cung ngắn gần như thẳng, nên $ds=\sqrt{dx^2+dy^2}=\lVert r\'(t)\rVert\,dt$.
+</div>
+
 <div class="textbook-theorem" markdown="1">
 **Định lý 1.** $\int_Cf\,ds$ không phụ thuộc tham số hoá: nếu $t=\varphi(u)$ với $\varphi:[\alpha,\beta]\to[a,b]$ khả vi liên tục, song ánh, $\varphi\'\ne0$, và $\tilde r(u)=r(\varphi(u))$, thì hai công thức cho cùng giá trị (kể cả khi $\varphi$ đảo chiều).
 </div>
@@ -64,6 +68,10 @@ $$\int_0^1t\sqrt{1+4t^2}\,dt=\frac1{12}\big(5^{3/2}-1\big)\approx0.848.$$
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Đường xoắn ốc).** $r=(\cos t,\sin t,t)$, $0\le t\le2\pi$: $\lVert r\'\rVert=\sqrt2$. Độ dài $2\sqrt2\pi$, và $\int_Cz\,ds=\sqrt2\int_0^{2\pi}t\,dt=2\sqrt2\pi^2\approx27.9$.
 </div>
+
+## Video ngắn
+
+{% include reel.html src="line-integral-curtain.mp4" caption="Tích phân đường loại một là diện tích bức rèm: một điểm chạy dọc C quét lên bức rèm cao f; cắt thành dải hẹp, phóng to để thấy ds = √(dx² + dy²), mượn tham số t với ds = ‖r′(t)‖ dt, trải phẳng rèm theo s rồi theo t, đổi tham số mà diện tích không đổi, kiểm tra đường tròn bán kính 2 (16π), và dây nửa vòng tròn có mật độ 1 + y: khối lượng π + 2, trọng tâm (video không lời, khoảng 4 phút 20 giây)." %}
 
 ## Ứng dụng: dây kim loại
 

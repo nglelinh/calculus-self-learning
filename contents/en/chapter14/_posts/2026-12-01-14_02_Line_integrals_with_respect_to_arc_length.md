@@ -36,6 +36,10 @@ $$\int_Cf\,ds=\int_a^bf(r(t))\,\lVert r'(t)\rVert\,dt.$$
 
 It is the limit of sums $\sum f(r(t_i^*))\,\Delta s_i$, where $\Delta s_i\approx\lVert r\'(t_i)\rVert\Delta t$ is the length of a small arc (lessons 06_02 and 09_03). With $f=1$ we get the length of $C$.
 
+<div class="textbook-statement" markdown="1">
+**Geometric meaning.** If $f\ge0$, then $\int_Cf\,ds$ is the area of a vertical "curtain" standing on $C$ with height $f(x,y)$ at each point. A short piece of arc is almost straight, so $ds=\sqrt{dx^2+dy^2}=\lVert r\'(t)\rVert\,dt$.
+</div>
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** $\int_Cf\,ds$ does not depend on the parametrisation: if $t=\varphi(u)$ with $\varphi:[\alpha,\beta]\to[a,b]$ continuously differentiable, one-to-one and onto, $\varphi\'\ne0$, and $\tilde r(u)=r(\varphi(u))$, then both formulas give the same value (even if $\varphi$ reverses direction).
 </div>
@@ -64,6 +68,10 @@ $$\int_0^1t\sqrt{1+4t^2}\,dt=\frac1{12}\big(5^{3/2}-1\big)\approx0.848.$$
 <div class="textbook-example" markdown="1">
 **Example 3 (A helix).** $r=(\cos t,\sin t,t)$, $0\le t\le2\pi$: $\lVert r\'\rVert=\sqrt2$. The length is $2\sqrt2\pi$, and $\int_Cz\,ds=\sqrt2\int_0^{2\pi}t\,dt=2\sqrt2\pi^2\approx27.9$.
 </div>
+
+## Short video
+
+{% include reel.html src="line-integral-curtain.mp4" caption="The arc-length line integral is the area of a curtain: a point running along C sweeps up a curtain of height f; cutting it into thin strips, zooming in to see ds = √(dx² + dy²), borrowing a parameter t with ds = ‖r′(t)‖ dt, unrolling the curtain along s and then along t, a change of parameter that keeps the area, a check on the circle of radius 2 (16π), and a half-circle wire with density 1 + y: mass π + 2 and centre of mass (on-screen text in Vietnamese, silent video, about 4 minutes 20 seconds)." %}
 
 ## Application: wires
 
