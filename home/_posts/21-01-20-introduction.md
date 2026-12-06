@@ -16,4 +16,4 @@ Nội dung đang được xây dựng. Kế hoạch các chương nằm trong `P
 This is a self-study course in single-variable and multivariable calculus, written in Vietnamese and English.
 The content is under construction; see `PLAN.md` in the repository for the outline.
 
-Mã nguồn và góp ý: [GitHub](https://github.com/nglelinh/calculus-self-learning).
+Mã nguồn và góp ý: GitHub.
