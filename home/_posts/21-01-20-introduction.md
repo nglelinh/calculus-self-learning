@@ -14,6 +14,5 @@ rồi hàm nhiều biến, tích phân bội và giải tích vectơ. Mỗi bài
 Nội dung đang được xây dựng. Kế hoạch các chương nằm trong `PLAN.md` của repo.
 
 This is a self-study course in single-variable and multivariable calculus, written in Vietnamese and English.
-The content is under construction; see `PLAN.md` in the repository for the outline.
+The content is under construction.
 
-Mã nguồn và góp ý: GitHub.
