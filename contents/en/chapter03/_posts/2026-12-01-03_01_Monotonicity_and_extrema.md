@@ -85,6 +85,10 @@ By the Weierstrass theorem, a continuous function on $[a,b]$ has a maximum and a
 Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)=-22$, $f(4)=-15$. So the maximum is $10$ at $x=-1$ and the minimum $-22$ at $x=3$. On $[-2,0]$: compare $f(-2)=3$, $f(-1)=10$, $f(0)=5$, so the minimum is $3$ at the endpoint $x=-2$. Endpoints can carry the global extremum.
 </div>
 
+## Short video
+
+{% include reel.html src="monotone-extrema-probe.mp4" caption="Tangents coloured by the sign of the slope: f′ > 0 increasing, f′ < 0 decreasing; critical points, the sign-change test, x³ and |x|, the closed interval [−2, 3] and a thrown ball (silent video, 3 min 4 s)." %}
+
 ## Applications
 
 **Medicine: peak concentration.** $C\'(t)=5e^{-0.5t}(1-0.5t)$ vanishes at $t=2$; $C\'>0$ for $t<2$ and $<0$ for $t>2$. The peak is at 2 hours, with $C(2)=10e^{-1}\approx3.68$ mg/L.

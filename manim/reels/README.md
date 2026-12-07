@@ -57,3 +57,4 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `fubini_slicing.py` | `FubiniSlicing` | `fubini-slicing.mp4` (3:01, không lời) | 13_01 |
 | `gauss_source_flux.py` | `GaussSourceFlux` | `gauss-source-flux.mp4` (3:08, không lời) | 15_05 |
 | `line_integral_curtain.py` | `LineIntegralCurtain` | `line-integral-curtain.mp4` (4:20, không lời) | 14_02 |
+| `monotone_extrema_probe.py` | `MonotoneExtremaProbe` | `monotone-extrema-probe.mp4` (3:04, không lời) | 03_01 |

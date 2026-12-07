@@ -85,6 +85,10 @@ Theo định lý Weierstrass, hàm liên tục trên $[a,b]$ có max và min. Ch
 Điểm tới hạn trong đoạn: $-1$, $3$. Giá trị: $f(-2)=3$, $f(-1)=10$, $f(3)=-22$, $f(4)=-15$. Vậy max bằng $10$ tại $x=-1$, min bằng $-22$ tại $x=3$. Trên đoạn $[-2,0]$: so sánh $f(-2)=3$, $f(-1)=10$, $f(0)=5$, nên min bằng $3$ tại đầu mút $x=-2$. Đầu mút có thể là nơi đạt cực trị toàn cục.
 </div>
 
+## Video ngắn
+
+{% include reel.html src="monotone-extrema-probe.mp4" caption="Tiếp tuyến tô màu theo dấu độ dốc: f′ > 0 hàm tăng, f′ < 0 hàm giảm; điểm tới hạn, kiểm tra đổi dấu, x³ và |x|, đoạn đóng [−2, 3] và quả bóng ném lên (video không lời, 3 phút 4 giây)." %}
+
 ## Ứng dụng
 
 **Y học: nồng độ thuốc cực đại.** $C\'(t)=5e^{-0{,}5t}(1-0{,}5t)$, bằng 0 tại $t=2$; $C\'>0$ khi $t<2$ và $<0$ khi $t>2$. Nồng độ cao nhất sau 2 giờ, bằng $C(2)=10e^{-1}\approx3{,}68$ mg/L.
