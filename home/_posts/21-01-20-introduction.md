@@ -11,7 +11,7 @@ owner: Nguyễn Lê Linh
 Khoá tự học giải tích cho sinh viên đại học kỹ thuật và công nghệ: giới hạn, đạo hàm, tích phân, chuỗi,
 rồi hàm nhiều biến, tích phân bội và giải tích vectơ. Mỗi bài có bản tiếng Việt và tiếng Anh.
 
-Nội dung đang được xây dựng. Kế hoạch các chương nằm trong `PLAN.md` của repo.
+Nội dung đang được xây dựng. Các chương sẽ lần lượt xuất hiện ở thanh bên khi bài học được đăng.
 
 This is a self-study course in single-variable and multivariable calculus, written in Vietnamese and English.
 The content is under construction.
