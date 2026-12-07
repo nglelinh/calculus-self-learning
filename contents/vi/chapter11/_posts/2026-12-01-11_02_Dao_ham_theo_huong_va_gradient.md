@@ -67,6 +67,8 @@ $$D_uf(a)=\lim_{h\to0}\frac{f(a+hu)-f(a)}{h}.$$
 
 {% include reel.html src="gradient-steepest-ascent.mp4" caption="Quả bóng trên đồi: xoay hướng u để thấy D_u f = ∇f · u, gradient vuông góc đường mức và chỉ hướng dốc nhất; tính tay gradient của x² + 3y², đi dọc đường mức thì ∇f · u = 0, và gradient descent với các bước η khác nhau (êm, zíc zắc, phân kỳ) (video không lời, khoảng 3 phút 3 giây)." %}
 
+{% include reel.html src="gradient-ascent-mountain-3d.mp4" caption="Leo núi 3D theo gradient: đường mức là các lát cắt cùng độ cao; xoay mũi tên quanh một điểm để đo đạo hàm theo hướng (xuống dốc, đi ngang, lên dốc, dốc nhất); gradient vuông góc đường mức và D_u h = |∇h| · cos α; leo từng bước, đo lại ở mỗi điểm, tới đỉnh thì ∇h = 0; bẫy cực đại địa phương và điểm yên ngựa; lật núi thành thung lũng để chạy gradient descent với η nhỏ, vừa, lớn (video không lời, 3 phút 20 giây)." %}
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Nhiệt độ).** Nhiệt độ trên tấm kim loại là $T=100e^{-(x^2+2y^2)}$. Tại $(1,1)$: $\nabla T=100e^{-3}(-2x,-4y)=100e^{-3}(-2,-4)$. Con kiến muốn ấm lên nhanh nhất phải đi theo hướng $(-1,-2)/\sqrt5$, với tốc độ tăng $100e^{-3}\sqrt{20}\approx22.3$ độ trên một đơn vị dài.
 </div>
