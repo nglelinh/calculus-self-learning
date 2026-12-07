@@ -3,7 +3,6 @@ layout: post
 title: "Tính đơn điệu và cực trị"
 chapter: '03'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

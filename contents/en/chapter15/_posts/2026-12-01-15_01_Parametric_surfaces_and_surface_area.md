@@ -3,7 +3,6 @@ layout: post
 title: "Parametric surfaces and surface area"
 chapter: '15'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter15

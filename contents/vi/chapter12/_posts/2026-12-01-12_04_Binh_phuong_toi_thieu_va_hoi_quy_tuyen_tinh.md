@@ -3,7 +3,6 @@ layout: post
 title: "Bình phương tối thiểu và hồi quy tuyến tính"
 chapter: '12'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter12

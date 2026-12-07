@@ -3,7 +3,6 @@ layout: post
 title: "Maclaurin series of elementary functions"
 chapter: '08'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

@@ -3,7 +3,6 @@ layout: post
 title: "The definite integral and its properties"
 chapter: '04'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

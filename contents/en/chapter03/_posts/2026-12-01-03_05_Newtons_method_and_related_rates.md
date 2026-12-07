@@ -3,7 +3,6 @@ layout: post
 title: "Newton's method and related rates"
 chapter: '03'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

@@ -3,7 +3,6 @@ layout: post
 title: "Giới hạn của hàm số: trực giác"
 chapter: '01'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

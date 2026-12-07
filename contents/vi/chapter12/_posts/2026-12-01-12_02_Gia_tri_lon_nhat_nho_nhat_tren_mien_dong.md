@@ -3,7 +3,6 @@ layout: post
 title: "Giá trị lớn nhất, nhỏ nhất trên miền đóng"
 chapter: '12'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter12

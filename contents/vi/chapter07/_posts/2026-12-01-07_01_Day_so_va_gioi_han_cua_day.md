@@ -3,7 +3,6 @@ layout: post
 title: "Dãy số và giới hạn của dãy"
 chapter: '07'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

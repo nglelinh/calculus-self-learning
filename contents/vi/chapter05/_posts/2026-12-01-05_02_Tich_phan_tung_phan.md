@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân từng phần"
 chapter: '05'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

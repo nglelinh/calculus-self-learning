@@ -3,7 +3,6 @@ layout: post
 title: "Derivatives of inverse, implicit and parametric functions"
 chapter: '02'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

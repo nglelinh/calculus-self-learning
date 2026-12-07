@@ -3,7 +3,6 @@ layout: post
 title: "Quy tắc L'Hôpital và các dạng vô định"
 chapter: '02'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

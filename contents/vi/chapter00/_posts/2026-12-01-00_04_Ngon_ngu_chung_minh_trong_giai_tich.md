@@ -3,7 +3,6 @@ layout: post
 title: "Ngôn ngữ chứng minh trong giải tích"
 chapter: '00'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

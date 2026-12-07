@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân gần đúng"
 chapter: '04'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

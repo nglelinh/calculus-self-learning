@@ -3,7 +3,6 @@ layout: post
 title: "Toạ độ trụ và toạ độ cầu"
 chapter: '13'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter13

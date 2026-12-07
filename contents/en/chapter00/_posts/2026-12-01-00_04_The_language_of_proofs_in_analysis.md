@@ -3,7 +3,6 @@ layout: post
 title: "The language of proofs in analysis"
 chapter: '00'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

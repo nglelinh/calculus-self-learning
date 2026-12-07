@@ -3,7 +3,6 @@ layout: post
 title: "Limits and continuity of functions of several variables"
 chapter: '10'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

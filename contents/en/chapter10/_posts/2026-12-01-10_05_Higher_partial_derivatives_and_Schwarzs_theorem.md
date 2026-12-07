@@ -3,7 +3,6 @@ layout: post
 title: "Higher partial derivatives and Schwarz's theorem"
 chapter: '10'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

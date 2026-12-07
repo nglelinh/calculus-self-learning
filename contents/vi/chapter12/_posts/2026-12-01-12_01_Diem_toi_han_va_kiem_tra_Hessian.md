@@ -3,7 +3,6 @@ layout: post
 title: "Điểm tới hạn và kiểm tra Hessian"
 chapter: '12'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter12

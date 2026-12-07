@@ -3,7 +3,6 @@ layout: post
 title: "Applications of multiple integrals"
 chapter: '13'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter13

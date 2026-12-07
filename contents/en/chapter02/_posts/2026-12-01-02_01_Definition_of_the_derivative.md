@@ -3,7 +3,6 @@ layout: post
 title: "Definition of the derivative"
 chapter: '02'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

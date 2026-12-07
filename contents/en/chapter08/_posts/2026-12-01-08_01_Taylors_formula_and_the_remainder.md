@@ -3,7 +3,6 @@ layout: post
 title: "Taylor's formula and the remainder"
 chapter: '08'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

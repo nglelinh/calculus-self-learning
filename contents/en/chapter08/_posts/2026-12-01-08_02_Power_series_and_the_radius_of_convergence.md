@@ -3,7 +3,6 @@ layout: post
 title: "Power series and the radius of convergence"
 chapter: '08'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

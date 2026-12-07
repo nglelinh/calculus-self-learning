@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng trong kinh tế và khoa học"
 chapter: '06'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

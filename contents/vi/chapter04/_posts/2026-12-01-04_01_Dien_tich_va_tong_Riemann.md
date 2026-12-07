@@ -3,7 +3,6 @@ layout: post
 title: "Diện tích và tổng Riemann"
 chapter: '04'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

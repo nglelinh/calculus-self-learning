@@ -3,7 +3,6 @@ layout: post
 title: "Absolute maxima and minima on closed regions"
 chapter: '12'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter12

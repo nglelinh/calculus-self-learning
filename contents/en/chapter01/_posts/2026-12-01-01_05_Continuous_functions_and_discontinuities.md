@@ -3,7 +3,6 @@ layout: post
 title: "Continuous functions and types of discontinuity"
 chapter: '01'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Định nghĩa đạo hàm"
 chapter: '02'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

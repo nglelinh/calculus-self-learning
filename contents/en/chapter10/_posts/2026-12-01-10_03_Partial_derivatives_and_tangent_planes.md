@@ -3,7 +3,6 @@ layout: post
 title: "Partial derivatives and tangent planes"
 chapter: '10'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

@@ -3,7 +3,6 @@ layout: post
 title: "Phương pháp Newton và tốc độ liên quan"
 chapter: '03'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

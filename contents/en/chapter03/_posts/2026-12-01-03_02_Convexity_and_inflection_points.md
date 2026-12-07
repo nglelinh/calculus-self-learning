@@ -3,7 +3,6 @@ layout: post
 title: "Convex and concave functions, inflection points"
 chapter: '03'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

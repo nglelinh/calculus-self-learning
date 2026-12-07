@@ -3,7 +3,6 @@ layout: post
 title: "Limits of functions: intuition"
 chapter: '01'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

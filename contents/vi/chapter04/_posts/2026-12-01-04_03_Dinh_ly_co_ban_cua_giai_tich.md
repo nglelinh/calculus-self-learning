@@ -3,7 +3,6 @@ layout: post
 title: "Định lý cơ bản của giải tích"
 chapter: '04'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

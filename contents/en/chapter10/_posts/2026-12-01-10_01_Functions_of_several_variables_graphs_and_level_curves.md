@@ -3,7 +3,6 @@ layout: post
 title: "Functions of several variables, graphs and level curves"
 chapter: '10'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

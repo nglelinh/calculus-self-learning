@@ -3,7 +3,6 @@ layout: post
 title: "Các định lý giá trị trung bình"
 chapter: '02'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân hàm lượng giác và hàm vô tỉ"
 chapter: '05'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

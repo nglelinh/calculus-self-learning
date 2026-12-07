@@ -3,7 +3,6 @@ layout: post
 title: "The ε–δ definition of a limit"
 chapter: '01'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

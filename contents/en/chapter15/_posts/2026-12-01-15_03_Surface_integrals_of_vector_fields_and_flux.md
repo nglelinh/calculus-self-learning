@@ -3,7 +3,6 @@ layout: post
 title: "Surface integrals of vector fields and flux"
 chapter: '15'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter15

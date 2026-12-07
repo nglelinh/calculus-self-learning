@@ -3,7 +3,6 @@ layout: post
 title: "Uniform convergence and Fourier series (introduction)"
 chapter: '08'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter08

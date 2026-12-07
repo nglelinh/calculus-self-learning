@@ -3,7 +3,6 @@ layout: post
 title: "Hàm nhiều biến, đồ thị và đường mức"
 chapter: '10'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

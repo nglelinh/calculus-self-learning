@@ -3,7 +3,6 @@ layout: post
 title: "Parametric curves"
 chapter: '09'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter09

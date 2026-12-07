@@ -3,7 +3,6 @@ layout: post
 title: "Several constraints and the meaning of the multipliers"
 chapter: '12'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter12

@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân kép trên miền tổng quát"
 chapter: '13'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter13

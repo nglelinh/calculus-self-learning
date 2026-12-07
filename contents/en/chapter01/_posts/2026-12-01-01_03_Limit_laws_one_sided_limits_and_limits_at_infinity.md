@@ -3,7 +3,6 @@ layout: post
 title: "Limit laws, one-sided limits and limits at infinity"
 chapter: '01'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Area and Riemann sums"
 chapter: '04'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

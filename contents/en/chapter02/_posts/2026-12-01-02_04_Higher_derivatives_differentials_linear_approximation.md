@@ -3,7 +3,6 @@ layout: post
 title: "Higher derivatives, differentials and linear approximation"
 chapter: '02'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

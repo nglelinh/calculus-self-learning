@@ -3,7 +3,6 @@ layout: post
 title: "Quy tắc chuỗi và ma trận Jacobi"
 chapter: '11'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter11

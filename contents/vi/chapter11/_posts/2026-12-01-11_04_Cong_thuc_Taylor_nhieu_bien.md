@@ -3,7 +3,6 @@ layout: post
 title: "Công thức Taylor nhiều biến"
 chapter: '11'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter11

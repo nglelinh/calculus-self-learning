@@ -3,7 +3,6 @@ layout: post
 title: "Nhiều ràng buộc và ý nghĩa của nhân tử"
 chapter: '12'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter12

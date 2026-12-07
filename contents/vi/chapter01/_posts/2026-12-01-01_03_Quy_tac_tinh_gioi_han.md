@@ -3,7 +3,6 @@ layout: post
 title: "Quy tắc tính giới hạn, giới hạn một phía và ở vô cực"
 chapter: '01'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

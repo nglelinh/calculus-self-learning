@@ -3,7 +3,6 @@ layout: post
 title: introduction
 order: 3
 chapter: home
-owner: Nguyễn Lê Linh
 ---
 
 # Giải tích 1 và 2 / Calculus I & II

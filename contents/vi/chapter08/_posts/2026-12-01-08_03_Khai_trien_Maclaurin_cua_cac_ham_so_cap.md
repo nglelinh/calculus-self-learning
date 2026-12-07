@@ -3,7 +3,6 @@ layout: post
 title: "Khai triển Maclaurin của các hàm sơ cấp"
 chapter: '08'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

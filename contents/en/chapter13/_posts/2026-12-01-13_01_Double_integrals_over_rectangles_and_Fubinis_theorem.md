@@ -3,7 +3,6 @@ layout: post
 title: "Double integrals over rectangles and Fubini's theorem"
 chapter: '13'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter13

@@ -3,7 +3,6 @@ layout: post
 title: "Triple integrals"
 chapter: '13'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter13

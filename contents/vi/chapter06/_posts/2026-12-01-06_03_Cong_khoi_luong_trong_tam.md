@@ -3,7 +3,6 @@ layout: post
 title: "Công, khối lượng và trọng tâm"
 chapter: '06'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

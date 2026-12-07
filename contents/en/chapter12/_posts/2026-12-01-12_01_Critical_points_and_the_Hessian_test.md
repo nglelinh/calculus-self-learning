@@ -3,7 +3,6 @@ layout: post
 title: "Critical points and the Hessian test"
 chapter: '12'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter12

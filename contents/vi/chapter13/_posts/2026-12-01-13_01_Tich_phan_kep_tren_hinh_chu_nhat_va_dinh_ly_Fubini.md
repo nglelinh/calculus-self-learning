@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân kép trên hình chữ nhật và định lý Fubini"
 chapter: '13'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter13

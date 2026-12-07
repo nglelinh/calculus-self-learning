@@ -3,7 +3,6 @@ layout: post
 title: "Tổng kết: một công thức cho mọi định lý"
 chapter: '15'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter15

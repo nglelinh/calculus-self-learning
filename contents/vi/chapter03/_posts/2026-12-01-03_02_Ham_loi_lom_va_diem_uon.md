@@ -3,7 +3,6 @@ layout: post
 title: "Hàm lồi, lõm và điểm uốn"
 chapter: '03'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

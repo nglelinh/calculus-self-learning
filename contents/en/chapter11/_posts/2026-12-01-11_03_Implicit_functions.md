@@ -3,7 +3,6 @@ layout: post
 title: "Implicit functions"
 chapter: '11'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter11

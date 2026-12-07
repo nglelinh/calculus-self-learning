@@ -3,7 +3,6 @@ layout: post
 title: "Chuỗi số, chuỗi hình học và chuỗi điều hoà"
 chapter: '07'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

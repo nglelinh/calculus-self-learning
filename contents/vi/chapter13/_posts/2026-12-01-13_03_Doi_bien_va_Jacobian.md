@@ -3,7 +3,6 @@ layout: post
 title: "Đổi biến và Jacobian"
 chapter: '13'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter13

@@ -3,7 +3,6 @@ layout: post
 title: "Độ dài cung và diện tích mặt tròn xoay"
 chapter: '06'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

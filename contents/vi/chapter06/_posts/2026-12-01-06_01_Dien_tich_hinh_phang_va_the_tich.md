@@ -3,7 +3,6 @@ layout: post
 title: "Diện tích hình phẳng và thể tích vật thể"
 chapter: '06'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

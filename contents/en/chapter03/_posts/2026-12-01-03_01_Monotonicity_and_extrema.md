@@ -3,7 +3,6 @@ layout: post
 title: "Monotonicity and extrema"
 chapter: '03'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter03

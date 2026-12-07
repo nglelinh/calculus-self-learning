@@ -3,7 +3,6 @@ layout: post
 title: "Các tiêu chuẩn hội tụ chuỗi số dương"
 chapter: '07'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

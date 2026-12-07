@@ -3,7 +3,6 @@ layout: post
 title: "The Gaussian integral and the Gamma function"
 chapter: '05'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

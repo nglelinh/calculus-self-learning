@@ -3,7 +3,6 @@ layout: post
 title: "Average value and RMS value"
 chapter: '06'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06

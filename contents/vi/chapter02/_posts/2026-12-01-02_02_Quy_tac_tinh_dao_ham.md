@@ -3,7 +3,6 @@ layout: post
 title: "Quy tắc tính đạo hàm"
 chapter: '02'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

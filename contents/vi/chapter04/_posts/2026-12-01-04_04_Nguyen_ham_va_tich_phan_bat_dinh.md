@@ -3,7 +3,6 @@ layout: post
 title: "Nguyên hàm và tích phân bất định"
 chapter: '04'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

@@ -3,7 +3,6 @@ layout: post
 title: "Change of variables and the Jacobian"
 chapter: '13'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter13

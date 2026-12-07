@@ -3,7 +3,6 @@ layout: post
 title: "Giá trị trung bình và giá trị hiệu dụng"
 chapter: '06'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter06

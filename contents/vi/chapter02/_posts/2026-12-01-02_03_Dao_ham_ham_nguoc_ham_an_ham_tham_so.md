@@ -3,7 +3,6 @@ layout: post
 title: "Đạo hàm của hàm ngược, hàm ẩn, hàm cho bởi tham số"
 chapter: '02'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter02

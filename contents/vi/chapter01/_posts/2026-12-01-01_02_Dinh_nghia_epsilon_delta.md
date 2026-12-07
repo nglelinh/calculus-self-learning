@@ -3,7 +3,6 @@ layout: post
 title: "Định nghĩa ε–δ của giới hạn"
 chapter: '01'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

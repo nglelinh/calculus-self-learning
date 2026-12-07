@@ -3,7 +3,6 @@ layout: post
 title: "The divergence theorem (Gauss)"
 chapter: '15'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter15

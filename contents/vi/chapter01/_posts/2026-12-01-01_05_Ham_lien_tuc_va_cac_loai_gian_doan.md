@@ -3,7 +3,6 @@ layout: post
 title: "Hàm liên tục và các loại gián đoạn"
 chapter: '01'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

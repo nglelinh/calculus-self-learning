@@ -3,7 +3,6 @@ layout: post
 title: "Numerical integration"
 chapter: '04'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

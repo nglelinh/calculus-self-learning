@@ -3,7 +3,6 @@ layout: post
 title: "Trường vectơ, divergence và curl"
 chapter: '14'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter14

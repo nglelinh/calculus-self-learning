@@ -3,7 +3,6 @@ layout: post
 title: "Convergence tests for positive series"
 chapter: '07'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

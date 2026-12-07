@@ -3,7 +3,6 @@ layout: post
 title: "Khảo sát và vẽ đồ thị hàm số"
 chapter: '03'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

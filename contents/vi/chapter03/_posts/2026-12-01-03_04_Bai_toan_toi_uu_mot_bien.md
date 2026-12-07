@@ -3,7 +3,6 @@ layout: post
 title: "Bài toán tối ưu một biến"
 chapter: '03'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter03

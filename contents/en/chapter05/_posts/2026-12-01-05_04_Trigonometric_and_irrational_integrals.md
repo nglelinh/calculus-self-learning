@@ -3,7 +3,6 @@ layout: post
 title: "Trigonometric and irrational integrals"
 chapter: '05'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân đường loại hai"
 chapter: '14'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter14

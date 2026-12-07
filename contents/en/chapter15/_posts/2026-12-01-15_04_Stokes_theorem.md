@@ -3,7 +3,6 @@ layout: post
 title: "Stokes' theorem"
 chapter: '15'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter15

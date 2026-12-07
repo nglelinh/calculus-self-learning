@@ -3,7 +3,6 @@ layout: post
 title: "Chuyển động trong không gian"
 chapter: '09'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter09

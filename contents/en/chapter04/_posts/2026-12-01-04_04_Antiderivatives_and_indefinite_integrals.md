@@ -3,7 +3,6 @@ layout: post
 title: "Antiderivatives and indefinite integrals"
 chapter: '04'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

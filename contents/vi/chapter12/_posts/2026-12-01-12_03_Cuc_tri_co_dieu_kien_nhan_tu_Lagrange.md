@@ -3,7 +3,6 @@ layout: post
 title: "Cực trị có điều kiện, nhân tử Lagrange"
 chapter: '12'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter12

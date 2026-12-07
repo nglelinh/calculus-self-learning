@@ -3,7 +3,6 @@ layout: post
 title: contents
 chapter: home
 order: 1
-owner: Nguyễn Lê Linh
 ---
 
 # Mục tiêu

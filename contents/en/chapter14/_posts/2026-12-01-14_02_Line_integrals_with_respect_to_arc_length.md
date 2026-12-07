@@ -3,7 +3,6 @@ layout: post
 title: "Line integrals with respect to arc length"
 chapter: '14'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter14

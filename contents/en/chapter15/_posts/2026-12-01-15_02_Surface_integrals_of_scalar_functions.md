@@ -3,7 +3,6 @@ layout: post
 title: "Surface integrals of scalar functions"
 chapter: '15'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter15

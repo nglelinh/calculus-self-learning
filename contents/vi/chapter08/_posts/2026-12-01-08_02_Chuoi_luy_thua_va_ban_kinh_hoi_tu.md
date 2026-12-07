@@ -3,7 +3,6 @@ layout: post
 title: "Chuỗi lũy thừa và bán kính hội tụ"
 chapter: '08'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

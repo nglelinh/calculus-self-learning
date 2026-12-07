@@ -3,7 +3,6 @@ layout: post
 title: "Functions and graphs"
 chapter: '00'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter00

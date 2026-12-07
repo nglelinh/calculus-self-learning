@@ -3,7 +3,6 @@ layout: post
 title: "Constrained extrema and Lagrange multipliers"
 chapter: '12'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter12

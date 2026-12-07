@@ -3,7 +3,6 @@ layout: post
 title: "Khả vi và vi phân toàn phần"
 chapter: '10'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

@@ -3,7 +3,6 @@ layout: post
 title: "Alternating series, absolute and conditional convergence"
 chapter: '07'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter07

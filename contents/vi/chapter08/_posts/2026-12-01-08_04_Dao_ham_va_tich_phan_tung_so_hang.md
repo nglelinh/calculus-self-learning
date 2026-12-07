@@ -3,7 +3,6 @@ layout: post
 title: "Đạo hàm và tích phân từng số hạng"
 chapter: '08'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

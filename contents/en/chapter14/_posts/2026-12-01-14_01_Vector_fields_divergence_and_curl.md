@@ -3,7 +3,6 @@ layout: post
 title: "Vector fields, divergence and curl"
 chapter: '14'
 order: 1
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter14

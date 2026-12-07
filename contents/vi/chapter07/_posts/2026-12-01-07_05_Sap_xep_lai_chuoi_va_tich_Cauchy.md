@@ -3,7 +3,6 @@ layout: post
 title: "Sắp xếp lại chuỗi và tích Cauchy"
 chapter: '07'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

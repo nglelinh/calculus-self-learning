@@ -3,7 +3,6 @@ layout: post
 title: "Giới hạn cơ bản, vô cùng bé và vô cùng lớn"
 chapter: '01'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter01

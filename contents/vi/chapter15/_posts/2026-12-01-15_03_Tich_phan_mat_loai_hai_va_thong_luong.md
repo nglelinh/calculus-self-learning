@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân mặt loại hai và thông lượng"
 chapter: '15'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter15

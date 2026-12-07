@@ -3,7 +3,6 @@ layout: post
 title: "Lan truyền ngược là quy tắc chuỗi"
 chapter: '11'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter11

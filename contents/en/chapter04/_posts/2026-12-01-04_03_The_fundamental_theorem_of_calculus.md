@@ -3,7 +3,6 @@ layout: post
 title: "The fundamental theorem of calculus"
 chapter: '04'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter04

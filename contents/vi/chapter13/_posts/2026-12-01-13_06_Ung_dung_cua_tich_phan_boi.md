@@ -3,7 +3,6 @@ layout: post
 title: "Ứng dụng của tích phân bội"
 chapter: '13'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter13

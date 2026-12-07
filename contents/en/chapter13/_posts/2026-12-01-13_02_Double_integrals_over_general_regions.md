@@ -3,7 +3,6 @@ layout: post
 title: "Double integrals over general regions"
 chapter: '13'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter13

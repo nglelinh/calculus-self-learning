@@ -3,7 +3,6 @@ layout: post
 title: "Summary: one formula for all the theorems"
 chapter: '15'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter15

@@ -3,7 +3,6 @@ layout: post
 title: "Chuỗi đan dấu, hội tụ tuyệt đối và bán hội tụ"
 chapter: '07'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter07

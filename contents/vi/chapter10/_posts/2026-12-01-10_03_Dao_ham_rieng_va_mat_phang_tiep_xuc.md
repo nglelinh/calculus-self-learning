@@ -3,7 +3,6 @@ layout: post
 title: "Đạo hàm riêng và mặt phẳng tiếp xúc"
 chapter: '10'
 order: 3
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

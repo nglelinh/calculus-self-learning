@@ -3,7 +3,6 @@ layout: post
 title: "Hội tụ đều và chuỗi Fourier (giới thiệu)"
 chapter: '08'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

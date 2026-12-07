@@ -3,7 +3,6 @@ layout: post
 title: "L'Hôpital's rule and indeterminate forms"
 chapter: '02'
 order: 6
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

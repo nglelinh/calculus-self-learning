@@ -3,7 +3,6 @@ layout: post
 title: "The mean value theorems"
 chapter: '02'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter02

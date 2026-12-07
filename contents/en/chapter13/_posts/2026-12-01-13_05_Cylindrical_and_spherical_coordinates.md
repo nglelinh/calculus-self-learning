@@ -3,7 +3,6 @@ layout: post
 title: "Cylindrical and spherical coordinates"
 chapter: '13'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter13

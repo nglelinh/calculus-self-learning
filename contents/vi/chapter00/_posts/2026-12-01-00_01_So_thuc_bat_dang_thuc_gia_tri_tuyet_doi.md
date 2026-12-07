@@ -3,7 +3,6 @@ layout: post
 title: "Số thực, bất đẳng thức, giá trị tuyệt đối"
 chapter: '00'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter00

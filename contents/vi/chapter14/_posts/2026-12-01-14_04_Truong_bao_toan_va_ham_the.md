@@ -3,7 +3,6 @@ layout: post
 title: "Trường bảo toàn và hàm thế"
 chapter: '14'
 order: 4
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter14

@@ -3,7 +3,6 @@ layout: post
 title: "Directional derivatives and the gradient"
 chapter: '11'
 order: 2
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter11

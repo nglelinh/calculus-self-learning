@@ -3,7 +3,6 @@ layout: post
 title: "Công thức Taylor và phần dư"
 chapter: '08'
 order: 1
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter08

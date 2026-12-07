@@ -3,7 +3,6 @@ layout: post
 title: "Đạo hàm riêng cấp cao và định lý Schwarz"
 chapter: '10'
 order: 5
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter10

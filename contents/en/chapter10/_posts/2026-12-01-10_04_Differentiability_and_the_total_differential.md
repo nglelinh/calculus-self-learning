@@ -3,7 +3,6 @@ layout: post
 title: "Differentiability and the total differential"
 chapter: '10'
 order: 4
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter10

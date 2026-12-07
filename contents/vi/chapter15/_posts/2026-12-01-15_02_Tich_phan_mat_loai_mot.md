@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân mặt loại một"
 chapter: '15'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter15

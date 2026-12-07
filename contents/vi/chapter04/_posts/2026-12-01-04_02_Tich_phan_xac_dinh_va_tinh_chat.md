@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân xác định và tính chất"
 chapter: '04'
 order: 2
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter04

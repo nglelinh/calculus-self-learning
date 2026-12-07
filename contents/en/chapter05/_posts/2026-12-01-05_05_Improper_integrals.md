@@ -3,7 +3,6 @@ layout: post
 title: "Improper integrals"
 chapter: '05'
 order: 5
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter05

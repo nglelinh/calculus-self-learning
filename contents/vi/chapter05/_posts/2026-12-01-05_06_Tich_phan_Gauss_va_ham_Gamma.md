@@ -3,7 +3,6 @@ layout: post
 title: "Tích phân Gauss và hàm Gamma"
 chapter: '05'
 order: 6
-owner: Nguyen Le Linh
 lang: vi
 categories:
 - chapter05

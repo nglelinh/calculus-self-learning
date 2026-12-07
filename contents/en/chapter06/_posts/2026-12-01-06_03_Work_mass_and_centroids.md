@@ -3,7 +3,6 @@ layout: post
 title: "Work, mass and centroids"
 chapter: '06'
 order: 3
-owner: Nguyen Le Linh
 lang: en
 categories:
 - chapter06
