@@ -90,6 +90,10 @@ $$\ln\frac{x_1+\dots+x_n}n\ge\frac{\ln x_1+\dots+\ln x_n}n=\ln\sqrt[n]{x_1\cdots
 Vì $\ln$ tăng: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. Với $2,8$: trung bình cộng $5\ge$ trung bình nhân $4$.
 </div>
 
+## Video ngắn
+
+{% include reel.html src="convexity-chord-jensen.mp4" caption="Dây cung nằm trên đồ thị là hàm lồi: dấu của f″, điểm uốn của x³ − 3x² + 2, x⁴ không có điểm uốn, tiếp tuyến dưới đồ thị, Jensen và AM–GM, người ngại rủi ro và hàm mất mát lồi (video không lời, 3 phút 16 giây)." %}
+
 ## Ứng dụng
 
 **Kinh tế: ngại rủi ro.** Với $u(w)=\ln w$, trò chơi đầu bài cho độ thoả dụng kỳ vọng $\tfrac12\ln50+\tfrac12\ln150=\ln\sqrt{7500}\approx\ln86{,}6$, nhỏ hơn $\ln100$. Theo Jensen, điều này đúng với mọi hàm lõm. Người chơi coi trò chơi tương đương với chắc chắn có 86,6 triệu, nên sẵn sàng trả tới 13,4 triệu phí bảo hiểm để tránh rủi ro.

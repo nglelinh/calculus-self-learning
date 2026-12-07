@@ -90,6 +90,10 @@ $$\ln\frac{x_1+\dots+x_n}n\ge\frac{\ln x_1+\dots+\ln x_n}n=\ln\sqrt[n]{x_1\cdots
 Since $\ln$ is increasing: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. For $2,8$: arithmetic mean $5\ge$ geometric mean $4$.
 </div>
 
+## Short video
+
+{% include reel.html src="convexity-chord-jensen.mp4" caption="A chord above the graph means convex: the sign of f″, the inflection of x³ − 3x² + 2, x⁴ without an inflection, tangents under the graph, Jensen and AM–GM, risk aversion and convex losses (silent video, 3 min 16 s)." %}
+
 ## Applications
 
 **Economics: risk aversion.** With $u(w)=\ln w$, the game above has expected utility $\tfrac12\ln50+\tfrac12\ln150=\ln\sqrt{7500}\approx\ln86.6$, less than $\ln100$. By Jensen this holds for every concave utility. The player values the game like a sure 86.6 million, so would pay up to 13.4 million in insurance to avoid the risk.
