@@ -14,125 +14,158 @@ excerpt: "Tích phân của hàm vô hướng trên mặt, dùng tính đối x�
 
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
-- tính $\iint_Sf\,dS$ bằng một tham số hoá của mặt;
-- dùng tính đối xứng để rút gọn tích phân trên mặt cầu;
-- tính khối lượng, trọng tâm, mômen quán tính của vỏ mỏng.
+- tính $\iint_S f\,dS$ bằng cách quy về tích phân kép qua phần tử diện tích $dS=\lVert r_u\times r_v\rVert\,du\,dv$;
+- khai thác tính đối xứng để tính nhanh tích phân trên mặt cầu mà không cần lấy nguyên hàm;
+- tính khối lượng, trọng tâm và mômen quán tính của một vỏ mỏng $3\text{D}$;
+- tính giá trị trung bình theo diện tích trên bề mặt hành tinh.
 
 </div>
 
-## Vì sao cần bài này
+## 1. Bài toán mở đầu: Nhiệt độ trung bình trên bề mặt Trái Đất
 
-Tích phân đường loại một (bài 14_02) cộng một đại lượng dọc sợi dây. Tích phân mặt loại một làm điều tương tự trên một tấm vỏ mỏng: khối lượng của vỏ trứng có độ dày thay đổi, điện tích trên mặt vật dẫn, nhiệt độ trung bình trên bề mặt Trái Đất.
+Giả sử nhiệt độ trên bề mặt một hành tinh hình cầu bán kính $R$ phụ thuộc vào vĩ độ theo mô hình $T = T_0 - T_1 \cos^2\varphi$ (ấm nhất $T_0$ ở xích đạo $\varphi = \pi/2$, lạnh nhất $T_0 - T_1$ ở hai cực $\varphi = 0, \pi$).
 
-## Định nghĩa
+Nếu bạn chỉ lấy trung bình cộng theo góc vĩ độ $\varphi$, bạn sẽ đánh giá vùng cực quá cao vì các vòng vĩ tuyến gần cực rất nhỏ, trong khi vùng xích đạo rộng hơn nhiều! Để tính đúng nhiệt độ trung bình của hành tinh, ta phải cộng nhiệt độ có trọng số theo **diện tích thực tế** từng mảnh vỏ cầu: $\dfrac{1}{A(S)}\iint_S T\,dS$.
+
+**Câu hỏi:** Tích phân mặt loại một $\iint_S f\,dS$ được tính như thế nào, và có mẹo đối xứng nào giúp ta tính $\iint_S \cos^2\varphi\,dS$ trong $10$ giây?
+
+## 2. Trực giác và Định nghĩa
+
+Nếu tích phân đường loại một (bài 14_02) cộng một đại lượng vô hướng dọc theo sợi dây ($ds$), thì **tích phân mặt loại một** cộng đại lượng vô hướng $f(x, y, z)$ trên từng mảnh diện tích nhỏ $dS$ của một tấm vỏ mỏng.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa.** Cho mặt trơn $S$ tham số hoá bởi $r:D\to\mathbb R^3$ và $f$ liên tục trên $S$:
+**Định nghĩa (Tích phân mặt loại một).** Cho mặt trơn $S$ tham số hóa bởi $r:D\to\mathbb R^3$ và hàm $f$ liên tục trên $S$:
 
-$$\iint_Sf\,dS=\iint_Df(r(u,v))\,\lVert r_u\times r_v\rVert\,du\,dv.$$
-
+$$\iint_S f\,dS = \iint_D f(r(u,v))\,\lVert r_u\times r_v\rVert\,du\,dv.$$
 </div>
 
-Với $f=1$ ta được diện tích (bài 15_01). Như với tích phân loại một trên đường cong, giá trị không phụ thuộc tham số hoá: đổi tham số $(u,v)=\Phi(s,t)$ thì $r_s\times r_t=(r_u\times r_v)\det J_\Phi$, và công thức đổi biến (bài 13_03) hấp thụ $\lvert\det J_\Phi\rvert$.
+Tương tự tích phân đường loại một, giá trị của $\iint_S f\,dS$ **không phụ thuộc cách tham số hóa hay hướng pháp tuyến** của mặt $S$. Hai công thức $dS$ dùng nhiều nhất là:
+- **Mặt cầu** bán kính $R$: $dS = R^2\sin\varphi\,d\varphi\,d\theta$.
+- **Đồ thị** $z=g(x,y)$: $dS = \sqrt{1+g_x^2+g_y^2}\,dA$.
 
-Hai trường hợp hay dùng: mặt cầu, $dS=R^2\sin\varphi\,d\varphi\,d\theta$; đồ thị $z=g(x,y)$, $dS=\sqrt{1+g_x^2+g_y^2}\,dA$.
-
-<div class="textbook-example" markdown="1">
-**Ví dụ 1 (Đối xứng).** $\iint_Sz^2\,dS$ trên mặt cầu đơn vị. Do đối xứng, $\iint x^2=\iint y^2=\iint z^2$, và tổng là $\iint1\,dS=4\pi$ (vì $x^2+y^2+z^2=1$ trên $S$). Vậy $\iint_Sz^2\,dS=\tfrac{4\pi}3$, không cần tích phân.
-</div>
+## 3. Khám phá sức mạnh của Đối xứng và Tính toán
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2.** $\iint_Sz\,dS$ trên nửa mặt cầu $z\ge0$ bán kính $R$:
+**Ví dụ 1 (Mẹo đối xứng trên mặt cầu).** Tính $\iint_S z^2\,dS$ trên mặt cầu đơn vị $x^2+y^2+z^2=1$.
+Do mặt cầu hoàn toàn đối xứng khi đổi vai trò ba trục $x, y, z$, ta có:
 
-$$\int_0^{2\pi}\int_0^{\pi/2}R\cos\varphi\cdot R^2\sin\varphi\,d\varphi\,d\theta=2\pi R^3\cdot\frac12=\pi R^3.$$
+$$\iint_S x^2\,dS = \iint_S y^2\,dS = \iint_S z^2\,dS.$$
 
-Chia cho diện tích $2\pi R^2$: trọng tâm của vỏ bán cầu ở độ cao $\bar z=R/2$, đúng giữa (hệ quả của định lý Archimedes, bài 15_01). So với bán cầu đặc, $\bar z=\tfrac38R$.
+Cộng cả ba tích phân lại: $3\iint_S z^2\,dS = \iint_S (x^2+y^2+z^2)\,dS = \iint_S 1\,dS = 4\pi$. Suy ra ngay $\iint_S z^2\,dS = \dfrac{4\pi}{3}$ mà **không cần tính một tích phân nào**!
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Đồ thị).** $\iint_Sy\,dS$ với $S$: $z=x+y^2$, $0\le x\le1$, $0\le y\le2$. $dS=\sqrt{1+1+4y^2}\,dA$:
+**Ví dụ 2 (Trọng tâm vỏ bán cầu).** Tính $\iint_S z\,dS$ trên nửa mặt cầu trên $z\ge 0$ bán kính $R$:
 
-$$\int_0^1\int_0^2y\sqrt{2+4y^2}\,dy\,dx=\Big[\frac{(2+4y^2)^{3/2}}{12}\Big]_0^2=\frac{18^{3/2}-2^{3/2}}{12}=\frac{13\sqrt2}3\approx6.13.$$
+$$\int_0^{2\pi}\int_0^{\pi/2} R\cos\varphi\cdot R^2\sin\varphi\,d\varphi\,d\theta = 2\pi R^3\cdot\frac12 = \pi R^3.$$
 
+Chia cho diện tích $2\pi R^2$: trọng tâm của vỏ bán cầu ở độ cao $\bar z = \dfrac{R}{2}$ (đúng chính giữa — hệ quả trực tiếp của định lý đới cầu Archimedes, cao hơn trọng tâm $\tfrac{3}{8}R$ của bán cầu đặc!).
 </div>
 
-## Ứng dụng
+<div class="textbook-example" markdown="1">
+**Ví dụ 3 (Mặt đồ thị).** $\iint_S y\,dS$ với $S: z=x+y^2$, $0\le x\le 1$, $0\le y\le 2$. Có $dS=\sqrt{1+1+4y^2}\,dA$:
 
-**Mômen quán tính của vỏ cầu.** Vỏ cầu mỏng đồng chất bán kính $R$, khối lượng $M$: theo ví dụ 1 (phóng to theo $R$), $\iint(x^2+y^2)\,dS=\tfrac23\iint(x^2+y^2+z^2)\,dS=\tfrac23R^2\cdot4\pi R^2$. Nhân với mật độ $\tfrac M{4\pi R^2}$: $I_z=\tfrac23MR^2$, khớp bài 13_05 (bài tập 6). Quả bóng rỗng khó quay hơn quả cầu đặc cùng khối lượng ($\tfrac25MR^2$).
+$$\int_0^1\int_0^2 y\sqrt{2+4y^2}\,dy\,dx=\Big[\frac{(2+4y^2)^{3/2}}{12}\Big]_0^2=\frac{18^{3/2}-2^{3/2}}{12}=\frac{13\sqrt 2}{3}\approx 6.13.$$
+</div>
 
-**Nhiệt độ trung bình.** Trung bình của $f$ trên $S$ là $\tfrac1{A(S)}\iint_Sf\,dS$. Một mô hình đơn giản cho nhiệt độ bề mặt hành tinh là $T=T_0-T_1\cos^2\varphi$ với $T_1>0$ ($T_0$ ở xích đạo $\varphi=\pi/2$, lạnh hơn $T_1$ ở hai cực); theo ví dụ 1, trung bình là $T_0-\tfrac13T_1$, gần nhiệt độ xích đạo hơn nhiệt độ cực. Chú ý: trung bình theo diện tích, không theo vĩ độ; vùng gần xích đạo chiếm nhiều diện tích hơn.
+## 4. Ứng dụng: Mômen quán tính vỏ cầu và Nhiệt độ hành tinh
 
-## Bài tập
+**Vật lý: Mômen quán tính của vỏ cầu rỗng.** Vỏ cầu mỏng đồng chất bán kính $R$, khối lượng $M$ (mật độ mặt $\sigma = \tfrac{M}{4\pi R^2}$): dùng kết quả đối xứng ở Ví dụ 1 (phóng theo $R$), $\iint_S (x^2+y^2)\,dS = \tfrac23 R^2\cdot 4\pi R^2$, nhân với $\sigma$ được:
 
-**Cơ bản.**
+$$I_z = \frac23 MR^2.$$
 
-1. $\iint_S(x^2+y^2)\,dS$ trên mặt cầu đơn vị.
-2. $\iint_Sz\,dS$ trên mặt trụ $x^2+y^2=1$, $0\le z\le2$.
+Vì $\tfrac23 > \tfrac25$, một quả bóng rỗng có mômen quán tính lớn hơn quả cầu đặc cùng khối lượng và bán kính — nên nó khó quay hơn và lăn chậm hơn quả cầu đặc!
+
+**Khí hậu: Giải bài toán mở đầu.** Với $T = T_0 - T_1\cos^2\varphi = T_0 - T_1\tfrac{z^2}{R^2}$, nhờ Ví dụ 1, giá trị trung bình của $\tfrac{z^2}{R^2}$ trên mặt cầu là $\tfrac13$. Vậy nhiệt độ trung bình hành tinh là $T_0 - \tfrac13 T_1$ (gần nhiệt độ xích đạo hơn nhiệt độ cực, vì xích đạo chiếm nhiều diện tích nhất!).
+
+## 5. Bài tập và mở rộng
+
+**Tầng 1 – Tính toán (Computational).**
+
+1. Tính $\iint_S(x^2+y^2)\,dS$ trên mặt cầu đơn vị.
+2. Tính $\iint_S z\,dS$ trên mặt bên hình trụ $x^2+y^2=1$, $0\le z\le 2$.
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 1</summary>
 
-1. $\tfrac23\cdot4\pi=\tfrac{8\pi}3$.
-2. $dS=d\theta\,dz$: $2\pi\int_0^2z\,dz=4\pi$.
+1. $\tfrac23\cdot 4\pi=\tfrac{8\pi}{3}$.
+2. $dS=d\theta\,dz$: $2\pi\int_0^2 z\,dz=4\pi$.
 
 </details>
 
-**Trung bình.**
+**Tầng 2 – Hiểu bản chất (Conceptual).**
 
-3. $\iint_Sz^2\,dS$ trên nửa mặt cầu $z\ge0$ bán kính $R$.
-4. $\iint_Sxyz\,dS$ trên mặt cầu đơn vị. Giải thích không cần tính.
+3. Tính $\iint_S z^2\,dS$ trên nửa mặt cầu $z\ge 0$ bán kính $R$.
+4. Tính $\iint_S xyz\,dS$ trên mặt cầu đơn vị mà không cần viết cận tích phân.
 {: start="3"}
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 2</summary>
 
-3. $\int_0^{2\pi}\int_0^{\pi/2}R^2\cos^2\varphi\,R^2\sin\varphi\,d\varphi\,d\theta=\tfrac{2\pi R^4}3$.
-4. Bằng 0: đổi $x\to-x$ giữ nguyên mặt cầu nhưng đổi dấu hàm.
+3. $\int_0^{2\pi}\int_0^{\pi/2} R^2\cos^2\varphi\,R^2\sin\varphi\,d\varphi\,d\theta=\tfrac{2\pi R^4}{3}$.
+4. Bằng $0$: phép đối xứng $x\to -x$ giữ nguyên mặt cầu nhưng đổi dấu hàm $xyz$.
 {: start="3"}
 
 </details>
 
-**Nâng cao.**
+**Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Tính $\iint_S\dfrac{dS}{\lVert X-P\rVert}$ với $S$ là mặt cầu đơn vị và $P=(0,0,d)$, $d>1$. (Đây là thế năng hấp dẫn của vỏ cầu tại một điểm ngoài.)
-6. Chứng minh trọng tâm của vỏ bán cầu ở $R/2$ bằng định lý đới cầu (bài 15_01), không cần tích phân $z$.
+5. *(Định lý vỏ cầu Newton)* Tính $\iint_S\dfrac{dS}{\lVert X-P\rVert}$ với $S$ là mặt cầu đơn vị tâm $O$ và điểm $P=(0,0,d)$ nằm ngoài cầu ($d>1$). Giải thích ý nghĩa vật lý!
+6. Chứng minh trọng tâm vỏ bán cầu nằm ở độ cao $\bar z = R/2$ chỉ bằng định lý đới cầu của Archimedes (bài 15_01), không cần tính tích phân $z$.
 {: start="5"}
 
 <details markdown="1">
-<summary>Gợi ý</summary>
+<summary>Gợi ý Tầng 3</summary>
 
-5. $\lVert X-P\rVert^2=1+d^2-2d\cos\varphi$. Đặt $w=\cos\varphi$: $2\pi\int_{-1}^1\tfrac{dw}{\sqrt{1+d^2-2dw}}=\tfrac{2\pi}{d}\big[(d+1)-(d-1)\big]=\tfrac{4\pi}d$: như thể toàn bộ khối lượng $4\pi$ tập trung ở tâm (Newton).
-6. Diện tích phân bố đều theo $z$ trên $[0,R]$ (mỗi lát dày $dz$ có diện tích $2\pi R\,dz$), nên trung bình của $z$ là $R/2$.
+5. $\lVert X-P\rVert^2=1+d^2-2d\cos\varphi$. Đặt $w=\cos\varphi$: $2\pi\int_{-1}^1\tfrac{dw}{\sqrt{1+d^2-2dw}}=\tfrac{2\pi}{d}\big[(d+1)-(d-1)\big]=\tfrac{4\pi}{d}$. Thế năng hấp dẫn bên ngoài vỏ cầu y hệt như khi toàn bộ khối lượng $4\pi$ tập trung tại tâm $O$!
+6. Theo Archimedes, diện tích đới cầu độ dày $dz$ là $2\pi R\,dz$ (đều theo $z \in [0, R]$), nên giá trị trung bình của $z$ đúng bằng trung điểm $R/2$.
 {: start="5"}
 
 </details>
+
+**Tầng 4 – So sánh & Phản biện (Comparative).**
+
+7. So sánh ba quả có cùng khối lượng $M$ và bán kính $R$ lăn xuống dốc: *(a)* bánh xe trụ rỗng vành mỏng ($I = MR^2$); *(b)* vỏ cầu rỗng ($I = \tfrac23 MR^2$); *(c)* quả cầu đặc ($I = \tfrac25 MR^2$). Thứ tự về đích từ nhanh nhất đến chậm nhất là gì, và tại sao?
+{: start="7"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 4</summary>
+
+7. Nhanh nhất: quả cầu đặc ($\tfrac25$) $\to$ vỏ cầu ($\tfrac23$) $\to$ bánh xe vành mỏng ($1$). Càng tập trung khối lượng gần trục quay, mômen quán tính càng nhỏ, ít tốn năng lượng cho chuyển động quay nên lăn tịnh tiến nhanh hơn.
+{: start="7"}
+
+</details>
+
+**Tầng 5 – Khám phá & Mở rộng (Exploratory).**
+
+8. Trong bài tập 5, nếu điểm $P = (0, 0, d)$ nằm **bên trong** vỏ cầu ($0 < d < 1$), tích phân $\iint_S \frac{dS}{\lVert X - P\rVert}$ sẽ cho kết quả là bao nhiêu (chú ý $\sqrt{(1-d)^2} = 1 - d$)? Điều này nói lên tính chất kỳ diệu gì của trọng lực bên trong một vỏ cầu rỗng?
+{: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**
 
-7. Tính $\iint_S(x+y+z)\,dS$ với $S$ là phần mặt phẳng $x+y+z=1$ nằm trong góc phần tám thứ nhất.
-8. Tính $\iint_S z\,dS$ với $S$ là phần mặt paraboloid $z=x^2+y^2$ nằm dưới mặt phẳng $z=1$.
-9. Tính $\iint_S\dfrac{dS}{x^2+y^2+z^2}$ với $S$ là mặt xung quanh của hình trụ $x^2+y^2=R^2$, $-h\le z\le h$ ($R,h>0$).
-10. Tìm trọng tâm của mặt nón đồng chất $z=\sqrt{x^2+y^2}$, $0\le z\le h$.
-11. Tính mômen quán tính $I_z$ quanh trục $Oz$ của vỏ cầu đồng chất $x^2+y^2+z^2=R^2$ có khối lượng $M$.
-{: start="7"}
+9. Tính $\iint_S(x+y+z)\,dS$ với $S$ là phần mặt phẳng $x+y+z=1$ nằm trong góc phần tám thứ nhất.
+10. Tính $\iint_S z\,dS$ với $S$ là phần mặt paraboloid $z=x^2+y^2$ nằm dưới mặt phẳng $z=1$.
+11. Tính $\iint_S\dfrac{dS}{x^2+y^2+z^2}$ với $S$ là mặt xung quanh của hình trụ $x^2+y^2=R^2$, $-h\le z\le h$ ($R,h>0$).
+12. Tìm trọng tâm của mặt nón đồng chất $z=\sqrt{x^2+y^2}$, $0\le z\le h$.
+13. Tính mômen quán tính $I_z$ quanh trục $Oz$ của vỏ cầu đồng chất $x^2+y^2+z^2=R^2$ có khối lượng $M$.
+{: start="9"}
 
 <details markdown="1">
-<summary>Đáp án và gợi ý</summary>
+<summary>Đáp án và gợi ý (Demidovich)</summary>
 
-7. Trên $S$, $x+y+z=1$ và $dS=\sqrt3\,dx\,dy$: $\sqrt3\cdot\tfrac12=\dfrac{\sqrt3}{2}$.
-8. $dS=\sqrt{1+4r^2}\,r\,dr\,d\theta$: $2\pi\int_0^1 r^3\sqrt{1+4r^2}\,dr=\dfrac{\pi(25\sqrt5+1)}{60}$ (đặt $u=1+4r^2$).
-9. $dS=R\,d\theta\,dz$: $2\pi\int_{-h}^h\dfrac{R}{R^2+z^2}\,dz=4\pi\arctan\dfrac hR$.
-10. Theo đối xứng $\bar x=\bar y=0$. Vì $dS=\sqrt2\,r\,dr\,d\theta$ và $z=r$: $\bar z=\dfrac{\int_0^h r^2\,dr}{\int_0^h r\,dr}=\dfrac23 h$.
-11. Mật độ $\sigma=\tfrac{M}{4\pi R^2}$: $I_z=\sigma\int_0^{2\pi}\int_0^\pi (R\sin\varphi)^2 R^2\sin\varphi\,d\varphi\,d\theta=\tfrac23 MR^2$.
-{: start="7"}
+9. $\dfrac{\sqrt 3}{2}$.
+10. $\dfrac{\pi(25\sqrt 5+1)}{60}$.
+11. $4\pi\arctan\dfrac hR$.
+12. $\bar x=\bar y=0, \bar z=\dfrac{2}{3}h$.
+13. $\tfrac23 MR^2$.
+{: start="9"}
 
 </details>
 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\iint_Sf\,dS=\iint_Df(r)\lVert r_u\times r_v\rVert\,du\,dv$, không phụ thuộc tham số hoá.
-- Mặt cầu: $dS=R^2\sin\varphi\,d\varphi\,d\theta$; đồ thị: $dS=\sqrt{1+g_x^2+g_y^2}\,dA$.
-- Đối xứng giúp tính nhanh: $\iint x^2=\iint y^2=\iint z^2$ trên mặt cầu.
-- Vỏ bán cầu có $\bar z=R/2$; vỏ cầu có $I=\tfrac23MR^2$.
+- **Tích phân mặt loại một:** $\iint_S f\,dS=\iint_D f(r)\lVert r_u\times r_v\rVert\,du\,dv$, không phụ thuộc tham số hóa.
+- **Đối xứng trên mặt cầu:** $\iint x^2=\iint y^2=\iint z^2=\tfrac13 R^2\cdot 4\pi R^2$.
+- **Ứng dụng:** vỏ bán cầu có $\bar z=R/2$; vỏ cầu có mômen quán tính $I=\tfrac23 MR^2$.
 </div>
