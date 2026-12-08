@@ -136,6 +136,16 @@ If $x$, $y$ are measured with errors $\vert \Delta x\vert $, $\vert \Delta y\ver
 
 </details>
 
+## Demidovich Corner: Euler's Homogeneous Function Theorem
+
+In Demidovich (Ch. 6, Sec. 5), a function $f(x, y)$ is **homogeneous of degree $k$** if $f(tx, ty) = t^k f(x, y)$ for $t > 0$. Differentiating with respect to $t$ at $t = 1$ yields **Euler's identity**:
+$$x\frac{\partial f}{\partial x} + y\frac{\partial f}{\partial y} = k\,f(x, y).$$
+
+<div class="textbook-example" markdown="1">
+**Demidovich Example.** For $u(x, y) = \arctan\dfrac{x + y}{x - y}$, we have $u(tx, ty) = t^0 u(x, y)$ (degree $k = 0$), so Euler's theorem immediately gives:
+$$x u_x + y u_y = 0.$$
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

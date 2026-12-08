@@ -174,6 +174,18 @@ Với hàm bậc nhất, tổng giữa cho đúng giá trị thật (bài tập 
 
 </details>
 
+## Góc bài tập Demidovich: Tính giới hạn dãy tổng qua tích phân xác định
+
+Trong Demidovich (Chương 5, §2, bài 1520+), khi gặp giới hạn có dạng tổng $n$ số hạng, ta rút $\dfrac{1}{n}$ ra ngoài để đưa về tổng Riemann trên $[0, 1]$:
+$$\lim_{n\to\infty}\frac{1}{n}\sum_{k=1}^n f\!\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx.$$
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich.** Tính $\lim_{n\to\infty}\left(\dfrac{1}{n+1} + \dfrac{1}{n+2} + \dots + \dfrac{1}{2n}\right)$.
+
+Chia tử và mẫu mỗi số hạng cho $n$:
+$$\lim_{n\to\infty}\frac{1}{n}\sum_{k=1}^n \frac{1}{1 + \tfrac{k}{n}} = \int_0^1 \frac{dx}{1 + x} = \Big[\ln(1+x)\Big]_0^1 = \ln 2.$$
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

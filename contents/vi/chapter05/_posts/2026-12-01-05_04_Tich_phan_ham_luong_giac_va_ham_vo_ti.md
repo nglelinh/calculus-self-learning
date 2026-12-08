@@ -149,6 +149,17 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 </details>
 
+## Góc bài tập Demidovich: Phép thế Euler cho $\sqrt{ax^2 + bx + c}$
+
+Khi hàm dưới dấu tích phân chứa $\sqrt{ax^2 + bx + c}$ không thể khử ngay bằng lượng giác, Demidovich (Chương 4, §9) dùng **phép thế Euler thứ nhất** (khi $a > 0$): đặt $\sqrt{ax^2 + bx + c} = \pm \sqrt{a}\,x + t$, biến đổi tích phân về dạng **hữu tỉ** theo $t$.
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich.** Tính $I = \int \dfrac{dx}{\sqrt{x^2 + 1}}$.
+
+Đặt $\sqrt{x^2 + 1} = t - x \implies x^2 + 1 = t^2 - 2tx + x^2 \implies x = \dfrac{t^2 - 1}{2t}$, $dx = \dfrac{t^2 + 1}{2t^2}\,dt$, và $\sqrt{x^2 + 1} = \dfrac{t^2 + 1}{2t}$. Khi đó:
+$$I = \int \frac{dt}{t} = \ln\lvert t\rvert + C = \ln\left(x + \sqrt{x^2 + 1}\right) + C.$$
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -150,6 +150,18 @@ Với chuỗi $p$, $\tfrac{a_{n+1}}{a_n}=\left(\tfrac n{n+1}\right)^p\to1$ với
 
 </details>
 
+## Góc bài tập Demidovich: Tiêu chuẩn Raabe khi D'Alembert cho kết quả $1$
+
+Khi tiêu chuẩn tỉ số D'Alembert $\lim \dfrac{a_{n+1}}{a_n} = 1$ (bất phân), Demidovich (Chương 8, §1) dùng **tiêu chuẩn Raabe**: tính $R = \lim_{n\to\infty} n\left(\dfrac{a_n}{a_{n+1}} - 1\right)$. Nếu $R > 1$ thì chuỗi **hội tụ**; nếu $R < 1$ thì **phân kỳ**.
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich.** Xét sự hội tụ của $\sum_{n=1}^\infty \left(\dfrac{(2n-1)!!}{(2n)!!}\right)^2$.
+
+Ta có $\dfrac{a_n}{a_{n+1}} = \left(\dfrac{2n+2}{2n+1}\right)^2 \to 1$ (D'Alembert không kết luận được). Áp dụng Raabe:
+$$R = \lim_{n\to\infty} n\left(\frac{4n^2 + 8n + 4}{4n^2 + 4n + 1} - 1\right) = \lim_{n\to\infty} \frac{n(4n + 3)}{4n^2 + 4n + 1} = 1.$$
+Thực chất $a_n \sim \dfrac{1}{\pi n}$ (theo công thức Wallis), nên chuỗi **phân kỳ** như $\sum \dfrac{1}{n}$.
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

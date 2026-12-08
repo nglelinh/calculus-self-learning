@@ -168,6 +168,18 @@ Ghép lãi dày hơn có lợi hơn, nhưng lợi ích bị chặn bởi $e^r$.
 
 </details>
 
+## Góc bài tập Demidovich: Dạng $1^\infty$ và khử căn bậc $n$
+
+Trong tuyển tập kinh điển của B. P. Demidovich (*Problems in Mathematical Analysis*, Chương 1, §3), hai kỹ thuật giới hạn xuất hiện xuyên suốt là **công thức $1^\infty$ tổng quát** và **đặt ẩn phụ khử căn bậc cao**.
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich.**
+1. Tính $L = \lim_{x\to\infty}\left(\dfrac{x+a}{x+b}\right)^x$. Viết $\dfrac{x+a}{x+b} = 1 + \dfrac{a-b}{x+b}$, suy ra:
+   $$L = \exp\left(\lim_{x\to\infty} x \cdot \frac{a-b}{x+b}\right) = e^{a-b}.$$
+2. Tính $\lim_{x\to 1}\dfrac{\sqrt[3]{x}-1}{\sqrt{x}-1}$. Đặt $x = t^6$ ($t \to 1$):
+   $$\lim_{t\to 1}\frac{t^2 - 1}{t^3 - 1} = \lim_{t\to 1}\frac{(t-1)(t+1)}{(t-1)(t^2+t+1)} = \frac{2}{3}.$$
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

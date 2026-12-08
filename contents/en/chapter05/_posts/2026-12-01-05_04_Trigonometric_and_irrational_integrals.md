@@ -149,6 +149,17 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 </details>
 
+## Demidovich Corner: Euler Substitutions for $\sqrt{ax^2 + bx + c}$
+
+When an integrand contains $\sqrt{ax^2 + bx + c}$, Demidovich (Ch. 4, Sec. 9) uses **Euler's first substitution** (for $a > 0$): set $\sqrt{ax^2 + bx + c} = \pm\sqrt{a}\,x + t$ to reduce the integral to a rational function of $t$.
+
+<div class="textbook-example" markdown="1">
+**Demidovich Example.** Evaluate $I = \int \dfrac{dx}{\sqrt{x^2 + 1}}$.
+
+Set $\sqrt{x^2 + 1} = t - x$, so $x = \dfrac{t^2 - 1}{2t}$, $dx = \dfrac{t^2 + 1}{2t^2}\,dt$, and $\sqrt{x^2 + 1} = \dfrac{t^2 + 1}{2t}$. Then:
+$$I = \int \frac{dt}{t} = \ln\lvert t\rvert + C = \ln\left(x + \sqrt{x^2 + 1}\right) + C.$$
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

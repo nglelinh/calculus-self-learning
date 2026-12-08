@@ -139,6 +139,17 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 
 </details>
 
+## Demidovich Corner: Proving Inequalities via Derivatives
+
+A classic technique in Demidovich (Ch. 3, Sec. 1, Problems 857–860) is proving $f(x) > g(x)$ on $(a, b)$ by setting $h(x) = f(x) - g(x)$ and showing $h(a) \ge 0$ with $h'(x) > 0$.
+
+<div class="textbook-example" markdown="1">
+**Demidovich Example (Problems 857–858).** Prove that $x - \dfrac{x^3}{6} < \sin x < x$ for all $x > 0$.
+
+- Let $h_1(x) = x - \sin x$: $h_1(0) = 0$ and $h_1'(x) = 1 - \cos x \ge 0$ (zero only at isolated points), so $h_1(x) > 0$ for $x > 0$, giving $\sin x < x$.
+- Let $h_2(x) = \sin x - x + \dfrac{x^3}{6}$: $h_2(0) = 0$ and $h_2'(x) = \cos x - 1 + \dfrac{x^2}{2}$. Since $h_2'(0) = 0$ and $h_2''(x) = x - \sin x > 0$, we get $h_2'(x) > 0$ and thus $h_2(x) > 0$ for all $x > 0$.
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

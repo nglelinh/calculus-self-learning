@@ -174,6 +174,18 @@ For a linear function the midpoint sum is exact (exercise 5).
 
 </details>
 
+## Demidovich Corner: Limits of Sums via Definite Integrals
+
+In Demidovich (Ch. 5, Sec. 2, Problems 1520+), limits of $n$-term sums are evaluated by factoring out $\dfrac{1}{n}$ to form a Riemann sum on $[0, 1]$:
+$$\lim_{n\to\infty}\frac{1}{n}\sum_{k=1}^n f\!\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx.$$
+
+<div class="textbook-example" markdown="1">
+**Demidovich Example.** Evaluate $\lim_{n\to\infty}\left(\dfrac{1}{n+1} + \dfrac{1}{n+2} + \dots + \dfrac{1}{2n}\right)$.
+
+Factoring out $\dfrac{1}{n}$ gives:
+$$\lim_{n\to\infty}\frac{1}{n}\sum_{k=1}^n \frac{1}{1 + \tfrac{k}{n}} = \int_0^1 \frac{dx}{1 + x} = \Big[\ln(1+x)\Big]_0^1 = \ln 2.$$
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

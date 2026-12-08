@@ -140,6 +140,18 @@ Deep learning libraries use central differences to double-check gradients comput
 
 </details>
 
+## Demidovich Corner: Angle Between Intersecting Curves
+
+In Demidovich (Ch. 2, Sec. 4, Problems 621–623), the **angle between two curves** $y = f(x)$ and $y = g(x)$ at an intersection point $(x_0, y_0)$ is the angle between their tangents:
+$$\tan\theta = \left\lvert\frac{f'(x_0) - g'(x_0)}{1 + f'(x_0)g'(x_0)}\right\rvert.$$
+
+<div class="textbook-example" markdown="1">
+**Demidovich Example (Problem 622).** Find the angle at which $y = \sin x$ and $y = \sin 2x$ intersect at the origin.
+
+At $x_0 = 0$: $k_1 = \cos 0 = 1$ and $k_2 = 2\cos 0 = 2$. Hence:
+$$\tan\theta = \left\lvert\frac{2 - 1}{1 + 2\cdot 1}\right\rvert = \frac{1}{3} \implies \theta = \arctan\frac{1}{3} \approx 18.43^\circ.$$
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

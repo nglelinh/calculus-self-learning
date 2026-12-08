@@ -136,6 +136,16 @@ Nếu $x$, $y$ đo với sai số $\vert \Delta x\vert $, $\vert \Delta y\vert $
 
 </details>
 
+## Góc bài tập Demidovich: Định lý Euler về hàm thuần nhất
+
+Trong Demidovich (Chương 6, §5), hàm $f(x, y)$ gọi là **thuần nhất bậc $k$** nếu $f(tx, ty) = t^k f(x, y)$ với mọi $t > 0$. Lấy đạo hàm hai vế theo $t$ tại $t = 1$ thu được **đồng nhất thức Euler**:
+$$x\frac{\partial f}{\partial x} + y\frac{\partial f}{\partial y} = k\,f(x, y).$$
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich.** Cho $u(x, y) = \arctan\dfrac{x + y}{x - y}$. Nhận thấy $u(tx, ty) = t^0 u(x, y)$ (thuần nhất bậc $k = 0$), nên theo định lý Euler:
+$$x u_x + y u_y = 0 \cdot u = 0.$$
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -168,6 +168,18 @@ More frequent compounding pays more, but the gain is capped by $e^r$.
 
 </details>
 
+## Demidovich Corner: $1^\infty$ Forms & Rationalizing $n$-th Roots
+
+In B. P. Demidovich (*Problems in Mathematical Analysis*, Ch. 1, Sec. 3), two signature limit techniques are the **general $1^\infty$ exponential formula** and **substituting $x = t^k$ to clear mixed roots**.
+
+<div class="textbook-example" markdown="1">
+**Demidovich Examples.**
+1. Evaluate $L = \lim_{x\to\infty}\left(\dfrac{x+a}{x+b}\right)^x$. Writing $\dfrac{x+a}{x+b} = 1 + \dfrac{a-b}{x+b}$ gives:
+   $$L = \exp\left(\lim_{x\to\infty} x \cdot \frac{a-b}{x+b}\right) = e^{a-b}.$$
+2. Evaluate $\lim_{x\to 1}\dfrac{\sqrt[3]{x}-1}{\sqrt{x}-1}$. Substitute $x = t^6$ ($t \to 1$):
+   $$\lim_{t\to 1}\frac{t^2 - 1}{t^3 - 1} = \lim_{t\to 1}\frac{(t-1)(t+1)}{(t-1)(t^2+t+1)} = \frac{2}{3}.$$
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

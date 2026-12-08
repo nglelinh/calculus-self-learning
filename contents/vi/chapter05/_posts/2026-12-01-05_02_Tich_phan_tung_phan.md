@@ -132,6 +132,17 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 </details>
 
+## Góc bài tập Demidovich: Công thức truy hồi cho $\int \tan^m x\,dx$
+
+Demidovich (Chương 4, §7, Ví dụ 5 & §11) thường hạ bậc $\tan^m x$ bằng đồng nhất thức $\tan^2 x = \sec^2 x - 1$ (không cần tích phân từng phần), hoặc dùng từng phần để lập công thức truy hồi cho $I_n = \int \dfrac{dx}{(x^2 + a^2)^n}$.
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich.** Tính $\int \tan^5 x\,dx$.
+
+Tách $\tan^5 x = \tan^3 x(\sec^2 x - 1)$:
+$$\int \tan^5 x\,dx = \int \tan^3 x\,d(\tan x) - \int \tan x(\sec^2 x - 1)\,dx = \frac{\tan^4 x}{4} - \frac{\tan^2 x}{2} - \ln\lvert\cos x\rvert + C.$$
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

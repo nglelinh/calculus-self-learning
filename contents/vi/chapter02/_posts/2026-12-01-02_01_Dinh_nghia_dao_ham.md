@@ -140,6 +140,18 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 
 </details>
 
+## Góc bài tập Demidovich: Góc giữa hai đường cong
+
+Theo Demidovich (Chương 2, §4, bài 621–623), **góc giữa hai đường cong** $y = f(x)$ và $y = g(x)$ tại giao điểm $(x_0, y_0)$ là góc giữa hai tiếp tuyến của chúng, xác định bởi:
+$$\tan\theta = \left\lvert\frac{f'(x_0) - g'(x_0)}{1 + f'(x_0)g'(x_0)}\right\rvert.$$
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich (bài 622).** Tìm góc cắt nhau tại gốc toạ độ giữa $y = \sin x$ và $y = \sin 2x$.
+
+Tại $x_0 = 0$: $k_1 = (\sin x)'\big|_{0} = 1$ và $k_2 = (\sin 2x)'\big|_{0} = 2$. Do đó:
+$$\tan\theta = \left\lvert\frac{2 - 1}{1 + 2\cdot 1}\right\rvert = \frac{1}{3} \implies \theta = \arctan\frac{1}{3} \approx 18{,}43^\circ.$$
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -139,6 +139,17 @@ Theo định lý Weierstrass, hàm liên tục trên $[a,b]$ có max và min. Ch
 
 </details>
 
+## Góc bài tập Demidovich: Chứng minh bất đẳng thức bằng đạo hàm
+
+Một ứng dụng kinh điển trong Demidovich (Chương 3, §1, bài 857–860) là chứng minh $f(x) > g(x)$ trên $(a, b)$ bằng cách xét hiệu $h(x) = f(x) - g(x)$, chỉ ra $h(a) \ge 0$ và $h'(x) > 0$.
+
+<div class="textbook-example" markdown="1">
+**Ví dụ Demidovich (bài 857–858).** Chứng minh $x - \dfrac{x^3}{6} < \sin x < x$ với mọi $x > 0$.
+
+- Xét $h_1(x) = x - \sin x$: $h_1(0) = 0$ và $h_1'(x) = 1 - \cos x \ge 0$ (chỉ bằng $0$ tại các điểm rời rạc), nên $h_1(x) > 0$ với $x > 0$, tức $\sin x < x$.
+- Xét $h_2(x) = \sin x - x + \dfrac{x^3}{6}$: $h_2(0) = 0$, $h_2'(x) = \cos x - 1 + \dfrac{x^2}{2}$. Do $h_2'(0) = 0$ và $h_2''(x) = x - \sin x > 0$ (vừa chứng minh), suy ra $h_2'(x) > 0$ và $h_2(x) > 0$ với mọi $x > 0$.
+</div>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

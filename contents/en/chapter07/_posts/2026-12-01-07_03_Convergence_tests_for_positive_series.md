@@ -150,6 +150,18 @@ For the $p$-series, $\tfrac{a_{n+1}}{a_n}=\left(\tfrac n{n+1}\right)^p\to1$ for 
 
 </details>
 
+## Demidovich Corner: Raabe's Test When Ratio Test Gives $1$
+
+When D'Alembert's ratio test is inconclusive ($\lim \dfrac{a_{n+1}}{a_n} = 1$), Demidovich (Ch. 8, Sec. 1) applies **Raabe's test**: compute $R = \lim_{n\to\infty} n\left(\dfrac{a_n}{a_{n+1}} - 1\right)$. The series **converges** if $R > 1$ and **diverges** if $R < 1$.
+
+<div class="textbook-example" markdown="1">
+**Demidovich Example.** Test the series $\sum_{n=1}^\infty \left(\dfrac{(2n-1)!!}{(2n)!!}\right)^2$.
+
+Here $\dfrac{a_n}{a_{n+1}} = \left(\dfrac{2n+2}{2n+1}\right)^2 \to 1$ (ratio test is inconclusive). Raabe's limit gives:
+$$R = \lim_{n\to\infty} n\left(\frac{4n^2 + 8n + 4}{4n^2 + 4n + 1} - 1\right) = \lim_{n\to\infty} \frac{n(4n + 3)}{4n^2 + 4n + 1} = 1.$$
+By Wallis's product $a_n \sim \dfrac{1}{\pi n}$, so the series **diverges** by limit comparison with $\sum \dfrac{1}{n}$.
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -132,6 +132,17 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 </details>
 
+## Demidovich Corner: Reduction Formulas for $\int \tan^m x\,dx$
+
+In Demidovich (Ch. 4, Sec. 7, Example 5 & Sec. 11), powers of $\tan x$ are reduced via $\tan^2 x = \sec^2 x - 1$, while $I_n = \int \dfrac{dx}{(x^2 + a^2)^n}$ uses integration by parts.
+
+<div class="textbook-example" markdown="1">
+**Demidovich Example.** Evaluate $\int \tan^5 x\,dx$.
+
+Splitting $\tan^5 x = \tan^3 x(\sec^2 x - 1)$ yields:
+$$\int \tan^5 x\,dx = \int \tan^3 x\,d(\tan x) - \int \tan x(\sec^2 x - 1)\,dx = \frac{\tan^4 x}{4} - \frac{\tan^2 x}{2} - \ln\lvert\cos x\rvert + C.$$
+</div>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
