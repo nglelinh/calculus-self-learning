@@ -14,41 +14,59 @@ excerpt: "Phương pháp nhân tử Lagrange với một ràng buộc, chứng m
 
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
-- giải bài toán cực trị của $f$ với ràng buộc $g=c$ bằng hệ $\nabla f=\lambda\nabla g$, $g=c$;
-- chứng minh điều kiện Lagrange và hiểu nó qua hình ảnh đường mức tiếp xúc;
-- nhận ra khi phương pháp thất bại ($\nabla g=0$).
+- giải thích trực giác đường mức tiếp xúc đứng sau điều kiện $\nabla f=\lambda\nabla g$;
+- chứng minh định lý Lagrange từ định lý hàm ẩn và quy tắc chuỗi;
+- giải hệ phương trình Lagrange $\nabla f=\lambda\nabla g$, $g=c$ cho hai và ba biến;
+- nhận biết các điểm suy biến $\nabla g=0$ nơi phương pháp Lagrange có thể bỏ sót cực trị.
 
 </div>
 
-## Vì sao cần bài này
+## 1. Bài toán mở đầu: Tối ưu khi bị trói trên một đường cong hay mặt cong
 
-Hầu hết bài toán tối ưu có ràng buộc: tối đa thoả dụng trong ngân sách, tối đa thể tích với lượng vật liệu cho trước, tối thiểu năng lượng trên một mặt. Thế ràng buộc vào để khử biến thường rối hoặc không làm được. Lagrange cho một điều kiện hình học gọn gàng và đối xứng.
+Trong thực tế, ta hiếm khi được tự do chọn $(x, y)$ tùy thích:
+- Muốn làm chiếc hộp thể tích lớn nhất $V = xyz$ nhưng diện tích vật liệu chỉ cho phép $2(xy+yz+zx) = 24$.
+- Muốn tối đa hóa mức thỏa dụng $U(x, y) = x^{1/2}y^{1/2}$ nhưng ngân sách giới hạn $2x + 3y = 60$.
 
-## Định lý Lagrange
+Đôi khi ta có thể rút một biến từ ràng buộc rồi thế vào hàm mục tiêu, nhưng với những ràng buộc phức tạp như $x^3 + y^3 - 6xy = 0$ hay ràng buộc nhiều biến, việc thế trực tiếp là bất khả thi hoặc phá vỡ tính đối xứng đẹp đẽ của bài toán.
 
-<div class="textbook-theorem" markdown="1">
-**Định lý 1.** Giả sử $f$, $g$ có đạo hàm riêng liên tục, $f$ đạt cực trị địa phương trên tập $\lbrace g=c\rbrace$ tại $a$, và $\nabla g(a)\ne0$. Khi đó có số $\lambda$ (nhân tử Lagrange) sao cho
+**Câu hỏi:** Tại điểm cực trị nằm trên đường ràng buộc $g(x, y) = c$, mối quan hệ hình học nào xảy ra giữa đường mức của $f$ và đường ràng buộc $g = c$?
 
-$$\nabla f(a)=\lambda\nabla g(a).$$
+## 2. Trực giác hình học: Đường mức vừa chạm đường ràng buộc
 
-</div>
+Hãy tưởng tượng bạn đi bộ dọc theo con đường ràng buộc $g(x, y) = c$ trên một bản đồ địa hình có các đường đồng mức $f(x, y) = k$:
+- Nếu con đường $g=c$ **cắt ngang** một đường mức $f=k$, thì đi tiếp một bước bạn sẽ sang đường mức cao hơn hoặc thấp hơn — tức là bạn **chưa** ở cực trị!
+- Tại điểm cao nhất (hoặc thấp nhất) dọc theo con đường, con đường $g=c$ không thể cắt ngang đường mức $f=k$ được nữa; hai đường buộc phải **tiếp xúc** nhau.
 
-<div class="textbook-proof" markdown="1">
-**Chứng minh (hai biến).** Vì $\nabla g(a)\ne0$, theo định lý hàm ẩn (bài 11_03), gần $a$ tập $g=c$ là đồ thị của một hàm khả vi ($y=\varphi(x)$ hoặc $x=\psi(y)$), nên có thể tham số hoá bởi đường cong khả vi $r(t)$ với $r(0)=a$, $r\'(0)\ne0$. Hàm $t\mapsto f(r(t))$ đạt cực trị tại $t=0$, nên $\nabla f(a)\cdot r\'(0)=0$. Mặt khác $g(r(t))=c$ cho $\nabla g(a)\cdot r\'(0)=0$. Trong mặt phẳng, hai vectơ cùng vuông góc với vectơ khác 0 $r\'(0)$ thì song song; vì $\nabla g(a)\ne0$, có $\lambda$ với $\nabla f(a)=\lambda\nabla g(a)$.
-
-Trong ba biến, lập luận tương tự cho mọi đường cong trên mặt $g=c$ qua $a$: $\nabla f(a)$ vuông góc với mặt phẳng tiếp xúc, tức song song với pháp tuyến $\nabla g(a)$.
-</div>
-
-Hình ảnh: đi dọc đường ràng buộc, giá trị $f$ tăng hay giảm khi ta cắt ngang các đường mức của $f$. Tại cực trị, đường ràng buộc *tiếp xúc* với một đường mức, nên hai pháp tuyến $\nabla f$ và $\nabla g$ song song.
+Vì hai đường tiếp xúc nhau có chung đường tiếp tuyến, hai vectơ pháp tuyến của chúng — $\nabla f$ và $\nabla g$ (bài 11_02) — phải **cùng phương**: $\nabla f = \lambda \nabla g$.
 
 {% include reel.html src="lagrange-tangent-contours.mp4" caption="Đường mức xy = c phồng dần cho tới khi vừa chạm elip x²/4 + y² = 1; tại điểm chạm ∇f song song ∇g; cực tiểu −1 với λ âm, ý nghĩa của λ khi nới ràng buộc (giá bóng), và bài toán hàng rào x + 2y = 2 (video không lời, khoảng 3 phút 5 giây)." %}
 
 {% include interactive-frame.html path="interactives/chapter12/lagrange.html" title="Nhân tử Lagrange" description="Đi dọc ràng buộc; tại cực trị ∇f song song với ∇g." height="700px" %}
 
-**Cách giải.** Giải hệ $\nabla f=\lambda\nabla g$, $g=c$ (ba phương trình, ba ẩn $x,y,\lambda$ trong hai biến). So sánh $f$ tại các nghiệm; nếu tập ràng buộc đóng, bị chặn thì giá trị lớn nhất, nhỏ nhất nằm trong số đó (cùng các điểm có $\nabla g=0$, nếu có).
+## 3. Định lý Lagrange và Chứng minh
+
+<div class="textbook-theorem" markdown="1">
+**Định lý 1 (Nhân tử Lagrange).** Giả sử $f$, $g$ có các đạo hàm riêng liên tục, $f$ đạt cực trị địa phương trên tập ràng buộc $\lbrace g=c\rbrace$ tại $a$, và $\nabla g(a)\ne 0$. Khi đó tồn tại một số thực $\lambda$ (**nhân tử Lagrange**) sao cho
+
+$$\nabla f(a)=\lambda\nabla g(a).$$
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh (hai biến).** Vì $\nabla g(a)\ne 0$, theo định lý hàm ẩn (bài 11_03), gần $a$ tập $g=c$ là đồ thị của một hàm khả vi, nên có thể tham số hóa bởi đường cong khả vi $r(t)$ với $r(0)=a$ và $r\'(0)\ne 0$. Hàm một biến $t\mapsto f(r(t))$ đạt cực trị địa phương tại $t=0$, nên theo quy tắc chuỗi: $\nabla f(a)\cdot r\'(0)=0$. Mặt khác, $g(r(t))=c$ với mọi $t$ cho $\nabla g(a)\cdot r\'(0)=0$. Trong mặt phẳng $\mathbb{R}^2$, hai vectơ cùng vuông góc với vectơ khác không $r\'(0)$ thì song song; do $\nabla g(a)\ne 0$, tồn tại $\lambda$ để $\nabla f(a)=\lambda\nabla g(a)$.
+
+Trong không gian ba biến, lập luận tương tự cho mọi đường cong nằm trên mặt $g=c$ qua $a$: $\nabla f(a)$ vuông góc với mặt phẳng tiếp xúc, nên song song với pháp tuyến $\nabla g(a)$.
+</div>
+
+## 4. Tính toán các bài toán kinh điển
+
+**Quy trình giải:** Lập hệ $\nabla f=\lambda\nabla g$, $g=c$ ($3$ phương trình, $3$ ẩn $x,y,\lambda$ trong $2$ biến). So sánh giá trị $f$ tại các nghiệm thu được (và kiểm tra riêng các điểm có $\nabla g=0$).
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.** Cực trị của $f=x^2+2y^2$ trên đường tròn $x^2+y^2=1$. Hệ: $2x=2\lambda x$, $4y=2\lambda y$. Nếu $x\ne0$ thì $\lambda=1$, kéo theo $y=0$, $x=\pm1$, $f=1$. Nếu $x=0$ thì $y=\pm1$ ($\lambda=2$), $f=2$. Lớn nhất $2$, nhỏ nhất $1$.
+**Ví dụ 1.** Tìm cực trị của $f=x^2+2y^2$ trên đường tròn $x^2+y^2=1$.
+Hệ: $2x=2\lambda x$, $4y=2\lambda y$, $x^2+y^2=1$.
+- Nếu $x\ne 0 \implies \lambda=1 \implies y=0, x=\pm 1$, $f=1$.
+- Nếu $x=0 \implies y=\pm 1$ ($\lambda=2$), $f=2$.
+Lớn nhất $2$, nhỏ nhất $1$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -56,88 +74,113 @@ Hình ảnh: đi dọc đường ràng buộc, giá trị $f$ tăng hay giảm k
 
 $$yz=2\lambda(y+z),\quad xz=2\lambda(x+z),\quad xy=2\lambda(x+y).$$
 
-Nhân phương trình đầu với $x$, phương trình thứ hai với $y$ và trừ: $2\lambda z(x-y)=0$. Vì $\lambda\ne0$ (nếu không thì $yz=0$), $x=y$; tương tự $y=z$. Từ ràng buộc $6x^2=24$, $x=2$: hình lập phương cạnh $2$, $V=8$.
+Nhân phương trình đầu với $x$, phương trình hai với $y$ rồi trừ nhau: $2\lambda z(x-y)=0$. Vì $\lambda\ne 0$ (nếu không thì $yz=0$), ta có $x=y$; tương tự $y=z$. Từ ràng buộc $6x^2=24 \implies x=y=z=2$: hình lập phương cạnh $2$ cho $V_{\max}=8$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Thoả dụng và ngân sách).** Tối đa $U=x^{1/2}y^{1/2}$ với $2x+3y=60$. Hệ $U_x=2\lambda$, $U_y=3\lambda$ cho $\dfrac{U_x}{U_y}=\dfrac yx=\dfrac23$: tỉ lệ thay thế biên (bài 11_03) bằng tỉ lệ giá. Vậy $y=2x/3$, $4x=60$, $x=15$, $y=10$, $\lambda=U_x/2\approx0.204$. Ý nghĩa của $\lambda$ ở bài 12_05.
+**Ví dụ 3 (Kinh tế: Thỏa dụng và Ngân sách).** Tối đa $U=x^{1/2}y^{1/2}$ với ngân sách $2x+3y=60$. Hệ $U_x=2\lambda, U_y=3\lambda$ cho:
+
+$$\frac{U_x}{U_y} = \frac{y}{x} = \frac{2}{3},$$
+
+tức **tỉ lệ thay thế biên** (bài 11_03) bằng **tỉ lệ giá**. Thay $y=2x/3$ vào ngân sách được $x=15, y=10$, $\lambda = U_x/2 \approx 0.204$. (Ý nghĩa kinh tế của $\lambda$ sẽ được giải thích ở bài 12_05.)
 </div>
 
-## Khi phương pháp thất bại
+## 5. Cảnh giác: Khi phương pháp Lagrange thất bại
 
-Điều kiện $\nabla g(a)\ne0$ là cần thiết. Tối thiểu $f=x$ trên đường $y^2=x^3$: vì $x^3=y^2\ge0$ nên $x\ge0$, nhỏ nhất tại $(0,0)$. Nhưng $\nabla f=(1,0)$ và $\nabla g=(-3x^2,2y)=(0,0)$ tại gốc, nên không có $\lambda$ nào. Phải luôn kiểm tra riêng các điểm $\nabla g=0$.
+Điều kiện $\nabla g(a)\ne 0$ trong Định lý 1 **không thể bỏ qua**. Xét bài toán tối thiểu $f(x, y) = x$ trên đường cong có đỉnh nhọn $g(x, y) = y^2 - x^3 = 0$. Vì $x^3 = y^2 \ge 0$, giá trị nhỏ nhất của $x$ rõ ràng là $0$ tại gốc $(0, 0)$. Nhưng tại $(0, 0)$:
 
-## Bài tập
+$$\nabla f(0,0) = (1, 0), \qquad \nabla g(0,0) = (-3x^2, 2y)\big|_{(0,0)} = (0, 0),$$
 
-**Cơ bản.**
+không có $\lambda$ nào thỏa $(1,0)=\lambda(0,0)$! Vì vậy, luôn phải **kiểm tra riêng các điểm $\nabla g=0$** nằm trên ràng buộc.
 
-1. Cực trị của $x+y$ trên $x^2+y^2=2$.
-2. Giá trị nhỏ nhất của $x^2+y^2$ trên đường thẳng $x+2y=5$.
+## 6. Bài tập và mở rộng
+
+**Tầng 1 – Tính toán (Computational).**
+
+1. Tìm cực trị của $x+y$ trên đường tròn $x^2+y^2=2$.
+2. Tìm giá trị nhỏ nhất của $x^2+y^2$ trên đường thẳng $x+2y=5$.
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 1</summary>
 
-1. $1=2\lambda x=2\lambda y$ nên $x=y=\pm1$: lớn nhất $2$, nhỏ nhất $-2$.
-2. $(x,y)=\lambda(1,2)/2$ nên $y=2x$, $x=1$, $y=2$, giá trị $5$.
+1. $1=2\lambda x=2\lambda y \implies x=y=\pm 1$: lớn nhất $2$, nhỏ nhất $-2$.
+2. $(x,y)=\lambda(1,2)/2 \implies y=2x \implies x=1, y=2$, giá trị nhỏ nhất $5$.
 
 </details>
 
-**Trung bình.**
+**Tầng 2 – Hiểu bản chất (Conceptual).**
 
-3. Tìm điểm trên mặt phẳng $x+2y+2z=9$ gần gốc nhất.
-4. Tìm giá trị lớn nhất của $xy$ trên elip $\dfrac{x^2}8+\dfrac{y^2}2=1$.
+3. Tìm điểm trên mặt phẳng $x+2y+2z=9$ gần gốc tọa độ nhất bằng nhân tử Lagrange.
+4. Tìm giá trị lớn nhất của $xy$ trên elip $\dfrac{x^2}{8}+\dfrac{y^2}{2}=1$.
 {: start="3"}
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 2</summary>
 
-3. $(x,y,z)$ tỉ lệ với $(1,2,2)$: $(1,2,2)$, khoảng cách $3$.
-4. $y=\lambda x/4$, $x=\lambda y$ cho $\lambda=\pm2$; với $x=2y$: $y^2=1$, giá trị lớn nhất $xy=2$ tại $\pm(2,1)$.
+3. $(x,y,z)$ tỉ lệ với $(1,2,2)$: điểm $(1,2,2)$, khoảng cách $3$.
+4. $y=\lambda x/4, x=\lambda y \implies \lambda=\pm 2$; với $x=2y$ được $y^2=1$, GTLN $xy=2$ tại $\pm(2,1)$.
 {: start="3"}
 
 </details>
 
-**Nâng cao.**
+**Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Dùng Lagrange chứng minh bất đẳng thức AM-GM cho ba số dương: $xyz\le\big(\tfrac{x+y+z}3\big)^3$.
-6. Giải thích bằng hình vẽ đường mức vì sao trong ví dụ 1, điểm $(\pm1,0)$ cho giá trị nhỏ nhất.
+5. Dùng Lagrange chứng minh bất đẳng thức AM-GM cho ba số dương: $xyz\le\big(\tfrac{x+y+z}{3}\big)^3$.
+6. Giải thích bằng hình vẽ các đường mức vì sao trong Ví dụ 1, điểm $(\pm 1,0)$ cho giá trị nhỏ nhất của $x^2+2y^2$ trên $x^2+y^2=1$.
 {: start="5"}
 
 <details markdown="1">
-<summary>Gợi ý</summary>
+<summary>Gợi ý Tầng 3</summary>
 
-5. Tối đa $xyz$ với $x+y+z=S$: $yz=xz=xy=\lambda$ cho $x=y=z=S/3$. Tập ràng buộc với $x,y,z\ge0$ là tam giác đóng và $xyz=0$ trên cạnh, nên đó là giá trị lớn nhất.
-6. Đường mức $x^2+2y^2=k$ là elip dẹt theo trục $y$. Elip nhỏ nhất chạm đường tròn có $k=1$, chạm tại $(\pm1,0)$; elip lớn nhất còn chạm có $k=2$, tại $(0,\pm1)$.
+5. Tối đa $xyz$ với $x+y+z=S$ ($x,y,z\ge 0$): $yz=xz=xy=\lambda \implies x=y=z=S/3$. Trên biên tam giác đóng thì $xyz=0$, nên đó là GTLN.
+6. Đường mức $x^2+2y^2=k$ là họ elip dẹt theo trục $Oy$. Elip nhỏ nhất còn chạm đường tròn đơn vị ứng với $k=1$ (tiếp xúc ngoài tại $(\pm 1,0)$); elip lớn nhất còn chạm ứng với $k=2$ (tiếp xúc trong tại $(0,\pm 1)$).
 {: start="5"}
 
 </details>
+
+**Tầng 4 – So sánh & Phản biện (Comparative).**
+
+7. Giải hệ $\nabla f = \lambda \nabla g$, $g = c$ chỉ cho các điểm **ứng viên** (tương tự $\nabla f = 0$). Nếu tập ràng buộc $g(x, y) = c$ **không bị chặn** (như đường hyperbol $xy = 1$ với $f(x, y) = x^2 + y^2$, hoặc ngược lại $f(x, y) = x + y$), điều gì xảy ra nếu ta không kiểm tra thêm hành vi ở vô cực?
+{: start="7"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 4</summary>
+
+7. Trên $xy = 1$, $f = x + y$ có hai điểm dừng Lagrange $(1, 1)$ ($f=2$) và $(-1, -1)$ ($f=-2$), nhưng $f$ không có GTLN hay GTNN toàn cục vì khi $x \to +\infty$, $f \to +\infty$, và khi $x \to -\infty$, $f \to -\infty$. Cả hai điểm chỉ là cực trị *địa phương* trên từng nhánh!
+{: start="7"}
+
+</details>
+
+**Tầng 5 – Khám phá & Mở rộng (Exploratory).**
+
+8. Hãy thử tự giải bài toán tìm khoảng cách ngắn nhất từ điểm $(0, 0)$ đến đường cong $y^2 - (x - 1)^3 = 0$ bằng cả quan sát hình học lẫn phương pháp Lagrange. Điểm tối ưu có nằm tại nơi $\nabla g = 0$ không?
+{: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**
 
-7. Tìm cực trị của $f(x,y)=x^2+2xy+3y^2$ với điều kiện $x-y=1$.
-8. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y,z)=x-2y+2z$ trên mặt cầu $x^2+y^2+z^2=9$.
-9. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^4+y^4$ trên đường tròn $x^2+y^2=1$.
-10. Dùng nhân tử Lagrange tìm kích thước hình trụ đóng (có hai đáy) thể tích $V$ cố định sao cho diện tích toàn phần nhỏ nhất.
-11. Dùng nhân tử Lagrange tìm giá trị lớn nhất của $f(x,y,z)=x^a y^b z^c$ ($a,b,c>0$) với $x+y+z=S$ ($x,y,z>0$), từ đó suy ra bất đẳng thức AM-GM có trọng số.
-{: start="7"}
+9. Tìm cực trị của $f(x,y)=x^2+2xy+3y^2$ với điều kiện $x-y=1$.
+10. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y,z)=x-2y+2z$ trên mặt cầu $x^2+y^2+z^2=9$.
+11. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^4+y^4$ trên đường tròn $x^2+y^2=1$.
+12. Dùng nhân tử Lagrange tìm kích thước hình trụ đóng (có hai đáy) thể tích $V$ cố định sao cho diện tích toàn phần nhỏ nhất.
+13. Dùng nhân tử Lagrange tìm giá trị lớn nhất của $f(x,y,z)=x^a y^b z^c$ ($a,b,c>0$) với $x+y+z=S$ ($x,y,z>0$), từ đó suy ra bất đẳng thức AM-GM có trọng số.
+{: start="9"}
 
 <details markdown="1">
-<summary>Đáp án và gợi ý</summary>
+<summary>Đáp án và gợi ý (Demidovich)</summary>
 
-7. $2x+2y=\lambda$, $2x+6y=-\lambda\Rightarrow 4x+8y=0\Rightarrow x=-2y$. Thay vào $x-y=1$ được $(2/3,-1/3)$, $f_{\min}=1/3$.
-8. $(1,-2,2)=2\lambda(x,y,z)$ cho $(x,y,z)=\pm(1,-2,2)$. Giá trị lớn nhất $9$ tại $(1,-2,2)$, nhỏ nhất $-9$ tại $(-1,2,-2)$.
-9. $4x^3=2\lambda x$, $4y^3=2\lambda y$. Nếu $x=0$ được $(0,\pm1)$ với $f=1$; tương tự $(\pm1,0)$ cho $f=1$. Nếu $x,y\ne0$ thì $x^2=y^2=\tfrac12$, cho $(\pm\tfrac1{\sqrt2},\pm\tfrac1{\sqrt2})$ với $f_{\min}=\tfrac12$.
-10. Tối thiểu $S=2\pi r^2+2\pi rh$ với $\pi r^2 h=V$: $4\pi r+2\pi h=2\lambda\pi rh$ và $2\pi r=\lambda\pi r^2$, suy ra $h=2r$ (chiều cao bằng đường kính đáy).
-11. Tối đa $\ln f=a\ln x+b\ln y+c\ln z$ với $x+y+z=S$ cho $\tfrac ax=\tfrac by=\tfrac cz=\lambda$, nên $x=\tfrac{aS}{a+b+c}$, $y=\tfrac{bS}{a+b+c}$, $z=\tfrac{cS}{a+b+c}$. Suy ra $x^a y^b z^c\le\left(\tfrac{ax_0+by_0+cz_0}{a+b+c}\right)^{a+b+c}$ (viết lại với $x=ax_0$, v.v.).
-{: start="7"}
+9. $x=-2y \implies (2/3,-1/3)$, $f_{\min}=1/3$.
+10. $(x,y,z)=\pm(1,-2,2)$: GTLN $9$, GTNN $-9$.
+11. $(0,\pm 1),(\pm 1,0)$ cho $f=1$ (GTLN); $(\pm\tfrac1{\sqrt 2},\pm\tfrac1{\sqrt 2})$ cho $f_{\min}=\tfrac12$.
+12. $h=2r$ (chiều cao bằng đường kính đáy).
+13. $x=\tfrac{aS}{a+b+c}, y=\tfrac{bS}{a+b+c}, z=\tfrac{cS}{a+b+c}$.
+{: start="9"}
 
 </details>
 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Tại cực trị có điều kiện (với $\nabla g\ne0$): $\nabla f=\lambda\nabla g$.
-- Hình học: đường mức của $f$ tiếp xúc với đường ràng buộc.
-- Giải hệ $\nabla f=\lambda\nabla g$, $g=c$ rồi so sánh giá trị; kiểm tra riêng điểm $\nabla g=0$.
-- Kinh tế: tỉ lệ thay thế biên bằng tỉ lệ giá.
+- **Điều kiện Lagrange:** tại cực trị có điều kiện $g=c$ (với $\nabla g\ne 0$), $\nabla f=\lambda\nabla g$.
+- **Hình học:** đường mức của $f$ tiếp xúc với đường/mặt ràng buộc tại điểm cực trị.
+- **Lưu ý thực hành:** luôn kiểm tra riêng các điểm suy biến $\nabla g=0$ và kiểm tra tính đóng/bị chặn của tập ràng buộc.
 </div>

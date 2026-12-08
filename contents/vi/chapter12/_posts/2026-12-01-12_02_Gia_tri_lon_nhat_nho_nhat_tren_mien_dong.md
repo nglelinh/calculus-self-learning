@@ -14,133 +14,165 @@ excerpt: "Định lý Weierstrass trên tập đóng bị chặn có chứng min
 
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
+- phân biệt bài toán cực trị *địa phương* bên trong miền với bài toán GTLN/GTNN *toàn cục* trên miền đóng bị chặn;
 - phát biểu và chứng minh định lý Weierstrass cho hàm hai biến;
-- tìm giá trị lớn nhất, nhỏ nhất trên miền đóng bị chặn bằng cách xét bên trong và biên;
-- giải bài toán tối ưu thực tế trên miền không đóng bằng lập luận bổ sung.
+- thực hiện quy trình $3$ bước tìm GTLN, GTNN trên miền đa giác hoặc đĩa tròn;
+- xử lý bài toán tối ưu thực tế trên miền không đóng bằng lập luận hành vi ở biên/vô cực.
 
 </div>
 
-## Vì sao cần bài này
+## 1. Bài toán mở đầu: Điểm nóng nhất trên đĩa kim loại không nằm ở chỗ bằng phẳng
 
-Bài 12_01 tìm cực trị *địa phương*. Trong thực tế ta cần giá trị lớn nhất, nhỏ nhất *toàn cục* trên một miền: nhiệt độ cao nhất trên tấm kim loại, chi phí thấp nhất trong giới hạn kỹ thuật. Giá trị đó có thể nằm trên biên, nơi $\nabla f$ không cần bằng 0.
+Một tấm kim loại hình tròn $x^2 + y^2 \le 1$ được nung nóng với phân bố nhiệt độ $T(x, y) = x^2 + 2y^2 - x$.
 
-## Định lý Weierstrass
+Nếu bạn chỉ giải $\nabla T = (2x - 1, 4y) = 0$, bạn tìm được đúng **một** điểm tới hạn bên trong đĩa là $(1/2, 0)$ với nhiệt độ $T = -1/4$. Nhưng tại rìa đĩa $(-1, 0)$, nhiệt độ đã là $T = 2 > -1/4$! Rõ ràng điểm nóng nhất trên tấm kim loại **nằm trên biên** — nơi $\nabla T \ne 0$, giống như điểm cao nhất của một con đường dốc bị chặn lại bởi hàng rào ở rìa.
 
-Một tập $D\subset\mathbb R^2$ là **đóng** nếu chứa mọi điểm biên của nó, **bị chặn** nếu nằm trong một hình tròn nào đó.
+**Câu hỏi:** Khi nào một hàm nhiều biến chắc chắn đạt được giá trị lớn nhất và nhỏ nhất toàn cục trên miền $D$, và quy trình hệ thống nào đảm bảo ta không bỏ sót bất kỳ ứng viên nào?
+
+## 2. Trực giác và Định lý Weierstrass
+
+Ở hàm một biến trên đoạn đóng $[a, b]$, ta tìm cực trị tại $f'(x) = 0$ bên trong $(a, b)$ rồi so sánh với hai đầu mút $x = a, x = b$. Trên mặt phẳng $\mathbb{R}^2$, vai trò của đoạn $[a, b]$ là một tập $D$ vừa **đóng** (chứa trọn đường biên) vừa **bị chặn** (nằm gọn trong một hình tròn hữu hạn).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1 (Weierstrass).** Hàm $f$ liên tục trên tập đóng, bị chặn $D$ đạt giá trị lớn nhất và nhỏ nhất trên $D$.
+**Định lý 1 (Weierstrass trên $\mathbb{R}^2$).** Mọi hàm $f$ liên tục trên tập đóng, bị chặn $D \subset \mathbb{R}^2$ đều đạt giá trị lớn nhất và giá trị nhỏ nhất trên $D$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Ta dùng định lý Bolzano–Weierstrass hai chiều: mọi dãy bị chặn trong $\mathbb R^2$ có dãy con hội tụ (lấy dãy con hội tụ theo toạ độ $x$, rồi từ đó dãy con hội tụ theo $y$, như ở bài 01_06).
+**Chứng minh.** Ta dùng định lý Bolzano–Weierstrass hai chiều: mọi dãy bị chặn trong $\mathbb R^2$ có một dãy con hội tụ (trích dãy con hội tụ theo tọa độ $x$, rồi từ đó trích tiếp dãy con hội tụ theo $y$).
 
-*$f$ bị chặn trên.* Nếu không, có $p_n\in D$ với $f(p_n)>n$. Một dãy con $p_{n_k}\to p$; $p\in D$ vì $D$ đóng. Do liên tục, $f(p_{n_k})\to f(p)$ hữu hạn, mâu thuẫn.
-
-*Đạt giá trị lớn nhất.* Đặt $M=\sup_Df$ và chọn $p_n\in D$ với $f(p_n)>M-1/n$. Một dãy con hội tụ về $p\in D$, và $f(p)=\lim f(p_{n_k})=M$. Giá trị nhỏ nhất: áp dụng cho $-f$.
+- *$f$ bị chặn trên:* Nếu không, với mỗi $n$ có $p_n\in D$ sao cho $f(p_n)>n$. Lấy dãy con hội tụ $p_{n_k}\to p$; do $D$ đóng nên $p\in D$. Tính liên tục kéo theo $f(p_{n_k})\to f(p)$ hữu hạn, mâu thuẫn với $f(p_{n_k}) > n_k \to \infty$.
+- *Đạt giá trị lớn nhất:* Đặt $M=\sup_D f$ và chọn dãy $p_n\in D$ với $f(p_n)>M-1/n$. Trích dãy con hội tụ $p_{n_k}\to p\in D$; khi đó $f(p)=\lim f(p_{n_k})=M$. Áp dụng cho $-f$ thu được giá trị nhỏ nhất.
 </div>
 
-**Quy trình.** (1) Tìm các điểm tới hạn bên trong $D$ và tính $f$ tại đó. (2) Tìm giá trị lớn nhất, nhỏ nhất của $f$ trên biên (thường tham số hoá biên thành bài toán một biến). (3) So sánh tất cả các giá trị.
+## 3. Quy trình 3 bước và Thí nghiệm minh họa
+
+1. **Bước 1 (Bên trong miền):** Giải $\nabla f = 0$ để tìm các điểm tới hạn nằm hẳn bên trong $D$ (cùng các điểm không khả vi nếu có).
+2. **Bước 2 (Trên biên $\partial D$):** Tham số hóa từng đoạn biên (hoặc thay phương trình biên vào $f$) để đưa về bài toán GTLN/GTNN của **hàm một biến** trên đoạn đóng.
+3. **Bước 3 (So sánh):** Tổng hợp mọi giá trị ứng viên từ Bước 1 và Bước 2; số lớn nhất là GTLN, số nhỏ nhất là GTNN.
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.** $f=x^2-2xy+2y$ trên hình chữ nhật $[0,3]\times[0,2]$.
-
-- Bên trong: $\nabla f=(2x-2y,\,-2x+2)=0$ cho $(1,1)$, $f=1$.
-- $y=0$: $f=x^2\in[0,9]$. $x=3$: $f=9-4y\in[1,9]$. $y=2$: $f=(x-2)^2\in[0,4]$. $x=0$: $f=2y\in[0,4]$.
-
-Giá trị lớn nhất $9$ tại $(3,0)$, nhỏ nhất $0$ tại $(0,0)$ và $(2,2)$, đều trên biên.
+**Ví dụ 1 (Miền hình chữ nhật).** Tìm GTLN, GTNN của $f=x^2-2xy+2y$ trên $[0,3]\times[0,2]$.
+- *Bên trong:* $\nabla f=(2x-2y,\,-2x+2)=0 \implies (1,1)$, $f(1,1)=1$.
+- *Bốn cạnh biên:*
+  - $y=0, x\in[0,3]$: $f=x^2\in[0,9]$.
+  - $x=3, y\in[0,2]$: $f=9-4y\in[1,9]$.
+  - $y=2, x\in[0,3]$: $f=(x-2)^2\in[0,4]$.
+  - $x=0, y\in[0,2]$: $f=2y\in[0,4]$.
+- *Kết luận:* Lớn nhất $9$ tại $(3,0)$, nhỏ nhất $0$ tại $(0,0)$ và $(2,2)$ — đều nằm trên biên!
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2.** $f=x^2+y^2-2x$ trên đĩa $x^2+y^2\le4$. Bên trong: $(1,0)$, $f=-1$. Trên biên $x^2+y^2=4$: $f=4-2x$ với $x\in[-2,2]$, từ $0$ đến $8$. Lớn nhất $8$ tại $(-2,0)$, nhỏ nhất $-1$ tại $(1,0)$.
+**Ví dụ 2 (Miền đĩa tròn).** $f=x^2+y^2-2x$ trên đĩa $x^2+y^2\le 4$.
+- *Bên trong:* $\nabla f=(2x-2, 2y)=0 \implies (1,0)$, $f=-1$.
+- *Biên $x^2+y^2=4$:* $f=4-2x$ với $x\in[-2,2]$, nhận giá trị từ $0$ đến $8$.
+- *Kết luận:* Lớn nhất $8$ tại $(-2,0)$, nhỏ nhất $-1$ tại $(1,0)$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Nhiệt độ trên đĩa).** $T=x^2+2y^2-x$ trên $x^2+y^2\le1$.
-
-- Bên trong: $(1/2,0)$, $T=-1/4$.
-- Biên: $y^2=1-x^2$, $T=2-x^2-x$ với $x\in[-1,1]$; đạo hàm $-2x-1=0$ tại $x=-1/2$, $T=9/4$; hai đầu $T(1)=0$, $T(-1)=2$.
-
-Nóng nhất $9/4$ tại $(-1/2,\pm\sqrt3/2)$, lạnh nhất $-1/4$ tại $(1/2,0)$.
+**Ví dụ 3 (Quay lại bài toán nhiệt độ mở đầu).** $T=x^2+2y^2-x$ trên đĩa $x^2+y^2\le 1$.
+- *Bên trong:* $(1/2,0)$, $T=-1/4$.
+- *Biên $y^2=1-x^2$:* $T=2-x^2-x$ với $x\in[-1,1]$; đạo hàm $-2x-1=0 \implies x=-1/2$, $T=9/4$; hai đầu mút $T(1)=0$, $T(-1)=2$.
+- *Kết luận:* Nóng nhất $9/4$ tại $(-1/2,\pm\sqrt 3/2)$ trên biên, lạnh nhất $-1/4$ tại $(1/2,0)$ bên trong.
 </div>
 
-## Ứng dụng: hộp không nắp
+## 4. Ứng dụng: Tối ưu trên miền không đóng (Hộp không nắp)
 
-Hộp chữ nhật không nắp thể tích $32$ có diện tích vật liệu $S=xy+2xz+2yz$ nhỏ nhất bằng bao nhiêu? Thay $z=32/(xy)$: $S=xy+\dfrac{64}{y}+\dfrac{64}{x}$ với $x,y>0$. $\nabla S=0$ cho $y=64/x^2$, $x=64/y^2$, nên $x=y=4$, $z=2$, $S=48$.
+Một hộp chữ nhật không nắp có thể tích $32$ cần diện tích vật liệu $S=xy+2xz+2yz$ nhỏ nhất bằng bao nhiêu? Thế $z=32/(xy)$:
 
-Miền $x,y>0$ không đóng, nên phải lập luận thêm: khi $x$ hoặc $y$ tiến tới $0$ hay $\infty$ thì $S\to\infty$ (nếu $x\to0$ thì $64/x\to\infty$; nếu $x\to\infty$ thì $xy$ hoặc $64/y$ lớn). Vì vậy giá trị nhỏ nhất đạt trên một tập đóng bị chặn kiểu $[\varepsilon,R]^2$, tại điểm tới hạn duy nhất.
+$$S(x,y)=xy+\frac{64}{y}+\frac{64}{x}, \qquad x,y>0.$$
 
-## Bài tập
+Giải $\nabla S=0$ cho $y=64/x^2, x=64/y^2 \implies x=y=4$, $z=2$, $S=48$.
 
-**Cơ bản.**
+**Lưu ý chặt chẽ:** Miền $x,y>0$ **không đóng và không bị chặn**, nên Định lý Weierstrass không áp dụng trực tiếp! Ta phải kiểm tra hành vi ra biên và vô cực: khi $x\to 0^+$ hoặc $y\to 0^+$, số hạng $64/x$ hoặc $64/y \to +\infty$; khi $x\to\infty$ hoặc $y\to\infty$, $xy$ hoặc một trong hai số hạng kia lớn hơn mọi mức cố định (trừ khi biến kia tiến về $0$, cũng đẩy $S\to\infty$). Do đó giá trị nhỏ nhất buộc phải đạt trên một hình vuông đóng $[\varepsilon, R]^2$, tức tại điểm tới hạn duy nhất $(4,4)$.
 
-1. Giá trị lớn nhất, nhỏ nhất của $f=x+y$ trên hình vuông $[0,1]^2$.
-2. Giá trị lớn nhất, nhỏ nhất của $f=xy$ trên đĩa $x^2+y^2\le2$.
+## 5. Bài tập và mở rộng
+
+**Tầng 1 – Tính toán (Computational).**
+
+1. Tìm GTLN, GTNN của $f=x+y$ trên hình vuông $[0,1]^2$.
+2. Tìm GTLN, GTNN của $f=xy$ trên đĩa $x^2+y^2\le 2$.
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 1</summary>
 
-1. Không có điểm tới hạn; lớn nhất $2$ tại $(1,1)$, nhỏ nhất $0$ tại $(0,0)$.
-2. Bên trong: $(0,0)$, $f=0$. Biên $x=\sqrt2\cos t$, $y=\sqrt2\sin t$: $f=\sin2t$. Lớn nhất $1$ tại $\pm(1,1)$, nhỏ nhất $-1$ tại $\pm(1,-1)$.
+1. Không có điểm tới hạn bên trong; lớn nhất $2$ tại $(1,1)$, nhỏ nhất $0$ tại $(0,0)$.
+2. Bên trong: $(0,0)$, $f=0$. Biên $x=\sqrt 2\cos t, y=\sqrt 2\sin t$: $f=\sin 2t$. Lớn nhất $1$ tại $\pm(1,1)$, nhỏ nhất $-1$ tại $\pm(1,-1)$.
 
 </details>
 
-**Trung bình.**
+**Tầng 2 – Hiểu bản chất (Conceptual).**
 
-3. $f=x^2+y^2-x-y$ trên tam giác $x,y\ge0$, $x+y\le2$.
-4. Chứng minh trong mọi hộp chữ nhật có nắp, thể tích $V$ cố định, hình lập phương có diện tích nhỏ nhất.
+3. Tìm GTLN, GTNN của $f=x^2+y^2-x-y$ trên tam giác $x,y\ge 0$, $x+y\le 2$.
+4. Chứng minh trong mọi hộp chữ nhật có nắp với thể tích $V$ cố định, hình lập phương có diện tích toàn phần nhỏ nhất.
 {: start="3"}
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 2</summary>
 
-3. Bên trong $(1/2,1/2)$, $f=-1/2$. Cạnh $y=0$: $x^2-x\in[-1/4,2]$; cạnh $x=0$ tương tự; cạnh $x+y=2$: $2(x-1)^2\in[0,2]$. Lớn nhất $2$ tại $(2,0)$, $(0,2)$; nhỏ nhất $-1/2$.
-4. $S=2(xy+V/x+V/y)$; $\nabla S=0$ cho $x=y=V^{1/3}$, $z=V^{1/3}$; lập luận biên như ví dụ hộp không nắp.
+3. Bên trong $(1/2,1/2)$, $f=-1/2$. Cạnh $y=0$: $x^2-x\in[-1/4,2]$; cạnh $x=0$ tương tự; cạnh $x+y=2$: $2(x-1)^2\in[0,2]$. Lớn nhất $2$ tại $(2,0),(0,2)$; nhỏ nhất $-1/2$.
+4. $S=2(xy+V/x+V/y)$; $\nabla S=0$ cho $x=y=z=V^{1/3}$; lập luận biên như ví dụ hộp không nắp.
 {: start="3"}
 
 </details>
 
-**Nâng cao.**
+**Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Cho ví dụ hàm liên tục trên đĩa mở $x^2+y^2<1$ không đạt giá trị lớn nhất, và hàm liên tục trên tập đóng không bị chặn không đạt giá trị nhỏ nhất.
-6. Chứng minh: nếu $f$ liên tục trên $\mathbb R^2$ và $f(p)\to+\infty$ khi $\lVert p\rVert\to\infty$ thì $f$ đạt giá trị nhỏ nhất.
+5. Cho ví dụ hàm liên tục trên đĩa mở $x^2+y^2<1$ không đạt GTLN, và hàm liên tục trên tập đóng không bị chặn không đạt GTNN.
+6. Chứng minh: nếu $f$ liên tục trên $\mathbb R^2$ và $f(p)\to +\infty$ khi $\lVert p\rVert\to\infty$ thì $f$ đạt GTNN toàn cục trên $\mathbb R^2$.
 {: start="5"}
 
 <details markdown="1">
-<summary>Gợi ý</summary>
+<summary>Gợi ý Tầng 3</summary>
 
-5. $f=x$ trên đĩa mở (giá trị tiến tới 1 nhưng không đạt); $f=e^{-x}$ trên nửa mặt phẳng $x\ge0$ (tiến tới 0 nhưng không đạt).
-6. Chọn $R$ để $f>f(0)$ khi $\lVert p\rVert>R$. Trên đĩa đóng bán kính $R$, $f$ đạt nhỏ nhất (định lý 1); giá trị đó $\le f(0)$, nên cũng nhỏ nhất trên cả mặt phẳng.
+5. $f=x$ trên đĩa mở (tiến tới $1$ nhưng không đạt); $f=e^{-x}$ trên nửa mặt phẳng $x\ge 0$ (tiến tới $0$ nhưng không đạt).
+6. Chọn $R$ đủ lớn sao cho $f(p) > f(0)$ khi $\lVert p\rVert > R$. Trên đĩa đóng bán kính $R$, $f$ đạt GTNN (Định lý 1); giá trị đó $\le f(0)$ nên cũng là GTNN trên toàn $\mathbb{R}^2$.
 {: start="5"}
 
 </details>
+
+**Tầng 4 – So sánh & Phản biện (Comparative).**
+
+7. Trong bài toán tìm GTLN của hàm **tuyến tính** $f(x, y) = ax + by + c$ trên một miền đa giác đóng lồi, vì sao ta không bao giờ phải tìm điểm tới hạn bên trong hay giữa các cạnh mà chỉ cần kiểm tra các **đỉnh** của đa giác?
+{: start="7"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 4</summary>
+
+7. Vì $\nabla f = (a, b)$ khác $0$ mọi nơi (nếu $(a,b)\ne(0,0)$), và dọc theo mỗi đoạn thẳng biên thì $f$ là hàm tuyến tính một biến nên cực trị chỉ có thể nằm tại hai đầu mút (tức các đỉnh). Đây là nguyên lý cơ bản của Quy hoạch tuyến tính!
+{: start="7"}
+
+</details>
+
+**Tầng 5 – Khám phá & Mở rộng (Exploratory).**
+
+8. Trong Ví dụ 3, khi thay đường biên $y^2 = 1 - x^2$ vào $T = x^2 + 2y^2 - x$, ta thu được $T = 2 - x^2 - x$. Tại sao cần chú ý kiểm tra kỹ cả hai đầu mút $x = \pm 1$ và giới hạn $x \in [-1, 1]$? Nếu quên điều kiện $y^2 \ge 0$ thì điều gì có thể sai?
+{: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**
 
-7. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^2+2y^2-2x$ trên đĩa đóng $x^2+y^2\le4$.
-8. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^3+y^3-3xy$ trên hình vuông $[0,2]^2$.
-9. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=xy(1-x-y)$ trên tam giác đóng $x\ge0$, $y\ge0$, $x+y\le1$.
-10. Trong các hình hộp chữ nhật có ba mặt nằm trên ba mặt phẳng toạ độ và một đỉnh nằm trên mặt phẳng $\dfrac xa+\dfrac yb+\dfrac zc=1$ ($a,b,c>0$), tìm thể tích lớn nhất.
-11. Tìm khoảng cách ngắn nhất từ điểm $(0,0,c)$ đến mặt paraboloid $z=x^2+y^2$ theo tham số $c\in\mathbb R$.
-{: start="7"}
+9. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^2+2y^2-2x$ trên đĩa đóng $x^2+y^2\le 4$.
+10. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^3+y^3-3xy$ trên hình vuông $[0,2]^2$.
+11. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=xy(1-x-y)$ trên tam giác đóng $x\ge 0$, $y\ge 0$, $x+y\le 1$.
+12. Trong các hình hộp chữ nhật có ba mặt nằm trên ba mặt phẳng tọa độ và một đỉnh nằm trên mặt phẳng $\dfrac xa+\dfrac yb+\dfrac zc=1$ ($a,b,c>0$), tìm thể tích lớn nhất.
+13. Tìm khoảng cách ngắn nhất từ điểm $(0,0,c)$ đến mặt paraboloid $z=x^2+y^2$ theo tham số $c\in\mathbb R$.
+{: start="9"}
 
 <details markdown="1">
-<summary>Đáp án và gợi ý</summary>
+<summary>Đáp án và gợi ý (Demidovich)</summary>
 
-7. Bên trong: $(1,0)$, $f=-1$. Trên biên $y^2=4-x^2$: $f=-x^2-2x+8$ với $x\in[-2,2]$, đạt cực đại tại $x=-1$ ($y=\pm\sqrt3$). Lớn nhất $9$ tại $(-1,\pm\sqrt3)$; nhỏ nhất $-1$ tại $(1,0)$.
-8. Điểm tới hạn bên trong: $(1,1)$, $f=-1$. Trên các cạnh $x=0$ hoặc $y=0$: $f\in[0,8]$; trên cạnh $x=2$ (hoặc $y=2$): $f=t^3-6t+8$ có cực tiểu tại $t=\sqrt2$ ($8-4\sqrt2>0$) và cực đại tại $t=2$ ($f(2,2)=4$). Lớn nhất $8$ tại $(2,0)$ và $(0,2)$; nhỏ nhất $-1$ tại $(1,1)$.
-9. Trên cả ba cạnh của tam giác, $f=0$. Bên trong: $f_x=y(1-2x-y)=0$, $f_y=x(1-x-2y)=0$ cho $(1/3,1/3)$ với $f=1/27$. Vậy GTLN là $1/27$, GTNN là $0$.
-10. Tối đa $V=xyz$ với $z=c(1-x/a-y/b)$ trên tam giác $x,y\ge0$, $x/a+y/b\le1$. Trên biên $V=0$; bên trong $x=a/3$, $y=b/3$, $z=c/3$, thể tích lớn nhất $V_{\max}=\dfrac{abc}{27}$.
-11. Bình phương khoảng cách là $D(r)=r^2+(r^2-c)^2$ với $r^2=x^2+y^2\ge0$. Nếu $c\le\tfrac12$, nhỏ nhất tại $r=0$, khoảng cách $\lvert c\rvert$; nếu $c>\tfrac12$, nhỏ nhất tại $r^2=c-\tfrac12$, khoảng cách $\sqrt{c-\tfrac14}$.
-{: start="7"}
+9. Bên trong $(1,0)$, $f=-1$. Biên: $f=-x^2-2x+8$ trên $[-2,2]$ đạt cực đại $9$ tại $(-1,\pm\sqrt 3)$. GTLN $9$, GTNN $-1$.
+10. Bên trong $(1,1)$, $f=-1$. Trên biên đạt cực đại $8$ tại $(2,0),(0,2)$. GTLN $8$, GTNN $-1$.
+11. Trên $3$ cạnh đều có $f=0$. Bên trong $(1/3,1/3)$ có $f=1/27$. GTLN $1/27$, GTNN $0$.
+12. $V=xyz$ đạt cực đại tại $x=a/3, y=b/3, z=c/3$, $V_{\max}=\dfrac{abc}{27}$.
+13. $D(r)=r^2+(r^2-c)^2$ ($r\ge 0$): nếu $c\le \tfrac12$, khoảng cách nhỏ nhất $\lvert c\rvert$ tại $r=0$; nếu $c>\tfrac12$, khoảng cách $\sqrt{c-\tfrac14}$ tại $r^2=c-\tfrac12$.
+{: start="9"}
 
 </details>
 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Hàm liên tục trên tập đóng, bị chặn luôn đạt giá trị lớn nhất, nhỏ nhất.
-- Quy trình: điểm tới hạn bên trong, cực trị trên biên, so sánh.
-- Cực trị toàn cục thường nằm trên biên, nơi $\nabla f\ne0$.
-- Miền không đóng: kiểm tra hành vi khi tiến ra biên hoặc vô cùng.
+- **Định lý Weierstrass:** hàm liên tục trên tập đóng, bị chặn luôn đạt GTLN và GTNN.
+- **Quy trình $3$ bước:** điểm tới hạn bên trong $\to$ cực trị trên biên $\to$ so sánh tất cả.
+- **Miền không đóng:** phải kiểm tra thêm giới hạn khi tiến ra biên hoặc vô cực.
 </div>

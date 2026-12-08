@@ -14,52 +14,64 @@ excerpt: "Đạo hàm theo hướng, vectơ gradient, chứng minh gradient là 
 
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
-- tính đạo hàm theo hướng bằng công thức $D_uf=\nabla f\cdot u$;
-- chứng minh gradient là hướng tăng nhanh nhất và vuông góc với đường mức;
-- viết mặt phẳng tiếp xúc của mặt mức $F(x,y,z)=c$;
-- hiểu bước cập nhật của gradient descent.
+- giải thích đạo hàm theo hướng là tốc độ thay đổi dọc theo một hướng bất kỳ;
+- tính $D_uf=\nabla f\cdot u$ và chứng minh được hai tính chất vàng của vectơ gradient $\nabla f$;
+- dùng $\nabla F$ làm vectơ pháp tuyến để viết mặt phẳng tiếp xúc của mặt mức $F(x,y,z)=c$;
+- phân tích sự hội tụ và dao động của thuật toán gradient descent theo tốc độ học $\eta$.
 
 </div>
 
-## Vì sao cần bài này
+## 1. Bài toán mở đầu: Hướng nào dốc nhất trên sườn núi?
 
-Đạo hàm riêng chỉ cho tốc độ thay đổi theo hai hướng trục. Người leo núi muốn biết: đi theo hướng bất kỳ thì dốc bao nhiêu, và hướng nào dốc nhất? Câu trả lời là vectơ gradient. Trong học máy, huấn luyện mô hình là đi ngược gradient của hàm mất mát.
+Đạo hàm riêng $f_x$ và $f_y$ chỉ cho bạn độ dốc nếu bạn đi đúng về phía Đông hoặc phía Bắc. Nhưng người leo núi (hoặc một thuật toán tìm cực tiểu) cần tự do xoay theo **mọi hướng** $\mathbf{u}$:
 
-## Đạo hàm theo hướng và gradient
+1. Nếu đi theo hướng chéo $\mathbf{u} = (\cos\theta, \sin\theta)$, độ dốc thực tế là bao nhiêu?
+2. Có tồn tại một hướng duy nhất giúp bạn leo lên **nhanh nhất**, và hướng nào khiến độ cao **không đổi** (đi ngang theo đường đồng mức)?
+
+**Câu hỏi:** Ta có phải tính lại giới hạn cho vô số hướng $\mathbf{u}$, hay chỉ cần biết $f_x$ và $f_y$ là suy ra được độ dốc theo mọi hướng?
+
+## 2. Trực giác và Định nghĩa: Kết hợp từ hai hướng trục
+
+Nhờ quy tắc chuỗi (bài 11_01), nếu hàm $f$ khả vi tại $a$, thì chuyển động thẳng $a + h\mathbf{u}$ với vectơ đơn vị $\mathbf{u} = (u_1, u_2)$ chỉ là sự kết hợp tuyến tính của hai thành phần $u_1$ theo trục $Ox$ và $u_2$ theo trục $Oy$. Do đó, ta không cần tính giới hạn lại cho từng hướng: chỉ cần gom $(f_x, f_y)$ thành một vectơ — **vectơ gradient** $\nabla f$ — rồi lấy tích vô hướng với $\mathbf{u}$!
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa.** Với vectơ đơn vị $u$, **đạo hàm theo hướng** $u$ của $f$ tại $a$ là
+**Định nghĩa.** Với vectơ đơn vị $u$ ($\lVert u\rVert = 1$), **đạo hàm theo hướng** $u$ của $f$ tại $a$ là
 
-$$D_uf(a)=\lim_{h\to0}\frac{f(a+hu)-f(a)}{h}.$$
+$$D_uf(a)=\lim_{h\to 0}\frac{f(a+hu)-f(a)}{h}.$$
 
-**Gradient** của $f$ là vectơ các đạo hàm riêng: $\nabla f=(f_x,f_y)$ (hay $(f_x,f_y,f_z)$ trong không gian).
+**Gradient** của $f$ là vectơ các đạo hàm riêng: $\nabla f=(f_x,f_y)$ (hoặc $(f_x,f_y,f_z)$ trong $\mathbb{R}^3$).
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1.** Nếu $f$ khả vi tại $a$ thì $D_uf(a)=\nabla f(a)\cdot u$.
+**Định lý 1 (Công thức tính $D_uf$).** Nếu $f$ khả vi tại $a$ thì $D_uf(a)=\nabla f(a)\cdot u$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Đặt $g(h)=f(a+hu)=f(a_1+hu_1,a_2+hu_2)$. Theo định nghĩa, $D_uf(a)=g\'(0)$. Theo quy tắc chuỗi (bài 11_01), $g\'(0)=f_x(a)u_1+f_y(a)u_2=\nabla f(a)\cdot u$.
+**Chứng minh.** Đặt $g(h)=f(a+hu)=f(a_1+hu_1,a_2+hu_2)$. Theo định nghĩa, $D_uf(a)=g\'(0)$. Áp dụng quy tắc chuỗi (bài 11_01), $g\'(0)=f_x(a)u_1+f_y(a)u_2=\nabla f(a)\cdot u$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.** $f=x^2+3xy$ tại $(1,2)$ theo hướng $(3,4)$. Vectơ đơn vị $u=(3,4)/5$; $\nabla f=(2x+3y,3x)=(8,3)$. Vậy $D_uf=(8\cdot3+3\cdot4)/5=36/5=7.2$.
+**Ví dụ 1.** Tính đạo hàm của $f=x^2+3xy$ tại $(1,2)$ theo hướng vectơ $\mathbf{v}=(3,4)$.
+- Chuẩn hóa thành vectơ đơn vị: $u=\dfrac{(3,4)}{5}$. (Quên chuẩn hóa là sai lầm phổ biến nhất!)
+- Tính gradient: $\nabla f=(2x+3y,3x) \implies \nabla f(1,2)=(8,3)$.
+- Đạo hàm theo hướng: $D_uf=(8\cdot 3+3\cdot 4)/5=36/5=7.2$.
 </div>
 
-## Hướng tăng nhanh nhất
+## 3. Hai tính chất vàng của Gradient
+
+Từ công thức tích vô hướng $D_uf = \nabla f \cdot u = \lVert\nabla f\rVert\lVert u\rVert\cos\theta = \lVert\nabla f\rVert\cos\theta$, mọi tính chất hình học của gradient hiện ra lập tức:
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 2.** Giả sử $f$ khả vi tại $a$ và $\nabla f(a)\ne0$.
+**Định lý 2 (Ý nghĩa hình học của Gradient).** Giả sử $f$ khả vi tại $a$ và $\nabla f(a)\ne 0$.
 
-1. Giá trị lớn nhất của $D_uf(a)$ là $\lVert\nabla f(a)\rVert$, đạt khi $u=\nabla f(a)/\lVert\nabla f(a)\rVert$; giá trị nhỏ nhất là $-\lVert\nabla f(a)\rVert$, theo hướng ngược lại.
-2. $\nabla f(a)$ vuông góc với đường mức (mặt mức) của $f$ đi qua $a$.
+1. Giá trị lớn nhất của $D_uf(a)$ là $\lVert\nabla f(a)\rVert$, đạt khi $u=\dfrac{\nabla f(a)}{\lVert\nabla f(a)\rVert}$; giá trị nhỏ nhất là $-\lVert\nabla f(a)\rVert$, đạt theo hướng ngược lại $-\nabla f(a)$.
+2. $\nabla f(a)$ luôn **vuông góc** với đường mức (hay mặt mức) của $f$ đi qua $a$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** (1) Gọi $\theta$ là góc giữa $\nabla f$ và $u$. Vì $\lVert u\rVert=1$, $D_uf=\nabla f\cdot u=\lVert\nabla f\rVert\cos\theta$, lớn nhất khi $\theta=0$, nhỏ nhất khi $\theta=\pi$.
+**Chứng minh.** (1) Vì $\lVert u\rVert=1$, $D_uf=\lVert\nabla f\rVert\cos\theta$ đạt cực đại khi $\cos\theta=1$ ($\theta=0$, cùng hướng $\nabla f$) và cực tiểu khi $\cos\theta=-1$ ($\theta=\pi$, ngược hướng $\nabla f$).
 
-(2) Lấy đường cong khả vi $r(t)$ nằm trên mức $f=c$ với $r(0)=a$. Khi đó $f(r(t))=c$ với mọi $t$; lấy đạo hàm bằng quy tắc chuỗi: $\nabla f(r(t))\cdot r\'(t)=0$. Tại $t=0$, $\nabla f(a)$ vuông góc với vectơ tiếp tuyến $r\'(0)$. Điều này đúng với mọi đường cong như vậy, nên $\nabla f(a)$ vuông góc với mức.
+(2) Xét đường cong khả vi $r(t)$ bất kỳ nằm hoàn toàn trên đường mức $f=c$ và đi qua $r(0)=a$. Khi đó $f(r(t))=c$ với mọi $t$. Lấy đạo hàm hai vế theo $t$ bằng quy tắc chuỗi: $\nabla f(r(t))\cdot r\'(t)=0$. Tại $t=0$, $\nabla f(a)\cdot r\'(0)=0$, tức $\nabla f(a)$ vuông góc với vectơ tiếp tuyến của mọi đường cong nằm trên mức đi qua $a$.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter11/gradient-directional.html" title="Đạo hàm theo hướng và gradient" description="Kéo điểm và xoay hướng u; D_u f lớn nhất theo hướng gradient." height="700px" %}
@@ -69,101 +81,120 @@ $$D_uf(a)=\lim_{h\to0}\frac{f(a+hu)-f(a)}{h}.$$
 {% include reel.html src="gradient-ascent-mountain-3d.mp4" caption="Leo núi 3D theo gradient: đường mức là các lát cắt cùng độ cao; xoay mũi tên quanh một điểm để đo đạo hàm theo hướng (xuống dốc, đi ngang, lên dốc, dốc nhất); gradient vuông góc đường mức và D_u h = |∇h| · cos α; leo từng bước, đo lại ở mỗi điểm, tới đỉnh thì ∇h = 0; bẫy cực đại địa phương và điểm yên ngựa; lật núi thành thung lũng để chạy gradient descent với η nhỏ, vừa, lớn (video không lời, 3 phút 20 giây)." %}
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Nhiệt độ).** Nhiệt độ trên tấm kim loại là $T=100e^{-(x^2+2y^2)}$. Tại $(1,1)$: $\nabla T=100e^{-3}(-2x,-4y)=100e^{-3}(-2,-4)$. Con kiến muốn ấm lên nhanh nhất phải đi theo hướng $(-1,-2)/\sqrt5$, với tốc độ tăng $100e^{-3}\sqrt{20}\approx22.3$ độ trên một đơn vị dài.
+**Ví dụ 2 (Truyền nhiệt).** Nhiệt độ trên tấm kim loại là $T=100e^{-(x^2+2y^2)}$. Tại $(1,1)$: $\nabla T=100e^{-3}(-2x,-4y)=100e^{-3}(-2,-4)$. Để ấm lên nhanh nhất, cần đi theo hướng $u=(-1,-2)/\sqrt5$, với tốc độ tăng cực đại $100e^{-3}\sqrt{20}\approx 22.3$ độ/đơn vị dài.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Mặt phẳng tiếp xúc của mặt mức).** Mặt cầu $x^2+y^2+z^2=14$ đi qua $(1,2,3)$. Pháp tuyến là $\nabla F=(2x,2y,2z)=(2,4,6)$, nên mặt phẳng tiếp xúc là $2(x-1)+4(y-2)+6(z-3)=0$, tức $x+2y+3z=14$.
+**Ví dụ 3 (Mặt phẳng tiếp xúc của mặt mức).** Mặt cầu $F(x,y,z)=x^2+y^2+z^2=14$ đi qua $(1,2,3)$. Nhờ tính chất (2), $\nabla F=(2x,2y,2z)=(2,4,6)$ là vectơ pháp tuyến của mặt cầu tại đó, nên mặt phẳng tiếp xúc là $2(x-1)+4(y-2)+6(z-3)=0$, tức $x+2y+3z=14$.
 </div>
 
-## Ứng dụng: gradient descent (học máy)
+## 4. Ứng dụng: Gradient Descent trong Học máy
 
-Muốn giảm hàm mất mát $L(w)$, ta đi theo hướng giảm nhanh nhất $-\nabla L$:
+Muốn cực tiểu hóa hàm mất mát $L(w)$, tính chất (1) chỉ ra hướng giảm nhanh nhất tại chỗ là $-\nabla L(w)$:
 
 $$w\leftarrow w-\eta\,\nabla L(w),$$
 
-với $\eta>0$ là tốc độ học. Xét $L=(w_1-1)^2+10w_2^2$, $\nabla L=(2(w_1-1),20w_2)$. Mỗi bước nhân $w_2$ với $1-20\eta$ và $w_1-1$ với $1-2\eta$.
+với $\eta>0$ là **tốc độ học** (learning rate).
 
-- $\eta=0.05$ từ $(0,1)$: một bước đến $(0.1,0)$. Thành phần $w_2$ hội tụ ngay, $w_1$ còn chậm.
-- $\eta=0.1$: $w_2$ bị nhân với $-1$, dao động $1,-1,1,\dots$ mãi mãi.
+Xét hàm mất mát có hai trục lệch tỉ lệ $L=(w_1-1)^2+10w_2^2$, $\nabla L=(2(w_1-1),20w_2)$. Mỗi bước cập nhật nhân $(w_1-1)$ với $(1-2\eta)$ và nhân $w_2$ với $(1-20\eta)$:
+- Với $\eta=0.05$ từ $(0,1)$: $w_2$ nhảy ngay về $0$ sau một bước, còn $w_1$ tiến chậm tới $1$.
+- Với $\eta=0.1$: $1 - 20(0.1) = -1$, nên $w_2$ dao động $1, -1, 1, \dots$ mãi mãi không hội tụ!
 
-Đường mức dẹt (hệ số 1 và 10 chênh nhau) làm gradient descent khó chọn $\eta$; đây là lý do có các phương pháp như momentum, Adam, hay Newton (bài 11_04).
+Đường mức bị kéo dẹt (tỉ lệ độ cong $10:1$) buộc $\eta$ phải rất nhỏ để không văng khỏi thung lũng hẹp, làm chậm trục còn lại — đó là động lực ra đời của momentum, Adam, và phương pháp Newton (bài 11_04).
 
 {% include interactive-frame.html path="interactives/chapter11/gradient-descent.html" title="Đi xuống theo gradient" description="Đổi tốc độ học và điểm xuất phát, xem đường đi và giá trị f." height="700px" %}
 
-## Bài tập
+## 5. Bài tập và mở rộng
 
-**Cơ bản.**
+**Tầng 1 – Tính toán (Computational).**
 
-1. $f=xe^y$. Tính $\nabla f(2,0)$ và $D_uf(2,0)$ với $u=(1,1)/\sqrt2$.
-2. $f=\ln(x^2+y^2)$. Tìm hướng và tốc độ tăng nhanh nhất tại $(1,1)$.
+1. Cho $f=xe^y$. Tính $\nabla f(2,0)$ và $D_uf(2,0)$ với $u=(1,1)/\sqrt2$.
+2. Cho $f=\ln(x^2+y^2)$. Tìm hướng và tốc độ tăng nhanh nhất tại $(1,1)$.
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 1</summary>
 
 1. $\nabla f=(e^y,xe^y)=(1,2)$; $D_uf=3/\sqrt2$.
 2. $\nabla f=\big(\tfrac{2x}{x^2+y^2},\tfrac{2y}{x^2+y^2}\big)=(1,1)$; hướng $(1,1)/\sqrt2$, tốc độ $\sqrt2$.
 
 </details>
 
-**Trung bình.**
+**Tầng 2 – Hiểu bản chất (Conceptual).**
 
 3. Dùng gradient của $F=x^2+y^2-z$, viết mặt phẳng tiếp xúc của $z=x^2+y^2$ tại $(1,1,2)$.
-4. Tại $(2,1)$, theo hướng nào thì $f=x^2-y^2$ không đổi (tức thời)?
+4. Tại $(2,1)$, cần đi theo hướng nào thì $f=x^2-y^2$ không thay đổi tức thời ($D_uf = 0$)?
 {: start="3"}
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 2</summary>
 
 3. $\nabla F=(2,2,-1)$: $2(x-1)+2(y-1)-(z-2)=0$, tức $z=2x+2y-2$.
-4. $\nabla f=(4,-2)$; hướng vuông góc: $\pm(1,2)/\sqrt5$.
+4. $\nabla f=(4,-2)$; hai hướng vuông góc với $\nabla f$ (tiếp xúc đường mức): $\pm(1,2)/\sqrt5$.
 {: start="3"}
 
 </details>
 
-**Nâng cao.**
+**Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Chứng minh $\nabla(fg)=f\nabla g+g\nabla f$.
-6. Với $L(w)=\lambda w^2$, $\lambda>0$, chứng minh gradient descent hội tụ về 0 với mọi điểm đầu khi và chỉ khi $0<\eta<1/\lambda$.
+5. Chứng minh quy tắc tích cho gradient: $\nabla(fg)=f\nabla g+g\nabla f$.
+6. Với $L(w)=\lambda w^2$ ($\lambda>0$), chứng minh gradient descent hội tụ về $0$ với mọi điểm đầu $w_0 \ne 0$ khi và chỉ khi $0<\eta<1/\lambda$.
 {: start="5"}
 
 <details markdown="1">
-<summary>Gợi ý</summary>
+<summary>Gợi ý Tầng 3</summary>
 
-5. Áp dụng quy tắc tích cho từng đạo hàm riêng.
-6. $w_{k+1}=(1-2\eta\lambda)w_k$, nên $w_k=(1-2\eta\lambda)^kw_0\to0$ khi và chỉ khi $\lvert1-2\eta\lambda\rvert<1$, tức $0<\eta<1/\lambda$.
+5. Áp dụng quy tắc tích cho từng tọa độ đạo hàm riêng $\partial/\partial x_i$.
+6. $w_{k+1}=(1-2\eta\lambda)w_k$, nên $w_k=(1-2\eta\lambda)^kw_0\to 0$ khi và chỉ khi $\lvert 1-2\eta\lambda\rvert < 1 \iff 0<\eta<1/\lambda$.
 {: start="5"}
 
 </details>
+
+**Tầng 4 – So sánh & Phản biện (Comparative).**
+
+7. Tại một điểm $a$, một bạn quên chuẩn hóa vectơ $\mathbf{v} = (3, 4)$ mà tính thẳng $\nabla f(a) \cdot \mathbf{v}$ rồi kết luận đó là đạo hàm theo hướng $\mathbf{v}$. Sai số giữa kết quả của bạn đó và $D_u f(a)$ thực sự là bao nhiêu lần?
+{: start="7"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 4</summary>
+
+7. Kết quả bị phóng đại đúng $\lVert\mathbf{v}\rVert = 5$ lần, vì $D_u f$ đo tốc độ thay đổi trên **một đơn vị độ dài** bước đi.
+{: start="7"}
+
+</details>
+
+**Tầng 5 – Khám phá & Mở rộng (Exploratory).**
+
+8. Trong hàm mất mát $L(w_1, w_2) = \lambda_1 w_1^2 + \lambda_2 w_2^2$ ($\lambda_2 \gg \lambda_1 > 0$), từ kết quả bài tập 6, ngưỡng $\eta$ tối đa để không phân kỳ bị khống chế bởi $\lambda_1$ hay $\lambda_2$? Và khi đó tốc độ hội tụ theo trục còn lại chậm như thế nào?
+{: start="8"}
 
 **Bổ sung (phong cách Demidovich).**
 
-7. Tính đạo hàm theo hướng của $f(x, y, z) = xy^2 - 4x^2 y + z^2$ tại điểm $P(1, -1, 2)$ theo hướng vectơ $\mathbf{v} = (6, 2, -3)$.
-8. Tại điểm $P(1, 2)$, hàm $f(x, y) = x e^{x - y}$ tăng nhanh nhất theo hướng nào, với tốc độ tăng cực đại bằng bao nhiêu?
-9. Viết phương trình mặt phẳng tiếp xúc và đường thẳng pháp tuyến của mặt mức $x^2 + 2y^2 - 3z^2 = 3$ tại điểm $M(2, -1, 1)$.
-10. Tìm góc giữa hai mặt $x^2 + y^2 + z^2 = 6$ và $z = x^2 + y^2$ tại giao điểm $P(1, 1, 2)$.
-11. Chứng minh rằng với hàm đối xứng tròn $f(x, y) = \varphi(r)$ ($r = \sqrt{x^2 + y^2} > 0$, $\varphi$ khả vi), ta có $\nabla f(x, y) = \varphi'(r)\,\dfrac{\mathbf{r}}{r}$ và $\lVert\nabla f\rVert = \lvert\varphi'(r)\rvert$.
-12. Trường nhiệt độ trên mặt phẳng là $T(x, y) = \dfrac{100}{1 + x^2 + 2y^2}$. Từ điểm $(1, 1)$, cần đi theo hướng vectơ đơn vị nào để nhiệt độ giảm nhanh nhất, và hướng nào để nhiệt độ không đổi tức thời ($D_{\mathbf{u}} T = 0$)?
-{: start="7"}
+9. Tính đạo hàm theo hướng của $f(x, y, z) = xy^2 - 4x^2 y + z^2$ tại điểm $P(1, -1, 2)$ theo hướng vectơ $\mathbf{v} = (6, 2, -3)$.
+10. Tại điểm $P(1, 2)$, hàm $f(x, y) = x e^{x - y}$ tăng nhanh nhất theo hướng nào, với tốc độ tăng cực đại bằng bao nhiêu?
+11. Viết phương trình mặt phẳng tiếp xúc và đường thẳng pháp tuyến của mặt mức $x^2 + 2y^2 - 3z^2 = 3$ tại điểm $M(2, -1, 1)$.
+12. Tìm góc giữa hai mặt $x^2 + y^2 + z^2 = 6$ và $z = x^2 + y^2$ tại giao điểm $P(1, 1, 2)$.
+13. Chứng minh rằng với hàm đối xứng tròn $f(x, y) = \varphi(r)$ ($r = \sqrt{x^2 + y^2} > 0$, $\varphi$ khả vi), ta có $\nabla f(x, y) = \varphi'(r)\,\dfrac{\mathbf{r}}{r}$ và $\lVert\nabla f\rVert = \lvert\varphi'(r)\rvert$.
+14. Trường nhiệt độ trên mặt phẳng là $T(x, y) = \dfrac{100}{1 + x^2 + 2y^2}$. Từ điểm $(1, 1)$, cần đi theo hướng vectơ đơn vị nào để nhiệt độ giảm nhanh nhất, và hướng nào để nhiệt độ không đổi tức thời ($D_{\mathbf{u}} T = 0$)?
+{: start="9"}
 
 <details markdown="1">
-<summary>Đáp án & Gợi ý</summary>
+<summary>Đáp án & Gợi ý (Demidovich)</summary>
 
-7. $\nabla f(1, -1, 2) = (9, -6, 4)$; vectơ đơn vị $\mathbf{u} = \frac{1}{7}(6, 2, -3) \implies D_{\mathbf{u}} f(P) = \frac{54 - 12 - 12}{7} = \frac{30}{7}$.
-8. $\nabla f = \big((1 + x)e^{x-y},\, -x e^{x-y}\big) \implies \nabla f(1, 2) = (2e^{-1}, -e^{-1})$. Hướng tăng nhanh nhất là $\frac{(2, -1)}{\sqrt{5}}$, tốc độ cực đại $\frac{\sqrt{5}}{e}$.
-9. $\nabla F(2, -1, 1) = (4, -4, -6)$. Tiếp diện: $2x - 2y - 3z - 3 = 0$; pháp tuyến: $\frac{x - 2}{2} = \frac{y + 1}{-2} = \frac{z - 1}{-3}$.
-10. $\nabla F_1(1, 1, 2) = (2, 2, 4)$, $\nabla F_2(1, 1, 2) = (2, 2, -1) \implies \cos\theta = \frac{4 + 4 - 4}{2\sqrt{6}\cdot 3} = \frac{\sqrt{6}}{9}$, nên $\theta = \arccos\!\left(\frac{\sqrt{6}}{9}\right)$.
-11. Vì $\frac{\partial r}{\partial x} = \frac{x}{r}$ và $\frac{\partial r}{\partial y} = \frac{y}{r}$, theo quy tắc chuỗi $\nabla f = \varphi'(r)\left(\frac{x}{r}, \frac{y}{r}\right) = \varphi'(r)\frac{\mathbf{r}}{r}$, suy ra $\lVert\nabla f\rVert = \lvert\varphi'(r)\rvert$.
-12. $\nabla T(1, 1) = -\frac{25}{2}(1, 2)$. Giảm nhanh nhất theo hướng $-\nabla T$: $\mathbf{u} = \frac{(1, 2)}{\sqrt{5}}$; nhiệt độ không đổi theo hai hướng vuông góc $\pm\frac{(-2, 1)}{\sqrt{5}}$.
-{: start="7"}
+9. $\nabla f(1, -1, 2) = (9, -6, 4)$; $\mathbf{u} = \frac{1}{7}(6, 2, -3) \implies D_{\mathbf{u}} f(P) = \frac{54 - 12 - 12}{7} = \frac{30}{7}$.
+10. $\nabla f(1, 2) = (2e^{-1}, -e^{-1})$. Hướng tăng nhanh nhất $\frac{(2, -1)}{\sqrt{5}}$, tốc độ cực đại $\frac{\sqrt{5}}{e}$.
+11. $\nabla F(2, -1, 1) = (4, -4, -6)$. Tiếp diện: $2x - 2y - 3z - 3 = 0$; pháp tuyến: $\frac{x - 2}{2} = \frac{y + 1}{-2} = \frac{z - 1}{-3}$.
+12. $\nabla F_1(1, 1, 2) = (2, 2, 4)$, $\nabla F_2(1, 1, 2) = (2, 2, -1) \implies \cos\theta = \frac{\sqrt{6}}{9}$, nên $\theta = \arccos\!\left(\frac{\sqrt{6}}{9}\right)$.
+13. Vì $\frac{\partial r}{\partial x} = \frac{x}{r}$, $\frac{\partial r}{\partial y} = \frac{y}{r}$, theo quy tắc chuỗi $\nabla f = \varphi'(r)\frac{\mathbf{r}}{r}$, suy ra $\lVert\nabla f\rVert = \lvert\varphi'(r)\rvert$.
+14. $\nabla T(1, 1) = -\frac{25}{2}(1, 2)$. Giảm nhanh nhất theo $-\nabla T$: $\mathbf{u} = \frac{(1, 2)}{\sqrt{5}}$; không đổi theo $\pm\frac{(-2, 1)}{\sqrt{5}}$.
+{: start="9"}
 
 </details>
 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $D_uf=\nabla f\cdot u=\lVert\nabla f\rVert\cos\theta$.
-- Gradient chỉ hướng tăng nhanh nhất, độ lớn là tốc độ tăng đó; nó vuông góc với đường mức.
-- Mặt mức $F=c$ có pháp tuyến $\nabla F$.
-- Gradient descent: $w\leftarrow w-\eta\nabla L$; $\eta$ quá lớn gây dao động hoặc phân kỳ.
+- $D_uf=\nabla f\cdot u=\lVert\nabla f\rVert\cos\theta$ (với $\lVert u\rVert=1$).
+- **Gradient $\nabla f$:** chỉ hướng tăng nhanh nhất (độ lớn là tốc độ tăng cực đại) và luôn vuông góc với đường mức/mặt mức.
+- **Mặt mức $F=c$:** có vectơ pháp tuyến tại mọi điểm là $\nabla F$.
+- **Gradient descent:** $w\leftarrow w-\eta\nabla L$; độ dẹt của đường mức giới hạn tốc độ học $\eta$.
 </div>
