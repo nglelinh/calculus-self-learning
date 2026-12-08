@@ -14,24 +14,39 @@ excerpt: "Định nghĩa chính xác của giới hạn, cách chọn δ theo ε
 
 **Mục tiêu học tập.** Sau bài này, người học có thể:
 
-- phát biểu định nghĩa ε–δ của $\lim_{x\to a}f(x)=L$ và giải thích nó bằng hình ảnh dải ngang, dải dọc;
-- chứng minh giới hạn của hàm bậc nhất, bậc hai và hàm hữu tỉ đơn giản bằng cách chọn δ theo ε;
-- chứng minh giới hạn (nếu có) là duy nhất;
-- chứng minh một giới hạn không tồn tại bằng phủ định định nghĩa.
+- giải thích được *vì sao* trực giác "gần tuỳ ý" cần được hình thức hoá thành trò chơi sai số $\varepsilon$–$\delta$;
+- phát biểu định nghĩa $\varepsilon$–$\delta$ của $\lim_{x\to a}f(x)=L$ và diễn giải bằng hình ảnh dải ngang, dải dọc;
+- chứng minh giới hạn của hàm bậc nhất, bậc hai và hàm hữu tỉ đơn giản bằng cách chọn $\delta$ theo $\varepsilon$;
+- chứng minh giới hạn (nếu có) là duy nhất bằng bất đẳng thức tam giác;
+- chứng minh một giới hạn không tồn tại bằng phủ định định nghĩa $\varepsilon$–$\delta$.
 
 </div>
 
-## Vì sao cần bài này
+## 1. Bài toán mở đầu: Từ dung sai kỹ thuật đến định nghĩa chính xác
 
-Cảm biến nhiệt PT100 có điện trở $R(T)=100(1+0{,}00385\,T)$ ôm khi nhiệt độ là $T$ (°C). Một mạch đo cần $R$ lệch khỏi $R(25)$ không quá $0{,}1\,\Omega$. Hỏi phải giữ nhiệt độ trong khoảng nào quanh 25°C?
+Cảm biến nhiệt PT100 có điện trở $R(T)=100(1+0{,}00385\,T)$ ôm khi nhiệt độ là $T$ (°C). Một mạch đo yêu cầu điện trở $R(T)$ lệch khỏi giá trị chuẩn tại $25\,^\circ\text{C}$ không quá $0{,}1\,\Omega$. Hỏi phải kiểm soát nhiệt độ $T$ trong khoảng nào quanh $25\,^\circ\text{C}$?
+
+Ta giải trực tiếp bất đẳng thức sai số:
 
 $$
 \lvert R(T)-R(25)\rvert=0{,}385\,\lvert T-25\rvert<0{,}1\iff\lvert T-25\rvert<\frac{0{,}1}{0{,}385}\approx0{,}26 .
 $$
 
-Sai số đầu ra cho phép là $\varepsilon=0{,}1$, dung sai đầu vào tìm được là $\delta\approx0{,}26$. Định nghĩa giới hạn đòi hỏi làm được việc này với *mọi* $\varepsilon>0$, dù nhỏ đến đâu.
+Ở đây:
+- **Sai số đầu ra cho phép** là $\varepsilon = 0{,}1\,\Omega$;
+- **Dung sai đầu vào tìm được** là $\delta \approx 0{,}26\,^\circ\text{C}$.
 
-## Định nghĩa
+Nếu mạch đo đòi hỏi khắt khe hơn, chẳng hạn $\varepsilon = 0{,}001\,\Omega$, ta chỉ việc thu hẹp $\delta = \frac{0{,}001}{0{,}385} \approx 0{,}0026\,^\circ\text{C}$.
+
+Ở bài 01_01, ta nói $\lim_{x\to a}f(x)=L$ nghĩa là "$f(x)$ gần $L$ tuỳ ý khi $x$ đủ gần $a$". Nhưng chữ *"gần tuỳ ý"* và *"đủ gần"* quá mơ hồ để làm toán: gần $0{,}1$ đã gọi là gần chưa, hay phải $10^{-9}$? Câu trả lời của Cauchy và Weierstrass ở thế kỷ XIX là biến hai chữ đó thành một **cuộc đối thoại giữa hai đại lượng $\varepsilon$ và $\delta$**: với *mọi* ngưỡng sai số $\varepsilon > 0$ do bạn đặt ra, tôi luôn tìm được một dung sai $\delta > 0$ tương ứng.
+
+## 2. Trực giác hình học: Trò chơi dải ngang – dải dọc
+
+Hãy tưởng tượng định nghĩa $\varepsilon$–$\delta$ như một trò chơi hai người trên đồ thị hàm $y = f(x)$:
+
+1. **Người thách đấu chọn $\varepsilon > 0$:** Họ kẻ một **dải ngang** $(L - \varepsilon,\, L + \varepsilon)$ bao quanh đường thẳng $y = L$. Thông điệp: *"Hãy giữ đồ thị nằm gọn bên trong hành lang ngang này!"*
+2. **Bạn đáp trả bằng $\delta > 0$:** Bạn kẻ một **dải dọc** $(a - \delta,\, a + \delta)$ quanh đường $x = a$ (nhưng khoét bỏ đúng đường $x = a$).
+3. **Luật thắng:** Toàn bộ phần đồ thị nằm trong dải dọc (trừ $x = a$) phải rơi hoàn toàn vào bên trong dải ngang. Nếu làm được điều này với *mọi* $\varepsilon > 0$ dù nhỏ đến đâu, bạn thắng — giới hạn đúng bằng $L$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Giới hạn).** Cho $f$ xác định trên một khoảng mở chứa $a$, có thể trừ điểm $a$. Ta nói $f$ có giới hạn $L$ khi $x$ tiến tới $a$, viết $\lim_{x\to a}f(x)=L$, nếu
@@ -40,12 +55,38 @@ $$\forall\varepsilon>0\ \ \exists\delta>0\ \ \forall x:\quad 0<\lvert x-a\rvert<
 
 </div>
 
-Hình ảnh: vẽ dải ngang $(L-\varepsilon,L+\varepsilon)$ quanh $L$. Phải tìm được một dải dọc $(a-\delta,a+\delta)$ quanh $a$ sao cho phần đồ thị nằm trong dải dọc (bỏ điểm $x=a$) nằm gọn trong dải ngang. Đối thủ chọn $\varepsilon$, ta đáp lại bằng $\delta$. Điều kiện $0<\lvert x-a\rvert$ loại điểm $x=a$, đúng với ý "không quan tâm $f(a)$".
+Điều kiện $0 < \lvert x - a\rvert$ loại bỏ đúng điểm $x = a$, khớp hoàn toàn với trực giác ở bài 01_01 rằng giá trị $f(a)$ không ảnh hưởng đến giới hạn.
 
-## Chọn δ theo ε
+## 3. Khám phá cách chọn $\delta$ theo $\varepsilon$
+
+Với hàm bậc nhất, tìm $\delta$ chỉ cần chia cho hệ số góc. Nhưng với hàm phi tuyến như $f(x) = x^2$, độ dốc thay đổi theo vị trí — làm sao chọn $\delta$ cho an toàn?
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.** Chứng minh $\lim_{x\to3}(2x+1)=7$.
+**Thí nghiệm 1 (Săn tìm $\delta$ cho $\lim_{x\to 3} x^2 = 9$).** Ta cần $\lvert x^2 - 9\rvert = \lvert x - 3\rvert\,\lvert x + 3\rvert < \varepsilon$. Bảng dưới đây thử hai chiến lược chọn $\delta$ khi $\varepsilon$ thu nhỏ dần:
+
+| $\varepsilon$ | Giá trị $\delta_{\max}$ thực tế (phía phải $x > 3$) | Công thức an toàn $\delta = \min\left(1, \dfrac{\varepsilon}{7}\right)$ | $\lvert x^2 - 9\rvert$ tại $x = 3 + \delta$ |
+|---|---|---|---|
+| $1{,}0$ | $\sqrt{10} - 3 \approx 0{,}1623$ | $0{,}1429$ | $0{,}8776 < 1{,}0$ |
+| $0{,}1$ | $\sqrt{9{,}1} - 3 \approx 0{,}0166$ | $0{,}0143$ | $0{,}0860 < 0{,}1$ |
+| $0{,}01$ | $\sqrt{9{,}01} - 3 \approx 0{,}001666$ | $0{,}001429$ | $0{,}00857 < 0{,}01$ |
+
+Hãy tự trả lời $3$ câu hỏi khám phá sau:
+1. Tại sao ở cột 3 ta lại lấy $\delta = \min\left(1, \dfrac{\varepsilon}{7}\right)$ mà không dùng thẳng $\dfrac{\varepsilon}{7}$? Nếu đề bài cho $\varepsilon = 14$, điều gì xảy ra nếu chọn $\delta = \dfrac{14}{7} = 2$?
+2. Số $7$ ở mẫu đến từ đâu? Có thể thay số $1$ trong $\min(1, \dots)$ bằng $0{,}5$ được không, và khi đó mẫu số đổi thành bao nhiêu?
+3. Nếu một người chọn $\delta$ nhỏ hơn một nửa giá trị ở cột 3, chứng minh có còn đúng không?
+
+<details markdown="1">
+<summary>Gợi ý phân tích thí nghiệm</summary>
+
+1. Nếu $\varepsilon = 14$ mà chọn $\delta = 2$, thì tại $x = 4{,}9$ ($0 < \lvert x - 3\rvert < 2$), ta có $\lvert 4{,}9^2 - 9\rvert = 15{,}01 > 14$ — thất bại! Phép $\min(1, \dots)$ ép $\lvert x - 3\rvert < 1$ trước để khống chế $2 < x < 4$, nhờ đó $\lvert x + 3\rvert < 7$ luôn đúng.
+2. Số $7$ là chặn trên của $\lvert x + 3\rvert$ khi $\lvert x - 3\rvert < 1$. Nếu giả sử trước $\lvert x - 3\rvert < 0{,}5$, thì $2{,}5 < x < 3{,}5 \implies \lvert x + 3\rvert < 6{,}5$, nên có thể chọn $\delta = \min\left(0{,}5,\, \dfrac{\varepsilon}{6{,}5}\right)$ — hoàn toàn hợp lệ!
+3. Có! Trong trò chơi $\varepsilon$–$\delta$, nếu một $\delta$ đã thắng thì mọi $\delta\' \in (0, \delta)$ (dải dọc hẹp hơn) đều thắng. Ta không cần tìm $\delta$ lớn nhất, chỉ cần tìm **một** $\delta > 0$ đủ nhỏ.
+
+</details>
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 1 (Hàm bậc nhất).** Chứng minh $\lim_{x\to3}(2x+1)=7$.
 
 *Nháp.* $\lvert(2x+1)-7\rvert=2\lvert x-3\rvert$. Muốn nó nhỏ hơn $\varepsilon$ thì cần $\lvert x-3\rvert<\varepsilon/2$.
 
@@ -55,105 +96,143 @@ Với $\varepsilon=0{,}01$: $\delta=0{,}005$. Hàm bậc nhất $mx+b$ ($m\ne0$)
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2.** Chứng minh $\lim_{x\to3}x^2=9$.
+**Ví dụ 2 (Hàm bậc hai).** Chứng minh $\lim_{x\to3}x^2=9$.
 
 *Nháp.* $\lvert x^2-9\rvert=\lvert x-3\rvert\,\lvert x+3\rvert$. Thừa số $\lvert x+3\rvert$ thay đổi theo $x$, nên ta chặn nó trước. Nếu $\lvert x-3\rvert<1$ thì $2<x<4$, nên $\lvert x+3\rvert<7$. Khi đó $\lvert x^2-9\rvert<7\lvert x-3\rvert$, chỉ cần $\lvert x-3\rvert<\varepsilon/7$.
 
-*Chứng minh.* Cho $\varepsilon>0$, chọn $\delta=\min\left(1,\tfrac\varepsilon7\right)$. Nếu $0<\lvert x-3\rvert<\delta$ thì $\lvert x-3\rvert<1$ nên $\lvert x+3\rvert<7$, và
+*Chứng minh.* Cho $\varepsilon>0$, chọn $\delta=\min\left(1,\tfrac{\varepsilon}{7}\right)$. Nếu $0<\lvert x-3\rvert<\delta$ thì $\lvert x-3\rvert<1$ nên $\lvert x+3\rvert<7$, và
 
-$$\lvert x^2-9\rvert=\lvert x-3\rvert\,\lvert x+3\rvert<\frac{\varepsilon}7\cdot7=\varepsilon .$$
+$$\lvert x^2-9\rvert=\lvert x-3\rvert\,\lvert x+3\rvert<\frac{\varepsilon}{7}\cdot7=\varepsilon .$$
 
 Với $\varepsilon=0{,}01$: $\delta\approx0{,}00143$. Kiểm tra $x=3{,}0014$: $x^2=9{,}00840196$, sai lệch $0{,}0084<0{,}01$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3.** Chứng minh $\lim_{x\to1}\dfrac{x^2-1}{x-1}=2$.
+**Ví dụ 3 (Hàm có lỗ thủng).** Chứng minh $\lim_{x\to1}\dfrac{x^2-1}{x-1}=2$.
 
 Với $x\ne1$, $\dfrac{x^2-1}{x-1}-2=(x+1)-2=x-1$. Cho $\varepsilon>0$, chọn $\delta=\varepsilon$. Nếu $0<\lvert x-1\rvert<\delta$ thì sai lệch bằng $\lvert x-1\rvert<\varepsilon$. Điều kiện $x\ne1$ (từ $0<\lvert x-1\rvert$) là thứ cho phép rút gọn. Đây cũng chính là chứng minh của Định lý 1 bài 01_01 trong trường hợp này.
 </div>
 
-## Tính duy nhất
+## 4. Bản chất toán học: Tính duy nhất và chứng minh giới hạn không tồn tại
+
+Một câu hỏi tự nhiên: liệu một hàm số có thể cùng lúc tiến tới hai giới hạn khác nhau $L \ne M$ khi $x \to a$ hay không? Trực giác nói không — và định nghĩa $\varepsilon$–$\delta$ chứng minh được điều đó chỉ bằng một phép chọn $\varepsilon$ khéo léo.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Giới hạn là duy nhất).** Nếu $\lim_{x\to a}f(x)=L$ và $\lim_{x\to a}f(x)=M$ thì $L=M$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Giả sử $L\ne M$. Đặt $\varepsilon=\tfrac{\lvert L-M\rvert}2>0$. Có $\delta_1$ sao cho $0<\lvert x-a\rvert<\delta_1\Rightarrow\lvert f(x)-L\rvert<\varepsilon$, và $\delta_2$ sao cho $0<\lvert x-a\rvert<\delta_2\Rightarrow\lvert f(x)-M\rvert<\varepsilon$. Lấy $x$ với $0<\lvert x-a\rvert<\min(\delta_1,\delta_2)$. Theo bất đẳng thức tam giác,
+**Chứng minh.** Giả sử $L\ne M$. Đặt $\varepsilon=\tfrac{\lvert L-M\rvert}{2}>0$ (nửa khoảng cách giữa hai số). Có $\delta_1$ sao cho $0<\lvert x-a\rvert<\delta_1\Rightarrow\lvert f(x)-L\rvert<\varepsilon$, và $\delta_2$ sao cho $0<\lvert x-a\rvert<\delta_2\Rightarrow\lvert f(x)-M\rvert<\varepsilon$. Lấy $x$ với $0<\lvert x-a\rvert<\min(\delta_1,\delta_2)$. Theo bất đẳng thức tam giác,
 
 $$\lvert L-M\rvert\le\lvert L-f(x)\rvert+\lvert f(x)-M\rvert<2\varepsilon=\lvert L-M\rvert,$$
 
-mâu thuẫn.
+mâu thuẫn. Vậy bắt buộc $L = M$.
 </div>
 
-## Chứng minh giới hạn không tồn tại
+**Điểm tinh tế cần nhớ:** Ở đây hai dải ngang $(L-\varepsilon, L+\varepsilon)$ và $(M-\varepsilon, M+\varepsilon)$ hoàn toàn rời nhau vì $\varepsilon = \frac{\lvert L-M\rvert}{2}$. Một điểm $f(x)$ không thể nằm đồng thời trong cả hai dải rời nhau! Chính thứ tự $\forall\varepsilon\ \exists\delta$ đảm bảo điều này: nếu đảo ngược thành $\exists\delta\ \forall\varepsilon$ thì định nghĩa sẽ trở nên vô nghĩa (chỉ còn đúng với hàm hằng).
+
+### Phủ định định nghĩa: Khi nào giới hạn không tồn tại?
 
 Phủ định Định nghĩa 1 (bài 00_04): $\lim_{x\to a}f(x)\ne L$ khi
 
 $$\exists\varepsilon>0\ \ \forall\delta>0\ \ \exists x:\ 0<\lvert x-a\rvert<\delta\ \text{và}\ \lvert f(x)-L\rvert\ge\varepsilon .$$
 
-<div class="textbook-example" markdown="1">
-**Ví dụ 4.** Hàm dấu $\operatorname{sgn}x$ ($1$ khi $x>0$, $-1$ khi $x<0$, $0$ khi $x=0$) không có giới hạn tại 0.
+Nói cách khác, để chứng minh không có giới hạn nào tồn tại, ta chỉ cần chỉ ra **một ngưỡng $\varepsilon$ cố định** sao cho dù đối thủ thu dải dọc $\delta$ nhỏ đến mấy, trong dải đó vẫn luôn có điểm đẩy $f(x)$ ra ngoài dải ngang.
 
-Giả sử giới hạn là $L$. Chọn $\varepsilon=1$. Với mọi $\delta>0$, hai điểm $x=\pm\tfrac\delta2$ đều thoả $0<\lvert x\rvert<\delta$, với giá trị $1$ và $-1$. Nếu cả hai cách $L$ dưới 1 thì $2=\lvert1-(-1)\rvert\le\lvert1-L\rvert+\lvert L+1\rvert<2$, vô lý. Vậy ít nhất một điểm có $\lvert f(x)-L\rvert\ge1$.
+<div class="textbook-example" markdown="1">
+**Ví dụ 4.** Hàm dấu $\operatorname{sgn}x$ ($1$ khi $x>0$, $-1$ khi $x<0$, $0$ khi $x=0$) không có giới hạn tại $0$.
+
+Giả sử giới hạn là $L$. Chọn $\varepsilon=1$. Với mọi $\delta>0$, hai điểm $x=\pm\tfrac{\delta}{2}$ đều thoả $0<\lvert x\rvert<\delta$, với giá trị $1$ và $-1$. Nếu cả hai cách $L$ dưới $1$ thì $2=\lvert 1-(-1)\rvert\le\lvert 1-L\rvert+\lvert L+1\rvert<2$, vô lý. Vậy ít nhất một điểm có $\lvert f(x)-L\rvert\ge1$.
 </div>
 
-## Minh hoạ
+## 5. Minh hoạ tương tác và video trực quan
+
+Hãy dùng công cụ tương tác và video dưới đây để quan sát cơ chế co dãn của $\delta$ khi $\varepsilon$ thu nhỏ dần, cũng như khi nào trò chơi $\varepsilon$–$\delta$ thất bại:
 
 {% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Tìm δ cho một ε" description="Thu nhỏ ε và xem δ lớn nhất có thể chọn." height="760px" %}
 
-## Video ngắn
-
 {% include reel.html src="epsilon-delta-game.mp4" caption="Trò chơi ε–δ với x² tại 2: mỗi vòng ε nhỏ hơn, δ co theo; hàm nhảy thì không δ nào thắng; hàm có lỗ thủng (x² − 4)/(x − 2) vẫn có giới hạn 4, dao động bị kẹp 4 + 2(x − 2) sin(1/(x − 2)) với δ = ε/2, dao động không tắt 4 + sin(1/(x − 2)) không có giới hạn, và chứng minh bằng chữ với δ = min(1, ε/5) (video không lời, khoảng 3 phút 11 giây)." %}
 
-## Ứng dụng
+## 6. Ứng dụng
 
-**Kỹ thuật đo lường.** Bài toán PT100 ở đầu bài chính là một bước của chứng minh $\lim_{T\to25}R(T)=R(25)$ với $\varepsilon=0{,}1$. Vì $R$ là hàm bậc nhất với hệ số góc $0{,}385$, ta luôn chọn được $\delta=\varepsilon/0{,}385$.
+### Nhóm A – Kỹ thuật đo lường và hiệu chuẩn cảm biến
+Bài toán cảm biến PT100 ở mục mở đầu chính là một bước kiểm chứng $\lim_{T\to25}R(T)=R(25)$ với $\varepsilon=0{,}1$. Vì $R(T)$ là hàm bậc nhất với độ nhạy (hệ số góc) $0{,}385\,\Omega/^\circ\text{C}$, mọi yêu cầu sai số $\varepsilon$ của mạch đo đều quy đổi ngay thành dung sai điều khiển nhiệt độ $\delta=\varepsilon/0{,}385$. Trong thiết kế phần cứng, tỉ số $\varepsilon/\delta$ chính là hệ số khuếch đại sai số của cảm biến.
 
-**Học máy: độ nhạy của mô hình.** Một mô hình $f$ có tính chất $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$ (hằng số Lipschitz $K$) thì với mọi $\varepsilon$ có thể chọn $\delta=\varepsilon/K$. Nghiên cứu về độ bền của mạng nơ-ron với nhiễu đầu vào dùng đúng ý này: nếu $K$ nhỏ, nhiễu nhỏ ở ảnh đầu vào không làm đầu ra thay đổi nhiều.
+### Nhóm B – Học máy: Độ nhạy Lipschitz và độ bền mô hình
+Một mô hình $f$ có tính chất $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$ (với hằng số Lipschitz $K > 0$) thì với mọi ngưỡng sai số đầu ra $\varepsilon$ ta luôn chọn được $\delta=\varepsilon/K$. Nghiên cứu về độ bền của mạng nơ-ron trước nhiễu đối kháng (adversarial robustness) dùng đúng ý tưởng này: nếu giữ hằng số Lipschitz $K$ của mạng đủ nhỏ, nhiễu nhỏ ($\delta$) ở ảnh đầu vào không thể làm xác suất dự đoán đầu ra nhảy vọt quá $\varepsilon$.
 
-## Bài tập
+## 7. Bài tập và mở rộng
 
-**Mức cơ bản.**
+Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng.
+
+**Tầng 1 – Tính toán (Computational).**
 
 1. Chứng minh $\lim_{x\to2}(5x-2)=8$. Với $\varepsilon=0{,}1$, $\delta$ bằng bao nhiêu?
 2. Chứng minh $\lim_{x\to a}c=c$ với hằng số $c$.
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 1</summary>
 
 1. $\lvert(5x-2)-8\rvert=5\lvert x-2\rvert$; chọn $\delta=\varepsilon/5$. Với $\varepsilon=0{,}1$: $\delta=0{,}02$.
 2. $\lvert c-c\rvert=0<\varepsilon$ với mọi $x$; chọn $\delta$ tuỳ ý, ví dụ $\delta=1$.
 
 </details>
 
-**Mức vận dụng.**
+**Tầng 2 – Hiểu bản chất (Conceptual).**
 
-3. Chứng minh $\lim_{x\to2}\dfrac1x=\dfrac12$.
+3. Chứng minh $\lim_{x\to2}\dfrac{1}{x}=\dfrac{1}{2}$.
 4. Chứng minh $\lim_{x\to-1}(x^2+x)=0$.
 {: start="3"}
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 2</summary>
 
-3. $\left\lvert\tfrac1x-\tfrac12\right\rvert=\dfrac{\lvert x-2\rvert}{2\lvert x\rvert}$. Nếu $\lvert x-2\rvert<1$ thì $x>1$, nên biểu thức $<\tfrac12\lvert x-2\rvert$. Chọn $\delta=\min(1,2\varepsilon)$.
+3. $\left\lvert\tfrac{1}{x}-\tfrac{1}{2}\right\rvert=\dfrac{\lvert x-2\rvert}{2\lvert x\rvert}$. Nếu $\lvert x-2\rvert<1$ thì $x>1$, nên biểu thức $<\tfrac{1}{2}\lvert x-2\rvert$. Chọn $\delta=\min(1,2\varepsilon)$.
 4. $\lvert x^2+x\rvert=\lvert x+1\rvert\,\lvert x\rvert$. Nếu $\lvert x+1\rvert<1$ thì $\lvert x\rvert<2$. Chọn $\delta=\min(1,\varepsilon/2)$.
 {: start="3"}
 
 </details>
 
-**Mức nâng cao.**
+**Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Chứng minh $\lim_{x\to4}\sqrt x=2$.
-6. Chứng minh: nếu $\lim_{x\to a}f(x)=L>0$ thì có $\delta>0$ sao cho $f(x)>\tfrac L2$ với mọi $0<\lvert x-a\rvert<\delta$ (giữ dấu).
+6. Chứng minh: nếu $\lim_{x\to a}f(x)=L>0$ thì có $\delta>0$ sao cho $f(x)>\tfrac{L}{2}$ với mọi $0<\lvert x-a\rvert<\delta$ (giữ dấu).
 {: start="5"}
 
 <details markdown="1">
-<summary>Gợi ý</summary>
+<summary>Gợi ý Tầng 3</summary>
 
-5. $\lvert\sqrt x-2\rvert=\dfrac{\lvert x-4\rvert}{\sqrt x+2}\le\dfrac{\lvert x-4\rvert}2$. Chọn $\delta=\min(4,2\varepsilon)$ để $x>0$.
-6. Dùng định nghĩa với $\varepsilon=\tfrac L2$: $f(x)>L-\tfrac L2$.
+5. $\lvert\sqrt x-2\rvert=\dfrac{\lvert x-4\rvert}{\sqrt x+2}\le\dfrac{\lvert x-4\rvert}{2}$. Chọn $\delta=\min(4,2\varepsilon)$ để $x>0$.
+6. Dùng định nghĩa với $\varepsilon=\tfrac{L}{2}$: $f(x)>L-\tfrac{L}{2}$.
 {: start="5"}
+
+</details>
+
+**Tầng 4 – So sánh & Phản biện (Comparative).**
+
+7. *(Tư duy phản biện)* Khi chứng minh $\lim_{x\to 2}\dfrac{1}{x} = \dfrac{1}{2}$ (bài 3), tại sao ta có thể giả sử trước $\lvert x - 2\rvert < 1$ nhưng **không thể** giả sử $\lvert x - 2\rvert < 3$?
+8. *(So sánh vai trò lượng từ)* Xét phát biểu bị đảo ngược thứ tự lượng từ: *"$\exists\delta > 0\ \forall\varepsilon > 0\ \forall x: 0 < \lvert x - a\rvert < \delta \Rightarrow \lvert f(x) - L\rvert < \varepsilon$"*. Hàm $f$ phải thoả mãn điều kiện gì rất đặc biệt mới đạt được phát biểu này?
+{: start="7"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 4</summary>
+
+7. Nếu giả sử $\lvert x - 2\rvert < 3$ thì $x$ nằm trong $(-1, 5)$, chứa cả $x = 0$ — nơi $\dfrac{1}{x}$ không xác định và không bị chặn! Khoảng chặn phụ $\lvert x - a\rvert < r$ phải đủ nhỏ để tránh xa mọi điểm kỳ dị (như $x = 0$).
+8. Với một $\delta > 0$ cố định, bất đẳng thức $\lvert f(x) - L\rvert < \varepsilon$ phải đúng với *mọi* $\varepsilon > 0$, suy ra $\lvert f(x) - L\rvert = 0$, tức là $f(x) \equiv L$ (hàm hằng) trên $(a-\delta, a+\delta)\setminus\lbrace a\rbrace$. Phát biểu đảo ngược quá chặt nên không mô tả khái niệm giới hạn.
+{: start="7"}
+
+</details>
+
+**Tầng 5 – Khám phá & Mở rộng (Exploratory).**
+
+9. *(Khám phá)* Tổng quát hoá Ví dụ 1: nếu $f$ thoả mãn điều kiện Lipschitz $\lvert f(x) - f(a)\rvert \le K\lvert x - a\rvert$ với mọi $x$ gần $a$ (trong đó $K > 0$ là hằng số), hãy chứng minh $\lim_{x\to a} f(x) = f(a)$ chỉ trong một dòng chọn $\delta$. Ngược lại, hàm $f(x) = \sqrt{x}$ tại $a = 0$ (xét phía phải $x \ge 0$) có thoả điều kiện Lipschitz không, và $\delta$ theo $\varepsilon$ là gì?
+{: start="9"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 5</summary>
+
+9. Với mọi $\varepsilon > 0$, chọn $\delta = \varepsilon/K$: khi $\lvert x - a\rvert < \delta$ thì $\lvert f(x) - f(a)\rvert \le K\lvert x - a\rvert < K\delta = \varepsilon$. Với $f(x) = \sqrt{x}$ tại $0^+$: tỉ số $\frac{\sqrt{x}-0}{x-0} = \frac{1}{\sqrt{x}} \to +\infty$, nên **không** có hằng số Lipschitz $K$ hữu hạn; tuy nhiên vẫn có giới hạn phải bằng $0$ bằng cách chọn $\delta = \varepsilon^2$.
+{: start="9"}
 
 </details>
 
@@ -183,7 +262,7 @@ Giả sử giới hạn là $L$. Chọn $\varepsilon=1$. Với mọi $\delta>0$,
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\lim_{x\to a}f(x)=L$: với mọi $\varepsilon>0$ có $\delta>0$ để $0<\lvert x-a\rvert<\delta\Rightarrow\lvert f(x)-L\rvert<\varepsilon$.
-- Cách tìm δ: tách $\lvert f(x)-L\rvert=\lvert x-a\rvert\cdot(\text{thừa số})$, chặn thừa số bằng cách giả sử trước $\lvert x-a\rvert<1$, rồi lấy $\delta=\min(1,\dots)$.
-- Giới hạn là duy nhất. Muốn chứng minh không tồn tại, dùng phủ định: một $\varepsilon$ mà mọi $\delta$ đều thất bại.
+- **Định nghĩa $\varepsilon$–$\delta$:** Với mọi sai số đầu ra $\varepsilon > 0$ tồn tại dung sai đầu vào $\delta > 0$ sao cho $0<\lvert x-a\rvert<\delta\Rightarrow\lvert f(x)-L\rvert<\varepsilon$ (dải dọc ép đồ thị lọt vào dải ngang).
+- **Kỹ thuật tìm $\delta$:** Tách $\lvert f(x)-L\rvert=\lvert x-a\rvert\cdot(\text{thừa số})$, đặt điều kiện phụ $\lvert x-a\rvert<r$ (thường $r = 1$, tránh mọi điểm kỳ dị) để chặn thừa số bởi hằng số $C$, rồi lấy $\delta=\min\left(r, \frac{\varepsilon}{C}\right)$.
+- **Tính duy nhất & Phủ định:** Giới hạn là duy nhất nhờ bất đẳng thức tam giác. Để chứng minh không tồn tại giới hạn, chỉ ra một $\varepsilon > 0$ cố định làm mọi $\delta > 0$ thất bại.
 </div>
