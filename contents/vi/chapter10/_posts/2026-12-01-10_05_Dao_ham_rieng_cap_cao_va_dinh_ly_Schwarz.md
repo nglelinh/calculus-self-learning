@@ -131,6 +131,37 @@ Hệ quả: với hàm có các đạo hàm riêng cấp $n$ liên tục, thứ 
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 10)
+
+Tuyển chọn $10$ bài tập Hàm nhiều biến & Đạo hàm riêng từ Demidovich (Chương 6, §1–§7):
+
+1. Tìm miền xác định của $z = \sqrt{1 - x^2 - y^2} + \ln(x + y)$.
+2. Tính giới hạn $\lim_{(x,y)\to(0,0)}\dfrac{xy}{x^2 + y^2}$ (chỉ ra có tồn tại không).
+3. Tính $f_x, f_y$ của $f(x, y) = \arctan\dfrac{y}{x}$ ($x \ne 0$).
+4. Chứng minh $u(x, y) = \ln(x^2 + y^2)$ thoả phương trình Laplace $u_{xx} + u_{yy} = 0$ ($(x, y) \ne (0, 0)$).
+5. Viết phương trình mặt phẳng tiếp xúc của $z = x^2 + y^2$ tại điểm $(1, -2, 5)$.
+6. Tính vi phân toàn phần $dz$ của $z = x^y$ ($x > 0$).
+7. Tính gần đúng $\sqrt{(1{,}02)^2 + (1{,}97)^2}$? Thay bằng $f(x, y) = \sqrt{x^2 + y^2}$ tại $(3{,}02; 3{,}97)$ quanh $(3, 4)$.
+8. Kiểm chứng định lý Schwarz ($f_{xy} = f_{yx}$) cho $f(x, y) = x^2 \sin y + y e^x$.
+9. Kiểm chứng công thức Euler $x u_x + y u_y = n u$ cho $u(x, y) = \dfrac{x^3 + y^3}{x + y}$.
+10. Tính $\dfrac{\partial^2 z}{\partial x \partial y}$ của $z = \ln(x^2 + y)$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 10)</summary>
+
+1. Hình tròn đóng $x^2 + y^2 \le 1$ giao nửa mặt phẳng $x + y > 0$.
+2. Dọc $y = kx$, giá trị bằng $\dfrac{k}{1+k^2}$ phụ thuộc $k \implies$ không tồn tại.
+3. $f_x = \dfrac{-y}{x^2 + y^2}$, $f_y = \dfrac{x}{x^2 + y^2}$.
+4. $u_{xx} = \dfrac{2(y^2 - x^2)}{(x^2+y^2)^2}$, $u_{yy} = \dfrac{2(x^2 - y^2)}{(x^2+y^2)^2} \implies u_{xx} + u_{yy} = 0$.
+5. $z - 5 = 2(x - 1) - 4(y + 2) \iff 2x - 4y - z = 5$.
+6. $dz = y x^{y-1}\,dx + x^y \ln x\,dy$.
+7. $5 + \tfrac{3}{5}(0{,}02) + \tfrac{4}{5}(-0{,}03) = 5 + 0{,}012 - 0{,}024 = 4{,}988$.
+8. $f_{xy} = f_{yx} = 2x\cos y + e^x$.
+9. Bậc thuần nhất $n = 2 \implies x u_x + y u_y = 2u$.
+10. $z_x = \dfrac{2x}{x^2+y} \implies z_{xy} = -\dfrac{2x}{(x^2+y)^2}$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

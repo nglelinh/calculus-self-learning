@@ -116,6 +116,37 @@ When writing a backward pass yourself, compare it with the central difference $\
 
 </details>
 
+## Demidovich Problem Set (Chapter 11)
+
+Ten Chain Rule, Gradient, Implicit Function, and Multivariable Taylor problems from Demidovich (Ch. 6, Sec. 5–10):
+
+1. Let $z = u^2 + v^2$ with $u = x + y$, $v = x - y$. Find $z_x$ and $z_y$.
+2. Let $z = e^{xy}$ with $x = \cos t$, $y = \sin t$. Find $\dfrac{dz}{dt}$.
+3. Compute $\nabla f(1, 2, -1)$ for $f(x, y, z) = x^2 y + y z^3$.
+4. Find the directional derivative of $f(x, y) = x^2 - y^2$ at $(3, 4)$ along $\vec{v} = (3, 4)$.
+5. Find the direction of steepest ascent of $f(x, y) = \ln(x^2 + y^2)$ at $(1, 1)$.
+6. Find $y'(x)$ implicitly from $x e^y + y e^x - 1 = 0$.
+7. Find $z_x$ and $z_y$ implicitly from $x^2 + y^2 + z^2 = 3xyz$.
+8. Compute the Jacobian determinant of polar coordinates $x = r\cos\varphi, y = r\sin\varphi$.
+9. Find the 2nd-order Taylor polynomial of $f(x, y) = e^x \cos y$ at $(0, 0)$.
+10. Show that $z = f(x - at)$ satisfies $z_t + a z_x = 0$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 11)</summary>
+
+1. $4x, 4y$.
+2. $e^{\frac{1}{2}\sin 2t}\cos 2t$.
+3. $(4, 0, 6)$.
+4. $-14/5$.
+5. $(1, 1)$.
+6. $-(e^y + y e^x)/(x e^y + e^x)$.
+7. $z_x = (3yz - 2x)/(2z - 3xy)$, $z_y = (3xz - 2y)/(2z - 3xy)$.
+8. $r$.
+9. $1 + x + \tfrac{1}{2}(x^2 - y^2)$.
+10. $z_t = -a f'$, $z_x = f'$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

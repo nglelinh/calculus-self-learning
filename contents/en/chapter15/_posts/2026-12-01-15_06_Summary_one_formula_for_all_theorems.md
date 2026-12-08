@@ -25,6 +25,37 @@ excerpt: "Comparing Newton–Leibniz, the fundamental theorem for line integrals
 
 From chapter 4 until now we have met five theorems that look very different. In fact they are one: each says that adding up a "derivative" inside a region equals adding up a function on its boundary, because the contributions inside cancel. Seeing this helps you remember them, check signs, and opens the way to differential geometry.
 
+## Demidovich Problem Set (Chapter 15)
+
+Ten Surface Integrals, Stokes' Theorem, and Divergence Theorem problems from Demidovich (Ch. 7, Sec. 6–7):
+
+1. Find the surface area of the paraboloid $z = x^2 + y^2$ below $z = 4$.
+2. Evaluate $\iint_S (x^2 + y^2)\,dS$ over the sphere $x^2 + y^2 + z^2 = R^2$.
+3. Evaluate $\iint_S z\,dS$ over the part of $x + y + z = 1$ in the first octant.
+4. Compute the outward flux of $\vec{F} = (x, y, z)$ across $x^2 + y^2 + z^2 = R^2$.
+5. Use the Divergence Theorem to compute the flux of $\vec{F} = (x^3, y^3, z^3)$ across $x^2 + y^2 + z^2 = 1$.
+6. Compute the outward flux of $\vec{F} = (2x, -y, 3z)$ across the box $[0, 1] \times [0, 2] \times [0, 3]$.
+7. Explain why the flux of $\text{curl}\,\vec{F}$ across any closed surface is $0$.
+8. Use Stokes' theorem to evaluate $\oint_C (y\,dx + z\,dy + x\,dz)$ around the boundary of $x + y + z = 1$ in the first octant (oriented positively from $(1, 0, 0)$).
+9. Use Stokes' theorem to evaluate $\oint_C (z\,dx + x\,dy + y\,dz)$ around $x^2 + y^2 = R^2, z = 1$.
+10. Compute the outward flux of $\vec{F} = (x - y, y - z, z - x)$ across $x^2 + y^2 + z^2 = 4$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 15)</summary>
+
+1. $\tfrac{\pi}{6}(17\sqrt{17} - 1)$.
+2. $8\pi R^4 / 3$.
+3. $\sqrt{3}/6$.
+4. $4\pi R^3$.
+5. $12\pi / 5$.
+6. $24$.
+7. By the Divergence Theorem, $\iiint_V \text{div}(\text{curl}\,\vec{F})\,dV = 0$.
+8. $-3/2$.
+9. $\pi R^2$.
+10. $32\pi$.
+
+</details>
+
 ## Summary table
 
 | Theorem | Region $\Omega$ | Boundary $\partial\Omega$ | Formula |

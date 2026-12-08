@@ -114,6 +114,37 @@ Consequences: $\Gamma(\tfrac12)=\sqrt\pi$ (lesson 05_06), and the two-dimensiona
 
 </details>
 
+## Demidovich Problem Set (Chapter 13)
+
+Ten Double & Triple Integrals problems from Demidovich (Ch. 7, Sec. 1–4):
+
+1. Evaluate $\int_0^1 \int_0^2 (x + y)\,dy\,dx$.
+2. Reverse the order of integration in $\int_0^1 dx \int_x^{\sqrt{x}} f(x, y)\,dy$.
+3. Evaluate $\iint_D xy\,dx\,dy$ over the region bounded by $y = x^2$ and $y = x$.
+4. Use polar coordinates to evaluate $\iint_{x^2+y^2 \le R^2} e^{-(x^2+y^2)}\,dx\,dy$.
+5. Find the area of the ellipse $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} \le 1$ via $x = ar\cos\varphi, y = br\sin\varphi$.
+6. Find the volume under $z = 4 - x^2 - y^2$ above $z = 0$.
+7. Evaluate $\iiint_V z\,dx\,dy\,dz$ over the tetrahedron $x, y, z \ge 0$, $x + y + z \le 1$.
+8. Use cylindrical coordinates to find the volume inside $x^2 + y^2 + z^2 \le R^2$ and $x^2 + y^2 \le R x$.
+9. Use spherical coordinates to evaluate $\iiint_{x^2+y^2+z^2 \le a^2} \sqrt{x^2+y^2+z^2}\,dx\,dy\,dz$.
+10. Compute the polar moment of inertia $I_O = \iint_{x^2+y^2 \le R^2}(x^2 + y^2)\,dx\,dy$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 13)</summary>
+
+1. $3$.
+2. $\int_0^1 dy \int_{y^2}^y f(x, y)\,dx$.
+3. $1/24$.
+4. $\pi(1 - e^{-R^2})$.
+5. $\pi ab$.
+6. $8\pi$.
+7. $1/24$.
+8. $\tfrac{2}{3}R^3(\pi - \tfrac{4}{3})$.
+9. $\pi a^4$.
+10. $\pi R^4 / 2$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

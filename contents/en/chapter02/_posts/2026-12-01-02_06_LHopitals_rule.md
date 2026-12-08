@@ -143,6 +143,37 @@ Reduce to $\tfrac00$ or $\tfrac\infty\infty$:
 
 </details>
 
+## Demidovich Problem Set (Chapter 2)
+
+Ten Differentiation problems from Demidovich (Ch. 2, Sec. 1–9):
+
+1. Differentiate $y = \ln\left(x + \sqrt{x^2 + a^2}\right)$.
+2. Find $y'$ for $y = x^{\sin x}$ ($x > 0$).
+3. Find $y'_x$ implicitly for $x^3 + y^3 - 3axy = 0$.
+4. Find $y'_x$ and $y''_{xx}$ for the cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$.
+5. Find the angle of intersection at the origin between $y = \tan x$ and $y = 2x$.
+6. Use Leibniz's rule to find $(x^2 e^{2x})^{(n)}$.
+7. Approximate $\sqrt[3]{1.03}$ using a first-order differential.
+8. Verify Rolle's theorem for $f(x) = (x - 1)(x - 2)(x - 3)$ on $[1, 3]$.
+9. Evaluate $\lim_{x\to 0}\dfrac{e^x - e^{-x} - 2x}{x - \sin x}$.
+10. Evaluate $\lim_{x\to 0^+} x^x$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 2)</summary>
+
+1. $1/\sqrt{x^2 + a^2}$.
+2. $x^{\sin x}\left(\cos x\ln x + \tfrac{\sin x}{x}\right)$.
+3. $(ay - x^2)/(y^2 - ax)$.
+4. $\cot(t/2)$ and $-1/(4a\sin^4(t/2))$.
+5. $\arctan(1/3)$.
+6. $2^n e^{2x}\left(x^2 + nx + \tfrac{n(n-1)}{4}\right)$.
+7. $1.01$.
+8. $x = 2 \pm \sqrt{3}/3$.
+9. $2$.
+10. $1$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -179,6 +179,37 @@ Example $f(x)=x-\ln x$ on $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2}$, 
 
 </details>
 
+## Demidovich Problem Set (Chapter 3)
+
+Ten Extrema, Concavity, and Asymptote problems from Demidovich (Ch. 3, Sec. 1–4):
+
+1. Find the extrema of $y = x - 2\sin x$ on $[0, 2\pi]$.
+2. Find the extrema of $y = x^2 e^{-x}$.
+3. Find the global maximum and minimum of $y = \sin^4 x + \cos^4 x$.
+4. Find the inflection points of $y = e^{-x^2}$.
+5. Find the oblique asymptote of $y = \dfrac{x^3}{x^2 + 1}$.
+6. Find all asymptotes of $y = \sqrt{x^2 + 2x}$.
+7. Prove $e^x > 1 + x$ for $x \ne 0$.
+8. Prove $x - \dfrac{x^2}{2} < \ln(1 + x) < x$ for $x > 0$.
+9. Find the rectangle of maximum area inscribed in a circle of radius $R$.
+10. Split $a > 0$ into two parts maximizing $x(a - x)^2$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 3)</summary>
+
+1. Local min at $\pi/3$, local max at $5\pi/3$.
+2. Min at $0$, max at $2$ ($4e^{-2}$).
+3. Max $1$, min $1/2$.
+4. $x = \pm 1/\sqrt{2}$.
+5. $y = x$.
+6. $y = x + 1$ ($x\to+\infty$) and $y = -x - 1$ ($x\to-\infty$).
+7. $e^x - 1 - x$ has unique minimum $0$ at $x=0$.
+8. Differentiate both differences on $(0,\infty)$.
+9. Square of side $R\sqrt{2}$, area $2R^2$.
+10. $x = a/3$ and $2a/3$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

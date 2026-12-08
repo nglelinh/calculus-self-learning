@@ -136,6 +136,37 @@ Lưu lượng tỉ lệ với $R^4$: mạch hẹp đi 10% thì lưu lượng gi�
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 6)
+
+Tuyển chọn $10$ bài tập Ứng dụng Hình học & Cơ học của Tích phân từ Demidovich (Chương 5, §7–§12):
+
+1. Tính diện tích hình phẳng giới hạn bởi $y = x^2$ và $y = \sqrt{x}$.
+2. Tính diện tích hình phẳng giới hạn bởi parabol $y^2 = 2x$ và đường thẳng $y = x - 4$.
+3. Tính diện tích một nhịp của đường cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$.
+4. Tính diện tích miền giới hạn bởi đường hình tim $r = a(1 + \cos\varphi)$.
+5. Tính độ dài cung parabol $y = x^2$ từ $x = 0$ đến $x = 1$.
+6. Tính độ dài toàn phần của đường astroid $x^{2/3} + y^{2/3} = a^{2/3}$.
+7. Tính thể tích khối tròn xoay khi quay $y = \sin x$ ($0 \le x \le \pi$) quanh trục $Ox$.
+8. Tính diện tích mặt cầu bán kính $R$ bằng cách quay nửa đường tròn quanh trục $Ox$.
+9. Tìm trọng tâm của nửa hình tròn đồng chất bán kính $R$ nằm phía trên trục $Ox$.
+10. Tính công cần thiết để bơm hết nước ra khỏi một bể hình nón ngược bán kính $R$, chiều cao $H$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 6)</summary>
+
+1. $\int_0^1(\sqrt{x}-x^2)\,dx = \dfrac{1}{3}$.
+2. Giao điểm $y = -2, y = 4$: $\int_{-2}^4(y+4 - y^2/2)\,dy = 18$.
+3. $3\pi a^2$.
+4. $\tfrac{1}{2}\int_0^{2\pi} a^2(1+\cos\varphi)^2\,d\varphi = \dfrac{3\pi a^2}{2}$.
+5. $\int_0^1 \sqrt{1+4x^2}\,dx = \dfrac{\sqrt{5}}{2} + \dfrac{1}{4}\ln(2+\sqrt{5})$.
+6. $6a$.
+7. $\pi\int_0^\pi \sin^2 x\,dx = \dfrac{\pi^2}{2}$.
+8. $4\pi R^2$.
+9. $(0, \tfrac{4R}{3\pi})$.
+10. $\tfrac{1}{12}\pi\rho g R^2 H^2$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

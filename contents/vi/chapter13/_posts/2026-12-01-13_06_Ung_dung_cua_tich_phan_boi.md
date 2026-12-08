@@ -114,6 +114,37 @@ Hệ quả: $\Gamma(\tfrac12)=\sqrt\pi$ (bài 05_06), và mật độ chuẩn ha
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 13)
+
+Tuyển chọn $10$ bài tập Tích phân bội hai & bội ba từ Demidovich (Chương 7, §1–§4):
+
+1. Tính $\int_0^1 \int_0^2 (x + y)\,dy\,dx$.
+2. Đổi thứ tự lấy tích phân của $\int_0^1 dx \int_x^{\sqrt{x}} f(x, y)\,dy$.
+3. Tính $\iint_D xy\,dx\,dy$ với $D$ giới hạn bởi $y = x^2$ và $y = x$.
+4. Chuyển sang toạ độ cực tính $\iint_{x^2+y^2 \le R^2} e^{-(x^2+y^2)}\,dx\,dy$.
+5. Dùng tích phân kép tính diện tích hình elip $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} \le 1$ bằng phép đổi biến $x = ar\cos\varphi, y = br\sin\varphi$.
+6. Tính thể tích miền nằm dưới mặt $z = 4 - x^2 - y^2$ và phía trên $z = 0$.
+7. Tính $\iiint_V z\,dx\,dy\,dz$ với $V$ là tứ diện $x, y, z \ge 0$, $x + y + z \le 1$.
+8. Chuyển sang toạ độ trụ tính thể tích phần hình cầu $x^2 + y^2 + z^2 \le R^2$ nằm trong hình trụ $x^2 + y^2 \le R x$.
+9. Chuyển sang toạ độ cầu tính $\iiint_{x^2+y^2+z^2 \le a^2} \sqrt{x^2+y^2+z^2}\,dx\,dy\,dz$.
+10. Tính mômen quán tính $I_O = \iint_{x^2+y^2 \le R^2} (x^2 + y^2)\,dx\,dy$ của đĩa tròn đồng chất (mật độ $1$).
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 13)</summary>
+
+1. $3$.
+2. $\int_0^1 dy \int_{y^2}^y f(x, y)\,dx$.
+3. $\int_0^1 \int_{x^2}^x xy\,dy\,dx = \dfrac{1}{24}$.
+4. $\pi(1 - e^{-R^2})$.
+5. Jacobian $abr \implies \pi a b$.
+6. $\int_0^{2\pi}\int_0^2 (4 - r^2)r\,dr\,d\theta = 8\pi$.
+7. $\dfrac{1}{24}$.
+8. $\tfrac{2}{3}R^3(\pi - \tfrac{4}{3})$.
+9. $\int_0^{2\pi}\int_0^\pi\int_0^a \rho^3 \sin\varphi\,d\rho\,d\varphi\,d\theta = \pi a^4$.
+10. $\dfrac{\pi R^4}{2}$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

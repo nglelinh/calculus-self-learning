@@ -150,6 +150,37 @@ Vậy $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ có tổng xá
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 5)
+
+Tuyển chọn $10$ bài tập Kỹ thuật Tính tích phân từ Demidovich (Chương 4 & Chương 5, §3):
+
+1. Tính $\int \dfrac{x\,dx}{x^4 + 1}$.
+2. Tính $\int \dfrac{dx}{x^2 - 5x + 6}$.
+3. Tính $\int \dfrac{dx}{\sin x}$.
+4. Tính $\int \sqrt{a^2 - x^2}\,dx$.
+5. Tính $\int \arctan x\,dx$.
+6. Tính $\int \dfrac{\ln x}{x^2}\,dx$.
+7. Tính $\int \sin^3 x \cos^2 x\,dx$.
+8. Tính tích phân suy rộng $\int_0^\infty x e^{-x}\,dx$.
+9. Xét sự hội tụ của $\int_1^\infty \dfrac{dx}{x^p}$ theo tham số $p$.
+10. Tính tích phân suy rộng loại II: $\int_0^1 \dfrac{dx}{\sqrt{1 - x^2}}$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 5)</summary>
+
+1. $\tfrac{1}{2}\arctan(x^2) + C$.
+2. $\ln\left\lvert\dfrac{x-3}{x-2}\right\rvert + C$.
+3. $\ln\left\lvert\tan\dfrac{x}{2}\right\rvert + C$.
+4. $\tfrac{x}{2}\sqrt{a^2-x^2} + \tfrac{a^2}{2}\arcsin\dfrac{x}{a} + C$.
+5. $x\arctan x - \tfrac{1}{2}\ln(1+x^2) + C$.
+6. $-\dfrac{\ln x + 1}{x} + C$.
+7. $-\dfrac{\cos^3 x}{3} + \dfrac{\cos^5 x}{5} + C$.
+8. $1$.
+9. Hội tụ khi $p > 1$, phân kỳ khi $p \le 1$.
+10. $\dfrac{\pi}{2}$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

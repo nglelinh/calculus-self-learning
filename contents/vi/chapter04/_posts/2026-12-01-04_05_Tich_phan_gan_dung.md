@@ -153,6 +153,37 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 4)
+
+Tuyển chọn $10$ bài tập Tích phân xác định cơ bản và Tổng Riemann từ Demidovich (Chương 5, §1–§6):
+
+1. Tính $\lim_{n\to\infty}\dfrac{1^2 + 2^2 + \dots + n^2}{n^3}$ bằng tổng tích phân.
+2. Tính $\lim_{n\to\infty}\dfrac{1}{n}\sum_{k=1}^n \sin\dfrac{k\pi}{n}$.
+3. Tính đạo hàm $F'(x)$ với $F(x) = \int_0^{x^2} e^{-t^2}\,dt$.
+4. Tính $\lim_{x\to 0}\dfrac{\int_0^x \sin(t^2)\,dt}{x^3}$.
+5. Tính $\int_0^{\pi/2}\dfrac{\sin x}{\sin x + \cos x}\,dx$.
+6. Tính $\int_{-a}^a x^3 \cos^2 x\,dx$.
+7. Tính $\int_0^1 \lvert 2x - 1\rvert\,dx$.
+8. Tìm giá trị trung bình của $f(x) = \sin^2 x$ trên $[0, \pi]$.
+9. Dùng định lý giá trị trung bình ước lượng $\int_0^1 \dfrac{dx}{1 + x^4}$.
+10. Tính $\int_1^e \dfrac{\ln x}{x}\,dx$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 4)</summary>
+
+1. $\int_0^1 x^2\,dx = \dfrac{1}{3}$.
+2. $\int_0^1 \sin(\pi x)\,dx = \dfrac{2}{\pi}$.
+3. $2x e^{-x^4}$.
+4. Dùng L'Hôpital: $\lim_{x\to 0}\dfrac{\sin(x^2)}{3x^2} = \dfrac{1}{3}$.
+5. Đổi biến $x = \tfrac{\pi}{2} - t \implies I = \tfrac{1}{2}\int_0^{\pi/2} 1\,dx = \dfrac{\pi}{4}$.
+6. Hàm lẻ trên miền đối xứng $\implies 0$.
+7. $\int_0^{1/2}(1-2x)\,dx + \int_{1/2}^1(2x-1)\,dx = \dfrac{1}{2}$.
+8. $\dfrac{1}{\pi}\int_0^\pi \sin^2 x\,dx = \dfrac{1}{2}$.
+9. Do $\tfrac{1}{2} \le \tfrac{1}{1+x^4} \le 1$ trên $[0, 1]$, tích phân nằm trong $\left[\tfrac{1}{2}, 1\right]$.
+10. $\left[\tfrac{1}{2}(\ln x)^2\right]_1^e = \dfrac{1}{2}$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

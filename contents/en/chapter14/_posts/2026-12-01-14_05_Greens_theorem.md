@@ -131,6 +131,37 @@ A mechanical planimeter has a small wheel that rolls as the user traces the boun
 
 </details>
 
+## Demidovich Problem Set (Chapter 14)
+
+Ten Vector Fields, Line Integrals, and Green's Theorem problems from Demidovich (Ch. 7, Sec. 5):
+
+1. Compute $\text{div}\,\vec{F}$ and $\text{curl}\,\vec{F}$ for $\vec{F} = (x^2 y, y^2 z, z^2 x)$.
+2. Evaluate $\int_C (x + y)\,ds$ along the segment from $(0, 0)$ to $(3, 4)$.
+3. Evaluate $\int_C x y\,ds$ along the first-quadrant quarter circle of radius $R$.
+4. Evaluate $\oint_C (y\,dx - x\,dy)$ counterclockwise around $x^2 + y^2 = R^2$.
+5. Compute the work of $\vec{F} = (x^2, xy)$ along $y = x^2$ from $(0, 0)$ to $(1, 1)$.
+6. Show $\vec{F} = (2xy + z, x^2, x)$ is conservative and find a potential $U$.
+7. Evaluate $\int_{(0,0)}^{(1,2)} (2x + y)\,dx + (x - 3y^2)\,dy$.
+8. Use Green's theorem to evaluate $\oint_C (x^2 y\,dx + x y^2\,dy)$ around $[0, 1]^2$.
+9. Use $\tfrac{1}{2}\oint_C (x\,dy - y\,dx)$ to recover the area of $x^2 + y^2 \le R^2$.
+10. Use Green's theorem to evaluate $\oint_C (e^x\sin y - y)\,dx + (e^x\cos y - 1)\,dy$ around the upper semicircle $x^2 + y^2 = a^2$ closed by $[-a, a]$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 14)</summary>
+
+1. $2(xy+yz+zx)$ and $(-y^2, -z^2, -x^2)$.
+2. $35/2$.
+3. $R^3/2$.
+4. $-2\pi R^2$.
+5. $11/15$.
+6. $U = x^2 y + xz$.
+7. $-5$.
+8. $0$.
+9. $\pi R^2$.
+10. $\pi a^2 / 2$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -116,6 +116,37 @@ Khi tự viết lượt ngược, ta so sánh với sai phân trung tâm $\dfrac
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 11)
+
+Tuyển chọn $10$ bài tập Quy tắc chuỗi, Gradient, Hàm ẩn và Taylor nhiều biến từ Demidovich (Chương 6, §5–§10):
+
+1. Cho $z = u^2 + v^2$ với $u = x + y$, $v = x - y$. Tính $\dfrac{\partial z}{\partial x}$ và $\dfrac{\partial z}{\partial y}$.
+2. Cho $z = e^{xy}$ với $x = \cos t$, $y = \sin t$. Tính $\dfrac{dz}{dt}$.
+3. Tính gradient $\nabla f(1, 2, -1)$ của $f(x, y, z) = x^2 y + y z^3$.
+4. Tính đạo hàm có hướng của $f(x, y) = x^2 - y^2$ tại $(3, 4)$ theo hướng $\vec{v} = (3, 4)$.
+5. Tìm hướng tăng nhanh nhất của $f(x, y) = \ln(x^2 + y^2)$ tại $(1, 1)$.
+6. Tính $y'(x)$ từ phương trình hàm ẩn $x e^y + y e^x - 1 = 0$.
+7. Tính $\dfrac{\partial z}{\partial x}$ và $\dfrac{\partial z}{\partial y}$ từ phương trình $x^2 + y^2 + z^2 = 3xyz$.
+8. Tính ma trận Jacobi của phép biến đổi toạ độ cực $x = r\cos\varphi$, $y = r\sin\varphi$.
+9. Khai triển Taylor bậc $2$ của $f(x, y) = e^x \cos y$ quanh $(0, 0)$.
+10. Chứng minh hàm $z = f(x - at)$ thoả phương trình truyền sóng một chiều $\dfrac{\partial z}{\partial t} + a\dfrac{\partial z}{\partial x} = 0$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 11)</summary>
+
+1. $z_x = 4x$, $z_y = 4y$ (vì $z = 2x^2 + 2y^2$).
+2. $e^{\cos t \sin t}(\cos^2 t - \sin^2 t) = e^{\frac{1}{2}\sin 2t}\cos 2t$.
+3. $\nabla f = (2xy, x^2 + z^3, 3yz^2)\big|_{(1,2,-1)} = (4, 0, 6)$.
+4. $\nabla f(3, 4) = (6, -8)$, $\vec{u} = (\tfrac{3}{5}, \tfrac{4}{5}) \implies D_{\vec{u}}f = \dfrac{18 - 32}{5} = -\dfrac{14}{5}$.
+5. $\nabla f(1, 1) = (1, 1)$.
+6. $y' = -\dfrac{e^y + y e^x}{x e^y + e^x}$.
+7. $z_x = \dfrac{3yz - 2x}{2z - 3xy}$, $z_y = \dfrac{3xz - 2y}{2z - 3xy}$.
+8. $\det J = r$.
+9. $1 + x + \dfrac{x^2 - y^2}{2}$.
+10. $z_t = -a f'(x-at)$, $z_x = f'(x-at) \implies z_t + a z_x = 0$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

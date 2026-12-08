@@ -155,6 +155,37 @@ nên $E(a)E(b)=E(a+b)$: quy tắc $e^ae^b=e^{a+b}$ suy ra từ tích Cauchy.
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 7)
+
+Tuyển chọn $10$ bài tập Dãy số và Chuỗi số từ Demidovich (Chương 8, §1):
+
+1. Tính $\lim_{n\to\infty}\left(\sqrt{n^2 + n} - n\right)$.
+2. Tính $\lim_{n\to\infty}\dfrac{1 + 2 + \dots + n}{n^2}$.
+3. Tính tổng chuỗi rút gọn $\sum_{n=1}^\infty \dfrac{1}{n(n+1)(n+2)}$.
+4. Xét sự hội tụ của $\sum_{n=1}^\infty \dfrac{n!}{n^n}$.
+5. Xét sự hội tụ của $\sum_{n=1}^\infty \left(\dfrac{n}{2n+1}\right)^n$.
+6. Xét sự hội tụ của $\sum_{n=2}^\infty \dfrac{1}{n\ln n}$.
+7. Xét sự hội tụ của $\sum_{n=1}^\infty \dfrac{\sin n}{n^2}$.
+8. Phân biệt hội tụ tuyệt đối hay bán hội tụ: $\sum_{n=1}^\infty \dfrac{(-1)^{n-1}}{\sqrt{n}}$.
+9. Phân biệt hội tụ tuyệt đối hay bán hội tụ: $\sum_{n=1}^\infty \dfrac{(-1)^{n-1}}{n^2}$.
+10. Tìm điều kiện của $p$ để $\sum_{n=2}^\infty \dfrac{1}{n(\ln n)^p}$ hội tụ.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 7)</summary>
+
+1. $\dfrac{1}{2}$.
+2. $\dfrac{1}{2}$.
+3. $\dfrac{1}{4}$.
+4. D'Alembert: $\dfrac{a_{n+1}}{a_n} = \left(\dfrac{n}{n+1}\right)^n \to \dfrac{1}{e} < 1$: hội tụ.
+5. Cauchy căn bậc $n$: $\dfrac{n}{2n+1} \to \dfrac{1}{2} < 1$: hội tụ.
+6. Tiêu chuẩn tích phân $\int_2^\infty \dfrac{dx}{x\ln x} = \infty$: phân kỳ.
+7. $\left\lvert\dfrac{\sin n}{n^2}\right\rvert \le \dfrac{1}{n^2}$: hội tụ tuyệt đối.
+8. Bán hội tụ (Leibniz hội tụ, nhưng $\sum n^{-1/2}$ phân kỳ).
+9. Hội tụ tuyệt đối.
+10. Hội tụ khi $p > 1$, phân kỳ khi $p \le 1$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

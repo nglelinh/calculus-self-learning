@@ -143,6 +143,37 @@ Vậy khi $x\to\infty$: $\ln x\ll x^a\ll e^x$ (mọi lũy thừa dương thắng
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 2)
+
+Tuyển chọn $10$ bài tập Phép tính Vi phân từ Demidovich (Chương 2, §1–§9):
+
+1. Tính đạo hàm $y = \ln\left(x + \sqrt{x^2 + a^2}\right)$.
+2. Tính đạo hàm logarit của $y = x^{\sin x}$ ($x > 0$).
+3. Tính $y'_x$ của hàm ẩn $x^3 + y^3 - 3axy = 0$ (lá Descartes).
+4. Tính $y'_x$ và $y''_{xx}$ của đường cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$.
+5. Tìm góc cắt nhau tại gốc toạ độ của hai đường $y = \tan x$ và $y = 2x$.
+6. Dùng công thức Leibniz tính $(x^2 e^{2x})^{(n)}$.
+7. Tính gần đúng $\sqrt[3]{1{,}03}$ bằng vi phân cấp một.
+8. Kiểm chứng định lý Rolle cho $f(x) = (x - 1)(x - 2)(x - 3)$ trên $[1, 3]$.
+9. Dùng quy tắc L'Hôpital tính $\lim_{x\to 0}\dfrac{e^x - e^{-x} - 2x}{x - \sin x}$.
+10. Dùng quy tắc L'Hôpital tính $\lim_{x\to 0^+} x^x$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 2)</summary>
+
+1. $y' = \dfrac{1}{\sqrt{x^2 + a^2}}$.
+2. $\ln y = \sin x\ln x \implies y' = x^{\sin x}\left(\cos x\ln x + \dfrac{\sin x}{x}\right)$.
+3. $3x^2 + 3y^2 y' - 3a(y + xy') = 0 \implies y' = \dfrac{ay - x^2}{y^2 - ax}$.
+4. $y'_x = \dfrac{\sin t}{1 - \cos t} = \cot\dfrac{t}{2}$; $y''_{xx} = -\dfrac{1}{4a\sin^4(t/2)}$.
+5. $k_1 = 1, k_2 = 2 \implies \tan\theta = \left\lvert\dfrac{2-1}{1+2}\right\rvert = \dfrac{1}{3}$.
+6. $2^n e^{2x}\left(x^2 + nx + \dfrac{n(n-1)}{4}\right)$.
+7. $1 + \tfrac{0{,}03}{3} = 1{,}01$.
+8. $f'(x) = 3x^2 - 12x + 11 = 0 \implies x = 2 \pm \tfrac{\sqrt{3}}{3} \in (1, 3)$.
+9. L'Hôpital 3 lần: $\lim_{x\to 0}\dfrac{e^x + e^{-x}}{\cos x} = 2$.
+10. $\lim_{x\to 0^+} x\ln x = \lim_{x\to 0^+}\dfrac{\ln x}{1/x} = 0 \implies x^x \to e^0 = 1$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

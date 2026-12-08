@@ -131,6 +131,37 @@ Consequence: for a function with continuous partial derivatives of order $n$, th
 
 </details>
 
+## Demidovich Problem Set (Chapter 10)
+
+Ten Multivariable Limits, Partial Derivatives, and Differentials problems from Demidovich (Ch. 6, Sec. 1–7):
+
+1. Find the domain of $z = \sqrt{1 - x^2 - y^2} + \ln(x + y)$.
+2. Show that $\lim_{(x,y)\to(0,0)}\dfrac{xy}{x^2 + y^2}$ does not exist.
+3. Compute $f_x, f_y$ for $f(x, y) = \arctan\dfrac{y}{x}$ ($x \ne 0$).
+4. Verify Laplace's equation $u_{xx} + u_{yy} = 0$ for $u = \ln(x^2 + y^2)$ ($(x, y) \ne (0, 0)$).
+5. Find the tangent plane to $z = x^2 + y^2$ at $(1, -2, 5)$.
+6. Find the total differential $dz$ of $z = x^y$ ($x > 0$).
+7. Approximate $\sqrt{(3.02)^2 + (3.97)^2}$ using differentials around $(3, 4)$.
+8. Verify $f_{xy} = f_{yx}$ for $f(x, y) = x^2\sin y + y e^x$.
+9. Verify Euler's theorem $x u_x + y u_y = n u$ for $u = \dfrac{x^3 + y^3}{x + y}$.
+10. Compute $z_{xy}$ for $z = \ln(x^2 + y)$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 10)</summary>
+
+1. $x^2 + y^2 \le 1$ and $x + y > 0$.
+2. Along $y = kx$, the limit is $k/(1+k^2)$, depending on $k$.
+3. $f_x = -y/(x^2+y^2)$, $f_y = x/(x^2+y^2)$.
+4. $u_{xx} = -u_{yy} = 2(y^2 - x^2)/(x^2+y^2)^2$.
+5. $2x - 4y - z = 5$.
+6. $y x^{y-1}\,dx + x^y\ln x\,dy$.
+7. $4.988$.
+8. $2x\cos y + e^x$.
+9. Homogeneous of degree $n = 2$, so $x u_x + y u_y = 2u$.
+10. $-2x/(x^2+y)^2$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

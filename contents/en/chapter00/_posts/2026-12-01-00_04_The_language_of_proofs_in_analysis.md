@@ -181,6 +181,37 @@ Take $f(x)=x^2$. The update is $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\eta
 
 </details>
 
+## Demidovich Problem Set (Chapter 0)
+
+Ten foundational analysis problems from B. P. Demidovich (*Problems in Mathematical Analysis*, Ch. 1, Sec. 1–2):
+
+1. Prove $\lvert x + y\rvert \le \lvert x\rvert + \lvert y\rvert$ and deduce $\lvert\lvert x\rvert - \lvert y\rvert\rvert \le \lvert x - y\rvert$.
+2. Solve the inequality $\lvert 2x - 5\rvert < 3$.
+3. Find the domain of $y = \sqrt{x^2 - 4} + \dfrac{1}{\ln(5 - x)}$.
+4. Find the range of $y = \dfrac{x}{1 + x^2}$.
+5. Determine the parity of $f(x) = \ln\dfrac{1 + x}{1 - x}$.
+6. Find the fundamental period of $f(x) = \sin 3x + \cos\dfrac{x}{2}$.
+7. Find the inverse of $y = \dfrac{e^x - e^{-x}}{2}$.
+8. Prove by induction: $1^2 + 2^2 + \dots + n^2 = \dfrac{n(n+1)(2n+1)}{6}$.
+9. Prove Bernoulli's inequality: $(1 + x)^n \ge 1 + nx$ for $x \ge -1$, $n \in \mathbb{N}$.
+10. For $f(x) = \dfrac{x - 1}{x + 1}$, compute $f(f(x))$ and $f^{(4)}(x)$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 0)</summary>
+
+1. Square both sides using $xy \le \lvert xy\rvert$; then write $x = (x-y)+y$ and swap $x,y$.
+2. $1 < x < 4$.
+3. $D = (-\infty, -2] \cup [2, 4) \cup (4, 5)$.
+4. $\left[-\tfrac{1}{2}, \tfrac{1}{2}\right]$.
+5. $f(-x) = -f(x)$ on $(-1, 1)$: odd function.
+6. $\text{lcm}(2\pi/3, 4\pi) = 4\pi$.
+7. $x = \ln(y + \sqrt{y^2 + 1})$.
+8. Base $n=1$; add $(k+1)^2$ in the inductive step.
+9. Multiply $(1+kx)(1+x) = 1 + (k+1)x + kx^2 \ge 1 + (k+1)x$.
+10. $f(f(x)) = -1/x$, so $f^{(4)}(x) = x$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -126,6 +126,37 @@ It lands at $t=\tfrac{2v_0\sin\alpha}g$, with range $\tfrac{v_0^2\sin2\alpha}g$,
 
 </details>
 
+## Demidovich Problem Set (Chapter 9)
+
+Ten 3D Geometry, Curves, and Space Motion problems from Demidovich (Ch. 3, Sec. 5 & Ch. 6):
+
+1. For $\vec{a} = (1, -2, 2)$ and $\vec{b} = (2, 1, -2)$, compute $\vec{a}\cdot\vec{b}$ and $\vec{a}\times\vec{b}$.
+2. Find the plane through $M(1, 2, 3)$ with normal $\vec{n} = (2, -1, 4)$.
+3. Find the distance from the origin to $2x - 2y + z - 9 = 0$.
+4. Find the unit tangent $\vec{T}(t)$ of the helix $\vec{r}(t) = (a\cos t, a\sin t, bt)$.
+5. Compute the arc length of one turn of $\vec{r}(t) = (3\cos t, 3\sin t, 4t)$ ($0 \le t \le 2\pi$).
+6. Compute the curvature $\kappa$ of the circle $\vec{r}(t) = (R\cos t, R\sin t, 0)$.
+7. Compute the curvature of $y = x^2$ at $(0, 0)$.
+8. Write $x^2 + y^2 = 4$ in cylindrical coordinates and $x^2 + y^2 + z^2 = 9$ in spherical coordinates.
+9. Identify the quadric surface $x^2 + 4y^2 - z^2 = 1$.
+10. For $\vec{r}(t) = (\cos 2t, \sin 2t, 3t)$, compute $\vec{a}(t)$ and $\vec{v}\cdot\vec{a}$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 9)</summary>
+
+1. $-4$ and $(2, 6, 5)$.
+2. $2x - y + 4z - 12 = 0$.
+3. $3$.
+4. $(-a\sin t, a\cos t, b)/\sqrt{a^2 + b^2}$.
+5. $10\pi$.
+6. $1/R$.
+7. $2$.
+8. $r = 2$ and $\rho = 3$.
+9. Hyperboloid of one sheet.
+10. $\vec{a} = (-4\cos 2t, -4\sin 2t, 0)$, $\vec{v}\cdot\vec{a} = 0$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

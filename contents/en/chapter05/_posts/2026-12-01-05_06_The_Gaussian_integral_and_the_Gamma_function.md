@@ -150,6 +150,37 @@ So $p(x)=\dfrac1{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ has total probabi
 
 </details>
 
+## Demidovich Problem Set (Chapter 5)
+
+Ten Integration Technique & Improper Integral problems from Demidovich (Ch. 4 & Ch. 5, Sec. 3):
+
+1. Evaluate $\int \dfrac{x\,dx}{x^4 + 1}$.
+2. Evaluate $\int \dfrac{dx}{x^2 - 5x + 6}$.
+3. Evaluate $\int \dfrac{dx}{\sin x}$.
+4. Evaluate $\int \sqrt{a^2 - x^2}\,dx$.
+5. Evaluate $\int \arctan x\,dx$.
+6. Evaluate $\int \dfrac{\ln x}{x^2}\,dx$.
+7. Evaluate $\int \sin^3 x \cos^2 x\,dx$.
+8. Evaluate $\int_0^\infty x e^{-x}\,dx$.
+9. Determine all $p$ for which $\int_1^\infty \dfrac{dx}{x^p}$ converges.
+10. Evaluate $\int_0^1 \dfrac{dx}{\sqrt{1 - x^2}}$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 5)</summary>
+
+1. $\tfrac{1}{2}\arctan(x^2) + C$.
+2. $\ln\lvert (x-3)/(x-2)\rvert + C$.
+3. $\ln\lvert\tan(x/2)\rvert + C$.
+4. $\tfrac{x}{2}\sqrt{a^2-x^2} + \tfrac{a^2}{2}\arcsin(x/a) + C$.
+5. $x\arctan x - \tfrac{1}{2}\ln(1+x^2) + C$.
+6. $-(\ln x + 1)/x + C$.
+7. $-\tfrac{1}{3}\cos^3 x + \tfrac{1}{5}\cos^5 x + C$.
+8. $1$.
+9. Converges iff $p > 1$.
+10. $\pi/2$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

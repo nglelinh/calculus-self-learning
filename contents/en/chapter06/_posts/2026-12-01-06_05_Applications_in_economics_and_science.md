@@ -136,6 +136,37 @@ Flow is proportional to $R^4$: a vessel narrowed by 10% carries about 34% less b
 
 </details>
 
+## Demidovich Problem Set (Chapter 6)
+
+Ten Geometric & Physical Applications of Integrals from Demidovich (Ch. 5, Sec. 7–12):
+
+1. Find the area bounded by $y = x^2$ and $y = \sqrt{x}$.
+2. Find the area bounded by $y^2 = 2x$ and $y = x - 4$.
+3. Find the area under one arch of the cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$.
+4. Find the area enclosed by the cardioid $r = a(1 + \cos\varphi)$.
+5. Find the arc length of $y = x^2$ from $x = 0$ to $x = 1$.
+6. Find the total arc length of the astroid $x^{2/3} + y^{2/3} = a^{2/3}$.
+7. Find the volume formed by revolving $y = \sin x$ ($0 \le x \le \pi$) about the $x$-axis.
+8. Derive the surface area of a sphere of radius $R$ by revolving a semicircle.
+9. Find the centroid of a uniform semicircular disk of radius $R$.
+10. Find the work to pump all water out of an inverted cone of radius $R$ and height $H$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 6)</summary>
+
+1. $1/3$.
+2. $18$.
+3. $3\pi a^2$.
+4. $\frac{3}{2}\pi a^2$.
+5. $\frac{\sqrt{5}}{2} + \frac{1}{4}\ln(2 + \sqrt{5})$.
+6. $6a$.
+7. $\pi^2/2$.
+8. $4\pi R^2$.
+9. $(0, 4R/(3\pi))$.
+10. $\frac{1}{12}\pi\rho g R^2 H^2$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

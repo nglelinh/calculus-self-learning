@@ -155,6 +155,37 @@ so $E(a)E(b)=E(a+b)$: the rule $e^ae^b=e^{a+b}$ follows from the Cauchy product.
 
 </details>
 
+## Demidovich Problem Set (Chapter 7)
+
+Ten Sequence and Infinite Series problems from Demidovich (Ch. 8, Sec. 1):
+
+1. Evaluate $\lim_{n\to\infty}\left(\sqrt{n^2 + n} - n\right)$.
+2. Evaluate $\lim_{n\to\infty}\dfrac{1 + 2 + \dots + n}{n^2}$.
+3. Sum the telescoping series $\sum_{n=1}^\infty \dfrac{1}{n(n+1)(n+2)}$.
+4. Test $\sum_{n=1}^\infty \dfrac{n!}{n^n}$ for convergence.
+5. Test $\sum_{n=1}^\infty \left(\dfrac{n}{2n+1}\right)^n$ for convergence.
+6. Test $\sum_{n=2}^\infty \dfrac{1}{n\ln n}$ for convergence.
+7. Test $\sum_{n=1}^\infty \dfrac{\sin n}{n^2}$ for convergence.
+8. Classify $\sum_{n=1}^\infty \dfrac{(-1)^{n-1}}{\sqrt{n}}$ (absolute vs. conditional convergence).
+9. Classify $\sum_{n=1}^\infty \dfrac{(-1)^{n-1}}{n^2}$.
+10. Find all $p$ for which $\sum_{n=2}^\infty \dfrac{1}{n(\ln n)^p}$ converges.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 7)</summary>
+
+1. $1/2$.
+2. $1/2$.
+3. $1/4$.
+4. Ratio test limit $1/e < 1$: converges.
+5. Root test limit $1/2 < 1$: converges.
+6. Integral test: diverges.
+7. Absolutely convergent.
+8. Conditionally convergent.
+9. Absolutely convergent.
+10. Converges iff $p > 1$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

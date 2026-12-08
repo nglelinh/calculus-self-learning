@@ -162,6 +162,37 @@ Cantor's theorem is proved in chapter 7 and is the reason continuous functions o
 
 </details>
 
+## Demidovich Problem Set (Chapter 1)
+
+Ten classic Limits & Continuity problems from Demidovich (Ch. 1, Sec. 3–5):
+
+1. Evaluate $\lim_{x\to\infty}\dfrac{(2x-3)^{20}(3x+2)^{30}}{(2x+1)^{50}}$.
+2. Evaluate $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
+3. Evaluate $\lim_{x\to\infty}\left(\sqrt{x^2 + ax} - \sqrt{x^2 + bx}\right)$.
+4. Evaluate $\lim_{x\to 0}\dfrac{\sqrt{1 + \tan x} - \sqrt{1 + \sin x}}{x^3}$.
+5. Evaluate $\lim_{x\to 0}\dfrac{1 - \cos x\sqrt{\cos 2x}}{x^2}$.
+6. Evaluate $\lim_{x\to\infty}\left(\dfrac{x^2 + 1}{x^2 - 1}\right)^{x^2}$.
+7. Evaluate $\lim_{x\to 0}\dfrac{a^x - b^x}{x}$ ($a, b > 0$).
+8. Find $a$ so that $f(x) = \dfrac{\sin 3x}{x}$ ($x \ne 0$), $f(0) = a$ is continuous at $0$.
+9. Classify the discontinuity of $f(x) = \dfrac{1}{1 + e^{1/x}}$ at $x = 0$.
+10. Prove that $x^5 - 3x = 1$ has at least one root in $(1, 2)$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 1)</summary>
+
+1. $(3/2)^{30}$.
+2. $3$.
+3. $(a - b)/2$.
+4. $1/4$.
+5. $3/2$.
+6. $e^2$.
+7. $\ln(a/b)$.
+8. $a = 3$.
+9. Jump discontinuity: right limit $0$, left limit $1$.
+10. $g(1) = -3 < 0 < 25 = g(2)$ with $g$ continuous.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

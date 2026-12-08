@@ -130,6 +130,37 @@ Trừ hai số gần bằng nhau làm mất các chữ số đúng ở đầu, c
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 8)
+
+Tuyển chọn $10$ bài tập Chuỗi lũy thừa, Taylor và Chuỗi Fourier từ Demidovich (Chương 8, §2–§4):
+
+1. Tìm miền hội tụ của chuỗi lũy thừa $\sum_{n=1}^\infty \dfrac{x^n}{n \cdot 2^n}$.
+2. Tìm miền hội tụ của $\sum_{n=0}^\infty \dfrac{(x - 3)^n}{n!}$.
+3. Khai triển Maclaurin của $f(x) = \ln(1 + 2x)$ đến số hạng $x^4$ và nêu bán kính hội tụ.
+4. Khai triển $f(x) = \dfrac{1}{1 - x - 2x^2}$ thành chuỗi lũy thừa quanh $x = 0$.
+5. Dùng khai triển Taylor tính giới hạn $\lim_{x\to 0}\dfrac{\cos x - e^{-x^2/2}}{x^4}$.
+6. Tính tổng chuỗi $\sum_{n=1}^\infty n x^{n-1}$ trên $(-1, 1)$ bằng cách lấy đạo hàm từng số hạng.
+7. Tính tổng $\sum_{n=1}^\infty \dfrac{1}{n\cdot 2^n}$ bằng cách lấy tích phân $\sum_{n=0}^\infty t^n$ trên $[0, 1/2]$.
+8. Tính gần đúng $\int_0^1 e^{-x^2}\,dx$ bằng $3$ số hạng đầu của chuỗi Maclaurin.
+9. Khai triển hàm $f(x) = x$ trên $(-\pi, \pi)$ thành chuỗi Fourier.
+10. Dùng chuỗi Fourier của $f(x) = x^2$ trên $[-\pi, \pi]$ để suy ra $\sum_{n=1}^\infty \dfrac{1}{n^2} = \dfrac{\pi^2}{6}$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 8)</summary>
+
+1. Bán kính $R = 2$; tại $x = -2$ hội tụ, $x = 2$ phân kỳ $\implies [-2, 2)$.
+2. $R = \infty$: hội tụ trên toàn bộ $\mathbb{R}$.
+3. $2x - 2x^2 + \tfrac{8}{3}x^3 - 4x^4 + o(x^4)$, $R = \tfrac{1}{2}$.
+4. Tách $\tfrac{1}{3}\left(\tfrac{2}{1-2x} + \tfrac{1}{1+x}\right) = \sum_{n=0}^\infty \dfrac{2^{n+1} + (-1)^n}{3}x^n$ ($\lvert x\rvert < \tfrac{1}{2}$).
+5. $\cos x = 1 - \tfrac{x^2}{2} + \tfrac{x^4}{24} + o(x^4)$, $e^{-x^2/2} = 1 - \tfrac{x^2}{2} + \tfrac{x^4}{8} + o(x^4) \implies \tfrac{1}{24} - \tfrac{1}{8} = -\dfrac{1}{12}$.
+6. $\dfrac{d}{dx}\left(\dfrac{1}{1-x}\right) = \dfrac{1}{(1-x)^2}$.
+7. $\int_0^{1/2}\dfrac{dt}{1-t} = \ln 2$.
+8. $\int_0^1 \left(1 - x^2 + \tfrac{x^4}{2}\right)\,dx = 1 - \tfrac{1}{3} + \tfrac{1}{10} = \dfrac{23}{30} \approx 0{,}767$.
+9. $2\sum_{n=1}^\infty \dfrac{(-1)^{n-1}}{n}\sin(nx)$.
+10. $x^2 = \tfrac{\pi^2}{3} + 4\sum_{n=1}^\infty \dfrac{(-1)^n}{n^2}\cos(nx)$; thay $x = \pi$ thu được $\sum \tfrac{1}{n^2} = \dfrac{\pi^2}{6}$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

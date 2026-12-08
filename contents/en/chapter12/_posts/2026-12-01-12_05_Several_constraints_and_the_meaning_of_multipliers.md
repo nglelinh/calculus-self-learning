@@ -117,6 +117,37 @@ $$M'(c)=\lambda(c).$$
 
 </details>
 
+## Demidovich Problem Set (Chapter 12)
+
+Ten Unconstrained & Constrained Extrema problems from Demidovich (Ch. 6, Sec. 11):
+
+1. Find the extrema of $z = x^2 + xy + y^2 - 2x - y$.
+2. Classify all critical points of $z = x^3 + y^3 - 3xy$.
+3. Find and classify the critical point of $z = x^2 - y^2 + 4x$.
+4. Find the global max and min of $z = x^2 - y^2$ on $x^2 + y^2 \le 1$.
+5. Find the global max and min of $z = xy$ on $[0, 2] \times [0, 2]$.
+6. Use Lagrange multipliers to optimize $z = x + y$ subject to $x^2 + y^2 = 2$.
+7. Find the shortest distance from the origin to $3x + 4y = 25$.
+8. Maximize $u = xyz$ subject to $x + y + z = 12$ ($x, y, z > 0$).
+9. Find the point on $z = xy + 1$ closest to the origin.
+10. Fit $y = ax + b$ by least squares to $(0, 1), (1, 2), (2, 4)$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 12)</summary>
+
+1. Local min $-1$ at $(1, 0)$.
+2. Saddle at $(0, 0)$; local min $-1$ at $(1, 1)$.
+3. Saddle at $(-2, 0)$.
+4. Max $1$, min $-1$.
+5. Max $4$, min $0$.
+6. Max $2$ at $(1, 1)$, min $-2$ at $(-1, -1)$.
+7. $5$.
+8. $64$ at $(4, 4, 4)$.
+9. $(0, 0, 1)$.
+10. $y = \tfrac{3}{2}x + \tfrac{5}{6}$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

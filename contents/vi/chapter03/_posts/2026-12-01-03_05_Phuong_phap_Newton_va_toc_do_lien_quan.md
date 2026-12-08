@@ -179,6 +179,37 @@ Ví dụ $f(x)=x-\ln x$ trên $(0,\infty)$: $f\'=1-\tfrac1x$, $f\'\'=\tfrac1{x^2
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 3)
+
+Tuyển chọn $10$ bài tập Khảo sát hàm số và Cực trị từ Demidovich (Chương 3, §1–§4):
+
+1. Tìm cực trị của $y = x - 2\sin x$ trên $[0, 2\pi]$.
+2. Tìm cực trị của $y = x^2 e^{-x}$.
+3. Tìm GTLN và GTNN của $y = \sin^4 x + \cos^4 x$.
+4. Tìm điểm uốn và khoảng lồi/lõm của đường cong $y = e^{-x^2}$.
+5. Tìm tiệm cận xiên của $y = \dfrac{x^3}{x^2 + 1}$.
+6. Tìm tiệm cận của $y = \sqrt{x^2 + 2x}$.
+7. Chứng minh $e^x > 1 + x$ với mọi $x \ne 0$.
+8. Chứng minh $x - \dfrac{x^2}{2} < \ln(1 + x) < x$ với mọi $x > 0$.
+9. Trong các hình chữ nhật nội tiếp đường tròn bán kính $R$, tìm hình có diện tích lớn nhất.
+10. Chia số dương $a$ thành hai phần sao cho tích của một phần với bình phương phần kia lớn nhất.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 3)</summary>
+
+1. $y' = 1 - 2\cos x = 0 \implies$ cực tiểu tại $\tfrac{\pi}{3}$, cực đại tại $\tfrac{5\pi}{3}$.
+2. Cực tiểu tại $x = 0$ ($y = 0$); cực đại tại $x = 2$ ($y = 4e^{-2}$).
+3. $y = 1 - \tfrac{1}{2}\sin^2 2x \implies \max = 1$, $\min = \tfrac{1}{2}$.
+4. $y'' = (4x^2 - 2)e^{-x^2} \implies$ điểm uốn $x = \pm\tfrac{1}{\sqrt{2}}$.
+5. $y = x - \dfrac{x}{x^2+1} \implies$ tiệm cận xiên $y = x$.
+6. $y = x + 1$ khi $x \to +\infty$; $y = -x - 1$ khi $x \to -\infty$.
+7. $f(x) = e^x - 1 - x$ có cực tiểu duy nhất $f(0) = 0$.
+8. Xét đạo hàm hai hiệu trên $(0, \infty)$.
+9. Hình vuông cạnh $R\sqrt{2}$, diện tích $2R^2$.
+10. Tối đa hoá $x(a-x)^2 \implies x = \dfrac{a}{3}$, phần kia $\dfrac{2a}{3}$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -119,6 +119,37 @@ Từ dạng vi phân, lấy curl của phương trình Faraday và dùng $\opera
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 15)
+
+Tuyển chọn $10$ bài tập Tích phân mặt, Định lý Stokes và Định lý Gauss–Ostrogradsky từ Demidovich (Chương 7, §6–§7):
+
+1. Tính diện tích phần mặt paraboloid $z = x^2 + y^2$ nằm dưới mặt phẳng $z = 4$.
+2. Tính tích phân mặt loại I: $\iint_S (x^2 + y^2)\,dS$ với $S$ là mặt cầu $x^2 + y^2 + z^2 = R^2$.
+3. Tính $\iint_S z\,dS$ với $S$ là phần mặt phẳng $x + y + z = 1$ ở góc phần tám thứ nhất.
+4. Tính thông lượng của $\vec{F} = (x, y, z)$ qua mặt cầu $x^2 + y^2 + z^2 = R^2$ hướng ra ngoài.
+5. Dùng định lý Gauss–Ostrogradsky tính thông lượng của $\vec{F} = (x^3, y^3, z^3)$ qua mặt cầu đơn vị $x^2 + y^2 + z^2 = 1$.
+6. Dùng định lý Gauss tính thông lượng của $\vec{F} = (2x, -y, 3z)$ qua mặt biên khối hộp $[0, 1] \times [0, 2] \times [0, 3]$.
+7. Kiểm chứng $\text{div}(\text{curl}\,\vec{F}) = 0$ bằng định lý Gauss đối với thông lượng qua mặt kín.
+8. Dùng định lý Stokes tính $\oint_C y\,dx + z\,dy + x\,dz$ với $C$ là giao tuyến mặt phẳng $x + y + z = 1$ với các mặt toạ độ (hướng dương từ $(1,0,0)$).
+9. Dùng định lý Stokes tính $\oint_C (z\,dx + x\,dy + y\,dz)$ quanh đường tròn $x^2 + y^2 = R^2$, $z = 1$.
+10. Cho $\vec{F} = (x - y, y - z, z - x)$. Tính thông lượng qua mặt cầu bán kính $2$ tâm tại gốc toạ độ.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 15)</summary>
+
+1. $\int_0^{2\pi}\int_0^2 \sqrt{1 + 4r^2}\,r\,dr\,d\theta = \dfrac{\pi}{6}(17\sqrt{17} - 1)$.
+2. $I_x = I_y = I_z = \tfrac{1}{3}\iint_S R^2\,dS = \tfrac{4}{3}\pi R^4 \implies \iint_S (x^2+y^2)\,dS = \dfrac{8\pi R^4}{3}$.
+3. $dS = \sqrt{3}\,dx\,dy \implies \sqrt{3}\int_0^1\int_0^{1-x}(1 - x - y)\,dy\,dx = \dfrac{\sqrt{3}}{6}$.
+4. $\text{div}\,\vec{F} = 3 \implies 3 \cdot \tfrac{4}{3}\pi R^3 = 4\pi R^3$.
+5. $\text{div}\,\vec{F} = 3(x^2+y^2+z^2) \implies 3\int_0^{2\pi}\int_0^\pi\int_0^1 \rho^4\sin\varphi\,d\rho\,d\varphi\,d\theta = \dfrac{12\pi}{5}$.
+6. $\text{div}\,\vec{F} = 2 - 1 + 3 = 4$; thể tích $6 \implies 24$.
+7. $\iint_{\partial V} \text{curl}\,\vec{F}\cdot d\vec{S} = \iiint_V \text{div}(\text{curl}\,\vec{F})\,dV = 0$.
+8. $\text{curl}\,\vec{F} = (-1, -1, -1)$, $\vec{n} = \tfrac{1}{\sqrt{3}}(1, 1, 1)$, diện tích $\tfrac{\sqrt{3}}{2} \implies -\dfrac{3}{2}$.
+9. $\text{curl}\,\vec{F} = (1, 1, 1)$, $\vec{n} = (0, 0, 1) \implies \pi R^2$.
+10. $\text{div}\,\vec{F} = 1 + 1 + 1 = 3$; thể tích cầu $\tfrac{32\pi}{3} \implies 32\pi$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

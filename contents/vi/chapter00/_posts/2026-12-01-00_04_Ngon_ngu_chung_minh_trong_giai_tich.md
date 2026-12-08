@@ -181,6 +181,37 @@ Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\et
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 0)
+
+Tuyển chọn $10$ bài tập nhập môn Giải tích từ B. P. Demidovich (*Problems in Mathematical Analysis*, Chương 1, §1–§2):
+
+1. Chứng minh bất đẳng thức $\lvert x + y\rvert \le \lvert x\rvert + \lvert y\rvert$ và suy ra $\lvert\lvert x\rvert - \lvert y\rvert\rvert \le \lvert x - y\rvert$.
+2. Giải bất phương trình $\lvert 2x - 5\rvert < 3$.
+3. Tìm tập xác định của hàm số $y = \sqrt{x^2 - 4} + \dfrac{1}{\ln(5 - x)}$.
+4. Tìm tập giá trị của $y = \dfrac{x}{1 + x^2}$.
+5. Xét tính chẵn, lẻ của $f(x) = \ln\dfrac{1 + x}{1 - x}$.
+6. Tìm chu kỳ nhỏ nhất của $f(x) = \sin 3x + \cos\dfrac{x}{2}$.
+7. Tìm hàm ngược của $y = \dfrac{e^x - e^{-x}}{2}$ (hàm $\sinh x$).
+8. Chứng minh bằng quy nạp: $1^2 + 2^2 + \dots + n^2 = \dfrac{n(n+1)(2n+1)}{6}$.
+9. Chứng minh bất đẳng thức Bernoulli: $(1 + x)^n \ge 1 + nx$ với mọi $x \ge -1$ và $n \in \mathbb{N}$.
+10. Cho $f(x) = \dfrac{x - 1}{x + 1}$. Tính $f(f(x))$ và $f(f(f(f(x))))$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 0)</summary>
+
+1. Bình phương hai vế dùng $xy \le \lvert xy\rvert$; sau đó thay $x = (x-y)+y$ và đổi vai trò $x, y$.
+2. $-3 < 2x - 5 < 3 \iff 1 < x < 4$.
+3. Cần $x^2 \ge 4$ và $5 - x > 0, 5 - x \ne 1$, nên $D = (-\infty, -2] \cup [2, 4) \cup (4, 5)$.
+4. $\lvert y\rvert = \dfrac{\lvert x\rvert}{1+x^2} \le \dfrac{1}{2}$, nên $y \in \left[-\tfrac{1}{2}, \tfrac{1}{2}\right]$.
+5. $f(-x) = \ln\dfrac{1-x}{1+x} = -f(x)$ trên $(-1, 1)$: hàm lẻ.
+6. Chu kỳ $\sin 3x$ là $\tfrac{2\pi}{3}$, chu kỳ $\cos\tfrac{x}{2}$ là $4\pi \implies$ chu kỳ chung $T = 4\pi$.
+7. $e^{2x} - 2ye^x - 1 = 0 \implies e^x = y + \sqrt{y^2 + 1} \implies x = \ln(y + \sqrt{y^2+1})$.
+8. Kiểm tra $n=1$; bước quy nạp cộng $(k+1)^2$ vào $\tfrac{k(k+1)(2k+1)}{6}$.
+9. Với $n=1$ đúng; nhân hai vế cho $(1+x) \ge 0$: $(1+x)^{k+1} \ge (1+kx)(1+x) = 1+(k+1)x+kx^2 \ge 1+(k+1)x$.
+10. $f(f(x)) = -\dfrac{1}{x}$, nên $f^{(4)}(x) = f(f(-1/x)) = x$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

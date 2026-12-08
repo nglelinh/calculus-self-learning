@@ -153,6 +153,37 @@ $$\int_0^1L\approx0.2\left(\tfrac{0+1}2+0.05+0.15+0.30+0.52\right)=0.304,\qquad 
 
 </details>
 
+## Demidovich Problem Set (Chapter 4)
+
+Ten Riemann Sum and Definite Integral problems from Demidovich (Ch. 5, Sec. 1–6):
+
+1. Evaluate $\lim_{n\to\infty}\dfrac{1^2 + 2^2 + \dots + n^2}{n^3}$ as a definite integral.
+2. Evaluate $\lim_{n\to\infty}\dfrac{1}{n}\sum_{k=1}^n \sin\dfrac{k\pi}{n}$.
+3. Differentiate $F(x) = \int_0^{x^2} e^{-t^2}\,dt$.
+4. Evaluate $\lim_{x\to 0}\dfrac{\int_0^x \sin(t^2)\,dt}{x^3}$.
+5. Evaluate $\int_0^{\pi/2}\dfrac{\sin x}{\sin x + \cos x}\,dx$.
+6. Evaluate $\int_{-a}^a x^3 \cos^2 x\,dx$.
+7. Evaluate $\int_0^1 \lvert 2x - 1\rvert\,dx$.
+8. Find the average value of $f(x) = \sin^2 x$ on $[0, \pi]$.
+9. Bound $\int_0^1 \dfrac{dx}{1 + x^4}$ using monotonicity.
+10. Evaluate $\int_1^e \dfrac{\ln x}{x}\,dx$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 4)</summary>
+
+1. $1/3$.
+2. $2/\pi$.
+3. $2x e^{-x^4}$.
+4. $1/3$.
+5. $\pi/4$.
+6. $0$ (odd integrand).
+7. $1/2$.
+8. $1/2$.
+9. Between $1/2$ and $1$.
+10. $1/2$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

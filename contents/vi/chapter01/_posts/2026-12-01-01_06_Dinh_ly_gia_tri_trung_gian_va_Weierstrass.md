@@ -162,6 +162,37 @@ $$\forall\varepsilon>0\ \exists\delta>0\ \forall x,y\in I:\ \lvert x-y\rvert<\de
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 1)
+
+Tuyển chọn $10$ bài tập Giới hạn và Liên tục kinh điển từ Demidovich (Chương 1, §3–§5):
+
+1. Tính $\lim_{x\to\infty}\dfrac{(2x-3)^{20}(3x+2)^{30}}{(2x+1)^{50}}$.
+2. Tính $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
+3. Tính $\lim_{x\to\infty}\left(\sqrt{x^2 + ax} - \sqrt{x^2 + bx}\right)$.
+4. Tính $\lim_{x\to 0}\dfrac{\sqrt{1 + \tan x} - \sqrt{1 + \sin x}}{x^3}$.
+5. Tính $\lim_{x\to 0}\dfrac{1 - \cos x\sqrt{\cos 2x}}{x^2}$.
+6. Tính $\lim_{x\to\infty}\left(\dfrac{x^2 + 1}{x^2 - 1}\right)^{x^2}$.
+7. Tính $\lim_{x\to 0}\dfrac{a^x - b^x}{x}$ ($a, b > 0$).
+8. Tìm $a$ để hàm $f(x) = \begin{cases} \dfrac{\sin 3x}{x}, & x \ne 0 \\ a, & x = 0 \end{cases}$ liên tục tại $x = 0$.
+9. Phân loại điểm gián đoạn của $f(x) = \dfrac{1}{1 + e^{1/x}}$ tại $x = 0$.
+10. Chứng minh phương trình $x^5 - 3x = 1$ có ít nhất một nghiệm thực trong $(1, 2)$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 1)</summary>
+
+1. Hệ số bậc cao nhất: $\left(\tfrac{3}{2}\right)^{30}$.
+2. $\lim_{x\to 2}\dfrac{(x-2)(x^2+2x+4)}{(x-2)(x+2)} = \dfrac{12}{4} = 3$.
+3. Nhân lượng liên hợp: $\dfrac{(a-b)x}{\sqrt{x^2+ax}+\sqrt{x^2+bx}} \to \dfrac{a-b}{2}$.
+4. $\dfrac{\tan x - \sin x}{x^3(\sqrt{1+\tan x}+\sqrt{1+\sin x})} \sim \dfrac{x^3/2}{2x^3} = \dfrac{1}{4}$.
+5. $\ln(\cos x\sqrt{\cos 2x}) \sim -\tfrac{x^2}{2} - \tfrac{1}{2}(2x^2) = -\tfrac{3}{2}x^2 \implies \dfrac{3}{2}$.
+6. $\left(1 + \dfrac{2}{x^2-1}\right)^{x^2} \to e^2$.
+7. $\ln a - \ln b = \ln\dfrac{a}{b}$.
+8. $a = \lim_{x\to 0}\dfrac{\sin 3x}{x} = 3$.
+9. $\lim_{x\to 0^+} f(x) = 0$, $\lim_{x\to 0^-} f(x) = 1$: gián đoạn loại I (bước nhảy $1$).
+10. $g(1) = -3 < 0$, $g(2) = 25 > 0$, $g$ liên tục nên có nghiệm trong $(1, 2)$ theo định lý Bolzano–Cauchy.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

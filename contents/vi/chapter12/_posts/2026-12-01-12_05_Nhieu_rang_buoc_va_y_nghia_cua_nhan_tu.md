@@ -117,6 +117,37 @@ $$M'(c)=\lambda(c).$$
 
 </details>
 
+## Bài tập tổng hợp Demidovich (Chương 12)
+
+Tuyển chọn $10$ bài tập Cực trị tự do và Cực trị có điều kiện Lagrange từ Demidovich (Chương 6, §11):
+
+1. Tìm điểm dừng và cực trị của $z = x^2 + xy + y^2 - 2x - y$.
+2. Phân loại điểm dừng của $z = x^3 + y^3 - 3xy$.
+3. Kiểm tra điểm yên ngựa của $z = x^2 - y^2 + 4x$.
+4. Tìm GTLN và GTNN của $z = x^2 - y^2$ trên đĩa đóng $x^2 + y^2 \le 1$.
+5. Tìm GTLN và GTNN của $z = xy$ trên hình vuông $[0, 2] \times [0, 2]$.
+6. Dùng nhân tử Lagrange tìm cực trị của $z = x + y$ với ràng buộc $x^2 + y^2 = 2$.
+7. Tìm khoảng cách ngắn nhất từ gốc toạ độ đến đường thẳng $3x + 4y = 25$.
+8. Tìm cực trị của $u = xyz$ với $x + y + z = 12$ ($x, y, z > 0$).
+9. Tìm điểm trên mặt $z = xy + 1$ gần gốc toạ độ nhất.
+10. Dùng bình phương tối thiểu tìm đường thẳng $y = ax + b$ khớp nhất với $(0, 1), (1, 2), (2, 4)$.
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý (Demidovich Ch. 12)</summary>
+
+1. $2x + y = 2, x + 2y = 1 \implies (1, 0)$, Hessian xác định dương: cực tiểu $z = -1$.
+2. $(0, 0)$ yên ngựa; $(1, 1)$ cực tiểu địa phương $z = -1$.
+3. $(-2, 0)$ là điểm yên ngựa.
+4. $\max = 1$ tại $(\pm 1, 0)$; $\min = -1$ tại $(0, \pm 1)$.
+5. $\max = 4$ tại $(2, 2)$; $\min = 0$.
+6. $\max = 2$ tại $(1, 1)$; $\min = -2$ tại $(-1, -1)$.
+7. $5$ tại $(3, 4)$.
+8. $x = y = z = 4$, $\max = 64$.
+9. $(0, 0, 1)$, khoảng cách $1$.
+10. $a = \tfrac{3}{2}$, $b = \tfrac{5}{6}$.
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

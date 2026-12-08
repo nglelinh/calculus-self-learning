@@ -130,6 +130,37 @@ Subtracting two nearly equal numbers wipes out the leading correct digits and le
 
 </details>
 
+## Demidovich Problem Set (Chapter 8)
+
+Ten Power Series, Taylor Expansion, and Fourier Series problems from Demidovich (Ch. 8, Sec. 2–4):
+
+1. Find the interval of convergence of $\sum_{n=1}^\infty \dfrac{x^n}{n \cdot 2^n}$.
+2. Find the interval of convergence of $\sum_{n=0}^\infty \dfrac{(x - 3)^n}{n!}$.
+3. Expand $f(x) = \ln(1 + 2x)$ in a Maclaurin series up to $x^4$ and state $R$.
+4. Expand $f(x) = \dfrac{1}{1 - x - 2x^2}$ in powers of $x$.
+5. Evaluate $\lim_{x\to 0}\dfrac{\cos x - e^{-x^2/2}}{x^4}$ via Taylor polynomials.
+6. Sum $\sum_{n=1}^\infty n x^{n-1}$ on $(-1, 1)$ via term-by-term differentiation.
+7. Sum $\sum_{n=1}^\infty \dfrac{1}{n\cdot 2^n}$ by integrating $\sum_{n=0}^\infty t^n$ on $[0, 1/2]$.
+8. Approximate $\int_0^1 e^{-x^2}\,dx$ using the first three terms of its Maclaurin series.
+9. Find the Fourier series of $f(x) = x$ on $(-\pi, \pi)$.
+10. Use the Fourier series of $f(x) = x^2$ on $[-\pi, \pi]$ to deduce $\sum_{n=1}^\infty \dfrac{1}{n^2} = \dfrac{\pi^2}{6}$.
+
+<details markdown="1">
+<summary>Answers & Hints (Demidovich Ch. 8)</summary>
+
+1. $[-2, 2)$.
+2. $(-\infty, \infty)$.
+3. $2x - 2x^2 + \tfrac{8}{3}x^3 - 4x^4 + o(x^4)$, $R = 1/2$.
+4. $\sum_{n=0}^\infty \dfrac{2^{n+1}+(-1)^n}{3}x^n$ ($\lvert x\rvert < 1/2$).
+5. $1/24 - 1/8 = -1/12$.
+6. $(1 - x)^{-2}$.
+7. $\ln 2$.
+8. $1 - 1/3 + 1/10 = 23/30 \approx 0.767$.
+9. $2\sum_{n=1}^\infty \dfrac{(-1)^{n-1}}{n}\sin(nx)$.
+10. Set $x = \pi$ in $x^2 = \tfrac{\pi^2}{3} + 4\sum \tfrac{(-1)^n}{n^2}\cos(nx)$.
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
