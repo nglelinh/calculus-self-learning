@@ -115,6 +115,27 @@ The region $x,y>0$ is not closed, so an extra argument is needed: as $x$ or $y$ 
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Find the absolute maximum and minimum of $f(x,y)=x^2+2y^2-2x$ on the closed disc $x^2+y^2\le4$.
+8. Find the absolute maximum and minimum of $f(x,y)=x^3+y^3-3xy$ on the square $[0,2]^2$.
+9. Find the absolute maximum and minimum of $f(x,y)=xy(1-x-y)$ on the closed triangle $x\ge0$, $y\ge0$, $x+y\le1$.
+10. Among all rectangular boxes in the first octant with three faces on the coordinate planes and one vertex on the plane $\dfrac xa+\dfrac yb+\dfrac zc=1$ ($a,b,c>0$), find the maximum volume.
+11. Find the shortest distance from the point $(0,0,c)$ to the paraboloid $z=x^2+y^2$ in terms of $c\in\mathbb R$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. Interior: $(1,0)$, $f=-1$. Boundary $y^2=4-x^2$: $f=-x^2-2x+8$ for $x\in[-2,2]$, peaking at $x=-1$ ($y=\pm\sqrt3$). Max $9$ at $(-1,\pm\sqrt3)$; min $-1$ at $(1,0)$.
+8. Interior critical point: $(1,1)$, $f=-1$. Edges $x=0$ or $y=0$: $f\in[0,8]$; edges $x=2$ or $y=2$: $f=t^3-6t+8$ has a minimum at $t=\sqrt2$ ($8-4\sqrt2>0$) and $f(2,2)=4$. Max $8$ at $(2,0)$ and $(0,2)$; min $-1$ at $(1,1)$.
+9. On all three edges of the triangle, $f=0$. Interior: $f_x=y(1-2x-y)=0$, $f_y=x(1-x-2y)=0$ gives $(1/3,1/3)$ with $f=1/27$. Thus max is $1/27$ and min is $0$.
+10. Maximize $V=xyz$ with $z=c(1-x/a-y/b)$ over $x,y\ge0$, $x/a+y/b\le1$. On the boundary $V=0$; interior critical point $x=a/3$, $y=b/3$, $z=c/3$ gives $V_{\max}=\dfrac{abc}{27}$.
+11. Squared distance is $D(r)=r^2+(r^2-c)^2$ with $r^2=x^2+y^2\ge0$. If $c\le\tfrac12$, the minimum is at $r=0$ with distance $\lvert c\rvert$; if $c>\tfrac12$, it is at $r^2=c-\tfrac12$ with distance $\sqrt{c-\tfrac14}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

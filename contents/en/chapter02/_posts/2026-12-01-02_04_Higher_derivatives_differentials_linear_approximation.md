@@ -140,6 +140,29 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. With $f=\sin$, $a=\tfrac\pi6$, $h=\tfrac
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find a formula for the $n$-th derivative of $y = \dfrac{1}{x^2 - 1}$.
+8. Find a formula for the $n$-th derivative ($n \ge 1$) of $y = \sin^2 x$.
+9. Use Leibniz's formula to find the $n$-th derivative of $y = (x^2 + 1)e^{2x}$.
+10. Use differentials to approximate $\tan 46^\circ$ (taking $\pi \approx 3.1416$).
+11. The period of a simple pendulum is $T = 2\pi\sqrt{\dfrac{l}{g}}$. If the length $l$ increases by $2\%$ (with $g$ constant), by approximately what percentage does $T$ increase?
+12. Let $y = \arcsin x$ ($\lvert x\rvert < 1$). Prove that $(1 - x^2)y\'\' - x y\' = 0$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Split $y = \tfrac{1}{2}\left(\tfrac{1}{x-1} - \tfrac{1}{x+1}\right)$ to get $y^{(n)} = \dfrac{(-1)^n n!}{2}\left(\dfrac{1}{(x - 1)^{n+1}} - \dfrac{1}{(x + 1)^{n+1}}\right)$.
+8. Using $\sin^2 x = \tfrac{1 - \cos 2x}{2}$: $y^{(n)} = -2^{n-1}\cos\left(2x + \dfrac{n\pi}{2}\right)$.
+9. $y^{(n)} = (x^2+1)2^n e^{2x} + n(2x)2^{n-1}e^{2x} + \tfrac{n(n-1)}{2}\cdot 2\cdot 2^{n-2}e^{2x} = 2^{n-2}(4x^2 + 4nx + n^2 - n + 4)e^{2x}$.
+10. Set $x_0 = \tfrac{\pi}{4}$, $\Delta x = \tfrac{\pi}{180}$. Since $(\tan x)\'|_{x_0} = 2$, $\tan 46^\circ \approx 1 + 2\cdot\tfrac{\pi}{180} \approx 1.0349$.
+11. Taking the logarithmic differential: $\dfrac{dT}{T} = \dfrac{1}{2}\dfrac{dl}{l} = \dfrac{1}{2}\cdot 2\% = 1\%$.
+12. $y\' = (1-x^2)^{-1/2}$ and $y\'\' = x(1-x^2)^{-3/2}$; multiplying $y\'\'$ by $(1-x^2)$ gives $x(1-x^2)^{-1/2} = xy\'$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

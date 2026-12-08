@@ -129,6 +129,29 @@ Property (b) explains why cooling towers and some radio towers (such as the Shuk
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Reduce $x^2 + 4y^2 - z^2 - 2x + 8y + 4 = 0$ to standard form and classify the quadric surface.
+8. Reduce $4x^2 + y^2 + z^2 - 8x - 4z + 8 = 0$ to standard form and identify the geometric object.
+9. Find the traces of $z = \dfrac{x^2}{4} - \dfrac{y^2}{9}$ in the planes $x = 0$, $y = 0$, $z = 1$, and $z = -1$.
+10. Find the projection onto the $xy$-plane of the intersection curve of the paraboloid $z = x^2 + y^2$ and the plane $z = 2x + 4y - 1$.
+11. Find two lines lying entirely on the hyperboloid of one sheet $\dfrac{x^2}{4} + \dfrac{y^2}{9} - z^2 = 1$ that pass through $(2, 0, 0)$.
+12. Show that the saddle surface $z = x^2 - y^2$ contains two distinct lines passing through $(1, 1, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $(x - 1)^2 + 4(y + 1)^2 - z^2 = 1$: hyperboloid of one sheet centered at $(1, -1, 0)$ with axis parallel to the $z$-axis.
+8. $4(x - 1)^2 + y^2 + (z - 2)^2 = 0$: degenerate ellipsoid consisting of the single point $(1, 0, 2)$.
+9. $x = 0$: parabola $z = -\frac{y^2}{9}$; $y = 0$: parabola $z = \frac{x^2}{4}$; $z = 1$: hyperbola $\frac{x^2}{4} - \frac{y^2}{9} = 1$; $z = -1$: hyperbola $\frac{y^2}{9} - \frac{x^2}{4} = 1$ (hyperbolic paraboloid).
+10. Eliminating $z$: $(x - 1)^2 + (y - 2)^2 = 4$, a circle centered at $(1, 2)$ of radius $2$.
+11. Factor as $\left(\frac{x}{2} - z\right)\left(\frac{x}{2} + z\right) = \left(1 - \frac{y}{3}\right)\left(1 + \frac{y}{3}\right)$. The two lines through $(2, 0, 0)$ are $\mathbf{r}_1(t) = (2, 3t, t)$ and $\mathbf{r}_2(t) = (2, 3t, -t)$.
+12. Write $z = (x - y)(x + y)$. Through $(1, 1, 0)$ lie $\mathbf{r}_1(t) = (t, t, 0)$ (from $x-y=0, z=0$) and $\mathbf{r}_2(t) = (1+t, 1-t, 4t)$ (from $x+y=2, z=2(x-y)$).
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

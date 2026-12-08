@@ -154,6 +154,29 @@ Lagrange is the special case $g(x)=x$. Cauchy is the key to proving L'Hôpital's
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Check the hypotheses of Rolle's theorem for $f(x) = \sqrt[3]{x^2} - 1$ on $[-1, 1]$ and explain the outcome.
+8. Use the Lagrange mean value theorem to prove $\dfrac{x}{1 + x} < \ln(1 + x) < x$ for all $x > 0$.
+9. Prove that $\lvert \sin a - \sin b\rvert \le \lvert a - b\rvert$ for all $a, b \in \mathbb{R}$.
+10. Find $c$ in Cauchy's mean value theorem for $f(x) = x^3$, $g(x) = x^2 + 1$ on $[1, 2]$.
+11. Prove that $e^x = 1 + 2x$ has exactly two real roots.
+12. Let $f$ be differentiable on $\mathbb{R}$ with $\lvert f\'(x)\rvert \le M$ for all $x \in \mathbb{R}$. Prove that $f$ is Lipschitz continuous: $\lvert f(x) - f(y)\rvert \le M\lvert x - y\rvert$ for all $x, y \in \mathbb{R}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $f$ is continuous on $[-1, 1]$ and $f(-1) = f(1) = 0$, but $f\'(x) = \tfrac{2}{3x^{1/3}}$ does not exist at $x = 0$. Thus Rolle's theorem does not apply (indeed $f\'(x) \ne 0$ for all $x \ne 0$).
+8. Apply Lagrange's theorem to $\ln t$ on $[1, 1+x]$: $\ln(1+x) = \tfrac{x}{c}$ for some $1 < c < 1+x$, hence $\tfrac{x}{1+x} < \tfrac{x}{c} < x$.
+9. Obvious if $a = b$; if $a \ne b$, Lagrange's theorem gives $\sin a - \sin b = (\cos c)(a - b)$, and $\lvert\cos c\rvert \le 1$.
+10. $\dfrac{f(2)-f(1)}{g(2)-g(1)} = \dfrac{7}{3}$ and $\dfrac{f\'(c)}{g\'(c)} = \dfrac{3c^2}{2c} = \dfrac{3c}{2}$, so $c = \dfrac{14}{9} \in (1, 2)$.
+11. Set $h(x) = e^x - 1 - 2x$. Note $h(0) = 0$, $h(1) = e - 3 < 0$, and $h(2) = e^2 - 5 > 0$, so there is a second root in $(1, 2)$. Three or more roots would imply at least two roots of $h\'(x) = e^x - 2 = 0$ by Rolle's theorem, which is impossible.
+12. For $x \ne y$, Lagrange's theorem gives $c$ between $x$ and $y$ such that $\lvert f(x) - f(y)\rvert = \lvert f\'(c)\rvert\,\lvert x - y\rvert \le M\lvert x - y\rvert$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

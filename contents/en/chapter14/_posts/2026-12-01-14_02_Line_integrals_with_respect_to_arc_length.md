@@ -127,6 +127,27 @@ Compared with the solid half-disc (lesson 13_06, $\bar y=\tfrac{4R}{3\pi}\approx
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Evaluate $\int_C(x^2+y^2)\,ds$ along the circle $x=R\cos t$, $y=R\sin t$, $0\le t\le2\pi$.
+8. Evaluate $\int_C\sqrt{x^2+y^2}\,ds$ along the logarithmic spiral $r(t)=(e^t\cos t,\ e^t\sin t)$, $0\le t\le1$.
+9. Evaluate $\int_C(x-y)\,ds$ around the boundary of the triangle with vertices $(0,0)$, $(1,0)$, and $(0,1)$.
+10. Evaluate $\int_C(x+y+z)\,ds$ along the helix $r(t)=(\cos t,\sin t,t)$, $0\le t\le2\pi$.
+11. Find the mass of the first-quadrant astroid arc $x=a\cos^3 t$, $y=a\sin^3 t$, $0\le t\le\pi/2$ ($a>0$), with linear density $\rho(x,y)=xy$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $\lVert r'(t)\rVert=R$ and $x^2+y^2=R^2$: $\int_0^{2\pi}R^3\,dt=2\pi R^3$.
+8. $\lVert r'(t)\rVert=\sqrt2\,e^t$ and $\sqrt{x^2+y^2}=e^t$: $\int_0^1\sqrt2\,e^{2t}\,dt=\dfrac{\sqrt2(e^2-1)}{2}$.
+9. Summing over the three edges: $\int_0^1 t\,dt+\int_0^1(1-2t)\sqrt2\,dt+\int_0^1(-t)\,dt=\dfrac12+0-\dfrac12=0$.
+10. $\lVert r'(t)\rVert=\sqrt2$: $\int_0^{2\pi}(\cos t+\sin t+t)\sqrt2\,dt=2\sqrt2\pi^2$.
+11. $ds=3a\sin t\cos t\,dt$ and $\rho=a^2\cos^3 t\sin^3 t$: $m=3a^3\int_0^{\pi/2}\cos^4 t\sin^4 t\,dt=\dfrac{9\pi a^3}{256}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

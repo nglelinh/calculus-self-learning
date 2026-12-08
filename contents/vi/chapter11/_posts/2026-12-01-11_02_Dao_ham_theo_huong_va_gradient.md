@@ -136,6 +136,29 @@ với $\eta>0$ là tốc độ học. Xét $L=(w_1-1)^2+10w_2^2$, $\nabla L=(2(w
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Tính đạo hàm theo hướng của $f(x, y, z) = xy^2 - 4x^2 y + z^2$ tại điểm $P(1, -1, 2)$ theo hướng vectơ $\mathbf{v} = (6, 2, -3)$.
+8. Tại điểm $P(1, 2)$, hàm $f(x, y) = x e^{x - y}$ tăng nhanh nhất theo hướng nào, với tốc độ tăng cực đại bằng bao nhiêu?
+9. Viết phương trình mặt phẳng tiếp xúc và đường thẳng pháp tuyến của mặt mức $x^2 + 2y^2 - 3z^2 = 3$ tại điểm $M(2, -1, 1)$.
+10. Tìm góc giữa hai mặt $x^2 + y^2 + z^2 = 6$ và $z = x^2 + y^2$ tại giao điểm $P(1, 1, 2)$.
+11. Chứng minh rằng với hàm đối xứng tròn $f(x, y) = \varphi(r)$ ($r = \sqrt{x^2 + y^2} > 0$, $\varphi$ khả vi), ta có $\nabla f(x, y) = \varphi'(r)\,\dfrac{\mathbf{r}}{r}$ và $\lVert\nabla f\rVert = \lvert\varphi'(r)\rvert$.
+12. Trường nhiệt độ trên mặt phẳng là $T(x, y) = \dfrac{100}{1 + x^2 + 2y^2}$. Từ điểm $(1, 1)$, cần đi theo hướng vectơ đơn vị nào để nhiệt độ giảm nhanh nhất, và hướng nào để nhiệt độ không đổi tức thời ($D_{\mathbf{u}} T = 0$)?
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $\nabla f(1, -1, 2) = (9, -6, 4)$; vectơ đơn vị $\mathbf{u} = \frac{1}{7}(6, 2, -3) \implies D_{\mathbf{u}} f(P) = \frac{54 - 12 - 12}{7} = \frac{30}{7}$.
+8. $\nabla f = \big((1 + x)e^{x-y},\, -x e^{x-y}\big) \implies \nabla f(1, 2) = (2e^{-1}, -e^{-1})$. Hướng tăng nhanh nhất là $\frac{(2, -1)}{\sqrt{5}}$, tốc độ cực đại $\frac{\sqrt{5}}{e}$.
+9. $\nabla F(2, -1, 1) = (4, -4, -6)$. Tiếp diện: $2x - 2y - 3z - 3 = 0$; pháp tuyến: $\frac{x - 2}{2} = \frac{y + 1}{-2} = \frac{z - 1}{-3}$.
+10. $\nabla F_1(1, 1, 2) = (2, 2, 4)$, $\nabla F_2(1, 1, 2) = (2, 2, -1) \implies \cos\theta = \frac{4 + 4 - 4}{2\sqrt{6}\cdot 3} = \frac{\sqrt{6}}{9}$, nên $\theta = \arccos\!\left(\frac{\sqrt{6}}{9}\right)$.
+11. Vì $\frac{\partial r}{\partial x} = \frac{x}{r}$ và $\frac{\partial r}{\partial y} = \frac{y}{r}$, theo quy tắc chuỗi $\nabla f = \varphi'(r)\left(\frac{x}{r}, \frac{y}{r}\right) = \varphi'(r)\frac{\mathbf{r}}{r}$, suy ra $\lVert\nabla f\rVert = \lvert\varphi'(r)\rvert$.
+12. $\nabla T(1, 1) = -\frac{25}{2}(1, 2)$. Giảm nhanh nhất theo hướng $-\nabla T$: $\mathbf{u} = \frac{(1, 2)}{\sqrt{5}}$; nhiệt độ không đổi theo hai hướng vuông góc $\pm\frac{(-2, 1)}{\sqrt{5}}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

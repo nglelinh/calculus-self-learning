@@ -146,6 +146,29 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tìm $y\'$ theo $x, y$ từ phương trình hàm ẩn $x^3 + y^3 - 3axy = 0$ (lá Descartes, $a$ hằng số).
+8. Cho đường cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$ ($a > 0$, $t \in (0, 2\pi)$). Tính $\dfrac{dy}{dx}$ và viết phương trình tiếp tuyến tại $t = \dfrac{\pi}{2}$.
+9. Dùng đạo hàm logarit tính đạo hàm của $y = x^{x^x}$ ($x > 0$).
+10. Dùng đạo hàm logarit tính đạo hàm của $y = \dfrac{(x - 1)^2\sqrt[3]{x + 2}}{(x^2 + 1)^4}$ ($x > 1$).
+11. Cho $f(x) = x + e^x$. Chứng minh $f$ khả nghịch trên $\mathbb{R}$, rồi tính $(f^{-1})\'(1)$ và $(f^{-1})\'\'(1)$.
+12. Tính $\dfrac{dy}{dx}$ và $\dfrac{d^2y}{dx^2}$ của hàm tham số $x = t^2 + 1$, $y = t^3 - t$ tại $t = 1$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Đạo hàm hai vế theo $x$: $3x^2 + 3y^2 y\' - 3a(y + xy\') = 0 \implies y\' = \dfrac{ay - x^2}{y^2 - ax}$.
+8. $\dfrac{dy}{dx} = \dfrac{\sin t}{1 - \cos t} = \cot\dfrac{t}{2}$. Tại $t = \tfrac{\pi}{2}$: điểm $\big(a(\tfrac{\pi}{2} - 1),\, a\big)$, hệ số góc $1$, tiếp tuyến $y = x + a\left(2 - \tfrac{\pi}{2}\right)$.
+9. $\ln y = x^x\ln x$. Vì $(x^x)\' = x^x(\ln x + 1)$, ta có $\dfrac{y\'}{y} = x^x(\ln x + 1)\ln x + x^{x-1}$, nên $y\' = x^{x^x} x^x\left(\ln^2 x + \ln x + \dfrac{1}{x}\right)$.
+10. $\ln y = 2\ln(x-1) + \tfrac{1}{3}\ln(x+2) - 4\ln(x^2+1)$, suy ra $y\' = y\left(\dfrac{2}{x-1} + \dfrac{1}{3(x+2)} - \dfrac{8x}{x^2+1}\right)$.
+11. $f\'(x) = 1 + e^x > 0$ nên $f$ tăng ngặt, $f(0) = 1$. Do đó $(f^{-1})\'(1) = \tfrac{1}{f\'(0)} = \tfrac{1}{2}$. Đạo hàm $f\'(f^{-1}(y))(f^{-1})\'(y) = 1$ cho $(f^{-1})\'\'(1) = -\dfrac{f\'\'(0)}{(f\'(0))^3} = -\dfrac{1}{8}$.
+12. $y\'_x = \dfrac{3t^2 - 1}{2t}$, tại $t=1$ bằng $1$. $\dfrac{d^2y}{dx^2} = \dfrac{(y\'_x)\'_t}{x\'_t} = \dfrac{3t^2 + 1}{4t^3}$, tại $t=1$ bằng $1$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

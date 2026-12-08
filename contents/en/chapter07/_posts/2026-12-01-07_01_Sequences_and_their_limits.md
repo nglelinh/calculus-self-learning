@@ -128,6 +128,29 @@ By theorem 2, $a_n\to L$ with $L=\sqrt{2+L}$, i.e. $L^2-L-2=0$, $L=2$ (discard $
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate $\displaystyle\lim_{n\to\infty}\left(\sqrt{n^2+3n+1}-\sqrt{n^2-n+2}\right)$ and $\displaystyle\lim_{n\to\infty}\sqrt[n]{3^n+5^n}$.
+8. Evaluate $\displaystyle\lim_{n\to\infty}\left(\frac{n+3}{n-1}\right)^{2n+1}$.
+9. Use the Squeeze Theorem to evaluate $\displaystyle\lim_{n\to\infty}\left(\frac{1}{\sqrt{n^2+1}}+\frac{1}{\sqrt{n^2+2}}+\dots+\frac{1}{\sqrt{n^2+n}}\right)$.
+10. Let $y_n = \left(1+\dfrac{1}{n}\right)^n$. Using the Binomial Theorem, prove that $(y_n)$ is increasing and bounded above by $3$.
+11. Let $a_1 > 0$ and $a_{n+1} = \dfrac{a_n}{1+a_n}$ for all $n\ge 1$. Prove that $a_n\to 0$ (hint: consider $b_n=\dfrac{1}{a_n}$).
+12. (Cesàro means) Suppose $\displaystyle\lim_{n\to\infty} a_n = L$. Prove that $\displaystyle\lim_{n\to\infty}\frac{a_1+a_2+\dots+a_n}{n} = L$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. (a) Multiply by the conjugate: $\dfrac{4n-1}{\sqrt{n^2+3n+1}+\sqrt{n^2-n+2}}\to 2$. (b) Squeeze: $5\le \sqrt[n]{3^n+5^n}\le 5\sqrt[n]{2}\to 5$.
+8. Rewrite as $\left[\left(1+\dfrac{4}{n-1}\right)^{(n-1)/4}\right]^{\frac{4(2n+1)}{n-1}} \to e^8$.
+9. $\dfrac{n}{\sqrt{n^2+n}} \le S_n \le \dfrac{n}{\sqrt{n^2+1}}$, and both bounds converge to $1$, so $S_n\to 1$.
+10. $y_n = 2+\sum_{k=2}^n \dfrac{1}{k!}\left(1-\dfrac{1}{n}\right)\cdots\left(1-\dfrac{k-1}{n}\right)$. Increasing $n$ adds positive terms and increases each factor, so $(y_n)$ increases; also $y_n \le 2+\sum_{k=2}^n \dfrac{1}{2^{k-1}} < 3$.
+11. $b_{n+1}=b_n+1 \implies b_n=\dfrac{1}{a_1}+n-1$, hence $a_n=\dfrac{1}{\frac{1}{a_1}+n-1}\to 0$.
+12. Given $\varepsilon>0$, choose $N$ so $\lvert a_k-L\rvert<\varepsilon/2$ for $k>N$. Then $\left\lvert\dfrac{1}{n}\sum_{k=1}^n a_k - L\right\rvert \le \dfrac{1}{n}\sum_{k=1}^N\lvert a_k-L\rvert + \dfrac{\varepsilon}{2} < \varepsilon$ for large $n$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -121,6 +121,27 @@ chỉ phụ thuộc $h$, không phụ thuộc vị trí đới. Đó cũng là d
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tính diện tích phần mặt yên ngựa $z=xy$ nằm trong hình trụ $x^2+y^2\le1$.
+8. Tính diện tích mặt xuyến (torus) tham số hoá bởi $r(u,v)=\big((R+r\cos v)\cos u,\ (R+r\cos v)\sin u,\ r\sin v\big)$ với $0<r<R$ và $0\le u,v\le2\pi$.
+9. Tính diện tích một vòng mặt đinh ốc (helicoid) $r(u,v)=(u\cos v,\ u\sin v,\ v)$ với $0\le u\le1$, $0\le v\le2\pi$.
+10. Tính diện tích phần mặt trụ $x^2+y^2=R^2$ nằm bên trong mặt trụ $x^2+z^2=R^2$.
+11. (Cửa sổ Viviani.) Tính diện tích phần mặt cầu $x^2+y^2+z^2=a^2$ ($a>0$) nằm bên trong mặt trụ $x^2+y^2=ax$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $dS=\sqrt{1+x^2+y^2}\,dA$: $\int_0^{2\pi}\int_0^1\sqrt{1+\rho^2}\,\rho\,d\rho\,d\theta=\dfrac{2\pi(2\sqrt2-1)}{3}$.
+8. $\lVert r_u\times r_v\rVert=r(R+r\cos v)$: $\int_0^{2\pi}\int_0^{2\pi}r(R+r\cos v)\,dv\,du=4\pi^2 Rr$.
+9. $r_u=(\cos v,\sin v,0)$, $r_v=(-u\sin v,u\cos v,1)$, $\lVert r_u\times r_v\rVert=\sqrt{1+u^2}$: $2\pi\int_0^1\sqrt{1+u^2}\,du=\pi\big(\sqrt2+\ln(1+\sqrt2)\big)$.
+10. Tham số trên trụ $x=R\cos\theta$, $y=R\sin\theta$ với $\lvert z\rvert\le R\lvert\sin\theta\rvert$ (hai nửa $\theta\in[-\pi/2,\pi/2]$ và $[\pi/2,3\pi/2]$ đối xứng): $S=4R^2\int_{-\pi/2}^{\pi/2}\cos\theta\,d\theta=8R^2$.
+11. Hai chỏm đối xứng $z>0$ và $z<0$ trên hình tròn $r\le a\cos\theta$ ($\theta\in[-\pi/2,\pi/2]$): $S=2\int_{-\pi/2}^{\pi/2}\int_0^{a\cos\theta}\dfrac{a}{\sqrt{a^2-r^2}}\,r\,dr\,d\theta=4a^2\int_0^{\pi/2}(1-\sin\theta)\,d\theta=2(\pi-2)a^2$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

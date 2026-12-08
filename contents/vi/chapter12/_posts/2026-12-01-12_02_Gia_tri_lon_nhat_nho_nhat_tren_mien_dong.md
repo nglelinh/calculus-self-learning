@@ -115,6 +115,27 @@ Miền $x,y>0$ không đóng, nên phải lập luận thêm: khi $x$ hoặc $y$
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^2+2y^2-2x$ trên đĩa đóng $x^2+y^2\le4$.
+8. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^3+y^3-3xy$ trên hình vuông $[0,2]^2$.
+9. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=xy(1-x-y)$ trên tam giác đóng $x\ge0$, $y\ge0$, $x+y\le1$.
+10. Trong các hình hộp chữ nhật có ba mặt nằm trên ba mặt phẳng toạ độ và một đỉnh nằm trên mặt phẳng $\dfrac xa+\dfrac yb+\dfrac zc=1$ ($a,b,c>0$), tìm thể tích lớn nhất.
+11. Tìm khoảng cách ngắn nhất từ điểm $(0,0,c)$ đến mặt paraboloid $z=x^2+y^2$ theo tham số $c\in\mathbb R$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Bên trong: $(1,0)$, $f=-1$. Trên biên $y^2=4-x^2$: $f=-x^2-2x+8$ với $x\in[-2,2]$, đạt cực đại tại $x=-1$ ($y=\pm\sqrt3$). Lớn nhất $9$ tại $(-1,\pm\sqrt3)$; nhỏ nhất $-1$ tại $(1,0)$.
+8. Điểm tới hạn bên trong: $(1,1)$, $f=-1$. Trên các cạnh $x=0$ hoặc $y=0$: $f\in[0,8]$; trên cạnh $x=2$ (hoặc $y=2$): $f=t^3-6t+8$ có cực tiểu tại $t=\sqrt2$ ($8-4\sqrt2>0$) và cực đại tại $t=2$ ($f(2,2)=4$). Lớn nhất $8$ tại $(2,0)$ và $(0,2)$; nhỏ nhất $-1$ tại $(1,1)$.
+9. Trên cả ba cạnh của tam giác, $f=0$. Bên trong: $f_x=y(1-2x-y)=0$, $f_y=x(1-x-2y)=0$ cho $(1/3,1/3)$ với $f=1/27$. Vậy GTLN là $1/27$, GTNN là $0$.
+10. Tối đa $V=xyz$ với $z=c(1-x/a-y/b)$ trên tam giác $x,y\ge0$, $x/a+y/b\le1$. Trên biên $V=0$; bên trong $x=a/3$, $y=b/3$, $z=c/3$, thể tích lớn nhất $V_{\max}=\dfrac{abc}{27}$.
+11. Bình phương khoảng cách là $D(r)=r^2+(r^2-c)^2$ với $r^2=x^2+y^2\ge0$. Nếu $c\le\tfrac12$, nhỏ nhất tại $r=0$, khoảng cách $\lvert c\rvert$; nếu $c>\tfrac12$, nhỏ nhất tại $r^2=c-\tfrac12$, khoảng cách $\sqrt{c-\tfrac14}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

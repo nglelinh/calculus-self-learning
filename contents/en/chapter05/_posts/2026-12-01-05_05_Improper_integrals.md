@@ -166,6 +166,29 @@ Setting the kinetic energy $\tfrac12mv^2=W$ and using $g=GM/R^2$: $v=\sqrt{2gR}=
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate $\displaystyle\int_0^\infty \frac{dx}{(1+x^2)^2}$ and $\displaystyle\int_0^1 \ln x\,dx$.
+8. Determine whether $\displaystyle\int_0^\infty \frac{\sin^2 x}{x^2}\,dx$ converges.
+9. Find all $\alpha\in\mathbb{R}$ for which $\displaystyle\int_0^1 \frac{dx}{x^\alpha (1-x)^{1-\alpha}}$ converges.
+10. Show that $\displaystyle\int_1^\infty \frac{\sin x}{x}\,dx$ converges conditionally, but not absolutely.
+11. Compute the Cauchy principal value of $\displaystyle\int_{-1}^2 \frac{dx}{x}$ and explain why the ordinary improper integral diverges.
+12. Evaluate $\displaystyle\int_0^\infty e^{-ax}\cos(bx)\,dx$ for $a>0$, $b\in\mathbb{R}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. (a) $\left[\dfrac{x}{2(1+x^2)}+\dfrac{1}{2}\arctan x\right]_0^\infty = \dfrac{\pi}{4}$. (b) $\lim_{\varepsilon\to 0^+}[x\ln x - x]_\varepsilon^1 = -1$.
+8. At $x=0$, $\lim_{x\to 0}\dfrac{\sin^2 x}{x^2}=1$ (removable singularity). On $[1,\infty)$, $0\le\dfrac{\sin^2 x}{x^2}\le\dfrac{1}{x^2}$, so it converges.
+9. At $x=0^+$ we need $\alpha<1$; at $x=1^-$ we need $1-\alpha<1 \iff \alpha>0$. Thus it converges if and only if $0<\alpha<1$.
+10. Integration by parts gives $\int_1^B\dfrac{\sin x}{x}\,dx = \left[-\dfrac{\cos x}{x}\right]_1^B - \int_1^B\dfrac{\cos x}{x^2}\,dx$, which converges as $B\to\infty$. Meanwhile $\int_{k\pi}^{(k+1)\pi}\dfrac{\lvert\sin x\rvert}{x}\,dx \ge \dfrac{2}{(k+1)\pi}$, so absolute convergence fails.
+11. The ordinary integral diverges since $\int_0^2\dfrac{dx}{x}=\infty$. Cauchy principal value: $\lim_{\varepsilon\to 0^+}\left(\int_{-1}^{-\varepsilon}\dfrac{dx}{x}+\int_{\varepsilon}^2\dfrac{dx}{x}\right)=\ln 2$.
+12. Integrating by parts twice yields $\dfrac{a}{a^2+b^2}$ since $a>0$ kills the upper limit.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

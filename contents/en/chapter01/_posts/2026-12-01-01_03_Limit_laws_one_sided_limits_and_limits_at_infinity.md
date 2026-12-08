@@ -153,6 +153,29 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Evaluate $\lim_{x\to +\infty}\left(\sqrt{x^2 + 3x} - x\right)$.
+8. Evaluate $\lim_{x\to -\infty}\dfrac{2x + \sqrt{x^2 + 1}}{3x - 1}$.
+9. Evaluate $\lim_{x\to 1}\left(\dfrac{1}{x - 1} - \dfrac{3}{x^3 - 1}\right)$.
+10. Use the squeeze theorem to evaluate $\lim_{x\to +\infty}\dfrac{x + \cos x}{x - \sin x}$.
+11. Find the one-sided limits $\lim_{x\to 2^+} e^{1/(x - 2)}$ and $\lim_{x\to 2^-} e^{1/(x - 2)}$.
+12. Find all vertical and horizontal asymptotes of $f(x) = \dfrac{\sqrt{4x^2 + 1}}{x - 1}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Multiply by the conjugate: $\dfrac{3x}{\sqrt{x^2 + 3x} + x} = \dfrac{3}{\sqrt{1 + 3/x} + 1} \to \dfrac{3}{2}$.
+8. For $x < 0$, $\sqrt{x^2 + 1} = -x\sqrt{1 + 1/x^2}$. Divide numerator and denominator by $x$: $\dfrac{2 - \sqrt{1 + 1/x^2}}{3 - 1/x} \to \dfrac{2 - 1}{3} = \dfrac{1}{3}$.
+9. Combine fractions: $\dfrac{x^2 + x - 2}{x^3 - 1} = \dfrac{(x - 1)(x + 2)}{(x - 1)(x^2 + x + 1)} \to \dfrac{3}{3} = 1$.
+10. For $x > 1$, $\dfrac{x - 1}{x + 1} \le \dfrac{x + \cos x}{x - \sin x} \le \dfrac{x + 1}{x - 1}$. Both bounds tend to $1$, so the limit is $1$.
+11. As $x \to 2^+$, $\tfrac{1}{x-2} \to +\infty \implies e^{1/(x-2)} \to +\infty$. As $x \to 2^-$, $\tfrac{1}{x-2} \to -\infty \implies e^{1/(x-2)} \to 0$.
+12. Vertical asymptote $x = 1$. As $x \to +\infty$, $f(x) \to 2$; as $x \to -\infty$, $f(x) \to -2$. Thus there are two horizontal asymptotes $y = 2$ and $y = -2$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

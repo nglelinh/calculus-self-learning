@@ -128,6 +128,29 @@ Theo định lý 2, $a_n\to L$ với $L=\sqrt{2+L}$, tức $L^2-L-2=0$, $L=2$ (l
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\lim_{n\to\infty}\left(\sqrt{n^2+3n+1}-\sqrt{n^2-n+2}\right)$ và $\displaystyle\lim_{n\to\infty}\sqrt[n]{3^n+5^n}$.
+8. Tính $\displaystyle\lim_{n\to\infty}\left(\frac{n+3}{n-1}\right)^{2n+1}$.
+9. Dùng định lý kẹp tính $\displaystyle\lim_{n\to\infty}\left(\frac{1}{\sqrt{n^2+1}}+\frac{1}{\sqrt{n^2+2}}+\dots+\frac{1}{\sqrt{n^2+n}}\right)$.
+10. Cho $y_n = \left(1+\dfrac{1}{n}\right)^n$. Bằng khai triển nhị thức Newton, chứng minh $(y_n)$ tăng và bị chặn trên bởi $3$.
+11. Cho $a_1 > 0$ và $a_{n+1} = \dfrac{a_n}{1+a_n}$ với mọi $n\ge 1$. Chứng minh $a_n\to 0$ (gợi ý: xét $b_n=\dfrac{1}{a_n}$).
+12. (Định lý Stolz–Cesàro cho trung bình cộng) Giả sử $\displaystyle\lim_{n\to\infty} a_n = L$. Chứng minh $\displaystyle\lim_{n\to\infty}\frac{a_1+a_2+\dots+a_n}{n} = L$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. (a) Nhân lượng liên hợp: $\dfrac{4n-1}{\sqrt{n^2+3n+1}+\sqrt{n^2-n+2}}\to \dfrac{4}{2}=2$. (b) Kẹp: $5\le \sqrt[n]{3^n+5^n}\le 5\sqrt[n]{2}\to 5$.
+8. Viết $\left(1+\dfrac{4}{n-1}\right)^{2n+1} = \left[\left(1+\dfrac{4}{n-1}\right)^{(n-1)/4}\right]^{\frac{4(2n+1)}{n-1}} \to e^8$.
+9. Ta có $\dfrac{n}{\sqrt{n^2+n}} \le S_n \le \dfrac{n}{\sqrt{n^2+1}}$. Hai biên đều tiến về $1$, nên $S_n\to 1$.
+10. $y_n = 1+1+\sum_{k=2}^n \dfrac{1}{k!}\left(1-\dfrac{1}{n}\right)\cdots\left(1-\dfrac{k-1}{n}\right)$. Khi $n$ tăng, số số hạng tăng và mỗi thừa số tăng, nên $(y_n)$ tăng; hơn nữa $y_n \le 2+\sum_{k=2}^n \dfrac{1}{2^{k-1}} < 3$.
+11. $b_{n+1}=\dfrac{1}{a_n}+1=b_n+1$, suy ra $b_n=\dfrac{1}{a_1}+n-1$, nên $a_n=\dfrac{1}{\frac{1}{a_1}+n-1}\to 0$.
+12. Với mọi $\varepsilon>0$, chọn $N$ sao cho $\lvert a_k-L\rvert<\varepsilon/2$ với $k>N$. Khi đó $\left\lvert\dfrac{1}{n}\sum_{k=1}^n a_k - L\right\rvert \le \dfrac{1}{n}\sum_{k=1}^N\lvert a_k-L\rvert + \dfrac{\varepsilon}{2} < \varepsilon$ với $n$ đủ lớn.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

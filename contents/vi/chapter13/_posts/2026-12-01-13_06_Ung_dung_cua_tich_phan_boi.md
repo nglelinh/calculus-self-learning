@@ -114,6 +114,27 @@ Hệ quả: $\Gamma(\tfrac12)=\sqrt\pi$ (bài 05_06), và mật độ chuẩn ha
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tìm khối lượng và trọng tâm $(\bar x,\bar y)$ của bản phẳng $0\le x\le1$, $0\le y\le1-x^2$ với mật độ $\rho(x,y)=y$.
+8. Tính mômen quán tính $I_z$ quanh trục đối xứng của hình trụ đặc đồng chất bán kính $R$, chiều cao $h$, khối lượng $M$.
+9. Tìm trọng tâm của nửa quả cầu đặc đồng chất $x^2+y^2+z^2\le R^2$, $z\ge0$.
+10. Tính mômen quán tính $I_z$ quanh một đường kính của quả cầu đặc đồng chất bán kính $R$, khối lượng $M$.
+11. Cho $(X,Y)$ phân bố đều trên tam giác $x,y\ge0$, $x+y\le1$. Tính kỳ vọng $E[XY]$ và hiệp phương sai $\operatorname{Cov}(X,Y)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $m=\int_0^1\tfrac{(1-x^2)^2}{2}\,dx=\dfrac{4}{15}$; $\bar x=\dfrac{1}{m}\int_0^1 x\tfrac{(1-x^2)^2}{2}\,dx=\dfrac{5}{16}$; $\bar y=\dfrac{1}{m}\int_0^1\tfrac{(1-x^2)^3}{3}\,dx=\dfrac{4}{7}$.
+8. $I_z=\dfrac{M}{\pi R^2 h}\int_0^h\int_0^{2\pi}\int_0^R r^3\,dr\,d\theta\,dz=\dfrac12 MR^2$.
+9. Theo đối xứng $\bar x=\bar y=0$; $V=\tfrac23\pi R^3$ và $\bar z=\dfrac{1}{V}\int_0^{2\pi}\int_0^{\pi/2}\int_0^R\rho^3\cos\varphi\sin\varphi\,d\rho\,d\varphi\,d\theta=\dfrac{3R}{8}$.
+10. Khoảng cách bình phương tới trục $z$ là $x^2+y^2=\rho^2\sin^2\varphi$: $I_z=\dfrac{M}{\frac43\pi R^3}\cdot2\pi\int_0^\pi\sin^3\varphi\,d\varphi\int_0^R\rho^4\,d\rho=\dfrac25 MR^2$.
+11. Mật độ $p(x,y)=2$ trên tam giác: $E[X]=E[Y]=\tfrac13$, $E[XY]=\int_0^1\int_0^{1-x}2xy\,dy\,dx=\dfrac{1}{12}$, nên $\operatorname{Cov}(X,Y)=\dfrac{1}{12}-\dfrac19=-\dfrac{1}{36}$.
+{: start="7"}
+
+</details>
+
 ## Bài tập tổng hợp Demidovich (Chương 13)
 
 Tuyển chọn $10$ bài tập Tích phân bội hai & bội ba từ Demidovich (Chương 7, §1–§4):

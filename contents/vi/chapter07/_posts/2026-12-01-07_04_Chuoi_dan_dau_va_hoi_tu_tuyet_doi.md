@@ -135,6 +135,29 @@ Sự khác biệt giữa hai loại hội tụ rất sâu sắc: bài 07_05 cho 
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Xét hội tụ tuyệt đối, bán hội tụ hay phân kỳ: $\displaystyle\sum_{n=1}^\infty (-1)^n \frac{n}{n^2+1}$ và $\displaystyle\sum_{n=1}^\infty \frac{\cos(n\alpha)}{n^2}$ ($\alpha\in\mathbb{R}$).
+8. Với giá trị nào của $p>0$ thì chuỗi $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n^p}$ hội tụ tuyệt đối, bán hội tụ?
+9. Cần lấy ít nhất bao nhiêu số hạng đầu của $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n!}$ để sai số xấp xỉ tổng nhỏ hơn $10^{-4}$?
+10. Xét sự hội tụ (tuyệt đối hay bán hội tụ) của chuỗi $\displaystyle\sum_{n=2}^\infty \frac{(-1)^n}{n + (-1)^n}$.
+11. Chứng minh nếu $\sum a_n$ hội tụ tuyệt đối và $(b_n)$ là dãy bị chặn thì $\sum a_n b_n$ hội tụ tuyệt đối.
+12. (Tiêu chuẩn Dirichlet) Chứng minh chuỗi $\displaystyle\sum_{n=1}^\infty \frac{\sin n}{n}$ hội tụ (gợi ý: chứng minh tổng riêng $S_n=\sum_{k=1}^n \sin k$ bị chặn rồi dùng phép biến đổi Abel).
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. (a) Bán hội tụ: $b_n=\dfrac{n}{n^2+1}$ giảm về $0$ nên hội tụ theo Leibniz, nhưng $\sum \dfrac{n}{n^2+1}$ phân kỳ. (b) Hội tụ tuyệt đối vì $\left\lvert\dfrac{\cos(n\alpha)}{n^2}\right\rvert\le \dfrac{1}{n^2}$.
+8. Hội tụ tuyệt đối khi $p>1$; bán hội tụ khi $0<p\le 1$.
+9. Sai số $\lvert R_N\rvert \le \dfrac{1}{(N+1)!}<10^{-4} \iff (N+1)!>10000$. Vì $7!=5040$, $8!=40320$, cần $N\ge 7$.
+10. Viết $\dfrac{(-1)^n}{n+(-1)^n} = \dfrac{(-1)^n}{n} - \dfrac{1}{n(n+(-1)^n)}$; hiệu của hai chuỗi hội tụ nên chuỗi hội tụ, và vì trị tuyệt đối tương đương $\dfrac{1}{n}$ nên chuỗi bán hội tụ.
+11. Với $\lvert b_n\rvert \le M$, ta có $\lvert a_n b_n\rvert \le M\lvert a_n\rvert$, nên hội tụ tuyệt đối theo tiêu chuẩn so sánh.
+12. $S_n=\sum_{k=1}^n \sin k = \dfrac{\cos(1/2)-\cos(n+1/2)}{2\sin(1/2)}$ bị chặn. Biến đổi Abel: $\sum_{n=1}^N \dfrac{\sin n}{n} = \dfrac{S_N}{N} + \sum_{n=1}^{N-1} S_n\left(\dfrac{1}{n}-\dfrac{1}{n+1}\right)$, vế phải hội tụ tuyệt đối khi $N\to\infty$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

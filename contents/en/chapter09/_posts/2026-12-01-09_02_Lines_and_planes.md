@@ -132,6 +132,29 @@ $$\operatorname{dist}=\frac{|ax_1+by_1+cz_1-d|}{\sqrt{a^2+b^2+c^2}}.$$
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find the equation of the plane passing through $M_0(1, -2, 3)$ and containing the line $\dfrac{x - 1}{2} = \dfrac{y + 1}{-1} = \dfrac{z - 2}{4}$.
+8. Find the intersection of the line $\dfrac{x - 2}{1} = \dfrac{y + 1}{-2} = \dfrac{z - 1}{3}$ and the plane $2x + y - z + 3 = 0$.
+9. Find the distance between the parallel planes $2x - 2y + z - 5 = 0$ and $2x - 2y + z + 7 = 0$.
+10. Find the distance from $P(1, 2, -1)$ to the line $\mathbf{r}(t) = (0, 1, 2) + t(1, -1, 2)$.
+11. Find the distance between the skew lines $d_1: \dfrac{x - 1}{2} = \dfrac{y}{1} = \dfrac{z + 1}{-1}$ and $d_2: \dfrac{x + 1}{1} = \dfrac{y - 2}{-1} = \dfrac{z}{2}$.
+12. Find parametric equations for the orthogonal projection of the line $\dfrac{x - 1}{1} = \dfrac{y + 1}{2} = \dfrac{z}{1}$ onto the plane $x + y + z - 3 = 0$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Take $A(1, -1, 2)$ and $\mathbf{u} = (2, -1, 4)$ on the line; $\mathbf{n} = \mathbf{u}\times\vec{AM_0} = (3, -2, -2) \implies 3x - 2y - 2z - 1 = 0$.
+8. Substituting $x = 2+t$, $y = -1-2t$, $z = 1+3t$ gives $5 - 3t = 0 \implies t = \frac{5}{3}$, point $\left(\frac{11}{3}, -\frac{13}{3}, 6\right)$.
+9. $d = \frac{\lvert 7 - (-5)\rvert}{\sqrt{2^2 + (-2)^2 + 1^2}} = \frac{12}{3} = 4$.
+10. With $A(0, 1, 2)$ and $\mathbf{u} = (1, -1, 2)$, $\vec{AP}\times\mathbf{u} = (-1, -5, -2) \implies d = \frac{\sqrt{30}}{\sqrt{6}} = \sqrt{5}$.
+11. $\vec{A_1A_2} = (-2, 2, 1)$ and $\mathbf{u}_1\times\mathbf{u}_2 = (1, -5, -3) \implies d = \frac{\lvert (\mathbf{u}_1\times\mathbf{u}_2)\cdot\vec{A_1A_2}\rvert}{\lVert\mathbf{u}_1\times\mathbf{u}_2\rVert} = \frac{15}{\sqrt{35}} = \frac{3\sqrt{35}}{7}$.
+12. The auxiliary plane containing the line and perpendicular to $x+y+z-3=0$ has normal $(1,2,1)\times(1,1,1) = (1, 0, -1)$ through $(1, -1, 0)$, giving $x - z - 1 = 0$. Intersecting the two planes yields $\mathbf{r}(t) = (1, 2, 0) + t(1, -2, 1)$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

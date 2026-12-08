@@ -132,6 +132,30 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate $\displaystyle\int x^2 e^{-x}\,dx$ and $\displaystyle\int x\arctan x\,dx$.
+8. Evaluate $\displaystyle\int \arcsin x\,dx$ and $\displaystyle\int \ln(x^2+1)\,dx$.
+9. Evaluate $\displaystyle\int \sin(\ln x)\,dx$ ($x>0$).
+10. Derive a reduction formula for $I_n = \displaystyle\int \frac{dx}{(x^2+1)^n}$ ($n\ge 1$) using integration by parts, and use it to compute $I_2$.
+11. Evaluate $\displaystyle\int_0^1 x^3\sqrt{1-x^2}\,dx$.
+12. Suppose $f$ has a continuous second derivative on $[a,b]$. Prove that:
+$$\int_a^b (x-a)(b-x)f''(x)\,dx = (b-a)\big(f(a)+f(b)\big) - 2\int_a^b f(x)\,dx.$$
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. (a) $-(x^2+2x+2)e^{-x}+C$. (b) Set $u=\arctan x$, $dv=x\,dx$ (choose $v=\frac{x^2+1}{2}$): $\dfrac{x^2+1}{2}\arctan x - \dfrac{x}{2} + C$.
+8. (a) $x\arcsin x + \sqrt{1-x^2} + C$. (b) $x\ln(x^2+1) - 2x + 2\arctan x + C$.
+9. Integrate by parts twice (cyclic form): $\dfrac{x}{2}\big(\sin(\ln x)-\cos(\ln x)\big) + C$.
+10. With $u=\dfrac{1}{(x^2+1)^n}$, $dv=dx$: $I_n = \dfrac{x}{(x^2+1)^n} + 2n(I_n - I_{n+1})$, giving $I_{n+1} = \dfrac{x}{2n(x^2+1)^n} + \dfrac{2n-1}{2n}I_n$. For $n=1$: $I_2 = \dfrac{x}{2(x^2+1)} + \dfrac{1}{2}\arctan x + C$.
+11. Set $u=x^2$, $dv=x\sqrt{1-x^2}\,dx$: $\left[-\dfrac{x^2}{3}(1-x^2)^{3/2}\right]_0^1 + \dfrac{2}{3}\int_0^1 x(1-x^2)^{3/2}\,dx = \dfrac{2}{15}$.
+12. First IBP with $u=(x-a)(b-x)$, $dv=f''(x)\,dx$ (boundary terms vanish) yields $\int_a^b(2x-a-b)f'(x)\,dx$. Second IBP with $u=2x-a-b$, $dv=f'(x)\,dx$ yields $(b-a)(f(a)+f(b)) - 2\int_a^b f(x)\,dx$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: Reduction Formulas for $\int \tan^m x\,dx$
 
 In Demidovich (Ch. 4, Sec. 7, Example 5 & Sec. 11), powers of $\tan x$ are reduced via $\tan^2 x = \sec^2 x - 1$, while $I_n = \int \dfrac{dx}{(x^2 + a^2)^n}$ uses integration by parts.

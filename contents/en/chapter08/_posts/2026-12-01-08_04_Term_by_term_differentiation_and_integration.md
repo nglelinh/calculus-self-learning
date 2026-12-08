@@ -135,6 +135,29 @@ Put $x=-\tfrac12$ into $\ln(1+x)$ and change sign: $\sum_{n\ge1}\dfrac1{n2^n}=-\
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Starting from $\dfrac{1}{\sqrt{1 - t^2}} = \displaystyle\sum_{k=0}^{\infty} \frac{(2k)!}{4^k (k!)^2}\,t^{2k}$ ($\lvert t\rvert < 1$), find the Maclaurin series of $\arcsin x$.
+8. Sum $\displaystyle\sum_{n=1}^{\infty} n^2 x^n$ for $\lvert x\rvert < 1$ via term-by-term differentiation.
+9. Evaluate $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n \cdot 2^n}$ and $\displaystyle\sum_{n=0}^{\infty} \frac{1}{(2n+1)\,3^{2n+1}}$.
+10. Approximate $\displaystyle\int_0^{1/2} \frac{\ln(1+x)}{x}\,dx$ to within $10^{-3}$ by term-by-term integration.
+11. Find the power series of $\displaystyle\int_0^x \frac{\sin t}{t}\,dt$ and estimate $\displaystyle\int_0^1 \frac{\sin t}{t}\,dt$ using the first $3$ terms.
+12. Verify that the Bessel function $J_0(x) = \displaystyle\sum_{k=0}^{\infty} \frac{(-1)^k}{(k!)^2}\left(\frac{x}{2}\right)^{2k}$ satisfies $x^2 y'' + x y' + x^2 y = 0$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Integrate term-by-term from $0$ to $x$: $\arcsin x = \sum_{k=0}^\infty \frac{(2k)!}{4^k (k!)^2 (2k+1)} x^{2k+1} = x + \frac{x^3}{6} + \frac{3x^5}{40} + \cdots$
+8. Differentiating $\sum_{n=1}^\infty n x^n = \frac{x}{(1-x)^2}$ and multiplying by $x$ yields $\sum_{n=1}^\infty n^2 x^n = \frac{x(1+x)}{(1-x)^3}$.
+9. First sum is $\ln(1+x)$ at $x = \frac{1}{2}$, i.e. $\ln\frac{3}{2}$. Second sum is $\frac{1}{2}\ln\frac{1+x}{1-x}$ at $x = \frac{1}{3}$, i.e. $\frac{1}{2}\ln 2$.
+10. $\int_0^{1/2} \frac{\ln(1+x)}{x}\,dx = \sum_{n=1}^\infty \frac{(-1)^{n-1}}{n^2 2^n}$. Since the $6$th term is $\frac{1}{36\cdot 64} \approx 4.3\times 10^{-4} < 10^{-3}$, the first $5$ terms give $\approx 0.4487$.
+11. $\sum_{k=0}^\infty \frac{(-1)^k x^{2k+1}}{(2k+1)(2k+1)!}$; at $x=1$, the first $3$ terms give $1 - \frac{1}{18} + \frac{1}{600} \approx 0.9461$.
+12. Differentiate term-by-term: $x^2 J_0'' + x J_0' = \sum_{k=1}^\infty \frac{(-1)^k (2k)^2}{(k!)^2 2^{2k}} x^{2k} = \sum_{k=1}^\infty \frac{(-1)^k}{((k-1)!)^2 2^{2k-2}} x^{2k} = -x^2 J_0(x)$ via $m = k - 1$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

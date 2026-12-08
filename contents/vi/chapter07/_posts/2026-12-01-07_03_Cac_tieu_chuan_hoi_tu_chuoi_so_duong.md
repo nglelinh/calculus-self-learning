@@ -150,6 +150,29 @@ Với chuỗi $p$, $\tfrac{a_{n+1}}{a_n}=\left(\tfrac n{n+1}\right)^p\to1$ với
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Xét hội tụ bằng tiêu chuẩn so sánh giới hạn: $\displaystyle\sum_{n=1}^\infty \sin\frac{1}{n^2}$ và $\displaystyle\sum_{n=1}^\infty \frac{\sqrt{n+1}-\sqrt{n}}{n}$.
+8. Xét hội tụ bằng tiêu chuẩn căn Cauchy: $\displaystyle\sum_{n=1}^\infty \left(\frac{n}{2n+1}\right)^n$ và $\displaystyle\sum_{n=1}^\infty \left(1+\frac{1}{n}\right)^{-n^2}$.
+9. Xét sự hội tụ của chuỗi $\displaystyle\sum_{n=1}^\infty \frac{n!}{n^n}$ bằng tiêu chuẩn D'Alembert.
+10. Tìm điều kiện của $p\in\mathbb{R}$ để chuỗi $\displaystyle\sum_{n=3}^\infty \frac{1}{n\ln n(\ln\ln n)^p}$ hội tụ.
+11. Xét sự hội tụ của chuỗi $\displaystyle\sum_{n=1}^\infty \frac{1\cdot 3\cdot 5\cdots(2n-1)}{2\cdot 4\cdot 6\cdots(2n)}\cdot\frac{1}{2n+1}$.
+12. Cho $\sum a_n$ ($a_n>0$) hội tụ. Chứng minh $\displaystyle\sum \frac{a_n}{1+a_n}$ và $\displaystyle\sum \frac{\sqrt{a_n}}{n}$ cũng hội tụ.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. (a) $\sin(1/n^2)\sim 1/n^2$, hội tụ. (b) $\dfrac{\sqrt{n+1}-\sqrt{n}}{n}=\dfrac{1}{n(\sqrt{n+1}+\sqrt{n})}\sim \dfrac{1}{2n^{3/2}}$, hội tụ.
+8. (a) $\sqrt[n]{a_n}=\dfrac{n}{2n+1}\to \dfrac{1}{2}<1$, hội tụ. (b) $\sqrt[n]{a_n}=\left(1+\dfrac{1}{n}\right)^{-n}\to e^{-1}<1$, hội tụ.
+9. $\dfrac{a_{n+1}}{a_n}=\left(\dfrac{n}{n+1}\right)^n \to \dfrac{1}{e} < 1$, nên chuỗi hội tụ.
+10. Dùng tiêu chuẩn tích phân với $u=\ln\ln x$: hội tụ khi và chỉ khi $p>1$.
+11. $\dfrac{a_n}{a_{n+1}}=\dfrac{(2n+2)(2n+3)}{(2n+1)^2}$, nên $n\left(\dfrac{a_n}{a_{n+1}}-1\right)\to \dfrac{3}{2}>1$; theo tiêu chuẩn Raabe chuỗi hội tụ.
+12. (a) $\dfrac{a_n}{1+a_n}\le a_n$, hội tụ. (b) $\dfrac{\sqrt{a_n}}{n}\le \dfrac{1}{2}\left(a_n+\dfrac{1}{n^2}\right)$, mà cả $\sum a_n$ và $\sum\dfrac{1}{n^2}$ đều hội tụ nên $\sum\dfrac{\sqrt{a_n}}{n}$ hội tụ.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Tiêu chuẩn Raabe khi D'Alembert cho kết quả $1$
 
 Khi tiêu chuẩn tỉ số D'Alembert $\lim \dfrac{a_{n+1}}{a_n} = 1$ (bất phân), Demidovich (Chương 8, §1) dùng **tiêu chuẩn Raabe**: tính $R = \lim_{n\to\infty} n\left(\dfrac{a_n}{a_{n+1}} - 1\right)$. Nếu $R > 1$ thì chuỗi **hội tụ**; nếu $R < 1$ thì **phân kỳ**.

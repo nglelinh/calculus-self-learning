@@ -118,6 +118,27 @@ Multiply by $\Delta x_i$ and add: the double Riemann sum differs from $\sum_iF(x
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Evaluate $\iint_{[0,1]\times[1,2]}\dfrac{x}{(x^2+y)^2}\,dA$ by choosing a convenient order of integration.
+8. Evaluate $\iint_{[0,\pi/2]^2}\cos(x+y)\,dA$.
+9. Evaluate $\iint_{[1,2]\times[1,3]}\dfrac{dA}{(x+y)^2}$.
+10. Evaluate $\iint_{[0,1]^2}\dfrac{x^2}{1+y^2}\,dA$.
+11. By writing $\dfrac{x-1}{\ln x}=\int_0^1 x^y\,dy$ for $x\in(0,1)$ and applying Fubini's theorem, evaluate $\int_0^1\dfrac{x-1}{\ln x}\,dx$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. Integrate with respect to $x$ first: $\int_1^2\big[-\tfrac1{2(x^2+y)}\big]_0^1\,dy=\tfrac12\int_1^2\big(\tfrac1y-\tfrac1{y+1}\big)\,dy=\tfrac12\ln\tfrac43$.
+8. $\int_0^{\pi/2}\big[\sin(x+y)\big]_0^{\pi/2}\,dx=\int_0^{\pi/2}(\cos x-\sin x)\,dx=0$.
+9. $\int_1^2\big(\tfrac1{x+1}-\tfrac1{x+3}\big)\,dx=\ln\tfrac32-\ln\tfrac54=\ln\tfrac65$.
+10. Factor the integral: $\big(\int_0^1 x^2\,dx\big)\big(\int_0^1\tfrac{dy}{1+y^2}\big)=\tfrac13\cdot\tfrac\pi4=\tfrac\pi{12}$.
+11. Since $x^y>0$, Fubini's theorem gives $\int_0^1\int_0^1 x^y\,dy\,dx=\int_0^1\int_0^1 x^y\,dx\,dy=\int_0^1\tfrac{1}{y+1}\,dy=\ln2$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

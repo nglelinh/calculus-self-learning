@@ -151,6 +151,29 @@ Kiểm tra với ví dụ 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\i
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Một sợi dây xích dài $10\text{ m}$ có khối lượng riêng tuyến tính $4\text{ kg/m}$ treo thẳng đứng từ mép mái nhà. Tính công kéo toàn bộ dây xích lên mái (lấy $g=9.8\text{ m/s}^2$).
+8. Một bể hình nón ngược đỉnh hướng xuống, bán kính miệng $R=3\text{ m}$, chiều cao $H=6\text{ m}$, chứa đầy nước ($\rho=1000\text{ kg/m}^3$). Tính công bơm toàn bộ nước lên miệng bể.
+9. Tính khối lượng và khối tâm của thanh nằm trên $[0,\pi]$ có mật độ $\rho(x)=1+\sin x$.
+10. Tìm trọng tâm của miền phẳng đồng chất giới hạn bởi $y=x^2$ và $y=\sqrt{x}$ ($0\le x\le 1$).
+11. Tìm trọng tâm của nửa đường tròn mảnh đồng chất $x^2+y^2=R^2$, $y\ge 0$.
+12. Áp dụng định lý Pappus–Guldinus về diện tích mặt tròn xoay để tính diện tích mặt hình xuyến tạo bởi quay đường tròn $(x-R)^2+y^2=r^2$ ($0<r<R$) quanh trục $Oy$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $W=\int_0^{10} 4g\,x\,dx = 200g = 1960\text{ J}$.
+8. Tại độ cao $y\in[0,6]$ từ đỉnh, bán kính $r=\dfrac{y}{2}$, quãng đường nâng $6-y$: $W=\rho g\pi\int_0^6\dfrac{y^2}{4}(6-y)\,dy = 27\pi\rho g \approx 8.31\times 10^5\text{ J}$.
+9. $M=\int_0^\pi(1+\sin x)\,dx = \pi+2$; $\int_0^\pi x(1+\sin x)\,dx = \dfrac{\pi^2}{2}+\pi$. Vậy $\bar{x}=\dfrac{\pi^2+2\pi}{2(\pi+2)}$.
+10. Diện tích $A=\dfrac{1}{3}$. $\bar{x}=3\int_0^1 x(\sqrt{x}-x^2)\,dx = \dfrac{9}{20}$; theo đối xứng qua $y=x$, $\bar{y}=\dfrac{9}{20}$.
+11. $\bar{x}=0$. Độ dài $L=\pi R$, $\bar{y}=\dfrac{1}{\pi R}\int_0^\pi (R\sin t)R\,dt = \dfrac{2R}{\pi}$.
+12. Chu vi $L=2\pi r$, trọng tâm $(R,0)$ đi quãng đường $2\pi R$, nên $S=(2\pi r)(2\pi R)=4\pi^2 Rr$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

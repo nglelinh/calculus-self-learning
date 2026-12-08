@@ -157,6 +157,29 @@ Giả sử giới hạn là $L$. Chọn $\varepsilon=1$. Với mọi $\delta>0$,
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Dùng định nghĩa $\varepsilon$–$\delta$ chứng minh $\lim_{x\to 3}(x^2 - 4x + 5) = 2$.
+8. Dùng định nghĩa $\varepsilon$–$\delta$ chứng minh $\lim_{x\to 1}\dfrac{x}{x + 1} = \dfrac{1}{2}$.
+9. Tìm một giá trị $\delta > 0$ cụ thể ứng với $\varepsilon = 0{,}01$ cho giới hạn $\lim_{x\to 2} x^3 = 8$.
+10. Dùng định nghĩa $\varepsilon$–$\delta$ chứng minh $\lim_{x\to 0} x\sin\dfrac{1}{x} = 0$.
+11. Cho $f(x) = 1$ nếu $x > 0$ và $f(x) = 0$ nếu $x \le 0$. Chứng minh trực tiếp bằng định nghĩa $\varepsilon$–$\delta$ rằng $\lim_{x\to 0} f(x)$ không tồn tại.
+12. Chứng minh tính bị chặn địa phương: nếu $\lim_{x\to a} f(x) = L$ hữu hạn thì tồn tại $\delta > 0$ và $M > 0$ sao cho $\lvert f(x)\rvert \le M$ với mọi $0 < \lvert x - a\rvert < \delta$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $\lvert (x^2 - 4x + 5) - 2\rvert = \lvert x - 3\rvert\,\lvert x - 1\rvert$. Nếu $\lvert x - 3\rvert < 1$ thì $2 < x < 4$ nên $\lvert x - 1\rvert < 3$. Chọn $\delta = \min(1, \varepsilon/3)$.
+8. $\left\lvert\dfrac{x}{x+1} - \dfrac{1}{2}\right\rvert = \dfrac{\lvert x - 1\rvert}{2\lvert x + 1\rvert}$. Nếu $\lvert x - 1\rvert < 1$ thì $x > 0$ nên $\lvert x + 1\rvert > 1$. Chọn $\delta = \min(1, 2\varepsilon)$.
+9. $\lvert x^3 - 8\rvert = \lvert x - 2\rvert\,\lvert x^2 + 2x + 4\rvert$. Khi $\lvert x - 2\rvert < 1$ thì $1 < x < 3$ nên $x^2 + 2x + 4 < 19$. Chọn $\delta = \dfrac{0{,}01}{19} = \dfrac{1}{1900} \approx 5{,}26\cdot 10^{-4}$.
+10. $\left\lvert x\sin\dfrac{1}{x} - 0\right\rvert \le \lvert x\rvert$. Với mọi $\varepsilon > 0$, chọn $\delta = \varepsilon$.
+11. Giả sử giới hạn bằng $L$. Chọn $\varepsilon = \tfrac{1}{2}$. Với mọi $\delta > 0$, lấy $x_1 = \tfrac{\delta}{2} > 0$ ($f(x_1) = 1$) và $x_2 = -\tfrac{\delta}{2} < 0$ ($f(x_2) = 0$). Ta có $1 = \lvert 1 - 0\rvert \le \lvert 1 - L\rvert + \lvert L - 0\rvert$, nên ít nhất một trong hai hiệu $\ge \tfrac{1}{2}$, mâu thuẫn.
+12. Áp dụng định nghĩa với $\varepsilon = 1$: tồn tại $\delta > 0$ để $\lvert f(x) - L\rvert < 1$ khi $0 < \lvert x - a\rvert < \delta$. Theo bất đẳng thức tam giác, $\lvert f(x)\rvert < \lvert L\rvert + 1 = M$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

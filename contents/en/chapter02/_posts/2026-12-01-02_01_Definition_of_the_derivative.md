@@ -140,6 +140,29 @@ Deep learning libraries use central differences to double-check gradients comput
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Use the definition of the derivative to compute $f\'(x)$ for $f(x) = \sqrt{2x + 1}$ ($x > -\dfrac{1}{2}$).
+8. Check continuity and differentiability at $x = 0$ for $f(x) = \lvert x\rvert(x - 1)$.
+9. Find $a, b$ so that $f(x) = \begin{cases} x^2 + 1, & x \le 1 \\ ax + b, & x > 1 \end{cases}$ is differentiable at $x = 1$.
+10. Find the angle between the curves $y = x^2$ and $y = x^3$ at their points of intersection.
+11. Let $f(x) = \lvert x\rvert^3$. Prove that $f$ is differentiable on all of $\mathbb{R}$, find $f\'(x)$, and compute $f\'\'(0)$.
+12. Prove directly from the definition: if $f$ is an even differentiable function on $\mathbb{R}$, then $f\'$ is odd; if $f$ is odd and differentiable on $\mathbb{R}$, then $f\'$ is even.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $\dfrac{\sqrt{2(x+h)+1} - \sqrt{2x+1}}{h} = \dfrac{2}{\sqrt{2(x+h)+1} + \sqrt{2x+1}} \to \dfrac{1}{\sqrt{2x+1}}$.
+8. Continuous at $0$ since $f(0) = 0$. However $f\'_+(0) = \lim_{h\to 0^+}(h - 1) = -1$ and $f\'_-(0) = \lim_{h\to 0^-}(1 - h) = 1$, so $f$ is not differentiable at $0$.
+9. Continuity at $1$: $a + b = 2$. Matching one-sided derivatives: $f\'_-(1) = 2 = a = f\'_+(1)$, so $a = 2, b = 0$.
+10. Intersections at $(0, 0)$ and $(1, 1)$. At $(0, 0)$ both tangents have slope $0$, so the angle is $0$. At $(1, 1)$ the slopes are $2$ and $3$, so $\tan\theta = \left\lvert\dfrac{3 - 2}{1 + 6}\right\rvert = \dfrac{1}{7}$, giving $\theta = \arctan\dfrac{1}{7}$.
+11. $f\'(x) = 3x^2$ for $x > 0$, $-3x^2$ for $x < 0$, and $f\'(0) = \lim_{h\to 0}\tfrac{\lvert h\rvert^3}{h} = 0$, i.e. $f\'(x) = 3x\lvert x\rvert$. Then $f\'\'(0) = \lim_{h\to 0}\tfrac{3h\lvert h\rvert}{h} = 0$.
+12. If $f(-x) = f(x)$, then $f\'(-x) = \lim_{h\to 0}\dfrac{f(-x+h)-f(-x)}{h} = \lim_{h\to 0}\dfrac{f(x-h)-f(x)}{h} = -f\'(x)$. The odd case is analogous.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: Angle Between Intersecting Curves
 
 In Demidovich (Ch. 2, Sec. 4, Problems 621–623), the **angle between two curves** $y = f(x)$ and $y = g(x)$ at an intersection point $(x_0, y_0)$ is the angle between their tangents:

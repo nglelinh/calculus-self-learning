@@ -145,6 +145,29 @@ Check the second with washers in $y$: for $y\in[0,1]$ the outer radius is $\sqrt
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Find the area bounded by the parabola $y=x^2-2x$ and the line $y=x$.
+8. Find the area enclosed by the curves $x=y^2$ and $x=2-y^2$.
+9. Find the area under one arch of the cycloid $x=a(t-\sin t)$, $y=a(1-\cos t)$ ($0\le t\le 2\pi$) above the $x$-axis.
+10. Revolve the region bounded by $y=e^{-x}$, $y=0$, $x=0$, and $x=1$ about the $y$-axis and about the $x$-axis. Compute both volumes.
+11. Find the volume of a spherical cap of height $h$ cut from a sphere of radius $R$ ($0<h\le R$).
+12. A solid has base $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}\le 1$, and every cross-section perpendicular to the $x$-axis is an equilateral triangle. Find its volume.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. Intersections at $x=0, 3$. $S=\int_0^3 (3x-x^2)\,dx = \dfrac{9}{2}$.
+8. Intersections at $y=\pm 1$. $S=\int_{-1}^1 (2-2y^2)\,dy = \dfrac{8}{3}$.
+9. $S=\int_0^{2\pi} y(t)x'(t)\,dt = a^2\int_0^{2\pi}(1-\cos t)^2\,dt = 3\pi a^2$.
+10. About $y$-axis (shells): $V_y=2\pi\int_0^1 x e^{-x}\,dx = 2\pi\left(1-\dfrac{2}{e}\right)$. About $x$-axis (disks): $V_x=\pi\int_0^1 e^{-2x}\,dx = \dfrac{\pi}{2}\left(1-\dfrac{1}{e^2}\right)$.
+11. $V=\pi\int_{R-h}^R (R^2-x^2)\,dx = \dfrac{\pi h^2(3R-h)}{3}$.
+12. At $x$, the side length is $s=2b\sqrt{1-x^2/a^2}$, so $A(x)=\dfrac{\sqrt{3}}{4}s^2 = \sqrt{3}b^2\left(1-\dfrac{x^2}{a^2}\right)$. Integrating over $[-a,a]$ yields $V=\dfrac{4\sqrt{3}}{3}ab^2$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

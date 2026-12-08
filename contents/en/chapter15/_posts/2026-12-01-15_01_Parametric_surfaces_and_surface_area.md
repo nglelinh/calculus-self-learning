@@ -121,6 +121,27 @@ depending only on $h$, not on where the zone is. This is also the area of the en
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Find the area of the part of the hyperbolic paraboloid $z=xy$ inside the cylinder $x^2+y^2\le1$.
+8. Find the surface area of the torus $r(u,v)=\big((R+r\cos v)\cos u,\ (R+r\cos v)\sin u,\ r\sin v\big)$ where $0<r<R$ and $0\le u,v\le2\pi$.
+9. Find the surface area of one turn of the helicoid $r(u,v)=(u\cos v,\ u\sin v,\ v)$ for $0\le u\le1$, $0\le v\le2\pi$.
+10. Find the area of the portion of the cylinder $x^2+y^2=R^2$ cut out by the cylinder $x^2+z^2=R^2$.
+11. (Viviani's window.) Find the area of the portion of the sphere $x^2+y^2+z^2=a^2$ ($a>0$) lying inside the cylinder $x^2+y^2=ax$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $dS=\sqrt{1+x^2+y^2}\,dA$: $\int_0^{2\pi}\int_0^1\sqrt{1+\rho^2}\,\rho\,d\rho\,d\theta=\dfrac{2\pi(2\sqrt2-1)}{3}$.
+8. $\lVert r_u\times r_v\rVert=r(R+r\cos v)$: $\int_0^{2\pi}\int_0^{2\pi}r(R+r\cos v)\,dv\,du=4\pi^2 Rr$.
+9. $\lVert r_u\times r_v\rVert=\sqrt{1+u^2}$: $2\pi\int_0^1\sqrt{1+u^2}\,du=\pi\big(\sqrt2+\ln(1+\sqrt2)\big)$.
+10. Parametrize $x=R\cos\theta$, $y=R\sin\theta$ with $\lvert z\rvert\le R\lvert\sin\theta\rvert$: $S=4R^2\int_{-\pi/2}^{\pi/2}\cos\theta\,d\theta=8R^2$.
+11. Doubling the upper hemisphere over $r\le a\cos\theta$ ($\theta\in[-\pi/2,\pi/2]$): $S=2\int_{-\pi/2}^{\pi/2}\int_0^{a\cos\theta}\dfrac{a\,r\,dr\,d\theta}{\sqrt{a^2-r^2}}=4a^2\int_0^{\pi/2}(1-\sin\theta)\,d\theta=2(\pi-2)a^2$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

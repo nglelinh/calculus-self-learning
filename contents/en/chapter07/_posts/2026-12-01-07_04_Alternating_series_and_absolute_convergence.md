@@ -135,6 +135,29 @@ The difference between the two kinds of convergence runs deep: lesson 07_05 show
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Determine whether each series converges absolutely, conditionally, or diverges: $\displaystyle\sum_{n=1}^\infty (-1)^n \frac{n}{n^2+1}$ and $\displaystyle\sum_{n=1}^\infty \frac{\cos(n\alpha)}{n^2}$ ($\alpha\in\mathbb{R}$).
+8. For which $p>0$ does $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n^p}$ converge absolutely vs. conditionally?
+9. How many terms of $\displaystyle\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n!}$ are needed to approximate the sum within $10^{-4}$?
+10. Determine whether $\displaystyle\sum_{n=2}^\infty \frac{(-1)^n}{n + (-1)^n}$ converges absolutely or conditionally.
+11. Prove that if $\sum a_n$ converges absolutely and $(b_n)$ is bounded, then $\sum a_n b_n$ converges absolutely.
+12. (Dirichlet's test) Prove that $\displaystyle\sum_{n=1}^\infty \frac{\sin n}{n}$ converges (hint: show $S_n=\sum_{k=1}^n \sin k$ is bounded and apply summation by parts).
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. (a) Conditionally convergent: $b_n=\dfrac{n}{n^2+1}$ decreases to $0$, while $\sum\dfrac{n}{n^2+1}$ diverges. (b) Absolutely convergent since $\left\lvert\dfrac{\cos(n\alpha)}{n^2}\right\rvert\le \dfrac{1}{n^2}$.
+8. Absolutely convergent for $p>1$; conditionally convergent for $0<p\le 1$.
+9. Error $\lvert R_N\rvert \le \dfrac{1}{(N+1)!}<10^{-4} \iff (N+1)!>10000$. Since $7!=5040$ and $8!=40320$, we need $N\ge 7$.
+10. Write $\dfrac{(-1)^n}{n+(-1)^n} = \dfrac{(-1)^n}{n} - \dfrac{1}{n(n+(-1)^n)}$; this is a difference of convergent series, while absolute values behave like $\dfrac{1}{n}$, so it converges conditionally.
+11. If $\lvert b_n\rvert \le M$, then $\lvert a_n b_n\rvert \le M\lvert a_n\rvert$, so $\sum a_n b_n$ converges absolutely by comparison.
+12. $S_n=\sum_{k=1}^n \sin k = \dfrac{\cos(1/2)-\cos(n+1/2)}{2\sin(1/2)}$ is bounded. Summation by parts gives $\sum_{n=1}^N \dfrac{\sin n}{n} = \dfrac{S_N}{N} + \sum_{n=1}^{N-1} S_n\left(\dfrac{1}{n}-\dfrac{1}{n+1}\right)$, which converges as $N\to\infty$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

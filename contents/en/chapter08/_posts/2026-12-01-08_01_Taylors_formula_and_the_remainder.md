@@ -141,6 +141,29 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Expand the polynomial $f(x) = x^3 - 2x^2 + 3x + 5$ in powers of $(x - 2)$.
+8. Write the $n$-th Taylor polynomial of $f(x) = \dfrac{1}{x}$ at $a = 1$ and give the Lagrange remainder $R_n(x)$.
+9. Use the Taylor formula at $0$ for $(1 + x)^{1/3}$ to approximate $\sqrt[3]{1.03}$ with error less than $10^{-5}$.
+10. Use the Peano remainder to compute $\displaystyle\lim_{x\to 0}\frac{\tan x - \sin x}{x^3}$.
+11. Compute $\displaystyle\lim_{x\to 0}\frac{\ln(1+x) - x + \frac{x^2}{2}}{x^3}$ and $\displaystyle\lim_{x\to 0}\frac{e^x \sin x - x(1+x)}{x^3}$.
+12. Prove $x - \dfrac{x^3}{6} < \sin x < x$ for all $x > 0$ using Taylor's formula with the Lagrange remainder.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $f(2) = 11$, $f'(2) = 7$, $f''(2) = 8$, $f'''(2) = 6$, so $f(x) = 11 + 7(x-2) + 4(x-2)^2 + (x-2)^3$.
+8. $f^{(k)}(1) = (-1)^k k!$, so $T_n(x) = \sum_{k=0}^n (-1)^k (x-1)^k$ and $R_n(x) = \dfrac{(-1)^{n+1}}{c^{n+2}}(x-1)^{n+1}$ with $c$ between $1$ and $x$.
+9. $T_2(x) = 1 + \frac{1}{3}x - \frac{1}{9}x^2$. At $x = 0.03$: $T_2(0.03) = 1.0099$. The remainder satisfies $\lvert R_2(0.03)\rvert = \frac{5}{81(1+c)^{8/3}}(0.03)^3 < 2 \times 10^{-6} < 10^{-5}$.
+10. $\tan x = x + \frac{x^3}{3} + o(x^3)$ and $\sin x = x - \frac{x^3}{6} + o(x^3) \implies \frac{\tan x - \sin x}{x^3} = \frac{1}{2} + o(1) \to \frac{1}{2}$.
+11. First limit: $\ln(1+x) = x - \frac{x^2}{2} + \frac{x^3}{3} + o(x^3) \implies \frac{1}{3}$. Second limit: $e^x\sin x = (1 + x + \frac{x^2}{2} + o(x^2))(x - \frac{x^3}{6} + o(x^3)) = x + x^2 + \frac{x^3}{3} + o(x^3) \implies \frac{1}{3}$.
+12. For $x \in (0, \pi)$: $\sin x = x - \frac{\sin c_1}{2}x^2 < x$ and $\sin x = x - \frac{x^3}{6} + \frac{\sin c_2}{24}x^4 > x - \frac{x^3}{6}$ (since $c_1, c_2 \in (0, \pi)$ give $\sin c_i > 0$). For $x \ge \pi$, $\sin x \le 1 < x$ and $x - \frac{x^3}{6} < -2 < \sin x$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

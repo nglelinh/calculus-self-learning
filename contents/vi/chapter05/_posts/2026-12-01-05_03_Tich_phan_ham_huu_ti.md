@@ -129,6 +129,29 @@ $$P(t)=\frac{M}{1+Ae^{-kt}},\qquad A=\frac{M-P(0)}{P(0)} .$$
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\int \frac{x^3+1}{x^2-3x+2}\,dx$.
+8. Tính $\displaystyle\int \frac{dx}{x(x+1)^2}$.
+9. Tính $\displaystyle\int \frac{dx}{x^3+1}$.
+10. Tính $\displaystyle\int \frac{dx}{x^4+1}$ (gợi ý: phân tích $x^4+1 = (x^2-\sqrt{2}x+1)(x^2+\sqrt{2}x+1)$).
+11. Tính $\displaystyle\int \frac{x^2\,dx}{(x^2+1)^2}$.
+12. Tính $\displaystyle\int \frac{dx}{(x^2+2x+2)^2}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Chia đa thức rồi phân tích: $x+3-\dfrac{2}{x-1}+\dfrac{9}{x-2}$, suy ra $\dfrac{x^2}{2}+3x-2\ln\lvert x-1\rvert+9\ln\lvert x-2\rvert+C$.
+8. $\dfrac{1}{x(x+1)^2}=\dfrac{1}{x}-\dfrac{1}{x+1}-\dfrac{1}{(x+1)^2}$, nguyên hàm là $\ln\left\lvert\dfrac{x}{x+1}\right\rvert + \dfrac{1}{x+1} + C$.
+9. $\dfrac{1}{x^3+1}=\dfrac{1}{3}\left(\dfrac{1}{x+1}-\dfrac{x-2}{x^2-x+1}\right)$, nguyên hàm là $\dfrac{1}{3}\ln\lvert x+1\rvert - \dfrac{1}{6}\ln(x^2-x+1) + \dfrac{1}{\sqrt{3}}\arctan\dfrac{2x-1}{\sqrt{3}} + C$.
+10. $\dfrac{1}{x^4+1}=\dfrac{1}{2\sqrt{2}}\left(\dfrac{x+\sqrt{2}}{x^2+\sqrt{2}x+1}-\dfrac{x-\sqrt{2}}{x^2-\sqrt{2}x+1}\right)$, suy ra $\dfrac{1}{4\sqrt{2}}\ln\dfrac{x^2+\sqrt{2}x+1}{x^2-\sqrt{2}x+1} + \dfrac{1}{2\sqrt{2}}\big(\arctan(\sqrt{2}x+1)+\arctan(\sqrt{2}x-1)\big)+C$.
+11. Viết $\dfrac{x^2}{(x^2+1)^2}=\dfrac{1}{x^2+1}-\dfrac{1}{(x^2+1)^2}$, thu được $\dfrac{1}{2}\arctan x - \dfrac{x}{2(x^2+1)} + C$.
+12. Đặt $u=x+1$: $\int\dfrac{du}{(u^2+1)^2}=\dfrac{x+1}{2(x^2+2x+2)}+\dfrac{1}{2}\arctan(x+1)+C$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

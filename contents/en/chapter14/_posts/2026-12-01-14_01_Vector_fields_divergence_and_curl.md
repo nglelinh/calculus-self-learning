@@ -132,6 +132,27 @@ Consequence: a field with nonzero curl cannot be the gradient of any function. T
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Compute $\operatorname{div}F$ and $\operatorname{curl}F$ for $F=(e^x\sin y,\ e^x\cos y,\ z^2)$.
+8. For the radial field $F=\dfrac{r}{\lVert r\rVert^3}$ on $\mathbb R^3\setminus\lbrace 0\rbrace$ ($r=(x,y,z)$), show that $\operatorname{div}F=0$ and $\operatorname{curl}F=0$.
+9. Prove the identity $\operatorname{curl}(fF)=f\operatorname{curl}F+\nabla f\times F$ for a $C^1$ scalar function $f$ and vector field $F$.
+10. Find all constants $a,b,c$ such that $F=(ax+2y+z,\ 2x+by-z,\ x-y+cz)$ is both irrotational ($\operatorname{curl}F=0$) and divergence-free ($\operatorname{div}F=0$).
+11. Let $a=(a_1,a_2,a_3)$ be a constant vector and $r=(x,y,z)$. Compute $\operatorname{div}(r\times a)$ and $\operatorname{curl}(r\times a)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $\operatorname{div}F=e^x\sin y-e^x\sin y+2z=2z$; $\operatorname{curl}F=(0,\ 0,\ e^x\cos y-e^x\cos y)=(0,0,0)$.
+8. Set $\rho=\lVert r\rVert$. Since $\partial_x(x\rho^{-3})=\rho^{-3}-3x^2\rho^{-5}$, summing the three components gives $\operatorname{div}F=3\rho^{-3}-3\rho^2\rho^{-5}=0$. Likewise $\partial_y(z\rho^{-3})=-3yz\rho^{-5}=\partial_z(y\rho^{-3})$, so $\operatorname{curl}F=0$.
+9. The $x$-component is $\partial_y(fR)-\partial_z(fQ)=f(R_y-Q_z)+(f_y R-f_z Q)$, matching $f\operatorname{curl}F+\nabla f\times F$; similarly for $y,z$.
+10. The Jacobian matrix is symmetric, so $\operatorname{curl}F=0$ identically; $\operatorname{div}F=0$ requires $a+b+c=0$.
+11. $r\times a=(ya_3-za_2,\ za_1-xa_3,\ xa_2-ya_1)$, so $\operatorname{div}(r\times a)=0$ and $\operatorname{curl}(r\times a)=-2a$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

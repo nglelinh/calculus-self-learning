@@ -126,6 +126,29 @@ not $1$ as "cancelling fractions" would suggest.
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. For the curve $x^3 + y^3 - 3xy = 0$, compute $y'$ and $y''$ at $\left(\dfrac{3}{2}, \dfrac{3}{2}\right)$.
+8. Let $z = z(x, y)$ be defined implicitly by $x^2 + 2y^2 + 3z^2 + xy - z = 12$ near $(1, -1, 2)$. Find $\dfrac{\partial z}{\partial x}$ and $\dfrac{\partial z}{\partial y}$ at $(1, -1)$.
+9. Suppose $F(x - z,\, y - z) = 0$ defines a differentiable function $z = z(x, y)$ (with $F_u + F_v \ne 0$). Show that $\dfrac{\partial z}{\partial x} + \dfrac{\partial z}{\partial y} = 1$.
+10. The system $\begin{cases} u + v = x \\ u^2 + v^2 = y \end{cases}$ defines $u(x, y)$ and $v(x, y)$ where $u \ne v$. Find $\dfrac{\partial u}{\partial x}$ and $\dfrac{\partial u}{\partial y}$.
+11. Verify the implicit function theorem hypothesis for $x^3 + y^3 + z^3 - 3xyz = 2$ at $(1, 1, 0)$ and compute $z_x(1, 1)$ and $z_y(1, 1)$.
+12. Explain why $y^2 - x = 0$ defines a unique implicit function $y(x)$ near $(1, 1)$ but fails to do so in any neighborhood of $(0, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $y' = \frac{y - x^2}{y^2 - x}$, so at $\left(\frac{3}{2}, \frac{3}{2}\right)$ we get $y' = -1$. Differentiating $(y^2 - x)y' = y - x^2$ gives $(2yy' - 1)y' + (y^2 - x)y'' = y' - 2x$, hence $4 + \frac{3}{4}y'' = -4 \implies y'' = -\frac{32}{3}$.
+8. $F_x(1, -1, 2) = 1$, $F_y(1, -1, 2) = -3$, $F_z(1, -1, 2) = 11 \ne 0 \implies z_x = -\frac{1}{11}$, $z_y = \frac{3}{11}$.
+9. Differentiating in $x$ gives $F_u(1 - z_x) - F_v z_x = 0 \implies z_x = \frac{F_u}{F_u + F_v}$; similarly $z_y = \frac{F_v}{F_u + F_v}$, so $z_x + z_y = 1$.
+10. Differentiating in $x$: $u_x + v_x = 1$, $2u u_x + 2v v_x = 0 \implies u_x = \frac{v}{v - u}$. Differentiating in $y$: $u_y + v_y = 0$, $2u u_y + 2v v_y = 1 \implies u_y = \frac{1}{2(u - v)}$.
+11. $F_z(1, 1, 0) = -3 \ne 0$, guaranteeing $z(x, y)$ near $(1, 1)$ with $z(1, 1) = 0$. Since $F_x(1,1,0) = F_y(1,1,0) = 3$, $z_x(1, 1) = z_y(1, 1) = 1$.
+12. With $F(x, y) = y^2 - x$, $F_y(1, 1) = 2 \ne 0$ gives the unique branch $y = \sqrt{x}$ near $(1, 1)$. At $(0, 0)$, $F_y(0, 0) = 0$: $x > 0$ has two solutions $y = \pm\sqrt{x}$ while $x < 0$ has none.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

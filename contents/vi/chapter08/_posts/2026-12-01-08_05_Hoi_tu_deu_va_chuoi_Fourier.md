@@ -144,6 +144,29 @@ Tại $x=\tfrac\pi2$: $1=\tfrac4\pi\left(1-\tfrac13+\tfrac15-\cdots\right)$, l�
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Xét dãy hàm $f_n(x) = \dfrac{nx}{1 + n^2 x^2}$ trên $[0, 1]$. Dãy có hội tụ từng điểm về $0$ không? Có hội tụ đều trên $[0, 1]$ không?
+8. Dùng tiêu chuẩn Weierstrass chứng minh chuỗi $\displaystyle\sum_{n=1}^{\infty} \frac{\cos(nx)}{n^2 + 1}$ hội tụ đều trên $\mathbb{R}$, suy ra tổng chuỗi là hàm liên tục trên $\mathbb{R}$.
+9. Khai triển hàm $f(x) = \lvert x\rvert$ trên $[-\pi, \pi]$ (tuần hoàn chu kỳ $2\pi$) thành chuỗi Fourier.
+10. Từ chuỗi Fourier của $f(x) = \lvert x\rvert$ ở bài 9, chọn $x = 0$ để tính tổng $\displaystyle\sum_{k=1}^{\infty} \frac{1}{(2k - 1)^2}$.
+11. Cho hàm tuần hoàn chu kỳ $2\pi$ xác định trên $[-\pi, \pi)$ bởi $f(x) = 0$ nếu $-\pi \le x < 0$ và $f(x) = \pi - x$ nếu $0 \le x < \pi$. Theo định lý Dirichlet, chuỗi Fourier của $f$ hội tụ về giá trị nào tại $x = 0$ và $x = \pi$?
+12. Áp dụng đồng nhất thức Parseval $\dfrac{a_0^2}{2} + \displaystyle\sum_{n=1}^{\infty}(a_n^2 + b_n^2) = \frac{1}{\pi}\int_{-\pi}^{\pi} [f(x)]^2\,dx$ cho hàm $f(x) = x$ trên $(-\pi, \pi)$ (có $a_n = 0$, $b_n = \dfrac{2(-1)^{n+1}}{n}$) để suy ra $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Hội tụ từng điểm về $0$ với mọi $x \in [0, 1]$. Không hội tụ đều vì tại $x_n = \frac{1}{n}$, $f_n(x_n) = \frac{1}{2} \not\to 0$.
+8. Ta có $\left\lvert \frac{\cos(nx)}{n^2 + 1}\right\rvert \le \frac{1}{n^2 + 1} < \frac{1}{n^2}$ với mọi $x \in \mathbb{R}$, mà $\sum \frac{1}{n^2}$ hội tụ nên chuỗi hội tụ đều theo tiêu chuẩn M của Weierstrass.
+9. Hàm chẵn nên $b_n = 0$; $a_0 = \pi$, $a_n = \frac{2}{\pi}\int_0^\pi x\cos(nx)\,dx = \frac{2((-1)^n - 1)}{\pi n^2}$. Vậy $\lvert x\rvert = \frac{\pi}{2} - \frac{4}{\pi}\sum_{k=1}^\infty \frac{\cos((2k-1)x)}{(2k-1)^2}$.
+10. Tại $x = 0$ hàm liên tục nên $0 = \frac{\pi}{2} - \frac{4}{\pi}\sum_{k=1}^\infty \frac{1}{(2k-1)^2} \implies \sum_{k=1}^\infty \frac{1}{(2k-1)^2} = \frac{\pi^2}{8}$.
+11. Tại $x = 0$: $\frac{f(0^-) + f(0^+)}{2} = \frac{0 + \pi}{2} = \frac{\pi}{2}$. Tại $x = \pi$: $\frac{f(\pi^-) + f(-\pi^+)}{2} = \frac{0 + 0}{2} = 0$.
+12. Vế trái là $\sum_{n=1}^\infty \frac{4}{n^2}$; vế phải là $\frac{1}{\pi}\int_{-\pi}^\pi x^2\,dx = \frac{2\pi^2}{3}$. Chia hai vế cho $4$ được $\sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

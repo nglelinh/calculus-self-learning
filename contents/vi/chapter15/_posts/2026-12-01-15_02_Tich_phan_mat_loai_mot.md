@@ -107,6 +107,27 @@ $$\int_0^1\int_0^2y\sqrt{2+4y^2}\,dy\,dx=\Big[\frac{(2+4y^2)^{3/2}}{12}\Big]_0^2
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tính $\iint_S(x+y+z)\,dS$ với $S$ là phần mặt phẳng $x+y+z=1$ nằm trong góc phần tám thứ nhất.
+8. Tính $\iint_S z\,dS$ với $S$ là phần mặt paraboloid $z=x^2+y^2$ nằm dưới mặt phẳng $z=1$.
+9. Tính $\iint_S\dfrac{dS}{x^2+y^2+z^2}$ với $S$ là mặt xung quanh của hình trụ $x^2+y^2=R^2$, $-h\le z\le h$ ($R,h>0$).
+10. Tìm trọng tâm của mặt nón đồng chất $z=\sqrt{x^2+y^2}$, $0\le z\le h$.
+11. Tính mômen quán tính $I_z$ quanh trục $Oz$ của vỏ cầu đồng chất $x^2+y^2+z^2=R^2$ có khối lượng $M$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Trên $S$, $x+y+z=1$ và $dS=\sqrt3\,dx\,dy$: $\sqrt3\cdot\tfrac12=\dfrac{\sqrt3}{2}$.
+8. $dS=\sqrt{1+4r^2}\,r\,dr\,d\theta$: $2\pi\int_0^1 r^3\sqrt{1+4r^2}\,dr=\dfrac{\pi(25\sqrt5+1)}{60}$ (đặt $u=1+4r^2$).
+9. $dS=R\,d\theta\,dz$: $2\pi\int_{-h}^h\dfrac{R}{R^2+z^2}\,dz=4\pi\arctan\dfrac hR$.
+10. Theo đối xứng $\bar x=\bar y=0$. Vì $dS=\sqrt2\,r\,dr\,d\theta$ và $z=r$: $\bar z=\dfrac{\int_0^h r^2\,dr}{\int_0^h r\,dr}=\dfrac23 h$.
+11. Mật độ $\sigma=\tfrac{M}{4\pi R^2}$: $I_z=\sigma\int_0^{2\pi}\int_0^\pi (R\sin\varphi)^2 R^2\sin\varphi\,d\varphi\,d\theta=\tfrac23 MR^2$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

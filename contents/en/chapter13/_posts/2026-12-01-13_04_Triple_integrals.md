@@ -112,6 +112,27 @@ The cube $[0,1]^3$ with density $\rho=x+y+z$ (heavier towards one corner): $m=\t
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Evaluate $\iiint_E xyz\,dV$ over the tetrahedron $x,y,z\ge0$, $x+y+z\le1$.
+8. Evaluate $\iiint_E z\,dV$ where $E$ is bounded by $z=0$, $z=x^2+y^2$, $x=0$, $y=0$, and $x+y=1$.
+9. Find the volume of the solid bounded by the parabolic cylinders $z=x^2$, $z=4-x^2$ and the planes $y=0$, $y+z=5$.
+10. Rewrite $\int_0^1\int_{\sqrt x}^1\int_0^{1-y}f(x,y,z)\,dz\,dy\,dx$ in the order $dx\,dz\,dy$.
+11. Evaluate $\iiint_E\dfrac{dV}{(1+x+y+z)^3}$ over the tetrahedron $x,y,z\ge0$, $x+y+z\le1$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $\int_0^1\int_0^{1-x}xy\cdot\tfrac{(1-x-y)^2}{2}\,dy\,dx=\dfrac{1}{720}$.
+8. $\int_0^1\int_0^{1-x}\tfrac{(x^2+y^2)^2}{2}\,dy\,dx=\dfrac{7}{180}$.
+9. The cylinders meet at $x=\pm\sqrt2$: $V=\int_{-\sqrt2}^{\sqrt2}\int_{x^2}^{4-x^2}(5-z)\,dz\,dx=\int_{-\sqrt2}^{\sqrt2}3(4-2x^2)\,dx=16\sqrt2$.
+10. Region $0\le y\le1$, $0\le z\le1-y$, $0\le x\le y^2$: $\int_0^1\int_0^{1-y}\int_0^{y^2}f(x,y,z)\,dx\,dz\,dy$.
+11. Integrating in $z$ yields $\tfrac12\big(\tfrac1{(1+x+y)^2}-\tfrac14\big)$; integrating in $y$ and $x$ gives $\dfrac{\ln2}{2}-\dfrac{5}{16}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -117,6 +117,27 @@ $$M'(c)=\lambda(c).$$
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tìm giá trị nhỏ nhất của $f(x,y,z)=x^2+y^2+z^2$ với hai ràng buộc $x+y+z=3$ và $x-y+2z=2$.
+8. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y,z)=x+y+z$ trên giao tuyến của hình trụ $x^2+y^2=2$ và mặt phẳng $x+z=1$.
+9. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y,z)=x+2y+3z$ trên đường tròn giao tuyến của mặt cầu $x^2+y^2+z^2=14$ và mặt phẳng $x+y+z=0$.
+10. Tối thiểu $f(x,y)=(x-3)^2+(y-4)^2$ với điều kiện $x^2+y^2\le c^2$ ($c>0$). Tìm giá trị nhỏ nhất $M(c)$ và nhân tử $\lambda(c)$, rồi kiểm tra hệ thức $\lambda=-\dfrac{dM}{d(c^2)}$.
+11. Cho ví dụ cụ thể với hai ràng buộc $g(x,y)=0$, $h(x,y)=0$ tại một điểm cực trị có điều kiện mà $\nabla g$ và $\nabla h$ phụ thuộc tuyến tính nên quy tắc $\nabla f=\lambda\nabla g+\mu\nabla h$ không thoả mãn.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $2x=\lambda+\mu$, $2y=\lambda-\mu$, $2z=\lambda+2\mu$. Khử $\lambda,\mu$ được $x=y=z=1$ ($\lambda=2,\mu=0$), giá trị nhỏ nhất $3$.
+8. $(1,1,1)=\lambda(2x,2y,0)+\mu(1,0,1)\Rightarrow \mu=1$, $2\lambda x=0$, $2\lambda y=1$. Suy ra $x=0$, $y=\pm\sqrt2$, $z=1$; giá trị lớn nhất $1+\sqrt2$, nhỏ nhất $1-\sqrt2$.
+9. $(1,2,3)=\lambda(2x,2y,2z)+\mu(1,1,1)$. Cộng ba toạ độ và dùng $x+y+z=0$ được $6=3\mu\Rightarrow\mu=2$, suy ra $2\lambda(x,y,z)=(-1,0,1)$. Kết hợp $x^2+y^2+z^2=14$ cho $(\mp\sqrt7,0,\pm\sqrt7)$, cực đại $2\sqrt7$, cực tiểu $-2\sqrt7$.
+10. Khi $c\ge5$, nghiệm là $(3,4)$ với $M(c)=0$, $\lambda=0$. Khi $0<c<5$, ràng buộc chặt tại $(\tfrac{3c}5,\tfrac{4c}5)$ với $M(c)=(5-c)^2$ và $\lambda=\tfrac{5-c}c$. Kiểm tra: $-\tfrac{dM}{d(c^2)}=-\tfrac{1}{2c}\tfrac{dM}{dc}=\tfrac{5-c}c=\lambda$.
+11. Xét tối thiểu $f(x,y)=x$ với $g(x,y)=y=0$ và $h(x,y)=y-x^2=0$: tập khả thi chỉ có điểm $(0,0)$, nhưng $\nabla f(0,0)=(1,0)$ không phải tổ hợp tuyến tính của $\nabla g(0,0)=(0,1)$ và $\nabla h(0,0)=(0,1)$.
+{: start="7"}
+
+</details>
+
 ## Bài tập tổng hợp Demidovich (Chương 12)
 
 Tuyển chọn $10$ bài tập Cực trị tự do và Cực trị có điều kiện Lagrange từ Demidovich (Chương 6, §11):

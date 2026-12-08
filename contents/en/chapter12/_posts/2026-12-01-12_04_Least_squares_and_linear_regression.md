@@ -124,6 +124,27 @@ For the data of example 1 with $\lambda=1$: $15a+6b=23$, $6a+4b=12$, so $a=5/6\a
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Fit a parabola $y=ax^2+b$ by least squares to the four points $(-1,2)$, $(0,0)$, $(1,2)$, $(2,5)$.
+8. Fit a plane $z=ax+by+c$ by least squares to the four points $(0,0,1)$, $(1,0,2)$, $(0,1,3)$, $(1,1,6)$.
+9. Show that when the data are centered ($\bar x=\bar y=0$), the least-squares slope is $a=\dfrac{\sum x_i y_i}{\sum x_i^2}$ and the residual sum of squares equals $\sum y_i^2 - a^2\sum x_i^2$.
+10. For Ridge regression $E_\lambda(w)=\lVert Aw-y\rVert^2+\lambda\lVert w\rVert^2$ ($\lambda>0$), derive the normal equation $(A^\top A+\lambda I)w=A^\top y$ and show that $\lVert w_\lambda\rVert$ is non-increasing as $\lambda$ increases.
+11. Linearize the model $y=\dfrac ax+b$ via $u=1/x$ and fit it to $(1,5)$, $(2,3)$, $(4,2)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. With $u_i=x_i^2$: $(1,2),(0,0),(1,2),(4,5)$. The normal equations $18a+6b=24$, $6a+4b=9$ give $a=7/6$, $b=1/2$.
+8. Setting $\nabla E=0$ gives $2a+c=8$, $2b+c=9$, $2a+2b+4c=12$, whence $a=2$, $b=3$, $c=1/2$.
+9. With $\bar x=\bar y=0$, the second normal equation gives $b=0$ and the first gives $a=\tfrac{\sum x_i y_i}{\sum x_i^2}$. Expanding $\sum(y_i-ax_i)^2=\sum y_i^2-2a\sum x_i y_i+a^2\sum x_i^2=\sum y_i^2-a^2\sum x_i^2$.
+10. $\nabla E_\lambda(w)=2(A^\top A+\lambda I)w-2A^\top y=0$. For $0<\lambda_1<\lambda_2$, adding $E_{\lambda_1}(w_{\lambda_1})\le E_{\lambda_1}(w_{\lambda_2})$ and $E_{\lambda_2}(w_{\lambda_2})\le E_{\lambda_2}(w_{\lambda_1})$ yields $(\lambda_2-\lambda_1)(\lVert w_{\lambda_2}\rVert^2-\lVert w_{\lambda_1}\rVert^2)\le0$.
+11. With $(u_i,y_i)=(1,5),\,(\tfrac12,3),\,(\tfrac14,2)$: $\tfrac{21}{16}a+\tfrac74 b=7$ and $\tfrac74 a+3b=10$, giving $a=4$, $b=1$, i.e. $y=\tfrac4x+1$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

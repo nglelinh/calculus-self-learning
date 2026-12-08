@@ -157,6 +157,29 @@ If capital grows 5% a year, labour 1% a year and $A$ is constant, output grows a
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Let $z = \ln(u^2 + v^2)$ with $u = e^x\cos y$ and $v = e^x\sin y$. Compute $\dfrac{\partial z}{\partial x}$ and $\dfrac{\partial z}{\partial y}$ via the chain rule.
+8. Compute the total derivative $\dfrac{dw}{dt}$ of $w = x^2 y - y^2 z + z^2 x$ along the curve $x = t$, $y = t^2$, $z = t^3$ at $t = 1$.
+9. Let $u(x, y) = f(x^2 - y^2,\, y^2 - x^2)$ where $f$ is differentiable. Show that $y\,\dfrac{\partial u}{\partial x} + x\,\dfrac{\partial u}{\partial y} = 0$.
+10. Use the chain rule in polar coordinates $x = r\cos\theta$, $y = r\sin\theta$ to express the Laplacian $\dfrac{\partial^2 u}{\partial x^2} + \dfrac{\partial^2 u}{\partial y^2}$ in terms of $r$ and $\theta$.
+11. Compute the Jacobian matrix $J_F(r, \theta)$ and its determinant $\det J_F$ for $F(r, \theta) = (r\cos\theta,\, r\sin\theta)$.
+12. Given $F(x, y) = (x^2 - y^2,\, 2xy)$ and $G(u, v) = (e^u\cos v,\, e^u\sin v)$, find the Jacobian matrix of $H = G \circ F$ at $(1, 0)$ using the chain rule for Jacobians.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $z_x = \frac{2u}{u^2+v^2}(e^x\cos y) + \frac{2v}{u^2+v^2}(e^x\sin y) = 2$; $z_y = \frac{2u(-v) + 2v(u)}{u^2+v^2} = 0$.
+8. At $t = 1$: $(x, y, z) = (1, 1, 1)$, $(x', y', z') = (1, 2, 3)$, and $\nabla w(1, 1, 1) = (3, -1, 1)$. Thus $\frac{dw}{dt}\big\vert_{t=1} = 3(1) + (-1)(2) + 1(3) = 4$.
+9. $u_x = 2x(f_1 - f_2)$ and $u_y = -2y(f_1 - f_2) \implies y u_x + x u_y = 0$.
+10. Solving $u_r = u_x\cos\theta + u_y\sin\theta$ and $u_\theta = -r\sin\theta\,u_x + r\cos\theta\,u_y$ gives $u_x = u_r\cos\theta - \frac{\sin\theta}{r}u_\theta$, $u_y = u_r\sin\theta + \frac{\cos\theta}{r}u_\theta$. Differentiating again and adding yields $u_{xx} + u_{yy} = u_{rr} + \frac{1}{r}u_r + \frac{1}{r^2}u_{\theta\theta}$.
+11. $J_F = \begin{pmatrix} \cos\theta & -r\sin\theta \\ \sin\theta & r\cos\theta \end{pmatrix}$, so $\det J_F = r(\cos^2\theta + \sin^2\theta) = r$.
+12. $F(1, 0) = (1, 0)$, $J_F(1, 0) = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}$, and $J_G(1, 0) = \begin{pmatrix} e & 0 \\ 0 & e \end{pmatrix} \implies J_H(1, 0) = \begin{pmatrix} 2e & 0 \\ 0 & 2e \end{pmatrix}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

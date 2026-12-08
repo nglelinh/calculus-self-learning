@@ -157,6 +157,29 @@ Nếu vốn tăng 5%/năm, lao động tăng 1%/năm và $A$ không đổi thì 
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Cho $z = \ln(u^2 + v^2)$ với $u = e^x\cos y$ và $v = e^x\sin y$. Tính $\dfrac{\partial z}{\partial x}$ và $\dfrac{\partial z}{\partial y}$ bằng quy tắc chuỗi.
+8. Tính đạo hàm toàn phần $\dfrac{dw}{dt}$ của $w = x^2 y - y^2 z + z^2 x$ dọc theo đường cong $x = t$, $y = t^2$, $z = t^3$ tại $t = 1$.
+9. Cho $u(x, y) = f(x^2 - y^2,\, y^2 - x^2)$ với $f$ khả vi. Chứng minh $y\,\dfrac{\partial u}{\partial x} + x\,\dfrac{\partial u}{\partial y} = 0$.
+10. Dùng quy tắc chuỗi trong phép đổi biến tọa độ cực $x = r\cos\theta$, $y = r\sin\theta$ để biểu diễn toán tử Laplace $\dfrac{\partial^2 u}{\partial x^2} + \dfrac{\partial^2 u}{\partial y^2}$ theo $r$ và $\theta$.
+11. Tính ma trận Jacobi $J_F(r, \theta)$ và định thức $\det J_F$ của phép biến đổi $F(r, \theta) = (r\cos\theta,\, r\sin\theta)$.
+12. Cho $F(x, y) = (x^2 - y^2,\, 2xy)$ và $G(u, v) = (e^u\cos v,\, e^u\sin v)$. Tính ma trận Jacobi của hàm hợp $H = G \circ F$ tại $(1, 0)$ bằng quy tắc nhân ma trận Jacobi.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $z_x = \frac{2u}{u^2+v^2}(e^x\cos y) + \frac{2v}{u^2+v^2}(e^x\sin y) = \frac{2(u^2+v^2)}{u^2+v^2} = 2$; $z_y = \frac{2u(-v) + 2v(u)}{u^2+v^2} = 0$.
+8. Tại $t = 1$: $(x, y, z) = (1, 1, 1)$, $(x', y', z') = (1, 2, 3)$, và $\nabla w(1, 1, 1) = (3, -1, 1)$. Vậy $\frac{dw}{dt}\big\vert_{t=1} = 3(1) + (-1)(2) + 1(3) = 4$.
+9. $u_x = 2x(f_1 - f_2)$, $u_y = -2y(f_1 - f_2) \implies y u_x + x u_y = 2xy(f_1 - f_2) - 2xy(f_1 - f_2) = 0$.
+10. Giải hệ $u_r = u_x\cos\theta + u_y\sin\theta$, $u_\theta = -r\sin\theta\,u_x + r\cos\theta\,u_y$ được $u_x = u_r\cos\theta - \frac{\sin\theta}{r}u_\theta$, $u_y = u_r\sin\theta + \frac{\cos\theta}{r}u_\theta$. Đạo hàm tiếp và cộng lại cho $u_{xx} + u_{yy} = u_{rr} + \frac{1}{r}u_r + \frac{1}{r^2}u_{\theta\theta}$.
+11. $J_F = \begin{pmatrix} \cos\theta & -r\sin\theta \\ \sin\theta & r\cos\theta \end{pmatrix}$, nên $\det J_F = r(\cos^2\theta + \sin^2\theta) = r$.
+12. $F(1, 0) = (1, 0)$, $J_F(1, 0) = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}$, $J_G(1, 0) = \begin{pmatrix} e & 0 \\ 0 & e \end{pmatrix} \implies J_H(1, 0) = J_G(1, 0)J_F(1, 0) = \begin{pmatrix} 2e & 0 \\ 0 & 2e \end{pmatrix}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

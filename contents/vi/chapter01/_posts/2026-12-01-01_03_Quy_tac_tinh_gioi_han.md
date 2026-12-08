@@ -153,6 +153,29 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac12 .$$
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tính $\lim_{x\to +\infty}\left(\sqrt{x^2 + 3x} - x\right)$.
+8. Tính $\lim_{x\to -\infty}\dfrac{2x + \sqrt{x^2 + 1}}{3x - 1}$.
+9. Tính $\lim_{x\to 1}\left(\dfrac{1}{x - 1} - \dfrac{3}{x^3 - 1}\right)$.
+10. Dùng định lý kẹp tính $\lim_{x\to +\infty}\dfrac{x + \cos x}{x - \sin x}$.
+11. Tính hai giới hạn một phía $\lim_{x\to 2^+} e^{1/(x - 2)}$ và $\lim_{x\to 2^-} e^{1/(x - 2)}$.
+12. Tìm tất cả các tiệm cận đứng và tiệm cận ngang của $f(x) = \dfrac{\sqrt{4x^2 + 1}}{x - 1}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Nhân liên hợp: $\dfrac{3x}{\sqrt{x^2 + 3x} + x} = \dfrac{3}{\sqrt{1 + 3/x} + 1} \to \dfrac{3}{2}$.
+8. Với $x < 0$, $\sqrt{x^2 + 1} = -x\sqrt{1 + 1/x^2}$. Chia tử và mẫu cho $x$: $\dfrac{2 - \sqrt{1 + 1/x^2}}{3 - 1/x} \to \dfrac{2 - 1}{3} = \dfrac{1}{3}$.
+9. Quy đồng: $\dfrac{x^2 + x - 2}{x^3 - 1} = \dfrac{(x - 1)(x + 2)}{(x - 1)(x^2 + x + 1)} \to \dfrac{3}{3} = 1$.
+10. Với $x > 1$, $\dfrac{x - 1}{x + 1} \le \dfrac{x + \cos x}{x - \sin x} \le \dfrac{x + 1}{x - 1}$. Hai biên đều tiến tới $1$, nên giới hạn bằng $1$.
+11. Khi $x \to 2^+$, $\tfrac{1}{x-2} \to +\infty \implies e^{1/(x-2)} \to +\infty$. Khi $x \to 2^-$, $\tfrac{1}{x-2} \to -\infty \implies e^{1/(x-2)} \to 0$.
+12. Tiệm cận đứng $x = 1$. Khi $x \to +\infty$, $f(x) \to 2$; khi $x \to -\infty$, $f(x) \to -2$. Vậy có hai tiệm cận ngang $y = 2$ và $y = -2$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

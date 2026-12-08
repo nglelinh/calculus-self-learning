@@ -132,6 +132,29 @@ $$\operatorname{dist}=\frac{|ax_1+by_1+cz_1-d|}{\sqrt{a^2+b^2+c^2}}.$$
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Viết phương trình mặt phẳng đi qua $M_0(1, -2, 3)$ và chứa đường thẳng $\dfrac{x - 1}{2} = \dfrac{y + 1}{-1} = \dfrac{z - 2}{4}$.
+8. Tìm giao điểm của đường thẳng $\dfrac{x - 2}{1} = \dfrac{y + 1}{-2} = \dfrac{z - 1}{3}$ và mặt phẳng $2x + y - z + 3 = 0$.
+9. Tính khoảng cách giữa hai mặt phẳng song song $2x - 2y + z - 5 = 0$ và $2x - 2y + z + 7 = 0$.
+10. Tính khoảng cách từ điểm $P(1, 2, -1)$ đến đường thẳng $\mathbf{r}(t) = (0, 1, 2) + t(1, -1, 2)$.
+11. Tính khoảng cách giữa hai đường thẳng chéo nhau $d_1: \dfrac{x - 1}{2} = \dfrac{y}{1} = \dfrac{z + 1}{-1}$ và $d_2: \dfrac{x + 1}{1} = \dfrac{y - 2}{-1} = \dfrac{z}{2}$.
+12. Viết phương trình tham số của hình chiếu vuông góc của đường thẳng $\dfrac{x - 1}{1} = \dfrac{y + 1}{2} = \dfrac{z}{1}$ lên mặt phẳng $x + y + z - 3 = 0$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Lấy $A(1, -1, 2)$ và $\mathbf{u} = (2, -1, 4)$ trên đường thẳng; $\mathbf{n} = \mathbf{u}\times\vec{AM_0} = (3, -2, -2) \implies 3x - 2y - 2z - 1 = 0$.
+8. Thế $x = 2+t$, $y = -1-2t$, $z = 1+3t$ vào mặt phẳng được $5 - 3t = 0 \implies t = \frac{5}{3}$, giao điểm $\left(\frac{11}{3}, -\frac{13}{3}, 6\right)$.
+9. $d = \frac{\lvert 7 - (-5)\rvert}{\sqrt{2^2 + (-2)^2 + 1^2}} = \frac{12}{3} = 4$.
+10. Với $A(0, 1, 2)$ và $\mathbf{u} = (1, -1, 2)$, ta có $\vec{AP}\times\mathbf{u} = (-1, -5, -2) \implies d = \frac{\sqrt{30}}{\sqrt{6}} = \sqrt{5}$.
+11. $\vec{A_1A_2} = (-2, 2, 1)$, $\mathbf{u}_1\times\mathbf{u}_2 = (1, -5, -3) \implies d = \frac{\lvert (\mathbf{u}_1\times\mathbf{u}_2)\cdot\vec{A_1A_2}\rvert}{\lVert\mathbf{u}_1\times\mathbf{u}_2\rVert} = \frac{15}{\sqrt{35}} = \frac{3\sqrt{35}}{7}$.
+12. Mặt phẳng phụ chứa đường thẳng và vuông góc với $x+y+z-3=0$ có pháp tuyến $(1,2,1)\times(1,1,1) = (1, 0, -1)$ và đi qua $(1, -1, 0)$ nên là $x - z - 1 = 0$. Giao tuyến hai mặt phẳng cho $\mathbf{r}(t) = (1, 2, 0) + t(1, -2, 1)$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

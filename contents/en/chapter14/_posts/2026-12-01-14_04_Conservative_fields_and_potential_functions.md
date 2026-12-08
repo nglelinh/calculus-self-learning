@@ -125,6 +125,27 @@ If $F=-\nabla V$ and $m\ddot r=F$, then $\tfrac{d}{dt}\big(\tfrac12m\lVert\dot r
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Determine whether $F=(2xy+z^3,\ x^2+2y,\ 3xz^2)$ is conservative on $\mathbb R^3$; if so, find a potential $f$ and evaluate $\int_{(0,0,0)}^{(1,2,1)}F\cdot dr$.
+8. Find constants $a,b$ such that $F=(ax^2y+y^3+1,\ x^3+bxy^2-2)$ is conservative, and find its potential function.
+9. Show that $F=\left(\dfrac{x}{x^2+y^2+z^2},\ \dfrac{y}{x^2+y^2+z^2},\ \dfrac{z}{x^2+y^2+z^2}\right)$ is conservative on $\mathbb R^3\setminus\lbrace 0\rbrace$ and find a potential function.
+10. Evaluate $\int_C\dfrac{x\,dx+y\,dy}{\sqrt{x^2+y^2}}$ along any smooth curve from $(3,4)$ to $(5,12)$ avoiding $(0,0)$.
+11. Show that if $F=\nabla f$ is conservative and $C$ lies on a level curve $f(x,y)=c$, then $\int_C F\cdot dr=0$. Explain why geometrically.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $\operatorname{curl}F=0$; $f(x,y,z)=x^2y+xz^3+y^2$. The integral is $f(1,2,1)-f(0,0,0)=2+1+4=7$.
+8. $P_y=ax^2+3y^2$ and $Q_x=3x^2+by^2$, so $a=3,b=3$. Potential: $f(x,y)=x^3y+xy^3+x-2y$.
+9. Direct differentiation of $f(x,y,z)=\tfrac12\ln(x^2+y^2+z^2)$ gives $\nabla f=F$ on $\mathbb R^3\setminus\lbrace 0\rbrace$.
+10. With potential $f(x,y)=\sqrt{x^2+y^2}$, the integral equals $\sqrt{5^2+12^2}-\sqrt{3^2+4^2}=13-5=8$.
+11. $\int_A^B F\cdot dr=f(B)-f(A)=c-c=0$. Geometrically, $\nabla f$ is orthogonal to the level curve, so $F\cdot T=0$ everywhere along $C$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -116,6 +116,27 @@ Moving the derivative inside: $\iiint_E\big(\rho_t+\operatorname{div}(\rho v)\bi
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Use the divergence theorem to find the outward flux of $F=(x^2,y^2,z^2)$ across the boundary of the unit cube $[0,1]^3$.
+8. Use the divergence theorem to find the outward flux of $F=(x^3+y\sin z,\ y^3+z\cos x,\ 3z)$ across the sphere $x^2+y^2+z^2=4$.
+9. Use the divergence theorem to find the outward flux of $F=(x+z^2,\ y-x^2,\ z+y^2)$ across the closed boundary of the solid cylinder $x^2+y^2\le R^2$, $0\le z\le h$.
+10. Compute the outward flux of $F=(xy^2,yz^2,zx^2)$ across the boundary of the spherical shell $1\le x^2+y^2+z^2\le4$.
+11. (Archimedes' principle.) Use the divergence theorem to show that hydrostatic pressure $p(x,y,z)=-\rho gz$ on a submerged solid $E$ exerts a net upward buoyant force $-\iint_{\partial E}p\,n\,dS=(0,0,\rho gV(E))$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $\operatorname{div}F=2x+2y+2z$: $\iiint_{[0,1]^3}(2x+2y+2z)\,dV=3$.
+8. $\operatorname{div}F=3x^2+3y^2+3$. By symmetry on the ball $\rho\le2$, $\iiint 3(x^2+y^2)\,dV=2\iiint\rho^2\,dV=8\pi\int_0^2\rho^4\,d\rho=\dfrac{256\pi}{5}$, plus $\iiint 3\,dV=32\pi$, giving $\dfrac{416\pi}{5}$.
+9. $\operatorname{div}F=1+1+1=3$: the flux equals $3V=3\pi R^2 h$.
+10. $\operatorname{div}F=y^2+z^2+x^2=\rho^2$: $4\pi\int_1^2\rho^4\,d\rho=\dfrac{124\pi}{5}$.
+11. Apply Gauss to each component $-\iint_{\partial E}p\,e_i\cdot n\,dS=-\iiint_E\partial_i p\,dV$. Since $p=-\rho gz$, only the $z$-component survives and equals $\iiint_E\rho g\,dV=\rho gV(E)$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

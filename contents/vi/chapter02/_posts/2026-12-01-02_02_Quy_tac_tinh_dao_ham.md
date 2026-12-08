@@ -161,6 +161,29 @@ Tại $x=0$: $\sigma\'(0)=\tfrac14$. Một nơ-ron $y=\sigma(wx+b)$ có $\dfrac{
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tính đạo hàm và rút gọn: $y = \dfrac{\sin x - x\cos x}{\cos x + x\sin x}$.
+8. Tính đạo hàm của $y = \ln\left(x + \sqrt{x^2 + a^2}\right)$ ($a \ne 0$).
+9. Tính đạo hàm và rút gọn: $y = \ln\left(\tan\dfrac{x}{2}\right)$ với $x \in (0, \pi)$.
+10. Tìm các điểm trên đồ thị $y = \dfrac{x - 1}{x + 1}$ mà tiếp tuyến song song với đường thẳng $x - 2y + 5 = 0$.
+11. Tính đạo hàm và rút gọn: $y = \arctan(\tanh x)$.
+12. Cho $f(x) = (x - 1)(x - 2)\cdots(x - n)$. Tính $f\'(1)$ và $f\'(n)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Tử đạo hàm ra $x\sin x$, mẫu đạo hàm ra $x\cos x$. Suy ra $y\' = \dfrac{x\sin x(\cos x + x\sin x) - x\cos x(\sin x - x\cos x)}{(\cos x + x\sin x)^2} = \dfrac{x^2}{(\cos x + x\sin x)^2}$.
+8. $y\' = \dfrac{1 + \tfrac{x}{\sqrt{x^2 + a^2}}}{x + \sqrt{x^2 + a^2}} = \dfrac{1}{\sqrt{x^2 + a^2}}$.
+9. $y\' = \dfrac{1}{\tan(x/2)} \cdot \dfrac{1}{2\cos^2(x/2)} = \dfrac{1}{2\sin(x/2)\cos(x/2)} = \dfrac{1}{\sin x}$.
+10. Hệ số góc đường thẳng là $\tfrac{1}{2}$. Giải $\dfrac{2}{(x+1)^2} = \dfrac{1}{2}$ được $x = 1$ hoặc $x = -3$: hai điểm $(1, 0)$ và $(-3, 2)$.
+11. $y\' = \dfrac{1}{1 + \tanh^2 x} \cdot \dfrac{1}{\cosh^2 x} = \dfrac{1}{\cosh^2 x + \sinh^2 x} = \dfrac{1}{\cosh 2x}$.
+12. Dùng quy tắc tích tổng quát: các số hạng chứa $(x-1)$ đều triệt tiêu tại $x = 1$, nên $f\'(1) = (1-2)(1-3)\cdots(1-n) = (-1)^{n-1}(n-1)!$. Tương tự $f\'(n) = (n-1)!$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

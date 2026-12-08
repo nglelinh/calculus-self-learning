@@ -161,6 +161,29 @@ The function $\ln(1+e^x)$ is called softplus, a smooth activation function close
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate $\displaystyle\int \frac{(1+\sqrt{x})^3}{\sqrt{x}}\,dx$ ($x>0$).
+8. Evaluate $\displaystyle\int \frac{dx}{\sin^2 x\cos^2 x}$.
+9. Evaluate $\displaystyle\int \frac{x^4}{1+x^2}\,dx$.
+10. Evaluate $\displaystyle\int \frac{e^{3x}+1}{e^x+1}\,dx$.
+11. Evaluate $\displaystyle\int \cos^4 x\,dx$ using power-reduction identities.
+12. Find the curve $y=f(x)$ passing through $(1,2)$ whose tangent slope at any point with $x>0$ is $3\sqrt{x}-\dfrac{2}{x^2}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. Expand the numerator: $\int\big(x^{-1/2}+3+3x^{1/2}+x\big)\,dx = 2\sqrt{x}+3x+2x^{3/2}+\dfrac{x^2}{2}+C = \dfrac{1}{2}(1+\sqrt{x})^4+C_1$.
+8. Use $1=\sin^2 x+\cos^2 x$: $\int\left(\dfrac{1}{\cos^2 x}+\dfrac{1}{\sin^2 x}\right)dx = \tan x - \cot x + C = -2\cot 2x + C$.
+9. Polynomial division gives $\dfrac{x^4}{1+x^2}=x^2-1+\dfrac{1}{1+x^2}$, yielding $\dfrac{x^3}{3}-x+\arctan x+C$.
+10. Factor $e^{3x}+1=(e^x+1)(e^{2x}-e^x+1)$, so the integral is $\int(e^{2x}-e^x+1)\,dx=\dfrac{1}{2}e^{2x}-e^x+x+C$.
+11. $\cos^4 x = \left(\dfrac{1+\cos 2x}{2}\right)^2 = \dfrac{3}{8}+\dfrac{1}{2}\cos 2x+\dfrac{1}{8}\cos 4x$, giving $\dfrac{3}{8}x+\dfrac{1}{4}\sin 2x+\dfrac{1}{32}\sin 4x+C$.
+12. $f(x)=\int\left(3x^{1/2}-2x^{-2}\right)dx=2x^{3/2}+\dfrac{2}{x}+C$. Using $f(1)=2$ gives $C=-2$, so $f(x)=2x^{3/2}+\dfrac{2}{x}-2$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

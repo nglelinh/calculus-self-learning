@@ -142,6 +142,29 @@ At $x=\tfrac\pi2$: $1=\tfrac4\pi\left(1-\tfrac13+\tfrac15-\cdots\right)$, the Le
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Consider $f_n(x) = \dfrac{nx}{1 + n^2 x^2}$ on $[0, 1]$. Does it converge pointwise to $0$? Does it converge uniformly on $[0, 1]$?
+8. Use the Weierstrass M-test to show that $\displaystyle\sum_{n=1}^{\infty} \frac{\cos(nx)}{n^2 + 1}$ converges uniformly on $\mathbb{R}$, and deduce that its sum is continuous on $\mathbb{R}$.
+9. Find the Fourier series of the $2\pi$-periodic extension of $f(x) = \lvert x\rvert$ on $[-\pi, \pi]$.
+10. Set $x = 0$ in the Fourier series from Exercise 9 to evaluate $\displaystyle\sum_{k=1}^{\infty} \frac{1}{(2k - 1)^2}$.
+11. Let $f$ be the $2\pi$-periodic function given on $[-\pi, \pi)$ by $f(x) = 0$ for $-\pi \le x < 0$ and $f(x) = \pi - x$ for $0 \le x < \pi$. By Dirichlet's theorem, what values does its Fourier series converge to at $x = 0$ and $x = \pi$?
+12. Apply Parseval's identity $\dfrac{a_0^2}{2} + \displaystyle\sum_{n=1}^{\infty}(a_n^2 + b_n^2) = \frac{1}{\pi}\int_{-\pi}^{\pi} [f(x)]^2\,dx$ to $f(x) = x$ on $(-\pi, \pi)$ (where $a_n = 0$, $b_n = \dfrac{2(-1)^{n+1}}{n}$) to deduce $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. It converges pointwise to $0$ for all $x \in [0, 1]$, but not uniformly since $f_n(1/n) = \frac{1}{2} \not\to 0$.
+8. $\left\lvert \frac{\cos(nx)}{n^2 + 1}\right\rvert \le \frac{1}{n^2 + 1} < \frac{1}{n^2}$ for all $x \in \mathbb{R}$, and $\sum \frac{1}{n^2}$ converges, so uniform convergence follows by the Weierstrass M-test.
+9. Even function so $b_n = 0$; $a_0 = \pi$, $a_n = \frac{2}{\pi}\int_0^\pi x\cos(nx)\,dx = \frac{2((-1)^n - 1)}{\pi n^2}$. Thus $\lvert x\rvert = \frac{\pi}{2} - \frac{4}{\pi}\sum_{k=1}^\infty \frac{\cos((2k-1)x)}{(2k-1)^2}$.
+10. Continuity at $x = 0$ gives $0 = \frac{\pi}{2} - \frac{4}{\pi}\sum_{k=1}^\infty \frac{1}{(2k-1)^2} \implies \sum_{k=1}^\infty \frac{1}{(2k-1)^2} = \frac{\pi^2}{8}$.
+11. At $x = 0$: $\frac{f(0^-) + f(0^+)}{2} = \frac{0 + \pi}{2} = \frac{\pi}{2}$. At $x = \pi$: $\frac{f(\pi^-) + f(-\pi^+)}{2} = \frac{0 + 0}{2} = 0$.
+12. Left side is $\sum_{n=1}^\infty \frac{4}{n^2}$; right side is $\frac{1}{\pi}\int_{-\pi}^\pi x^2\,dx = \frac{2\pi^2}{3}$. Dividing by $4$ yields $\sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

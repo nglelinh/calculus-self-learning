@@ -146,6 +146,29 @@ $$\frac{y'}y=v'\ln u+v\frac{u'}u .$$
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find $y\'$ in terms of $x, y$ from the implicit curve $x^3 + y^3 - 3axy = 0$ (folium of Descartes, $a$ constant).
+8. For the cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$ ($a > 0$, $t \in (0, 2\pi)$), compute $\dfrac{dy}{dx}$ and write the tangent line at $t = \dfrac{\pi}{2}$.
+9. Use logarithmic differentiation to find the derivative of $y = x^{x^x}$ ($x > 0$).
+10. Use logarithmic differentiation to find the derivative of $y = \dfrac{(x - 1)^2\sqrt[3]{x + 2}}{(x^2 + 1)^4}$ ($x > 1$).
+11. Let $f(x) = x + e^x$. Prove that $f$ is invertible on $\mathbb{R}$, and compute $(f^{-1})\'(1)$ and $(f^{-1})\'\'(1)$.
+12. Compute $\dfrac{dy}{dx}$ and $\dfrac{d^2y}{dx^2}$ for the parametric curve $x = t^2 + 1$, $y = t^3 - t$ at $t = 1$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Differentiate both sides with respect to $x$: $3x^2 + 3y^2 y\' - 3a(y + xy\') = 0 \implies y\' = \dfrac{ay - x^2}{y^2 - ax}$.
+8. $\dfrac{dy}{dx} = \dfrac{\sin t}{1 - \cos t} = \cot\dfrac{t}{2}$. At $t = \tfrac{\pi}{2}$: point $\big(a(\tfrac{\pi}{2} - 1),\, a\big)$, slope $1$, tangent $y = x + a\left(2 - \tfrac{\pi}{2}\right)$.
+9. $\ln y = x^x\ln x$. Using $(x^x)\' = x^x(\ln x + 1)$, $\dfrac{y\'}{y} = x^x(\ln x + 1)\ln x + x^{x-1}$, so $y\' = x^{x^x} x^x\left(\ln^2 x + \ln x + \dfrac{1}{x}\right)$.
+10. $\ln y = 2\ln(x-1) + \tfrac{1}{3}\ln(x+2) - 4\ln(x^2+1)$, giving $y\' = y\left(\dfrac{2}{x-1} + \dfrac{1}{3(x+2)} - \dfrac{8x}{x^2+1}\right)$.
+11. $f\'(x) = 1 + e^x > 0$, so $f$ is strictly increasing with $f(0) = 1$. Thus $(f^{-1})\'(1) = \tfrac{1}{f\'(0)} = \tfrac{1}{2}$. Differentiating $f\'(f^{-1}(y))(f^{-1})\'(y) = 1$ gives $(f^{-1})\'\'(1) = -\dfrac{f\'\'(0)}{(f\'(0))^3} = -\dfrac{1}{8}$.
+12. $y\'_x = \dfrac{3t^2 - 1}{2t}$, which equals $1$ at $t=1$. $\dfrac{d^2y}{dx^2} = \dfrac{(y\'_x)\'_t}{x\'_t} = \dfrac{3t^2 + 1}{4t^3}$, which also equals $1$ at $t=1$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

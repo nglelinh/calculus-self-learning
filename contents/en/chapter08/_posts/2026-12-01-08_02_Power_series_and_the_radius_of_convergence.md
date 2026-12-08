@@ -129,6 +129,29 @@ Similarly, if $\sqrt[n]{\vert c_n\vert }\to L$ then $R=\tfrac1L$ (the Cauchy–H
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find the radius and interval (domain) of convergence of $\displaystyle\sum_{n=1}^{\infty} \frac{x^n}{n^2 \cdot 3^n}$.
+8. Find the domain of convergence of $\displaystyle\sum_{n=1}^{\infty} \frac{(x - 2)^n}{\sqrt{n}}$.
+9. Find the radius of convergence of $\displaystyle\sum_{n=1}^{\infty} \frac{n!}{n^n}\,x^n$.
+10. Find the radius of convergence of $\displaystyle\sum_{k=0}^{\infty} \frac{x^{2k}}{4^k}$ and $\displaystyle\sum_{n=1}^{\infty} \left(1 + \frac{1}{n}\right)^{n^2} x^n$.
+11. Find the domain of convergence of $\displaystyle\sum_{n=1}^{\infty} \frac{(2x + 1)^n}{n \cdot 5^n}$.
+12. Suppose $\displaystyle\sum_{n=0}^{\infty} a_n (x - 1)^n$ converges at $x = -3$ and diverges at $x = 6$. Determine what can be concluded at $x = 4$, $x = -4$, and $x = 7$ (definitely converges, definitely diverges, or inconclusive).
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $R = 3$; at $x = \pm 3$ the series becomes $\sum \frac{(\pm 1)^n}{n^2}$, which converges absolutely $\implies [-3, 3]$.
+8. $R = 1$, center $a = 2$, open interval $(1, 3)$. At $x = 3$, $\sum \frac{1}{\sqrt{n}}$ diverges; at $x = 1$, $\sum \frac{(-1)^n}{\sqrt{n}}$ converges by the alternating series test $\implies [1, 3)$.
+9. $\frac{a_{n+1}}{a_n} = \left(\frac{n}{n+1}\right)^n = \frac{1}{(1+1/n)^n} \to \frac{1}{e}$, so $R = e$.
+10. First series: set $t = x^2$; it converges for $\lvert t\rvert < 4 \iff \lvert x\rvert < 2$, so $R = 2$. Second series: $\sqrt[n]{\lvert a_n\rvert} = (1 + \frac{1}{n})^n \to e$, so $R = \frac{1}{e}$.
+11. $\lvert 2x+1\rvert < 5$ gives $-3 < x < 2$. At $x = -3$ we get $\sum \frac{(-1)^n}{n}$ (converges); at $x = 2$ we get $\sum \frac{1}{n}$ (diverges) $\implies [-3, 2)$.
+12. Center $a = 1$: convergence at $-3$ gives $R \ge \lvert -3-1\rvert = 4$; divergence at $6$ gives $R \le \lvert 6-1\rvert = 5$. At $x = 4$ ($\lvert 4-1\rvert = 3 < 4 \le R$): definitely converges absolutely. At $x = 7$ ($\lvert 7-1\rvert = 6 > 5 \ge R$): definitely diverges. At $x = -4$ ($\lvert -4-1\rvert = 5$): inconclusive, since $R$ may be $4$ or $5$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

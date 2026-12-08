@@ -149,6 +149,29 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate $\displaystyle\int \frac{dx}{\cos x}$ and $\displaystyle\int \tan^3 x\,dx$.
+8. Evaluate $\displaystyle\int \frac{dx}{2+\sin x+\cos x}$ using the Weierstrass substitution $t=\tan\dfrac{x}{2}$.
+9. Evaluate $\displaystyle\int \frac{dx}{(1+x^2)^{3/2}}$ via the trigonometric substitution $x=\tan\theta$.
+10. Evaluate $\displaystyle\int \sqrt{a^2-x^2}\,dx$ ($a>0$) using $x=a\sin\theta$, and deduce the area of a disk of radius $a$.
+11. Evaluate $\displaystyle\int \frac{dx}{x+\sqrt{x^2+x+1}}$ using the Euler substitution $\sqrt{x^2+x+1}=t-x$.
+12. Evaluate $\displaystyle\int_0^{\pi/2} \frac{\sin^3 x}{\sin^3 x + \cos^3 x}\,dx$ and $\displaystyle\int \frac{dx}{\sqrt{x^2+4x+5}}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. (a) $\ln\lvert\sec x+\tan x\rvert+C$. (b) $\int\tan x(\sec^2 x-1)\,dx = \dfrac{1}{2}\tan^2 x + \ln\lvert\cos x\rvert + C$.
+8. Substituting $t=\tan\frac{x}{2}$ gives $\int\dfrac{2\,dt}{t^2+2t+3} = \sqrt{2}\arctan\dfrac{\tan(x/2)+1}{\sqrt{2}}+C$.
+9. With $x=\tan\theta$: $\int\cos\theta\,d\theta = \sin\theta + C = \dfrac{x}{\sqrt{1+x^2}} + C$.
+10. $\dfrac{x}{2}\sqrt{a^2-x^2} + \dfrac{a^2}{2}\arcsin\dfrac{x}{a} + C$; the semicircle area over $[-a,a]$ is $\dfrac{\pi a^2}{2}$, giving $\pi a^2$ for the full disk.
+11. Let $t=x+\sqrt{x^2+x+1}$, so $x=\dfrac{t^2-1}{2t+1}$ and $dx=\dfrac{2(t^2+t+1)}{(2t+1)^2}\,dt$. Partial fractions yield $2\ln\lvert t\rvert - \dfrac{3}{2}\ln\lvert 2t+1\rvert + \dfrac{3}{2(2t+1)} + C$.
+12. (a) Substituting $u=\dfrac{\pi}{2}-x$ yields $\dfrac{\pi}{4}$. (b) $\ln\big(x+2+\sqrt{x^2+4x+5}\big)+C$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: Euler Substitutions for $\sqrt{ax^2 + bx + c}$
 
 When an integrand contains $\sqrt{ax^2 + bx + c}$, Demidovich (Ch. 4, Sec. 9) uses **Euler's first substitution** (for $a > 0$): set $\sqrt{ax^2 + bx + c} = \pm\sqrt{a}\,x + t$ to reduce the integral to a rational function of $t$.

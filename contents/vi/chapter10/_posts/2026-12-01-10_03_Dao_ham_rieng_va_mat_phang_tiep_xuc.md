@@ -128,6 +128,29 @@ Với $f=e^x\sin y$ tại $\left(0,\tfrac\pi2\right)$: $f=1$, $f_x=1$, $f_y=0$, 
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Tính các đạo hàm riêng cấp một của $f(x, y) = x^y$ ($x > 0$) và $g(x, y, z) = \ln\!\left(x + \sqrt{x^2 + y^2 + z^2}\right)$.
+8. Viết phương trình mặt phẳng tiếp xúc và đường thẳng pháp tuyến của mặt $z = x^2 - 2xy + y^3$ tại điểm $(1, 2, 5)$.
+9. Tìm điểm trên mặt paraboloid $z = x^2 + 2y^2$ sao cho mặt phẳng tiếp xúc tại đó song song với mặt phẳng $4x - 8y - z = 10$.
+10. Cho $u(x, y) = \dfrac{x^2 y}{x + y}$ ($x + y \ne 0$). Chứng minh $x u_x + y u_y = 2u$.
+11. Cho $f(x, y) = \begin{cases} \dfrac{xy(x^2 - y^2)}{x^2 + y^2}, & (x, y) \ne (0, 0) \\ 0, & (x, y) = (0, 0). \end{cases}$ Tính $f_x(0, 0)$ và $f_y(0, 0)$ bằng định nghĩa.
+12. Chứng minh rằng mọi mặt phẳng tiếp xúc của mặt $z = x\,\varphi\!\left(\dfrac{y}{x}\right)$ (với $\varphi$ khả vi, $x \ne 0$) đều đi qua gốc tọa độ $O(0, 0, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $f_x = y x^{y-1}$, $f_y = x^y \ln x$. Đặt $r = \sqrt{x^2 + y^2 + z^2}$: $g_x = \frac{1}{r}$, $g_y = \frac{y}{r(x+r)}$, $g_z = \frac{z}{r(x+r)}$.
+8. $f_x(1, 2) = -2$, $f_y(1, 2) = 10$. Tiếp diện: $2x - 10y + z + 13 = 0$; pháp tuyến: $\frac{x - 1}{2} = \frac{y - 2}{-10} = \frac{z - 5}{1}$.
+9. Pháp tuyến $(2x, 4y, -1)$ cùng phương với $(4, -8, -1) \implies x = 2$, $y = -2$, $z = 12$. Điểm $(2, -2, 12)$.
+10. $u_x = \frac{x^2 y + 2xy^2}{(x+y)^2}$, $u_y = \frac{x^3}{(x+y)^2} \implies x u_x + y u_y = \frac{2x^2 y(x+y)}{(x+y)^2} = 2u$.
+11. $f_x(0, 0) = \lim_{h\to 0}\frac{f(h, 0) - 0}{h} = 0$, và tương tự $f_y(0, 0) = 0$.
+12. $z_x = \varphi(\frac{y}{x}) - \frac{y}{x}\varphi'(\frac{y}{x})$, $z_y = \varphi'(\frac{y}{x})$. Tại $(x_0, y_0, z_0)$, thay $(0, 0, 0)$ vào tiếp diện $z - z_0 = z_x(x - x_0) + z_y(y - y_0)$ được $-z_0 = -x_0 z_x - y_0 z_y$, đúng vì $x_0 z_x + y_0 z_y = x_0\varphi(\frac{y_0}{x_0}) = z_0$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

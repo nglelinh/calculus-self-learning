@@ -132,6 +132,30 @@ $$PV=\int_0^{10}te^{-rt}\,dt=\frac{1-e^{-rT}(1+rT)}{r^2}=\frac{1-1.8e^{-0.8}}{0.
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\int x^2 e^{-x}\,dx$ và $\displaystyle\int x\arctan x\,dx$.
+8. Tính $\displaystyle\int \arcsin x\,dx$ và $\displaystyle\int \ln(x^2+1)\,dx$.
+9. Tính $\displaystyle\int \sin(\ln x)\,dx$ ($x>0$).
+10. Thiết lập công thức truy hồi cho $I_n = \displaystyle\int \frac{dx}{(x^2+1)^n}$ ($n\ge 1$) bằng tích phân từng phần, rồi áp dụng tính $I_2$.
+11. Tính $\displaystyle\int_0^1 x^3\sqrt{1-x^2}\,dx$.
+12. Cho $f$ có đạo hàm cấp hai liên tục trên $[a,b]$. Chứng minh:
+$$\int_a^b (x-a)(b-x)f''(x)\,dx = (b-a)\big(f(a)+f(b)\big) - 2\int_a^b f(x)\,dx.$$
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. (a) $-(x^2+2x+2)e^{-x}+C$. (b) Đặt $u=\arctan x$, $dv=x\,dx$ (chọn $v=\frac{x^2+1}{2}$): $\dfrac{x^2+1}{2}\arctan x - \dfrac{x}{2} + C$.
+8. (a) $x\arcsin x + \sqrt{1-x^2} + C$. (b) $x\ln(x^2+1) - 2x + 2\arctan x + C$.
+9. Tích phân từng phần hai lần (dạng vòng lặp): $\dfrac{x}{2}\big(\sin(\ln x)-\cos(\ln x)\big) + C$.
+10. Với $u=\dfrac{1}{(x^2+1)^n}$, $dv=dx$: $I_n = \dfrac{x}{(x^2+1)^n} + 2n(I_n - I_{n+1})$, suy ra $I_{n+1} = \dfrac{x}{2n(x^2+1)^n} + \dfrac{2n-1}{2n}I_n$. Với $n=1$: $I_2 = \dfrac{x}{2(x^2+1)} + \dfrac{1}{2}\arctan x + C$.
+11. Đặt $u=x^2$, $dv=x\sqrt{1-x^2}\,dx$: $\left[-\dfrac{x^2}{3}(1-x^2)^{3/2}\right]_0^1 + \dfrac{2}{3}\int_0^1 x(1-x^2)^{3/2}\,dx = \dfrac{2}{15}$.
+12. Từng phần lần 1 với $u=(x-a)(b-x)$, $dv=f''(x)\,dx$ (số hạng biên bằng $0$): thu được $\int_a^b(2x-a-b)f'(x)\,dx$. Từng phần lần 2 với $u=2x-a-b$, $dv=f'(x)\,dx$ cho $(b-a)(f(a)+f(b)) - 2\int_a^b f(x)\,dx$.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Công thức truy hồi cho $\int \tan^m x\,dx$
 
 Demidovich (Chương 4, §7, Ví dụ 5 & §11) thường hạ bậc $\tan^m x$ bằng đồng nhất thức $\tan^2 x = \sec^2 x - 1$ (không cần tích phân từng phần), hoặc dùng từng phần để lập công thức truy hồi cho $I_n = \int \dfrac{dx}{(x^2 + a^2)^n}$.

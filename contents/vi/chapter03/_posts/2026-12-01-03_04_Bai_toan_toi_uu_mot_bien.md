@@ -122,6 +122,29 @@ $L\'\'=2\sum x_i^2>0$, nên đây là min toàn cục. Hồi quy tuyến tính n
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tìm diện tích lớn nhất của hình chữ nhật nội tiếp trong nửa đường tròn bán kính $R$ (hai đỉnh nằm trên đường kính, hai đỉnh trên nửa đường tròn).
+8. Tìm bán kính $r$ và chiều cao $h$ của hình trụ có thể tích lớn nhất nội tiếp trong hình cầu bán kính $R$.
+9. Đường dây nối từ trạm $A$ trên bờ biển thẳng đến đảo $B$ cách bờ $3\text{ km}$. Điểm $C$ trên bờ gần $B$ nhất cách $A$ $5\text{ km}$. Chi phí đi dây trên bờ là $300$ triệu đồng/km, dưới nước là $500$ triệu đồng/km. Chọn điểm $M$ trên $AC$ cách $C$ khoảng $x$ để tổng chi phí nhỏ nhất.
+10. Tìm điểm trên đồ thị $y = \sqrt{x}$ gần điểm $(4, 0)$ nhất.
+11. Trong các hình nón có đường sinh $l$ cho trước, tìm chiều cao $h$ để thể tích hình nón lớn nhất.
+12. Cho $a, b > 0$. Tìm giá trị nhỏ nhất của $f(x) = \dfrac{a}{\sin x} + \dfrac{b}{\cos x}$ trên $\left(0, \dfrac{\pi}{2}\right)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Gọi nửa bề rộng là $x \in [0, R]$, chiều cao là $\sqrt{R^2 - x^2}$. Cực đại hoá $x^2(R^2 - x^2)$ được $x = \tfrac{R}{\sqrt{2}}$, diện tích lớn nhất $A_{\max} = R^2$.
+8. $r^2 = R^2 - \tfrac{h^2}{4}$, $V(h) = \pi\left(R^2 - \tfrac{h^2}{4}\right)h$ với $h \in [0, 2R]$. $V\'(h) = 0 \implies h = \dfrac{2R}{\sqrt{3}}$, $r = R\sqrt{\dfrac{2}{3}}$.
+9. Chi phí $C(x) = 300(5 - x) + 500\sqrt{x^2 + 9}$, $x \in [0, 5]$. Giải $C\'(x) = -300 + \tfrac{500x}{\sqrt{x^2+9}} = 0$ được $x = \dfrac{9}{4} = 2{,}25\text{ km}$.
+10. Cực tiểu hoá $D^2(x) = (x - 4)^2 + x = x^2 - 7x + 16$ ($x \ge 0$): $x = \dfrac{7}{2}$, điểm $\left(\dfrac{7}{2},\, \sqrt{\dfrac{7}{2}}\right)$, khoảng cách $\dfrac{\sqrt{15}}{2}$.
+11. $V(h) = \tfrac{1}{3}\pi(l^2 - h^2)h$ ($0 \le h \le l$). $V\'(h) = \tfrac{1}{3}\pi(l^2 - 3h^2) = 0 \implies h = \dfrac{l}{\sqrt{3}}$.
+12. $f\'(x) = -\tfrac{a\cos x}{\sin^2 x} + \tfrac{b\sin x}{\cos^2 x} = 0 \implies \tan x = (a/b)^{1/3}$. Khi đó $\sin x = \tfrac{a^{1/3}}{\sqrt{a^{2/3}+b^{2/3}}}$, $\cos x = \tfrac{b^{1/3}}{\sqrt{a^{2/3}+b^{2/3}}}$, nên $f_{\min} = \left(a^{2/3} + b^{2/3}\right)^{3/2}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

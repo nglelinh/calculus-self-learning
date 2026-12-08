@@ -152,6 +152,29 @@ dài hơn tầm xa 20 m khoảng 15%.
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính độ dài cung đường cong dây xích $y=a\cosh\dfrac{x}{a}$ trên $[-a,a]$ ($a>0$).
+8. Tính độ dài cung đường cong $y=\ln(\cos x)$ với $0\le x\le \dfrac{\pi}{3}$.
+9. Tính độ dài toàn bộ đường hình tim (cardioid) $r=a(1+\cos\theta)$ ($a>0$).
+10. Tính diện tích mặt tròn xoay tạo bởi quay cung $y=x^3$ ($0\le x\le 1$) quanh trục $Ox$.
+11. Tính diện tích mặt tròn xoay tạo bởi quay đường astroid $x=a\cos^3 t$, $y=a\sin^3 t$ ($0\le t\le \pi$) quanh trục $Ox$.
+12. (Kèn Gabriel) Quay đường $y=\dfrac{1}{x}$ ($x\ge 1$) quanh trục $Ox$. Chứng minh thể tích hữu hạn nhưng diện tích mặt xung quanh vô hạn.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $y'=\sinh\dfrac{x}{a}$, $\sqrt{1+(y')^2}=\cosh\dfrac{x}{a}$. $L=\int_{-a}^a\cosh\dfrac{x}{a}\,dx = 2a\sinh 1 = a\left(e-\dfrac{1}{e}\right)$.
+8. $y'=-\tan x$, $\sqrt{1+(y')^2}=\sec x$. $L=\int_0^{\pi/3}\sec x\,dx = \ln(2+\sqrt{3})$.
+9. $L=2\int_0^\pi\sqrt{r^2+(r')^2}\,d\theta = 2a\int_0^\pi\sqrt{2+2\cos\theta}\,d\theta = 4a\int_0^\pi\cos\dfrac{\theta}{2}\,d\theta = 8a$.
+10. $S=2\pi\int_0^1 x^3\sqrt{1+9x^4}\,dx = \dfrac{\pi}{27}(10\sqrt{10}-1)$.
+11. Trên $[0,\pi/2]$, $ds=3a\sin t\cos t\,dt$. Theo tính đối xứng: $S=4\pi\int_0^{\pi/2}(a\sin^3 t)(3a\sin t\cos t)\,dt = \dfrac{12\pi a^2}{5}$.
+12. $V=\pi\int_1^\infty\dfrac{dx}{x^2}=\pi < \infty$, nhưng $S=2\pi\int_1^\infty\dfrac{1}{x}\sqrt{1+\dfrac{1}{x^4}}\,dx \ge 2\pi\int_1^\infty\dfrac{dx}{x}=\infty$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

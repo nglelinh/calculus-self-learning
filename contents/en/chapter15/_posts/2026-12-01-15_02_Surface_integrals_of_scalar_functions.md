@@ -107,6 +107,27 @@ $$\int_0^1\int_0^2y\sqrt{2+4y^2}\,dy\,dx=\Big[\frac{(2+4y^2)^{3/2}}{12}\Big]_0^2
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Evaluate $\iint_S(x+y+z)\,dS$ where $S$ is the part of the plane $x+y+z=1$ in the first octant.
+8. Evaluate $\iint_S z\,dS$ where $S$ is the part of the paraboloid $z=x^2+y^2$ below $z=1$.
+9. Evaluate $\iint_S\dfrac{dS}{x^2+y^2+z^2}$ where $S$ is the lateral surface of the cylinder $x^2+y^2=R^2$, $-h\le z\le h$ ($R,h>0$).
+10. Find the center of mass of the homogeneous conical surface $z=\sqrt{x^2+y^2}$, $0\le z\le h$.
+11. Find the moment of inertia $I_z$ about the $z$-axis of a homogeneous spherical shell $x^2+y^2+z^2=R^2$ of mass $M$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. On $S$, $x+y+z=1$ and $dS=\sqrt3\,dx\,dy$: $\sqrt3\cdot\tfrac12=\dfrac{\sqrt3}{2}$.
+8. $dS=\sqrt{1+4r^2}\,r\,dr\,d\theta$: $2\pi\int_0^1 r^3\sqrt{1+4r^2}\,dr=\dfrac{\pi(25\sqrt5+1)}{60}$ (substitute $u=1+4r^2$).
+9. $dS=R\,d\theta\,dz$: $2\pi\int_{-h}^h\dfrac{R}{R^2+z^2}\,dz=4\pi\arctan\dfrac hR$.
+10. By symmetry $\bar x=\bar y=0$. Since $dS=\sqrt2\,r\,dr\,d\theta$ and $z=r$: $\bar z=\dfrac{\int_0^h r^2\,dr}{\int_0^h r\,dr}=\dfrac23 h$.
+11. With surface density $\sigma=\tfrac{M}{4\pi R^2}$: $I_z=\sigma\int_0^{2\pi}\int_0^\pi R^4\sin^3\varphi\,d\varphi\,d\theta=\tfrac23 MR^2$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

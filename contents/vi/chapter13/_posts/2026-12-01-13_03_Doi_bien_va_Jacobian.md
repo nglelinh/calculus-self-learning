@@ -118,6 +118,27 @@ $$J=\det\begin{pmatrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{pmatrix}=-\tfra
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Chuyển sang toạ độ cực tính $\iint_D\sqrt{4-x^2-y^2}\,dA$ trên nửa đĩa $x^2+y^2\le4$, $y\ge0$.
+8. Tính $\iint_D\arctan\dfrac yx\,dA$ với $D=\lbrace(x,y):1\le x^2+y^2\le4,\ 0\le y\le x\rbrace$.
+9. Dùng phép đổi biến $u=xy$, $v=\dfrac yx$ tính $\iint_D\dfrac yx\,dA$ trên miền $1\le xy\le2$, $1\le\dfrac yx\le4$, $x,y>0$.
+10. Dùng phép đổi biến tuyến tính $u=x+y$, $v=x-2y$ tính $\iint_D(x+y)^2\,dA$ trên hình bình hành giới hạn bởi $x+y=0$, $x+y=2$, $x-2y=0$, $x-2y=3$.
+11. Đặt $I=\int_0^\infty e^{-x^2}\,dx$. Kẹp hình vuông $[0,R]^2$ giữa hai hình quạt $r\le R$ và $r\le R\sqrt2$ trong góc phần tư thứ nhất để chứng minh $I=\dfrac{\sqrt\pi}{2}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $\int_0^\pi\int_0^2\sqrt{4-r^2}\,r\,dr\,d\theta=\pi\cdot\tfrac83=\dfrac{8\pi}{3}$.
+8. Trong cực, $\arctan(y/x)=\theta\in[0,\pi/4]$, $r\in[1,2]$: $\big(\int_0^{\pi/4}\theta\,d\theta\big)\big(\int_1^2 r\,dr\big)=\tfrac{\pi^2}{32}\cdot\tfrac32=\dfrac{3\pi^2}{64}$.
+9. $\dfrac{\partial(u,v)}{\partial(x,y)}=\det\begin{pmatrix}y&x\\\\-y/x^2&1/x\end{pmatrix}=2\dfrac yx=2v$, nên $\lvert J\rvert=\dfrac1{2v}$. Tích phân là $\int_1^4\int_1^2 v\cdot\dfrac1{2v}\,du\,dv=\dfrac32$.
+10. $\lvert\partial(u,v)/\partial(x,y)\rvert=\lvert-2-1\rvert=3\Rightarrow \lvert J\rvert=\tfrac13$. Kết quả $\tfrac13\int_0^3\int_0^2 u^2\,du\,dv=\dfrac83$.
+11. $\tfrac\pi4(1-e^{-R^2})\le\big(\int_0^R e^{-x^2}\,dx\big)^2\le\tfrac\pi4(1-e^{-2R^2})$. Cho $R\to\infty$ suy ra $I^2=\tfrac\pi4$, nên $I=\tfrac{\sqrt\pi}{2}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

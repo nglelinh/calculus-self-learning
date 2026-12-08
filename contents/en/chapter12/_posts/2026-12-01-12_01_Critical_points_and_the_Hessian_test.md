@@ -137,6 +137,27 @@ In terms of eigenvalues: the symmetric $H$ has two real eigenvalues $\lambda_1$,
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Find and classify the critical points of $f(x,y)=x^3+y^3-3xy$.
+8. Find and classify the critical points of $f(x,y)=(2x^2+y^2)e^{-x^2-y^2}$.
+9. Find and classify the critical points of $f(x,y)=x^4+y^4-2x^2+4xy-2y^2$.
+10. Find all values of the parameter $a\in\mathbb R$ such that $(0,0)$ is a strict local minimum of $f(x,y)=x^2+axy+2y^2+x^3$.
+11. Show that $f(x,y)=x^2+xy+y^2+x-y+1$ has a unique critical point and that it is a global minimum on $\mathbb R^2$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $(0,0)$ has $D=-9<0$: saddle point; $(1,1)$ has $D=27>0$, $f_{xx}=6>0$: local minimum $f(1,1)=-1$.
+8. $(0,0)$: $D=8>0$, $f_{xx}=4>0$ (local min $0$); $(\pm1,0)$: $D=16e^{-2}>0$, $f_{xx}=-8e^{-1}<0$ (local max $2/e$); $(0,\pm1)$: $D=-8e^{-2}<0$ (saddle $1/e$).
+9. Adding $f_x=0$ and $f_y=0$ gives $x^3+y^3=0\Rightarrow y=-x$. At $(\pm\sqrt2,\mp\sqrt2)$: $D=384>0$, $f_{xx}=20>0$ (local min $-8$). At $(0,0)$: $D=0$; along $y=x$ we have $f=2x^4>0$, while along $y=-x$ we have $f=2x^4-8x^2<0$ for small $x\ne0$, so $(0,0)$ is a saddle point.
+10. $D=8-a^2>0\iff \lvert a\rvert<2\sqrt2$. When $a=\pm2\sqrt2$, along $x\pm\sqrt2\,y=0$ we get $f=x^3$, which changes sign near $0$; hence the necessary and sufficient condition is $\lvert a\rvert<2\sqrt2$.
+11. The unique critical point is $(-1,1)$. Writing $f(x,y)=\tfrac12(x+y)^2+\tfrac12(x+1)^2+\tfrac12(y-1)^2\ge0=f(-1,1)$ proves it is the global minimum.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

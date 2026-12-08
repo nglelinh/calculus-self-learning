@@ -141,6 +141,29 @@ With $P=10$ million, $i=8\%$, $n=10$: $PV\approx67.10$ million. As $n\to\infty$ 
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate the telescoping series $\displaystyle\sum_{n=1}^\infty \frac{1}{n(n+1)(n+2)}$.
+8. Evaluate $\displaystyle\sum_{n=1}^\infty \frac{2^n + 3^n}{6^n}$ and $\displaystyle\sum_{n=1}^\infty \arctan\frac{1}{n^2+n+1}$.
+9. Test for convergence: $\displaystyle\sum_{n=1}^\infty \frac{\sqrt{n+1}-\sqrt{n}}{\sqrt{n}}$ and $\displaystyle\sum_{n=1}^\infty \left(\sqrt{n+1}-\sqrt{n}\right)$.
+10. A ball is dropped from $10\text{ m}$ and rebounds to $\dfrac{3}{4}$ of its previous height on each bounce. Find the total distance traveled.
+11. (Olivier's theorem) Prove that if $\sum a_n$ converges with $a_n\ge 0$ decreasing, then $\displaystyle\lim_{n\to\infty} n a_n = 0$.
+12. Prove that the generalized harmonic series $\displaystyle\sum_{n=1}^\infty \frac{1}{an+b}$ ($a>0$, $b\ge 0$) diverges by comparison with $\sum \dfrac{1}{n}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. $\dfrac{1}{n(n+1)(n+2)}=\dfrac{1}{2}\left(\dfrac{1}{n(n+1)}-\dfrac{1}{(n+1)(n+2)}\right)$, so $S_N=\dfrac{1}{2}\left(\dfrac{1}{2}-\dfrac{1}{(N+1)(N+2)}\right)\to \dfrac{1}{4}$.
+8. (a) Split into $\sum(1/3)^n + \sum(1/2)^n = \dfrac{1}{2}+1=\dfrac{3}{2}$. (b) Use $\arctan\dfrac{1}{n^2+n+1}=\arctan(n+1)-\arctan n$: $S_N=\arctan(N+1)-\dfrac{\pi}{4}\to \dfrac{\pi}{4}$.
+9. (a) $\dfrac{\sqrt{n+1}-\sqrt{n}}{\sqrt{n}}=\dfrac{1}{\sqrt{n}(\sqrt{n+1}+\sqrt{n})} \ge \dfrac{1}{2(n+1)}$, divergent. (b) $S_N=\sqrt{N+1}-1\to\infty$, divergent even though $a_n\to 0$.
+10. $S = 10 + 2\cdot 10\sum_{k=1}^\infty \left(\dfrac{3}{4}\right)^k = 10 + 60 = 70\text{ m}$.
+11. Since $\sum a_n$ converges, $S_{2n}-S_n = a_{n+1}+\dots+a_{2n}\to 0$. Monotonicity gives $S_{2n}-S_n \ge n a_{2n}\ge 0$, so $2n a_{2n}\to 0$ (and similarly $(2n+1)a_{2n+1}\to 0$).
+12. For $n\ge 1$, $\dfrac{1}{an+b}\ge \dfrac{1}{(a+b)n}$, so the series diverges by comparison with the harmonic series.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

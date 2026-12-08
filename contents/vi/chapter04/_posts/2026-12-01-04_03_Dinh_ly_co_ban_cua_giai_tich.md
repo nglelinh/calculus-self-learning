@@ -146,6 +146,29 @@ $$P(X\le x)=\int_0^x\lambda e^{-\lambda t}\,dt=\Big[-e^{-\lambda t}\Big]_0^x=1-e
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\dfrac{d}{dx}\displaystyle\int_{\sin x}^{\cos x} \frac{dt}{1+t^4}$.
+8. Tìm các điểm cực trị địa phương của hàm $F(x)=\displaystyle\int_0^x (t^2-3t+2)e^{-t}\,dt$.
+9. Tính $\displaystyle\lim_{x\to 0} \frac{\int_0^x t\sin(t^2)\,dt}{x^4}$.
+10. Tìm hàm khả vi $f(x)$ thoả mãn $f(x) = 2 + \displaystyle\int_0^x \frac{f(t)}{1+t^2}\,dt$ với mọi $x\in\mathbb{R}$.
+11. Tính $\displaystyle\int_{-1}^2 \lvert x^2-1\rvert\,dx$.
+12. Cho $f$ liên tục trên $\mathbb{R}$ và $g(x)=\displaystyle\int_0^x f(t)(x-t)\,dt$. Chứng minh $g'(x)=\displaystyle\int_0^x f(t)\,dt$ và $g''(x)=f(x)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Áp dụng quy tắc Leibniz: $-\dfrac{\sin x}{1+\cos^4 x} - \dfrac{\cos x}{1+\sin^4 x}$.
+8. $F'(x)=(x-1)(x-2)e^{-x}$. Đạo hàm đổi dấu từ $+$ sang $-$ tại $x=1$ (cực đại địa phương) và từ $-$ sang $+$ tại $x=2$ (cực tiểu địa phương).
+9. Áp dụng quy tắc L'Hôpital (dạng $0/0$): $\lim_{x\to 0}\dfrac{x\sin(x^2)}{4x^3}=\lim_{x\to 0}\dfrac{\sin(x^2)}{4x^2}=\dfrac{1}{4}$.
+10. Ta có $f(0)=2$ và $f'(x)=\dfrac{f(x)}{1+x^2}$. Do đó $\dfrac{d}{dx}\big(f(x)e^{-\arctan x}\big)=0$, suy ra $f(x)=2e^{\arctan x}$.
+11. Tách đoạn tại $x=1$: $\int_{-1}^1(1-x^2)\,dx + \int_1^2(x^2-1)\,dx = \dfrac{4}{3}+\dfrac{4}{3}=\dfrac{8}{3}$.
+12. Viết $g(x)=x\int_0^x f(t)\,dt - \int_0^x tf(t)\,dt$. Đạo hàm cho $g'(x)=\int_0^x f(t)\,dt + xf(x) - xf(x) = \int_0^x f(t)\,dt$, suy ra $g''(x)=f(x)$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -165,6 +165,29 @@ Cho động năng $\tfrac12mv^2=W$ và dùng $g=GM/R^2$: $v=\sqrt{2gR}=\sqrt{2\c
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\int_0^\infty \frac{dx}{(1+x^2)^2}$ và $\displaystyle\int_0^1 \ln x\,dx$.
+8. Xét sự hội tụ của $\displaystyle\int_0^\infty \frac{\sin^2 x}{x^2}\,dx$.
+9. Tìm tất cả các giá trị $\alpha\in\mathbb{R}$ để tích phân $\displaystyle\int_0^1 \frac{dx}{x^\alpha (1-x)^{1-\alpha}}$ hội tụ.
+10. Chứng minh $\displaystyle\int_1^\infty \frac{\sin x}{x}\,dx$ hội tụ (bán hội tụ), nhưng không hội tụ tuyệt đối.
+11. Tính giá trị chính Cauchy của $\displaystyle\int_{-1}^2 \frac{dx}{x}$ và giải thích vì sao tích phân suy rộng thông thường phân kỳ.
+12. Tính $\displaystyle\int_0^\infty e^{-ax}\cos(bx)\,dx$ với $a>0$, $b\in\mathbb{R}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. (a) $\left[\dfrac{x}{2(1+x^2)}+\dfrac{1}{2}\arctan x\right]_0^\infty = \dfrac{\pi}{4}$. (b) $\lim_{\varepsilon\to 0^+}[x\ln x - x]_\varepsilon^1 = -1$.
+8. Tại $x=0$, $\lim_{x\to 0}\dfrac{\sin^2 x}{x^2}=1$ (khả triển liên tục). Trên $[1,\infty)$, $0\le\dfrac{\sin^2 x}{x^2}\le\dfrac{1}{x^2}$ nên hội tụ.
+9. Tại $x=0^+$ cần $\alpha<1$; tại $x=1^-$ cần $1-\alpha<1 \iff \alpha>0$. Vậy hội tụ khi và chỉ khi $0<\alpha<1$.
+10. Tích phân từng phần: $\int_1^B\dfrac{\sin x}{x}\,dx = \left[-\dfrac{\cos x}{x}\right]_1^B - \int_1^B\dfrac{\cos x}{x^2}\,dx$, hội tụ khi $B\to\infty$. Tuy nhiên $\int_{k\pi}^{(k+1)\pi}\dfrac{\lvert\sin x\rvert}{x}\,dx \ge \dfrac{2}{(k+1)\pi}$, nên không hội tụ tuyệt đối.
+11. Tích phân thông thường phân kỳ vì $\int_0^2\dfrac{dx}{x}=\infty$. Giá trị chính Cauchy: $\lim_{\varepsilon\to 0^+}\left(\int_{-1}^{-\varepsilon}\dfrac{dx}{x}+\int_{\varepsilon}^2\dfrac{dx}{x}\right)=\ln 2$.
+12. Tích phân từng phần hai lần cho nguyên hàm $\dfrac{e^{-ax}(b\sin bx - a\cos bx)}{a^2+b^2}$; với $a>0$, giá trị là $\dfrac{a}{a^2+b^2}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

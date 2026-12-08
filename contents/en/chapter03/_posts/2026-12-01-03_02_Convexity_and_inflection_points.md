@@ -144,6 +144,29 @@ Since $\ln$ is increasing: $\dfrac{x_1+\dots+x_n}n\ge\sqrt[n]{x_1\cdots x_n}$. F
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find the intervals of convexity/concavity and inflection points of $f(x) = \ln(x^2 + 1)$.
+8. Find the intervals of convexity/concavity and inflection points of $f(x) = x e^{-x}$.
+9. Find $a, b$ so that $y = x^3 + ax^2 + bx$ has an inflection point at $(1, -2)$.
+10. Use Jensen's inequality to prove $\sqrt{ab} \le \dfrac{a + b}{2}$ for $a, b > 0$.
+11. Prove that for all $x, y \in \left(0, \dfrac{\pi}{2}\right)$, $\dfrac{\sin x + \sin y}{2} \le \sin\left(\dfrac{x + y}{2}\right)$.
+12. Let $f(x) = x^4 - 4x^3 + 6x^2$. Explain why $f\'\'(x) = 0$ has a root yet the graph of $f$ has no inflection point.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $f\'\'(x) = \dfrac{2(1 - x^2)}{(x^2 + 1)^2}$: convex on $(-1, 1)$, concave on $(-\infty, -1)$ and $(1, +\infty)$; inflection points $(-1, \ln 2)$ and $(1, \ln 2)$.
+8. $f\'\'(x) = (x - 2)e^{-x}$: concave on $(-\infty, 2)$, convex on $(2, +\infty)$, inflection point $(2, 2e^{-2})$.
+9. $y\'\'(1) = 6 + 2a = 0 \implies a = -3$. Since $(1, -2)$ lies on the curve, $1 - 3 + b = -2 \implies b = 0$.
+10. $f(x) = -\ln x$ is convex on $(0, +\infty)$ since $f\'\'(x) = \tfrac{1}{x^2} > 0$. Apply Jensen with $\lambda_1 = \lambda_2 = \tfrac{1}{2}$: $-\ln\tfrac{a+b}{2} \le -\tfrac{\ln a + \ln b}{2} = -\ln\sqrt{ab}$.
+11. On $(0, \tfrac{\pi}{2})$, $(\sin x)\'\' = -\sin x < 0$, so $\sin x$ is concave; apply Jensen's inequality for concave functions.
+12. $f\'\'(x) = 12(x - 1)^2 \ge 0$ for all $x \in \mathbb{R}$. Although $f\'\'(1) = 0$, $f\'\'$ does not change sign across $x = 1$, so $(1, 3)$ is not an inflection point.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

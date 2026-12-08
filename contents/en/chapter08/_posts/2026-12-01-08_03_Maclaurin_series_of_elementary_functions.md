@@ -153,6 +153,29 @@ The first term is Newton's kinetic energy. At $v=0.1c$: $\gamma-1=0.0050378$, an
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find the Maclaurin series of $\cosh x = \dfrac{e^x + e^{-x}}{2}$ and $\sinh x = \dfrac{e^x - e^{-x}}{2}$, along with their radii of convergence.
+8. Expand $f(x) = \dfrac{1}{\sqrt{1 - x^2}}$ as a Maclaurin series up to the $x^6$ term using the binomial series.
+9. Expand $f(x) = \ln\dfrac{1 + x}{1 - x}$ as a Maclaurin series and state its interval of convergence.
+10. Expand $f(x) = \dfrac{x}{1 - 3x + 2x^2}$ as a power series around $x = 0$ (give the general term and the first $4$ terms).
+11. Expand $f(x) = e^x \cos x$ up to $x^4$ by multiplying series or using Euler's formula.
+12. Compute $f^{(10)}(0)$ for $f(x) = x^2 e^{-x^2}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $\cosh x = \sum_{k=0}^\infty \frac{x^{2k}}{(2k)!}$ and $\sinh x = \sum_{k=0}^\infty \frac{x^{2k+1}}{(2k+1)!}$, both with $R = \infty$.
+8. Apply $(1+u)^{-1/2} = 1 - \frac{1}{2}u + \frac{3}{8}u^2 - \frac{5}{16}u^3 + \cdots$ with $u = -x^2$: $1 + \frac{1}{2}x^2 + \frac{3}{8}x^4 + \frac{5}{16}x^6 + \cdots$ ($R = 1$).
+9. $\ln(1+x) - \ln(1-x) = 2\sum_{k=0}^\infty \frac{x^{2k+1}}{2k+1}$, convergent on $(-1, 1)$.
+10. Partial fractions give $\frac{1}{1-2x} - \frac{1}{1-x} = \sum_{n=1}^\infty (2^n - 1)x^n = x + 3x^2 + 7x^3 + 15x^4 + \cdots$ ($R = \frac{1}{2}$).
+11. $e^x \cos x = \operatorname{Re}\big(e^{(1+i)x}\big) = 1 + x - \frac{x^3}{3} - \frac{x^4}{6} + \cdots$
+12. $x^2 e^{-x^2} = \sum_{k=0}^\infty \frac{(-1)^k}{k!} x^{2k+2}$. The $x^{10}$ coefficient corresponds to $k = 4$, giving $\frac{1}{4!} = \frac{1}{24}$, so $f^{(10)}(0) = \frac{10!}{24} = 151200$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

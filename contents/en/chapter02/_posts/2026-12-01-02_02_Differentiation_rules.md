@@ -161,6 +161,29 @@ At $x=0$: $\sigma\'(0)=\tfrac14$. A neuron $y=\sigma(wx+b)$ has $\dfrac{\partial
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Differentiate and simplify: $y = \dfrac{\sin x - x\cos x}{\cos x + x\sin x}$.
+8. Differentiate $y = \ln\left(x + \sqrt{x^2 + a^2}\right)$ ($a \ne 0$).
+9. Differentiate and simplify: $y = \ln\left(\tan\dfrac{x}{2}\right)$ for $x \in (0, \pi)$.
+10. Find the points on $y = \dfrac{x - 1}{x + 1}$ where the tangent line is parallel to $x - 2y + 5 = 0$.
+11. Differentiate and simplify: $y = \arctan(\tanh x)$.
+12. Let $f(x) = (x - 1)(x - 2)\cdots(x - n)$. Compute $f\'(1)$ and $f\'(n)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Numerator derivative is $x\sin x$, denominator derivative is $x\cos x$. Thus $y\' = \dfrac{x\sin x(\cos x + x\sin x) - x\cos x(\sin x - x\cos x)}{(\cos x + x\sin x)^2} = \dfrac{x^2}{(\cos x + x\sin x)^2}$.
+8. $y\' = \dfrac{1 + \tfrac{x}{\sqrt{x^2 + a^2}}}{x + \sqrt{x^2 + a^2}} = \dfrac{1}{\sqrt{x^2 + a^2}}$.
+9. $y\' = \dfrac{1}{\tan(x/2)} \cdot \dfrac{1}{2\cos^2(x/2)} = \dfrac{1}{2\sin(x/2)\cos(x/2)} = \dfrac{1}{\sin x}$.
+10. The line has slope $\tfrac{1}{2}$. Solving $\dfrac{2}{(x+1)^2} = \dfrac{1}{2}$ gives $x = 1$ or $x = -3$: the points $(1, 0)$ and $(-3, 2)$.
+11. $y\' = \dfrac{1}{1 + \tanh^2 x} \cdot \dfrac{1}{\cosh^2 x} = \dfrac{1}{\cosh^2 x + \sinh^2 x} = \dfrac{1}{\cosh 2x}$.
+12. By the generalized product rule, every term containing $(x-1)$ vanishes at $x = 1$, so $f\'(1) = (1-2)(1-3)\cdots(1-n) = (-1)^{n-1}(n-1)!$. Similarly, $f\'(n) = (n-1)!$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -168,6 +168,29 @@ More frequent compounding pays more, but the gain is capped by $e^r$.
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Evaluate $\lim_{x\to 0}\dfrac{1 - \cos 4x}{x\sin 2x}$.
+8. Evaluate $\lim_{x\to 0}\dfrac{\ln(1 + 3x^2)}{e^{2x^2} - 1}$.
+9. Evaluate $\lim_{x\to +\infty}\left(\dfrac{x + 2}{x - 1}\right)^{2x + 1}$.
+10. Evaluate $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - \sqrt{1 - x}}{x}$.
+11. Evaluate $\lim_{x\to 0}\dfrac{\tan x - \sin x}{x^3}$.
+12. Compare the infinitesimals $f(x) = \sqrt{1 + x^2} - 1$ and $g(x) = 1 - \cos x$ as $x \to 0$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $1 - \cos 4x \sim \tfrac{(4x)^2}{2} = 8x^2$ and $x\sin 2x \sim 2x^2$, so the limit is $4$.
+8. $\ln(1 + 3x^2) \sim 3x^2$ and $e^{2x^2} - 1 \sim 2x^2$, so the limit is $\dfrac{3}{2}$.
+9. Write $\dfrac{x+2}{x-1} = 1 + \dfrac{3}{x-1}$. The product of the excess and exponent is $(2x+1)\dfrac{3}{x-1} \to 6$, so the limit is $e^6$.
+10. Add and subtract $1$: $\dfrac{\sqrt[3]{1+x} - 1}{x} + \dfrac{1 - \sqrt{1-x}}{x} \to \dfrac{1}{3} + \dfrac{1}{2} = \dfrac{5}{6}$.
+11. $\tan x - \sin x = \tan x(1 - \cos x) \sim x \cdot \dfrac{x^2}{2} = \dfrac{x^3}{2}$, so the limit is $\dfrac{1}{2}$.
+12. $f(x) = \dfrac{x^2}{\sqrt{1 + x^2} + 1} \sim \dfrac{x^2}{2}$ and $g(x) \sim \dfrac{x^2}{2}$, hence $\lim_{x\to 0}\dfrac{f(x)}{g(x)} = 1$: they are equivalent infinitesimals ($f \sim g$) of order $2$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: $1^\infty$ Forms & Rationalizing $n$-th Roots
 
 In B. P. Demidovich (*Problems in Mathematical Analysis*, Ch. 1, Sec. 3), two signature limit techniques are the **general $1^\infty$ exponential formula** and **substituting $x = t^k$ to clear mixed roots**.

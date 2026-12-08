@@ -119,6 +119,27 @@ Hai đường cùng điểm đầu, điểm cuối mà công khác nhau. Bài 14
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tính $\int_C(x^2-2xy)\,dx+(y^2-2xy)\,dy$ dọc theo parabol $y=x^2$ từ $(-1,1)$ tới $(1,1)$.
+8. Tính $\int_C y\,dx+z\,dy+x\,dz$ dọc theo đường xoắn ốc $r(t)=(\cos t,\sin t,t)$ từ $t=0$ tới $t=2\pi$.
+9. Tính $\int_C(x+y)\,dx+(x-y)\,dy$ dọc đường gấp khúc $(0,0)\to(1,0)\to(1,1)$ và so sánh với đoạn thẳng $(0,0)\to(1,1)$.
+10. Tính công của lực $F=(y^2,z^2,x^2)$ dọc đường cong xoắn $r(t)=(t,t^2,t^3)$ từ $(0,0,0)$ tới $(1,1,1)$.
+11. Tính $\oint_C\dfrac{x\,dy-y\,dx}{x^2+4y^2}$ dọc elip $x^2+4y^2=4$ ngược chiều kim đồng hồ.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Tham số $x=t, y=t^2$: $\int_{-1}^1\big((t^2-2t^3)+(t^4-2t^3)\cdot2t\big)\,dt=\int_{-1}^1(2t^5-4t^4+t^2)\,dt=-\dfrac{14}{15}$.
+8. $\int_0^{2\pi}(-\sin^2 t+t\cos t+\cos t)\,dt=-\pi$.
+9. Cả hai đường đều cho kết quả $1$, vì trường $F=(x+y,\ x-y)$ thoả mãn $P_y=1=Q_x$ (bảo toàn, hàm thế $\tfrac12 x^2+xy-\tfrac12 y^2$).
+10. $\int_0^1(t^4+t^6\cdot2t+t^2\cdot3t^2)\,dt=\int_0^1(4t^4+2t^7)\,dt=\dfrac45+\dfrac14=\dfrac{21}{20}$.
+11. Tham số $x=2\cos t$, $y=\sin t$ ($0\le t\le2\pi$): $x\,dy-y\,dx=2(\cos^2 t+\sin^2 t)\,dt=2\,dt$ và $x^2+4y^2=4$, nên $\int_0^{2\pi}\tfrac24\,dt=\pi$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

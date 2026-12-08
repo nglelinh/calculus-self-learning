@@ -117,6 +117,27 @@ If $(X,Y)$ has joint density $p(x,y)$, then $P\big((X,Y)\in D\big)=\iint_Dp\,dA$
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Evaluate $\iint_D(x+2y)\,dA$ where $D$ is bounded by $y=x^2$ and $y=x+2$.
+8. Reverse the order of integration in $\int_0^1\int_{x^2}^{2-x}f(x,y)\,dy\,dx$.
+9. Evaluate $\int_0^1\int_y^1\dfrac{\sin x}{x}\,dx\,dy$ by reversing the order of integration.
+10. Evaluate $\iint_D\dfrac xy\,dA$ where $D$ is bounded by $y=x$, $y=2x$, $x=1$, and $x=2$.
+11. Evaluate $\iint_D(x^2+y^2)\,dA$ where $D$ is the region bounded by $y=x^2$ and $x=y^2$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. Intersections at $x=-1,2$: $\int_{-1}^2\int_{x^2}^{x+2}(x+2y)\,dy\,dx=\dfrac{333}{20}$.
+8. Split $y$ into $[0,1]$ and $[1,2]$: $\int_0^1\int_0^{\sqrt y}f(x,y)\,dx\,dy+\int_1^2\int_0^{2-y}f(x,y)\,dx\,dy$.
+9. Region $0\le y\le x\le1$: $\int_0^1\int_0^x\tfrac{\sin x}{x}\,dy\,dx=\int_0^1\sin x\,dx=1-\cos1$.
+10. $\int_1^2\int_x^{2x}\tfrac xy\,dy\,dx=\int_1^2 x\ln2\,dx=\tfrac32\ln2$.
+11. Region $0\le x\le1$, $x^2\le y\le\sqrt x$: $\int_0^1\big(x^2(\sqrt x-x^2)+\tfrac{x^{3/2}-x^6}{3}\big)\,dx=\dfrac{6}{35}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -118,6 +118,27 @@ Nhân với $\Delta x_i$ rồi cộng: tổng Riemann kép khác $\sum_iF(x_i^*)
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tính $\iint_{[0,1]\times[1,2]}\dfrac{x}{(x^2+y)^2}\,dA$ bằng cách chọn thứ tự tích phân thuận tiện.
+8. Tính $\iint_{[0,\pi/2]^2}\cos(x+y)\,dA$.
+9. Tính $\iint_{[1,2]\times[1,3]}\dfrac{dA}{(x+y)^2}$.
+10. Tính $\iint_{[0,1]^2}\dfrac{x^2}{1+y^2}\,dA$.
+11. Bằng cách viết $\dfrac{x-1}{\ln x}=\int_0^1 x^y\,dy$ với $x\in(0,1)$ và áp dụng định lý Fubini, hãy tính $\int_0^1\dfrac{x-1}{\ln x}\,dx$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Lấy theo $x$ trước: $\int_1^2\big[-\tfrac1{2(x^2+y)}\big]_0^1\,dy=\tfrac12\int_1^2\big(\tfrac1y-\tfrac1{y+1}\big)\,dy=\tfrac12\ln\tfrac43$.
+8. $\int_0^{\pi/2}\big[\sin(x+y)\big]_0^{\pi/2}\,dx=\int_0^{\pi/2}(\cos x-\sin x)\,dx=0$.
+9. $\int_1^2\big(\tfrac1{x+1}-\tfrac1{x+3}\big)\,dx=\ln\tfrac32-\ln\tfrac54=\ln\tfrac65$.
+10. Tách biến: $\big(\int_0^1 x^2\,dx\big)\big(\int_0^1\tfrac{dy}{1+y^2}\big)=\tfrac13\cdot\tfrac\pi4=\tfrac\pi{12}$.
+11. Vì $x^y>0$, theo Fubini $\int_0^1\int_0^1 x^y\,dy\,dx=\int_0^1\int_0^1 x^y\,dx\,dy=\int_0^1\tfrac{1}{y+1}\,dy=\ln2$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

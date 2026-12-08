@@ -174,6 +174,30 @@ Với hàm bậc nhất, tổng giữa cho đúng giá trị thật (bài tập 
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\lim_{n\to\infty}\frac{1}{n^4}\sum_{i=1}^n i^3$ bằng cách đưa về tổng Riemann của $f(x)=x^3$ trên $[0,1]$.
+8. Với $f(x)=e^x$ trên $[0,1]$ và phân hoạch đều $n$ đoạn, hãy viết công thức tường minh cho tổng phải $R_n$ (dùng tổng cấp số nhân) và tính $\displaystyle\lim_{n\to\infty} R_n$.
+9. Biểu diễn giới hạn $\displaystyle\lim_{n\to\infty}\sum_{i=1}^{n-1}\frac{1}{\sqrt{n^2-i^2}}$ dưới dạng tích phân xác định trên $[0,1]$ và nêu ý nghĩa hình học.
+10. Cho $f(x)=x^2$ trên $[0,1]$ với phân hoạch đều $n$ đoạn. Chứng minh $M_n < \dfrac{1}{3} < T_n$, trong đó $T_n=\dfrac{L_n+R_n}{2}$ là tổng hình thang, và tính hiệu $T_n - M_n$ theo $n$.
+11. Tính $\displaystyle\lim_{n\to\infty}\frac{1}{n}\sum_{i=1}^n \sin\frac{i\pi}{n}$ bằng cách đưa về diện tích dưới đồ thị trên $[0,1]$.
+12. Áp dụng tính đơn điệu của $f(x)=\dfrac{1}{1+x}$ trên $[0,1]$ để chứng minh bất đẳng thức:
+$$\frac{1}{n+1}+\frac{1}{n+2}+\dots+\frac{1}{2n} < \ln 2 < \frac{1}{n}+\frac{1}{n+1}+\dots+\frac{1}{2n-1}.$$
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Viết $\dfrac{1}{n^4}\sum_{i=1}^n i^3 = \dfrac{1}{n}\sum_{i=1}^n \left(\dfrac{i}{n}\right)^3 = R_n$. Khi $n\to\infty$, giới hạn bằng $\int_0^1 x^3\,dx = \dfrac{1}{4}$. (Kiểm tra trực tiếp bằng $\sum_{i=1}^n i^3 = \dfrac{n^2(n+1)^2}{4}$ cũng cho $\dfrac{1}{4}$.)
+8. $\Delta x=\dfrac{1}{n}$, $R_n=\dfrac{1}{n}\sum_{i=1}^n e^{i/n}=\dfrac{1}{n}\cdot\dfrac{e^{1/n}(e-1)}{e^{1/n}-1}$. Khi $n\to\infty$, $n(e^{1/n}-1)\to 1$ và $e^{1/n}\to 1$, nên $R_n\to e-1$.
+9. Rút $\dfrac{1}{n}$ ra ngoài: $\dfrac{1}{n}\sum_{i=1}^{n-1}\dfrac{1}{\sqrt{1-(i/n)^2}}\to \int_0^1 \dfrac{dx}{\sqrt{1-x^2}}=\dfrac{\pi}{2}$ (diện tích góc phần tư hình tròn đơn vị nhân đôi, hoặc $\arcsin 1$).
+10. Ta có $T_n=\dfrac{1}{3}+\dfrac{1}{6n^2}$ và $M_n=\dfrac{1}{n}\sum_{i=1}^n\left(\dfrac{i-1/2}{n}\right)^2=\dfrac{1}{3}-\dfrac{1}{12n^2}$. Do đó $M_n < \dfrac{1}{3} < T_n$ và $T_n-M_n=\dfrac{1}{4n^2}$.
+11. Tổng đã cho là $R_n$ của $f(x)=\sin(\pi x)$ trên $[0,1]$, nên giới hạn bằng $\int_0^1 \sin(\pi x)\,dx = \dfrac{2}{\pi}$.
+12. Vì $f(x)=\dfrac{1}{1+x}$ giảm trên $[0,1]$, ta có $R_n < \int_0^1 \dfrac{dx}{1+x} = \ln 2 < L_n$, với $R_n = \sum_{i=1}^n \dfrac{1}{n+i}$ và $L_n = \sum_{i=0}^{n-1} \dfrac{1}{n+i}$.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Tính giới hạn dãy tổng qua tích phân xác định
 
 Trong Demidovich (Chương 5, §2, bài 1520+), khi gặp giới hạn có dạng tổng $n$ số hạng, ta rút $\dfrac{1}{n}$ ra ngoài để đưa về tổng Riemann trên $[0, 1]$:

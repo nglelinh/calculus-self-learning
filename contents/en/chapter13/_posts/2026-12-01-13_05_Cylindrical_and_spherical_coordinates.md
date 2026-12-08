@@ -121,6 +121,27 @@ The ball has a smaller $I$ than a wheel of the same mass and radius, so it rolls
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Use cylindrical coordinates to find the volume of the solid bounded below by $z=x^2+y^2$ and above by $z=2-x^2-y^2$.
+8. Use cylindrical coordinates to evaluate $\iiint_E z\sqrt{x^2+y^2}\,dV$ where $E$ is the cylinder $x^2+y^2\le4$, $0\le z\le3$.
+9. Use spherical coordinates to evaluate $\iiint_{\rho\le R}e^{-(x^2+y^2+z^2)^{3/2}}\,dV$.
+10. Find the volume of the solid bounded below by the cone $z=\sqrt{x^2+y^2}$ and above by the sphere $x^2+y^2+z^2=2z$.
+11. Use spherical coordinates to find the volume of the region inside the sphere $x^2+y^2+z^2=4$ and above the cone $z=\sqrt{3(x^2+y^2)}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. The surfaces meet at $r=1$: $\int_0^{2\pi}\int_0^1(2-2r^2)r\,dr\,d\theta=\pi$.
+8. $\int_0^{2\pi}\int_0^2\int_0^3 zr^2\,dz\,dr\,d\theta=2\pi\cdot\tfrac83\cdot\tfrac92=24\pi$.
+9. $4\pi\int_0^R e^{-\rho^3}\rho^2\,d\rho=\dfrac{4\pi}{3}\big(1-e^{-R^3}\big)$.
+10. In spherical coordinates, $\rho=2\cos\varphi$ and $\varphi=\pi/4$: $V=2\pi\int_0^{\pi/4}\int_0^{2\cos\varphi}\rho^2\sin\varphi\,d\rho\,d\varphi=\pi$.
+11. The cone is $\varphi=\pi/6$: $V=2\pi\int_0^{\pi/6}\int_0^2\rho^2\sin\varphi\,d\rho\,d\varphi=\dfrac{8\pi(2-\sqrt3)}{3}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

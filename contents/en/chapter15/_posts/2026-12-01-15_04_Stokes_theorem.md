@@ -120,6 +120,27 @@ $$\iint_D(1+2y)\,dA=\pi+0=\pi.$$
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Use Stokes' theorem to evaluate $\oint_C(y^2\,dx+z^2\,dy+x^2\,dz)$ around the triangle with vertices $(1,0,0)$, $(0,1,0)$, and $(0,0,1)$, oriented counterclockwise as viewed from above.
+8. Use Stokes' theorem to evaluate $\iint_S\operatorname{curl}F\cdot n\,dS$ where $F=(x^2 y,\ yz,\ xz)$ and $S$ is the part of the paraboloid $z=4-x^2-y^2$ above $z=0$, oriented upward.
+9. Use Stokes' theorem to evaluate $\oint_C(-y^3\,dx+x^3\,dy-z^3\,dz)$ where $C$ is the intersection of the cylinder $x^2+y^2=1$ and the plane $x+y+z=1$, oriented counterclockwise as viewed from above.
+10. Use Stokes' theorem to evaluate $\iint_S\operatorname{curl}F\cdot n\,dS$ where $F=(x^2-y,\ 4z,\ x^2)$ and $S$ is the cone $z=\sqrt{x^2+y^2}$, $0\le z\le2$, oriented downward.
+11. Show that if two oriented surfaces $S_1$ and $S_2$ share the same oriented boundary curve $C$, then $\iint_{S_1}\operatorname{curl}F\cdot n\,dS=\iint_{S_2}\operatorname{curl}F\cdot n\,dS$ for every $C^2$ vector field $F$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $\operatorname{curl}F=(-2z,-2x,-2y)$; on $x+y+z=1$, $n\,dS=(1,1,1)\,dx\,dy$: $\int_0^1\int_0^{1-x}(-2)\,dy\,dx=-1$.
+8. Compute the line integral around the boundary circle $x^2+y^2=4$, $z=0$: $\int_0^{2\pi}(8\cos^2 t\sin t)(-2\sin t)\,dt=-16\int_0^{2\pi}\cos^2 t\sin^2 t\,dt=-4\pi$.
+9. $\operatorname{curl}F=(0,0,3x^2+3y^2)$; on the plane $n\,dS=(1,1,1)\,dx\,dy$ over $x^2+y^2\le1$: $2\pi\int_0^1 3r^3\,dr=\dfrac{3\pi}{2}$.
+10. The boundary $C$ at $z=2$ is $x^2+y^2=4$ oriented clockwise from above (matching the downward normal): $\oint_C(x^2-y)\,dx+8\,dy=-\iint_{r\le2}1\,dA=-4\pi$.
+11. By Stokes' theorem, both surface integrals equal $\oint_C F\cdot dr$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

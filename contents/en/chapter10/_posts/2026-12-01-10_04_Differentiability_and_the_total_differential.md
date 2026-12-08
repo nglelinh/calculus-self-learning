@@ -136,6 +136,29 @@ If $x$, $y$ are measured with errors $\vert \Delta x\vert $, $\vert \Delta y\ver
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find the total differential $df$ of $f(x, y, z) = x\sin(yz) + \ln(x^2 + y^2)$.
+8. Use the total differential to approximate $\sqrt{(3.02)^2 + (3.97)^2}$.
+9. Use the total differential to approximate $\arctan\dfrac{1.02}{0.99}$.
+10. The volume $V = \pi r^2 h$ of a cylinder is computed from $r = 10$ cm (error at most $0.05$ cm) and $h = 20$ cm (error at most $0.1$ cm). Estimate the maximum relative and absolute errors in $V$.
+11. Determine whether $f(x, y) = \sqrt[3]{x^3 + y^3}$ is differentiable at $(0, 0)$.
+12. Show that $f(x, y) = (x^2 + y^2)\sin\dfrac{1}{\sqrt{x^2 + y^2}}$ ($f(0, 0) = 0$) is differentiable at $(0, 0)$, even though $f_x$ and $f_y$ are not continuous at $(0, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $df = \left(\sin(yz) + \frac{2x}{x^2+y^2}\right)dx + \left(xz\cos(yz) + \frac{2y}{x^2+y^2}\right)dy + xy\cos(yz)\,dz$.
+8. Take $f(x, y) = \sqrt{x^2 + y^2}$ at $(3, 4)$ with $dx = 0.02$, $dy = -0.03$: $f(3, 4) = 5$, $df = \frac{3(0.02) + 4(-0.03)}{5} = -0.012 \implies \approx 4.988$.
+9. Take $f(x, y) = \arctan\frac{x}{y}$ at $(1, 1)$ with $dx = 0.02$, $dy = -0.01$: $f_x(1,1) = \frac{1}{2}$, $f_y(1,1) = -\frac{1}{2} \implies df = 0.015$, giving $\approx \frac{\pi}{4} + 0.015 \approx 0.8004$.
+10. $\left\lvert\frac{dV}{V}\right\rvert \le 2\frac{0.05}{10} + \frac{0.1}{20} = 1.5\%$; with $V = 2000\pi$, $\lvert dV\rvert \le 30\pi \approx 94.25\text{ cm}^3$.
+11. $f_x(0,0) = f_y(0,0) = 1$. Along $k = h > 0$: $\frac{f(h,h) - h - h}{\sqrt{2}h} = \frac{\sqrt[3]{2} - 2}{\sqrt{2}} \not\to 0$. Thus $f$ is not differentiable at $(0, 0)$.
+12. $f_x(0,0) = f_y(0,0) = 0$, and $\frac{\lvert f(h,k)\rvert}{\sqrt{h^2+k^2}} \le \sqrt{h^2+k^2} \to 0 \implies$ differentiable at $(0, 0)$. Yet for $r = \sqrt{x^2+y^2} > 0$, $f_x = 2x\sin\frac{1}{r} - \frac{x}{r}\cos\frac{1}{r}$ has no limit as $(x, y) \to (0, 0)$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: Euler's Homogeneous Function Theorem
 
 In Demidovich (Ch. 6, Sec. 5), a function $f(x, y)$ is **homogeneous of degree $k$** if $f(tx, ty) = t^k f(x, y)$ for $t > 0$. Differentiating with respect to $t$ at $t = 1$ yields **Euler's identity**:

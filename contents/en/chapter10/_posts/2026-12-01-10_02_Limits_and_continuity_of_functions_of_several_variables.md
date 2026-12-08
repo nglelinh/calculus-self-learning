@@ -122,6 +122,29 @@ A warning: for example 2, polar coordinates give $\dfrac{r\cos^2\theta\sin\theta
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Compute $\displaystyle\lim_{(x,y)\to(0,0)} \frac{x^3 + y^3}{x^2 + y^2}$.
+8. Show that $\displaystyle\lim_{(x,y)\to(0,0)} \frac{xy^2}{x^2 + y^4}$ does not exist (even though its limit along every straight line through the origin is $0$).
+9. Compute $\displaystyle\lim_{(x,y)\to(0,0)} \frac{\sin(x^2 + y^2)}{x^2 + y^2}$ and $\displaystyle\lim_{(x,y)\to(0,0)} (x^2 + y^2)\ln(x^2 + y^2)$.
+10. Test continuity at $(0, 0)$ of $f(x, y) = \begin{cases} \dfrac{x^2 y^2}{x^2 y^2 + (x - y)^2}, & (x, y) \ne (0, 0) \\ 0, & (x, y) = (0, 0). \end{cases}$
+11. Compute the iterated limits $\displaystyle\lim_{x\to 0}\!\left(\lim_{y\to 0} \frac{x - y}{x + y}\right)$ and $\displaystyle\lim_{y\to 0}\!\left(\lim_{x\to 0} \frac{x - y}{x + y}\right)$; what does this imply about the double limit as $(x, y) \to (0, 0)$?
+12. Show that $f(x, y) = \dfrac{x^2 y}{x^4 + y^2}$ ($f(0, 0) = 0$) is continuous in each variable separately at $(0, 0)$, yet discontinuous as a function of $(x, y)$ at $(0, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. In polar coordinates: $r(\cos^3\theta + \sin^3\theta)$, bounded in magnitude by $2r \to 0$. Hence the limit is $0$.
+8. Along $y = kx$: $\frac{k^2 x}{1 + k^4 x^2} \to 0$. Along the parabola $x = y^2$: $\frac{y^4}{2y^4} = \frac{1}{2} \ne 0$. Thus the limit does not exist.
+9. Set $u = x^2 + y^2 \to 0^+$: the first limit is $\lim_{u\to 0^+}\frac{\sin u}{u} = 1$; the second is $\lim_{u\to 0^+} u\ln u = 0$.
+10. Along $x = 0$: $f(0, y) = 0$. Along $y = x$: $f(x, x) = 1$. Hence the limit does not exist and $f$ is discontinuous at $(0, 0)$.
+11. The first iterated limit is $1$ and the second is $-1$. Since they differ (and approach along $y=0$ vs $x=0$ gives $1$ vs $-1$), the double limit does not exist.
+12. Along $x = 0$ or $y = 0$, $f \equiv 0$, so $f$ is separately continuous at $(0, 0)$. Along $y = x^2$ ($x \ne 0$), $f(x, x^2) = \frac{1}{2} \ne 0$, proving discontinuity at $(0, 0)$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

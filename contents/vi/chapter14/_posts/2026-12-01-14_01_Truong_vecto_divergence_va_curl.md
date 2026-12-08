@@ -132,6 +132,27 @@ Hệ quả: một trường có curl khác 0 không thể là gradient của hà
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tính $\operatorname{div}F$ và $\operatorname{curl}F$ của trường $F=(e^x\sin y,\ e^x\cos y,\ z^2)$.
+8. Với trường xuyên tâm $F=\dfrac{r}{\lVert r\rVert^3}$ trên $\mathbb R^3\setminus\lbrace 0\rbrace$ ($r=(x,y,z)$), chứng minh $\operatorname{div}F=0$ và $\operatorname{curl}F=0$.
+9. Chứng minh hằng đẳng thức $\operatorname{curl}(fF)=f\operatorname{curl}F+\nabla f\times F$ với hàm vô hướng $f$ và trường $F$ khả vi liên tục.
+10. Tìm điều kiện của các hằng số $a,b,c$ để trường $F=(ax+2y+z,\ 2x+by-z,\ x-y+cz)$ vừa không xoáy ($\operatorname{curl}F=0$) vừa không nguồn ($\operatorname{div}F=0$).
+11. Cho vectơ hằng $a=(a_1,a_2,a_3)$ và $r=(x,y,z)$. Tính $\operatorname{div}(r\times a)$ và $\operatorname{curl}(r\times a)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $\operatorname{div}F=e^x\sin y-e^x\sin y+2z=2z$; $\operatorname{curl}F=(0-0,\ 0-0,\ e^x\cos y-e^x\cos y)=(0,0,0)$.
+8. Đặt $\rho=\lVert r\rVert$. Vì $\partial_x(x\rho^{-3})=\rho^{-3}-3x^2\rho^{-5}$, cộng ba thành phần cho $\operatorname{div}F=3\rho^{-3}-3(x^2+y^2+z^2)\rho^{-5}=0$. Theo đối xứng, $\partial_y(z\rho^{-3})=-3yz\rho^{-5}=\partial_z(y\rho^{-3})$, nên $\operatorname{curl}F=0$.
+9. Tính thành phần $x$: $\partial_y(fR)-\partial_z(fQ)=f(R_y-Q_z)+(f_y R-f_z Q)$, chính là thành phần $x$ của $f\operatorname{curl}F+\nabla f\times F$. Tương tự cho $y,z$.
+10. Ma trận Jacobian của $F$ đối xứng sẵn nên $\operatorname{curl}F=0$ với mọi $a,b,c$; điều kiện $\operatorname{div}F=0$ là $a+b+c=0$.
+11. $r\times a=(ya_3-za_2,\ za_1-xa_3,\ xa_2-ya_1)$, nên $\operatorname{div}(r\times a)=0$ và $\operatorname{curl}(r\times a)=(-2a_1,-2a_2,-2a_3)=-2a$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

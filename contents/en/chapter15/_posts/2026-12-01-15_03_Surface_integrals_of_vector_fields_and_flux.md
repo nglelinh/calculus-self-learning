@@ -120,6 +120,27 @@ A charge $q$ at the origin produces the electric field $E=\dfrac{q}{4\pi\varepsi
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Compute the upward flux of $F=(x,y,z^2)$ across the paraboloid $z=x^2+y^2$ below $z=1$.
+8. Compute the outward flux of $F=(y,-x,z)$ across the lateral surface of the cylinder $x^2+y^2=R^2$, $0\le z\le h$.
+9. Compute the upward flux of $F=(x^2,y^2,z^2)$ across the portion of the plane $x+y+z=1$ in the first octant.
+10. Compute the upward flux of $F=(x,y,0)$ across the upper hemisphere $x^2+y^2+z^2=R^2$, $z\ge0$.
+11. Let $S$ be the part of the plane $ax+by+cz=d$ ($c>0$) above a planar region $D$ of area $A$, oriented upward. Show that the flux of a constant field $F=(F_1,F_2,F_3)$ across $S$ equals $\dfrac{aF_1+bF_2+cF_3}{c}A$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $n\,dS=(-2x,-2y,1)\,dA$: $\iint_{r\le1}(-2r^2+r^4)\,dA=2\pi\int_0^1(-2r^3+r^5)\,dr=-\dfrac{2\pi}{3}$.
+8. Outward normal $n=(x/R,y/R,0)$ gives $F\cdot n=0$, so the flux is $0$.
+9. With $z=1-x-y$ and $n\,dS=(1,1,1)\,dx\,dy$: $\int_0^1\int_0^{1-x}\big(x^2+y^2+(1-x-y)^2\big)\,dy\,dx=\dfrac14$.
+10. Using $n=\tfrac1R(x,y,z)$ and $dS=\tfrac Rz\,dA$, $F\cdot n\,dS=\dfrac{x^2+y^2}{z}\,dA$: $2\pi\int_0^R\dfrac{r^3}{\sqrt{R^2-r^2}}\,dr=\dfrac{4\pi R^3}{3}$.
+11. Writing $z=\tfrac{d-ax-by}{c}$ gives $n\,dS=\big(\tfrac ac,\tfrac bc,1\big)\,dA$, so $F\cdot n\,dS=\dfrac{aF_1+bF_2+cF_3}{c}\,dA$; integrating over $D$ gives the result.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

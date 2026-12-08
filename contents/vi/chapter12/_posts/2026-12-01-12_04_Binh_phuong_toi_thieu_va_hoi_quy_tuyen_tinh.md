@@ -124,6 +124,27 @@ Với dữ liệu ví dụ 1 và $\lambda=1$: $15a+6b=23$, $6a+4b=12$, nên $a=5
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tìm parabol dạng $y=ax^2+b$ khớp nhất theo bình phương tối thiểu với bốn điểm $(-1,2)$, $(0,0)$, $(1,2)$, $(2,5)$.
+8. Tìm mặt phẳng $z=ax+by+c$ khớp nhất theo bình phương tối thiểu với bốn điểm $(0,0,1)$, $(1,0,2)$, $(0,1,3)$, $(1,1,6)$.
+9. Chứng minh: nếu dữ liệu đã quy tâm ($\bar x=\bar y=0$) thì hệ số góc hồi quy là $a=\dfrac{\sum x_i y_i}{\sum x_i^2}$ và tổng bình phương phần dư là $\sum y_i^2 - a^2\sum x_i^2$.
+10. Với hồi quy Ridge $E_\lambda(w)=\lVert Aw-y\rVert^2+\lambda\lVert w\rVert^2$ ($\lambda>0$), hãy lập phương trình chuẩn $(A^\top A+\lambda I)w=A^\top y$ và chứng minh chuẩn $\lVert w_\lambda\rVert$ giảm khi $\lambda$ tăng.
+11. Đưa mô hình $y=\dfrac ax+b$ về hồi quy tuyến tính qua biến phụ $u=1/x$ cho ba điểm $(1,5)$, $(2,3)$, $(4,2)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Đặt $u_i=x_i^2$: $(1,2),(0,0),(1,2),(4,5)$. Hệ chuẩn $18a+6b=24$, $6a+4b=9$ cho $a=7/6$, $b=1/2$.
+8. Từ $\nabla E=0$ thu được $2a+c=8$, $2b+c=9$, $2a+2b+4c=12$; giải ra $a=2$, $b=3$, $c=1/2$.
+9. Khi $\bar x=\bar y=0$, phương trình chuẩn thứ hai cho $b=0$ và phương trình thứ nhất cho $a=\tfrac{\sum x_i y_i}{\sum x_i^2}$. Khai triển $\sum(y_i-ax_i)^2=\sum y_i^2-2a\sum x_i y_i+a^2\sum x_i^2=\sum y_i^2-a^2\sum x_i^2$.
+10. Đạo hàm $\nabla E_\lambda(w)=2(A^\top A+\lambda I)w-2A^\top y=0$. Nếu $0<\lambda_1<\lambda_2$ thì vì $w_{\lambda_k}$ tối thiểu $E_{\lambda_k}$, cộng hai bất đẳng thức $E_{\lambda_1}(w_{\lambda_1})\le E_{\lambda_1}(w_{\lambda_2})$ và $E_{\lambda_2}(w_{\lambda_2})\le E_{\lambda_2}(w_{\lambda_1})$ thu được $(\lambda_2-\lambda_1)(\lVert w_{\lambda_2}\rVert^2-\lVert w_{\lambda_1}\rVert^2)\le0$.
+11. Với $(u_i,y_i)=(1,5),\,(\tfrac12,3),\,(\tfrac14,2)$: $\tfrac{21}{16}a+\tfrac74 b=7$, $\tfrac74 a+3b=10$, giải được $a=4$, $b=1$, tức $y=\tfrac4x+1$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

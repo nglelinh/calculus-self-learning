@@ -157,6 +157,29 @@ Suppose the limit were $L$. Take $\varepsilon=1$. For any $\delta>0$ the points 
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Use the $\varepsilon$–$\delta$ definition to prove $\lim_{x\to 3}(x^2 - 4x + 5) = 2$.
+8. Use the $\varepsilon$–$\delta$ definition to prove $\lim_{x\to 1}\dfrac{x}{x + 1} = \dfrac{1}{2}$.
+9. Find an explicit $\delta > 0$ corresponding to $\varepsilon = 0.01$ for $\lim_{x\to 2} x^3 = 8$.
+10. Use the $\varepsilon$–$\delta$ definition to prove $\lim_{x\to 0} x\sin\dfrac{1}{x} = 0$.
+11. Let $f(x) = 1$ for $x > 0$ and $f(x) = 0$ for $x \le 0$. Prove directly from the $\varepsilon$–$\delta$ definition that $\lim_{x\to 0} f(x)$ does not exist.
+12. Prove local boundedness: if $\lim_{x\to a} f(x) = L$ is finite, then there exist $\delta > 0$ and $M > 0$ such that $\lvert f(x)\rvert \le M$ for all $0 < \lvert x - a\rvert < \delta$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $\lvert (x^2 - 4x + 5) - 2\rvert = \lvert x - 3\rvert\,\lvert x - 1\rvert$. If $\lvert x - 3\rvert < 1$ then $2 < x < 4$, so $\lvert x - 1\rvert < 3$. Choose $\delta = \min(1, \varepsilon/3)$.
+8. $\left\lvert\dfrac{x}{x+1} - \dfrac{1}{2}\right\rvert = \dfrac{\lvert x - 1\rvert}{2\lvert x + 1\rvert}$. If $\lvert x - 1\rvert < 1$ then $x > 0$, so $\lvert x + 1\rvert > 1$. Choose $\delta = \min(1, 2\varepsilon)$.
+9. $\lvert x^3 - 8\rvert = \lvert x - 2\rvert\,\lvert x^2 + 2x + 4\rvert$. When $\lvert x - 2\rvert < 1$, $1 < x < 3$ so $x^2 + 2x + 4 < 19$. Take $\delta = \dfrac{0.01}{19} = \dfrac{1}{1900} \approx 5.26\cdot 10^{-4}$.
+10. $\left\lvert x\sin\dfrac{1}{x} - 0\right\rvert \le \lvert x\rvert$. For any $\varepsilon > 0$, choose $\delta = \varepsilon$.
+11. Suppose the limit is $L$. Take $\varepsilon = \tfrac{1}{2}$. For any $\delta > 0$, pick $x_1 = \tfrac{\delta}{2} > 0$ ($f(x_1) = 1$) and $x_2 = -\tfrac{\delta}{2} < 0$ ($f(x_2) = 0$). Since $1 = \lvert 1 - 0\rvert \le \lvert 1 - L\rvert + \lvert L - 0\rvert$, at least one difference is $\ge \tfrac{1}{2}$, a contradiction.
+12. Apply the definition with $\varepsilon = 1$: there exists $\delta > 0$ such that $\lvert f(x) - L\rvert < 1$ for $0 < \lvert x - a\rvert < \delta$. By the triangle inequality, $\lvert f(x)\rvert < \lvert L\rvert + 1 = M$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

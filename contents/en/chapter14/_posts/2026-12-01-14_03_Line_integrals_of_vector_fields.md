@@ -119,6 +119,27 @@ Two paths with the same endpoints give different work. Lesson 14_04 tells us whe
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Evaluate $\int_C(x^2-2xy)\,dx+(y^2-2xy)\,dy$ along the parabola $y=x^2$ from $(-1,1)$ to $(1,1)$.
+8. Evaluate $\int_C y\,dx+z\,dy+x\,dz$ along the helix $r(t)=(\cos t,\sin t,t)$ from $t=0$ to $t=2\pi$.
+9. Evaluate $\int_C(x+y)\,dx+(x-y)\,dy$ along the broken line $(0,0)\to(1,0)\to(1,1)$ and compare with the straight segment $(0,0)\to(1,1)$.
+10. Compute the work done by $F=(y^2,z^2,x^2)$ along the twisted cubic $r(t)=(t,t^2,t^3)$ from $(0,0,0)$ to $(1,1,1)$.
+11. Evaluate $\oint_C\dfrac{x\,dy-y\,dx}{x^2+4y^2}$ counterclockwise around the ellipse $x^2+4y^2=4$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. Parametrize $x=t,y=t^2$: $\int_{-1}^1(2t^5-4t^4+t^2)\,dt=-\dfrac{14}{15}$.
+8. $\int_0^{2\pi}(-\sin^2 t+t\cos t+\cos t)\,dt=-\pi$.
+9. Both paths give $1$, because $F=(x+y,\ x-y)$ satisfies $P_y=1=Q_x$ (conservative, potential $\tfrac12 x^2+xy-\tfrac12 y^2$).
+10. $\int_0^1(t^4+2t^7+3t^4)\,dt=\dfrac45+\dfrac14=\dfrac{21}{20}$.
+11. Set $x=2\cos t$, $y=\sin t$ ($0\le t\le2\pi$): $x\,dy-y\,dx=2\,dt$ and $x^2+4y^2=4$, giving $\int_0^{2\pi}\tfrac24\,dt=\pi$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -139,6 +139,29 @@ Critical points in the interval: $-1$, $3$. Values: $f(-2)=3$, $f(-1)=10$, $f(3)
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find the intervals of monotonicity and local extrema of $f(x) = \dfrac{x}{x^2 + 1}$.
+8. Find the global maximum and minimum of $f(x) = x - 2\sin x$ on $[0, \pi]$.
+9. Find the local extrema of $f(x) = x^2 e^{-x}$.
+10. Find all values of $m$ for which $f(x) = \dfrac{x^2 + mx + 1}{x + 1}$ has both a local maximum and a local minimum.
+11. Prove the inequality $x - \dfrac{x^3}{6} < \sin x < x$ for all $x > 0$.
+12. Compare $e^\pi$ and $\pi^e$ by studying the monotonicity of $f(x) = \dfrac{\ln x}{x}$ on $(0, +\infty)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $f\'(x) = \dfrac{1 - x^2}{(x^2 + 1)^2}$: decreasing on $(-\infty, -1)$ and $(1, +\infty)$, increasing on $(-1, 1)$. Local min $-\tfrac{1}{2}$ at $x = -1$; local max $\tfrac{1}{2}$ at $x = 1$.
+8. $f\'(x) = 1 - 2\cos x = 0 \implies x = \tfrac{\pi}{3}$. Compare $f(0) = 0$, $f(\tfrac{\pi}{3}) = \tfrac{\pi}{3} - \sqrt{3}$, $f(\pi) = \pi$: $\min = \tfrac{\pi}{3} - \sqrt{3}$, $\max = \pi$.
+9. $f\'(x) = x(2 - x)e^{-x}$: local min $0$ at $x = 0$, local max $4e^{-2}$ at $x = 2$.
+10. $f\'(x) = \dfrac{x^2 + 2x + m - 1}{(x + 1)^2}$ ($x \ne -1$). The numerator needs two distinct roots $\ne -1$: $\Delta\' = 2 - m > 0 \iff m < 2$ (which also ensures the numerator is $m - 2 \ne 0$ at $x = -1$).
+11. Set $g_1(x) = x - \sin x$ ($g_1\' = 1 - \cos x \ge 0$) to get $\sin x < x$. Set $g_2(x) = \sin x - x + \tfrac{x^3}{6}$; then $g_2\'\'(x) = x - \sin x > 0$, so $g_2\'(x) > g_2\'(0) = 0$, hence $g_2(x) > 0$.
+12. $f\'(x) = \dfrac{1 - \ln x}{x^2}$ changes sign from positive to negative at $x = e$, so $e$ is the unique global maximum. Since $\pi \ne e$, $\tfrac{\ln\pi}{\pi} < \tfrac{\ln e}{e} \implies \pi^e < e^\pi$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: Proving Inequalities via Derivatives
 
 A classic technique in Demidovich (Ch. 3, Sec. 1, Problems 857–860) is proving $f(x) > g(x)$ on $(a, b)$ by setting $h(x) = f(x) - g(x)$ and showing $h(a) \ge 0$ with $h'(x) > 0$.

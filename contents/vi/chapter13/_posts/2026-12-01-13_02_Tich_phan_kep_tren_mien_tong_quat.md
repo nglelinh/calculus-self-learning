@@ -117,6 +117,27 @@ Nếu $(X,Y)$ có mật độ đồng thời $p(x,y)$ thì $P\big((X,Y)\in D\big
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tính $\iint_D(x+2y)\,dA$ với $D$ giới hạn bởi parabol $y=x^2$ và đường thẳng $y=x+2$.
+8. Đổi thứ tự lấy tích phân của $\int_0^1\int_{x^2}^{2-x}f(x,y)\,dy\,dx$.
+9. Tính $\int_0^1\int_y^1\dfrac{\sin x}{x}\,dx\,dy$ bằng cách đổi thứ tự lấy tích phân.
+10. Tính $\iint_D\dfrac xy\,dA$ với $D$ giới hạn bởi $y=x$, $y=2x$, $x=1$, $x=2$.
+11. Tính $\iint_D(x^2+y^2)\,dA$ với $D$ là miền giới hạn bởi hai parabol $y=x^2$ và $x=y^2$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Giao điểm $x=-1,2$: $\int_{-1}^2\int_{x^2}^{x+2}(x+2y)\,dy\,dx=\int_{-1}^2\big(x(x+2-x^2)+(x+2)^2-x^4\big)\,dx=\dfrac{333}{20}$.
+8. Chia $y$ thành hai khoảng: $\int_0^1\int_0^{\sqrt y}f(x,y)\,dx\,dy+\int_1^2\int_0^{2-y}f(x,y)\,dx\,dy$.
+9. Miền $0\le y\le x\le1$: $\int_0^1\int_0^x\tfrac{\sin x}{x}\,dy\,dx=\int_0^1\sin x\,dx=1-\cos1$.
+10. $\int_1^2\int_x^{2x}\tfrac xy\,dy\,dx=\int_1^2 x\ln2\,dx=\tfrac32\ln2$.
+11. Miền $0\le x\le1$, $x^2\le y\le\sqrt x$: $\int_0^1\big(x^2(\sqrt x-x^2)+\tfrac{x^{3/2}-x^6}{3}\big)\,dx=\dfrac{6}{35}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

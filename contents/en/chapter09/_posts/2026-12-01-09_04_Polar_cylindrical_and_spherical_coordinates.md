@@ -146,6 +146,29 @@ The surface $\rho=a$ is a sphere; $\varphi=\alpha$ is a cone; $\theta=\alpha$ is
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Convert $M(1, \sqrt{3}, 2)$ from Cartesian coordinates to cylindrical $(r, \theta, z)$ and spherical $(\rho, \theta, \varphi)$ coordinates ($\varphi$ measured from the positive $z$-axis).
+8. Find the area enclosed by one petal of the rose $r = a\cos(2\theta)$ ($a > 0$).
+9. Find the area inside the circle $r = 3\cos\theta$ and outside the cardioid $r = 1 + \cos\theta$.
+10. Find the total arc length of the cardioid $r = a(1 + \cos\theta)$ ($a > 0$, $0 \le \theta \le 2\pi$).
+11. Identify the surfaces given in cylindrical coordinates by $r = 2\cos\theta$ and in spherical coordinates by $\rho = 4\cos\varphi$.
+12. Write the cone $z = \sqrt{x^2 + y^2}$ in cylindrical and in spherical coordinates.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Cylindrical: $\left(2, \frac{\pi}{3}, 2\right)$. Spherical: $\rho = 2\sqrt{2}$, $\theta = \frac{\pi}{3}$, $\cos\varphi = \frac{2}{2\sqrt{2}} \implies \varphi = \frac{\pi}{4}$, giving $\left(2\sqrt{2}, \frac{\pi}{3}, \frac{\pi}{4}\right)$.
+8. One petal spans $\left[-\frac{\pi}{4}, \frac{\pi}{4}\right]$: $S = \frac{1}{2}\int_{-\pi/4}^{\pi/4} a^2\cos^2(2\theta)\,d\theta = \frac{\pi a^2}{8}$.
+9. Intersection at $\cos\theta = \frac{1}{2} \implies \theta = \pm\frac{\pi}{3}$. $S = \frac{1}{2}\int_{-\pi/3}^{\pi/3}\big[(3\cos\theta)^2 - (1+\cos\theta)^2\big]\,d\theta = \pi$.
+10. $\sqrt{r^2 + (r')^2} = a\sqrt{2 + 2\cos\theta} = 2a\lvert\cos\frac{\theta}{2}\rvert \implies L = 2\int_0^\pi 2a\cos\frac{\theta}{2}\,d\theta = 8a$.
+11. $r^2 = 2r\cos\theta \iff (x-1)^2 + y^2 = 1$: circular cylinder of radius $1$. $\rho^2 = 4\rho\cos\varphi \iff x^2 + y^2 + (z-2)^2 = 4$: sphere centered at $(0, 0, 2)$ of radius $2$.
+12. Cylindrical: $z = r$ ($r \ge 0$). Spherical: $\rho\cos\varphi = \rho\sin\varphi \implies \varphi = \frac{\pi}{4}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

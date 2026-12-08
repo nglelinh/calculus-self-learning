@@ -137,6 +137,27 @@ Theo ngôn ngữ trị riêng: $H$ đối xứng có hai trị riêng thực $\l
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tìm và phân loại các điểm tới hạn của $f(x,y)=x^3+y^3-3xy$.
+8. Tìm và phân loại các điểm tới hạn của $f(x,y)=(2x^2+y^2)e^{-x^2-y^2}$.
+9. Tìm và phân loại các điểm tới hạn của $f(x,y)=x^4+y^4-2x^2+4xy-2y^2$.
+10. Tìm điều kiện của tham số $a\in\mathbb R$ để gốc $(0,0)$ là điểm cực tiểu địa phương chặt của $f(x,y)=x^2+axy+2y^2+x^3$.
+11. Chứng minh $f(x,y)=x^2+xy+y^2+x-y+1$ có duy nhất một điểm tới hạn và đó là cực tiểu toàn cục trên $\mathbb R^2$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $(0,0)$ có $D=-9<0$: điểm yên ngựa; $(1,1)$ có $D=27>0$, $f_{xx}=6>0$: cực tiểu địa phương $f(1,1)=-1$.
+8. $(0,0)$: $D=8>0$, $f_{xx}=4>0$ (cực tiểu $0$); $(\pm1,0)$: $D=16e^{-2}>0$, $f_{xx}=-8e^{-1}<0$ (cực đại $2/e$); $(0,\pm1)$: $D=-8e^{-2}<0$ (yên ngựa $1/e$).
+9. Cộng hai phương trình đạo hàm riêng được $x^3+y^3=0\Rightarrow y=-x$. Tại $(\pm\sqrt2,\mp\sqrt2)$: $D=384>0$, $f_{xx}=20>0$ (cực tiểu $-8$). Tại $(0,0)$: $D=0$; dọc $y=x$ có $f=2x^4>0$, dọc $y=-x$ có $f=2x^4-8x^2<0$ khi $x\ne0$ nhỏ, nên $(0,0)$ là yên ngựa.
+10. $D=8-a^2>0\iff \lvert a\rvert<2\sqrt2$. Khi $a=\pm2\sqrt2$, trên đường $x\pm\sqrt2\,y=0$ ta có $f=x^3$ đổi dấu qua $0$, nên không phải cực tiểu; vậy điều kiện cần và đủ là $\lvert a\rvert<2\sqrt2$.
+11. Điểm tới hạn duy nhất $(-1,1)$. Biến đổi $f(x,y)=\tfrac12(x+y)^2+\tfrac12(x+1)^2+\tfrac12(y-1)^2\ge0=f(-1,1)$ với mọi $(x,y)\in\mathbb R^2$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

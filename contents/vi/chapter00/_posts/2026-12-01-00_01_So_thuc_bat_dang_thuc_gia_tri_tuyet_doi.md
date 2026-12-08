@@ -193,6 +193,29 @@ Sai số tuyệt đối cộng dồn, sai số tương đối vẫn là $10/200=
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Giải bất phương trình $\lvert x^2 - 5x + 6\rvert \le x + 1$.
+8. Giải bất phương trình $\lvert x - 1\rvert + \lvert x - 3\rvert > 4$.
+9. Tìm $\sup A$ và $\inf A$ của tập $A = \lbrace \dfrac{(-1)^n}{n} + \dfrac{1 - (-1)^n}{2} \mid n \in \mathbb{N}^*\rbrace $.
+10. Tìm $\sup B$ và $\inf B$ của tập $B = \lbrace \dfrac{m}{m + n} \mid m, n \in \mathbb{N}^*\rbrace $.
+11. Chứng minh rằng với mọi $a, b \in \mathbb{R}$, ta có $\lvert a + b\rvert + \lvert a - b\rvert \ge \lvert a\rvert + \lvert b\rvert$.
+12. Cho $A \subset \mathbb{R}$ khác rỗng, bị chặn và $c < 0$. Đặt $cA = \lbrace ca \mid a \in A\rbrace $. Chứng minh $\sup(cA) = c\inf A$ và $\inf(cA) = c\sup A$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Điều kiện $x \ge -1$. Bất phương trình tương đương $-(x+1) \le x^2 - 5x + 6 \le x + 1$. Vế trái $x^2 - 4x + 7 \ge 0$ luôn đúng; vế phải $x^2 - 6x + 5 \le 0 \iff 1 \le x \le 5$. Tập nghiệm $[1, 5]$.
+8. Chia khoảng tại $1$ và $3$: với $x \ge 3$ được $2x - 4 > 4 \iff x > 4$; với $1 \le x < 3$ được $2 > 4$ (vô nghiệm); với $x < 1$ được $4 - 2x > 4 \iff x < 0$. Tập nghiệm $(-\infty, 0) \cup (4, +\infty)$.
+9. Với $n = 2k$ chẵn, phần tử là $\tfrac{1}{2k} \in (0, \tfrac{1}{2}]$; với $n = 2k-1$ lẻ, phần tử là $1 - \tfrac{1}{2k-1} \in [0, 1)$. Do đó $\inf A = 0 \in A$ (tại $n=1$) và $\sup A = 1 \notin A$.
+10. Mọi phần tử đều nằm trong $(0, 1)$. Cố định $m=1$ cho $n \to \infty$ suy ra $\inf B = 0 \notin B$; cố định $n=1$ cho $m \to \infty$ suy ra $\sup B = 1 \notin B$.
+11. Theo bất đẳng thức tam giác, $\lvert a+b\rvert + \lvert a-b\rvert \ge \lvert (a+b)+(a-b)\rvert = 2\lvert a\rvert$ và tương tự $\ge \lvert (a+b)-(a-b)\rvert = 2\lvert b\rvert$. Cộng hai bất đẳng thức rồi chia $2$ được điều phải chứng minh.
+12. Vì $a \ge \inf A$ với mọi $a \in A$ và $c < 0$, ta có $ca \le c\inf A$, nên $c\inf A$ là một cận trên của $cA$. Với $\varepsilon > 0$, tồn tại $a \in A$ sao cho $a < \inf A + \tfrac{\varepsilon}{\lvert c\rvert}$, suy ra $ca > c\inf A - \varepsilon$. Vậy $\sup(cA) = c\inf A$; chứng minh cho $\inf(cA)$ tương tự.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

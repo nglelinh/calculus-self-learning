@@ -120,6 +120,29 @@ For $L=(w_1-1)^2+10w_2^2$ from $(0,1)$ in lesson 11_02: $\nabla L=(-2,20)$, $H=\
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find the second-order Taylor expansion of $f(x, y) = e^x \cos y$ around $(0, 0)$ with Peano remainder.
+8. Expand $f(x, y) = x^2 + xy + y^2 - 2x - 4y + 3$ in powers of $(x - 1)$ and $(y - 1)$.
+9. Find and classify all critical points of $f(x, y) = x^3 + y^3 - 3xy$ using the Hessian matrix.
+10. Find and classify all critical points of $f(x, y) = x^4 + y^4 - 2x^2 + 4xy - 2y^2$ (analyze any degenerate point directly).
+11. Write the quadratic Taylor approximation of $f(x, y) = \ln(1 + x + 2y)$ around $(0, 0)$ and use it to approximate $f(-0.01, 0.02)$.
+12. Prove that if a twice-differentiable function $f(x, y)$ has a local minimum at $\mathbf{a}$, then $\nabla f(\mathbf{a}) = \mathbf{0}$ and $\mathbf{h}^T H_f(\mathbf{a})\mathbf{h} \ge 0$ for all $\mathbf{h} \in \mathbb{R}^2$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $f(0,0) = 1$, $\nabla f(0,0) = (1, 0)$, $H_f(0,0) = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \implies f(x, y) = 1 + x + \frac{1}{2}(x^2 - y^2) + o(x^2 + y^2)$.
+8. $f(1,1) = 0$, $f_x(1,1) = 1$, $f_y(1,1) = -1$, $f_{xx} = 2$, $f_{xy} = 1$, $f_{yy} = 2 \implies f(x, y) = (x - 1) - (y - 1) + (x - 1)^2 + (x - 1)(y - 1) + (y - 1)^2$.
+9. Critical points: $(0, 0)$ and $(1, 1)$. At $(0, 0)$: $\det H = -9 < 0$ (saddle). At $(1, 1)$: $f_{xx} = 6 > 0$, $\det H = 27 > 0$ (local minimum, $f(1,1) = -1$).
+10. $f_x = f_y = 0$ yields $(0, 0)$ and $(\pm\sqrt{2}, \mp\sqrt{2})$. At $(\pm\sqrt{2}, \mp\sqrt{2})$: $H = \begin{pmatrix} 20 & 4 \\ 4 & 20 \end{pmatrix}$, $\det H = 384 > 0$, $f_{xx} > 0$ (local minima, $f = -8$). At $(0, 0)$: $\det H = 0$, while $f(x, x) = 2x^4 > 0$ and $f(x, -x) = 2x^4 - 8x^2 < 0$ for $0 < \lvert x\rvert < 2$, so $(0, 0)$ is a saddle point.
+11. With $u = x + 2y$: $f(x, y) = x + 2y - \frac{1}{2}(x + 2y)^2 + o(x^2 + y^2)$. At $(-0.01, 0.02)$, $u = 0.03 \implies \approx 0.03 - 0.00045 = 0.02955$.
+12. Consider $g(t) = f(\mathbf{a} + t\mathbf{h})$ with a local minimum at $t = 0$: $g'(0) = \nabla f(\mathbf{a})\cdot\mathbf{h} = 0$ for all $\mathbf{h} \implies \nabla f(\mathbf{a}) = \mathbf{0}$. Then $g(t) - g(0) = \frac{t^2}{2}\mathbf{h}^T H_f(\mathbf{a})\mathbf{h} + o(t^2) \ge 0$ as $t \to 0 \implies \mathbf{h}^T H_f(\mathbf{a})\mathbf{h} \ge 0$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

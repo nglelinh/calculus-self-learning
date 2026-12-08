@@ -135,6 +135,29 @@ Cho các góc thay đổi theo thời gian, đầu tay vẽ một đường cong
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Viết phương trình đường thẳng tiếp tuyến của đường xoắn ốc $\mathbf{r}(t) = (2\cos t,\, 2\sin t,\, 3t)$ tại điểm ứng với $t = \dfrac{\pi}{2}$.
+8. Tính độ dài cung của đường cong $\mathbf{r}(t) = \left(t^2,\, \dfrac{4}{3}t^{3/2},\, t\right)$ trên đoạn $0 \le t \le 2$.
+9. Tính độ dài một nhịp của đường cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$ với $0 \le t \le 2\pi$ ($a > 0$).
+10. Tham số hóa đường xoắn ốc $\mathbf{r}(t) = (a\cos t,\, a\sin t,\, bt)$ ($a, b > 0$) theo độ dài cung $s$ tính từ $t = 0$.
+11. Tính độ cong $\kappa(0)$ của đường cong $\mathbf{r}(t) = (e^t\cos t,\, e^t\sin t,\, e^t)$ tại $t = 0$.
+12. Chứng minh rằng nếu $\lVert\mathbf{r}(t)\rVert = c$ (hằng số) với mọi $t$, thì vectơ vị trí $\mathbf{r}(t)$ luôn vuông góc với vectơ tiếp tuyến $\mathbf{r}'(t)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $\mathbf{r}(\pi/2) = \left(0, 2, \frac{3\pi}{2}\right)$ và $\mathbf{r}'(\pi/2) = (-2, 0, 3) \implies \mathbf{L}(u) = \left(0, 2, \frac{3\pi}{2}\right) + u(-2, 0, 3)$.
+8. $\lVert\mathbf{r}'(t)\rVert = \sqrt{4t^2 + 4t + 1} = 2t + 1 \implies L = \int_0^2 (2t + 1)\,dt = 6$.
+9. $\sqrt{(x')^2 + (y')^2} = a\sqrt{2 - 2\cos t} = 2a\sin\frac{t}{2}$ trên $[0, 2\pi]$, nên $L = \int_0^{2\pi} 2a\sin\frac{t}{2}\,dt = 8a$.
+10. $s(t) = \int_0^t \sqrt{a^2 + b^2}\,du = t\sqrt{a^2 + b^2} \implies \mathbf{r}(s) = \left(a\cos\frac{s}{\sqrt{a^2+b^2}},\, a\sin\frac{s}{\sqrt{a^2+b^2}},\, \frac{bs}{\sqrt{a^2+b^2}}\right)$.
+11. $\mathbf{r}'(0) = (1, 1, 1)$, $\mathbf{r}''(0) = (0, 2, 1) \implies \mathbf{r}'(0)\times\mathbf{r}''(0) = (-1, -1, 2)$. Do đó $\kappa(0) = \frac{\lVert\mathbf{r}'(0)\times\mathbf{r}''(0)\rVert}{\lVert\mathbf{r}'(0)\rVert^3} = \frac{\sqrt{6}}{3\sqrt{3}} = \frac{\sqrt{2}}{3}$.
+12. Đạo hàm hai vế của $\mathbf{r}(t)\cdot\mathbf{r}(t) = c^2$ thu được $2\mathbf{r}(t)\cdot\mathbf{r}'(t) = 0 \implies \mathbf{r}(t) \perp \mathbf{r}'(t)$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

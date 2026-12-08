@@ -121,6 +121,27 @@ Quả cầu có $I$ nhỏ hơn bánh xe cùng khối lượng và bán kính, n�
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Dùng toạ độ trụ tính thể tích khối giới hạn dưới bởi paraboloid $z=x^2+y^2$ và trên bởi $z=2-x^2-y^2$.
+8. Dùng toạ độ trụ tính $\iiint_E z\sqrt{x^2+y^2}\,dV$ với $E$ là hình trụ $x^2+y^2\le4$, $0\le z\le3$.
+9. Dùng toạ độ cầu tính $\iiint_{\rho\le R}e^{-(x^2+y^2+z^2)^{3/2}}\,dV$.
+10. Tính thể tích khối giới hạn dưới bởi mặt nón $z=\sqrt{x^2+y^2}$ và trên bởi mặt cầu $x^2+y^2+z^2=2z$.
+11. Dùng toạ độ cầu tính thể tích phần hình cầu $x^2+y^2+z^2\le4$ nằm phía trên mặt nón $z=\sqrt{3(x^2+y^2)}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Giao tuyến tại $r=1$: $\int_0^{2\pi}\int_0^1(2-2r^2)r\,dr\,d\theta=\pi$.
+8. $\int_0^{2\pi}\int_0^2\int_0^3 zr^2\,dz\,dr\,d\theta=2\pi\cdot\tfrac83\cdot\tfrac92=24\pi$.
+9. $4\pi\int_0^R e^{-\rho^3}\rho^2\,d\rho=\dfrac{4\pi}{3}\big(1-e^{-R^3}\big)$.
+10. Mặt cầu là $\rho=2\cos\varphi$, mặt nón là $\varphi=\pi/4$: $V=2\pi\int_0^{\pi/4}\int_0^{2\cos\varphi}\rho^2\sin\varphi\,d\rho\,d\varphi=\dfrac{16\pi}{3}\int_0^{\pi/4}\cos^3\varphi\sin\varphi\,d\varphi=\pi$.
+11. Mặt nón ứng với $\varphi=\pi/6$: $V=2\pi\int_0^{\pi/6}\int_0^2\rho^2\sin\varphi\,d\rho\,d\varphi=\dfrac{16\pi}{3}\big(1-\tfrac{\sqrt3}{2}\big)=\dfrac{8\pi(2-\sqrt3)}{3}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -131,6 +131,27 @@ A mechanical planimeter has a small wheel that rolls as the user traces the boun
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Use Green's theorem to evaluate $\oint_C(x^2-y)\,dx+(x+y^2)\,dy$ around the circle $x^2+y^2=R^2$ oriented counterclockwise.
+8. Use Green's theorem to evaluate $\oint_C(2x+y^2)\,dx+(3y-4x)\,dy$ around the triangle with vertices $(0,0)$, $(2,0)$, and $(0,2)$ oriented counterclockwise.
+9. Find the area under one arch of the cycloid $x=a(t-\sin t)$, $y=a(1-\cos t)$ ($0\le t\le2\pi$) above the $x$-axis using Green's theorem.
+10. Use Green's theorem on an annular region to evaluate $\oint_C\dfrac{-y\,dx+x\,dy}{x^2+y^2}$ counterclockwise around the boundary of the square $[-2,2]^2$.
+11. Let $u(x,y)$ be harmonic ($\Delta u=u_{xx}+u_{yy}=0$) on a smooth bounded domain $D$. Use the flux form of Green's theorem to prove $\oint_{\partial D}\dfrac{\partial u}{\partial n}\,ds=0$ and $\oint_{\partial D}u\dfrac{\partial u}{\partial n}\,ds=\iint_D\lVert\nabla u\rVert^2\,dA$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $Q_x-P_y=1-(-1)=2$, so the integral equals $\iint_{x^2+y^2\le R^2}2\,dA=2\pi R^2$.
+8. $Q_x-P_y=-4-2y$: $\int_0^2\int_0^{2-x}(-4-2y)\,dy\,dx=-\dfrac{32}{3}$.
+9. Using $A=-\oint_C y\,dx$: along the $x$-axis $y=0$, and along the arch from $t=2\pi$ to $0$, $A=\int_0^{2\pi}a^2(1-\cos t)^2\,dt=3\pi a^2$.
+10. Since $Q_x-P_y=0$ away from $(0,0)$, the integral over the square equals that over the enclosed unit circle $x^2+y^2=1$, which is $2\pi$.
+11. Apply the flux form to $F=\nabla u$ to get $\iint_D\Delta u\,dA=0$, and to $F=u\nabla u$ using $\operatorname{div}(u\nabla u)=\lVert\nabla u\rVert^2+u\Delta u=\lVert\nabla u\rVert^2$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Problem Set (Chapter 14)
 
 Ten Vector Fields, Line Integrals, and Green's Theorem problems from Demidovich (Ch. 7, Sec. 5):

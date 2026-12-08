@@ -134,6 +134,29 @@ $f\'\'(x)=(x^3-3x)e^{-x^2/2}=x(x^2-3)e^{-x^2/2}$: đổi dấu tại $0$, $\pm\s
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tìm tất cả các tiệm cận của $f(x) = \dfrac{x^3}{x^2 - 1}$.
+8. Tìm tất cả các tiệm cận của $f(x) = \sqrt{x^2 - 2x + 5}$.
+9. Khảo sát tính đơn điệu, cực trị, tiệm cận và độ lồi của $f(x) = x + \dfrac{4}{x}$.
+10. Khảo sát cực trị, tiệm cận và điểm uốn của $f(x) = x^2 e^{-x^2}$.
+11. Tìm $m$ để tiệm cận xiên của đồ thị $y = \dfrac{x^2 + mx + 1}{x - 1}$ đi qua điểm $(2, 5)$.
+12. Dựa vào khảo sát hàm $f(x) = x^3 - 3x$, biện luận theo $m$ số nghiệm thực của phương trình $x^3 - 3x = m$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Tiệm cận đứng $x = 1$ và $x = -1$. Viết $f(x) = x + \dfrac{x}{x^2 - 1}$ cho tiệm cận xiên $y = x$ khi $x \to \pm\infty$.
+8. Không có tiệm cận đứng. $f(x) = \sqrt{(x - 1)^2 + 4}$: tiệm cận xiên $y = x - 1$ khi $x \to +\infty$ và $y = -x + 1$ khi $x \to -\infty$.
+9. Tiệm cận đứng $x = 0$, tiệm cận xiên $y = x$. $f\'(x) = 1 - \tfrac{4}{x^2}$: cực đại $-4$ tại $x = -2$, cực tiểu $4$ tại $x = 2$. $f\'\'(x) = \tfrac{8}{x^3}$: lõm trên $(-\infty, 0)$, lồi trên $(0, +\infty)$.
+10. Hàm chẵn, tiệm cận ngang $y = 0$. $f\'(x) = 2x(1 - x^2)e^{-x^2}$: cực tiểu $0$ tại $0$, cực đại $e^{-1}$ tại $\pm 1$. $f\'\'(x) = 2(2x^4 - 5x^2 + 1)e^{-x^2}$ cho $4$ điểm uốn tại $x = \pm\sqrt{\tfrac{5 \pm \sqrt{17}}{4}}$.
+11. Chia đa thức: $y = x + (m + 1) + \dfrac{m + 2}{x - 1}$, tiệm cận xiên $y = x + m + 1$. Đi qua $(2, 5)$ nên $5 = 2 + m + 1 \implies m = 2$.
+12. Cực đại $f(-1) = 2$, cực tiểu $f(1) = -2$. Nếu $\lvert m\rvert > 2$: $1$ nghiệm; $\lvert m\rvert = 2$: $2$ nghiệm; $\lvert m\rvert < 2$: $3$ nghiệm.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

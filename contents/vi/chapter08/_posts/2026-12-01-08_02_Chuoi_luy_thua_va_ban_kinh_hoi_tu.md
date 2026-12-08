@@ -129,6 +129,29 @@ Tương tự, nếu $\sqrt[n]{\vert c_n\vert }\to L$ thì $R=\tfrac1L$ (công th
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Tìm bán kính hội tụ và miền hội tụ của $\displaystyle\sum_{n=1}^{\infty} \frac{x^n}{n^2 \cdot 3^n}$.
+8. Tìm miền hội tụ của $\displaystyle\sum_{n=1}^{\infty} \frac{(x - 2)^n}{\sqrt{n}}$.
+9. Tìm bán kính hội tụ của $\displaystyle\sum_{n=1}^{\infty} \frac{n!}{n^n}\,x^n$.
+10. Tìm bán kính hội tụ của hai chuỗi $\displaystyle\sum_{k=0}^{\infty} \frac{x^{2k}}{4^k}$ và $\displaystyle\sum_{n=1}^{\infty} \left(1 + \frac{1}{n}\right)^{n^2} x^n$.
+11. Tìm miền hội tụ của $\displaystyle\sum_{n=1}^{\infty} \frac{(2x + 1)^n}{n \cdot 5^n}$.
+12. Cho chuỗi $\displaystyle\sum_{n=0}^{\infty} a_n (x - 1)^n$ hội tụ tại $x = -3$ và phân kỳ tại $x = 6$. Xác định tính hội tụ của chuỗi tại $x = 4$, $x = -4$ và $x = 7$ (chắc chắn hội tụ, chắc chắn phân kỳ, hay chưa đủ dữ kiện?).
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $R = 3$; tại $x = \pm 3$ chuỗi thành $\sum \frac{(\pm 1)^n}{n^2}$, hội tụ tuyệt đối $\implies [-3, 3]$.
+8. $R = 1$, tâm $a = 2$, khoảng $(1, 3)$. Tại $x = 3$ chuỗi $\sum \frac{1}{\sqrt{n}}$ phân kỳ; tại $x = 1$ chuỗi $\sum \frac{(-1)^n}{\sqrt{n}}$ hội tụ theo tiêu chuẩn Leibniz $\implies [1, 3)$.
+9. $\frac{a_{n+1}}{a_n} = \left(\frac{n}{n+1}\right)^n = \frac{1}{(1+1/n)^n} \to \frac{1}{e}$, nên $R = e$.
+10. Chuỗi 1: đặt $t = x^2$, hội tụ khi $\lvert t\rvert < 4 \iff \lvert x\rvert < 2$, nên $R = 2$. Chuỗi 2: $\sqrt[n]{\lvert a_n\rvert} = (1 + \frac{1}{n})^n \to e$, nên $R = \frac{1}{e}$.
+11. Điều kiện $\lvert 2x+1\rvert < 5$ cho $-3 < x < 2$. Tại $x = -3$ thành $\sum \frac{(-1)^n}{n}$ (hội tụ); tại $x = 2$ thành $\sum \frac{1}{n}$ (phân kỳ) $\implies [-3, 2)$.
+12. Tâm $a = 1$: hội tụ tại $-3$ suy ra $R \ge \lvert -3-1\rvert = 4$; phân kỳ tại $6$ suy ra $R \le \lvert 6-1\rvert = 5$. Tại $x = 4$ ($\lvert 4-1\rvert = 3 < 4 \le R$): chắc chắn hội tụ tuyệt đối. Tại $x = 7$ ($\lvert 7-1\rvert = 6 > 5 \ge R$): chắc chắn phân kỳ. Tại $x = -4$ ($\lvert -4-1\rvert = 5$): chưa đủ dữ kiện vì $R$ có thể bằng $4$ hoặc $5$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -158,6 +158,29 @@ Một số sách gộp điểm khử được vào loại một, vì ở đó ha
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tìm $a, b$ để hàm $f(x) = \begin{cases} \dfrac{\sin ax}{x}, & x < 0 \\ 2, & x = 0 \\ b\cos x + 1, & x > 0 \end{cases}$ liên tục tại $x = 0$.
+8. Tìm và phân loại tất cả các điểm gián đoạn của hàm số $f(x) = \dfrac{x - 2}{x^2 - 4}$.
+9. Phân loại điểm gián đoạn tại $x = 0$ của hàm số $f(x) = \arctan\dfrac{1}{x}$.
+10. Cho $f(x) = x\left\lfloor\dfrac{1}{x}\right\rfloor$ với $x \ne 0$ ($\lfloor u\rfloor$ là phần nguyên của $u$). Tìm $\lim_{x\to 0} f(x)$ và cho biết có thể bổ sung giá trị $f(0)$ để $f$ liên tục tại $0$ không.
+11. Hàm $f(x) = \sin\dfrac{1}{x}$ ($x \ne 0$), $f(0) = 0$ có điểm gián đoạn thuộc loại nào tại $x = 0$? Giải thích.
+12. Chứng minh: nếu $f$ liên tục tại $a$ thì $\lvert f\rvert$ liên tục tại $a$. Cho phản ví dụ chứng tỏ điều ngược lại sai.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $\lim_{x\to 0^-} f(x) = a$, $f(0) = 2$, $\lim_{x\to 0^+} f(x) = b + 1$. Cần $a = 2$ và $b = 1$.
+8. Tại $x = 2$: $\lim_{x\to 2} f(x) = \tfrac{1}{4}$ (gián đoạn khử được). Tại $x = -2$: $\lim_{x\to -2^\pm} f(x) = \mp\infty$ (gián đoạn loại hai).
+9. $\lim_{x\to 0^+} f(x) = \tfrac{\pi}{2}$, $\lim_{x\to 0^-} f(x) = -\tfrac{\pi}{2}$: gián đoạn loại một (nhảy), bước nhảy bằng $\pi$.
+10. Từ $\tfrac{1}{x} - 1 < \lfloor \tfrac{1}{x}\rfloor \le \tfrac{1}{x}$ suy ra $1 - x < f(x) \le 1$ (khi $x > 0$) và $1 \le f(x) < 1 - x$ (khi $x < 0$). Theo định lý kẹp, $\lim_{x\to 0} f(x) = 1$, nên đặt $f(0) = 1$ thì $f$ liên tục tại $0$.
+11. Gián đoạn loại hai, vì cả hai giới hạn một phía khi $x \to 0^\pm$ đều không tồn tại (hàm dao động trong $[-1, 1]$).
+12. $\big\lvert\lvert f(x)\rvert - \lvert f(a)\rvert\big\rvert \le \lvert f(x) - f(a)\rvert \to 0$. Ngược lại sai: xét $f(x) = 1$ ($x \ge 0$), $f(x) = -1$ ($x < 0$) thì $\lvert f\rvert \equiv 1$ liên tục tại $0$ nhưng $f$ gián đoạn tại $0$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

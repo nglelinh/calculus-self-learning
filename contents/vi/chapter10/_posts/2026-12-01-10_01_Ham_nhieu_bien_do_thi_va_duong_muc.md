@@ -120,6 +120,29 @@ Với $f(x,y,z)$, đồ thị nằm trong $\mathbb R^4$ nên không vẽ đượ
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Tìm và mô tả hình học miền xác định của $f(x, y) = \sqrt{4 - x^2 - y^2} + \ln(x^2 + y^2 - 1)$.
+8. Tìm miền xác định của $f(x, y) = \arcsin\!\left(\dfrac{y}{x}\right)$ và $g(x, y) = \ln(y - x^2)$.
+9. Mô tả các đường mức $f(x, y) = c$ của hàm $f(x, y) = \dfrac{x}{x^2 + y^2}$ với $c = 0$ và $c \ne 0$.
+10. Mô tả các mặt mức $f(x, y, z) = c$ của $f(x, y, z) = x^2 + y^2 - z^2$ trong ba trường hợp $c > 0$, $c = 0$ và $c < 0$.
+11. Tìm biểu thức $f(x, y)$ biết $f\!\left(\dfrac{x}{y},\, y - x\right) = x^2 - y^2$ (với $y \ne 0$, $x \ne y$).
+12. Mô tả các đường mức $f(x, y) = c$ ($c \ge 0$) của hàm $f(x, y) = \min(\lvert x\rvert, \lvert y\rvert)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $1 < x^2 + y^2 \le 4$: hình vành khăn tâm $O$, bán kính trong $1$ (không lấy biên trong), bán kính ngoài $2$ (lấy biên ngoài).
+8. Với $f$: $x \ne 0$ và $\lvert y\rvert \le \lvert x\rvert$ (hai góc đối đỉnh kẹp giữa $y = \pm x$, bỏ gốc $O$). Với $g$: $y > x^2$ (phần nằm phía trên parabol $y = x^2$).
+9. Với $c = 0$: trục tung $x = 0$ bỏ gốc $(0, 0)$. Với $c \ne 0$: $\left(x - \frac{1}{2c}\right)^2 + y^2 = \frac{1}{4c^2}$, họ các đường tròn tiếp xúc trục $Oy$ tại $(0, 0)$ (bỏ gốc $(0, 0)$).
+10. $c > 0$: hyperboloid một tầng; $c = 0$: mặt nón tròn xoay; $c < 0$: hyperboloid hai tầng.
+11. Đặt $u = \frac{x}{y}$, $v = y - x \implies y = \frac{v}{1-u}$, $x = \frac{uv}{1-u}$. Khi đó $x^2 - y^2 = -v\cdot\frac{v(1+u)}{1-u} = \frac{v^2(u+1)}{u-1}$, nên $f(x, y) = \frac{y^2(x+1)}{x-1}$.
+12. Với $c = 0$: hợp hai trục tọa độ $x = 0$ hoặc $y = 0$. Với $c > 0$: bốn góc vuông mở ra vô cực có đỉnh tại $(\pm c, \pm c)$ (gồm các đoạn/tia $\lvert x\rvert = c, \lvert y\rvert \ge c$ và $\lvert y\rvert = c, \lvert x\rvert \ge c$).
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

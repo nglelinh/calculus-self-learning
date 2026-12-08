@@ -135,6 +135,29 @@ As the angles change in time, the hand traces a parametric curve; the velocity $
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find the tangent line to the helix $\mathbf{r}(t) = (2\cos t,\, 2\sin t,\, 3t)$ at $t = \dfrac{\pi}{2}$.
+8. Compute the arc length of $\mathbf{r}(t) = \left(t^2,\, \dfrac{4}{3}t^{3/2},\, t\right)$ for $0 \le t \le 2$.
+9. Find the length of one arch of the cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$ for $0 \le t \le 2\pi$ ($a > 0$).
+10. Reparametrize the helix $\mathbf{r}(t) = (a\cos t,\, a\sin t,\, bt)$ ($a, b > 0$) by arc length $s$ measured from $t = 0$.
+11. Compute the curvature $\kappa(0)$ of $\mathbf{r}(t) = (e^t\cos t,\, e^t\sin t,\, e^t)$ at $t = 0$.
+12. Prove that if $\lVert\mathbf{r}(t)\rVert = c$ (constant) for all $t$, then $\mathbf{r}(t)$ is always orthogonal to $\mathbf{r}'(t)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $\mathbf{r}(\pi/2) = \left(0, 2, \frac{3\pi}{2}\right)$ and $\mathbf{r}'(\pi/2) = (-2, 0, 3) \implies \mathbf{L}(u) = \left(0, 2, \frac{3\pi}{2}\right) + u(-2, 0, 3)$.
+8. $\lVert\mathbf{r}'(t)\rVert = \sqrt{4t^2 + 4t + 1} = 2t + 1 \implies L = \int_0^2 (2t + 1)\,dt = 6$.
+9. $\sqrt{(x')^2 + (y')^2} = a\sqrt{2 - 2\cos t} = 2a\sin\frac{t}{2}$ on $[0, 2\pi]$, so $L = \int_0^{2\pi} 2a\sin\frac{t}{2}\,dt = 8a$.
+10. $s(t) = t\sqrt{a^2 + b^2} \implies \mathbf{r}(s) = \left(a\cos\frac{s}{\sqrt{a^2+b^2}},\, a\sin\frac{s}{\sqrt{a^2+b^2}},\, \frac{bs}{\sqrt{a^2+b^2}}\right)$.
+11. $\mathbf{r}'(0) = (1, 1, 1)$, $\mathbf{r}''(0) = (0, 2, 1) \implies \mathbf{r}'(0)\times\mathbf{r}''(0) = (-1, -1, 2)$, so $\kappa(0) = \frac{\sqrt{6}}{3\sqrt{3}} = \frac{\sqrt{2}}{3}$.
+12. Differentiating $\mathbf{r}(t)\cdot\mathbf{r}(t) = c^2$ gives $2\mathbf{r}(t)\cdot\mathbf{r}'(t) = 0 \implies \mathbf{r}(t) \perp \mathbf{r}'(t)$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

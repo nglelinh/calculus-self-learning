@@ -122,6 +122,29 @@ Cảnh báo: với ví dụ 2, toạ độ cực cho $\dfrac{r\cos^2\theta\sin\t
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\lim_{(x,y)\to(0,0)} \frac{x^3 + y^3}{x^2 + y^2}$.
+8. Chứng minh $\displaystyle\lim_{(x,y)\to(0,0)} \frac{xy^2}{x^2 + y^4}$ không tồn tại (dù giới hạn dọc theo mọi đường thẳng qua gốc đều bằng $0$).
+9. Tính $\displaystyle\lim_{(x,y)\to(0,0)} \frac{\sin(x^2 + y^2)}{x^2 + y^2}$ và $\displaystyle\lim_{(x,y)\to(0,0)} (x^2 + y^2)\ln(x^2 + y^2)$.
+10. Xét tính liên tục tại $(0, 0)$ của $f(x, y) = \begin{cases} \dfrac{x^2 y^2}{x^2 y^2 + (x - y)^2}, & (x, y) \ne (0, 0) \\ 0, & (x, y) = (0, 0). \end{cases}$
+11. Tính hai giới hạn lặp $\displaystyle\lim_{x\to 0}\!\left(\lim_{y\to 0} \frac{x - y}{x + y}\right)$ và $\displaystyle\lim_{y\to 0}\!\left(\lim_{x\to 0} \frac{x - y}{x + y}\right)$; suy ra gì về giới hạn bội khi $(x, y) \to (0, 0)$?
+12. Chứng minh hàm $f(x, y) = \dfrac{x^2 y}{x^4 + y^2}$ ($f(0, 0) = 0$) liên tục theo từng biến riêng lẻ tại $(0, 0)$ nhưng không liên tục theo cặp biến $(x, y)$ tại $(0, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Chuyển sang tọa độ cực: $\frac{r^3(\cos^3\theta + \sin^3\theta)}{r^2} = r(\cos^3\theta + \sin^3\theta)$, có trị tuyệt đối $\le 2r \to 0$. Vậy giới hạn bằng $0$.
+8. Dọc theo $y = kx$: $\frac{k^2 x}{1 + k^4 x^2} \to 0$. Nhưng dọc theo parabol $x = y^2$: $\frac{y^4}{y^4 + y^4} = \frac{1}{2} \ne 0$. Vậy giới hạn không tồn tại.
+9. Đặt $u = x^2 + y^2 \to 0^+$: giới hạn thứ nhất là $\lim_{u\to 0^+}\frac{\sin u}{u} = 1$; giới hạn thứ hai là $\lim_{u\to 0^+} u\ln u = 0$.
+10. Dọc theo $x = 0$: $f(0, y) = 0$. Dọc theo $y = x$: $f(x, x) = \frac{x^4}{x^4} = 1$. Do đó không tồn tại giới hạn, hàm gián đoạn tại $(0, 0)$.
+11. Giới hạn lặp thứ nhất bằng $\lim_{x\to 0} 1 = 1$; giới hạn lặp thứ hai bằng $\lim_{y\to 0}(-1) = -1$. Hai giới hạn lặp khác nhau (và hai đường $y=0$, $x=0$ cho $1$ và $-1$) nên giới hạn bội không tồn tại.
+12. Với $x = 0$ hoặc $y = 0$ thì $f \equiv 0$, nên liên tục theo từng biến tại $(0, 0)$. Nhưng dọc theo $y = x^2$ ($x \ne 0$), $f(x, x^2) = \frac{x^4}{2x^4} = \frac{1}{2} \ne 0$, nên hàm gián đoạn tại $(0, 0)$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

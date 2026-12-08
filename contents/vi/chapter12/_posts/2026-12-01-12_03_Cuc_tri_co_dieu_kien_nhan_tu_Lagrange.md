@@ -112,6 +112,27 @@ Nhân phương trình đầu với $x$, phương trình thứ hai với $y$ và 
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tìm cực trị của $f(x,y)=x^2+2xy+3y^2$ với điều kiện $x-y=1$.
+8. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y,z)=x-2y+2z$ trên mặt cầu $x^2+y^2+z^2=9$.
+9. Tìm giá trị lớn nhất và nhỏ nhất của $f(x,y)=x^4+y^4$ trên đường tròn $x^2+y^2=1$.
+10. Dùng nhân tử Lagrange tìm kích thước hình trụ đóng (có hai đáy) thể tích $V$ cố định sao cho diện tích toàn phần nhỏ nhất.
+11. Dùng nhân tử Lagrange tìm giá trị lớn nhất của $f(x,y,z)=x^a y^b z^c$ ($a,b,c>0$) với $x+y+z=S$ ($x,y,z>0$), từ đó suy ra bất đẳng thức AM-GM có trọng số.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $2x+2y=\lambda$, $2x+6y=-\lambda\Rightarrow 4x+8y=0\Rightarrow x=-2y$. Thay vào $x-y=1$ được $(2/3,-1/3)$, $f_{\min}=1/3$.
+8. $(1,-2,2)=2\lambda(x,y,z)$ cho $(x,y,z)=\pm(1,-2,2)$. Giá trị lớn nhất $9$ tại $(1,-2,2)$, nhỏ nhất $-9$ tại $(-1,2,-2)$.
+9. $4x^3=2\lambda x$, $4y^3=2\lambda y$. Nếu $x=0$ được $(0,\pm1)$ với $f=1$; tương tự $(\pm1,0)$ cho $f=1$. Nếu $x,y\ne0$ thì $x^2=y^2=\tfrac12$, cho $(\pm\tfrac1{\sqrt2},\pm\tfrac1{\sqrt2})$ với $f_{\min}=\tfrac12$.
+10. Tối thiểu $S=2\pi r^2+2\pi rh$ với $\pi r^2 h=V$: $4\pi r+2\pi h=2\lambda\pi rh$ và $2\pi r=\lambda\pi r^2$, suy ra $h=2r$ (chiều cao bằng đường kính đáy).
+11. Tối đa $\ln f=a\ln x+b\ln y+c\ln z$ với $x+y+z=S$ cho $\tfrac ax=\tfrac by=\tfrac cz=\lambda$, nên $x=\tfrac{aS}{a+b+c}$, $y=\tfrac{bS}{a+b+c}$, $z=\tfrac{cS}{a+b+c}$. Suy ra $x^a y^b z^c\le\left(\tfrac{ax_0+by_0+cz_0}{a+b+c}\right)^{a+b+c}$ (viết lại với $x=ax_0$, v.v.).
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

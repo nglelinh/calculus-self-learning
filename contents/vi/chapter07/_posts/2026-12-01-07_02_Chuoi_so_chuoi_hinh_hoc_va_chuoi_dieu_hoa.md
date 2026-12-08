@@ -141,6 +141,29 @@ Với $P=10$ triệu, $i=8\%$, $n=10$: $PV\approx67.10$ triệu. Khi $n\to\infty
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính tổng chuỗi lồng nhau: $\displaystyle\sum_{n=1}^\infty \frac{1}{n(n+1)(n+2)}$.
+8. Tính tổng các chuỗi: $\displaystyle\sum_{n=1}^\infty \frac{2^n + 3^n}{6^n}$ và $\displaystyle\sum_{n=1}^\infty \arctan\frac{1}{n^2+n+1}$.
+9. Xét sự hội tụ của $\displaystyle\sum_{n=1}^\infty \frac{\sqrt{n+1}-\sqrt{n}}{\sqrt{n}}$ và $\displaystyle\sum_{n=1}^\infty \left(\sqrt{n+1}-\sqrt{n}\right)$.
+10. Một quả bóng được thả từ độ cao $10\text{ m}$; mỗi lần chạm đất nảy lên bằng $\dfrac{3}{4}$ độ cao trước đó. Tính tổng quãng đường bóng đi được đến khi dừng hẳn.
+11. (Định lý Olivier) Chứng minh rằng nếu $\sum a_n$ hội tụ với $a_n\ge 0$ đơn điệu giảm thì $\displaystyle\lim_{n\to\infty} n a_n = 0$.
+12. Chứng minh chuỗi điều hoà tổng quát $\displaystyle\sum_{n=1}^\infty \frac{1}{an+b}$ ($a>0$, $b\ge 0$) phân kỳ bằng cách so sánh với $\sum \dfrac{1}{n}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $\dfrac{1}{n(n+1)(n+2)}=\dfrac{1}{2}\left(\dfrac{1}{n(n+1)}-\dfrac{1}{(n+1)(n+2)}\right)$, tổng riêng $S_N=\dfrac{1}{2}\left(\dfrac{1}{2}-\dfrac{1}{(N+1)(N+2)}\right)\to \dfrac{1}{4}$.
+8. (a) Tách thành $\sum(1/3)^n + \sum(1/2)^n = \dfrac{1}{2}+1=\dfrac{3}{2}$. (b) Dùng $\arctan\dfrac{1}{n^2+n+1}=\arctan(n+1)-\arctan n$: tổng riêng là $\arctan(N+1)-\dfrac{\pi}{4}\to \dfrac{\pi}{4}$.
+9. (a) $\dfrac{\sqrt{n+1}-\sqrt{n}}{\sqrt{n}}=\dfrac{1}{\sqrt{n}(\sqrt{n+1}+\sqrt{n})} \ge \dfrac{1}{2(n+1)}$, phân kỳ. (b) Tổng riêng $S_N=\sqrt{N+1}-1\to\infty$, phân kỳ dù số hạng tổng quát tiến về $0$.
+10. $S = 10 + 2\cdot 10\sum_{k=1}^\infty \left(\dfrac{3}{4}\right)^k = 10 + 20\cdot 3 = 70\text{ m}$.
+11. Vì $\sum a_n$ hội tụ nên $S_{2n}-S_n = a_{n+1}+\dots+a_{2n}\to 0$. Do $(a_k)$ giảm, $S_{2n}-S_n \ge n a_{2n}\ge 0$, suy ra $2n a_{2n}\to 0$ (và tương tự $(2n+1)a_{2n+1}\to 0$).
+12. Với mọi $n\ge 1$, $\dfrac{1}{an+b}\ge \dfrac{1}{(a+b)n}$, nên chuỗi phân kỳ theo so sánh với chuỗi điều hoà.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -134,6 +134,29 @@ $f\'\'(x)=(x^3-3x)e^{-x^2/2}=x(x^2-3)e^{-x^2/2}$: sign changes at $0$, $\pm\sqrt
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find all asymptotes of $f(x) = \dfrac{x^3}{x^2 - 1}$.
+8. Find all asymptotes of $f(x) = \sqrt{x^2 - 2x + 5}$.
+9. Determine monotonicity, extrema, asymptotes, and convexity of $f(x) = x + \dfrac{4}{x}$.
+10. Find the extrema, asymptotes, and inflection points of $f(x) = x^2 e^{-x^2}$.
+11. Find $m$ so that the slant asymptote of $y = \dfrac{x^2 + mx + 1}{x - 1}$ passes through $(2, 5)$.
+12. Using the curve analysis of $f(x) = x^3 - 3x$, determine the number of real roots of $x^3 - 3x = m$ in terms of the parameter $m$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Vertical asymptotes $x = 1$ and $x = -1$. Writing $f(x) = x + \dfrac{x}{x^2 - 1}$ gives the slant asymptote $y = x$ as $x \to \pm\infty$.
+8. No vertical asymptotes. $f(x) = \sqrt{(x - 1)^2 + 4}$: slant asymptotes $y = x - 1$ as $x \to +\infty$ and $y = -x + 1$ as $x \to -\infty$.
+9. Vertical asymptote $x = 0$, slant asymptote $y = x$. $f\'(x) = 1 - \tfrac{4}{x^2}$: local max $-4$ at $x = -2$, local min $4$ at $x = 2$. $f\'\'(x) = \tfrac{8}{x^3}$: concave on $(-\infty, 0)$, convex on $(0, +\infty)$.
+10. Even function, horizontal asymptote $y = 0$. $f\'(x) = 2x(1 - x^2)e^{-x^2}$: local min $0$ at $0$, local max $e^{-1}$ at $\pm 1$. $f\'\'(x) = 2(2x^4 - 5x^2 + 1)e^{-x^2}$ gives $4$ inflection points at $x = \pm\sqrt{\tfrac{5 \pm \sqrt{17}}{4}}$.
+11. Polynomial division gives $y = x + (m + 1) + \dfrac{m + 2}{x - 1}$, so the slant asymptote is $y = x + m + 1$. Passing through $(2, 5)$ yields $5 = 2 + m + 1 \implies m = 2$.
+12. Local max $f(-1) = 2$, local min $f(1) = -2$. If $\lvert m\rvert > 2$: $1$ root; $\lvert m\rvert = 2$: $2$ roots; $\lvert m\rvert < 2$: $3$ roots.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

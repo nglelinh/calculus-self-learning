@@ -136,6 +136,29 @@ Nếu $x$, $y$ đo với sai số $\vert \Delta x\vert $, $\vert \Delta y\vert $
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Tìm vi phân toàn phần $df$ của $f(x, y, z) = x\sin(yz) + \ln(x^2 + y^2)$.
+8. Dùng vi phân toàn phần tính gần đúng $\sqrt{(3.02)^2 + (3.97)^2}$.
+9. Dùng vi phân toàn phần tính gần đúng $\arctan\dfrac{1.02}{0.99}$.
+10. Thể tích hình trụ $V = \pi r^2 h$ được tính từ bán kính $r = 10$ cm (sai số tối đa $0.05$ cm) và chiều cao $h = 20$ cm (sai số tối đa $0.1$ cm). Ước lượng sai số tương đối và sai số tuyệt đối tối đa của $V$.
+11. Xét tính khả vi tại $(0, 0)$ của hàm $f(x, y) = \sqrt[3]{x^3 + y^3}$.
+12. Chứng minh hàm $f(x, y) = (x^2 + y^2)\sin\dfrac{1}{\sqrt{x^2 + y^2}}$ ($f(0, 0) = 0$) khả vi tại $(0, 0)$, mặc dù các đạo hàm riêng $f_x, f_y$ không liên tục tại $(0, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $df = \left(\sin(yz) + \frac{2x}{x^2+y^2}\right)dx + \left(xz\cos(yz) + \frac{2y}{x^2+y^2}\right)dy + xy\cos(yz)\,dz$.
+8. Xét $f(x, y) = \sqrt{x^2 + y^2}$ tại $(3, 4)$ với $dx = 0.02$, $dy = -0.03$: $f(3, 4) = 5$, $df = \frac{3(0.02) + 4(-0.03)}{5} = -0.012 \implies \approx 4.988$.
+9. Xét $f(x, y) = \arctan\frac{x}{y}$ tại $(1, 1)$ với $dx = 0.02$, $dy = -0.01$: $f_x(1,1) = \frac{1}{2}$, $f_y(1,1) = -\frac{1}{2} \implies df = 0.015$, nên $\approx \frac{\pi}{4} + 0.015 \approx 0.8004$.
+10. $\left\lvert\frac{dV}{V}\right\rvert \le 2\frac{0.05}{10} + \frac{0.1}{20} = 1.5\%$; với $V = 2000\pi$, $\lvert dV\rvert \le 30\pi \approx 94.25\text{ cm}^3$.
+11. $f_x(0,0) = f_y(0,0) = 1$. Dọc theo $k = h > 0$: $\frac{f(h,h) - h - h}{\sqrt{2}h} = \frac{\sqrt[3]{2} - 2}{\sqrt{2}} \not\to 0$. Vậy $f$ không khả vi tại $(0, 0)$.
+12. $f_x(0,0) = f_y(0,0) = 0$, và $\frac{\lvert f(h,k)\rvert}{\sqrt{h^2+k^2}} = \sqrt{h^2+k^2}\left\lvert\sin\frac{1}{\sqrt{h^2+k^2}}\right\rvert \le \sqrt{h^2+k^2} \to 0 \implies$ khả vi tại $(0, 0)$. Tuy nhiên với $r = \sqrt{x^2+y^2} > 0$, $f_x = 2x\sin\frac{1}{r} - \frac{x}{r}\cos\frac{1}{r}$ không có giới hạn khi $(x, y) \to (0, 0)$.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Định lý Euler về hàm thuần nhất
 
 Trong Demidovich (Chương 6, §5), hàm $f(x, y)$ gọi là **thuần nhất bậc $k$** nếu $f(tx, ty) = t^k f(x, y)$ với mọi $t > 0$. Lấy đạo hàm hai vế theo $t$ tại $t = 1$ thu được **đồng nhất thức Euler**:

@@ -149,6 +149,29 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac2{\sqrt3}\cdot\frac\pi2=\frac{2\pi
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\int \frac{dx}{\cos x}$ và $\displaystyle\int \tan^3 x\,dx$.
+8. Tính $\displaystyle\int \frac{dx}{2+\sin x+\cos x}$ bằng phép thế vạn năng $t=\tan\dfrac{x}{2}$.
+9. Tính $\displaystyle\int \frac{dx}{(1+x^2)^{3/2}}$ bằng phép thế lượng giác $x=\tan\theta$.
+10. Tính $\displaystyle\int \sqrt{a^2-x^2}\,dx$ ($a>0$) bằng $x=a\sin\theta$, từ đó suy ra diện tích hình tròn bán kính $a$.
+11. Tính $\displaystyle\int \frac{dx}{x+\sqrt{x^2+x+1}}$ bằng phép thế Euler $\sqrt{x^2+x+1}=t-x$.
+12. Tính $\displaystyle\int_0^{\pi/2} \frac{\sin^3 x}{\sin^3 x + \cos^3 x}\,dx$ và $\displaystyle\int \frac{dx}{\sqrt{x^2+4x+5}}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. (a) $\ln\lvert\sec x+\tan x\rvert+C$. (b) $\int\tan x(\sec^2 x-1)\,dx = \dfrac{1}{2}\tan^2 x + \ln\lvert\cos x\rvert + C$.
+8. Thế $t=\tan\frac{x}{2}$ đưa về $\int\dfrac{2\,dt}{t^2+2t+3} = \sqrt{2}\arctan\dfrac{\tan(x/2)+1}{\sqrt{2}}+C$.
+9. Thế $x=\tan\theta$: $\int\cos\theta\,d\theta = \sin\theta + C = \dfrac{x}{\sqrt{1+x^2}} + C$.
+10. $\dfrac{x}{2}\sqrt{a^2-x^2} + \dfrac{a^2}{2}\arcsin\dfrac{x}{a} + C$; diện tích nửa hình tròn trên $[-a,a]$ là $\dfrac{\pi a^2}{2}$, cả hình tròn là $\pi a^2$.
+11. Đặt $t=x+\sqrt{x^2+x+1}$, suy ra $x=\dfrac{t^2-1}{2t+1}$, $dx=\dfrac{2(t^2+t+1)}{(2t+1)^2}\,dt$. Phân tích hữu tỉ cho $2\ln\lvert t\rvert - \dfrac{3}{2}\ln\lvert 2t+1\rvert + \dfrac{3}{2(2t+1)} + C$.
+12. (a) Đổi biến $u=\dfrac{\pi}{2}-x$ cho $\dfrac{\pi}{4}$. (b) $\ln\big(x+2+\sqrt{x^2+4x+5}\big)+C$.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Phép thế Euler cho $\sqrt{ax^2 + bx + c}$
 
 Khi hàm dưới dấu tích phân chứa $\sqrt{ax^2 + bx + c}$ không thể khử ngay bằng lượng giác, Demidovich (Chương 4, §9) dùng **phép thế Euler thứ nhất** (khi $a > 0$): đặt $\sqrt{ax^2 + bx + c} = \pm \sqrt{a}\,x + t$, biến đổi tích phân về dạng **hữu tỉ** theo $t$.

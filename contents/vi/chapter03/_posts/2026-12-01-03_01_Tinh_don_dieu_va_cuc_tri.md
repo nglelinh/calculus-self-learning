@@ -139,6 +139,29 @@ Theo định lý Weierstrass, hàm liên tục trên $[a,b]$ có max và min. Ch
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tìm khoảng đơn điệu và cực trị của hàm số $f(x) = \dfrac{x}{x^2 + 1}$.
+8. Tìm giá trị lớn nhất và nhỏ nhất của $f(x) = x - 2\sin x$ trên $[0, \pi]$.
+9. Tìm cực trị của hàm số $f(x) = x^2 e^{-x}$.
+10. Tìm tất cả giá trị $m$ để hàm số $f(x) = \dfrac{x^2 + mx + 1}{x + 1}$ có cả cực đại và cực tiểu.
+11. Chứng minh bất đẳng thức $x - \dfrac{x^3}{6} < \sin x < x$ với mọi $x > 0$.
+12. So sánh $e^\pi$ và $\pi^e$ bằng cách khảo sát tính đơn điệu của $f(x) = \dfrac{\ln x}{x}$ trên $(0, +\infty)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $f\'(x) = \dfrac{1 - x^2}{(x^2 + 1)^2}$: giảm trên $(-\infty, -1)$ và $(1, +\infty)$, tăng trên $(-1, 1)$. Cực tiểu $-\tfrac{1}{2}$ tại $x = -1$; cực đại $\tfrac{1}{2}$ tại $x = 1$.
+8. $f\'(x) = 1 - 2\cos x = 0 \implies x = \tfrac{\pi}{3}$. So sánh $f(0) = 0$, $f(\tfrac{\pi}{3}) = \tfrac{\pi}{3} - \sqrt{3}$, $f(\pi) = \pi$: $\min = \tfrac{\pi}{3} - \sqrt{3}$, $\max = \pi$.
+9. $f\'(x) = x(2 - x)e^{-x}$: cực tiểu $0$ tại $x = 0$, cực đại $4e^{-2}$ tại $x = 2$.
+10. $f\'(x) = \dfrac{x^2 + 2x + m - 1}{(x + 1)^2}$ ($x \ne -1$). Tử số cần hai nghiệm phân biệt khác $-1$, tức $\Delta\' = 2 - m > 0 \iff m < 2$ (khi đó giá trị tại $x = -1$ là $m - 2 \ne 0$ tự động thoả).
+11. Xét $g_1(x) = x - \sin x$ ($g_1\' = 1 - \cos x \ge 0$) suy ra $\sin x < x$. Xét $g_2(x) = \sin x - x + \tfrac{x^3}{6}$ có $g_2\'\'(x) = x - \sin x > 0$, nên $g_2\'(x) > g_2\'(0) = 0$, suy ra $g_2(x) > 0$.
+12. $f\'(x) = \dfrac{1 - \ln x}{x^2}$ đổi dấu từ dương sang âm tại $x = e$, nên $f(x)$ đạt cực đại toàn cục duy nhất tại $e$. Vì $\pi \ne e$, $\tfrac{\ln\pi}{\pi} < \tfrac{\ln e}{e} \implies \pi^e < e^\pi$.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Chứng minh bất đẳng thức bằng đạo hàm
 
 Một ứng dụng kinh điển trong Demidovich (Chương 3, §1, bài 857–860) là chứng minh $f(x) > g(x)$ trên $(a, b)$ bằng cách xét hiệu $h(x) = f(x) - g(x)$, chỉ ra $h(a) \ge 0$ và $h'(x) > 0$.

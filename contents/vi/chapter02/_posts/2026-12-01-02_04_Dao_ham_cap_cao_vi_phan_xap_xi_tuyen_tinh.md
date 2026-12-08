@@ -140,6 +140,29 @@ $31^\circ=\tfrac\pi6+\tfrac{\pi}{180}$. Với $f=\sin$, $a=\tfrac\pi6$, $h=\tfra
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tìm công thức đạo hàm cấp $n$ của $y = \dfrac{1}{x^2 - 1}$.
+8. Tìm công thức đạo hàm cấp $n$ ($n \ge 1$) của $y = \sin^2 x$.
+9. Dùng công thức Leibniz tìm đạo hàm cấp $n$ của $y = (x^2 + 1)e^{2x}$.
+10. Dùng vi phân tính gần đúng $\tan 46^\circ$ (lấy $\pi \approx 3{,}1416$).
+11. Chu kỳ con lắc đơn là $T = 2\pi\sqrt{\dfrac{l}{g}}$. Nếu chiều dài $l$ tăng $2\%$ (giữ $g$ cố định), chu kỳ $T$ tăng xấp xỉ bao nhiêu phần trăm?
+12. Cho $y = \arcsin x$ ($\lvert x\rvert < 1$). Chứng minh hệ thức $(1 - x^2)y\'\' - x y\' = 0$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Tách $y = \tfrac{1}{2}\left(\tfrac{1}{x-1} - \tfrac{1}{x+1}\right)$, suy ra $y^{(n)} = \dfrac{(-1)^n n!}{2}\left(\dfrac{1}{(x - 1)^{n+1}} - \dfrac{1}{(x + 1)^{n+1}}\right)$.
+8. Dùng $\sin^2 x = \tfrac{1 - \cos 2x}{2}$: $y^{(n)} = -2^{n-1}\cos\left(2x + \dfrac{n\pi}{2}\right)$.
+9. $y^{(n)} = (x^2+1)2^n e^{2x} + n(2x)2^{n-1}e^{2x} + \tfrac{n(n-1)}{2}\cdot 2\cdot 2^{n-2}e^{2x} = 2^{n-2}(4x^2 + 4nx + n^2 - n + 4)e^{2x}$.
+10. Đặt $x_0 = \tfrac{\pi}{4}$, $\Delta x = \tfrac{\pi}{180}$. Vì $(\tan x)\'|_{x_0} = 2$, $\tan 46^\circ \approx 1 + 2\cdot\tfrac{\pi}{180} \approx 1{,}0349$.
+11. Lấy vi phân logarit: $\dfrac{dT}{T} = \dfrac{1}{2}\dfrac{dl}{l} = \dfrac{1}{2}\cdot 2\% = 1\%$.
+12. $y\' = (1-x^2)^{-1/2}$, $y\'\' = x(1-x^2)^{-3/2}$, nhân $(1-x^2)$ vào $y\'\'$ được $x(1-x^2)^{-1/2} = xy\'$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

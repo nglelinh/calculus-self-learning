@@ -120,6 +120,29 @@ Với $L=(w_1-1)^2+10w_2^2$ từ $(0,1)$ ở bài 11_02: $\nabla L=(-2,20)$, $H=
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Viết khai triển Taylor bậc $2$ của $f(x, y) = e^x \cos y$ quanh $(0, 0)$ kèm phần dư Peano.
+8. Khai triển đa thức $f(x, y) = x^2 + xy + y^2 - 2x - 4y + 3$ theo lũy thừa của $(x - 1)$ và $(y - 1)$.
+9. Tìm và phân loại các điểm dừng của $f(x, y) = x^3 + y^3 - 3xy$ bằng ma trận Hesse.
+10. Tìm và phân loại các điểm dừng của $f(x, y) = x^4 + y^4 - 2x^2 + 4xy - 2y^2$ (chú ý xét trực tiếp điểm suy biến).
+11. Viết khai triển Taylor bậc $2$ của $f(x, y) = \ln(1 + x + 2y)$ quanh $(0, 0)$ và dùng nó tính gần đúng $f(-0.01, 0.02)$.
+12. Chứng minh rằng nếu $f(x, y)$ khả vi cấp hai đạt cực tiểu địa phương tại $\mathbf{a}$, thì $\nabla f(\mathbf{a}) = \mathbf{0}$ và $\mathbf{h}^T H_f(\mathbf{a})\mathbf{h} \ge 0$ với mọi $\mathbf{h} \in \mathbb{R}^2$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $f(0,0) = 1$, $\nabla f(0,0) = (1, 0)$, $H_f(0,0) = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \implies f(x, y) = 1 + x + \frac{1}{2}(x^2 - y^2) + o(x^2 + y^2)$.
+8. $f(1,1) = 0$, $f_x(1,1) = 1$, $f_y(1,1) = -1$, $f_{xx} = 2$, $f_{xy} = 1$, $f_{yy} = 2 \implies f(x, y) = (x - 1) - (y - 1) + (x - 1)^2 + (x - 1)(y - 1) + (y - 1)^2$.
+9. Điểm dừng: $(0, 0)$ và $(1, 1)$. Tại $(0, 0)$: $\det H = -9 < 0$ (yên ngựa). Tại $(1, 1)$: $f_{xx} = 6 > 0$, $\det H = 27 > 0$ (cực tiểu địa phương, $f(1,1) = -1$).
+10. Hệ $f_x = f_y = 0$ cho $(0, 0)$ và $(\pm\sqrt{2}, \mp\sqrt{2})$. Tại $(\pm\sqrt{2}, \mp\sqrt{2})$: $H = \begin{pmatrix} 20 & 4 \\ 4 & 20 \end{pmatrix}$, $\det H = 384 > 0$, $f_{xx} > 0$ (cực tiểu địa phương, $f = -8$). Tại $(0, 0)$: $\det H = 0$, nhưng $f(x, x) = 2x^4 > 0$ và $f(x, -x) = 2x^4 - 8x^2 < 0$ với $0 < \lvert x\rvert < 2$, nên $(0, 0)$ là điểm yên ngựa.
+11. Đặt $u = x + 2y$: $f(x, y) = x + 2y - \frac{1}{2}(x + 2y)^2 + o(x^2 + y^2)$. Tại $(-0.01, 0.02)$ có $u = 0.03 \implies \approx 0.03 - 0.00045 = 0.02955$.
+12. Xét $g(t) = f(\mathbf{a} + t\mathbf{h})$ đạt cực tiểu tại $t = 0$: $g'(0) = \nabla f(\mathbf{a})\cdot\mathbf{h} = 0$ với mọi $\mathbf{h} \implies \nabla f(\mathbf{a}) = \mathbf{0}$. Khi đó $g(t) - g(0) = \frac{t^2}{2}\mathbf{h}^T H_f(\mathbf{a})\mathbf{h} + o(t^2) \ge 0$ khi $t \to 0 \implies \mathbf{h}^T H_f(\mathbf{a})\mathbf{h} \ge 0$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

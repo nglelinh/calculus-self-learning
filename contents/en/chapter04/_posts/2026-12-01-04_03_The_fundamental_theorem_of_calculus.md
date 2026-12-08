@@ -146,6 +146,29 @@ $$P(X\le x)=\int_0^x\lambda e^{-\lambda t}\,dt=\Big[-e^{-\lambda t}\Big]_0^x=1-e
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Compute $\dfrac{d}{dx}\displaystyle\int_{\sin x}^{\cos x} \frac{dt}{1+t^4}$.
+8. Find the local extrema of $F(x)=\displaystyle\int_0^x (t^2-3t+2)e^{-t}\,dt$.
+9. Evaluate $\displaystyle\lim_{x\to 0} \frac{\int_0^x t\sin(t^2)\,dt}{x^4}$.
+10. Find a differentiable function $f(x)$ satisfying $f(x) = 2 + \displaystyle\int_0^x \frac{f(t)}{1+t^2}\,dt$ for all $x\in\mathbb{R}$.
+11. Evaluate $\displaystyle\int_{-1}^2 \lvert x^2-1\rvert\,dx$.
+12. Let $f$ be continuous on $\mathbb{R}$ and $g(x)=\displaystyle\int_0^x f(t)(x-t)\,dt$. Prove that $g'(x)=\displaystyle\int_0^x f(t)\,dt$ and $g''(x)=f(x)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. By FTC1 and the chain rule: $-\dfrac{\sin x}{1+\cos^4 x} - \dfrac{\cos x}{1+\sin^4 x}$.
+8. $F'(x)=(x-1)(x-2)e^{-x}$, which changes sign from $+$ to $-$ at $x=1$ (local maximum) and from $-$ to $+$ at $x=2$ (local minimum).
+9. By L'Hôpital's rule ($0/0$): $\lim_{x\to 0}\dfrac{x\sin(x^2)}{4x^3}=\lim_{x\to 0}\dfrac{\sin(x^2)}{4x^2}=\dfrac{1}{4}$.
+10. We have $f(0)=2$ and $f'(x)=\dfrac{f(x)}{1+x^2}$, so $\dfrac{d}{dx}\big(f(x)e^{-\arctan x}\big)=0$, giving $f(x)=2e^{\arctan x}$.
+11. Split at $x=1$: $\int_{-1}^1(1-x^2)\,dx + \int_1^2(x^2-1)\,dx = \dfrac{4}{3}+\dfrac{4}{3}=\dfrac{8}{3}$.
+12. Write $g(x)=x\int_0^x f(t)\,dt - \int_0^x tf(t)\,dt$. Differentiating gives $g'(x)=\int_0^x f(t)\,dt + xf(x) - xf(x) = \int_0^x f(t)\,dt$, and hence $g''(x)=f(x)$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

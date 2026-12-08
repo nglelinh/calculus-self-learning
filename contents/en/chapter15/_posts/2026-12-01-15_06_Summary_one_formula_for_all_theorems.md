@@ -150,6 +150,27 @@ From the differential form, taking the curl of Faraday's equation and using $\op
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. For the $2$-form $\omega=x\,dy\wedge dz+y\,dz\wedge dx+z\,dx\wedge dy$, compute $d\omega$ and explain how $\iint_{\partial E}\omega=\iiint_E d\omega$ recovers the volume formula $V(E)=\tfrac13\iint_{\partial E}r\cdot n\,dS$.
+8. Compute the exterior derivative $d\omega$ of $\omega=f\,dg$ for smooth functions $f,g$ on $\mathbb R^2$, and deduce Green's theorem in the form $\oint_{\partial D}f\,dg=\iint_D df\wedge dg$.
+9. Identify the classical theorem corresponding to $\int_{\partial M}\omega=\int_M d\omega$ when: (a) $\omega$ is a $0$-form on $[a,b]$; (b) $\omega$ is a $1$-form on a surface with boundary in $\mathbb R^3$; (c) $\omega$ is a $2$-form on a solid in $\mathbb R^3$.
+10. Verify directly that $d(d\omega)=0$ for any $C^2$ $1$-form $\omega=P\,dx+Q\,dy+R\,dz$ on $\mathbb R^3$, and state the corresponding vector calculus identity.
+11. Consider the $1$-form $\omega=\dfrac{-y\,dx+x\,dy}{x^2+y^2}$ on $\mathbb R^2\setminus\lbrace 0\rbrace$. Verify that $d\omega=0$, yet $\oint_{x^2+y^2=1}\omega=2\pi\ne0$. Why does this not contradict Stokes' or Green's theorem?
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $d\omega=3\,dx\wedge dy\wedge dz$. Since $\omega$ represents the flux form of $r=(x,y,z)$, $\iint_{\partial E}r\cdot n\,dS=3\iiint_E dV=3V(E)$.
+8. $d(f\,dg)=df\wedge dg+f\,d(dg)=df\wedge dg$ since $d^2g=0$; the generalized Stokes theorem $\int_{\partial D}\omega=\int_D d\omega$ gives the result.
+9. (a) Fundamental theorem of calculus; (b) Stokes' theorem; (c) Divergence (Gauss') theorem.
+10. $d\omega=(R_y-Q_z)\,dy\wedge dz+(P_z-R_x)\,dz\wedge dx+(Q_x-P_y)\,dx\wedge dy$; taking $d$ again gives $(R_{yx}-Q_{zx}+P_{zy}-R_{xy}+Q_{xz}-P_{yz})\,dx\wedge dy\wedge dz=0$ by Clairaut's theorem, which is $\operatorname{div}(\operatorname{curl}F)=0$.
+11. Direct differentiation shows $Q_x-P_y=0$, so $d\omega=0$ on $\mathbb R^2\setminus\lbrace 0\rbrace$. There is no contradiction because the unit disc $x^2+y^2\le1$ contains $(0,0)$, where $\omega$ is undefined.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

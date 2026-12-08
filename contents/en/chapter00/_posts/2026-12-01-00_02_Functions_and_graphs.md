@@ -194,6 +194,29 @@ Check the minimum: $\tfrac{\pi}{12}\cdot 4-\tfrac{5\pi}6=-\tfrac\pi2$, $\sin(-\t
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find the domain of $f(x) = \sqrt{\ln\dfrac{x - 1}{2 - x}}$.
+8. Find the range of $f(x) = \dfrac{2x}{1 + x^2}$.
+9. Prove that $f(x) = \dfrac{x}{1 + \lvert x\rvert}$ is a bijection from $\mathbb{R}$ onto $(-1, 1)$ and find its inverse $f^{-1}(y)$.
+10. Let $f(x) = \dfrac{x - 1}{x + 1}$ ($x \ne -1$). Compute $f(f(x))$ and deduce $f^{(2026)}(x)$ (the $2026$-fold composition).
+11. Determine whether each function is even or odd: (a) $f(x) = \ln\left(x + \sqrt{x^2 + 1}\right)$; (b) $g(x) = \dfrac{e^x - 1}{e^x + 1}$.
+12. Let $f(x) = x^2 - 4x + 5$ on $[2, +\infty)$. Prove that $f$ is invertible on $[2, +\infty)$, find $f^{-1}(x)$, and describe the graph transformations from $y = \sqrt{x}$ to $y = f^{-1}(x)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. We require $\dfrac{x-1}{2-x} \ge 1 \iff \dfrac{2x-3}{2-x} \ge 0 \iff x \in \left[\tfrac{3}{2},\, 2\right)$.
+8. For all $x \in \mathbb{R}$, $1 + x^2 \ge 2\lvert x\rvert$, so $\lvert f(x)\rvert \le 1$, with equality at $x = \pm 1$. Range: $[-1, 1]$.
+9. For $y \in [0, 1)$, solving $\tfrac{x}{1+x} = y$ gives $x = \tfrac{y}{1-y} \ge 0$; for $y \in (-1, 0)$, solving $\tfrac{x}{1-x} = y$ gives $x = \tfrac{y}{1+y} < 0$. Combined: $f^{-1}(y) = \dfrac{y}{1 - \lvert y\rvert}$.
+10. $f(f(x)) = -\dfrac{1}{x}$, $f^{(3)}(x) = \dfrac{x+1}{1-x}$, $f^{(4)}(x) = x$. Since $2026 = 4\cdot 506 + 2$, $f^{(2026)}(x) = f(f(x)) = -\dfrac{1}{x}$ ($x \ne 0, \pm 1$).
+11. (a) $f(-x) + f(x) = \ln\big((\sqrt{x^2+1}-x)(\sqrt{x^2+1}+x)\big) = \ln 1 = 0$, so $f$ is odd. (b) $g(-x) = \dfrac{e^{-x}-1}{e^{-x}+1} = \dfrac{1-e^x}{1+e^x} = -g(x)$, so $g$ is odd.
+12. $f(x) = (x-2)^2 + 1$ is strictly increasing on $[2, +\infty)$ with range $[1, +\infty)$, hence invertible; $f^{-1}(x) = 2 + \sqrt{x-1}$ ($x \ge 1$). Its graph is obtained by shifting $y = \sqrt{x}$ right by $1$ and up by $2$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

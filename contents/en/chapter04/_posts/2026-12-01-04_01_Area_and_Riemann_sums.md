@@ -174,6 +174,30 @@ For a linear function the midpoint sum is exact (exercise 5).
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate $\displaystyle\lim_{n\to\infty}\frac{1}{n^4}\sum_{i=1}^n i^3$ by interpreting it as a Riemann sum of $f(x)=x^3$ on $[0,1]$.
+8. For $f(x)=e^x$ on $[0,1]$ with a uniform partition of $n$ subintervals, find an explicit closed form for $R_n$ using a geometric series and compute $\displaystyle\lim_{n\to\infty} R_n$.
+9. Express $\displaystyle\lim_{n\to\infty}\sum_{i=1}^{n-1}\frac{1}{\sqrt{n^2-i^2}}$ as a definite integral on $[0,1]$ and state its geometric value.
+10. For $f(x)=x^2$ on $[0,1]$ with $n$ equal subintervals, show that $M_n < \dfrac{1}{3} < T_n$, where $T_n=\dfrac{L_n+R_n}{2}$ is the trapezoidal sum, and compute $T_n - M_n$ in terms of $n$.
+11. Evaluate $\displaystyle\lim_{n\to\infty}\frac{1}{n}\sum_{i=1}^n \sin\frac{i\pi}{n}$ by relating it to the area under a curve on $[0,1]$.
+12. Use the monotonicity of $f(x)=\dfrac{1}{1+x}$ on $[0,1]$ to prove the inequality:
+$$\frac{1}{n+1}+\frac{1}{n+2}+\dots+\frac{1}{2n} < \ln 2 < \frac{1}{n}+\frac{1}{n+1}+\dots+\frac{1}{2n-1}.$$
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. Rewrite as $\dfrac{1}{n}\sum_{i=1}^n \left(\dfrac{i}{n}\right)^3 = R_n \to \int_0^1 x^3\,dx = \dfrac{1}{4}$. (Direct summation via $\sum_{i=1}^n i^3 = \dfrac{n^2(n+1)^2}{4}$ agrees.)
+8. With $\Delta x=\dfrac{1}{n}$, $R_n=\dfrac{1}{n}\sum_{i=1}^n e^{i/n}=\dfrac{1}{n}\cdot\dfrac{e^{1/n}(e-1)}{e^{1/n}-1}$. Since $n(e^{1/n}-1)\to 1$ and $e^{1/n}\to 1$, we get $R_n\to e-1$.
+9. Factor out $\dfrac{1}{n}$: $\dfrac{1}{n}\sum_{i=1}^{n-1}\dfrac{1}{\sqrt{1-(i/n)^2}}\to \int_0^1 \dfrac{dx}{\sqrt{1-x^2}}=\dfrac{\pi}{2}$.
+10. Direct computation gives $T_n=\dfrac{1}{3}+\dfrac{1}{6n^2}$ and $M_n=\dfrac{1}{3}-\dfrac{1}{12n^2}$, hence $M_n < \dfrac{1}{3} < T_n$ and $T_n-M_n=\dfrac{1}{4n^2}$.
+11. This is $R_n$ for $f(x)=\sin(\pi x)$ on $[0,1]$, so the limit is $\int_0^1 \sin(\pi x)\,dx = \dfrac{2}{\pi}$.
+12. Since $f(x)=\dfrac{1}{1+x}$ is decreasing on $[0,1]$, $R_n < \int_0^1 \dfrac{dx}{1+x} = \ln 2 < L_n$, where $R_n = \sum_{i=1}^n \dfrac{1}{n+i}$ and $L_n = \sum_{i=0}^{n-1} \dfrac{1}{n+i}$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: Limits of Sums via Definite Integrals
 
 In Demidovich (Ch. 5, Sec. 2, Problems 1520+), limits of $n$-term sums are evaluated by factoring out $\dfrac{1}{n}$ to form a Riemann sum on $[0, 1]$:

@@ -128,6 +128,29 @@ For $f=e^x\sin y$ at $\left(0,\tfrac\pi2\right)$: $f=1$, $f_x=1$, $f_y=0$, so $z
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find the first partial derivatives of $f(x, y) = x^y$ ($x > 0$) and $g(x, y, z) = \ln\!\left(x + \sqrt{x^2 + y^2 + z^2}\right)$.
+8. Find the tangent plane and normal line to the surface $z = x^2 - 2xy + y^3$ at $(1, 2, 5)$.
+9. Find the point on the paraboloid $z = x^2 + 2y^2$ where the tangent plane is parallel to $4x - 8y - z = 10$.
+10. Let $u(x, y) = \dfrac{x^2 y}{x + y}$ ($x + y \ne 0$). Verify that $x u_x + y u_y = 2u$.
+11. For $f(x, y) = \begin{cases} \dfrac{xy(x^2 - y^2)}{x^2 + y^2}, & (x, y) \ne (0, 0) \\ 0, & (x, y) = (0, 0), \end{cases}$ compute $f_x(0, 0)$ and $f_y(0, 0)$ from the definition.
+12. Prove that every tangent plane to the surface $z = x\,\varphi\!\left(\dfrac{y}{x}\right)$ ($\varphi$ differentiable, $x \ne 0$) passes through the origin $O(0, 0, 0)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $f_x = y x^{y-1}$, $f_y = x^y \ln x$. With $r = \sqrt{x^2 + y^2 + z^2}$: $g_x = \frac{1}{r}$, $g_y = \frac{y}{r(x+r)}$, $g_z = \frac{z}{r(x+r)}$.
+8. $f_x(1, 2) = -2$, $f_y(1, 2) = 10$. Tangent plane: $2x - 10y + z + 13 = 0$; normal line: $\frac{x - 1}{2} = \frac{y - 2}{-10} = \frac{z - 5}{1}$.
+9. Normal $(2x, 4y, -1)$ parallel to $(4, -8, -1) \implies x = 2$, $y = -2$, $z = 12$. Point $(2, -2, 12)$.
+10. $u_x = \frac{x^2 y + 2xy^2}{(x+y)^2}$, $u_y = \frac{x^3}{(x+y)^2} \implies x u_x + y u_y = \frac{2x^2 y(x+y)}{(x+y)^2} = 2u$.
+11. $f_x(0, 0) = \lim_{h\to 0}\frac{f(h, 0) - 0}{h} = 0$, and similarly $f_y(0, 0) = 0$.
+12. $z_x = \varphi(\frac{y}{x}) - \frac{y}{x}\varphi'(\frac{y}{x})$, $z_y = \varphi'(\frac{y}{x})$. Substituting $(0, 0, 0)$ into $z - z_0 = z_x(x - x_0) + z_y(y - y_0)$ gives $-z_0 = -x_0 z_x - y_0 z_y$, which holds because $x_0 z_x + y_0 z_y = x_0\varphi(\frac{y_0}{x_0}) = z_0$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

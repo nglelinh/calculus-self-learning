@@ -154,6 +154,29 @@ Lagrange là trường hợp riêng $g(x)=x$. Cauchy là chìa khoá chứng min
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Kiểm tra các giả thiết của định lý Rolle cho $f(x) = \sqrt[3]{x^2} - 1$ trên $[-1, 1]$ và giải thích kết luận.
+8. Dùng định lý Lagrange chứng minh $\dfrac{x}{1 + x} < \ln(1 + x) < x$ với mọi $x > 0$.
+9. Chứng minh bất đẳng thức $\lvert \sin a - \sin b\rvert \le \lvert a - b\rvert$ với mọi $a, b \in \mathbb{R}$.
+10. Tìm $c$ trong định lý Cauchy cho $f(x) = x^3$, $g(x) = x^2 + 1$ trên $[1, 2]$.
+11. Chứng minh phương trình $e^x = 1 + 2x$ có đúng hai nghiệm thực.
+12. Cho $f$ khả vi trên $\mathbb{R}$ với $\lvert f\'(x)\rvert \le M$ mọi $x \in \mathbb{R}$. Chứng minh $f$ thoả mãn điều kiện Lipschitz $\lvert f(x) - f(y)\rvert \le M\lvert x - y\rvert$ với mọi $x, y \in \mathbb{R}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $f$ liên tục trên $[-1, 1]$ và $f(-1) = f(1) = 0$, nhưng $f\'(x) = \tfrac{2}{3x^{1/3}}$ không tồn tại tại $x = 0$, nên định lý Rolle không áp dụng được (thật vậy $f\'(x) \ne 0$ với mọi $x \ne 0$).
+8. Áp dụng Lagrange cho $\ln t$ trên $[1, 1+x]$: $\ln(1+x) = \tfrac{x}{c}$ với $1 < c < 1+x$, suy ra $\tfrac{x}{1+x} < \tfrac{x}{c} < x$.
+9. Nếu $a = b$ hiển nhiên; nếu $a \ne b$, theo Lagrange $\sin a - \sin b = (\cos c)(a - b)$, lấy trị tuyệt đối và dùng $\lvert\cos c\rvert \le 1$.
+10. $\dfrac{f(2)-f(1)}{g(2)-g(1)} = \dfrac{7}{3}$ và $\dfrac{f\'(c)}{g\'(c)} = \dfrac{3c^2}{2c} = \dfrac{3c}{2}$, suy ra $c = \dfrac{14}{9} \in (1, 2)$.
+11. Đặt $h(x) = e^x - 1 - 2x$. $h(0) = 0$; $h(1) = e - 3 < 0$, $h(2) = e^2 - 5 > 0$ nên có thêm ít nhất một nghiệm trong $(1, 2)$. Nếu có từ $3$ nghiệm trở lên, định lý Rolle suy ra $h\'(x) = e^x - 2 = 0$ có ít nhất $2$ nghiệm, vô lý.
+12. Với $x \ne y$, theo Lagrange tồn tại $c$ giữa $x$ và $y$ sao cho $\lvert f(x) - f(y)\rvert = \lvert f\'(c)\rvert\,\lvert x - y\rvert \le M\lvert x - y\rvert$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

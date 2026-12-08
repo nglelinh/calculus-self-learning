@@ -127,6 +127,27 @@ So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx0.42R$),
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Tính $\int_C(x^2+y^2)\,ds$ dọc theo đường tròn $x=R\cos t$, $y=R\sin t$, $0\le t\le2\pi$.
+8. Tính $\int_C\sqrt{x^2+y^2}\,ds$ dọc theo đường xoắn ốc logarit $r(t)=(e^t\cos t,\ e^t\sin t)$, $0\le t\le1$.
+9. Tính $\int_C(x-y)\,ds$ dọc theo chu vi tam giác có các đỉnh $(0,0)$, $(1,0)$, $(0,1)$.
+10. Tính $\int_C(x+y+z)\,ds$ dọc theo đường xoắn ốc trụ $r(t)=(\cos t,\sin t,t)$, $0\le t\le2\pi$.
+11. Tìm khối lượng của cung hình sao (astroid) $x=a\cos^3 t$, $y=a\sin^3 t$, $0\le t\le\pi/2$ ($a>0$), biết mật độ tuyến tính $\rho(x,y)=xy$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $\lVert r'(t)\rVert=R$ và $x^2+y^2=R^2$: $\int_0^{2\pi}R^3\,dt=2\pi R^3$.
+8. $r'(t)=e^t(\cos t-\sin t,\ \sin t+\cos t)$ có $\lVert r'(t)\rVert=\sqrt2\,e^t$, nên $\int_0^1 e^t\cdot\sqrt2\,e^t\,dt=\dfrac{\sqrt2(e^2-1)}{2}$.
+9. Tổng trên ba cạnh: $\int_0^1 t\,dt+\int_0^1(1-2t)\sqrt2\,dt+\int_0^1(-t)\,dt=\dfrac12+0-\dfrac12=0$.
+10. $\lVert r'(t)\rVert=\sqrt2$: $\int_0^{2\pi}(\cos t+\sin t+t)\sqrt2\,dt=2\sqrt2\pi^2$.
+11. $ds=3a\sin t\cos t\,dt$, $\rho=a^2\cos^3 t\sin^3 t$: $m=3a^3\int_0^{\pi/2}\cos^4 t\sin^4 t\,dt=\dfrac{9\pi a^3}{256}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

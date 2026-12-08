@@ -132,6 +132,29 @@ Lưới điện Việt Nam ghi 220 V là giá trị hiệu dụng; biên độ l
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính giá trị trung bình của $f(x)=x e^{-x^2}$ trên $[0,2]$ và viết phương trình xác định điểm $c\in(0,2)$ trong định lý giá trị trung bình cho tích phân.
+8. Tính giá trị trung bình và giá trị hiệu dụng (RMS) của $f(x)=\cos^2 x$ trên $[0,\pi]$.
+9. Một điện áp chỉnh lưu toàn phần có dạng $v(t)=V_0\lvert\sin(\omega t)\rvert$. Tính giá trị trung bình và giá trị hiệu dụng trên $[0, \pi/\omega]$.
+10. Cho $f(t)=A\sin(\omega t)+B\cos(2\omega t)$ trên một chu kỳ $[0, 2\pi/\omega]$. Chứng minh $f_{\text{rms}}=\sqrt{\dfrac{A^2+B^2}{2}}$.
+11. Tính giá trị trung bình của khoảng cách từ một điểm chọn đều trên $[0,L]$ đến một đầu mút và đến trung điểm của đoạn.
+12. Cho $f$ liên tục trên $[a,b]$ với $m=\min_{[a,b]} f$, $M=\max_{[a,b]} f$. Chứng minh bất đẳng thức phương sai $(f_{\text{rms}})^2 - (\bar{f})^2 \le \dfrac{(M-m)^2}{4}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $\bar{f}=\dfrac{1}{2}\int_0^2 x e^{-x^2}\,dx = \dfrac{1-e^{-4}}{4}$. Điểm $c\in(0,2)$ thoả $c e^{-c^2}=\dfrac{1-e^{-4}}{4}$.
+8. $\bar{f}=\dfrac{1}{\pi}\int_0^\pi\cos^2 x\,dx = \dfrac{1}{2}$; $f_{\text{rms}}=\sqrt{\dfrac{1}{\pi}\int_0^\pi\cos^4 x\,dx} = \sqrt{\dfrac{3}{8}}=\dfrac{\sqrt{6}}{4}$.
+9. $V_{\text{avg}}=\dfrac{\omega}{\pi}\int_0^{\pi/\omega} V_0\sin(\omega t)\,dt = \dfrac{2V_0}{\pi}$; $V_{\text{rms}}=\sqrt{\dfrac{\omega}{\pi}\int_0^{\pi/\omega} V_0^2\sin^2(\omega t)\,dt}=\dfrac{V_0}{\sqrt{2}}$.
+10. Vì $\int_0^{2\pi/\omega}\sin(\omega t)\cos(2\omega t)\,dt=0$, giá trị bình phương trung bình bằng $\dfrac{A^2}{2}+\dfrac{B^2}{2}$, suy ra $f_{\text{rms}}=\sqrt{\dfrac{A^2+B^2}{2}}$.
+11. Đến đầu mút: $\dfrac{1}{L}\int_0^L x\,dx = \dfrac{L}{2}$. Đến trung điểm: $\dfrac{1}{L}\int_0^L \left\lvert x-\dfrac{L}{2}\right\rvert dx = \dfrac{L}{4}$.
+12. Từ $(M-f(x))(f(x)-m)\ge 0$, lấy trung bình trên $[a,b]$ thu được $(f_{\text{rms}})^2 - (\bar{f})^2 \le (M-\bar{f})(\bar{f}-m) \le \dfrac{(M-m)^2}{4}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

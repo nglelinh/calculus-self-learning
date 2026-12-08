@@ -114,6 +114,27 @@ Consequences: $\Gamma(\tfrac12)=\sqrt\pi$ (lesson 05_06), and the two-dimensiona
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Find the mass and center of mass $(\bar x,\bar y)$ of the lamina $0\le x\le1$, $0\le y\le1-x^2$ with density $\rho(x,y)=y$.
+8. Find the moment of inertia $I_z$ about the symmetry axis of a homogeneous solid cylinder of radius $R$, height $h$, and mass $M$.
+9. Find the center of mass of a homogeneous solid hemisphere $x^2+y^2+z^2\le R^2$, $z\ge0$.
+10. Find the moment of inertia $I_z$ about a diameter of a homogeneous solid ball of radius $R$ and mass $M$.
+11. Let $(X,Y)$ be uniformly distributed on the triangle $x,y\ge0$, $x+y\le1$. Find $E[XY]$ and $\operatorname{Cov}(X,Y)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $m=\int_0^1\tfrac{(1-x^2)^2}{2}\,dx=\dfrac{4}{15}$; $\bar x=\dfrac{1}{m}\int_0^1 x\tfrac{(1-x^2)^2}{2}\,dx=\dfrac{5}{16}$; $\bar y=\dfrac{1}{m}\int_0^1\tfrac{(1-x^2)^3}{3}\,dx=\dfrac{4}{7}$.
+8. $I_z=\dfrac{M}{\pi R^2 h}\int_0^h\int_0^{2\pi}\int_0^R r^3\,dr\,d\theta\,dz=\dfrac12 MR^2$.
+9. By symmetry $\bar x=\bar y=0$; with $V=\tfrac23\pi R^3$, $\bar z=\dfrac{1}{V}\int_0^{2\pi}\int_0^{\pi/2}\int_0^R\rho^3\cos\varphi\sin\varphi\,d\rho\,d\varphi\,d\theta=\dfrac{3R}{8}$.
+10. Using $x^2+y^2=\rho^2\sin^2\varphi$: $I_z=\dfrac{M}{\frac43\pi R^3}\cdot2\pi\int_0^\pi\sin^3\varphi\,d\varphi\int_0^R\rho^4\,d\rho=\dfrac25 MR^2$.
+11. Joint density $p(x,y)=2$ on the triangle: $E[X]=E[Y]=\tfrac13$, $E[XY]=\int_0^1\int_0^{1-x}2xy\,dy\,dx=\dfrac{1}{12}$, so $\operatorname{Cov}(X,Y)=\dfrac{1}{12}-\dfrac19=-\dfrac{1}{36}$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Problem Set (Chapter 13)
 
 Ten Double & Triple Integrals problems from Demidovich (Ch. 7, Sec. 1–4):

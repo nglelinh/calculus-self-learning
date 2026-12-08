@@ -145,6 +145,29 @@ Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính diện tích hình phẳng giới hạn bởi parabol $y=x^2-2x$ và đường thẳng $y=x$.
+8. Tính diện tích hình phẳng giới hạn bởi hai đường $x=y^2$ và $x=2-y^2$.
+9. Tính diện tích miền giới hạn bởi một nhịp đường cycloid $x=a(t-\sin t)$, $y=a(1-\cos t)$ ($0\le t\le 2\pi$) và trục $Ox$.
+10. Quay miền giới hạn bởi $y=e^{-x}$, $y=0$, $x=0$, $x=1$ quanh trục $Oy$ và quanh trục $Ox$. Tính hai thể tích tương ứng.
+11. Tính thể tích chỏm cầu chiều cao $h$ cắt từ hình cầu bán kính $R$ ($0<h\le R$).
+12. Một vật thể có đáy là elip $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$; mọi thiết diện vuông góc với trục $Ox$ là tam giác đều. Tính thể tích vật thể.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Giao điểm tại $x=0$ và $x=3$. $S=\int_0^3 \big(x-(x^2-2x)\big)\,dx = \int_0^3 (3x-x^2)\,dx = \dfrac{9}{2}$.
+8. Giao điểm tại $y=\pm 1$. $S=\int_{-1}^1 (2-2y^2)\,dy = \dfrac{8}{3}$.
+9. $S=\int_0^{2\pi} y(t)x'(t)\,dt = a^2\int_0^{2\pi}(1-\cos t)^2\,dt = 3\pi a^2$.
+10. Quanh $Oy$ (vỏ trụ): $V_y=2\pi\int_0^1 x e^{-x}\,dx = 2\pi\left(1-\dfrac{2}{e}\right)$. Quanh $Ox$ (đĩa): $V_x=\pi\int_0^1 e^{-2x}\,dx = \dfrac{\pi}{2}\left(1-\dfrac{1}{e^2}\right)$.
+11. $V=\pi\int_{R-h}^R (R^2-x^2)\,dx = \dfrac{\pi h^2(3R-h)}{3}$.
+12. Cạnh tam giác đều tại $x$ là $s=2b\sqrt{1-x^2/a^2}$, diện tích thiết diện $A(x)=\dfrac{\sqrt{3}}{4}s^2 = \sqrt{3}b^2\left(1-\dfrac{x^2}{a^2}\right)$. Tích phân trên $[-a,a]$ cho $V=\dfrac{4\sqrt{3}}{3}ab^2$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

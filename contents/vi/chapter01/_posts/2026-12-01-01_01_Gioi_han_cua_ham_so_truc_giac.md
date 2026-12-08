@@ -147,6 +147,29 @@ Hàm chẵn nên phía âm cho cùng giá trị. Giới hạn có vẻ là 1. B�
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tính $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
+8. Tính $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - 1}{x}$ bằng cách nhân lượng liên hợp bậc ba.
+9. Xét $f(x) = \dfrac{\lvert x - 3\rvert}{x - 3}$. Tính các giới hạn một phía khi $x \to 3^+$ và $x \to 3^-$, từ đó kết luận về $\lim_{x\to 3} f(x)$.
+10. Cho $f(x) = \sin\dfrac{\pi}{x}$. Tìm hai dãy $x_n \to 0$ và $y_n \to 0$ sao cho $f(x_n) \to 0$ còn $f(y_n) \to 1$, suy ra $\lim_{x\to 0}\sin\dfrac{\pi}{x}$ không tồn tại.
+11. Với $n \in \mathbb{N}^*$, tính $\lim_{x\to 1}\dfrac{x^n - 1}{x - 1}$ bằng phép phân tích đa thức.
+12. Trong tính toán số, tại sao $g(x) = \sqrt{x^2 + 1} - x$ dễ mất chữ số có nghĩa khi $x = 10^9$? Viết lại $g(x)$ ở dạng ổn định và ước lượng $g(10^9)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Rút gọn $(x - 2)$: $\lim_{x\to 2}\dfrac{x^2 + 2x + 4}{x + 2} = \dfrac{12}{4} = 3$.
+8. Dùng $a - b = \dfrac{a^3 - b^3}{a^2 + ab + b^2}$: $\dfrac{1}{\sqrt[3]{(1+x)^2} + \sqrt[3]{1+x} + 1} \to \dfrac{1}{3}$.
+9. Khi $x \to 3^+$ thì $f(x) = 1 \to 1$; khi $x \to 3^-$ thì $f(x) = -1 \to -1$. Hai giới hạn một phía khác nhau nên $\lim_{x\to 3} f(x)$ không tồn tại.
+10. Chọn $x_n = \dfrac{1}{n} \to 0$ cho $\sin(n\pi) = 0$; chọn $y_n = \dfrac{2}{4n + 1} \to 0$ cho $\sin\left(2n\pi + \tfrac{\pi}{2}\right) = 1$.
+11. Phân tích $x^n - 1 = (x - 1)(x^{n-1} + x^{n-2} + \dots + 1)$, rút gọn $(x-1)$ và cho $x \to 1$ được $n$.
+12. Khi $x = 10^9$, $\sqrt{x^2 + 1}$ gần như bằng $x$ trong dấu phẩy động 64 bit nên phép trừ triệt tiêu chữ số có nghĩa. Nhân liên hợp: $g(x) = \dfrac{1}{\sqrt{x^2 + 1} + x}$, cho $g(10^9) \approx 5\cdot 10^{-10}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

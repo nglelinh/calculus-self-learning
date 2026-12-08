@@ -193,6 +193,29 @@ Absolute errors add up; the relative error stays $10/200=5\%$.
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Solve the inequality $\lvert x^2 - 5x + 6\rvert \le x + 1$.
+8. Solve the inequality $\lvert x - 1\rvert + \lvert x - 3\rvert > 4$.
+9. Find $\sup A$ and $\inf A$ for $A = \lbrace \dfrac{(-1)^n}{n} + \dfrac{1 - (-1)^n}{2} \mid n \in \mathbb{N}^*\rbrace $.
+10. Find $\sup B$ and $\inf B$ for $B = \lbrace \dfrac{m}{m + n} \mid m, n \in \mathbb{N}^*\rbrace $.
+11. Prove that for all $a, b \in \mathbb{R}$, $\lvert a + b\rvert + \lvert a - b\rvert \ge \lvert a\rvert + \lvert b\rvert$.
+12. Let $A \subset \mathbb{R}$ be nonempty and bounded, and let $c < 0$. Set $cA = \lbrace ca \mid a \in A\rbrace $. Prove that $\sup(cA) = c\inf A$ and $\inf(cA) = c\sup A$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. We need $x \ge -1$, and $-(x+1) \le x^2 - 5x + 6 \le x + 1$. The left inequality $x^2 - 4x + 7 \ge 0$ always holds; the right inequality $x^2 - 6x + 5 \le 0$ gives $1 \le x \le 5$. Solution set: $[1, 5]$.
+8. Split at $1$ and $3$: for $x \ge 3$, $2x - 4 > 4 \implies x > 4$; for $1 \le x < 3$, $2 > 4$ (no solution); for $x < 1$, $4 - 2x > 4 \implies x < 0$. Solution set: $(-\infty, 0) \cup (4, +\infty)$.
+9. For even $n = 2k$, elements are $\tfrac{1}{2k} \in (0, \tfrac{1}{2}]$; for odd $n = 2k-1$, elements are $1 - \tfrac{1}{2k-1} \in [0, 1)$. Thus $\inf A = 0 \in A$ (at $n=1$) and $\sup A = 1 \notin A$.
+10. Every element lies in $(0, 1)$. Fixing $m = 1$ and letting $n \to \infty$ gives $\inf B = 0 \notin B$; fixing $n = 1$ and letting $m \to \infty$ gives $\sup B = 1 \notin B$.
+11. By the triangle inequality, $\lvert a+b\rvert + \lvert a-b\rvert \ge \lvert (a+b)+(a-b)\rvert = 2\lvert a\rvert$ and similarly $\ge 2\lvert b\rvert$. Adding both inequalities and dividing by $2$ yields the result.
+12. Since $a \ge \inf A$ for all $a \in A$ and $c < 0$, $ca \le c\inf A$, so $c\inf A$ is an upper bound of $cA$. Given $\varepsilon > 0$, choose $a \in A$ with $a < \inf A + \tfrac{\varepsilon}{\lvert c\rvert}$; then $ca > c\inf A - \varepsilon$. Hence $\sup(cA) = c\inf A$; the proof for $\inf(cA)$ is analogous.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

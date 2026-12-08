@@ -147,6 +147,29 @@ The function is even, so negative $x$ give the same values. The limit looks like
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Evaluate $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
+8. Evaluate $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - 1}{x}$ by rationalizing the cube root.
+9. Let $f(x) = \dfrac{\lvert x - 3\rvert}{x - 3}$. Find the one-sided limits as $x \to 3^+$ and $x \to 3^-$, and conclude whether $\lim_{x\to 3} f(x)$ exists.
+10. Let $f(x) = \sin\dfrac{\pi}{x}$. Find two sequences $x_n \to 0$ and $y_n \to 0$ such that $f(x_n) \to 0$ while $f(y_n) \to 1$, proving that $\lim_{x\to 0}\sin\dfrac{\pi}{x}$ does not exist.
+11. For $n \in \mathbb{N}^*$, evaluate $\lim_{x\to 1}\dfrac{x^n - 1}{x - 1}$ by factoring the numerator.
+12. In numerical computing, why does $g(x) = \sqrt{x^2 + 1} - x$ suffer from catastrophic cancellation at $x = 10^9$? Rewrite $g(x)$ in a stable form and estimate $g(10^9)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Cancel $(x - 2)$: $\lim_{x\to 2}\dfrac{x^2 + 2x + 4}{x + 2} = \dfrac{12}{4} = 3$.
+8. Use $a - b = \dfrac{a^3 - b^3}{a^2 + ab + b^2}$: $\dfrac{1}{\sqrt[3]{(1+x)^2} + \sqrt[3]{1+x} + 1} \to \dfrac{1}{3}$.
+9. As $x \to 3^+$, $f(x) = 1 \to 1$; as $x \to 3^-$, $f(x) = -1 \to -1$. The one-sided limits differ, so $\lim_{x\to 3} f(x)$ does not exist.
+10. Take $x_n = \dfrac{1}{n} \to 0$ giving $\sin(n\pi) = 0$, and $y_n = \dfrac{2}{4n + 1} \to 0$ giving $\sin\left(2n\pi + \tfrac{\pi}{2}\right) = 1$.
+11. Factor $x^n - 1 = (x - 1)(x^{n-1} + x^{n-2} + \dots + 1)$, cancel $(x-1)$, and let $x \to 1$ to obtain $n$.
+12. At $x = 10^9$, $\sqrt{x^2 + 1}$ rounds to $x$ in 64-bit floating point, losing significant digits. Multiply by the conjugate: $g(x) = \dfrac{1}{\sqrt{x^2 + 1} + x}$, giving $g(10^9) \approx 5\cdot 10^{-10}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

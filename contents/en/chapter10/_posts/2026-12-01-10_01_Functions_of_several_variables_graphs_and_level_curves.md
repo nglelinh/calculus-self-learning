@@ -120,6 +120,29 @@ For $f(x,y,z)$ the graph lives in $\mathbb R^4$ and cannot be drawn, but the **l
 
 </details>
 
+**Additional (Demidovich style).**
+
+7. Find and describe geometrically the domain of $f(x, y) = \sqrt{4 - x^2 - y^2} + \ln(x^2 + y^2 - 1)$.
+8. Find the domains of $f(x, y) = \arcsin\!\left(\dfrac{y}{x}\right)$ and $g(x, y) = \ln(y - x^2)$.
+9. Describe the level curves $f(x, y) = c$ of $f(x, y) = \dfrac{x}{x^2 + y^2}$ for $c = 0$ and $c \ne 0$.
+10. Describe the level surfaces $f(x, y, z) = c$ of $f(x, y, z) = x^2 + y^2 - z^2$ for $c > 0$, $c = 0$, and $c < 0$.
+11. Find $f(x, y)$ given that $f\!\left(\dfrac{x}{y},\, y - x\right) = x^2 - y^2$ ($y \ne 0$, $x \ne y$).
+12. Describe the level curves $f(x, y) = c$ ($c \ge 0$) of $f(x, y) = \min(\lvert x\rvert, \lvert y\rvert)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $1 < x^2 + y^2 \le 4$: the annulus centered at the origin with inner radius $1$ (excluded) and outer radius $2$ (included).
+8. For $f$: $x \ne 0$ and $\lvert y\rvert \le \lvert x\rvert$ (the two sectors between $y = \pm x$, excluding $(0, 0)$). For $g$: $y > x^2$ (the region strictly above the parabola $y = x^2$).
+9. For $c = 0$: the $y$-axis $x = 0$ minus $(0, 0)$. For $c \ne 0$: $\left(x - \frac{1}{2c}\right)^2 + y^2 = \frac{1}{4c^2}$, circles tangent to the $y$-axis at $(0, 0)$ (minus the origin).
+10. $c > 0$: hyperboloid of one sheet; $c = 0$: circular cone; $c < 0$: hyperboloid of two sheets.
+11. Set $u = \frac{x}{y}$, $v = y - x \implies y = \frac{v}{1-u}$, $x = \frac{uv}{1-u}$. Then $x^2 - y^2 = -v\cdot\frac{v(1+u)}{1-u} = \frac{v^2(u+1)}{u-1}$, so $f(x, y) = \frac{y^2(x+1)}{x-1}$.
+12. For $c = 0$: the union of the two coordinate axes. For $c > 0$: four right-angle corners opening outward from $(\pm c, \pm c)$ ($\lvert x\rvert = c, \lvert y\rvert \ge c$ and $\lvert y\rvert = c, \lvert x\rvert \ge c$).
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

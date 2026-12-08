@@ -125,6 +125,27 @@ Nếu $F=-\nabla V$ và $m\ddot r=F$ thì $\tfrac{d}{dt}\big(\tfrac12m\lVert\dot
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Kiểm tra trường $F=(2xy+z^3,\ x^2+2y,\ 3xz^2)$ có bảo toàn trên $\mathbb R^3$ không; nếu có, tìm hàm thế $f$ và tính $\int_{(0,0,0)}^{(1,2,1)}F\cdot dr$.
+8. Tìm các hằng số $a,b$ để $F=(ax^2y+y^3+1,\ x^3+bxy^2-2)$ là trường bảo toàn, rồi tìm hàm thế tương ứng.
+9. Chứng minh trường $F=\left(\dfrac{x}{x^2+y^2+z^2},\ \dfrac{y}{x^2+y^2+z^2},\ \dfrac{z}{x^2+y^2+z^2}\right)$ bảo toàn trên $\mathbb R^3\setminus\lbrace 0\rbrace$ và tìm hàm thế.
+10. Tính $\int_C\dfrac{x\,dx+y\,dy}{\sqrt{x^2+y^2}}$ dọc theo bất kỳ đường trơn nào nối $(3,4)$ với $(5,12)$ không đi qua gốc $(0,0)$.
+11. Chứng minh: nếu $F=\nabla f$ bảo toàn và $C$ nằm trên một đường mức $f(x,y)=c$ thì $\int_C F\cdot dr=0$. Giải thích ý nghĩa hình học.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $\operatorname{curl}F=0$; $f(x,y,z)=x^2y+xz^3+y^2$. Tích phân bằng $f(1,2,1)-f(0,0,0)=2+1+4=7$.
+8. $P_y=ax^2+3y^2$ và $Q_x=3x^2+by^2$; đồng nhất cho $a=3,b=3$. Hàm thế $f(x,y)=x^3y+xy^3+x-2y$.
+9. Thử trực tiếp với $f(x,y,z)=\tfrac12\ln(x^2+y^2+z^2)$: $\nabla f=F$ trên $\mathbb R^3\setminus\lbrace 0\rbrace$.
+10. Hàm thế là $f(x,y)=\sqrt{x^2+y^2}$, nên tích phân bằng $\sqrt{5^2+12^2}-\sqrt{3^2+4^2}=13-5=8$.
+11. $\int_A^B F\cdot dr=f(B)-f(A)=c-c=0$. Về hình học, $\nabla f$ luôn vuông góc với đường mức, nên $F\cdot T=0$ tại mọi điểm trên $C$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

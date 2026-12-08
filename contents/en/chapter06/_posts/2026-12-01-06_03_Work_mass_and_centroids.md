@@ -151,6 +151,29 @@ Check with example 5: $2\pi\cdot\tfrac3{10}\cdot\tfrac13=\tfrac\pi5=\pi\int_0^1x
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. A $10\text{ m}$ chain with linear density $4\text{ kg/m}$ hangs vertically from a roof edge. Find the work required to pull the entire chain onto the roof ($g=9.8\text{ m/s}^2$).
+8. An inverted conical tank of top radius $R=3\text{ m}$ and height $H=6\text{ m}$ is full of water ($\rho=1000\text{ kg/m}^3$). Find the work required to pump all the water to the rim.
+9. Find the mass and center of mass of a rod on $[0,\pi]$ with linear density $\rho(x)=1+\sin x$.
+10. Find the centroid of the uniform planar region bounded by $y=x^2$ and $y=\sqrt{x}$ ($0\le x\le 1$).
+11. Find the centroid of the uniform semicircular wire $x^2+y^2=R^2$, $y\ge 0$.
+12. Use the Pappus–Guldinus surface area theorem to find the surface area of the torus formed by revolving $(x-R)^2+y^2=r^2$ ($0<r<R$) about the $y$-axis.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. $W=\int_0^{10} 4g\,x\,dx = 200g = 1960\text{ J}$.
+8. At height $y\in[0,6]$ above the vertex, radius is $r=\dfrac{y}{2}$ and lift distance is $6-y$: $W=\rho g\pi\int_0^6\dfrac{y^2}{4}(6-y)\,dy = 27\pi\rho g \approx 8.31\times 10^5\text{ J}$.
+9. $M=\int_0^\pi(1+\sin x)\,dx = \pi+2$; $\int_0^\pi x(1+\sin x)\,dx = \dfrac{\pi^2}{2}+\pi$. Thus $\bar{x}=\dfrac{\pi^2+2\pi}{2(\pi+2)}$.
+10. Area $A=\dfrac{1}{3}$. $\bar{x}=3\int_0^1 x(\sqrt{x}-x^2)\,dx = \dfrac{9}{20}$; by symmetry across $y=x$, $\bar{y}=\dfrac{9}{20}$.
+11. $\bar{x}=0$. Total length $L=\pi R$, so $\bar{y}=\dfrac{1}{\pi R}\int_0^\pi (R\sin t)R\,dt = \dfrac{2R}{\pi}$.
+12. Circumference $L=2\pi r$ and centroid $(R,0)$ travels $2\pi R$, giving $S=(2\pi r)(2\pi R)=4\pi^2 Rr$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

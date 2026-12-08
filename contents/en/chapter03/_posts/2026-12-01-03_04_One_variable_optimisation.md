@@ -122,6 +122,29 @@ $L\'\'=2\sum x_i^2>0$, so this is the global minimum. Multivariable linear regre
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find the maximum area of a rectangle inscribed in a semicircle of radius $R$ (two vertices on the diameter, two on the semicircular arc).
+8. Find the radius $r$ and height $h$ of the right circular cylinder of maximum volume inscribed in a sphere of radius $R$.
+9. A cable runs from station $A$ on a straight shoreline to island $B$, which is $3\text{ km}$ offshore. The point $C$ on the shore closest to $B$ is $5\text{ km}$ from $A$. Laying cable costs $300$ thousand dollars per km on land and $500$ thousand dollars per km underwater. Choose a point $M$ on $AC$ at distance $x$ from $C$ to minimize the total cost.
+10. Find the point on the curve $y = \sqrt{x}$ closest to $(4, 0)$.
+11. Among all right circular cones of given slant height $l$, find the height $h$ that maximizes the volume.
+12. Let $a, b > 0$. Find the minimum value of $f(x) = \dfrac{a}{\sin x} + \dfrac{b}{\cos x}$ on $\left(0, \dfrac{\pi}{2}\right)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. Let half the width be $x \in [0, R]$ and the height be $\sqrt{R^2 - x^2}$. Maximizing $x^2(R^2 - x^2)$ gives $x = \tfrac{R}{\sqrt{2}}$, so the maximum area is $A_{\max} = R^2$.
+8. $r^2 = R^2 - \tfrac{h^2}{4}$, $V(h) = \pi\left(R^2 - \tfrac{h^2}{4}\right)h$ for $h \in [0, 2R]$. $V\'(h) = 0 \implies h = \dfrac{2R}{\sqrt{3}}$, $r = R\sqrt{\dfrac{2}{3}}$.
+9. Total cost $C(x) = 300(5 - x) + 500\sqrt{x^2 + 9}$ for $x \in [0, 5]$. Solving $C\'(x) = -300 + \tfrac{500x}{\sqrt{x^2+9}} = 0$ gives $x = \dfrac{9}{4} = 2.25\text{ km}$.
+10. Minimize $D^2(x) = (x - 4)^2 + x = x^2 - 7x + 16$ ($x \ge 0$): $x = \dfrac{7}{2}$, giving the point $\left(\dfrac{7}{2},\, \sqrt{\dfrac{7}{2}}\right)$ and distance $\dfrac{\sqrt{15}}{2}$.
+11. $V(h) = \tfrac{1}{3}\pi(l^2 - h^2)h$ ($0 \le h \le l$). $V\'(h) = \tfrac{1}{3}\pi(l^2 - 3h^2) = 0 \implies h = \dfrac{l}{\sqrt{3}}$.
+12. $f\'(x) = -\tfrac{a\cos x}{\sin^2 x} + \tfrac{b\sin x}{\cos^2 x} = 0 \implies \tan x = (a/b)^{1/3}$. Then $\sin x = \tfrac{a^{1/3}}{\sqrt{a^{2/3}+b^{2/3}}}$ and $\cos x = \tfrac{b^{1/3}}{\sqrt{a^{2/3}+b^{2/3}}}$, yielding $f_{\min} = \left(a^{2/3} + b^{2/3}\right)^{3/2}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

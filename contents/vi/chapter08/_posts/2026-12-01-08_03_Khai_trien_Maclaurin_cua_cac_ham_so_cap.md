@@ -153,6 +153,29 @@ Số hạng đầu là động năng Newton. Với $v=0.1c$: $\gamma-1=0.0050378
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Tìm khai triển Maclaurin của $\cosh x = \dfrac{e^x + e^{-x}}{2}$ và $\sinh x = \dfrac{e^x - e^{-x}}{2}$, kèm bán kính hội tụ.
+8. Khai triển $f(x) = \dfrac{1}{\sqrt{1 - x^2}}$ thành chuỗi Maclaurin đến số hạng $x^6$ bằng chuỗi nhị thức.
+9. Khai triển $f(x) = \ln\dfrac{1 + x}{1 - x}$ thành chuỗi Maclaurin và nêu miền hội tụ.
+10. Khai triển $f(x) = \dfrac{x}{1 - 3x + 2x^2}$ thành chuỗi lũy thừa quanh $x = 0$ (nêu số hạng tổng quát và $4$ số hạng đầu).
+11. Khai triển $f(x) = e^x \cos x$ đến số hạng $x^4$ bằng cách nhân hai chuỗi hoặc dùng công thức Euler.
+12. Tính $f^{(10)}(0)$ với $f(x) = x^2 e^{-x^2}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $\cosh x = \sum_{k=0}^\infty \frac{x^{2k}}{(2k)!}$, $\sinh x = \sum_{k=0}^\infty \frac{x^{2k+1}}{(2k+1)!}$, đều có $R = \infty$.
+8. Dùng $(1+u)^{-1/2} = 1 - \frac{1}{2}u + \frac{3}{8}u^2 - \frac{5}{16}u^3 + \cdots$ với $u = -x^2$: $1 + \frac{1}{2}x^2 + \frac{3}{8}x^4 + \frac{5}{16}x^6 + \cdots$ ($R = 1$).
+9. $\ln(1+x) - \ln(1-x) = 2\sum_{k=0}^\infty \frac{x^{2k+1}}{2k+1}$, hội tụ trên $(-1, 1)$.
+10. Tách $\frac{x}{(1-x)(1-2x)} = \frac{1}{1-2x} - \frac{1}{1-x} = \sum_{n=1}^\infty (2^n - 1)x^n = x + 3x^2 + 7x^3 + 15x^4 + \cdots$ ($R = \frac{1}{2}$).
+11. $e^x \cos x = \operatorname{Re}\big(e^{(1+i)x}\big) = 1 + x - \frac{x^3}{3} - \frac{x^4}{6} + \cdots$
+12. $x^2 e^{-x^2} = \sum_{k=0}^\infty \frac{(-1)^k}{k!} x^{2k+2}$. Hệ số của $x^{10}$ ứng với $k = 4$ là $\frac{1}{4!} = \frac{1}{24}$, suy ra $f^{(10)}(0) = \frac{10!}{24} = 151200$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

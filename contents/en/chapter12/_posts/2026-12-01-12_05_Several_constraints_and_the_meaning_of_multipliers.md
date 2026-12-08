@@ -117,6 +117,27 @@ $$M'(c)=\lambda(c).$$
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Find the minimum of $f(x,y,z)=x^2+y^2+z^2$ subject to $x+y+z=3$ and $x-y+2z=2$.
+8. Find the maximum and minimum of $f(x,y,z)=x+y+z$ on the intersection of the cylinder $x^2+y^2=2$ and the plane $x+z=1$.
+9. Find the maximum and minimum of $f(x,y,z)=x+2y+3z$ on the circle formed by intersecting the sphere $x^2+y^2+z^2=14$ and the plane $x+y+z=0$.
+10. Minimize $f(x,y)=(x-3)^2+(y-4)^2$ subject to $x^2+y^2\le c^2$ ($c>0$). Find the minimum value $M(c)$ and the multiplier $\lambda(c)$, and verify $\lambda=-\dfrac{dM}{d(c^2)}$.
+11. Give a concrete example with two constraints $g(x,y)=0$, $h(x,y)=0$ where $\nabla g$ and $\nabla h$ are linearly dependent at a constrained extremum and $\nabla f=\lambda\nabla g+\mu\nabla h$ fails.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $2x=\lambda+\mu$, $2y=\lambda-\mu$, $2z=\lambda+2\mu$. Solving with the constraints yields $x=y=z=1$ ($\lambda=2,\mu=0$) and $f_{\min}=3$.
+8. $(1,1,1)=\lambda(2x,2y,0)+\mu(1,0,1)\Rightarrow \mu=1$, $2\lambda x=0$, $2\lambda y=1$. Hence $x=0$, $y=\pm\sqrt2$, $z=1$; max $1+\sqrt2$, min $1-\sqrt2$.
+9. $(1,2,3)=\lambda(2x,2y,2z)+\mu(1,1,1)$. Adding the three components and using $x+y+z=0$ gives $\mu=2$, so $2\lambda(x,y,z)=(-1,0,1)$. With $x^2+y^2+z^2=14$, we get $(\mp\sqrt7,0,\pm\sqrt7)$, max $2\sqrt7$, min $-2\sqrt7$.
+10. For $c\ge5$, the unconstrained optimum $(3,4)$ is feasible, so $M(c)=0$, $\lambda=0$. For $0<c<5$, the constraint is active at $(\tfrac{3c}5,\tfrac{4c}5)$ with $M(c)=(5-c)^2$ and $\lambda=\tfrac{5-c}c=-\tfrac{1}{2c}M'(c)=-\tfrac{dM}{d(c^2)}$.
+11. Minimize $f(x,y)=x$ subject to $g(x,y)=y=0$ and $h(x,y)=y-x^2=0$: the feasible set is the single point $(0,0)$, yet $\nabla f(0,0)=(1,0)$ is not a linear combination of $\nabla g(0,0)=(0,1)$ and $\nabla h(0,0)=(0,1)$.
+{: start="7"}
+
+</details>
+
 ## Demidovich Problem Set (Chapter 12)
 
 Ten Unconstrained & Constrained Extrema problems from Demidovich (Ch. 6, Sec. 11):

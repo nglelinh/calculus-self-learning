@@ -158,6 +158,29 @@ Some books count removable discontinuities as first kind, since both one-sided l
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find $a, b$ so that $f(x) = \begin{cases} \dfrac{\sin ax}{x}, & x < 0 \\ 2, & x = 0 \\ b\cos x + 1, & x > 0 \end{cases}$ is continuous at $x = 0$.
+8. Find and classify all discontinuities of $f(x) = \dfrac{x - 2}{x^2 - 4}$.
+9. Classify the discontinuity at $x = 0$ of $f(x) = \arctan\dfrac{1}{x}$.
+10. Let $f(x) = x\left\lfloor\dfrac{1}{x}\right\rfloor$ for $x \ne 0$ ($\lfloor u\rfloor$ is the floor of $u$). Find $\lim_{x\to 0} f(x)$ and state whether $f(0)$ can be defined to make $f$ continuous at $0$.
+11. What kind of discontinuity does $f(x) = \sin\dfrac{1}{x}$ ($x \ne 0$), $f(0) = 0$ have at $x = 0$? Explain.
+12. Prove: if $f$ is continuous at $a$, then $\lvert f\rvert$ is continuous at $a$. Give a counterexample showing the converse fails.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. $\lim_{x\to 0^-} f(x) = a$, $f(0) = 2$, $\lim_{x\to 0^+} f(x) = b + 1$. We need $a = 2$ and $b = 1$.
+8. At $x = 2$: $\lim_{x\to 2} f(x) = \tfrac{1}{4}$ (removable discontinuity). At $x = -2$: $\lim_{x\to -2^\pm} f(x) = \mp\infty$ (discontinuity of the second kind).
+9. $\lim_{x\to 0^+} f(x) = \tfrac{\pi}{2}$, $\lim_{x\to 0^-} f(x) = -\tfrac{\pi}{2}$: jump discontinuity (first kind) with jump $\pi$.
+10. From $\tfrac{1}{x} - 1 < \lfloor \tfrac{1}{x}\rfloor \le \tfrac{1}{x}$ we get $1 - x < f(x) \le 1$ (for $x > 0$) and $1 \le f(x) < 1 - x$ (for $x < 0$). By the squeeze theorem, $\lim_{x\to 0} f(x) = 1$, so setting $f(0) = 1$ makes $f$ continuous at $0$.
+11. Discontinuity of the second kind (essential), because neither one-sided limit exists as $x \to 0^\pm$ (the function oscillates between $-1$ and $1$).
+12. $\big\lvert\lvert f(x)\rvert - \lvert f(a)\rvert\big\rvert \le \lvert f(x) - f(a)\rvert \to 0$. Converse fails for $f(x) = 1$ ($x \ge 0$), $f(x) = -1$ ($x < 0$): $\lvert f\rvert \equiv 1$ is continuous at $0$, while $f$ is not.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -157,6 +157,31 @@ Tích phân này không tính được bằng hàm sơ cấp; giá trị gần �
 
 </details>
 
+**Bài tập bổ sung (phong cách Demidovich).**
+
+7. Tính $\displaystyle\int_{-2}^{2} \left(x^3\cos x + \sqrt{4-x^2}\right)\,dx$ dựa vào tính chất chẵn lẻ và ý nghĩa hình học.
+8. Chứng minh bất đẳng thức: $\dfrac{1}{2} \le \displaystyle\int_0^1 \frac{dx}{\sqrt{4-x^2+x^4}} \le \frac{2}{\sqrt{15}}$.
+9. Không tính tích phân, hãy so sánh $I_1=\displaystyle\int_0^1 e^{-x^2}\,dx$ và $I_2=\displaystyle\int_0^1 e^{-x^3}\,dx$.
+10. Cho $f, g$ liên tục trên $[a,b]$. Chứng minh bất đẳng thức Cauchy–Schwarz:
+$$\left(\int_a^b f(x)g(x)\,dx\right)^2 \le \left(\int_a^b f(x)^2\,dx\right)\left(\int_a^b g(x)^2\,dx\right)$$
+bằng cách xét $P(t)=\displaystyle\int_a^b \big(f(x)+t\,g(x)\big)^2\,dx \ge 0$ với mọi $t\in\mathbb{R}$.
+11. Chứng minh $\displaystyle\lim_{n\to\infty}\int_0^1 \frac{x^n}{1+x}\,dx = 0$ bằng tính chất so sánh tích phân.
+12. Cho $f$ liên tục trên $\mathbb{R}$ thoả mãn $f(x)+f(1-x)=1$ với mọi $x$. Tính $\displaystyle\int_0^1 f(x)\,dx$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. Hàm $x^3\cos x$ lẻ trên $[-2,2]$ nên tích phân bằng $0$; $\int_{-2}^2\sqrt{4-x^2}\,dx$ là diện tích nửa hình tròn bán kính $2$, bằng $2\pi$.
+8. Trên $[0,1]$, $0\le x^2(1-x^2)\le \dfrac{1}{4}$, suy ra $\dfrac{15}{4}\le 4-x^2+x^4\le 4$. Lấy nghịch đảo căn bậc hai rồi tích phân trên $[0,1]$ được $\dfrac{1}{2}\le I\le \dfrac{2}{\sqrt{15}}$.
+9. Trên $(0,1)$, $x^2 > x^3$ nên $e^{-x^2} < e^{-x^3}$, do đó $I_1 < I_2$.
+10. Khai triển $P(t)=At^2+2Bt+C\ge 0$ với $A=\int_a^b g^2\,dx$, $B=\int_a^b fg\,dx$, $C=\int_a^b f^2\,dx$. Nếu $A=0$ thì $g\equiv 0$ nên $B=0$; nếu $A>0$ thì biệt thức $\Delta'=B^2-AC\le 0$.
+11. Trên $[0,1]$, $0\le \dfrac{x^n}{1+x}\le x^n$, suy ra $0\le \int_0^1 \dfrac{x^n}{1+x}\,dx \le \int_0^1 x^n\,dx = \dfrac{1}{n+1}\to 0$.
+12. Đặt $I=\int_0^1 f(x)\,dx = \int_0^1 f(1-x)\,dx$. Cộng lại: $2I=\int_0^1 [f(x)+f(1-x)]\,dx = 1$, nên $I=\dfrac{1}{2}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

@@ -146,6 +146,29 @@ Mặt $\rho=a$ là mặt cầu; $\varphi=\alpha$ là mặt nón; $\theta=\alpha$
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Đổi điểm $M(1, \sqrt{3}, 2)$ từ tọa độ Descartes sang tọa độ trụ $(r, \theta, z)$ và tọa độ cầu $(\rho, \theta, \varphi)$ ($\varphi$ là góc cực tính từ trục $Oz$).
+8. Tính diện tích miền giới hạn bởi một cánh hoa hồng $r = a\cos(2\theta)$ ($a > 0$).
+9. Tính diện tích miền nằm bên trong đường tròn $r = 3\cos\theta$ và bên ngoài đường tim $r = 1 + \cos\theta$.
+10. Tính độ dài chu vi của đường tim (cardioid) $r = a(1 + \cos\theta)$ ($a > 0$, $0 \le \theta \le 2\pi$).
+11. Nhận dạng mặt có phương trình tọa độ trụ $r = 2\cos\theta$ và mặt có phương trình tọa độ cầu $\rho = 4\cos\varphi$.
+12. Viết phương trình mặt nón $z = \sqrt{x^2 + y^2}$ trong tọa độ trụ và trong tọa độ cầu.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. Tọa độ trụ: $\left(2, \frac{\pi}{3}, 2\right)$. Tọa độ cầu: $\rho = 2\sqrt{2}$, $\theta = \frac{\pi}{3}$, $\cos\varphi = \frac{2}{2\sqrt{2}} \implies \varphi = \frac{\pi}{4}$, tức $\left(2\sqrt{2}, \frac{\pi}{3}, \frac{\pi}{4}\right)$.
+8. Một cánh ứng với $\theta \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]$: $S = \frac{1}{2}\int_{-\pi/4}^{\pi/4} a^2\cos^2(2\theta)\,d\theta = \frac{\pi a^2}{8}$.
+9. Hai đường cắt nhau tại $\cos\theta = \frac{1}{2} \implies \theta = \pm\frac{\pi}{3}$. $S = \frac{1}{2}\int_{-\pi/3}^{\pi/3}\big[(3\cos\theta)^2 - (1+\cos\theta)^2\big]\,d\theta = \pi$.
+10. $\sqrt{r^2 + (r')^2} = a\sqrt{2 + 2\cos\theta} = 2a\lvert\cos\frac{\theta}{2}\rvert \implies L = 2\int_0^\pi 2a\cos\frac{\theta}{2}\,d\theta = 8a$.
+11. $r^2 = 2r\cos\theta \iff (x-1)^2 + y^2 = 1$: mặt trụ tròn bán kính $1$. $\rho^2 = 4\rho\cos\varphi \iff x^2 + y^2 + (z-2)^2 = 4$: mặt cầu tâm $(0, 0, 2)$, bán kính $2$.
+12. Tọa độ trụ: $z = r$ ($r \ge 0$). Tọa độ cầu: $\rho\cos\varphi = \rho\sin\varphi \implies \varphi = \frac{\pi}{4}$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

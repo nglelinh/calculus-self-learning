@@ -168,6 +168,29 @@ Ghép lãi dày hơn có lợi hơn, nhưng lợi ích bị chặn bởi $e^r$.
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Tính $\lim_{x\to 0}\dfrac{1 - \cos 4x}{x\sin 2x}$.
+8. Tính $\lim_{x\to 0}\dfrac{\ln(1 + 3x^2)}{e^{2x^2} - 1}$.
+9. Tính $\lim_{x\to +\infty}\left(\dfrac{x + 2}{x - 1}\right)^{2x + 1}$.
+10. Tính $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - \sqrt{1 - x}}{x}$.
+11. Tính $\lim_{x\to 0}\dfrac{\tan x - \sin x}{x^3}$.
+12. So sánh bậc vô cùng bé của $f(x) = \sqrt{1 + x^2} - 1$ và $g(x) = 1 - \cos x$ khi $x \to 0$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $1 - \cos 4x \sim \tfrac{(4x)^2}{2} = 8x^2$ và $x\sin 2x \sim 2x^2$, nên giới hạn bằng $4$.
+8. $\ln(1 + 3x^2) \sim 3x^2$ và $e^{2x^2} - 1 \sim 2x^2$, nên giới hạn bằng $\dfrac{3}{2}$.
+9. Viết $\dfrac{x+2}{x-1} = 1 + \dfrac{3}{x-1}$. Số mũ nhân phần dư là $(2x+1)\dfrac{3}{x-1} \to 6$, nên giới hạn bằng $e^6$.
+10. Thêm bớt $1$: $\dfrac{\sqrt[3]{1+x} - 1}{x} + \dfrac{1 - \sqrt{1-x}}{x} \to \dfrac{1}{3} + \dfrac{1}{2} = \dfrac{5}{6}$.
+11. $\tan x - \sin x = \tan x(1 - \cos x) \sim x \cdot \dfrac{x^2}{2} = \dfrac{x^3}{2}$, nên giới hạn bằng $\dfrac{1}{2}$.
+12. $f(x) = \dfrac{x^2}{\sqrt{1 + x^2} + 1} \sim \dfrac{x^2}{2}$ và $g(x) \sim \dfrac{x^2}{2}$, suy ra $\lim_{x\to 0}\dfrac{f(x)}{g(x)} = 1$: hai vô cùng bé tương đương ($f \sim g$), cùng bậc $2$.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Dạng $1^\infty$ và khử căn bậc $n$
 
 Trong tuyển tập kinh điển của B. P. Demidovich (*Problems in Mathematical Analysis*, Chương 1, §3), hai kỹ thuật giới hạn xuất hiện xuyên suốt là **công thức $1^\infty$ tổng quát** và **đặt ẩn phụ khử căn bậc cao**.

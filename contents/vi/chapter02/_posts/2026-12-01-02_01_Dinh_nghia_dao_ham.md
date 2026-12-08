@@ -140,6 +140,29 @@ Thư viện học sâu dùng sai phân trung tâm để kiểm tra lại gradien
 
 </details>
 
+**Mức tổng hợp (phong cách Demidovich).**
+
+7. Dùng định nghĩa đạo hàm tính $f\'(x)$ của $f(x) = \sqrt{2x + 1}$ với $x > -\dfrac{1}{2}$.
+8. Xét tính liên tục và khả vi tại $x = 0$ của $f(x) = \lvert x\rvert(x - 1)$.
+9. Tìm $a, b$ để hàm $f(x) = \begin{cases} x^2 + 1, & x \le 1 \\ ax + b, & x > 1 \end{cases}$ khả vi tại $x = 1$.
+10. Tìm góc giữa hai đường cong $y = x^2$ và $y = x^3$ tại các giao điểm của chúng.
+11. Cho $f(x) = \lvert x\rvert^3$. Chứng minh $f$ khả vi trên toàn $\mathbb{R}$, tìm $f\'(x)$ và tính $f\'\'(0)$.
+12. Chứng minh từ định nghĩa: nếu $f$ là hàm chẵn khả vi trên $\mathbb{R}$ thì $f\'$ là hàm lẻ; nếu $f$ là hàm lẻ khả vi trên $\mathbb{R}$ thì $f\'$ là hàm chẵn.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $\dfrac{\sqrt{2(x+h)+1} - \sqrt{2x+1}}{h} = \dfrac{2}{\sqrt{2(x+h)+1} + \sqrt{2x+1}} \to \dfrac{1}{\sqrt{2x+1}}$.
+8. Hàm liên tục tại $0$ vì $f(0) = 0$. Tuy nhiên $f\'_+(0) = \lim_{h\to 0^+}(h - 1) = -1$ và $f\'_-(0) = \lim_{h\to 0^-}(1 - h) = 1$, nên $f$ không khả vi tại $0$.
+9. Liên tục tại $1$: $a + b = 2$. Đạo hàm hai phía bằng nhau: $f\'_-(1) = 2 = a = f\'_+(1)$, suy ra $a = 2, b = 0$.
+10. Giao điểm $(0, 0)$ và $(1, 1)$. Tại $(0, 0)$ hai tiếp tuyến đều có hệ số góc $0$ nên góc bằng $0$. Tại $(1, 1)$ các hệ số góc là $2$ và $3$, nên $\tan\theta = \left\lvert\dfrac{3 - 2}{1 + 6}\right\rvert = \dfrac{1}{7}$, góc $\theta = \arctan\dfrac{1}{7}$.
+11. $f\'(x) = 3x^2$ khi $x > 0$, $-3x^2$ khi $x < 0$, và $f\'(0) = \lim_{h\to 0}\tfrac{\lvert h\rvert^3}{h} = 0$, tức $f\'(x) = 3x\lvert x\rvert$. Tiếp tục $f\'\'(0) = \lim_{h\to 0}\tfrac{3h\lvert h\rvert}{h} = 0$.
+12. Nếu $f(-x) = f(x)$ thì $f\'(-x) = \lim_{h\to 0}\dfrac{f(-x+h)-f(-x)}{h} = \lim_{h\to 0}\dfrac{f(x-h)-f(x)}{h} = -f\'(x)$. Tương tự cho hàm lẻ.
+{: start="7"}
+
+</details>
+
 ## Góc bài tập Demidovich: Góc giữa hai đường cong
 
 Theo Demidovich (Chương 2, §4, bài 621–623), **góc giữa hai đường cong** $y = f(x)$ và $y = g(x)$ tại giao điểm $(x_0, y_0)$ là góc giữa hai tiếp tuyến của chúng, xác định bởi:

@@ -178,6 +178,29 @@ The inverse of the sigmoid is the logit: $\sigma^{-1}(p)=\ln\dfrac{p}{1-p}$, $0<
 
 </details>
 
+**Synthesis (Demidovich style).**
+
+7. Find the fundamental (smallest positive) period of $f(x) = \cos\dfrac{x}{2} - \sin\dfrac{x}{3}$.
+8. Solve the equation $\sinh x = 2\cosh x - 2$.
+9. Simplify $\sin(2\arctan x)$ ($x \in \mathbb{R}$) and $\cos(2\arccos x)$ ($\lvert x\rvert \le 1$) in terms of $x$.
+10. Find the domain and range of $f(x) = \arcsin\left(\dfrac{2x}{1 + x^2}\right)$.
+11. Solve the equation $\log_2(x - 1) + \log_4(x + 1)^2 = 2$.
+12. Prove $\cosh(x + y) = \cosh x\cosh y + \sinh x\sinh y$ and find the logarithmic formula for $\operatorname{artanh} x$ on $(-1, 1)$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers & Hints</summary>
+
+7. The period of $\cos\tfrac{x}{2}$ is $4\pi$ and of $\sin\tfrac{x}{3}$ is $6\pi$. Their least common multiple is $T = 12\pi$.
+8. Using definitions: $\tfrac{e^x - e^{-x}}{2} = e^x + e^{-x} - 2 \iff e^{2x} - 4e^x + 3 = 0 \iff e^x \in \lbrace 1, 3\rbrace $, so $x = 0$ or $x = \ln 3$.
+9. Set $\theta = \arctan x$: $\sin 2\theta = \dfrac{2\tan\theta}{1 + \tan^2\theta} = \dfrac{2x}{1 + x^2}$. Set $\varphi = \arccos x$: $\cos 2\varphi = 2\cos^2\varphi - 1 = 2x^2 - 1$.
+10. Since $\left\lvert\dfrac{2x}{1+x^2}\right\rvert \le 1$ for all $x \in \mathbb{R}$ and the fraction attains every value in $[-1, 1]$, the domain is $\mathbb{R}$ and the range is $\left[-\tfrac{\pi}{2}, \tfrac{\pi}{2}\right]$.
+11. Domain $x > 1$. Then $\log_4(x+1)^2 = \log_2(x+1)$, so $\log_2(x^2 - 1) = 2 \iff x^2 = 5$, giving $x = \sqrt{5}$.
+12. Expand $\cosh x\cosh y + \sinh x\sinh y = \tfrac{1}{4}(e^{x+y} + e^{-x-y} + e^{x-y} + e^{y-x} + e^{x+y} + e^{-x-y} - e^{x-y} - e^{y-x}) = \cosh(x+y)$. Solving $x = \tfrac{e^y - e^{-y}}{e^y + e^{-y}}$ gives $e^{2y} = \tfrac{1+x}{1-x}$, so $\operatorname{artanh} x = \tfrac{1}{2}\ln\dfrac{1+x}{1-x}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

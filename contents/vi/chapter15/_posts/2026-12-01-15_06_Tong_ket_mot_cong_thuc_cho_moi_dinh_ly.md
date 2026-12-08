@@ -119,6 +119,27 @@ Từ dạng vi phân, lấy curl của phương trình Faraday và dùng $\opera
 
 </details>
 
+**Luyện tập thêm (phong cách Demidovich).**
+
+7. Cho $2$-dạng $\omega=x\,dy\wedge dz+y\,dz\wedge dx+z\,dx\wedge dy$. Tính $d\omega$ và giải thích vì sao $\iint_{\partial E}\omega=\iiint_E d\omega$ khôi phục công thức thể tích $V(E)=\tfrac13\iint_{\partial E}r\cdot n\,dS$.
+8. Tính đạo hàm ngoài $d\omega$ của $1$-dạng $\omega=f\,dg$ với $f,g$ là các hàm trơn trên $\mathbb R^2$, từ đó suy ra dạng $\oint_{\partial D}f\,dg=\iint_D df\wedge dg$ của định lý Green.
+9. Xác định định lý cổ điển tương ứng với $\int_{\partial M}\omega=\int_M d\omega$ khi: (a) $\omega$ là $0$-dạng trên $[a,b]$; (b) $\omega$ là $1$-dạng trên mặt cong có biên trong $\mathbb R^3$; (c) $\omega$ là $2$-dạng trên khối đặc trong $\mathbb R^3$.
+10. Kiểm tra trực tiếp $d(d\omega)=0$ cho mọi $1$-dạng $\omega=P\,dx+Q\,dy+R\,dz$ khả vi cấp 2 trên $\mathbb R^3$, và nêu đồng nhất thức giải tích vectơ tương ứng.
+11. Xét $1$-dạng $\omega=\dfrac{-y\,dx+x\,dy}{x^2+y^2}$ trên $\mathbb R^2\setminus\lbrace 0\rbrace$. Kiểm tra $d\omega=0$, nhưng $\oint_{x^2+y^2=1}\omega=2\pi\ne0$. Vì sao điều này không mâu thuẫn với định lý Stokes/Green?
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án và gợi ý</summary>
+
+7. $d\omega=dx\wedge dy\wedge dz+dy\wedge dz\wedge dx+dz\wedge dx\wedge dy=3\,dx\wedge dy\wedge dz$. Vì $\omega$ ứng với thông lượng của $r=(x,y,z)$, $\iint_{\partial E}r\cdot n\,dS=3\iiint_E dV=3V(E)$.
+8. $d(f\,dg)=df\wedge dg+f\,d(dg)=df\wedge dg$, vì $d^2g=0$. Áp dụng định lý Stokes tổng quát $\int_{\partial D}\omega=\int_D d\omega$ cho kết quả.
+9. (a) Định lý cơ bản của giải tích; (b) Định lý Stokes; (c) Định lý Gauss (divergence).
+10. $d\omega=(R_y-Q_z)\,dy\wedge dz+(P_z-R_x)\,dz\wedge dx+(Q_x-P_y)\,dx\wedge dy$. Lấy $d$ thêm lần nữa được $(R_{yx}-Q_{zx}+P_{zy}-R_{xy}+Q_{xz}-P_{yz})\,dx\wedge dy\wedge dz=0$ nhờ Schwarz. Đây chính là đồng nhất thức $\operatorname{div}(\operatorname{curl}F)=0$.
+11. Tính trực tiếp cho $Q_x-P_y=0$, nên $d\omega=0$ trên $\mathbb R^2\setminus\lbrace 0\rbrace$. Không mâu thuẫn vì hình tròn đơn vị bao quanh gốc $(0,0)$, điểm kỳ dị không thuộc miền xác định của $\omega$, nên đĩa $x^2+y^2\le1$ không nằm trọn trong $\mathbb R^2\setminus\lbrace 0\rbrace$.
+{: start="7"}
+
+</details>
+
 ## Bài tập tổng hợp Demidovich (Chương 15)
 
 Tuyển chọn $10$ bài tập Tích phân mặt, Định lý Stokes và Định lý Gauss–Ostrogradsky từ Demidovich (Chương 7, §6–§7):

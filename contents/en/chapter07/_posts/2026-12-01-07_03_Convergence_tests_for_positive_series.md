@@ -150,6 +150,29 @@ For the $p$-series, $\tfrac{a_{n+1}}{a_n}=\left(\tfrac n{n+1}\right)^p\to1$ for 
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Test convergence using limit comparison: $\displaystyle\sum_{n=1}^\infty \sin\frac{1}{n^2}$ and $\displaystyle\sum_{n=1}^\infty \frac{\sqrt{n+1}-\sqrt{n}}{n}$.
+8. Test convergence using the Root Test: $\displaystyle\sum_{n=1}^\infty \left(\frac{n}{2n+1}\right)^n$ and $\displaystyle\sum_{n=1}^\infty \left(1+\frac{1}{n}\right)^{-n^2}$.
+9. Test convergence of $\displaystyle\sum_{n=1}^\infty \frac{n!}{n^n}$ using the Ratio Test.
+10. For which $p\in\mathbb{R}$ does $\displaystyle\sum_{n=3}^\infty \frac{1}{n\ln n(\ln\ln n)^p}$ converge?
+11. Test convergence of $\displaystyle\sum_{n=1}^\infty \frac{1\cdot 3\cdot 5\cdots(2n-1)}{2\cdot 4\cdot 6\cdots(2n)}\cdot\frac{1}{2n+1}$.
+12. Suppose $\sum a_n$ ($a_n>0$) converges. Prove that $\displaystyle\sum \frac{a_n}{1+a_n}$ and $\displaystyle\sum \frac{\sqrt{a_n}}{n}$ also converge.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. (a) $\sin(1/n^2)\sim 1/n^2$, convergent. (b) $\dfrac{\sqrt{n+1}-\sqrt{n}}{n}=\dfrac{1}{n(\sqrt{n+1}+\sqrt{n})}\sim \dfrac{1}{2n^{3/2}}$, convergent.
+8. (a) $\sqrt[n]{a_n}=\dfrac{n}{2n+1}\to \dfrac{1}{2}<1$, convergent. (b) $\sqrt[n]{a_n}=\left(1+\dfrac{1}{n}\right)^{-n}\to e^{-1}<1$, convergent.
+9. $\dfrac{a_{n+1}}{a_n}=\left(\dfrac{n}{n+1}\right)^n \to \dfrac{1}{e} < 1$, so the series converges.
+10. By the Integral Test with $u=\ln\ln x$, it converges if and only if $p>1$.
+11. $\dfrac{a_n}{a_{n+1}}=\dfrac{(2n+2)(2n+3)}{(2n+1)^2}$, so $n\left(\dfrac{a_n}{a_{n+1}}-1\right)\to \dfrac{3}{2}>1$; by Raabe's test the series converges.
+12. (a) $\dfrac{a_n}{1+a_n}\le a_n$, convergent. (b) $\dfrac{\sqrt{a_n}}{n}\le \dfrac{1}{2}\left(a_n+\dfrac{1}{n^2}\right)$; since both $\sum a_n$ and $\sum\dfrac{1}{n^2}$ converge, $\sum\dfrac{\sqrt{a_n}}{n}$ converges.
+{: start="7"}
+
+</details>
+
 ## Demidovich Corner: Raabe's Test When Ratio Test Gives $1$
 
 When D'Alembert's ratio test is inconclusive ($\lim \dfrac{a_{n+1}}{a_n} = 1$), Demidovich (Ch. 8, Sec. 1) applies **Raabe's test**: compute $R = \lim_{n\to\infty} n\left(\dfrac{a_n}{a_{n+1}} - 1\right)$. The series **converges** if $R > 1$ and **diverges** if $R < 1$.

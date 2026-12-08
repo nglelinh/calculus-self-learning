@@ -118,6 +118,27 @@ $$J=\det\begin{pmatrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{pmatrix}=-\tfra
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Use polar coordinates to evaluate $\iint_D\sqrt{4-x^2-y^2}\,dA$ over the upper half-disc $x^2+y^2\le4$, $y\ge0$.
+8. Evaluate $\iint_D\arctan\dfrac yx\,dA$ where $D=\lbrace(x,y):1\le x^2+y^2\le4,\ 0\le y\le x\rbrace$.
+9. Use the change of variables $u=xy$, $v=\dfrac yx$ to evaluate $\iint_D\dfrac yx\,dA$ over $1\le xy\le2$, $1\le\dfrac yx\le4$, $x,y>0$.
+10. Use $u=x+y$, $v=x-2y$ to evaluate $\iint_D(x+y)^2\,dA$ over the parallelogram bounded by $x+y=0$, $x+y=2$, $x-2y=0$, and $x-2y=3$.
+11. Let $I=\int_0^\infty e^{-x^2}\,dx$. Sandwich the square $[0,R]^2$ between the quarter-discs $r\le R$ and $r\le R\sqrt2$ in the first quadrant to prove $I=\dfrac{\sqrt\pi}{2}$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $\int_0^\pi\int_0^2\sqrt{4-r^2}\,r\,dr\,d\theta=\pi\cdot\tfrac83=\dfrac{8\pi}{3}$.
+8. In polar coordinates, $\arctan(y/x)=\theta\in[0,\pi/4]$ and $r\in[1,2]$: $\big(\int_0^{\pi/4}\theta\,d\theta\big)\big(\int_1^2 r\,dr\big)=\dfrac{3\pi^2}{64}$.
+9. $\dfrac{\partial(u,v)}{\partial(x,y)}=\det\begin{pmatrix}y&x\\\\-y/x^2&1/x\end{pmatrix}=2\dfrac yx=2v$, so $\lvert J\rvert=\dfrac1{2v}$. Thus $\int_1^4\int_1^2 v\cdot\dfrac1{2v}\,du\,dv=\dfrac32$.
+10. $\lvert\partial(u,v)/\partial(x,y)\rvert=\lvert-2-1\rvert=3\Rightarrow\lvert J\rvert=\tfrac13$. Then $\tfrac13\int_0^3\int_0^2 u^2\,du\,dv=\dfrac83$.
+11. $\tfrac\pi4(1-e^{-R^2})\le\big(\int_0^R e^{-x^2}\,dx\big)^2\le\tfrac\pi4(1-e^{-2R^2})$. Letting $R\to\infty$ gives $I^2=\tfrac\pi4$, so $I=\tfrac{\sqrt\pi}{2}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

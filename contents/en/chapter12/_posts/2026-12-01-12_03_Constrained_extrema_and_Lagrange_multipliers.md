@@ -112,6 +112,27 @@ The condition $\nabla g(a)\ne0$ is needed. Minimise $f=x$ on the curve $y^2=x^3$
 
 </details>
 
+**Further practice (Demidovich-style).**
+
+7. Find the extrema of $f(x,y)=x^2+2xy+3y^2$ subject to $x-y=1$.
+8. Find the maximum and minimum of $f(x,y,z)=x-2y+2z$ on the sphere $x^2+y^2+z^2=9$.
+9. Find the maximum and minimum of $f(x,y)=x^4+y^4$ on the circle $x^2+y^2=1$.
+10. Use Lagrange multipliers to find the dimensions of a closed circular cylinder of fixed volume $V$ that minimize its total surface area.
+11. Use Lagrange multipliers to maximize $f(x,y,z)=x^a y^b z^c$ ($a,b,c>0$) subject to $x+y+z=S$ ($x,y,z>0$), and deduce the weighted AM-GM inequality.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and hints</summary>
+
+7. $2x+2y=\lambda$, $2x+6y=-\lambda\Rightarrow 4x+8y=0\Rightarrow x=-2y$. Substituting into $x-y=1$ gives $(2/3,-1/3)$ with $f_{\min}=1/3$.
+8. $(1,-2,2)=2\lambda(x,y,z)$ gives $(x,y,z)=\pm(1,-2,2)$. Max $9$ at $(1,-2,2)$, min $-9$ at $(-1,2,-2)$.
+9. $4x^3=2\lambda x$, $4y^3=2\lambda y$. Setting $x=0$ or $y=0$ yields $(\pm1,0),(0,\pm1)$ with $f_{\max}=1$. If $x,y\ne0$, then $x^2=y^2=\tfrac12$, giving $(\pm\tfrac1{\sqrt2},\pm\tfrac1{\sqrt2})$ with $f_{\min}=\tfrac12$.
+10. Minimize $S=2\pi r^2+2\pi rh$ subject to $\pi r^2 h=V$: $4\pi r+2\pi h=2\lambda\pi rh$ and $2\pi r=\lambda\pi r^2$ yield $h=2r$ (height equals diameter).
+11. Maximizing $\ln f=a\ln x+b\ln y+c\ln z$ subject to $x+y+z=S$ gives $\tfrac ax=\tfrac by=\tfrac cz=\lambda$, so $x=\tfrac{aS}{a+b+c}$, $y=\tfrac{bS}{a+b+c}$, $z=\tfrac{cS}{a+b+c}$, yielding the weighted AM-GM inequality.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">

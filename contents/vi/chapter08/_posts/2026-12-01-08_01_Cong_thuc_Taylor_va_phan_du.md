@@ -141,6 +141,29 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 
 </details>
 
+**Bổ sung (phong cách Demidovich).**
+
+7. Khai triển đa thức $f(x) = x^3 - 2x^2 + 3x + 5$ theo lũy thừa của $(x - 2)$.
+8. Viết đa thức Taylor bậc $n$ của $f(x) = \dfrac{1}{x}$ tại $a = 1$ và viết biểu thức phần dư Lagrange $R_n(x)$.
+9. Dùng công thức Taylor tại $0$ của $(1 + x)^{1/3}$ để tính gần đúng $\sqrt[3]{1.03}$ với sai số nhỏ hơn $10^{-5}$.
+10. Dùng phần dư Peano tính giới hạn $\displaystyle\lim_{x\to 0}\frac{\tan x - \sin x}{x^3}$.
+11. Tính $\displaystyle\lim_{x\to 0}\frac{\ln(1+x) - x + \frac{x^2}{2}}{x^3}$ và $\displaystyle\lim_{x\to 0}\frac{e^x \sin x - x(1+x)}{x^3}$.
+12. Chứng minh $x - \dfrac{x^3}{6} < \sin x < x$ với mọi $x > 0$ bằng công thức Taylor với phần dư Lagrange.
+{: start="7"}
+
+<details markdown="1">
+<summary>Đáp án & Gợi ý</summary>
+
+7. $f(2) = 11$, $f'(2) = 7$, $f''(2) = 8$, $f'''(2) = 6$, nên $f(x) = 11 + 7(x-2) + 4(x-2)^2 + (x-2)^3$.
+8. $f^{(k)}(1) = (-1)^k k!$, nên $T_n(x) = \sum_{k=0}^n (-1)^k (x-1)^k$ và $R_n(x) = \dfrac{(-1)^{n+1}}{c^{n+2}}(x-1)^{n+1}$ với $c$ nằm giữa $1$ và $x$.
+9. $T_2(x) = 1 + \frac{1}{3}x - \frac{1}{9}x^2$. Tại $x = 0.03$: $T_2(0.03) = 1.0099$. Phần dư $\lvert R_2(0.03)\rvert = \frac{5}{81(1+c)^{8/3}}(0.03)^3 < 2 \times 10^{-6} < 10^{-5}$.
+10. $\tan x = x + \frac{x^3}{3} + o(x^3)$, $\sin x = x - \frac{x^3}{6} + o(x^3) \implies \frac{\tan x - \sin x}{x^3} = \frac{1}{2} + o(1) \to \frac{1}{2}$.
+11. Giới hạn thứ nhất: $\ln(1+x) = x - \frac{x^2}{2} + \frac{x^3}{3} + o(x^3) \implies \frac{1}{3}$. Giới hạn thứ hai: $e^x\sin x = (1 + x + \frac{x^2}{2} + o(x^2))(x - \frac{x^3}{6} + o(x^3)) = x + x^2 + \frac{x^3}{3} + o(x^3) \implies \frac{1}{3}$.
+12. Với $x \in (0, \pi)$: $\sin x = x - \frac{\sin c_1}{2}x^2 < x$ và $\sin x = x - \frac{x^3}{6} + \frac{\sin c_2}{24}x^4 > x - \frac{x^3}{6}$ (vì $c_1, c_2 \in (0, \pi)$ nên $\sin c_i > 0$). Với $x \ge \pi$, hiển nhiên $\sin x \le 1 < x$ và $x - \frac{x^3}{6} < -2 < \sin x$.
+{: start="7"}
+
+</details>
+
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">

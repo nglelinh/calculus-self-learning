@@ -157,6 +157,31 @@ This integral has no elementary antiderivative; its value is about $0.7468$ (les
 
 </details>
 
+**Supplementary Exercises (Demidovich Style).**
+
+7. Evaluate $\displaystyle\int_{-2}^{2} \left(x^3\cos x + \sqrt{4-x^2}\right)\,dx$ using parity and geometry.
+8. Prove the estimate $\dfrac{1}{2} \le \displaystyle\int_0^1 \frac{dx}{\sqrt{4-x^2+x^4}} \le \frac{2}{\sqrt{15}}$.
+9. Without evaluating the integrals, compare $I_1=\displaystyle\int_0^1 e^{-x^2}\,dx$ and $I_2=\displaystyle\int_0^1 e^{-x^3}\,dx$.
+10. Let $f, g$ be continuous on $[a,b]$. Prove the Cauchy–Schwarz inequality:
+$$\left(\int_a^b f(x)g(x)\,dx\right)^2 \le \left(\int_a^b f(x)^2\,dx\right)\left(\int_a^b g(x)^2\,dx\right)$$
+by considering $P(t)=\displaystyle\int_a^b \big(f(x)+t\,g(x)\big)^2\,dx \ge 0$ for all $t\in\mathbb{R}$.
+11. Prove that $\displaystyle\lim_{n\to\infty}\int_0^1 \frac{x^n}{1+x}\,dx = 0$ using comparison properties of the definite integral.
+12. Suppose $f$ is continuous on $\mathbb{R}$ and satisfies $f(x)+f(1-x)=1$ for all $x$. Compute $\displaystyle\int_0^1 f(x)\,dx$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Answers and Hints</summary>
+
+7. $x^3\cos x$ is odd on $[-2,2]$ (integral is $0$), and $\int_{-2}^2\sqrt{4-x^2}\,dx$ is the area of a semicircle of radius $2$, giving $2\pi$.
+8. On $[0,1]$, $0\le x^2(1-x^2)\le \dfrac{1}{4}$, so $\dfrac{15}{4}\le 4-x^2+x^4\le 4$. Taking reciprocals of square roots and integrating over $[0,1]$ yields the bounds.
+9. On $(0,1)$, $x^2 > x^3$, so $e^{-x^2} < e^{-x^3}$; thus $I_1 < I_2$.
+10. Expanding $P(t)=At^2+2Bt+C\ge 0$ with $A=\int_a^b g^2\,dx$, $B=\int_a^b fg\,dx$, $C=\int_a^b f^2\,dx$: if $A=0$ then $g\equiv 0$ and $B=0$; if $A>0$ then $\Delta'=B^2-AC\le 0$.
+11. On $[0,1]$, $0\le \dfrac{x^n}{1+x}\le x^n$, hence $0\le \int_0^1 \dfrac{x^n}{1+x}\,dx \le \int_0^1 x^n\,dx = \dfrac{1}{n+1}\to 0$.
+12. Let $I=\int_0^1 f(x)\,dx = \int_0^1 f(1-x)\,dx$. Adding gives $2I=\int_0^1 [f(x)+f(1-x)]\,dx=1$, so $I=\dfrac{1}{2}$.
+{: start="7"}
+
+</details>
+
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
