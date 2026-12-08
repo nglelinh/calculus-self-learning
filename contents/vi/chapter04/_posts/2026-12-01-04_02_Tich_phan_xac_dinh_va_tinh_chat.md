@@ -14,31 +14,73 @@ excerpt: "Định nghĩa tích phân xác định là giới hạn của tổng 
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- phát biểu định nghĩa tích phân xác định qua tổng Riemann;
-- biết hàm liên tục và hàm đơn điệu trên đoạn là khả tích, và có hàm bị chặn không khả tích;
-- dùng tính tuyến tính, cộng khoảng, so sánh và đối xứng để tính hoặc ước lượng tích phân;
-- phân biệt độ dời và quãng đường đi được.
+- phát biểu định nghĩa tích phân xác định qua giới hạn của tổng Riemann khi bước chia lớn nhất tiến về $0$;
+- phân biệt các lớp hàm khả tích (liên tục, đơn điệu, bị chặn có hữu hạn điểm gián đoạn) với hàm bị chặn không khả tích;
+- vận dụng tính tuyến tính, cộng khoảng, so sánh, chặn và đối xứng để tính hoặc ước lượng tích phân;
+- phân biệt độ dời và quãng đường đi được trong chuyển động.
 
 </div>
 
-## Vì sao cần bài này
+## 1. Bài toán mở đầu: Cần một khái niệm độc lập với cách chia
 
-Ở bài 04_01, tổng Riemann của $x^2$ trên $[0,1]$ tiến về $1/3$ với cả ba kiểu điểm mẫu. Ta muốn một định nghĩa không phụ thuộc vào cách chia và cách chọn điểm mẫu, và các quy tắc tính toán để không phải lấy giới hạn của tổng mỗi lần.
+Ở bài 04_01, tổng Riemann của $y = x^2$ trên $[0, 1]$ cùng tiến về $\dfrac{1}{3}$ với cả ba kiểu điểm mẫu trái, phải và giữa trên phân hoạch đều.
 
-## Định nghĩa
+Nhưng trong thực tế khoa học và dữ liệu, mọi thứ phức tạp hơn:
+- Các điểm đo thường **không cách đều nhau**.
+- Vận tốc $v(t) = t - 2$ có thể **âm** khi vật đi lùi, rồi **dương** khi vật đi tới.
+- Hàm số có thể có điểm nhảy bậc hoặc điểm gián đoạn.
 
-Với phân hoạch $P$, gọi $\lVert P\rVert=\max_i\Delta x_i$ là độ mịn (bước lớn nhất) của $P$.
+**Câu hỏi đặt ra:** Làm sao định nghĩa một con số duy nhất cho "diện tích có dấu" mà **không phụ thuộc vào cách chia hay cách chọn điểm mẫu**? Và làm sao có bộ quy tắc tính toán nhanh để không phải lập tổng Riemann và lấy giới hạn mỗi lần?
+
+## 2. Trực giác hình học: Độ mịn phân hoạch và diện tích có dấu
+
+Để mọi tổng Riemann đều hội tụ về cùng một con số bất kể ta chia đều hay không đều, ta không chỉ đòi hỏi số đoạn $n \to \infty$, mà phải đòi hỏi **bề rộng của mảnh lớn nhất tiến về $0$**:
+
+$$\lVert P\rVert = \max_{1\le i\le n} \Delta x_i \to 0.$$
+
+Nếu $\lVert P\rVert$ nhỏ, mọi hình chữ nhật đều mảnh đi đồng loạt trên toàn bộ đoạn $[a, b]$.
+
+Về mặt hình học, tích phân xác định $\int_a^b f(x)\,dx$ mang ba trực giác quan trọng:
+1. **Diện tích có dấu:** Phần đồ thị nằm *trên* trục hoành đóng góp giá trị dương, phần nằm *dưới* trục hoành đóng góp giá trị âm.
+2. **Hộp chữ nhật bao quanh:** Nếu $m \le f(x) \le M$ trên $[a, b]$, vùng dưới đồ thị luôn chứa hình chữ nhật cao $m$ và nằm gọn trong hình chữ nhật cao $M$, tức là diện tích bị chặn giữa $m(b-a)$ và $M(b-a)$.
+3. **Tính đối xứng qua trục $Oy$ hoặc gốc $O$:** Trên đoạn đối xứng $[-a, a]$, hai nửa đồ thị của hàm lẻ triệt tiêu nhau hoàn toàn về $0$; còn của hàm chẵn thì cộng hưởng gấp đôi.
+
+## 3. Khám phá quy luật: Khi nào tổng Riemann hội tụ?
+
+Hãy so sánh ba hàm số sau trên đoạn $[0, 1]$ khi $\lVert P\rVert \to 0$:
+
+| Hàm số | Đặc điểm đồ thị | Tổng Riemann khi $\lVert P\rVert \to 0$ | Khả tích? |
+|---|---|---|---|
+| $f(x) = x^2$ | Liên tục trên $[0, 1]$ | Mọi cách chia và chọn $\xi_i$ đều hội tụ về $\dfrac{1}{3}$ | Có |
+| $g(x) = \begin{cases} 1 & x = 0.5 \\ 0 & x \neq 0.5 \end{cases}$ | Gián đoạn tại đúng $1$ điểm | Nếu $\xi_i = 0.5$, đóng góp thêm $1\cdot \Delta x_i \le \lVert P\rVert \to 0$ | Có (bằng $0$) |
+| $D(x) = \begin{cases} 1 & x \in \mathbb{Q} \\ 0 & x \notin \mathbb{Q} \end{cases}$ | Nhảy giữa $0$ và $1$ dày đặc khắp nơi | Chọn $\xi_i \in \mathbb{Q} \implies S = 1$; chọn $\xi_i \notin \mathbb{Q} \implies S = 0$ | **Không** |
+
+Hãy tự trả lời $3$ câu hỏi khám phá sau:
+1. Vì sao thay đổi giá trị của một hàm số tại hữu hạn điểm (như hàm $g(x)$) không làm thay đổi tích phân của nó?
+2. Điểm khác biệt cốt lõi nào khiến hàm Dirichlet $D(x)$ không thể có giới hạn chung, dù nó bị chặn ($0 \le D(x) \le 1$)?
+3. Không cần tính tổng Riemann, hãy đoán xem $\int_{-2}^2 (x^3 + 5)\,dx$ bằng bao nhiêu dựa trên trực giác đối xứng?
+
+<details markdown="1">
+<summary>Gợi ý phân tích khám phá</summary>
+
+1. Một điểm gián đoạn chỉ nằm trong tối đa $2$ đoạn con của phân hoạch. Độ dài các đoạn con này không vượt quá $\lVert P\rVert$, nên sai lệch trong tổng Riemann tối đa cỡ $2M\lVert P\rVert \to 0$.
+2. Trong *mọi* đoạn con nhỏ tùy ý $[x_{i-1}, x_i]$, luôn tồn tại cả số hữu tỉ lẫn số vô tỉ. Vì thế dù chia mịn đến đâu, người chọn $\xi_i$ hữu tỉ luôn ra $1$, còn người chọn $\xi_i$ vô tỉ luôn ra $0$: hai tổng không bao giờ tiến lại gần nhau.
+3. Tách thành $\int_{-2}^2 x^3\,dx + \int_{-2}^2 5\,dx$. Hàm $x^3$ lẻ trên $[-2, 2]$ nên phần âm và dương triệt tiêu thành $0$; phần còn lại là hình chữ nhật rộng $4$, cao $5$, diện tích bằng $20$.
+
+</details>
+
+## 4. Định nghĩa và Định lý chuẩn xác
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Tích phân xác định).** Hàm $f$ xác định trên $[a,b]$ gọi là khả tích (Riemann) nếu có số $I$ sao cho: với mọi $\varepsilon>0$ có $\delta>0$ để mọi tổng Riemann với $\lVert P\rVert<\delta$, bất kể chọn điểm mẫu thế nào, đều thoả $\left\lvert\sum f(\xi_i)\Delta x_i-I\right\rvert<\varepsilon$. Khi đó
+**Định nghĩa 1 (Tích phân xác định).** Với phân hoạch $P$, gọi $\lVert P\rVert=\max_i\Delta x_i$ là độ mịn (bước lớn nhất) của $P$. Hàm $f$ xác định trên $[a,b]$ gọi là khả tích (Riemann) nếu có số $I$ sao cho: với mọi $\varepsilon>0$ có $\delta>0$ để mọi tổng Riemann với $\lVert P\rVert<\delta$, bất kể chọn điểm mẫu thế nào, đều thoả $\left\lvert\sum f(\xi_i)\Delta x_i-I\right\rvert<\varepsilon$. Khi đó
 
 $$\int_a^b f(x)\,dx=I=\lim_{\lVert P\rVert\to0}\sum_{i=1}^n f(\xi_i)\,\Delta x_i .$$
 
 </div>
 
-Ký hiệu $\int$ là chữ S kéo dài (sum), $dx$ nhắc đến $\Delta x$. Biến $x$ là biến câm: $\int_a^bf(x)\,dx=\int_a^bf(t)\,dt$.
+Ký hiệu $\int$ là chữ S kéo dài (sum), $dx$ nhắc đến $\Delta x$. Biến $x$ là **biến câm**: $\int_a^bf(x)\,dx=\int_a^bf(t)\,dt$.
 
-Quy ước: $\int_a^af=0$ và $\int_b^af=-\int_a^bf$.
+Quy ước cận tích phân: $\int_a^af(x)\,dx=0$ và $\int_b^af(x)\,dx=-\int_a^bf(x)\,dx$.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Hàm khả tích).** Trên đoạn $[a,b]$:
@@ -50,13 +92,9 @@ Quy ước: $\int_a^af=0$ và $\int_b^af=-\int_a^bf$.
 Hàm khả tích thì bị chặn.
 </div>
 
-Chứng minh phần 1 dùng tính liên tục đều (bài 01_06) và để trong phần đọc thêm. Phần 2 với phân hoạch đều được suy ra từ định lý 1 bài 04_01: mọi tổng Riemann nằm giữa $L_n$ và $R_n$, hai tổng này cách nhau $\lvert f(b)-f(a)\rvert(b-a)/n\to0$.
-
 <div class="content-box warning-box textbook-block" markdown="1">
-**Hàm bị chặn nhưng không khả tích.** Hàm Dirichlet $D(x)=1$ nếu $x$ hữu tỉ, $D(x)=0$ nếu $x$ vô tỉ. Trên $[0,1]$, mọi đoạn con đều chứa cả số hữu tỉ lẫn vô tỉ. Chọn mọi $\xi_i$ hữu tỉ thì tổng Riemann bằng 1; chọn mọi $\xi_i$ vô tỉ thì bằng 0. Không có giới hạn chung, nên $D$ không khả tích Riemann.
+**Hàm bị chặn nhưng không khả tích.** Hàm Dirichlet $D(x)=1$ nếu $x$ hữu tỉ, $D(x)=0$ nếu $x$ vô tỉ. Trên $[0,1]$, mọi đoạn con đều chứa cả số hữu tỉ lẫn vô tỉ. Chọn mọi $\xi_i$ hữu tỉ thì tổng Riemann bằng $1$; chọn mọi $\xi_i$ vô tỉ thì bằng $0$. Không có giới hạn chung, nên $D$ không khả tích Riemann.
 </div>
-
-## Tính chất
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 2 (Tính chất của tích phân).** Cho $f,g$ khả tích trên các đoạn liên quan, $c$ là hằng số.
@@ -65,11 +103,7 @@ Chứng minh phần 1 dùng tính liên tục đều (bài 01_06) và để tron
 2. Cộng khoảng: $\int_a^bf=\int_a^cf+\int_c^bf$ với mọi $a,b,c$ (khi các tích phân tồn tại).
 3. So sánh: nếu $f\le g$ trên $[a,b]$ ($a<b$) thì $\int_a^bf\le\int_a^bg$.
 4. Chặn: nếu $m\le f\le M$ trên $[a,b]$ thì $m(b-a)\le\int_a^bf\le M(b-a)$.
-5. $\left\lvert\int_a^bf\right\rvert\le\int_a^b\lvert f\rvert$.
-</div>
-
-<div class="textbook-proof" markdown="1">
-**Chứng minh (1, 3, 4).** Với cùng phân hoạch và điểm mẫu, $\sum(f+g)(\xi_i)\Delta x_i=\sum f(\xi_i)\Delta x_i+\sum g(\xi_i)\Delta x_i$ và $\sum cf(\xi_i)\Delta x_i=c\sum f(\xi_i)\Delta x_i$. Cho $\lVert P\rVert\to0$ được (1). Nếu $f\le g$ thì mọi tổng Riemann của $f$ không lớn hơn tổng tương ứng của $g$; qua giới hạn giữ nguyên dấu $\le$, được (3). Áp dụng (3) cho $m\le f\le M$ và dùng $\int_a^bm\,dx=m(b-a)$ được (4).
+5. Bất đẳng thức giá trị tuyệt đối: $\left\lvert\int_a^bf\right\rvert\le\int_a^b\lvert f\rvert$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
@@ -79,14 +113,32 @@ Chứng minh phần 1 dùng tính liên tục đều (bài 01_06) và để tron
 - Nếu $f$ chẵn thì $\int_{-a}^af=2\int_0^af$.
 </div>
 
-Lý do: với phân hoạch đối xứng qua 0 và điểm mẫu đối xứng, các số hạng của tổng Riemann ở hai bên triệt tiêu nhau (hàm lẻ) hoặc bằng nhau (hàm chẵn).
+## 5. Chứng minh và bản chất toán học: Tại sao lại thế?
+
+### Vì sao các hàm quen thuộc đều khả tích?
+
+Chứng minh phần 1 của Định lý 1 dùng **tính liên tục đều** trên đoạn đóng $[a, b]$ (bài 01_06): khi $\lVert P\rVert$ đủ nhỏ, dao động $\sup - \inf$ của $f$ trên *mọi* đoạn con đồng loạt nhỏ hơn $\varepsilon/(b-a)$, nên tổng trên và tổng dưới cách nhau không quá $\varepsilon$. Phần 2 với phân hoạch đều được suy ra trực tiếp từ Định lý 1 bài 04_01: mọi tổng Riemann nằm giữa $L_n$ và $R_n$, hai tổng này cách nhau $\lvert f(b)-f(a)\rvert(b-a)/n\to0$.
+
+### Tại sao các tính chất đại số và đối xứng đúng?
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh Định lý 2 (1, 3, 4) và ý tưởng Định lý 3.** Với cùng phân hoạch và điểm mẫu,
+
+$$\sum(f+g)(\xi_i)\Delta x_i=\sum f(\xi_i)\Delta x_i+\sum g(\xi_i)\Delta x_i, \qquad \sum cf(\xi_i)\Delta x_i=c\sum f(\xi_i)\Delta x_i.$$
+
+Cho $\lVert P\rVert\to0$ được tính chất (1). Nếu $f\le g$ trên $[a,b]$ thì mọi tổng Riemann của $f$ không lớn hơn tổng tương ứng của $g$; qua giới hạn giữ nguyên dấu $\le$, được (3). Áp dụng (3) cho $m\le f\le M$ và dùng $\int_a^bm\,dx=m(b-a)$ được (4).
+
+Với Định lý 3, ta chọn phân hoạch đối xứng qua $0$ và các điểm mẫu đối xứng $\xi_{-i} = -\xi_i$: các số hạng của tổng Riemann ở hai bên $[-a, 0]$ và $[0, a]$ sẽ đối dấu triệt tiêu nhau (nếu $f$ lẻ) hoặc bằng hệt nhau (nếu $f$ chẵn).
+</div>
+
+**Bản chất của $\left\lvert\int_a^b f\right\rvert \le \int_a^b \lvert f\rvert$:** Ở vế trái, các vùng dương và vùng âm có thể triệt tiêu bớt lẫn nhau trước khi lấy trị tuyệt đối. Ở vế phải, mọi vùng âm đều bị lật ngược lên thành dương trước khi cộng, nên tổng luôn lớn hơn hoặc bằng.
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1 (Tính bằng hình học).**
+**Ví dụ 1 (Tính bằng hình học và đối xứng).**
 
-- $\int_0^2(2x+1)\,dx$ là diện tích hình thang có hai đáy $f(0)=1$, $f(2)=5$, cao 2: bằng $\dfrac{1+5}2\cdot2=6$.
-- $\int_{-2}^2\sqrt{4-x^2}\,dx$ là diện tích nửa hình tròn bán kính 2: bằng $2\pi$.
-- $\int_{-1}^1x^3\,dx=0$ vì $x^3$ lẻ.
+- $\int_0^2(2x+1)\,dx$ là diện tích hình thang có hai đáy $f(0)=1$, $f(2)=5$, cao $2$: bằng $\dfrac{1+5}2\cdot2=6$.
+- $\int_{-2}^2\sqrt{4-x^2}\,dx$ là diện tích nửa hình tròn bán kính $2$: bằng $2\pi$.
+- $\int_{-1}^1x^3\,dx=0$ vì $x^3$ lẻ trên $[-1, 1]$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -97,97 +149,133 @@ $$\int_0^1(3x^2-2x+5)\,dx=3\cdot\tfrac13-2\cdot\tfrac12+5\cdot1=5 .$$
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Ước lượng).** Trên $[0,1]$, $e^{-1}\le e^{-x^2}\le1$, nên
+**Ví dụ 3 (Ước lượng khi không có nguyên hàm sơ cấp).** Trên $[0,1]$, vì $0 \le x^2 \le 1$ nên $e^{-1}\le e^{-x^2}\le1$. Áp dụng tính chất chặn (Định lý 2, phần 4) với $b-a = 1$:
 
 $$0.367\approx e^{-1}\le\int_0^1e^{-x^2}\,dx\le1 .$$
 
-Tích phân này không tính được bằng hàm sơ cấp; giá trị gần đúng $0.7468$ (bài 04_05).
+Tích phân này không tính được bằng hàm sơ cấp; giá trị gần đúng là $0.7468$ (bài 04_05).
 </div>
 
-## Ứng dụng
+## 6. Ứng dụng
 
-**Vật lý: độ dời và quãng đường.** Vật chuyển động thẳng với vận tốc $v(t)=t-2$ (m/s), $0\le t\le4$. Độ dời là $\int_0^4v\,dt$: hai tam giác diện tích $2$ (dưới trục, $0\le t\le2$) và $2$ (trên trục), nên độ dời bằng $-2+2=0$: vật quay về chỗ cũ. Quãng đường đi được là $\int_0^4\lvert v\rvert\,dt=4$ m.
+Từ bản chất "diện tích có dấu" và "tính cộng khoảng", tích phân xác định đóng vai trò nền tảng trong nhiều lĩnh vực:
 
-**Học máy và xác suất: hàm mật độ.** Một biến ngẫu nhiên liên tục $X$ có hàm mật độ $p(x)\ge0$ với $\int_{-\infty}^{\infty}p=1$, và $P(a\le X\le b)=\int_a^bp(x)\,dx$. Ví dụ $X$ phân phối đều trên $[0,10]$ có $p=0.1$ trên $[0,10]$, nên $P(2\le X\le5)=0.1\cdot3=0.3$. Tính cộng khoảng ứng với cộng xác suất của các khoảng rời nhau.
+### Nhóm A – Vật lý: Độ dời và quãng đường
 
-**Kinh tế.** Tổng doanh thu từ thời điểm $t=a$ đến $t=b$ khi biết tốc độ doanh thu $r(t)$ (đồng/ngày) là $\int_a^br(t)\,dt$; tính cộng khoảng cho phép cộng doanh thu theo từng quý.
+Một vật chuyển động thẳng với vận tốc $v(t)=t-2$ (m/s), $0\le t\le4$.
+- **Độ dời** là $\int_0^4v\,dt$: gồm hai tam giác diện tích $2$ nằm dưới trục ($0\le t\le2$) và $2$ nằm trên trục ($2\le t\le4$), nên độ dời bằng $-2+2=0$: vật đi lùi $2\text{ m}$ rồi đi tới $2\text{ m}$, quay về đúng chỗ cũ.
+- **Quãng đường đi được** không cho phép triệt tiêu chiều đi lùi, nên là $\int_0^4\lvert v\rvert\,dt = 2 + 2 = 4\text{ m}$.
 
-## Bài tập
+### Nhóm B – Học máy, Xác suất & Kinh tế
 
-**Cơ bản.**
+- **Học máy và xác suất (Hàm mật độ):** Một biến ngẫu nhiên liên tục $X$ có hàm mật độ $p(x)\ge0$ thoả mãn $\int_{-\infty}^{\infty}p(x)\,dx=1$, và xác suất rơi vào đoạn $[a,b]$ là $P(a\le X\le b)=\int_a^bp(x)\,dx$. Ví dụ $X$ phân phối đều trên $[0,10]$ có $p(x)=0.1$ trên $[0,10]$, nên $P(2\le X\le5)=0.1\cdot3=0.3$. Tính cộng khoảng của tích phân tương ứng trực tiếp với quy tắc cộng xác suất của các biến cố rời nhau.
+- **Kinh tế (Doanh thu tích lũy):** Tổng doanh thu từ thời điểm $t=a$ đến $t=b$ khi biết tốc độ doanh thu $r(t)$ (đồng/ngày) là $\int_a^br(t)\,dt$; tính cộng khoảng cho phép cộng tổng doanh thu theo từng quý thành doanh thu cả năm.
+
+## 7. Bài tập và mở rộng
+
+Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá.
+
+**Tầng 1 – Tính toán (Computational).**
 
 1. Tính $\int_0^3\lvert x-1\rvert\,dx$ bằng hình học.
 2. Biết $\int_0^2f=3$ và $\int_0^5f=7$. Tính $\int_2^5f$ và $\int_5^22f$.
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 1</summary>
 
 1. Hai tam giác: diện tích $\tfrac12\cdot1\cdot1+\tfrac12\cdot2\cdot2=2.5$.
 2. $\int_2^5f=7-3=4$; $\int_5^22f=-2\cdot4=-8$.
 
 </details>
 
-**Trung bình.**
+**Tầng 2 – Hiểu bản chất (Conceptual).**
 
 3. Chứng minh $\dfrac12\le\int_1^2\dfrac{dx}x\le1$.
 4. Tính $\int_{-\pi}^{\pi}x^2\sin x\,dx$ và $\int_{-1}^1(x^5+3)\,dx$ không cần tính nguyên hàm.
 {: start="3"}
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 2</summary>
 
 3. Trên $[1,2]$, $\tfrac12\le\tfrac1x\le1$; dùng tính chất chặn với $b-a=1$. (Giá trị đúng $\ln2\approx0.693$.)
-4. $x^2\sin x$ lẻ nên tích phân bằng 0. $\int_{-1}^1x^5=0$, $\int_{-1}^13=6$, tổng bằng 6.
+4. $x^2\sin x$ lẻ nên tích phân bằng $0$. $\int_{-1}^1x^5=0$, $\int_{-1}^13=6$, tổng bằng $6$.
 {: start="3"}
 
 </details>
 
-**Nâng cao.**
+**Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Chứng minh $\left\lvert\int_a^bf\right\rvert\le\int_a^b\lvert f\rvert$ (giả sử $f$ và $\lvert f\rvert$ khả tích).
 6. Cho $f$ liên tục, $f\ge0$ trên $[a,b]$ và $\int_a^bf=0$. Chứng minh $f\equiv0$ trên $[a,b]$. Kết luận còn đúng nếu bỏ giả thiết liên tục không?
 {: start="5"}
 
 <details markdown="1">
-<summary>Gợi ý</summary>
+<summary>Gợi ý Tầng 3</summary>
 
-5. $-\lvert f\rvert\le f\le\lvert f\rvert$, dùng so sánh.
-6. Nếu $f(c)>0$ thì do liên tục có đoạn $[c-\delta,c+\delta]\cap[a,b]$ (độ dài $\ell>0$) trên đó $f\ge f(c)/2$; cộng khoảng và so sánh cho $\int_a^bf\ge\ell f(c)/2>0$. Bỏ liên tục thì sai: hàm bằng 1 tại một điểm và 0 ở nơi khác có tích phân 0.
+5. Ta có $-\lvert f\rvert\le f\le\lvert f\rvert$, dùng tính chất so sánh suy ra $-\int_a^b\lvert f\rvert \le \int_a^b f \le \int_a^b\lvert f\rvert$.
+6. Nếu có $c\in[a,b]$ mà $f(c)>0$ thì do liên tục có đoạn $[c-\delta,c+\delta]\cap[a,b]$ (độ dài $\ell>0$) trên đó $f\ge f(c)/2$; cộng khoảng và so sánh cho $\int_a^bf\ge\ell f(c)/2>0$ (vô lý). Bỏ liên tục thì sai: hàm bằng $1$ tại một điểm và $0$ ở nơi khác có tích phân bằng $0$.
 {: start="5"}
+
+</details>
+
+**Tầng 4 – So sánh & Phản biện (Comparative).**
+
+7. *(Tư duy phản biện)* Một bạn khẳng định: *"Nếu $\int_{-1}^1 f(x)\,dx = 0$ thì $f$ bắt buộc phải là hàm lẻ."* Nhận định này đúng hay sai? Nếu sai, hãy đưa ra phản ví dụ.
+8. *(Tư duy lựa chọn)* Sắp xếp theo mức độ rộng dần các lớp hàm trên $[a, b]$: hàm khả vi, hàm liên tục, hàm đơn điệu, hàm khả tích Riemann, hàm bị chặn. Chỉ ra ranh giới phân tách giữa từng cặp lớp hàm đó.
+{: start="7"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 4</summary>
+
+7. **Sai.** Định lý 3 chỉ nói chiều thuận ($f$ lẻ $\implies \int_{-a}^a f = 0$), không có chiều đảo. Phản ví dụ đơn giản: $f(x) = x^2 - \dfrac{1}{3}$ là hàm **chẵn**, không phải hàm lẻ, nhưng $\int_{-1}^1 \left(x^2 - \frac{1}{3}\right)dx = \frac{2}{3} - \frac{2}{3} = 0$.
+8. Hàm khả vi $\subsetneq$ hàm liên tục $\subsetneq$ hàm khả tích Riemann $\subsetneq$ hàm bị chặn (còn hàm đơn điệu nằm trong hàm khả tích Riemann nhưng không nhất thiết liên tục). Ranh giới: có hàm liên tục không khả vi ($\lvert x\rvert$); có hàm khả tích không liên tục (hàm bậc thang); có hàm bị chặn không khả tích (hàm Dirichlet).
+{: start="7"}
+
+</details>
+
+**Tầng 5 – Khám phá & Mở rộng (Exploratory).**
+
+9. *(Đọc thêm)* Tìm hiểu sơ lược sự khác biệt giữa **tích phân Riemann** (chia miền hoành độ $x$) và **tích phân Lebesgue** (chia miền giá trị $y$). Tại sao hàm Dirichlet $D(x)$ không khả tích Riemann nhưng lại khả tích Lebesgue với giá trị bằng $0$?
+{: start="9"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 5</summary>
+
+9. Tích phân Lebesgue gom các điểm $x$ có cùng mức giá trị $f(x)$ lại rồi nhân với "độ đo" (measure) của tập điểm đó. Với hàm Dirichlet trên $[0,1]$, tập các số hữu tỉ $\mathbb{Q}\cap[0,1]$ là tập đếm được nên có độ đo Lebesgue bằng $0$, còn tập số vô tỉ có độ đo bằng $1$. Do đó $\int_{[0,1]} D\,d\mu = 1\cdot 0 + 0\cdot 1 = 0$.
+{: start="9"}
 
 </details>
 
 **Bài tập bổ sung (phong cách Demidovich).**
 
-7. Tính $\displaystyle\int_{-2}^{2} \left(x^3\cos x + \sqrt{4-x^2}\right)\,dx$ dựa vào tính chất chẵn lẻ và ý nghĩa hình học.
-8. Chứng minh bất đẳng thức: $\dfrac{1}{2} \le \displaystyle\int_0^1 \frac{dx}{\sqrt{4-x^2+x^4}} \le \frac{2}{\sqrt{15}}$.
-9. Không tính tích phân, hãy so sánh $I_1=\displaystyle\int_0^1 e^{-x^2}\,dx$ và $I_2=\displaystyle\int_0^1 e^{-x^3}\,dx$.
-10. Cho $f, g$ liên tục trên $[a,b]$. Chứng minh bất đẳng thức Cauchy–Schwarz:
+10. Tính $\displaystyle\int_{-2}^{2} \left(x^3\cos x + \sqrt{4-x^2}\right)\,dx$ dựa vào tính chất chẵn lẻ và ý nghĩa hình học.
+11. Chứng minh bất đẳng thức: $\dfrac{1}{2} \le \displaystyle\int_0^1 \frac{dx}{\sqrt{4-x^2+x^4}} \le \frac{2}{\sqrt{15}}$.
+12. Không tính tích phân, hãy so sánh $I_1=\displaystyle\int_0^1 e^{-x^2}\,dx$ và $I_2=\displaystyle\int_0^1 e^{-x^3}\,dx$.
+13. Cho $f, g$ liên tục trên $[a,b]$. Chứng minh bất đẳng thức Cauchy–Schwarz:
 $$\left(\int_a^b f(x)g(x)\,dx\right)^2 \le \left(\int_a^b f(x)^2\,dx\right)\left(\int_a^b g(x)^2\,dx\right)$$
 bằng cách xét $P(t)=\displaystyle\int_a^b \big(f(x)+t\,g(x)\big)^2\,dx \ge 0$ với mọi $t\in\mathbb{R}$.
-11. Chứng minh $\displaystyle\lim_{n\to\infty}\int_0^1 \frac{x^n}{1+x}\,dx = 0$ bằng tính chất so sánh tích phân.
-12. Cho $f$ liên tục trên $\mathbb{R}$ thoả mãn $f(x)+f(1-x)=1$ với mọi $x$. Tính $\displaystyle\int_0^1 f(x)\,dx$.
-{: start="7"}
+14. Chứng minh $\displaystyle\lim_{n\to\infty}\int_0^1 \frac{x^n}{1+x}\,dx = 0$ bằng tính chất so sánh tích phân.
+15. Cho $f$ liên tục trên $\mathbb{R}$ thoả mãn $f(x)+f(1-x)=1$ với mọi $x$. Tính $\displaystyle\int_0^1 f(x)\,dx$.
+{: start="10"}
 
 <details markdown="1">
 <summary>Đáp án và gợi ý</summary>
 
-7. Hàm $x^3\cos x$ lẻ trên $[-2,2]$ nên tích phân bằng $0$; $\int_{-2}^2\sqrt{4-x^2}\,dx$ là diện tích nửa hình tròn bán kính $2$, bằng $2\pi$.
-8. Trên $[0,1]$, $0\le x^2(1-x^2)\le \dfrac{1}{4}$, suy ra $\dfrac{15}{4}\le 4-x^2+x^4\le 4$. Lấy nghịch đảo căn bậc hai rồi tích phân trên $[0,1]$ được $\dfrac{1}{2}\le I\le \dfrac{2}{\sqrt{15}}$.
-9. Trên $(0,1)$, $x^2 > x^3$ nên $e^{-x^2} < e^{-x^3}$, do đó $I_1 < I_2$.
-10. Khai triển $P(t)=At^2+2Bt+C\ge 0$ với $A=\int_a^b g^2\,dx$, $B=\int_a^b fg\,dx$, $C=\int_a^b f^2\,dx$. Nếu $A=0$ thì $g\equiv 0$ nên $B=0$; nếu $A>0$ thì biệt thức $\Delta'=B^2-AC\le 0$.
-11. Trên $[0,1]$, $0\le \dfrac{x^n}{1+x}\le x^n$, suy ra $0\le \int_0^1 \dfrac{x^n}{1+x}\,dx \le \int_0^1 x^n\,dx = \dfrac{1}{n+1}\to 0$.
-12. Đặt $I=\int_0^1 f(x)\,dx = \int_0^1 f(1-x)\,dx$. Cộng lại: $2I=\int_0^1 [f(x)+f(1-x)]\,dx = 1$, nên $I=\dfrac{1}{2}$.
-{: start="7"}
+10. Hàm $x^3\cos x$ lẻ trên $[-2,2]$ nên tích phân bằng $0$; $\int_{-2}^2\sqrt{4-x^2}\,dx$ là diện tích nửa hình tròn bán kính $2$, bằng $2\pi$.
+11. Trên $[0,1]$, $0\le x^2(1-x^2)\le \dfrac{1}{4}$, suy ra $\dfrac{15}{4}\le 4-x^2+x^4\le 4$. Lấy nghịch đảo căn bậc hai rồi tích phân trên $[0,1]$ được $\dfrac{1}{2}\le I\le \dfrac{2}{\sqrt{15}}$.
+12. Trên $(0,1)$, $x^2 > x^3$ nên $e^{-x^2} < e^{-x^3}$, do đó $I_1 < I_2$.
+13. Khai triển $P(t)=At^2+2Bt+C\ge 0$ với $A=\int_a^b g^2\,dx$, $B=\int_a^b fg\,dx$, $C=\int_a^b f^2\,dx$. Nếu $A=0$ thì $g\equiv 0$ nên $B=0$; nếu $A>0$ thì biệt thức $\Delta'=B^2-AC\le 0$.
+14. Trên $[0,1]$, $0\le \dfrac{x^n}{1+x}\le x^n$, suy ra $0\le \int_0^1 \dfrac{x^n}{1+x}\,dx \le \int_0^1 x^n\,dx = \dfrac{1}{n+1}\to 0$.
+15. Đặt $I=\int_0^1 f(x)\,dx = \int_0^1 f(1-x)\,dx$. Cộng lại: $2I=\int_0^1 [f(x)+f(1-x)]\,dx = 1$, nên $I=\dfrac{1}{2}$.
+{: start="10"}
 
 </details>
 
-## Tóm tắt
+## 8. Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\int_a^bf=\lim_{\lVert P\rVert\to0}\sum f(\xi_i)\Delta x_i$, giới hạn không phụ thuộc cách chọn điểm mẫu.
-- Hàm liên tục, hàm đơn điệu, hàm bị chặn có hữu hạn điểm gián đoạn đều khả tích. Hàm Dirichlet không khả tích.
-- Tính chất: tuyến tính, cộng khoảng, so sánh, chặn $m(b-a)\le\int\le M(b-a)$, $\lvert\int f\rvert\le\int\lvert f\rvert$.
-- Hàm lẻ trên $[-a,a]$ có tích phân 0; hàm chẵn có tích phân gấp đôi trên $[0,a]$.
-- Tích phân của vận tốc là độ dời; tích phân của tốc độ $\lvert v\rvert$ là quãng đường.
+- **Định nghĩa chuẩn xác:** $\int_a^b f(x)\,dx = \lim_{\lVert P\rVert\to 0}\sum f(\xi_i)\Delta x_i$, độc lập với cách chia và cách chọn điểm mẫu khi bước chia lớn nhất tiến về $0$.
+- **Điều kiện khả tích:** Hàm liên tục, hàm đơn điệu, hàm bị chặn có hữu hạn điểm gián đoạn đều khả tích. Hàm Dirichlet bị chặn nhưng gián đoạn dày đặc nên không khả tích Riemann.
+- **Bộ tính chất cốt lõi:** Tuyến tính, cộng khoảng, so sánh, chặn $m(b-a)\le\int_a^b f\le M(b-a)$, $\left\lvert\int_a^b f\right\rvert\le\int_a^b\lvert f\rvert$, và tính đối xứng chẵn/lẻ trên $[-a, a]$.
+- **Phân biệt thực tế:** Tích phân của vận tốc $v(t)$ là độ dời (có dấu); tích phân của tốc độ $\lvert v(t)\rvert$ là quãng đường đi được.
 </div>

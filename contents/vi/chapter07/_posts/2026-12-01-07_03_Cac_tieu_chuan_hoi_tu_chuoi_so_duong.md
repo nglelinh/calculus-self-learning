@@ -14,162 +14,267 @@ excerpt: "Tiêu chuẩn so sánh, so sánh giới hạn, tích phân, d'Alembert
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- dùng tiêu chuẩn tích phân để chứng minh chuỗi $p$ hội tụ khi và chỉ khi $p>1$, và ước lượng phần dư;
-- dùng tiêu chuẩn so sánh và so sánh giới hạn với chuỗi $p$ hoặc chuỗi hình học;
-- dùng tiêu chuẩn d'Alembert (tỉ số) và Cauchy (căn) cho chuỗi có giai thừa hoặc lũy thừa bậc $n$;
-- chọn tiêu chuẩn phù hợp cho từng dạng số hạng.
+- giải thích vì sao chuỗi số dương hội tụ khi và chỉ khi tổng riêng bị chặn trên;
+- dùng tiêu chuẩn tích phân để chứng minh chuỗi $p$ hội tụ khi và chỉ khi $p>1$, đồng thời chặn sai số phần dư $R_N$;
+- dùng tiêu chuẩn so sánh và so sánh giới hạn với hai "thước đo chuẩn" là chuỗi $p$ và chuỗi hình học;
+- dùng tiêu chuẩn d'Alembert (tỉ số) và Cauchy (căn) cho chuỗi chứa giai thừa hoặc lũy thừa bậc $n$, và hiểu rõ khi nào chúng bất phân ($\rho=1$);
+- chọn đúng tiêu chuẩn cho từng dạng số hạng và áp dụng vào điều kiện Robbins–Monro trong học máy.
 
 </div>
 
-## Vì sao cần bài này
+## 1. Bài toán mở đầu: Biết hội tụ mà không cần tính tổng
 
-Rất ít chuỗi tính được tổng chính xác như chuỗi hình học. Thường ta chỉ cần biết chuỗi có hội tụ không, rồi tính gần đúng bằng máy. Với chuỗi số dương $a_n\ge0$, tổng riêng tăng, nên theo định lý dãy đơn điệu bị chặn (bài 07_01): **chuỗi số dương hội tụ khi và chỉ khi dãy tổng riêng bị chặn trên**. Mọi tiêu chuẩn trong bài đều dựa trên nhận xét này.
+Ở bài 07_02, ta tính được tổng chính xác của chuỗi hình học và chuỗi lồng nhau. Nhưng trong thực tế, **rất ít chuỗi có công thức tổng đóng gọn**. Chẳng hạn:
+- Khi huấn luyện mô hình học máy bằng thuật toán **gradient descent ngẫu nhiên (SGD)**, các định lý hội tụ (điều kiện Robbins–Monro) đòi hỏi lịch trình tốc độ học $\eta_n > 0$ phải thỏa mãn đồng thời:
 
-## Tiêu chuẩn tích phân
+  $$\sum_{n=1}^\infty \eta_n = \infty \qquad \text{và} \qquad \sum_{n=1}^\infty \eta_n^2 < \infty.$$
 
-<div class="textbook-theorem" markdown="1">
-**Định lý 1 (Tiêu chuẩn tích phân).** Cho $f$ liên tục, dương, giảm trên $[1,\infty)$ và $a_n=f(n)$. Khi đó $\sum a_n$ và $\int_1^\infty f(x)\,dx$ cùng hội tụ hoặc cùng phân kỳ. Khi hội tụ, phần dư $R_N=\sum_{n>N}a_n$ thoả
+  Nếu chọn $\eta_n = \dfrac{1}{n}$, hoặc $\eta_n = \dfrac{1}{\sqrt{n}}$, hoặc $\eta_n = \dfrac{1}{n\ln n}$, làm sao kiểm tra nhanh điều kiện trên mà không cần tính ra giá trị tổng?
+- Hoặc khi cần tính gần đúng $\sum_{n=1}^\infty \dfrac{1}{n^3}$ với sai số nhỏ hơn $10^{-3}$, ta cần cộng bao nhiêu số hạng đầu tiên?
 
-$$\int_{N+1}^\infty f(x)\,dx\le R_N\le\int_N^\infty f(x)\,dx .$$
+Với chuỗi số dương ($a_n \ge 0$), dãy tổng riêng $S_N = a_1 + \dots + a_N$ luôn **tăng**. Nhờ Định lý dãy đơn điệu bị chặn (bài 07_01), câu hỏi "chuỗi có hội tụ không?" rút gọn thành một câu hỏi duy nhất: **dãy tổng riêng $(S_N)$ có bị chặn trên hay không?** Mọi tiêu chuẩn trong bài đều là những cách khéo léo để trả lời câu hỏi đó.
 
-</div>
+## 2. Trực giác hình học: Ba cách kiểm tra "có trần chặn trên"
 
-<div class="textbook-proof" markdown="1">
-**Chứng minh.** Vì $f$ giảm, trên $[n,n+1]$ ta có $f(n+1)\le f(x)\le f(n)$. Tích phân: $a_{n+1}\le\int_n^{n+1}f\le a_n$. Cộng từ $n=1$ đến $N-1$: $S_N-a_1\le\int_1^Nf\le S_{N-1}$. Nếu tích phân hội tụ, $S_N\le a_1+\int_1^\infty f$ bị chặn; nếu tích phân phân kỳ, $S_{N-1}\ge\int_1^Nf\to\infty$. Ước lượng phần dư làm tương tự trên $[N,\infty)$.
-</div>
+Để biết một cầu thang đi lên vô hạn bước ($S_N$) có chạm trần hữu hạn hay không, ta có ba trực giác hình học tự nhiên:
 
-<div class="textbook-theorem" markdown="1">
-**Hệ quả (Chuỗi $p$).** $\displaystyle\sum_{n=1}^\infty\frac1{n^p}$ hội tụ khi và chỉ khi $p>1$ (so với $\int_1^\infty x^{-p}\,dx$, bài 05_05).
-</div>
+1. **So với diện tích dưới đường cong (Tiêu chuẩn tích phân):** Xem mỗi số hạng $a_n = f(n)$ là diện tích một hình chữ nhật rộng $1$, cao $f(n)$. Nếu $f(x)$ là hàm dương và giảm, các hình chữ nhật này kẹp sát lấy đồ thị $y = f(x)$ — nên tổng các bậc thang $\sum f(n)$ và diện tích liên tục $\int_1^\infty f(x)\,dx$ buộc phải **cùng hữu hạn hoặc cùng vô hạn**.
+2. **Đo bằng thước chuẩn (Tiêu chuẩn so sánh):** Nếu chuỗi của bạn nhỏ hơn một chuỗi đã biết hội tụ (như $\sum \tfrac{1}{n^2}$ hay $\sum r^n$), tổng riêng của nó không thể vượt trần. Ở xa vô cùng, chỉ cần giữ lại số hạng "trội nhất" ở tử và mẫu là đủ đoán hành vi chuỗi.
+3. **Kiểm tra độ co theo cấp số nhân (Tỉ số & Căn):** Nếu từ một lúc nào đó, số hạng sau chỉ bằng khoảng $\rho < 1$ lần số hạng trước ($a_{n+1} \approx \rho a_n$), thì phần đuôi chuỗi co lại nhanh như một chuỗi hình học công bội $\rho$, chắc chắn bị chặn!
 
-Tiêu chuẩn tích phân cũng giải thích vì sao $\sum_{n\le N}\tfrac1n\approx\ln N$. Một kết quả nổi tiếng (Euler): $\sum\tfrac1{n^2}=\tfrac{\pi^2}6\approx1.645$; ta sẽ thấy lý do ở chương 8.
-
-## So sánh
-
-<div class="textbook-theorem" markdown="1">
-**Định lý 2 (So sánh).** Nếu $0\le a_n\le b_n$ với mọi $n$ đủ lớn: $\sum b_n$ hội tụ thì $\sum a_n$ hội tụ; $\sum a_n$ phân kỳ thì $\sum b_n$ phân kỳ.
-
-**Định lý 3 (So sánh giới hạn).** Nếu $a_n,b_n>0$ và $\dfrac{a_n}{b_n}\to L\in(0,\infty)$ thì hai chuỗi cùng hội tụ hoặc cùng phân kỳ.
-</div>
-
-Chứng minh như với tích phân suy rộng (bài 05_05): tổng riêng của $\sum a_n$ bị chặn bởi tổng của $\sum b_n$. Mẹo: giữ lại số hạng "trội" ở tử và mẫu để đoán chuỗi so sánh.
+## 3. Khám phá quy luật: Thí nghiệm số với ba chuỗi tiêu biểu
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.**
+**Thí nghiệm 1.** Quan sát tổng riêng $S_N$ và tỉ số liên tiếp $\dfrac{a_{n+1}}{a_n}$ của ba chuỗi số dương:
+- Chuỗi 1: $\sum \dfrac{1}{n}$ (chuỗi điều hoà, $p=1$)
+- Chuỗi 2: $\sum \dfrac{1}{n^2}$ (chuỗi $p=2$)
+- Chuỗi 3: $\sum \dfrac{2^n}{n!}$
 
-- $\sum\dfrac1{n^2+1}$ hội tụ: $\dfrac1{n^2+1}<\dfrac1{n^2}$.
-- $\sum\dfrac1{\sqrt n}$ phân kỳ: chuỗi $p$ với $p=\tfrac12$.
-- $\sum\dfrac{2n+3}{n^3-n+5}$ hội tụ: so sánh giới hạn với $\dfrac{2n}{n^3}=\dfrac2{n^2}$, tỉ số dần về 1.
-- $\sum\dfrac{\ln n}{n^2}$ hội tụ: với $n$ lớn, $\ln n\le\sqrt n$, nên số hạng $\le\dfrac1{n^{3/2}}$.
+| $N$ | $S_N$ của $\sum \frac{1}{n}$ | $S_N$ của $\sum \frac{1}{n^2}$ | $S_N$ của $\sum \frac{2^n}{n!}$ | Tỉ số $\frac{a_{N+1}}{a_N}$ (Chuỗi 2) | Tỉ số $\frac{a_{N+1}}{a_N}$ (Chuỗi 3) |
+|---|---|---|---|---|---|
+| $1$ | $1.0000$ | $1.0000$ | $2.0000$ | $0.2500$ | $1.0000$ |
+| $5$ | $2.2833$ | $1.4636$ | $6.2667$ | $0.6944$ | $0.3333$ |
+| $10$ | $2.9290$ | $1.5498$ | $6.3889$ | $0.8264$ | $0.1818$ |
+| $50$ | $4.4992$ | $1.6251$ | $6.3891$ | $0.9612$ | $0.0392$ |
+| $100$ | $5.1874$ | $1.6350$ | $6.3891$ | $0.9803$ | $0.0198$ |
+
+Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
+1. Chuỗi 2 ($\sum 1/n^2$) và Chuỗi 3 ($\sum 2^n/n!$) hội tụ, nhưng tốc độ "đứng yên" của tổng riêng khác nhau thế nào?
+2. Tỉ số $\dfrac{a_{N+1}}{a_N}$ của Chuỗi 3 tiến về đâu? Còn của Chuỗi 2 tiến về đâu?
+3. Với Chuỗi 1 ($\sum 1/n$), tỉ số $\dfrac{a_{N+1}}{a_N} = \dfrac{N}{N+1}$ cũng tiến về $1$ giống hệt Chuỗi 2! Vậy chỉ nhìn giới hạn của tỉ số có phân biệt được hội tụ và phân kỳ cho họ $\sum 1/n^p$ không?
+4. Trong bảng, Chuỗi 2 còn thiếu khoảng bao nhiêu so với giới hạn đúng $\pi^2/6 \approx 1.64493$ tại $N = 100$? Làm sao ước lượng phần dư đó?
+
+<details markdown="1">
+<summary>Gợi ý phân tích thí nghiệm</summary>
+
+1. Chuỗi 3 gần như đạt giới hạn ($e^2 - 1 \approx 6.389056$) ngay từ $N = 10$; trong khi Chuỗi 2 mới đạt $1.6350$ ở $N = 100$ (vẫn còn cách $\pi^2/6 \approx 1.6449$ khoảng $0.01$).
+2. Chuỗi 3: $\dfrac{2}{N+1} \to 0$. Chuỗi 2: $\left(\dfrac{N}{N+1}\right)^2 \to 1$.
+3. **Không!** Mọi chuỗi $p$ ($\sum 1/n^p$) đều có $\lim \dfrac{a_{n+1}}{a_n} = 1$, dù $p=1$ phân kỳ còn $p=2$ hội tụ. Tỉ số $\rho = 1$ là vùng "mù" của tiêu chuẩn d'Alembert.
+4. Sai số tại $N=100$ là $R_{100} \approx 0.00995 \approx \dfrac{1}{100} = \int_{100}^\infty \dfrac{dx}{x^2}$. Tiêu chuẩn tích phân cho phép chặn phần dư chính xác!
+
+</details>
 </div>
 
-## Tiêu chuẩn d'Alembert và Cauchy
+## 4. Định nghĩa và các định lý chuẩn xác
+
+### Tiêu chuẩn tích phân và chuỗi $p$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 4 (D'Alembert, tỉ số).** Cho $a_n>0$ và $\dfrac{a_{n+1}}{a_n}\to\rho$. Nếu $\rho<1$ chuỗi hội tụ; nếu $\rho>1$ chuỗi phân kỳ; nếu $\rho=1$ chưa kết luận được.
+**Định lý 1 (Tiêu chuẩn tích phân).** Cho $f$ liên tục, dương, giảm trên $[1,\infty)$ và $a_n=f(n)$. Khi đó $\sum_{n=1}^\infty a_n$ và $\int_1^\infty f(x)\,dx$ cùng hội tụ hoặc cùng phân kỳ. Khi hội tụ, phần dư $R_N=\sum_{n>N}a_n$ thỏa mãn:
 
-**Định lý 5 (Cauchy, căn).** Cho $a_n\ge0$ và $\sqrt[n]{a_n}\to\rho$. Kết luận như trên.
+$$\int_{N+1}^\infty f(x)\,dx\le R_N\le\int_N^\infty f(x)\,dx.$$
+
 </div>
 
-<div class="textbook-proof" markdown="1">
-**Chứng minh (định lý 4, trường hợp $\rho<1$).** Chọn $q$ với $\rho<q<1$. Có $N$ để $\dfrac{a_{n+1}}{a_n}<q$ với $n\ge N$, nên $a_{N+k}<a_Nq^k$. Chuỗi $\sum a_Nq^k$ là chuỗi hình học hội tụ; dùng so sánh. Nếu $\rho>1$ thì $a_n$ tăng từ một chỉ số nào đó, không dần về 0.
+<div class="textbook-theorem" markdown="1">
+**Hệ quả (Chuỗi $p$).** $\displaystyle\sum_{n=1}^\infty\frac{1}{n^p}$ hội tụ khi và chỉ khi $p>1$ (so với $\int_1^\infty x^{-p}\,dx$, bài 05_05).
 </div>
 
-Với chuỗi $p$, $\tfrac{a_{n+1}}{a_n}=\left(\tfrac n{n+1}\right)^p\to1$ với mọi $p$: tiêu chuẩn tỉ số không phân biệt được $p>1$ và $p\le1$.
+Tiêu chuẩn tích phân cũng giải thích vì sao $\sum_{n\le N}\tfrac{1}{n}\approx\ln N$. Một kết quả nổi tiếng của Euler cho biết $\sum_{n=1}^\infty\tfrac{1}{n^2}=\tfrac{\pi^2}{6}\approx 1.645$ (ta sẽ thấy cách chứng minh ở chương 8).
 
-<div class="textbook-example" markdown="1">
-**Ví dụ 2.**
+### Tiêu chuẩn so sánh
 
-- $\sum\dfrac{2^n}{n!}$: $\dfrac{a_{n+1}}{a_n}=\dfrac2{n+1}\to0$, hội tụ (tổng bằng $e^2-1$, chương 8).
-- $\sum\dfrac{n!}{n^n}$: $\dfrac{a_{n+1}}{a_n}=\left(\dfrac n{n+1}\right)^n\to\dfrac1e<1$, hội tụ.
-- $\sum\left(\dfrac n{2n+1}\right)^n$: $\sqrt[n]{a_n}=\dfrac n{2n+1}\to\dfrac12$, hội tụ.
+<div class="textbook-theorem" markdown="1">
+**Định lý 2 (So sánh trực tiếp).** Giả sử $0\le a_n\le b_n$ với mọi $n$ đủ lớn: nếu $\sum b_n$ hội tụ thì $\sum a_n$ hội tụ; nếu $\sum a_n$ phân kỳ thì $\sum b_n$ phân kỳ.
+
+**Định lý 3 (So sánh giới hạn).** Nếu $a_n,b_n>0$ và $\lim_{n\to\infty}\dfrac{a_n}{b_n} = L\in(0,\infty)$ thì hai chuỗi $\sum a_n$ và $\sum b_n$ cùng hội tụ hoặc cùng phân kỳ.
+</div>
+
+### Tiêu chuẩn d'Alembert và Cauchy
+
+<div class="textbook-theorem" markdown="1">
+**Định lý 4 (D'Alembert – Tiêu chuẩn tỉ số).** Cho $a_n>0$ và $\lim_{n\to\infty}\dfrac{a_{n+1}}{a_n} = \rho$. Nếu $\rho<1$ chuỗi hội tụ; nếu $\rho>1$ chuỗi phân kỳ; nếu $\rho=1$ chưa kết luận được.
+
+**Định lý 5 (Cauchy – Tiêu chuẩn căn).** Cho $a_n\ge 0$ và $\lim_{n\to\infty}\sqrt[n]{a_n} = \rho$. Kết luận hoàn toàn tương tự: $\rho<1$ hội tụ, $\rho>1$ phân kỳ, $\rho=1$ chưa kết luận được.
 </div>
 
 <div class="content-box insight-box textbook-block" markdown="1">
-**Chọn tiêu chuẩn.**
+**Chiến lược chọn tiêu chuẩn nhanh.**
 
-1. Số hạng không dần về 0? Phân kỳ ngay.
-2. Phân thức của lũy thừa $n$ (có căn, có $\ln$)? So sánh hoặc so sánh giới hạn với chuỗi $p$.
-3. Có $n!$, $a^n$, $n^n$? Tiêu chuẩn tỉ số.
-4. Cả số hạng là lũy thừa bậc $n$? Tiêu chuẩn căn.
-5. Số hạng là $f(n)$ với $f$ dễ lấy tích phân (như $\tfrac1{n\ln n}$)? Tiêu chuẩn tích phân.
+1. Số hạng $a_n$ không dần về $0$? **Phân kỳ ngay** (Điều kiện cần, bài 07_02).
+2. Phân thức của lũy thừa $n$ (có căn, có $\ln$)? **So sánh** hoặc **so sánh giới hạn** với chuỗi $p$ (giữ lại số hạng trội nhất ở tử và mẫu).
+3. Có giai thừa $n!$, lũy thừa $a^n$, hoặc $n^n$? **Tiêu chuẩn tỉ số (d'Alembert)**.
+4. Toàn bộ số hạng là lũy thừa bậc $n$, dạng $(u_n)^n$? **Tiêu chuẩn căn (Cauchy)**.
+5. Số hạng là $f(n)$ với $f$ dương, giảm và dễ lấy tích phân (như $\tfrac{1}{n\ln n}$)? **Tiêu chuẩn tích phân**.
+</div>
+
+## 5. Chứng minh và bản chất toán học: Tại sao lại thế?
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh Định lý 1 (Tiêu chuẩn tích phân).** Vì $f$ giảm trên $[n, n+1]$, ta luôn có $f(n+1)\le f(x)\le f(n)$. Lấy tích phân trên $[n, n+1]$ thu được:
+
+$$a_{n+1}\le\int_n^{n+1}f(x)\,dx\le a_n.$$
+
+Cộng bất đẳng thức này từ $n=1$ đến $N-1$ cho ta hai vế kẹp tổng riêng:
+
+$$S_N-a_1\le\int_1^N f(x)\,dx\le S_{N-1}.$$
+
+Nếu $\int_1^\infty f$ hội tụ thì $S_N\le a_1+\int_1^\infty f$ bị chặn trên nên $\sum a_n$ hội tụ. Nếu tích phân phân kỳ ra $\infty$ thì $S_{N-1}\ge\int_1^N f\to\infty$ nên chuỗi phân kỳ. Ước lượng phần dư $R_N = \sum_{n=N+1}^\infty a_n$ làm hoàn toàn tương tự bằng cách cộng trên $[N, \infty)$.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Chứng minh Định lý 4 (D'Alembert, trường hợp $\rho<1$ và $\rho>1$).**
+- Khi $\rho<1$: chọn một số $q$ nằm giữa $\rho$ và $1$ ($\rho<q<1$). Theo định nghĩa giới hạn, tồn tại chỉ số $N$ để $\dfrac{a_{n+1}}{a_n}<q$ với mọi $n\ge N$. Nhân liên tiếp ta được $a_{N+k}<a_N q^k$ với mọi $k \ge 0$. Chuỗi $\sum_{k=0}^\infty a_N q^k$ là chuỗi hình học hội tụ (vì $0 < q < 1$), nên $\sum a_n$ hội tụ theo tiêu chuẩn so sánh.
+- Khi $\rho>1$: từ một chỉ số $N$ trở đi $\dfrac{a_{n+1}}{a_n} > 1$, nên dãy $(a_n)$ tăng ngặt và $a_n > a_N > 0$, không thể dần về $0$. Chuỗi phân kỳ theo điều kiện cần.
+</div>
+
+**Điểm tinh tế cần nhớ ("Tại sao $\rho = 1$ lại bất phân?"):**
+Cả tiêu chuẩn d'Alembert và Cauchy thực chất đều đang **so sánh ngầm chuỗi $\sum a_n$ với một chuỗi hình học $\sum q^n$**. Chúng cực kỳ mạnh khi số hạng giảm (hoặc tăng) ở cấp độ hàm mũ/giai thừa, nhưng lại quá "thô" đối với cấp độ đa thức $1/n^p$:
+
+$$\frac{a_{n+1}}{a_n} = \left(\frac{n}{n+1}\right)^p \to 1 \quad \text{với mọi } p \in \mathbb{R}!$$
+
+Vì vậy, khi gặp $\rho = 1$, ta phải chuyển sang tiêu chuẩn so sánh với chuỗi $p$, tiêu chuẩn tích phân, hoặc tiêu chuẩn tinh hơn (như tiêu chuẩn Raabe ở cuối bài).
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 1 (Áp dụng so sánh và so sánh giới hạn).**
+
+- $\sum\dfrac{1}{n^2+1}$ hội tụ: vì $\dfrac{1}{n^2+1}<\dfrac{1}{n^2}$ (chuỗi $p=2$).
+- $\sum\dfrac{1}{\sqrt{n}}$ phân kỳ: chuỗi $p$ với $p=\tfrac{1}{2}\le 1$.
+- $\sum\dfrac{2n+3}{n^3-n+5}$ hội tụ: giữ số hạng trội ở tử ($2n$) và mẫu ($n^3$), dùng so sánh giới hạn với $b_n = \dfrac{2n}{n^3}=\dfrac{2}{n^2}$, tỉ số $\dfrac{a_n}{b_n}\to 1\in(0,\infty)$.
+- $\sum\dfrac{\ln n}{n^2}$ hội tụ: với $n$ đủ lớn, $\ln n\le\sqrt{n}$ (vì $\tfrac{\ln n}{\sqrt{n}}\to 0$), nên $\dfrac{\ln n}{n^2}\le\dfrac{1}{n^{3/2}}$ (chuỗi $p=\tfrac{3}{2}>1$).
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ 2 (Áp dụng d'Alembert và Cauchy).**
+
+- $\sum\dfrac{2^n}{n!}$: $\dfrac{a_{n+1}}{a_n}=\dfrac{2}{n+1}\to 0 < 1$, hội tụ (tổng bằng $e^2-1$, chương 8).
+- $\sum\dfrac{n!}{n^n}$: $\dfrac{a_{n+1}}{a_n}=\dfrac{(n+1)!}{(n+1)^{n+1}}\cdot\dfrac{n^n}{n!}=\left(\dfrac{n}{n+1}\right)^n\to\dfrac{1}{e}<1$, hội tụ.
+- $\sum\left(\dfrac{n}{2n+1}\right)^n$: $\sqrt[n]{a_n}=\dfrac{n}{2n+1}\to\dfrac{1}{2}<1$, hội tụ.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter07/series-tests.html" title="Các tiêu chuẩn hội tụ" description="Tổng riêng, tỉ số, căn bậc n và so sánh với 1/nᵖ." height="700px" %}
 
-## Ứng dụng
+## 6. Ứng dụng
 
-**Học máy: điều kiện Robbins–Monro.** Gradient descent ngẫu nhiên hội tụ (dưới các giả thiết thích hợp) khi tốc độ học thoả $\sum\eta_n=\infty$ và $\sum\eta_n^2<\infty$. Lịch $\eta_n=\tfrac1n$ thoả cả hai (chuỗi điều hoà phân kỳ, $\sum\tfrac1{n^2}$ hội tụ). Lịch $\eta_n=\tfrac1{\sqrt n}$ không thoả điều kiện thứ hai; tốc độ học hằng số không thoả điều kiện thứ hai.
+### Nhóm A – Học máy và Thuật toán xác suất
 
-**Tính toán: ước lượng sai số.** Cần bao nhiêu số hạng để $\sum\tfrac1{n^3}$ có sai số dưới $10^{-3}$? Theo định lý 1, $R_N\le\int_N^\infty\tfrac{dx}{x^3}=\tfrac1{2N^2}<10^{-3}$ khi $N\ge23$.
+- **Học máy: Điều kiện Robbins–Monro cho SGD.** Quay lại bài toán mở đầu: gradient descent ngẫu nhiên hội tụ (dưới các giả thiết thích hợp về hàm mất mát) khi lịch trình tốc độ học $(\eta_n)$ thỏa $\sum\eta_n=\infty$ (để thuật toán đi đủ xa tới cực tiểu) và $\sum\eta_n^2<\infty$ (để nhiễu ngẫu nhiên tắt dần).
+  - Lịch $\eta_n=\tfrac{1}{n}$ thỏa cả hai: $\sum \tfrac{1}{n} = \infty$ (chuỗi điều hoà) và $\sum \tfrac{1}{n^2} < \infty$ (chuỗi $p=2$).
+  - Lịch $\eta_n=\tfrac{1}{\sqrt{n}}$ không thỏa điều kiện thứ hai ($\sum \tfrac{1}{n} = \infty$).
+  - Tốc độ học hằng số $\eta_n = c > 0$ cũng không thỏa điều kiện thứ hai (hạt sẽ dao động mãi quanh đáy chứ không dừng hẳn).
+- **Tin học: Kỳ vọng số bước thuật toán.** Một thuật toán ngẫu nhiên dừng ở bước $k$ với xác suất $2^{-k}$. Số bước trung bình là $\sum_{k=1}^\infty \tfrac{k}{2^k}$, hội tụ theo tiêu chuẩn tỉ số ($\rho=\tfrac{1}{2}<1$), và có tổng đúng bằng $2$ (bài tập 6 bài 07_02).
 
-**Tin học: kỳ vọng số bước.** Một thuật toán ngẫu nhiên dừng ở bước $k$ với xác suất $2^{-k}$. Số bước trung bình $\sum\tfrac k{2^k}$ hội tụ theo tiêu chuẩn tỉ số ($\rho=\tfrac12$), và bằng 2 (bài tập 6 bài 07_02).
+### Nhóm B – Tính toán số (Kiểm soát sai số cắt cụt)
 
-## Bài tập
+- **Ước lượng sai số khi tính tổng vô hạn:** Cần cộng tối thiểu bao nhiêu số hạng để $\sum_{n=1}^\infty \tfrac{1}{n^3}$ có sai số nhỏ hơn $10^{-3}$?
+  Theo Định lý 1 với $f(x) = x^{-3}$:
 
-**Cơ bản.**
+  $$R_N \le \int_N^\infty \frac{dx}{x^3} = \left[-\frac{1}{2x^2}\right]_N^\infty = \frac{1}{2N^2}.$$
 
-1. Xét hội tụ: $\sum\dfrac1{n^3+n}$, $\sum\dfrac1{2n-1}$.
+  Để $\dfrac{1}{2N^2} < 10^{-3} \iff N^2 > 500 \implies N \ge 23$. Chỉ cần cộng $23$ số hạng đầu, ta chắc chắn sai số dưới $10^{-3}$.
+
+## 7. Bài tập và mở rộng
+
+Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm phần bài tập bổ sung và góc bài tập nâng cao từ Demidovich.
+
+**Tầng 1 – Tính toán (Computational).**
+
+1. Xét hội tụ: $\sum\dfrac{1}{n^3+n}$, $\sum\dfrac{1}{2n-1}$.
 2. Xét hội tụ: $\sum\dfrac{n^2}{3^n}$, $\sum\dfrac{(2n)!}{(n!)^2}$.
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 1</summary>
 
-1. Hội tụ (so với $\tfrac1{n^3}$); phân kỳ (so sánh giới hạn với $\tfrac1n$).
-2. Tỉ số $\to\tfrac13$: hội tụ. Tỉ số $\dfrac{(2n+2)(2n+1)}{(n+1)^2}\to4$: phân kỳ.
+1. Hội tụ (so với $\tfrac{1}{n^3}$); phân kỳ (so sánh giới hạn với $\tfrac{1}{n}$).
+2. Tỉ số $\to\tfrac{1}{3}<1$: hội tụ. Tỉ số $\dfrac{(2n+2)(2n+1)}{(n+1)^2}\to 4>1$: phân kỳ.
 
 </details>
 
-**Trung bình.**
+**Tầng 2 – Hiểu bản chất (Conceptual).**
 
-3. Xét hội tụ: $\sum_{n\ge2}\dfrac1{n\ln n}$ và $\sum_{n\ge2}\dfrac1{n(\ln n)^2}$.
+3. Xét hội tụ: $\sum_{n\ge 2}\dfrac{1}{n\ln n}$ và $\sum_{n\ge 2}\dfrac{1}{n(\ln n)^2}$.
 4. Với $k$ cố định, chứng minh $\sum\dfrac{n^k}{e^n}$ hội tụ.
 {: start="3"}
 
 <details markdown="1">
-<summary>Đáp án</summary>
+<summary>Đáp án Tầng 2</summary>
 
-3. Tiêu chuẩn tích phân: $\int\tfrac{dx}{x\ln x}=\ln\ln x\to\infty$, phân kỳ; $\int\tfrac{dx}{x(\ln x)^2}=-\tfrac1{\ln x}$ hội tụ, nên chuỗi hội tụ.
-4. Tỉ số $\left(\tfrac{n+1}n\right)^k\tfrac1e\to\tfrac1e<1$.
+3. Tiêu chuẩn tích phân: $\int_2^\infty\tfrac{dx}{x\ln x}=\ln\ln x\big\vert _2^\infty=\infty$, phân kỳ; $\int_2^\infty\tfrac{dx}{x(\ln x)^2}=-\tfrac{1}{\ln x}\big\vert _2^\infty=\tfrac{1}{\ln 2}$ hội tụ, nên chuỗi hội tụ.
+4. Tỉ số $\left(\tfrac{n+1}{n}\right)^k\tfrac{1}{e}\to\tfrac{1}{e}<1$, hội tụ theo d'Alembert.
 {: start="3"}
 
 </details>
 
-**Nâng cao.**
+**Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Dùng tiêu chuẩn tích phân để chứng minh $1.6\le\sum_{n=1}^\infty\tfrac1{n^2}\le1.7$ chỉ từ 3 số hạng đầu.
-6. Chứng minh $\ln(N+1)\le\sum_{n=1}^N\tfrac1n\le1+\ln N$.
+5. Dùng tiêu chuẩn tích phân để chứng minh $1.6\le\sum_{n=1}^\infty\tfrac{1}{n^2}\le 1.7$ chỉ từ $3$ số hạng đầu.
+6. Chứng minh $\ln(N+1)\le\sum_{n=1}^N\tfrac{1}{n}\le 1+\ln N$.
 {: start="5"}
 
 <details markdown="1">
-<summary>Gợi ý</summary>
+<summary>Gợi ý Tầng 3</summary>
 
-5. $S_3=1+\tfrac14+\tfrac19\approx1.3611$. Phần dư $\int_4^\infty\tfrac{dx}{x^2}=\tfrac14\le R_3\le\int_3^\infty\tfrac{dx}{x^2}=\tfrac13$. Tổng nằm trong $[1.611,\ 1.695]$.
-6. Từ chứng minh định lý 1 với $f=\tfrac1x$: $\int_1^{N+1}\tfrac{dx}x\le S_N\le1+\int_1^N\tfrac{dx}x$.
+5. $S_3=1+\tfrac{1}{4}+\tfrac{1}{9}\approx 1.3611$. Phần dư $\int_4^\infty\tfrac{dx}{x^2}=\tfrac{1}{4}\le R_3\le\int_3^\infty\tfrac{dx}{x^2}=\tfrac{1}{3}$. Tổng nằm trong $[1.611,\ 1.695]$.
+6. Từ chứng minh Định lý 1 với $f=\tfrac{1}{x}$: $\int_1^{N+1}\tfrac{dx}{x}\le S_N\le 1+\int_1^N\tfrac{dx}{x}$.
 {: start="5"}
 
 </details>
 
+**Tầng 4 – So sánh & Phản biện (Comparative).**
+
+7. *(Tư duy lựa chọn)* Hãy nêu tiêu chuẩn phù hợp nhất (không cần tính hết) cho từng chuỗi: (a) $\sum \dfrac{n^3+1}{n^5+2n}$; (b) $\sum \dfrac{3^n n!}{n^n}$; (c) $\sum \left(\dfrac{2n+1}{3n+2}\right)^n$; (d) $\sum \dfrac{\arctan n}{n^2}$.
+8. *(Tư duy phản biện)* Một bạn phát biểu: "Nếu $\dfrac{a_{n+1}}{a_n} < 1$ với mọi $n \ge 1$ thì chuỗi số dương $\sum a_n$ chắc chắn hội tụ." Khẳng định này đúng hay sai? Hãy giải thích rõ sự khác biệt giữa $\dfrac{a_{n+1}}{a_n} < 1$ và $\lim_{n\to\infty}\dfrac{a_{n+1}}{a_n} = \rho < 1$.
+{: start="7"}
+
+<details markdown="1">
+<summary>Gợi ý Tầng 4</summary>
+
+7. (a) So sánh giới hạn với $1/n^2$ (hội tụ); (b) D'Alembert tỉ số ($\rho = 3/e > 1$, phân kỳ); (c) Cauchy căn ($\rho = 2/3 < 1$, hội tụ); (d) So sánh trực tiếp $\dfrac{\arctan n}{n^2} < \dfrac{\pi/2}{n^2}$ (hội tụ).
+8. **Sai!** Chuỗi điều hoà $a_n = \dfrac{1}{n}$ có $\dfrac{a_{n+1}}{a_n} = \dfrac{n}{n+1} < 1$ với mọi $n$, nhưng vẫn phân kỳ. Điều kiện $\lim \dfrac{a_{n+1}}{a_n} = \rho < 1$ buộc tỉ số bị chặn tách khỏi $1$ (nhỏ hơn một số $q < 1$ cố định), còn chỉ nhỏ hơn $1$ thì tỉ số có thể tiến sát $1$ quá nhanh khiến chuỗi không co kịp.
+{: start="7"}
+
+</details>
+
+**Tầng 5 – Khám phá & Mở rộng (Exploratory).**
+
+9. *(Đọc thêm)* Liệu có tồn tại một ranh giới sắc nét cuối cùng giữa hội tụ và phân kỳ không? Hãy thử dãy các chuỗi:
+{: start="9"}
+
+   $$\sum \frac{1}{n}, \quad \sum \frac{1}{n\ln n}, \quad \sum \frac{1}{n\ln n \ln(\ln n)}, \quad \sum \frac{1}{n\ln n \ln(\ln n)\ln(\ln\ln n)}, \dots$$
+
+   Dùng tiêu chuẩn tích phân, chứng minh mọi chuỗi trong thang logarit trên đều **phân kỳ** (ngày càng chậm hơn), nhưng nếu nâng lũy thừa nhân tử cuối cùng lên $1 + \varepsilon$ ($\varepsilon > 0$ nhỏ tùy ý) thì lại **hội tụ**! Không có "chuỗi phân kỳ chậm nhất" hay "chuỗi hội tụ chậm nhất".
+{: start="9"}
+
 **Bài tập bổ sung (phong cách Demidovich).**
 
-7. Xét hội tụ bằng tiêu chuẩn so sánh giới hạn: $\displaystyle\sum_{n=1}^\infty \sin\frac{1}{n^2}$ và $\displaystyle\sum_{n=1}^\infty \frac{\sqrt{n+1}-\sqrt{n}}{n}$.
-8. Xét hội tụ bằng tiêu chuẩn căn Cauchy: $\displaystyle\sum_{n=1}^\infty \left(\frac{n}{2n+1}\right)^n$ và $\displaystyle\sum_{n=1}^\infty \left(1+\frac{1}{n}\right)^{-n^2}$.
-9. Xét sự hội tụ của chuỗi $\displaystyle\sum_{n=1}^\infty \frac{n!}{n^n}$ bằng tiêu chuẩn D'Alembert.
-10. Tìm điều kiện của $p\in\mathbb{R}$ để chuỗi $\displaystyle\sum_{n=3}^\infty \frac{1}{n\ln n(\ln\ln n)^p}$ hội tụ.
-11. Xét sự hội tụ của chuỗi $\displaystyle\sum_{n=1}^\infty \frac{1\cdot 3\cdot 5\cdots(2n-1)}{2\cdot 4\cdot 6\cdots(2n)}\cdot\frac{1}{2n+1}$.
-12. Cho $\sum a_n$ ($a_n>0$) hội tụ. Chứng minh $\displaystyle\sum \frac{a_n}{1+a_n}$ và $\displaystyle\sum \frac{\sqrt{a_n}}{n}$ cũng hội tụ.
-{: start="7"}
+10. Xét hội tụ bằng tiêu chuẩn so sánh giới hạn: $\displaystyle\sum_{n=1}^\infty \sin\frac{1}{n^2}$ và $\displaystyle\sum_{n=1}^\infty \frac{\sqrt{n+1}-\sqrt{n}}{n}$.
+11. Xét hội tụ bằng tiêu chuẩn căn Cauchy: $\displaystyle\sum_{n=1}^\infty \left(\frac{n}{2n+1}\right)^n$ và $\displaystyle\sum_{n=1}^\infty \left(1+\frac{1}{n}\right)^{-n^2}$.
+12. Xét sự hội tụ của chuỗi $\displaystyle\sum_{n=1}^\infty \frac{n!}{n^n}$ bằng tiêu chuẩn D'Alembert.
+13. Tìm điều kiện của $p\in\mathbb{R}$ để chuỗi $\displaystyle\sum_{n=3}^\infty \frac{1}{n\ln n(\ln\ln n)^p}$ hội tụ.
+14. Xét sự hội tụ của chuỗi $\displaystyle\sum_{n=1}^\infty \frac{1\cdot 3\cdot 5\cdots(2n-1)}{2\cdot 4\cdot 6\cdots(2n)}\cdot\frac{1}{2n+1}$.
+15. Cho $\sum a_n$ ($a_n>0$) hội tụ. Chứng minh $\displaystyle\sum \frac{a_n}{1+a_n}$ và $\displaystyle\sum \frac{\sqrt{a_n}}{n}$ cũng hội tụ.
+{: start="10"}
 
 <details markdown="1">
 <summary>Đáp án và gợi ý</summary>
 
-7. (a) $\sin(1/n^2)\sim 1/n^2$, hội tụ. (b) $\dfrac{\sqrt{n+1}-\sqrt{n}}{n}=\dfrac{1}{n(\sqrt{n+1}+\sqrt{n})}\sim \dfrac{1}{2n^{3/2}}$, hội tụ.
-8. (a) $\sqrt[n]{a_n}=\dfrac{n}{2n+1}\to \dfrac{1}{2}<1$, hội tụ. (b) $\sqrt[n]{a_n}=\left(1+\dfrac{1}{n}\right)^{-n}\to e^{-1}<1$, hội tụ.
-9. $\dfrac{a_{n+1}}{a_n}=\left(\dfrac{n}{n+1}\right)^n \to \dfrac{1}{e} < 1$, nên chuỗi hội tụ.
-10. Dùng tiêu chuẩn tích phân với $u=\ln\ln x$: hội tụ khi và chỉ khi $p>1$.
-11. $\dfrac{a_n}{a_{n+1}}=\dfrac{(2n+2)(2n+3)}{(2n+1)^2}$, nên $n\left(\dfrac{a_n}{a_{n+1}}-1\right)\to \dfrac{3}{2}>1$; theo tiêu chuẩn Raabe chuỗi hội tụ.
-12. (a) $\dfrac{a_n}{1+a_n}\le a_n$, hội tụ. (b) $\dfrac{\sqrt{a_n}}{n}\le \dfrac{1}{2}\left(a_n+\dfrac{1}{n^2}\right)$, mà cả $\sum a_n$ và $\sum\dfrac{1}{n^2}$ đều hội tụ nên $\sum\dfrac{\sqrt{a_n}}{n}$ hội tụ.
-{: start="7"}
+10. (a) $\sin(1/n^2)\sim 1/n^2$, hội tụ. (b) $\dfrac{\sqrt{n+1}-\sqrt{n}}{n}=\dfrac{1}{n(\sqrt{n+1}+\sqrt{n})}\sim \dfrac{1}{2n^{3/2}}$, hội tụ.
+11. (a) $\sqrt[n]{a_n}=\dfrac{n}{2n+1}\to \dfrac{1}{2}<1$, hội tụ. (b) $\sqrt[n]{a_n}=\left(1+\dfrac{1}{n}\right)^{-n}\to e^{-1}<1$, hội tụ.
+12. $\dfrac{a_{n+1}}{a_n}=\left(\dfrac{n}{n+1}\right)^n \to \dfrac{1}{e} < 1$, nên chuỗi hội tụ.
+13. Dùng tiêu chuẩn tích phân với $u=\ln\ln x$: hội tụ khi và chỉ khi $p>1$.
+14. $\dfrac{a_n}{a_{n+1}}=\dfrac{(2n+2)(2n+3)}{(2n+1)^2}$, nên $n\left(\dfrac{a_n}{a_{n+1}}-1\right)\to \dfrac{3}{2}>1$; theo tiêu chuẩn Raabe chuỗi hội tụ.
+15. (a) $\dfrac{a_n}{1+a_n}\le a_n$, hội tụ. (b) $\dfrac{\sqrt{a_n}}{n}\le \dfrac{1}{2}\left(a_n+\dfrac{1}{n^2}\right)$, mà cả $\sum a_n$ và $\sum\dfrac{1}{n^2}$ đều hội tụ nên $\sum\dfrac{\sqrt{a_n}}{n}$ hội tụ.
+{: start="10"}
 
 </details>
 
@@ -181,15 +286,17 @@ Khi tiêu chuẩn tỉ số D'Alembert $\lim \dfrac{a_{n+1}}{a_n} = 1$ (bất ph
 **Ví dụ Demidovich.** Xét sự hội tụ của $\sum_{n=1}^\infty \left(\dfrac{(2n-1)!!}{(2n)!!}\right)^2$.
 
 Ta có $\dfrac{a_n}{a_{n+1}} = \left(\dfrac{2n+2}{2n+1}\right)^2 \to 1$ (D'Alembert không kết luận được). Áp dụng Raabe:
+
 $$R = \lim_{n\to\infty} n\left(\frac{4n^2 + 8n + 4}{4n^2 + 4n + 1} - 1\right) = \lim_{n\to\infty} \frac{n(4n + 3)}{4n^2 + 4n + 1} = 1.$$
+
 Thực chất $a_n \sim \dfrac{1}{\pi n}$ (theo công thức Wallis), nên chuỗi **phân kỳ** như $\sum \dfrac{1}{n}$.
 </div>
 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- Chuỗi số dương hội tụ khi và chỉ khi tổng riêng bị chặn.
-- Tiêu chuẩn tích phân: $\sum f(n)$ và $\int_1^\infty f$ cùng tính chất; chuỗi $p$ hội tụ khi và chỉ khi $p>1$; phần dư nằm giữa hai tích phân.
-- So sánh, so sánh giới hạn: đối chiếu với chuỗi $p$ hoặc chuỗi hình học.
-- Tỉ số, căn: $\rho<1$ hội tụ, $\rho>1$ phân kỳ, $\rho=1$ chưa kết luận; hợp với giai thừa và lũy thừa bậc $n$.
+- **Nguyên tắc nền tảng:** Chuỗi số dương ($a_n\ge 0$) hội tụ khi và chỉ khi dãy tổng riêng bị chặn trên.
+- **Tích phân & Chuỗi $p$:** $\sum f(n)$ và $\int_1^\infty f(x)\,dx$ cùng tính chất; chuỗi $\sum 1/n^p$ hội tụ $\iff p>1$; phần dư $R_N$ bị kẹp giữa $\int_{N+1}^\infty f$ và $\int_N^\infty f$.
+- **So sánh & So sánh giới hạn:** Đối chiếu với chuỗi $p$ (phân thức, căn, $\ln$) hoặc chuỗi hình học.
+- **Tỉ số (d'Alembert) & Căn (Cauchy):** Đánh giá tốc độ co theo cấp số nhân ($\rho<1$ hội tụ, $\rho>1$ phân kỳ); bất phân tại $\rho=1$ (như mọi chuỗi $p$).
 </div>
