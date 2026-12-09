@@ -266,4 +266,4 @@ Nếu có vấn đề, vui lòng:
 
 ---
 
-**Happy Teaching! 🎓**
+**Happy Teaching & Learning! 🎓**
