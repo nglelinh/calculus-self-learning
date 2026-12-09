@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:01.500 --> 00:00:04.545
+Một điểm chạy đều trên đường tròn bán kính một.
+
+2
+00:00:04.545 --> 00:00:07.850
+Nhìn bóng của nó thử xem, nó sẽ vẽ ra đường gì nhỉ?
+
+3
+00:00:08.000 --> 00:00:10.584
+Mình theo dõi chiều cao của điểm.
+
+4
+00:00:10.584 --> 00:00:13.793
+Chiều cao đó chính là sin của góc thê ta.
+
+5
+00:00:13.793 --> 00:00:17.081
+Kéo ngang sang phải, ta được một làn sóng.
+
+6
+00:00:17.081 --> 00:00:21.231
+Qua nửa vòng, điểm xuống dưới trục hoành, nên sin âm.
+
+7
+00:00:25.600 --> 00:00:30.519
+Giờ nhìn hoành độ của điểm, tức là bóng của nó trên trục ngang.
+
+8
+00:00:30.519 --> 00:00:31.846
+Đó là cos thê ta.
+
+9
+00:00:31.846 --> 00:00:35.985
+Đồ thị cos được vẽ dọc xuống dưới, cùng nhịp với sin.
+
+10
+00:00:43.200 --> 00:00:49.076
+Đi hết một vòng, tức là hai pi, điểm quay về chỗ cũ, nên sin và cos lặp lại.
+
+11
+00:00:49.076 --> 00:00:58.200
+Ở các góc pi trên hai, pi, ba pi trên hai, điểm nằm ngay trên trục, và sin, cos nhận giá trị không, một, hoặc trừ một.
+
+12
+00:01:00.500 --> 00:01:06.876
+Hoành độ, tung độ và bán kính tạo thành một tam giác vuông có cạnh huyền bằng một.
+
+13
+00:01:06.876 --> 00:01:10.297
+Vì vậy cos bình cộng sin bình luôn bằng một.
+
+14
+00:01:10.297 --> 00:01:14.962
+Thanh màu đổi tỉ lệ, nhưng tổng chiều dài không bao giờ đổi.
+
+15
+00:01:18.700 --> 00:01:21.928
+Thử xoay đồ thị cos về cùng trục với sin.
+
+16
+00:01:21.928 --> 00:01:24.527
+Rồi dời nó sang phải pi trên hai.
+
+17
+00:01:24.527 --> 00:01:25.393
+Trùng khít!
+
+18
+00:01:25.393 --> 00:01:28.700
+Cos chỉ là sin bị dời đi một phần tư vòng.
+
+19
+00:01:32.700 --> 00:01:35.497
+Nếu điểm chạy nhanh gấp đôi thì sao?
+
+20
+00:01:35.497 --> 00:01:40.546
+Ta được sin hai thê ta, làn sóng dày gấp đôi, lặp lại sau mỗi pi.
+
+21
+00:01:51.000 --> 00:01:51.958
+Còn tan thì sao?
+
+22
+00:01:51.958 --> 00:01:55.789
+Kéo dài bán kính tới đường tiếp tuyến thẳng đứng tại x bằng một.
+
+23
+00:01:55.789 --> 00:01:59.022
+Độ cao chỗ cắt chính là tan thê ta, bằng sin chia cos.
+
+24
+00:01:59.022 --> 00:02:00.937
+Ở bốn mươi lăm độ, tan bằng một.
+
+25
+00:02:00.937 --> 00:02:04.050
+Càng gần chín mươi độ, cos càng nhỏ, tan lớn vô hạn.
+
+26
+00:02:04.200 --> 00:02:08.164
+Ba góc đặc biệt: ba mươi, bốn mươi lăm và sáu mươi độ.
+
+27
+00:02:08.164 --> 00:02:19.250
+Toạ độ của điểm cho ngay cos và sin: sin ba mươi độ bằng một phần hai, sin bốn mươi lăm độ bằng căn hai trên hai, sin sáu mươi độ bằng căn ba trên hai.
+
+28
+00:02:19.400 --> 00:02:25.824
+Nhân sin với một số A thì sóng cao lên hoặc thấp xuống, nhưng chu kỳ vẫn là hai pi.
+
+29
+00:02:25.824 --> 00:02:32.092
+Còn sin của thê ta trừ pi trên bốn thì cả làn sóng dời sang phải, gọi là đổi pha.
+
+30
+00:02:32.500 --> 00:02:38.169
+Góc âm thì điểm đối xứng qua trục hoành: sin đổi dấu, còn cos giữ nguyên.
+
+31
+00:02:38.169 --> 00:02:40.577
+Sin là hàm lẻ, cos là hàm chẵn.
+
+32
+00:02:42.600 --> 00:02:52.750
+Tóm lại: điểm trên đường tròn là cos thê ta, sin thê ta; cos bình cộng sin bình bằng một; chu kỳ là hai pi; cos là sin dời đi pi trên hai; tan bằng sin chia cos; sin lẻ, cos chẵn.
+
+33
+00:02:52.900 --> 00:02:57.665
+Câu đố cho bạn: trong một vòng, ở những góc nào thì sin bằng cos?
+
+34
+00:02:57.665 --> 00:03:01.477
+Nhìn chỗ hai đồ thị cắt nhau, rồi để lại đáp án nhé.
+

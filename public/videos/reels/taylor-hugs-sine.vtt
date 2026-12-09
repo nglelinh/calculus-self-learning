@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.523
+Đây là đồ thị sin x, một làn sóng lặp mãi không dứt.
+
+2
+00:00:03.523 --> 00:00:07.650
+Một đa thức, thứ chỉ gồm cộng và nhân, liệu có bắt chước được nó không?
+
+3
+00:00:07.800 --> 00:00:09.832
+Bắt đầu với bậc một: P một của x bằng x.
+
+4
+00:00:09.832 --> 00:00:12.371
+Nó có cùng giá trị và cùng độ dốc với sin tại gốc.
+
+5
+00:00:12.371 --> 00:00:17.450
+Dải vàng đánh dấu chỗ đa thức lệch dưới không phẩy không năm, mới chỉ tới khoảng không phẩy sáu tám.
+
+6
+00:00:17.600 --> 00:00:22.743
+Thêm trừ x mũ ba chia ba giai thừa: đường thẳng uốn cong theo sin.
+
+7
+00:00:22.743 --> 00:00:27.808
+Thêm cộng x mũ năm chia năm giai thừa: ôm qua đỉnh sóng đầu tiên.
+
+8
+00:00:27.808 --> 00:00:31.860
+Thêm số hạng bậc bảy: vùng khớp tới gần cộng trừ pi.
+
+9
+00:00:31.860 --> 00:00:37.548
+Để ý: mỗi số hạng mới chỉ chỉnh phần ở xa, gần gốc thì gần như không đổi.
+
+10
+00:00:37.548 --> 00:00:44.561
+Bậc càng cao, vùng khớp càng rộng, cứ thêm hai bậc là rộng thêm khoảng không phẩy bảy sáu.
+
+11
+00:00:44.561 --> 00:00:47.600
+Bậc mười bảy đã ôm gần trọn hai chu kỳ.
+
+12
+00:01:15.600 --> 00:01:18.541
+Thử tại x bằng pi, nơi sin bằng không.
+
+13
+00:01:18.541 --> 00:01:28.369
+Bậc một cho ba phẩy mười bốn, bậc ba cho trừ hai, rồi không phẩy năm hai, trừ không phẩy không bảy, và cứ thế dồn sát về không.
+
+14
+00:01:33.900 --> 00:01:34.955
+Các hệ số từ đâu ra?
+
+15
+00:01:34.955 --> 00:01:39.068
+Đạo hàm của sin tại không lặp lại theo chu kỳ bốn: không, một, không, trừ một.
+
+16
+00:01:39.068 --> 00:01:45.923
+Đa thức được chọn để mọi đạo hàm tại không đều khớp với sin, nên hệ số bậc en bằng đạo hàm cấp en tại không chia cho en giai thừa.
+
+17
+00:01:45.923 --> 00:01:49.350
+Các bậc chẵn có hệ số bằng không, chỉ còn bậc lẻ với dấu đan xen.
+
+18
+00:01:49.500 --> 00:01:50.185
+Sai bao nhiêu?
+
+19
+00:01:50.185 --> 00:01:55.130
+Với P ba trên đoạn từ không đến hai, đường sai số thật luôn nằm dưới cận x mũ năm chia năm giai thừa.
+
+20
+00:01:55.130 --> 00:01:58.703
+Tại x bằng hai, sai không phẩy hai bốn ba, cận là không phẩy hai sáu bảy.
+
+21
+00:01:58.703 --> 00:02:03.550
+Tại x bằng một, sai chỉ không phẩy không không tám một bốn, sát với cận một phần một trăm hai mươi.
+
+22
+00:02:03.700 --> 00:02:16.225
+Với cos x cũng làm y hệt: đạo hàm tại không là một, không, trừ một, không, nên chỉ còn các bậc chẵn: một trừ x bình chia hai giai thừa cộng x mũ bốn chia bốn giai thừa.
+
+23
+00:02:16.225 --> 00:02:25.619
+Đạo hàm chuỗi sin từng số hạng sẽ ra đúng chuỗi cos, ví dụ đạo hàm của x mũ ba chia ba giai thừa là x bình chia hai giai thừa.
+
+24
+00:02:25.619 --> 00:02:28.750
+Các đa thức chẵn cũng lần lượt ôm lấy cos.
+
+25
+00:02:28.900 --> 00:02:29.530
+Ở xa thì sao?
+
+26
+00:02:29.530 --> 00:02:36.648
+Tại x bằng mười, các số hạng mười mũ en chia en giai thừa lúc đầu phình to, lớn nhất khoảng hai nghìn bảy trăm năm mươi sáu ở en bằng chín và mười.
+
+27
+00:02:36.648 --> 00:02:40.474
+Rồi giai thừa thắng: tới en bằng ba mươi chỉ còn không phẩy không không ba tám.
+
+28
+00:02:40.474 --> 00:02:42.750
+Chuỗi vẫn hội tụ, chỉ là cần nhiều số hạng hơn.
+
+29
+00:02:42.900 --> 00:02:47.534
+Tóm lại: sin x bằng x trừ x mũ ba trên ba giai thừa cộng x mũ năm trên năm giai thừa, và cứ thế.
+
+30
+00:02:47.534 --> 00:02:50.478
+Mỗi đa thức khớp với sin về giá trị và các đạo hàm tại không.
+
+31
+00:02:50.478 --> 00:02:56.850
+Sai số bị chặn bởi x mũ en cộng hai chia en cộng hai giai thừa: giai thừa lớn nhanh hơn luỹ thừa, nên chuỗi hội tụ về sin với mọi x.
+
+32
+00:02:57.000 --> 00:03:04.603
+Đố bạn: tại x bằng hai pi, cần đa thức bậc nhỏ nhất là bao nhiêu để sai dưới không phẩy không một?
+
+33
+00:03:04.603 --> 00:03:06.000
+Để lại đáp án nhé.
+

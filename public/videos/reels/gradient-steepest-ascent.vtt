@@ -1,0 +1,162 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.510
+Một quả bóng đứng trên sườn đồi.
+
+2
+00:00:02.510 --> 00:00:05.775
+Phía dưới là bản đồ đường mức của chính ngọn đồi đó.
+
+3
+00:00:05.775 --> 00:00:08.350
+Hỏi: đi hướng nào thì lên cao nhanh nhất?
+
+4
+00:00:08.500 --> 00:00:10.907
+Chọn một hướng u, mũi tên xanh.
+
+5
+00:00:10.907 --> 00:00:15.644
+Độ dốc khi đi theo hướng đó gọi là đạo hàm theo hướng, D u f.
+
+6
+00:00:15.644 --> 00:00:24.962
+Xoay mũi tên một vòng và xem thước bên phải: có hướng thì lên, có hướng thì xuống, và dọc theo đường mức thì bằng không.
+
+7
+00:00:27.600 --> 00:00:31.877
+Hướng dốc nhất có tên riêng: gradient, nabla f, gồm hai đạo hàm riêng f x và f y.
+
+8
+00:00:31.877 --> 00:00:33.936
+Độ dốc lớn nhất chính là độ dài của nó.
+
+9
+00:00:33.936 --> 00:00:38.847
+Lệch khỏi gradient một góc an-pha thì độ dốc giảm theo cos an-pha: D u f bằng nabla f chấm u.
+
+10
+00:00:38.847 --> 00:00:42.332
+Lệch đúng chín mươi độ là đi dọc đường mức, không lên không xuống.
+
+11
+00:00:42.332 --> 00:00:44.550
+Vậy gradient luôn vuông góc với đường mức.
+
+12
+00:00:44.700 --> 00:00:51.162
+Vẽ gradient ở khắp nơi: mũi tên nào cũng cắt vuông góc đường mức và chỉ về phía cao.
+
+13
+00:00:55.300 --> 00:00:58.733
+Giờ thả bóng đi theo gradient từng bước nhỏ.
+
+14
+00:00:58.733 --> 00:01:01.698
+Nó leo dốc nhanh nhất và tới đỉnh cao.
+
+15
+00:01:01.698 --> 00:01:06.223
+Tại đỉnh, gradient bằng không: không còn hướng nào đi lên.
+
+16
+00:01:13.200 --> 00:01:15.257
+Nhưng thả từ chỗ khác thì sao?
+
+17
+00:01:15.257 --> 00:01:21.087
+Bóng leo lên đỉnh thấp rồi dừng lại, vì gradient chỉ nhìn thấy độ dốc ngay dưới chân.
+
+18
+00:01:21.087 --> 00:01:25.750
+Đỉnh thấp cũng có gradient bằng không: đó là một cực đại địa phương.
+
+19
+00:01:25.900 --> 00:01:26.640
+Giờ tính bằng tay.
+
+20
+00:01:26.640 --> 00:01:30.214
+Với f bằng x bình cộng ba y bình, các đường mức là elip, và gradient bằng hai x, sáu y.
+
+21
+00:01:30.214 --> 00:01:34.897
+Mũi tên dài hơn theo phương y, vì ở đó các elip xếp sát nhau hơn: đường mức càng dày thì độ dài gradient càng lớn.
+
+22
+00:01:34.897 --> 00:01:39.170
+Tại điểm hai, một, gradient bằng bốn, sáu, độ dốc lớn nhất là căn năm mươi hai, khoảng bảy phẩy hai mốt.
+
+23
+00:01:39.170 --> 00:01:42.908
+Theo hướng một, không, đạo hàm theo hướng chỉ bằng bốn; theo hướng không, một thì bằng sáu.
+
+24
+00:01:42.908 --> 00:01:47.921
+Theo hướng chéo một, một chia căn hai, được khoảng bảy phẩy không bảy, gần với giá trị lớn nhất vì hướng này gần gradient.
+
+25
+00:01:47.921 --> 00:01:50.550
+Mọi hướng khác đều thua căn năm mươi hai: gradient thắng tất cả.
+
+26
+00:01:50.700 --> 00:01:55.923
+Đi dọc elip f bằng bảy: hướng đi luôn vuông góc với gradient, nên độ cao không đổi.
+
+27
+00:01:55.923 --> 00:02:05.550
+f đứng yên ở bảy, tích vô hướng giữa gradient và hướng đi bằng không suốt chặng, còn độ dài gradient thì thay đổi, lớn nhất ở đỉnh trên và dưới của elip.
+
+28
+00:02:05.700 --> 00:02:11.167
+Đi ngược gradient để xuống đáy: đó là gradient descent, mỗi bước x trừ đi eta nhân gradient.
+
+29
+00:02:11.167 --> 00:02:14.733
+Với bước eta bằng không phẩy một, đường đi êm và về gần đáy.
+
+30
+00:02:14.733 --> 00:02:18.833
+Gần đáy gradient nhỏ dần, nên các bước tự ngắn lại dù eta giữ nguyên.
+
+31
+00:02:18.833 --> 00:02:23.587
+Với eta bằng không phẩy ba, theo phương y bước quá đà, đường đi zíc zắc qua lại.
+
+32
+00:02:23.587 --> 00:02:30.124
+Với eta bằng không phẩy ba lăm, mỗi bước theo y bị phóng to một phẩy một lần, quả bóng văng ra ngoài: phân kỳ.
+
+33
+00:02:30.124 --> 00:02:35.650
+Đây chính là cách máy học huấn luyện mô hình, và chọn bước eta vừa phải là cả một nghệ thuật.
+
+34
+00:02:35.800 --> 00:02:38.387
+Tóm lại: gradient là vectơ các đạo hàm riêng.
+
+35
+00:02:38.387 --> 00:02:42.871
+Đạo hàm theo hướng bằng gradient chấm u, bằng độ dài gradient nhân cos an-pha.
+
+36
+00:02:42.871 --> 00:02:44.884
+Lớn nhất khi u cùng hướng gradient.
+
+37
+00:02:44.884 --> 00:02:47.931
+Gradient vuông góc đường mức, và bằng không tại đỉnh.
+
+38
+00:02:47.931 --> 00:02:51.150
+Đi ngược gradient với bước vừa phải là gradient descent.
+
+39
+00:02:51.300 --> 00:02:59.366
+Đố bạn: hàm x bình cộng y bình, tại điểm một, hai, tăng nhanh nhất theo hướng nào, với tốc độ bao nhiêu?
+
+40
+00:02:59.366 --> 00:03:00.762
+Để lại đáp án nhé.
+

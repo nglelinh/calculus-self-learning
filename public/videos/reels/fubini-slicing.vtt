@@ -1,0 +1,174 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:06.973
+Thể tích dưới mặt z bằng x bình nhân y, trên hình chữ nhật x từ không đến hai, y từ một đến hai.
+
+2
+00:00:06.973 --> 00:00:07.850
+Tính thế nào?
+
+3
+00:00:08.000 --> 00:00:14.169
+Cách một: chia đáy thành n nhân n ô, dựng mỗi cột cao bằng giá trị f tại tâm ô.
+
+4
+00:00:14.169 --> 00:00:17.762
+Tổng thể tích các cột xấp xỉ thể tích cần tìm.
+
+5
+00:00:17.762 --> 00:00:20.417
+n càng lớn, tổng càng tiến về bốn.
+
+6
+00:00:20.417 --> 00:00:23.385
+Nhưng cộng hàng nghìn cột thì quá mệt.
+
+7
+00:00:24.600 --> 00:00:27.596
+Cách hai: cắt bằng mặt phẳng x bằng hằng số.
+
+8
+00:00:27.596 --> 00:00:34.676
+Mỗi lát là một miếng phẳng có diện tích A của x, bằng tích phân x bình y theo y, tức ba x bình trên hai.
+
+9
+00:00:34.676 --> 00:00:39.850
+Cộng diện tích các lát, tức tích phân A của x từ không đến hai, ra đúng bốn.
+
+10
+00:00:40.000 --> 00:00:43.283
+Cắt theo cách khác, bằng mặt phẳng y bằng hằng số.
+
+11
+00:00:43.283 --> 00:00:46.173
+Lát có diện tích B của y bằng tám y trên ba.
+
+12
+00:00:46.173 --> 00:00:48.603
+Tích phân từ một đến hai cũng ra bốn.
+
+13
+00:00:48.603 --> 00:00:54.250
+Đó là định lý Fubini: với f liên tục, cắt theo x hay theo y đều cho cùng một thể tích.
+
+14
+00:00:54.400 --> 00:01:01.850
+Khi f là tích của một hàm theo x và một hàm theo y, tích phân kép tách thành tích hai tích phân đơn: tám phần ba nhân ba phần hai, bằng bốn.
+
+15
+00:01:02.000 --> 00:01:07.293
+Ví dụ hai: z bằng sin của x cộng y trên hình vuông cạnh pi trên hai.
+
+16
+00:01:07.293 --> 00:01:11.808
+Lát theo x có diện tích cos x cộng sin x, lớn nhất ở giữa.
+
+17
+00:01:11.808 --> 00:01:15.077
+Tích phân lại được một cộng một, bằng hai.
+
+18
+00:01:18.400 --> 00:01:24.656
+Giá trị trung bình của f bằng thể tích chia diện tích đáy, khoảng không phẩy tám một.
+
+19
+00:01:24.656 --> 00:01:30.250
+Làm phẳng mặt cong thành một tấm cao không phẩy tám một: thể tích không đổi.
+
+20
+00:01:30.400 --> 00:01:34.411
+Chọn thứ tự khéo léo: tích phân x nhân e mũ x y trên hình vuông đơn vị.
+
+21
+00:01:34.411 --> 00:01:39.269
+Theo y trước thì dễ, ra e mũ x y; rồi tích phân e mũ x trừ một theo x, được e trừ hai.
+
+22
+00:01:39.269 --> 00:01:42.150
+Theo x trước thì phải tích phân từng phần, rối hơn.
+
+23
+00:01:42.300 --> 00:01:47.265
+Miền không phải hình chữ nhật: tam giác y từ không đến x, x từ không đến một.
+
+24
+00:01:47.265 --> 00:01:55.196
+Cắt dọc: với mỗi x, y chạy từ không đến x, tích phân của x cộng y ra ba x bình trên hai, rồi tích phân theo x được một nửa.
+
+25
+00:01:55.196 --> 00:01:58.677
+Đổi thứ tự, cắt ngang: với mỗi y, x chạy từ y đến một.
+
+26
+00:01:58.677 --> 00:02:01.450
+Cận đổi theo, nhưng kết quả vẫn là một nửa.
+
+27
+00:02:01.600 --> 00:02:04.991
+Ứng dụng xác suất: X và Y ngẫu nhiên đều trên đoạn không một.
+
+28
+00:02:04.991 --> 00:02:08.603
+Xác suất X cộng Y không quá một bằng diện tích tam giác, một nửa.
+
+29
+00:02:08.603 --> 00:02:13.050
+Rải hai trăm bốn mươi điểm ngẫu nhiên, tỉ lệ điểm rơi vào miền tiến gần một nửa.
+
+30
+00:02:13.200 --> 00:02:17.721
+Nguyên lý Cavalieri: hai khối có mọi lát cắt cùng diện tích thì cùng thể tích.
+
+31
+00:02:17.721 --> 00:02:20.388
+Xô lệch chồng lát qua lại, thể tích không đổi.
+
+32
+00:02:20.388 --> 00:02:23.750
+Đó chính là ý tưởng thể tích bằng tích phân diện tích lát.
+
+33
+00:02:23.900 --> 00:02:27.412
+Cẩn thận: Fubini cần f liên tục, hoặc ít nhất tích phân của trị tuyệt đối hữu hạn.
+
+34
+00:02:27.412 --> 00:02:31.310
+Phản ví dụ: x bình trừ y bình chia x bình cộng y bình, bình phương, trên hình vuông đơn vị.
+
+35
+00:02:31.310 --> 00:02:33.923
+Theo y trước ra pi trên bốn, theo x trước ra trừ pi trên bốn.
+
+36
+00:02:33.923 --> 00:02:36.450
+Hàm phình vô hạn gần gốc, phần dương và phần âm đều vô hạn.
+
+37
+00:02:36.600 --> 00:02:40.666
+Tóm lại: tích phân kép là giới hạn tổng thể tích các cột.
+
+38
+00:02:40.666 --> 00:02:46.444
+Cắt theo x hay theo y rồi cộng diện tích lát đều cho cùng kết quả khi f liên tục.
+
+39
+00:02:46.444 --> 00:02:49.725
+Với miền cong, cận trong phụ thuộc biến ngoài.
+
+40
+00:02:49.725 --> 00:02:52.150
+Chọn thứ tự khéo giúp tính dễ hơn.
+
+41
+00:02:52.300 --> 00:02:58.692
+Đố bạn: tính tích phân kép của x cộng y trên hình chữ nhật không một nhân không hai, bằng cả hai thứ tự.
+
+42
+00:02:58.692 --> 00:03:00.044
+Có cùng kết quả không?
+
+43
+00:03:00.044 --> 00:03:01.150
+Để lại đáp án nhé.
+

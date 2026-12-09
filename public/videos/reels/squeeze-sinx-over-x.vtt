@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.779
+Khi x tiến về không, cả sin x lẫn x đều về không.
+
+2
+00:00:02.779 --> 00:00:04.408
+Vậy tỉ số sin x chia x tiến về đâu?
+
+3
+00:00:04.408 --> 00:00:07.850
+Trên đường tròn bán kính một, góc x tính bằng radian chính là độ dài cung.
+
+4
+00:00:08.000 --> 00:00:13.981
+Tam giác nhỏ O A P có chiều cao sin x, đáy một, nên diện tích sin x phần hai.
+
+5
+00:00:13.981 --> 00:00:19.186
+Hình quạt O A P có diện tích x phần hai, và chứa trọn tam giác nhỏ.
+
+6
+00:00:19.186 --> 00:00:26.022
+Tam giác lớn O A T có chiều cao tan x, diện tích tan x phần hai, và chứa trọn hình quạt.
+
+7
+00:00:26.022 --> 00:00:31.692
+Ba hình lồng nhau nên sin x nhỏ hơn x, x nhỏ hơn tan x, với mọi góc nhọn.
+
+8
+00:00:32.500 --> 00:00:42.577
+Chia cả ba vế cho sin x dương, rồi lật ngược, nhớ đổi chiều bất đẳng thức: cos x nhỏ hơn sin x chia x, và sin x chia x nhỏ hơn một.
+
+9
+00:00:46.500 --> 00:00:52.417
+Vẽ ba hàm: cos x ở dưới, hằng số một ở trên, còn sin x chia x bị kẹp ở giữa.
+
+10
+00:00:52.417 --> 00:00:55.453
+Cho x tiến về không, cos x tiến về một.
+
+11
+00:00:55.453 --> 00:01:00.046
+Hai đầu kẹp cùng về một, nên sin x chia x cũng phải về một.
+
+12
+00:01:00.046 --> 00:01:05.885
+Trên hình tròn, ba diện tích gần như trùng nhau: khi x nhỏ, sin x xấp xỉ x.
+
+13
+00:01:19.400 --> 00:01:21.264
+Vì sao phải dùng radian?
+
+14
+00:01:21.264 --> 00:01:30.505
+Nếu đo x bằng độ, tỉ số tiến về pi chia một trăm tám mươi, khoảng không phẩy không một bảy bốn năm, chứ không phải một.
+
+15
+00:01:30.505 --> 00:01:35.708
+Chỉ với radian, cung x và cạnh sin x mới đo cùng một đơn vị độ dài.
+
+16
+00:01:36.300 --> 00:01:41.875
+Định lý kẹp dùng được cả với những hàm dao động điên loạn, như x nhân sin của một chia x.
+
+17
+00:01:41.875 --> 00:01:50.081
+Sin một chia x dao động ngày càng nhanh và không có giới hạn, nhưng cả hàm luôn bị kẹp giữa trừ trị tuyệt đối x và trị tuyệt đối x.
+
+18
+00:01:50.081 --> 00:01:53.150
+Hai đầu kẹp cùng về không, nên hàm cũng về không.
+
+19
+00:01:53.300 --> 00:01:56.133
+Dùng kết quả vừa có: một trừ cos x, chia x bình, tiến về đâu?
+
+20
+00:01:56.133 --> 00:02:00.825
+Nhân với liên hợp một cộng cos x, ta được bình phương của sin x chia x, nhân một chia một cộng cos x.
+
+21
+00:02:00.825 --> 00:02:03.519
+Giới hạn là một bình nhân một phần hai, bằng một phần hai.
+
+22
+00:02:03.519 --> 00:02:05.842
+Bảng số xác nhận: không phẩy bốn chín chín chín...
+
+23
+00:02:05.842 --> 00:02:08.350
+Tức là một trừ cos x xấp xỉ x bình chia hai khi x nhỏ.
+
+24
+00:02:08.500 --> 00:02:13.600
+Kẹp cũng dùng được khi x ra vô cùng: sin x chia x nằm giữa trừ một chia x và một chia x.
+
+25
+00:02:13.600 --> 00:02:17.484
+Sóng tắt dần, kẹt trong ống ngày càng hẹp, nên giới hạn bằng không.
+
+26
+00:02:17.484 --> 00:02:20.150
+Khác hẳn với giới hạn bằng một khi x về không.
+
+27
+00:02:20.300 --> 00:02:22.498
+Sin x xấp xỉ x khi x nhỏ, nhưng sai bao nhiêu?
+
+28
+00:02:22.498 --> 00:02:25.509
+So x trừ sin x với x mũ ba chia sáu: hai cột gần như bằng nhau.
+
+29
+00:02:25.509 --> 00:02:30.144
+Góc không phẩy một radian, khoảng năm phẩy bảy độ, chỉ sai không phẩy không không không mười bảy.
+
+30
+00:02:30.144 --> 00:02:33.250
+Vì thế con lắc dao động nhỏ được tính với sin theta xấp xỉ theta.
+
+31
+00:02:33.400 --> 00:02:37.197
+Một hệ quả nhanh: tan x chia x bằng sin x chia x, nhân một trên cos x.
+
+32
+00:02:37.197 --> 00:02:40.777
+Cả hai thừa số đều tiến về một, nên tan x chia x cũng tiến về một.
+
+33
+00:02:40.777 --> 00:02:45.550
+Trên đồ thị, sin x chia x chạm một từ phía dưới, còn tan x chia x chạm một từ phía trên.
+
+34
+00:02:45.700 --> 00:02:49.321
+Tóm lại: từ ba diện tích lồng nhau ta có cos x nhỏ hơn sin x chia x nhỏ hơn một.
+
+35
+00:02:49.321 --> 00:02:53.394
+Theo định lý kẹp, giới hạn của sin x chia x khi x về không bằng một, với x đo bằng radian.
+
+36
+00:02:53.394 --> 00:02:59.550
+Sin x xấp xỉ x với sai số cỡ x mũ ba chia sáu, và định lý kẹp còn cho x sin một chia x về không, sin x chia x về không khi x ra vô cùng.
+
+37
+00:02:59.700 --> 00:03:03.694
+Đố bạn: sin ba x chia x tiến về đâu khi x về không?
+
+38
+00:03:03.694 --> 00:03:06.906
+Còn sin của x bình phương chia x thì sao?
+
+39
+00:03:06.906 --> 00:03:08.315
+Để lại đáp án nhé.
+

@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.715
+Bạn chỉ được đi trên một con đường hình elip, x bình chia bốn cộng y bình bằng một.
+
+2
+00:00:04.715 --> 00:00:06.950
+Ở đâu trên đường đó, tích x nhân y lớn nhất?
+
+3
+00:00:07.100 --> 00:00:09.915
+Cứ đi thử một vòng và đo f bằng x y.
+
+4
+00:00:09.915 --> 00:00:14.764
+Đồ thị bên dưới ghi lại f theo vị trí: lên, xuống, lên, xuống.
+
+5
+00:00:14.764 --> 00:00:17.892
+Lớn nhất bằng một, gặp hai lần mỗi vòng.
+
+6
+00:00:17.892 --> 00:00:21.177
+Nhưng làm sao tìm ra mà không phải đi thử?
+
+7
+00:00:28.700 --> 00:00:32.842
+Vẽ các đường mức x y bằng c, là những nhánh hyperbol.
+
+8
+00:00:32.842 --> 00:00:35.812
+Tăng c dần: đường mức trượt ra xa gốc.
+
+9
+00:00:35.812 --> 00:00:42.377
+Khi còn cắt elip tại hai điểm trên mỗi nhánh, ta vẫn đi tiếp được tới chỗ f lớn hơn.
+
+10
+00:00:42.377 --> 00:00:48.785
+Đến c bằng một, hai giao điểm nhập làm một: đường mức vừa chạm, tiếp xúc với elip.
+
+11
+00:00:48.785 --> 00:00:50.973
+Tăng nữa thì không còn chạm.
+
+12
+00:00:50.973 --> 00:00:53.162
+Vậy giá trị lớn nhất là một.
+
+13
+00:01:02.900 --> 00:01:10.430
+Tại điểm chạm, gradient của f và gradient của g cùng phương, vì cả hai cùng vuông góc với tiếp tuyến chung.
+
+14
+00:01:10.430 --> 00:01:16.131
+So với một điểm cắt thường, hai mũi tên lệch nhau, nghĩa là vẫn còn đường để leo.
+
+15
+00:01:16.131 --> 00:01:21.620
+Viết thành phương trình: nabla f bằng lam-đa nhân nabla g, cùng với ràng buộc.
+
+16
+00:01:21.620 --> 00:01:27.250
+Giải ra lam-đa bằng một, x bằng căn hai, y bằng một trên căn hai, và f bằng một.
+
+17
+00:01:27.400 --> 00:01:29.118
+Còn giá trị nhỏ nhất thì sao?
+
+18
+00:01:29.118 --> 00:01:34.628
+Cho c giảm qua không xuống âm: đường mức xy bằng c chuyển sang góc phần tư thứ hai và thứ tư.
+
+19
+00:01:34.628 --> 00:01:39.367
+Tới c bằng trừ một, nó lại tiếp xúc với elip, tại căn hai, trừ một trên căn hai.
+
+20
+00:01:39.367 --> 00:01:43.810
+Ở đó nabla f bằng trừ một nhân nabla g: hai mũi tên ngược chiều, lam-đa âm.
+
+21
+00:01:43.810 --> 00:01:46.950
+Cùng một hệ phương trình cho cả cực đại lẫn cực tiểu.
+
+22
+00:01:47.100 --> 00:01:48.031
+Lam-đa có nghĩa gì?
+
+23
+00:01:48.031 --> 00:01:50.726
+Nới ràng buộc thành x bình chia bốn cộng y bình bằng k.
+
+24
+00:01:50.726 --> 00:01:52.931
+Elip to ra, và đường mức chạm nó ở c lớn hơn.
+
+25
+00:01:52.931 --> 00:01:57.782
+Giá trị lớn nhất đúng bằng k: tăng k thêm một thì giá trị lớn nhất tăng thêm một, đúng bằng lam-đa.
+
+26
+00:01:57.782 --> 00:02:01.554
+Thắt chặt lại, k bằng không phẩy năm, thì giá trị lớn nhất là không phẩy năm.
+
+27
+00:02:01.554 --> 00:02:04.543
+Trong kinh tế học, lam-đa được gọi là giá bóng của ràng buộc.
+
+28
+00:02:04.543 --> 00:02:11.550
+Cho k tiến về không, elip co về gốc và giá trị lớn nhất cũng về không: đồ thị giá trị lớn nhất theo k là đường thẳng có độ dốc lam-đa bằng một.
+
+29
+00:02:11.700 --> 00:02:14.942
+Ràng buộc cũng có thể là đường thẳng: x cộng hai y bằng hai, với x và y dương.
+
+30
+00:02:14.942 --> 00:02:16.978
+Tìm hình chữ nhật có diện tích x nhân y lớn nhất.
+
+31
+00:02:16.978 --> 00:02:20.927
+Ở c bằng không phẩy ba, đường mức cắt đường thẳng tại hai điểm, hình chữ nhật còn to thêm được.
+
+32
+00:02:20.927 --> 00:02:24.335
+Tới c bằng một phần hai thì hai điểm cắt nhập làm một, tại điểm một, một phần hai.
+
+33
+00:02:24.335 --> 00:02:29.197
+Hệ Lagrange cho y bằng lam-đa, x bằng hai lam-đa, nên lam-đa bằng một phần hai và diện tích lớn nhất là một phần hai.
+
+34
+00:02:29.197 --> 00:02:32.315
+Thử x bằng không phẩy tám hay một phẩy hai đều chỉ được không phẩy bốn tám.
+
+35
+00:02:32.315 --> 00:02:35.930
+Đời thường: có hai mét lưới rào một cái chuồng tựa vào tường, một cạnh x và hai cạnh y.
+
+36
+00:02:35.930 --> 00:02:38.050
+Chuồng to nhất có kích thước một nhân một phần hai.
+
+37
+00:02:38.200 --> 00:02:43.837
+Tóm lại: muốn tìm cực trị của f với ràng buộc g bằng k, hãy tìm chỗ đường mức của f tiếp xúc với đường g bằng k.
+
+38
+00:02:43.837 --> 00:02:45.498
+Ở đó nabla f bằng lam-đa nabla g.
+
+39
+00:02:45.498 --> 00:02:47.259
+Đó là phương pháp nhân tử Lagrange.
+
+40
+00:02:47.259 --> 00:02:53.550
+Trên elip, xy lớn nhất bằng một và nhỏ nhất bằng trừ một, còn lam-đa là tốc độ thay đổi của giá trị tối ưu khi nới ràng buộc.
+
+41
+00:02:53.700 --> 00:03:01.612
+Đố bạn: trên đường tròn x bình cộng y bình bằng một, x cộng y lớn nhất bằng bao nhiêu, và đạt tại đâu?
+
+42
+00:03:01.612 --> 00:03:03.008
+Để lại đáp án nhé.
+

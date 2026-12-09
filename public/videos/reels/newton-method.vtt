@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:03.234
+Máy tính không có nút căn.
+
+2
+00:00:03.234 --> 00:00:05.191
+Vậy làm sao tính căn hai?
+
+3
+00:00:05.191 --> 00:00:10.277
+Căn hai chính là chỗ đồ thị y bằng x bình trừ hai cắt trục hoành.
+
+4
+00:00:11.100 --> 00:00:13.050
+Đoán bừa x không bằng ba.
+
+5
+00:00:13.050 --> 00:00:17.573
+Đi thẳng lên đồ thị, rồi trượt theo tiếp tuyến xuống trục.
+
+6
+00:00:17.573 --> 00:00:22.408
+Tiếp tuyến cắt trục ở một phẩy tám ba ba, gần căn hai hơn hẳn.
+
+7
+00:00:26.800 --> 00:00:29.378
+Lặp lại đúng như vậy từ điểm mới.
+
+8
+00:00:29.378 --> 00:00:31.877
+Lần này ta tới một phẩy bốn sáu.
+
+9
+00:00:38.200 --> 00:00:39.985
+Phóng to quanh căn hai.
+
+10
+00:00:39.985 --> 00:00:46.815
+Bước thứ ba đưa ta tới một phẩy bốn một năm, phóng ba mươi lăm lần mà vẫn gần như trùng.
+
+11
+00:00:56.600 --> 00:00:59.961
+Bước bốn và năm nhỏ quá, không vẽ được nữa.
+
+12
+00:00:59.961 --> 00:01:04.261
+Nhìn bảng: số chữ số đúng là một, ba, sáu, rồi mười ba.
+
+13
+00:01:04.261 --> 00:01:06.215
+Mỗi bước gần như gấp đôi.
+
+14
+00:01:09.600 --> 00:01:15.869
+So với cách chia đôi: kẹp căn hai trong đoạn một, hai, rồi mỗi lần bỏ đi một nửa.
+
+15
+00:01:15.869 --> 00:01:22.138
+Mười bước chia đôi mới được ba chữ số, trong khi Newton năm bước đã được mười ba.
+
+16
+00:01:39.100 --> 00:01:44.147
+Với x bình trừ hai, công thức là x mới bằng trung bình của x và hai chia x.
+
+17
+00:01:44.147 --> 00:01:51.077
+Người Babylon đã dùng nó từ bốn nghìn năm trước: lấy hình chữ nhật diện tích hai, cạnh x và hai chia x.
+
+18
+00:01:51.077 --> 00:01:58.950
+Cạnh này dài quá thì cạnh kia ngắn quá, lấy trung bình hai cạnh thì được hình gần vuông hơn, và cạnh tiến về căn hai.
+
+19
+00:01:59.100 --> 00:02:05.025
+Newton còn giải được cả những phương trình không có công thức, như cos x bằng x.
+
+20
+00:02:05.025 --> 00:02:08.729
+Đặt f bằng cos x trừ x, xuất phát từ một phẩy năm.
+
+21
+00:02:08.729 --> 00:02:14.950
+Ba bước đã được không phẩy bảy ba chín không tám năm một, đúng bảy chữ số thập phân.
+
+22
+00:02:15.100 --> 00:02:17.347
+Nhưng Newton có thể thất bại.
+
+23
+00:02:17.347 --> 00:02:27.344
+Với f bằng x mũ ba trừ hai x cộng hai, xuất phát từ không: tiếp tuyến đưa ta tới một, rồi quay về không, cứ thế kẹt vòng mãi mãi.
+
+24
+00:02:27.344 --> 00:02:36.100
+Điểm xuất phát rất quan trọng: bắt đầu từ trừ hai thì hội tụ nhanh về nghiệm thật, trừ một phẩy bảy sáu chín hai.
+
+25
+00:02:37.500 --> 00:02:40.217
+Một trường hợp nữa làm Newton chậm lại: nghiệm kép.
+
+26
+00:02:40.217 --> 00:02:43.359
+Với f x bằng x bình phương, đồ thị chỉ chạm trục tại không.
+
+27
+00:02:43.359 --> 00:02:50.550
+Công thức cho x mới bằng x cũ chia hai: mỗi bước sai số chỉ giảm một nửa, chậm như phương pháp chia đôi, vì đạo hàm cũng tiến về không.
+
+28
+00:02:50.700 --> 00:02:52.925
+Tóm lại: x mới bằng x cũ trừ f chia f phẩy.
+
+29
+00:02:52.925 --> 00:02:55.875
+Với x bình trừ hai, đó là trung bình của x và hai chia x.
+
+30
+00:02:55.875 --> 00:03:02.550
+Sai số mới cỡ bình phương sai số cũ, nên chữ số đúng tăng gấp đôi, miễn là điểm xuất phát đủ tốt và nghiệm không phải nghiệm kép.
+
+31
+00:03:02.700 --> 00:03:08.608
+Đố bạn: nếu muốn tìm căn bậc ba của hai bằng Newton, công thức lặp sẽ là gì?
+
+32
+00:03:08.608 --> 00:03:10.008
+Để lại đáp án nhé.
+

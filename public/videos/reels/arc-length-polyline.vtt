@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:01.968
+Thước kẻ chỉ đo được đoạn thẳng.
+
+2
+00:00:01.968 --> 00:00:03.850
+Vậy làm sao đo độ dài của một đường cong?
+
+3
+00:00:04.000 --> 00:00:07.464
+Hãy xem một bánh xe bán kính một lăn trên đường.
+
+4
+00:00:07.464 --> 00:00:12.083
+Một điểm trên vành bánh xe vẽ nên một đường cong gọi là cycloid.
+
+5
+00:00:12.083 --> 00:00:15.980
+Một vòm cycloid dài đúng tám lần bán kính, tức là tám.
+
+6
+00:00:15.980 --> 00:00:18.650
+Ta sẽ kiểm tra điều này ở cuối video.
+
+7
+00:00:18.800 --> 00:00:21.888
+Ý tưởng: chọn một vài điểm trên đường cong và nối chúng bằng các đoạn thẳng.
+
+8
+00:00:21.888 --> 00:00:23.350
+Ta được một đường gấp khúc nội tiếp.
+
+9
+00:00:23.350 --> 00:00:27.250
+Với bốn đoạn trên đồ thị y bằng sin x, từ không đến pi, độ dài gấp khúc khoảng ba phẩy bảy chín.
+
+10
+00:00:27.400 --> 00:00:31.019
+Chia nhỏ dần: mười sáu đoạn, rồi sáu mươi tư đoạn.
+
+11
+00:00:31.019 --> 00:00:37.026
+Đường gấp khúc ép sát vào đường cong, và độ dài của nó tăng dần về ba phẩy tám hai.
+
+12
+00:00:37.026 --> 00:00:43.250
+Đó chính là độ dài cung, tích phân từ không đến pi của căn một cộng cos bình phương x.
+
+13
+00:00:43.400 --> 00:00:44.172
+Phóng to một đoạn nhỏ.
+
+14
+00:00:44.172 --> 00:00:46.664
+Nó là cạnh huyền của một tam giác vuông có hai cạnh delta x và delta y.
+
+15
+00:00:46.664 --> 00:00:50.630
+Độ dài đoạn là căn của delta x bình cộng delta y bình, bằng căn một cộng delta y trên delta x bình, nhân delta x.
+
+16
+00:00:50.630 --> 00:00:52.876
+Khi đoạn nhỏ dần, delta y trên delta x dần thành đạo hàm f phẩy.
+
+17
+00:00:52.876 --> 00:00:56.350
+Vì thế độ dài cung là giới hạn tổng các delta s, tức tích phân của căn một cộng f phẩy bình phương.
+
+18
+00:00:56.500 --> 00:00:57.828
+Quay lại cycloid.
+
+19
+00:00:57.828 --> 00:01:02.283
+Chia vòm thành bốn, mười sáu, rồi sáu mươi tư đoạn thẳng.
+
+20
+00:01:02.283 --> 00:01:04.471
+Độ dài gấp khúc tiến về tám.
+
+21
+00:01:04.471 --> 00:01:11.269
+Tám bằng bốn bán kính cộng thêm bốn bán kính nữa: một vòm dài tám lần bán kính bánh xe.
+
+22
+00:01:14.700 --> 00:01:18.257
+Nhưng cẩn thận: không phải đường gấp khúc nào cũng cho đúng độ dài.
+
+23
+00:01:18.257 --> 00:01:22.344
+Xét đường chéo của hình vuông cạnh một, dài căn hai, khoảng một phẩy bốn một.
+
+24
+00:01:22.344 --> 00:01:24.043
+Đi theo bậc thang ngang rồi dọc.
+
+25
+00:01:24.043 --> 00:01:27.759
+Dù chia nhỏ bao nhiêu bậc, tổng độ dài luôn là một cộng một, bằng hai.
+
+26
+00:01:27.759 --> 00:01:35.350
+Bậc thang ngày càng sát đường chéo, nhưng độ dài không tiến về căn hai, vì các bậc đi ngang rồi đi dọc, không nằm ép theo hướng của đường chéo.
+
+27
+00:01:35.500 --> 00:01:39.665
+Thử công thức với parabol y bằng x bình trên đoạn từ không đến một.
+
+28
+00:01:39.665 --> 00:01:43.829
+Tích phân căn một cộng bốn x bình cho khoảng một phẩy bốn bảy chín.
+
+29
+00:01:43.829 --> 00:01:53.650
+Gấp khúc hai đoạn dài một phẩy bốn sáu không bốn, bốn đoạn một phẩy bốn bảy bốn ba, mười sáu đoạn một phẩy bốn bảy tám bảy: tiến về đúng con số tích phân cho.
+
+30
+00:01:53.800 --> 00:02:03.550
+Kiểm tra với đường tròn bán kính một: vẽ đa giác đều nội tiếp sáu, mười hai, hai mươi tư, rồi chín mươi sáu cạnh, đúng như cách của Archimedes.
+
+31
+00:02:03.550 --> 00:02:07.436
+Chu vi tăng từ sáu về hai pi, khoảng sáu phẩy hai tám ba.
+
+32
+00:02:07.436 --> 00:02:11.050
+Cùng một ý tưởng, đã dùng từ hơn hai nghìn năm trước.
+
+33
+00:02:11.200 --> 00:02:15.493
+Với đường cong tham số, độ dài là tích phân căn x phẩy bình cộng y phẩy bình theo t.
+
+34
+00:02:15.493 --> 00:02:20.297
+Với cycloid, x phẩy bằng một trừ cos t, y phẩy bằng sin t, nên tốc độ bằng hai sin t chia hai.
+
+35
+00:02:20.297 --> 00:02:25.510
+Độ dài chính là diện tích dưới đường tốc độ: tích phân từ không đến hai pi cho bốn cộng bốn, bằng tám.
+
+36
+00:02:25.510 --> 00:02:27.350
+Đó là lời chứng minh cho con số tám.
+
+37
+00:02:27.500 --> 00:02:31.616
+Nhưng có những đường cong dài vô hạn, như đường Koch.
+
+38
+00:02:31.616 --> 00:02:38.450
+Mỗi bước, mỗi đoạn được thay bằng bốn đoạn dài một phần ba, nên độ dài nhân bốn phần ba.
+
+39
+00:02:38.450 --> 00:02:43.731
+Gấp khúc dài mãi không dừng, nên đường Koch không có độ dài hữu hạn.
+
+40
+00:02:45.500 --> 00:02:48.921
+Tóm lại: chia đường cong thành những đoạn thẳng nhỏ nằm ép theo đường cong.
+
+41
+00:02:48.921 --> 00:02:51.613
+Mỗi đoạn dài căn một cộng f phẩy bình phương, nhân delta x.
+
+42
+00:02:51.613 --> 00:02:55.992
+Cho số đoạn tiến ra vô cùng, ta được độ dài cung bằng tích phân căn một cộng f phẩy bình phương.
+
+43
+00:02:55.992 --> 00:02:59.550
+Với đường tham số, lấy tích phân của tốc độ; vòm cycloid bán kính r dài tám r.
+
+44
+00:02:59.700 --> 00:03:04.360
+Đố bạn: đồ thị y bằng cosh x trên đoạn từ trừ một đến một dài hai sinh một, khoảng hai phẩy ba năm.
+
+45
+00:03:04.360 --> 00:03:06.808
+Còn đoạn thẳng nối hai đầu mút của nó dài bao nhiêu?
+
+46
+00:03:06.808 --> 00:03:07.703
+Vì sao nó ngắn hơn?
+
+47
+00:03:07.703 --> 00:03:08.550
+Để lại đáp án nhé.
+

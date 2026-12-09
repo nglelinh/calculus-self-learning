@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:02.920
+Một chiếc xe tăng tốc.
+
+2
+00:00:02.920 --> 00:00:08.238
+Quãng đường là một phẩy năm tê bình, và đồng hồ chỉ tốc độ từng lúc.
+
+3
+00:00:08.238 --> 00:00:11.522
+Lúc tê bằng hai, kim chỉ sáu mét một giây.
+
+4
+00:00:11.522 --> 00:00:15.354
+Nhưng tốc độ tại đúng một thời điểm, nghĩa là gì?
+
+5
+00:00:16.200 --> 00:00:21.462
+Thứ ta đo được là quãng đường trong một khoảng thời gian, từ hai tới hai cộng hát.
+
+6
+00:00:21.462 --> 00:00:26.532
+Với hát bằng hai, xe đi từ sáu tới hai mươi bốn mét, tốc độ trung bình là chín.
+
+7
+00:00:26.532 --> 00:00:28.650
+Đó chính là độ dốc của cát tuyến.
+
+8
+00:00:28.800 --> 00:00:34.642
+Thu nhỏ hát: một, rồi không phẩy năm, không phẩy một, không phẩy không một.
+
+9
+00:00:34.642 --> 00:00:38.770
+Cát tuyến quay dần, và tốc độ trung bình tiến về sáu.
+
+10
+00:00:38.770 --> 00:00:41.185
+Cát tuyến trở thành tiếp tuyến.
+
+11
+00:00:59.700 --> 00:01:02.420
+Lấy hát âm, tức là nhìn về quá khứ.
+
+12
+00:01:02.420 --> 00:01:07.392
+Tốc độ trung bình nhỏ hơn sáu một chút, nhưng cũng tiến tới sáu.
+
+13
+00:01:21.500 --> 00:01:23.061
+Giờ cho xe chạy lại.
+
+14
+00:01:23.061 --> 00:01:29.073
+Tiếp tuyến trượt theo xe, và độ dốc của nó luôn khớp với số chỉ trên đồng hồ.
+
+15
+00:01:29.073 --> 00:01:31.962
+Xe nhanh dần, nên tiếp tuyến dốc dần.
+
+16
+00:01:51.300 --> 00:01:54.112
+Ta có thể tính đúng bằng đại số, không cần thử từng hát.
+
+17
+00:01:54.112 --> 00:01:58.932
+Một phẩy năm nhân hai cộng hát bình, trừ sáu, chia hát, rút gọn thành sáu cộng một phẩy năm hát.
+
+18
+00:01:58.932 --> 00:02:00.689
+Cho hát về không: sáu mét một giây.
+
+19
+00:02:00.689 --> 00:02:03.350
+Tổng quát, đạo hàm của một phẩy năm tê bình là ba tê.
+
+20
+00:02:03.500 --> 00:02:08.144
+Giờ một xe đang phanh: quãng đường mười hai tê trừ một phẩy năm tê bình.
+
+21
+00:02:08.144 --> 00:02:12.852
+Lúc đầu mười hai mét một giây, rồi chậm dần, và dừng hẳn lúc tê bằng bốn.
+
+22
+00:02:12.852 --> 00:02:17.109
+Tiếp tuyến thoải dần, kim đồng hồ tụt dần theo mười hai trừ ba tê.
+
+23
+00:02:17.109 --> 00:02:20.850
+Lúc tê bằng bốn, tiếp tuyến nằm ngang, vận tốc bằng không.
+
+24
+00:02:21.000 --> 00:02:30.068
+Một xe lùi về mốc sáu mét rồi lập tức chạy tiến: vị trí là sáu cộng sáu nhân trị tuyệt đối tê trừ hai, đồ thị có một góc nhọn.
+
+25
+00:02:30.068 --> 00:02:35.177
+Cát tuyến phía phải luôn có độ dốc cộng sáu, phía trái luôn là trừ sáu.
+
+26
+00:02:35.177 --> 00:02:41.150
+Hai phía không gặp nhau, nên không có tiếp tuyến, không có đạo hàm tại tê bằng hai.
+
+27
+00:02:41.300 --> 00:02:42.012
+Làm bằng số cho chắc.
+
+28
+00:02:42.012 --> 00:02:49.331
+Với s bằng một phẩy năm t bình tại t bằng hai, tốc độ trung bình là sáu cộng một phẩy năm h: h bằng một cho bảy phẩy năm, h bằng không phẩy không không một cho sáu phẩy không không một năm, còn h âm thì hơi dưới sáu.
+
+29
+00:02:49.331 --> 00:02:52.550
+Mẹo nhỏ: lấy khoảng đối xứng hai bên t bằng hai thì ra đúng sáu với mọi h, vì s là hàm bậc hai.
+
+30
+00:02:52.700 --> 00:02:56.731
+Tóm lại: tốc độ tức thời là giới hạn của tốc độ trung bình khi hát tiến về không.
+
+31
+00:02:56.731 --> 00:03:00.066
+Đạo hàm là độ dốc tiếp tuyến, và cũng là số chỉ của đồng hồ tốc độ.
+
+32
+00:03:00.066 --> 00:03:03.550
+Ở góc nhọn, hai phía cho hai giới hạn khác nhau, nên không có đạo hàm.
+
+33
+00:03:03.700 --> 00:03:10.078
+Đố bạn: tốc độ trung bình trên cả quãng từ không tới bốn giây bằng số chỉ đồng hồ vào lúc nào?
+
+34
+00:03:10.078 --> 00:03:11.299
+Để lại đáp án nhé.
+

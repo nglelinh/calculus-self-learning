@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.406
+Nối hai điểm bất kỳ trên đồ thị bằng một dây cung.
+
+2
+00:00:04.406 --> 00:00:06.984
+Dây nằm trên hay nằm dưới đồ thị?
+
+3
+00:00:06.984 --> 00:00:13.624
+Với y bằng x bình phương, dây cung luôn nằm trên đồ thị, kéo hai đầu đi đâu cũng vậy.
+
+4
+00:00:13.624 --> 00:00:14.718
+Đó là hàm lồi.
+
+5
+00:00:14.718 --> 00:00:20.577
+Với logarit, dây cung nằm dưới đồ thị: đó là hàm lõm, tức trừ f là hàm lồi.
+
+6
+00:00:26.100 --> 00:00:33.182
+Cách khác: đi dọc đồ thị lồi thì tiếp tuyến luôn quay ngược chiều kim đồng hồ, độ dốc chỉ tăng.
+
+7
+00:00:33.182 --> 00:00:38.699
+Đạo hàm 2x là một đường thẳng đi lên, nên đạo hàm cấp hai bằng hai, dương.
+
+8
+00:00:38.699 --> 00:00:42.650
+Quy tắc: f″ không âm thì lồi, f″ không dương thì lõm.
+
+9
+00:00:42.800 --> 00:00:49.469
+Hàm bậc ba x³ − 3x² + 2 có f″ bằng 6x − 6: cong xuống ở bên trái, cong lên ở bên phải.
+
+10
+00:00:49.469 --> 00:00:52.803
+Tại x bằng một, f″ đổi dấu, đó là điểm uốn.
+
+11
+00:00:52.803 --> 00:01:01.954
+Tiếp tuyến tại đây xuyên qua đồ thị, vì chênh lệch giữa đồ thị và tiếp tuyến là (x − 1)³: âm bên trái, dương bên phải.
+
+12
+00:01:07.300 --> 00:01:10.967
+Cẩn thận: f″ bằng không chưa đủ để là điểm uốn.
+
+13
+00:01:10.967 --> 00:01:14.556
+Với x⁴, f″ bằng 12x² chạm không rồi lại dương.
+
+14
+00:01:14.556 --> 00:01:18.223
+Hàm này lồi trên cả trục số, không có điểm uốn.
+
+15
+00:01:19.000 --> 00:01:22.881
+Hàm lồi khả vi còn nằm trên mọi tiếp tuyến của nó.
+
+16
+00:01:22.881 --> 00:01:27.927
+Kéo điểm tiếp xúc dọc đồ thị, đồ thị luôn ở phía trên tiếp tuyến.
+
+17
+00:01:27.927 --> 00:01:35.923
+Tại điểm có đạo hàm bằng không, tiếp tuyến nằm ngang và cả đồ thị nằm trên nó: đó là cực tiểu toàn cục.
+
+18
+00:01:41.700 --> 00:01:46.817
+Với hàm lõm, trung bình của các giá trị nhỏ hơn giá trị tại trung bình.
+
+19
+00:01:46.817 --> 00:01:49.412
+Thử với logarit tại hai điểm 2 và 8.
+
+20
+00:01:49.412 --> 00:01:56.187
+Tại x bằng 5, logarit của 5 xấp xỉ 1,61, còn trung bình của ln 2 và ln 8 là ln 4, khoảng 1,39.
+
+21
+00:01:56.187 --> 00:02:03.250
+Vì logarit tăng, ta được 5 lớn hơn hoặc bằng 4: trung bình cộng lớn hơn hoặc bằng trung bình nhân.
+
+22
+00:02:03.400 --> 00:02:07.554
+Ngại rủi ro: có 100 triệu, tung đồng xu được 150 hoặc còn 50.
+
+23
+00:02:07.554 --> 00:02:13.955
+Kỳ vọng là 100 triệu, nhưng độ thoả dụng logarit là hàm lõm, nên độ thoả dụng kỳ vọng nhỏ hơn.
+
+24
+00:02:13.955 --> 00:02:21.650
+Mức chắc chắn cho cùng độ thoả dụng là căn của 7500, khoảng 86,6 triệu: sẵn sàng trả tới 13,4 triệu phí bảo hiểm.
+
+25
+00:02:21.800 --> 00:02:26.382
+Trong học máy, hạ gradient từ hai điểm xuất phát khác nhau.
+
+26
+00:02:26.382 --> 00:02:29.799
+Hàm mất mát lồi ở trên luôn về cùng một đáy.
+
+27
+00:02:29.799 --> 00:02:37.954
+Hàm không lồi ở dưới có nhiều đáy: hai điểm xuất phát rơi vào hai đáy khác nhau, một đáy tốt hơn đáy kia.
+
+28
+00:02:47.400 --> 00:02:50.590
+Tóm lại: lồi là dây cung nằm trên đồ thị, lõm là nằm dưới.
+
+29
+00:02:50.590 --> 00:02:52.845
+f″ không âm thì lồi, không dương thì lõm.
+
+30
+00:02:52.845 --> 00:02:54.330
+Điểm uốn là nơi f″ đổi dấu.
+
+31
+00:02:54.330 --> 00:02:59.555
+Bất đẳng thức Jensen: giá trị tại trung bình không vượt quá trung bình các giá trị với hàm lồi.
+
+32
+00:02:59.555 --> 00:03:02.250
+Logarit lõm cho AM–GM và mô tả người ngại rủi ro.
+
+33
+00:03:02.400 --> 00:03:07.609
+Câu đố: f(x) bằng e mũ trừ x bình phương lồi trên những khoảng nào?
+
+34
+00:03:07.609 --> 00:03:09.708
+Gợi ý: tính f″ rồi xét dấu.
+

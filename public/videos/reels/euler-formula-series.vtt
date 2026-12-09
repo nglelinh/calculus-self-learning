@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:06.007
+e mũ x bằng một cộng x cộng x bình trên hai giai thừa cộng x mũ ba trên ba giai thừa, và cứ thế.
+
+2
+00:00:06.007 --> 00:00:09.850
+Nếu thay x bằng i nhân x, với i là đơn vị ảo, thì chuyện gì xảy ra?
+
+3
+00:00:10.000 --> 00:00:13.657
+Mỗi số hạng của chuỗi là một mũi tên trong mặt phẳng phức.
+
+4
+00:00:13.657 --> 00:00:14.603
+Bắt đầu từ một.
+
+5
+00:00:14.603 --> 00:00:18.133
+Nhân với i là quay chín mươi độ ngược chiều kim đồng hồ.
+
+6
+00:00:18.133 --> 00:00:24.186
+Với x bằng một, ta thêm lần lượt i x, rồi i x bình trên hai giai thừa, và các số hạng tiếp theo.
+
+7
+00:00:24.186 --> 00:00:27.780
+Mỗi lần nhân i x: quay chín mươi độ và nhân độ dài với x.
+
+8
+00:00:27.780 --> 00:00:30.617
+Chia cho k giai thừa nên các mũi tên nhỏ dần.
+
+9
+00:00:30.617 --> 00:00:35.850
+Đường gấp khúc cuộn lại về một điểm trên đường tròn đơn vị: cos một cộng i sin một.
+
+10
+00:00:36.000 --> 00:00:36.672
+Tách phần thực và phần ảo.
+
+11
+00:00:36.672 --> 00:00:40.081
+Vì i bình bằng trừ một, i mũ ba bằng trừ i, i mũ bốn bằng một, các số hạng chẵn nằm trên trục thực, các số hạng lẻ nằm trên trục ảo.
+
+12
+00:00:40.081 --> 00:00:42.818
+Phần thực là một trừ x bình trên hai giai thừa cộng x mũ bốn trên bốn giai thừa, chính là chuỗi của cos x.
+
+13
+00:00:42.818 --> 00:00:44.600
+Phần ảo là x trừ x mũ ba trên ba giai thừa, chính là chuỗi của sin x.
+
+14
+00:00:44.600 --> 00:00:46.150
+Vậy e mũ i x bằng cos x cộng i sin x: đó là công thức Euler.
+
+15
+00:00:46.300 --> 00:00:49.567
+Phía dưới là đồ thị cos x và sin x theo x.
+
+16
+00:00:49.567 --> 00:00:53.300
+Hai chấm là phần thực và phần ảo của tổng riêng.
+
+17
+00:00:54.000 --> 00:00:54.815
+Tăng x lên hai.
+
+18
+00:00:54.815 --> 00:00:58.621
+Các mũi tên dài hơn, đường gấp khúc vung ra xa hơn trước khi cuộn lại.
+
+19
+00:00:58.621 --> 00:01:03.350
+Nhưng điểm cuối vẫn nằm trên đường tròn đơn vị, và hai chấm bám theo đồ thị cos và sin.
+
+20
+00:01:03.500 --> 00:01:09.239
+Với x bằng pi, đường gấp khúc vung rất xa, nhưng điểm cuối vẫn về trừ một.
+
+21
+00:01:09.239 --> 00:01:13.038
+Đó là đẳng thức nổi tiếng e mũ i pi bằng trừ một.
+
+22
+00:01:13.900 --> 00:01:18.461
+Bây giờ bỏ đường gấp khúc, chỉ giữ điểm cos x cộng i sin x.
+
+23
+00:01:18.461 --> 00:01:29.208
+Cho x chạy tiếp từ pi thêm một vòng, điểm quay đều đúng một vòng trên đường tròn đơn vị, còn hai chấm phía dưới chạy dọc đồ thị cos và sin.
+
+24
+00:01:33.200 --> 00:01:34.974
+Vì sao công thức này quý như vậy?
+
+25
+00:01:34.974 --> 00:01:39.274
+Nhân hai số e mũ i a và e mũ i b thì được e mũ i của a cộng b: các góc cộng lại.
+
+26
+00:01:39.274 --> 00:01:42.070
+Kéo a và b đi đâu, mũi tên tích luôn nằm ở góc tổng.
+
+27
+00:01:42.070 --> 00:01:53.950
+Khai triển tích cos a cộng i sin a nhân cos b cộng i sin b, rồi so phần thực và phần ảo, ta ra luôn công thức cộng: cos của a cộng b bằng cos a cos b trừ sin a sin b, và sin của a cộng b bằng sin a cos b cộng cos a sin b.
+
+28
+00:01:54.100 --> 00:02:00.642
+Thêm phần thực vào số mũ: e mũ của trừ không phẩy một lăm cộng i, nhân t, bằng e mũ trừ không phẩy một lăm t nhân e mũ i t.
+
+29
+00:02:00.642 --> 00:02:03.407
+Điểm vừa quay vừa co lại: một đường xoắn ốc vào gốc.
+
+30
+00:02:03.407 --> 00:02:09.896
+Phần thực của nó là e mũ trừ không phẩy một lăm t nhân cos t, một dao động tắt dần, như lò xo có ma sát hay mạch điện RLC.
+
+31
+00:02:09.896 --> 00:02:12.714
+Công thức Euler biến dao động thành chuyển động quay.
+
+32
+00:02:12.714 --> 00:02:16.650
+Nếu phần thực dương thì xoắn ốc đi ra, dao động lớn dần và hệ mất ổn định.
+
+33
+00:02:16.800 --> 00:02:22.976
+Giải phương trình z mũ n bằng một: các nghiệm là e mũ hai pi i k chia n, chia đều đường tròn.
+
+34
+00:02:22.976 --> 00:02:27.559
+Ba nghiệm, năm nghiệm, tám nghiệm, và tổng của chúng luôn bằng không.
+
+35
+00:02:27.559 --> 00:02:33.868
+Mỗi nghiệm quay một góc hai pi chia n; nhân với chính nó n lần là quay đủ một vòng, về lại một.
+
+36
+00:02:33.868 --> 00:02:38.450
+Và trường hợp đẹp nhất, nửa vòng quay: e mũ i pi cộng một bằng không.
+
+37
+00:02:38.600 --> 00:02:43.767
+Tóm lại: chuỗi của e mũ i x là một đường gấp khúc trong mặt phẳng phức, mỗi số hạng quay thêm chín mươi độ.
+
+38
+00:02:43.767 --> 00:02:49.997
+Các số hạng chẵn cho cos x, các số hạng lẻ cho sin x, nên e mũ i x bằng cos x cộng i sin x, một điểm quay trên đường tròn đơn vị.
+
+39
+00:02:49.997 --> 00:02:54.150
+Phép nhân trở thành cộng góc, và nghiệm của z mũ n bằng một là e mũ hai pi i k chia n.
+
+40
+00:02:54.300 --> 00:03:00.312
+Đố bạn: với x bằng pi, tổng riêng chỉ gồm phần thực là bao nhiêu sau một, ba, năm số hạng?
+
+41
+00:03:00.312 --> 00:03:01.982
+Có tiến về trừ một không?
+
+42
+00:03:01.982 --> 00:03:03.184
+Để lại đáp án nhé.
+

@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:06.850
+Một vòng dây tròn đặt trong dòng nước đang xoáy, trường vận tốc F bằng trừ y, x, không.
+
+2
+00:00:07.000 --> 00:00:15.435
+Đi một vòng trên dây và cộng dồn F chấm d r: đó là lưu số, cho biết dòng nước đẩy ta đi quanh vòng bao nhiêu.
+
+3
+00:00:15.435 --> 00:00:19.923
+Hết một vòng, lưu số bằng hai pi, khoảng sáu phẩy hai tám.
+
+4
+00:00:22.700 --> 00:00:25.535
+Giờ căng một màng xà phòng phẳng trên vòng dây.
+
+5
+00:00:25.535 --> 00:00:29.819
+Curl của F là không, không, hai: những mũi tên đỏ xuyên thẳng qua màng.
+
+6
+00:00:29.819 --> 00:00:34.524
+Thông lượng của curl qua màng phẳng bằng hai nhân diện tích pi, tức là hai pi.
+
+7
+00:00:34.524 --> 00:00:35.550
+Bằng đúng lưu số!
+
+8
+00:00:35.700 --> 00:00:40.445
+Thổi màng phồng lên thành bong bóng, vòng dây vẫn giữ nguyên.
+
+9
+00:00:40.445 --> 00:00:48.613
+Thông lượng vẫn là sáu phẩy hai tám: màng to hơn, nhưng curl xuyên xiên nên phần lớn hơn bù trừ vừa khít.
+
+10
+00:00:48.613 --> 00:00:53.203
+Bóp méo màng kiểu gì cũng vậy, cả khi màng võng xuống dưới.
+
+11
+00:00:53.203 --> 00:00:56.392
+Chỉ biên quyết định thông lượng của curl.
+
+12
+00:01:11.700 --> 00:01:12.198
+Vì sao?
+
+13
+00:01:12.198 --> 00:01:15.613
+Nhìn từ trên xuống, chia màng thành những ô nhỏ.
+
+14
+00:01:15.613 --> 00:01:22.587
+Lưu số quanh hai ô kề nhau triệt tiêu ở cạnh chung, vì hai ô đi cạnh đó theo hai chiều ngược nhau.
+
+15
+00:01:22.587 --> 00:01:28.350
+Chỉ còn lại những cạnh nằm trên vòng dây, và tổng của chúng là lưu số quanh biên.
+
+16
+00:01:28.500 --> 00:01:29.816
+Giờ đổi vòng dây.
+
+17
+00:01:29.816 --> 00:01:40.038
+Với bán kính R, curl đều bằng hai nên thông lượng bằng hai nhân pi R bình, và lưu số cũng vậy: vòng nhỏ lại thì ít, to ra thì nhiều.
+
+18
+00:01:42.000 --> 00:01:44.114
+Nghiêng vòng dây một góc an-pha.
+
+19
+00:01:44.114 --> 00:01:52.439
+Pháp tuyến màu tím lệch khỏi curl màu đỏ, và chỉ phần curl dọc theo pháp tuyến mới đi qua màng: lưu số bằng hai pi cos an-pha.
+
+20
+00:01:52.439 --> 00:01:57.130
+Ở chín mươi độ, vòng dựng đứng, nước chảy ngang qua, lưu số bằng không.
+
+21
+00:01:57.130 --> 00:02:01.888
+Ở một trăm tám mươi độ, vòng lật ngược và đi theo chiều kia: trừ hai pi.
+
+22
+00:02:01.888 --> 00:02:03.870
+Chiều của biên quyết định dấu.
+
+23
+00:02:03.870 --> 00:02:09.750
+Lưu số lớn nhất khi pháp tuyến trùng với curl: curl chỉ ra trục xoáy và độ mạnh của xoáy.
+
+24
+00:02:09.900 --> 00:02:13.237
+Thử một trường khác: F bằng trừ y mũ ba, x mũ ba, không.
+
+25
+00:02:13.237 --> 00:02:17.885
+Curl bằng không, không, ba nhân x bình cộng y bình: xoáy mạnh dần ra phía mép.
+
+26
+00:02:17.885 --> 00:02:25.096
+Lưu số quanh vòng tròn bằng ba pi chia hai, khoảng bốn phẩy bảy một hai, và thông lượng curl qua màng cũng đúng bằng vậy.
+
+27
+00:02:25.096 --> 00:02:28.791
+Thổi phồng màng lên hay cho võng xuống, con số vẫn giữ nguyên.
+
+28
+00:02:28.791 --> 00:02:34.750
+Khi màng phẳng nằm trong mặt z bằng không, định lý Stokes thu về đúng định lý Green trong mặt phẳng.
+
+29
+00:02:34.900 --> 00:02:40.699
+Tóm lại, định lý Stokes: tích phân mặt của curl F chấm pháp tuyến bằng tích phân đường của F quanh biên.
+
+30
+00:02:40.699 --> 00:02:44.825
+Với trường xoáy này, mọi màng có biên là đường tròn đơn vị đều cho hai pi.
+
+31
+00:02:44.825 --> 00:02:47.612
+Chỉ biên quyết định, không phải hình dạng của mặt.
+
+32
+00:02:47.612 --> 00:02:51.850
+Nghiêng vòng thì lưu số nhân thêm cos an-pha, và đổi chiều biên thì đổi dấu.
+
+33
+00:02:52.000 --> 00:03:00.528
+Đố bạn: nếu thổi bong bóng thành một mặt cầu kín, không còn biên nữa, thì thông lượng của curl bằng bao nhiêu?
+
+34
+00:03:00.528 --> 00:03:01.923
+Để lại đáp án nhé.
+

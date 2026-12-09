@@ -1,0 +1,182 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:01.606
+Lấy một tờ giấy kẻ ô.
+
+2
+00:00:01.606 --> 00:00:04.134
+Chiều ngang ghi góc thê-ta, từ không tới hai pi.
+
+3
+00:00:04.134 --> 00:00:05.450
+Chiều dọc ghi bán kính r.
+
+4
+00:00:05.600 --> 00:00:12.548
+Giờ cuộn tờ giấy lại: mép dưới, nơi r bằng không, co thành một điểm, còn hai mép trái phải dán vào nhau.
+
+5
+00:00:12.548 --> 00:00:13.684
+Ta được lưới cực.
+
+6
+00:00:13.684 --> 00:00:20.231
+Mỗi đường r bằng hằng số thành một đường tròn, mỗi đường thê-ta bằng hằng số thành một tia từ tâm.
+
+7
+00:00:20.231 --> 00:00:24.975
+Một điểm giờ được mô tả bằng hai câu hỏi: đi bao xa, và theo hướng nào.
+
+8
+00:00:24.975 --> 00:00:28.850
+Đổi về x, y bằng x bằng r cos thê-ta, y bằng r sin thê-ta.
+
+9
+00:00:29.000 --> 00:00:31.432
+Trên tờ giấy, các ô đều bằng nhau.
+
+10
+00:00:31.432 --> 00:00:35.866
+Nhưng sau khi cuộn, ô gần tâm bé tí, còn ô ngoài rìa phình to.
+
+11
+00:00:35.866 --> 00:00:42.017
+Diện tích một ô cực xấp xỉ r nhân d r nhân d thê-ta: càng xa tâm, ô càng phình theo r.
+
+12
+00:00:42.017 --> 00:00:44.950
+Đó là lý do có chữ r trong tích phân cực.
+
+13
+00:00:45.100 --> 00:00:48.169
+Toạ độ cực vẽ được những đường rất đẹp.
+
+14
+00:00:48.169 --> 00:00:52.575
+Cho bút chạy r bằng cos k thê-ta khi thê-ta đi một vòng.
+
+15
+00:00:52.575 --> 00:00:54.227
+k bằng hai: bốn cánh.
+
+16
+00:00:54.227 --> 00:00:58.555
+k bằng ba: chỉ ba cánh, vì bút đi qua mỗi cánh hai lần.
+
+17
+00:00:58.555 --> 00:01:00.207
+k bằng bốn: tám cánh.
+
+18
+00:01:00.207 --> 00:01:01.860
+k bằng năm: năm cánh.
+
+19
+00:01:01.860 --> 00:01:05.715
+Quy luật: k lẻ thì k cánh, k chẵn thì hai k cánh.
+
+20
+00:01:21.500 --> 00:01:27.591
+Lên ba chiều, thêm một góc phi đo từ trục đứng: đó là toạ độ cầu, rô, thê-ta, phi.
+
+21
+00:01:27.591 --> 00:01:36.950
+Kinh tuyến là thê-ta bằng hằng, vĩ tuyến là phi bằng hằng, và thể tích một ô xấp xỉ rô bình sin phi, nhân d rô d thê-ta d phi.
+
+22
+00:01:37.100 --> 00:01:39.912
+Dùng d A bằng r d r d thê-ta để tính diện tích hình tròn.
+
+23
+00:01:39.912 --> 00:01:43.563
+Bóc hình tròn thành từng vành mỏng: vành bán kính r dài hai pi r, dày d r.
+
+24
+00:01:43.563 --> 00:01:48.003
+Duỗi thẳng các vành rồi xếp chồng lên, ta được gần đúng một tam giác, đáy hai pi R, cao R.
+
+25
+00:01:48.003 --> 00:01:51.950
+Diện tích bằng một nửa đáy nhân cao, tức tích phân hai pi r d r, bằng pi R bình.
+
+26
+00:01:52.100 --> 00:01:54.045
+Đường tim r bằng một cộng cos thê-ta.
+
+27
+00:01:54.045 --> 00:01:59.670
+Mỗi lát quạt mỏng có diện tích một nửa r bình d thê-ta, nên diện tích miền cực là một nửa tích phân r bình.
+
+28
+00:01:59.670 --> 00:02:03.350
+Với đường tim, kết quả là ba pi chia hai, khoảng bốn phẩy bảy một hai.
+
+29
+00:02:03.500 --> 00:02:04.621
+Hai đường xoắn ốc.
+
+30
+00:02:04.621 --> 00:02:09.541
+Xoắn ốc Archimedes, r bằng a thê-ta: các vòng cách đều nhau, như rãnh đĩa than.
+
+31
+00:02:09.541 --> 00:02:17.450
+Xoắn ốc lô-ga-rít, r bằng e mũ không phẩy hai bốn thê-ta: mỗi vòng to gấp khoảng bốn phẩy năm lần vòng trước, như vỏ ốc anh vũ.
+
+32
+00:02:17.600 --> 00:02:24.844
+Đổi phương trình sang toạ độ cực: x bình cộng y bình bằng hai x trở thành r bình bằng hai r cos thê-ta, tức r bằng hai cos thê-ta, một đường tròn đi qua gốc.
+
+33
+00:02:24.844 --> 00:02:27.797
+Còn đường thẳng y bằng một thì thành r bằng một chia sin thê-ta.
+
+34
+00:02:27.797 --> 00:02:29.550
+Mỗi kiểu toạ độ hợp với một kiểu hình.
+
+35
+00:02:29.700 --> 00:02:33.461
+Và mẹo nổi tiếng nhất của toạ độ cực: tích phân e mũ trừ x bình trên cả trục số.
+
+36
+00:02:33.461 --> 00:02:35.106
+Hàm này không có nguyên hàm sơ cấp.
+
+37
+00:02:35.106 --> 00:02:42.252
+Bình phương nó lên thành tích phân kép trên cả mặt phẳng, đổi sang toạ độ cực thì xuất hiện thêm thừa số r, và r nhân e mũ trừ r bình lại có nguyên hàm.
+
+38
+00:02:42.252 --> 00:02:44.650
+Kết quả bằng pi, nên tích phân ban đầu bằng căn pi.
+
+39
+00:02:44.800 --> 00:02:48.762
+Tóm lại: x bằng r cos thê-ta, y bằng r sin thê-ta, r bình bằng x bình cộng y bình.
+
+40
+00:02:48.762 --> 00:02:50.405
+Diện tích ô cực là r d r d thê-ta.
+
+41
+00:02:50.405 --> 00:02:53.497
+Hoa hồng cos k thê-ta có k cánh nếu k lẻ, hai k cánh nếu k chẵn.
+
+42
+00:02:53.497 --> 00:02:56.203
+Diện tích miền cực là một nửa tích phân r bình d thê-ta.
+
+43
+00:02:56.203 --> 00:02:59.150
+Với toạ độ cầu, d V bằng rô bình sin phi d rô d thê-ta d phi.
+
+44
+00:02:59.300 --> 00:03:05.054
+Đố bạn: một cánh của hoa hồng r bằng cos ba thê-ta có diện tích bao nhiêu?
+
+45
+00:03:05.054 --> 00:03:06.454
+Để lại đáp án nhé.
+

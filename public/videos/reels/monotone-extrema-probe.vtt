@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.920
+Đồ thị này đi lên, rồi đi xuống, rồi lại đi lên.
+
+2
+00:00:02.920 --> 00:00:06.650
+Làm sao biết chỗ nào đang lên, chỗ nào đang xuống, mà không cần nhìn hình?
+
+3
+00:00:06.800 --> 00:00:11.845
+Hãy cho một điểm chạy dọc theo đồ thị và vẽ tiếp tuyến tại điểm đó.
+
+4
+00:00:11.845 --> 00:00:16.513
+Tiếp tuyến dốc lên thì tô màu xanh, dốc xuống thì tô màu hồng.
+
+5
+00:00:16.513 --> 00:00:19.450
+Độ dốc của tiếp tuyến chính là đạo hàm.
+
+6
+00:00:19.600 --> 00:00:21.130
+Vẽ giá trị đạo hàm ở bảng dưới.
+
+7
+00:00:21.130 --> 00:00:23.400
+Khi đạo hàm dương, đồ thị phía trên đang tăng.
+
+8
+00:00:23.400 --> 00:00:25.029
+Khi đạo hàm âm, đồ thị đang giảm.
+
+9
+00:00:25.029 --> 00:00:27.250
+Dấu của đạo hàm cho biết hướng đi của hàm số.
+
+10
+00:00:27.400 --> 00:00:30.218
+Chỗ đổi hướng phải có tiếp tuyến nằm ngang, tức đạo hàm bằng không.
+
+11
+00:00:30.218 --> 00:00:32.910
+Với x³ − 3x, đạo hàm là 3x² − 3, bằng không tại x = −1 và x = 1.
+
+12
+00:00:32.910 --> 00:00:35.350
+Bảng dấu của đạo hàm là cộng, trừ, cộng: tăng, giảm, tăng.
+
+13
+00:00:35.500 --> 00:00:43.590
+Quanh x = −1, đạo hàm đổi từ dương sang âm: đồ thị lên rồi xuống, đó là đỉnh, cực đại địa phương, giá trị hai.
+
+14
+00:00:43.590 --> 00:00:50.650
+Quanh x = 1, đạo hàm đổi từ âm sang dương: đáy thung lũng, cực tiểu địa phương, giá trị trừ hai.
+
+15
+00:00:50.800 --> 00:00:53.959
+Vì sao đỉnh buộc phải có đạo hàm bằng không?
+
+16
+00:00:53.959 --> 00:00:58.339
+Kẻ cát tuyến từ đỉnh sang hai phía rồi thu hẹp khoảng cách h.
+
+17
+00:00:58.339 --> 00:01:04.586
+Bên trái cát tuyến dốc lên, bên phải dốc xuống, và cả hai cùng dần về đạo hàm tại đỉnh.
+
+18
+00:01:04.586 --> 00:01:08.750
+Một số vừa không âm vừa không dương chỉ có thể bằng không.
+
+19
+00:01:08.900 --> 00:01:12.524
+Cẩn thận: đạo hàm bằng không chưa chắc là cực trị.
+
+20
+00:01:12.524 --> 00:01:17.017
+Với x³, đạo hàm tại không bằng không, nhưng đồ thị vẫn đi lên.
+
+21
+00:01:17.017 --> 00:01:23.250
+Đạo hàm không đổi dấu, nên không có cực trị: tiếp tuyến nằm ngang mà đồ thị cứ đi lên.
+
+22
+00:01:23.400 --> 00:01:26.590
+Ngược lại, nơi không có đạo hàm cũng có thể là cực trị.
+
+23
+00:01:26.590 --> 00:01:35.868
+Giá trị tuyệt đối của x nhọn xuống tại không: hai phía có độ dốc trừ một và cộng một, nên đạo hàm không tồn tại, nhưng dấu đổi từ âm sang dương, đó là cực tiểu.
+
+24
+00:01:35.868 --> 00:01:37.550
+Điểm tới hạn gồm cả hai loại.
+
+25
+00:01:37.700 --> 00:01:40.875
+Cực đại địa phương chưa chắc là lớn nhất.
+
+26
+00:01:40.875 --> 00:01:49.162
+Trên cả trục số, x³ − 3x tăng mãi nên không có giá trị lớn nhất, và giảm mãi nên không có giá trị nhỏ nhất.
+
+27
+00:01:53.700 --> 00:01:57.126
+Trên một đoạn đóng, ta xét thêm hai đầu mút.
+
+28
+00:01:57.126 --> 00:02:01.330
+Với đoạn từ −2 đến 3, so bốn giá trị: −2, 2, −2 và 18.
+
+29
+00:02:01.330 --> 00:02:08.494
+Quét một đường ngang từ trên xuống, lần đầu chạm đồ thị là giá trị lớn nhất, 18 tại đầu mút.
+
+30
+00:02:08.494 --> 00:02:12.854
+Quét từ dưới lên, giá trị nhỏ nhất là −2, đạt ở hai nơi.
+
+31
+00:02:17.700 --> 00:02:21.530
+Ví dụ đời thường: ném bóng lên, độ cao 20t − 5t².
+
+32
+00:02:21.530 --> 00:02:23.796
+Đạo hàm là vận tốc, 20 − 10t.
+
+33
+00:02:23.796 --> 00:02:28.798
+Tại t = 2 giây vận tốc bằng không, bóng dừng ở đỉnh, cao 20 mét.
+
+34
+00:02:28.798 --> 00:02:32.315
+Vận tốc đổi từ dương sang âm: độ cao cực đại.
+
+35
+00:02:35.800 --> 00:02:38.318
+Tóm lại: đạo hàm dương thì hàm tăng, âm thì giảm.
+
+36
+00:02:38.318 --> 00:02:41.298
+Điểm tới hạn là nơi đạo hàm bằng không hoặc không tồn tại.
+
+37
+00:02:41.298 --> 00:02:44.792
+Đạo hàm đổi dấu cộng sang trừ là cực đại, trừ sang cộng là cực tiểu.
+
+38
+00:02:44.792 --> 00:02:47.721
+Đạo hàm bằng không mà không đổi dấu thì không có cực trị.
+
+39
+00:02:47.721 --> 00:02:50.650
+Trên đoạn đóng, so giá trị ở điểm tới hạn và hai đầu mút.
+
+40
+00:02:50.800 --> 00:02:52.671
+Câu đố: f(x) = x⁴ − 2x².
+
+41
+00:02:52.671 --> 00:02:56.646
+Tìm các điểm tới hạn và các khoảng mà f tăng, giảm.
+

@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.839
+Trên sàn nhà có một đường cong C.
+
+2
+00:00:02.839 --> 00:00:07.730
+Phía trên là một mặt cong, z bằng f của x, y, giống như một trần nhà.
+
+3
+00:00:07.730 --> 00:00:12.550
+Câu hỏi là: bức rèm treo giữa đường cong và trần nhà rộng bao nhiêu?
+
+4
+00:00:12.700 --> 00:00:19.217
+Cho một điểm chạy dọc đường cong, kéo theo một thanh dựng thẳng từ sàn lên tới trần.
+
+5
+00:00:19.217 --> 00:00:22.166
+Thanh đó quét ra một bức rèm uốn lượn.
+
+6
+00:00:22.166 --> 00:00:30.700
+Tích phân đường loại một, tích phân trên C của f d s, chính là diện tích bức rèm này: khoảng sáu phẩy bảy năm.
+
+7
+00:00:34.400 --> 00:00:38.767
+Nhưng đáy rèm là đường cong, vậy tính diện tích thế nào?
+
+8
+00:00:38.767 --> 00:00:41.184
+Ta cắt rèm thành những dải hẹp.
+
+9
+00:00:41.184 --> 00:00:45.473
+Mỗi dải gần như một hình chữ nhật: cao f, rộng delta s.
+
+10
+00:00:45.473 --> 00:00:53.739
+Sáu dải cho sáu phẩy năm bảy, mười hai dải cho sáu phẩy bảy một, bốn mươi tám dải đã sát sáu phẩy bảy năm.
+
+11
+00:00:53.739 --> 00:00:57.092
+Dải càng hẹp, tổng càng gần diện tích thật.
+
+12
+00:00:57.800 --> 00:01:03.078
+Giờ nhìn từ trên xuống, và phóng to một mẩu rất ngắn của đường cong.
+
+13
+00:01:03.078 --> 00:01:07.114
+Phóng đủ gần thì mẩu đó phẳng lì như một đoạn thẳng.
+
+14
+00:01:07.114 --> 00:01:15.108
+Theo định lý Pytago, d s bình bằng d x bình cộng d y bình, nên d s bằng căn của d x bình cộng d y bình.
+
+15
+00:01:19.300 --> 00:01:27.064
+Tính trực tiếp trên đường cong thì khó, nên ta mượn một biến thời gian t, chạy đều từ không đến bốn.
+
+16
+00:01:27.064 --> 00:01:32.887
+Thanh trượt màu vàng đi đều, nhưng điểm trên đường cong lúc nhanh lúc chậm.
+
+17
+00:01:32.887 --> 00:01:37.390
+Tốc độ của nó là độ dài vectơ vận tốc, chuẩn của r phẩy t.
+
+18
+00:01:37.390 --> 00:01:44.377
+Trong một khoảng thời gian d t, điểm đi được quãng đường d s bằng chuẩn r phẩy t nhân d t.
+
+19
+00:01:47.000 --> 00:01:51.979
+Quay lại bức rèm, và trải phẳng nó ra, như gỡ một tấm vải khỏi khung.
+
+20
+00:01:51.979 --> 00:01:57.535
+Trải theo độ dài cung s, đáy dài L, chiều cao vẫn là f, diện tích giữ nguyên.
+
+21
+00:01:57.535 --> 00:01:59.555
+Bây giờ đổi trục đáy sang t.
+
+22
+00:01:59.555 --> 00:02:03.812
+Ở đoạn điểm chạy nhanh, rèm bị kéo cao lên để bù diện tích.
+
+23
+00:02:03.812 --> 00:02:13.481
+Diện tích vẫn là sáu phẩy bảy năm: tích phân trên C của f d s bằng tích phân từ không đến bốn của f của r t, nhân chuẩn r phẩy t, d t.
+
+24
+00:02:13.481 --> 00:02:17.450
+Dải đỏ d t quét ngang chính là tổng Riemann quen thuộc.
+
+25
+00:02:17.600 --> 00:02:21.038
+Thử một cách tham số khác, t bằng phi của u.
+
+26
+00:02:21.038 --> 00:02:25.256
+Điểm chạy theo nhịp khác, nên hình dạng miền thay đổi.
+
+27
+00:02:25.256 --> 00:02:28.069
+Nhưng con số diện tích vẫn đứng yên.
+
+28
+00:02:28.069 --> 00:02:32.600
+Tích phân đường loại một không phụ thuộc cách tham số hoá.
+
+29
+00:02:36.600 --> 00:02:38.470
+Kiểm tra bằng một ví dụ.
+
+30
+00:02:38.470 --> 00:02:43.458
+C là đường tròn bán kính hai, trần là f bằng x bình cộng y bình.
+
+31
+00:02:43.458 --> 00:02:49.848
+Trên đường tròn, x bình cộng y bình luôn bằng bốn, nên rèm là một dải trụ cao bốn.
+
+32
+00:02:49.848 --> 00:02:58.889
+Trải ra, ta được hình chữ nhật cao bốn, dài bằng chu vi bốn pi: diện tích mười sáu pi, khoảng năm mươi phẩy hai bảy.
+
+33
+00:02:58.889 --> 00:03:00.369
+Khớp với công thức.
+
+34
+00:03:02.700 --> 00:03:08.374
+Giờ C là nửa vòng tròn bán kính một, trần là mặt phẳng z bằng một cộng y.
+
+35
+00:03:08.374 --> 00:03:13.971
+Ép chiều cao xuống chính sợi dây: f trở thành mật độ rô bằng một cộng y.
+
+36
+00:03:13.971 --> 00:03:16.847
+Dây đặc ở trên đỉnh, loãng ở hai đầu.
+
+37
+00:03:16.847 --> 00:03:23.687
+Đi dọc dây và cộng dồn rô d s, ta được khối lượng: pi cộng hai, khoảng năm phẩy một bốn.
+
+38
+00:03:23.687 --> 00:03:33.558
+Trọng tâm, y gạch bằng một phần m nhân tích phân y rô d s, khoảng không phẩy sáu chín: phần trên đặc hơn nên trọng tâm nằm cao.
+
+39
+00:03:33.558 --> 00:03:39.543
+Nếu dây đồng chất, trọng tâm hạ xuống hai chia pi, khoảng không phẩy sáu bốn.
+
+40
+00:03:39.543 --> 00:03:47.238
+Còn nửa đĩa đặc thì trọng tâm chỉ ở không phẩy bốn hai, thấp hơn, vì dây dồn hết khối lượng ra mép.
+
+41
+00:03:51.300 --> 00:03:56.171
+Tóm lại: tích phân trên C của f d s là diện tích bức rèm cao f dựng trên C.
+
+42
+00:03:56.171 --> 00:04:01.821
+Mỗi mẩu nhỏ có d s bằng chuẩn r phẩy t nhân d t, nên ta tính bằng một tích phân theo t.
+
+43
+00:04:01.821 --> 00:04:04.938
+Đổi tham số hay đổi chiều đi, kết quả không đổi.
+
+44
+00:04:04.938 --> 00:04:08.250
+Và khi f là mật độ, ta được khối lượng của sợi dây.
+
+45
+00:04:08.400 --> 00:04:11.841
+Đố bạn: khi f bằng một, tích phân này đo cái gì?
+
+46
+00:04:11.841 --> 00:04:18.508
+Và bức rèm trên đường tròn bán kính một, dưới trần z bằng một cộng x, có diện tích bao nhiêu?
+
+47
+00:04:18.508 --> 00:04:19.798
+Để lại đáp án nhé.
+

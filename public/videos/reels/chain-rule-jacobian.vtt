@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.096
+Quy tắc chuỗi: khi biến này phụ thuộc biến kia, đạo hàm truyền qua từng tầng thế nào?
+
+2
+00:00:07.096 --> 00:00:14.390
+Cho một điểm chạy trên đường tròn, x bằng cos t, y bằng sin t, và độ cao z bằng x bình nhân y.
+
+3
+00:00:14.390 --> 00:00:21.141
+Độ dốc của đồ thị z theo t luôn bằng f x nhân tốc độ của x, cộng f y nhân tốc độ của y.
+
+4
+00:00:21.141 --> 00:00:27.115
+Giờ thay một điểm bằng cả một ô lưới nhỏ, đi qua hai phép biến đổi liên tiếp.
+
+5
+00:00:28.600 --> 00:00:32.631
+Phép G đưa s, t thành s bình trừ t bình, và hai s t.
+
+6
+00:00:32.631 --> 00:00:38.446
+Lưới vuông bị uốn cong, ô vàng được phóng diện tích khoảng ba phẩy hai lần.
+
+7
+00:00:41.200 --> 00:00:44.689
+Tiếp theo, phép F tác động lên kết quả của G.
+
+8
+00:00:44.689 --> 00:00:51.046
+Ô đã cong lại bị biến dạng thêm, lần này diện tích nhân khoảng không phẩy chín ba.
+
+9
+00:00:53.800 --> 00:00:56.852
+Đi thẳng từ s, t đến u, v là phép hợp F tròn G.
+
+10
+00:00:56.852 --> 00:00:59.450
+Hệ số phóng diện tích là tích hai hệ số.
+
+11
+00:00:59.600 --> 00:01:05.920
+Thu nhỏ ô vuông lại: các ảnh cong dần thành hình bình hành, tức ảnh của ánh xạ tuyến tính.
+
+12
+00:01:05.920 --> 00:01:10.133
+Với ô vô cùng nhỏ, ma trận Jacobi của hợp bằng J F nhân J G.
+
+13
+00:01:10.133 --> 00:01:12.450
+Đó là quy tắc chuỗi dạng ma trận.
+
+14
+00:01:12.600 --> 00:01:18.635
+Kiểm tra bằng số: đo diện tích ảnh của ô cạnh h qua F tròn G, chia cho h bình.
+
+15
+00:01:18.635 --> 00:01:25.831
+h càng nhỏ, tỉ số càng tiến về ba phẩy hai nhân không phẩy chín ba, khoảng hai phẩy chín sáu.
+
+16
+00:01:32.300 --> 00:01:34.412
+Vì sao lại là nhân ma trận?
+
+17
+00:01:34.412 --> 00:01:38.245
+Vẽ sơ đồ phụ thuộc: s, t dẫn tới x, y, rồi tới z.
+
+18
+00:01:38.245 --> 00:01:43.485
+Mỗi đường đi cho tích các đạo hàm trên cạnh, cộng mọi đường đi lại.
+
+19
+00:01:43.485 --> 00:01:46.223
+Đó chính là phép nhân hàng với cột.
+
+20
+00:01:47.200 --> 00:01:51.925
+Viết rõ hai ma trận Jacobi tại điểm đang xét, rồi nhân chúng.
+
+21
+00:01:51.925 --> 00:01:58.431
+Định thức của tích bằng tích các định thức: các hệ số phóng diện tích nhân với nhau.
+
+22
+00:02:05.700 --> 00:02:07.887
+Ví dụ trong bài: toạ độ cực.
+
+23
+00:02:07.887 --> 00:02:10.621
+Ma trận Jacobi có định thức bằng r.
+
+24
+00:02:10.621 --> 00:02:13.902
+z r bằng f x cos theta cộng f y sin theta.
+
+25
+00:02:13.902 --> 00:02:20.854
+Với f bằng x bình cộng y bình, z r bằng hai r, z theta bằng không, đúng vì z bằng r bình.
+
+26
+00:02:24.800 --> 00:02:26.911
+Thứ tự nhân rất quan trọng.
+
+27
+00:02:26.911 --> 00:02:31.916
+J F nhân J G khác J G nhân J F: hai đường chéo đổi chỗ cho nhau.
+
+28
+00:02:31.916 --> 00:02:34.262
+Nhưng định thức vẫn bằng nhau.
+
+29
+00:02:35.300 --> 00:02:39.489
+Ứng dụng kinh tế: sản lượng Y bằng A nhân K mũ không phẩy ba nhân L mũ không phẩy bảy.
+
+30
+00:02:39.489 --> 00:02:48.550
+Quy tắc chuỗi theo thời gian cho tốc độ tăng trưởng: A tăng một phần trăm, vốn tăng bốn phần trăm, lao động tăng một phần trăm, thì sản lượng tăng khoảng hai phẩy chín phần trăm mỗi năm.
+
+31
+00:02:48.700 --> 00:02:54.699
+Tóm lại: ma trận Jacobi là ánh xạ tuyến tính xấp xỉ tốt nhất một phép biến đổi gần một điểm.
+
+32
+00:02:54.699 --> 00:02:57.438
+Định thức của nó là hệ số phóng diện tích.
+
+33
+00:02:57.438 --> 00:03:02.850
+Hai phép liên tiếp thì hệ số nhân với nhau, và Jacobi của hợp bằng tích các Jacobi.
+
+34
+00:03:03.000 --> 00:03:06.627
+Đố bạn: G phóng diện tích ba lần, F phóng hai lần.
+
+35
+00:03:06.627 --> 00:03:09.021
+Hợp F tròn G phóng bao nhiêu lần?
+
+36
+00:03:09.021 --> 00:03:10.544
+Còn G tròn F thì sao?
+
+37
+00:03:10.544 --> 00:03:11.850
+Để lại đáp án nhé.
+

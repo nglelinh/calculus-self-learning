@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.925
+Tích phân đường quanh biên của một miền và tích phân kép bên trong miền liên hệ với nhau thế nào?
+
+2
+00:00:02.925 --> 00:00:04.425
+Đây là trường F bằng trừ y, x, xoáy ngược chiều kim đồng hồ.
+
+3
+00:00:04.425 --> 00:00:05.550
+Ta đo độ xoáy bằng lưu số quanh một vòng kín.
+
+4
+00:00:05.700 --> 00:00:07.556
+Xét một ô vuông cạnh một.
+
+5
+00:00:07.556 --> 00:00:13.050
+Đi quanh ô ngược chiều kim đồng hồ, thuận theo dòng xoáy, lưu số bằng hai.
+
+6
+00:00:13.200 --> 00:00:14.916
+Đặt thêm một ô bên cạnh.
+
+7
+00:00:14.916 --> 00:00:19.708
+Cạnh chung được đi hai lần: ô bên trái đi lên, ô bên phải đi xuống.
+
+8
+00:00:19.708 --> 00:00:23.784
+Hai chiều ngược nhau triệt tiêu, nên cạnh chung biến mất.
+
+9
+00:00:23.784 --> 00:00:26.430
+Chỉ còn biên ngoài của hình chữ nhật.
+
+10
+00:00:26.430 --> 00:00:31.150
+Tổng lưu số của hai ô bằng bốn, đúng bằng lưu số quanh biên ngoài.
+
+11
+00:00:31.300 --> 00:00:34.349
+Bây giờ chia miền thành lưới các ô nhỏ.
+
+12
+00:00:34.349 --> 00:00:36.381
+Mỗi ô đóng góp lưu số hai.
+
+13
+00:00:36.381 --> 00:00:40.915
+Lưới càng mịn, các cạnh trong vẫn triệt tiêu từng đôi một.
+
+14
+00:00:49.900 --> 00:00:51.717
+Xoá các cạnh trong: chỉ còn vòng ngoài.
+
+15
+00:00:51.717 --> 00:00:56.747
+Tổng lưu số của ba mươi sáu ô là hai nhân ba mươi sáu, bằng bảy mươi hai, đúng bằng lưu số quanh biên ngoài.
+
+16
+00:00:56.747 --> 00:01:02.150
+Đó là định lý Green: tích phân đường quanh C của P dx cộng Q dy bằng tích phân kép trên D của Q theo x trừ P theo y.
+
+17
+00:01:02.300 --> 00:01:04.335
+Còn nếu miền có biên cong?
+
+18
+00:01:04.335 --> 00:01:07.465
+Ta dùng lưới bậc thang xấp xỉ hình tròn.
+
+19
+00:01:07.465 --> 00:01:13.256
+Các cạnh trong lại triệt tiêu, chỉ còn biên bậc thang bám theo đường tròn.
+
+20
+00:01:13.256 --> 00:01:15.838
+Tổng lưu số xấp xỉ hai pi r bình.
+
+21
+00:01:16.800 --> 00:01:21.789
+Kiểm tra trực tiếp: đi quanh đường tròn bán kính hai, cộng dồn F chấm d r dọc đường.
+
+22
+00:01:21.789 --> 00:01:27.133
+Kết quả là tám pi, khoảng hai mươi lăm phẩy một ba, đúng bằng hai lần diện tích hình tròn.
+
+23
+00:01:27.133 --> 00:01:31.350
+Một bánh xe nhỏ đặt ở đâu cũng quay đều, vì độ xoáy bằng hai ở mọi nơi.
+
+24
+00:01:31.500 --> 00:01:36.775
+Green cho cả công thức diện tích: chọn P bằng trừ y trên hai, Q bằng x trên hai, thì độ xoáy bằng một.
+
+25
+00:01:36.775 --> 00:01:39.827
+Diện tích bằng một nửa tích phân đường của x d y trừ y d x.
+
+26
+00:01:39.827 --> 00:01:42.981
+Đi quanh elip bán trục ba và hai, ta được pi a b, tức sáu pi.
+
+27
+00:01:42.981 --> 00:01:46.550
+Đó là nguyên lý của máy đo diện tích: chỉ cần đi một vòng quanh biên.
+
+28
+00:01:46.700 --> 00:01:50.876
+Với trường không xoáy F bằng x, y, độ xoáy bằng không.
+
+29
+00:01:50.876 --> 00:02:01.392
+Đi quanh hình vuông, tổng cộng dồn lúc tăng lúc giảm, nhưng về lại điểm xuất phát thì đúng bằng không, khớp với tích phân kép của không.
+
+30
+00:02:01.600 --> 00:02:09.692
+Cẩn thận với lỗ: trường trừ y, x chia x bình cộng y bình có độ xoáy bằng không ở mọi nơi trừ gốc, nơi trường không xác định.
+
+31
+00:02:09.692 --> 00:02:13.804
+Vòng không chứa gốc cho không, nhưng vòng quanh gốc cho hai pi.
+
+32
+00:02:13.804 --> 00:02:17.850
+Định lý Green chỉ đúng khi trường trơn trên cả miền bên trong.
+
+33
+00:02:18.000 --> 00:02:23.278
+Green còn có dạng thông lượng: lượng chảy ra qua biên bằng tích phân kép của div F.
+
+34
+00:02:23.278 --> 00:02:28.809
+Với F bằng x, y, div F bằng hai, thông lượng ra khỏi đường tròn bán kính hai là tám pi.
+
+35
+00:02:28.809 --> 00:02:34.850
+Cùng một ý tưởng: thông lượng của các ô nhỏ qua cạnh chung cũng triệt tiêu, chỉ còn biên ngoài.
+
+36
+00:02:35.000 --> 00:02:37.475
+Tóm lại: chia miền D thành nhiều ô nhỏ.
+
+37
+00:02:37.475 --> 00:02:41.474
+Mỗi ô có lưu số xấp xỉ Q theo x trừ P theo y, nhân diện tích ô.
+
+38
+00:02:41.474 --> 00:02:46.932
+Cạnh chung của hai ô kề nhau được đi ngược chiều nên triệt tiêu, chỉ còn biên ngoài C.
+
+39
+00:02:46.932 --> 00:02:50.550
+Vì thế tích phân đường quanh C bằng tích phân kép trên D.
+
+40
+00:02:50.700 --> 00:02:57.255
+Đố bạn: với lưới ba nhân ba ô, mỗi ô lưu số hai, có bao nhiêu cạnh trong bị triệt tiêu?
+
+41
+00:02:57.255 --> 00:03:00.194
+Lưu số quanh biên ngoài bằng bao nhiêu?
+
+42
+00:03:00.194 --> 00:03:01.550
+Để lại đáp án nhé.
+

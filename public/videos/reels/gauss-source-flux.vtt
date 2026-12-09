@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.561
+Một nguồn điểm phun chất lỏng đều ra mọi hướng.
+
+2
+00:00:02.561 --> 00:00:05.850
+Nếu bao nó bằng một mặt kín, mỗi giây có bao nhiêu chất lỏng chảy ra ngoài?
+
+3
+00:00:06.000 --> 00:00:08.414
+Bao nguồn cường độ q bằng một bằng mặt cầu.
+
+4
+00:00:08.414 --> 00:00:11.782
+Hạt còn bên trong có màu đỏ, vượt ra ngoài thì đổi màu xanh.
+
+5
+00:00:11.782 --> 00:00:16.498
+Thông lượng là lượng chảy ra qua mặt mỗi giây, tính bằng tích phân mặt của F chấm n.
+
+6
+00:00:16.498 --> 00:00:18.350
+Tính số ra đúng bằng một, bằng q.
+
+7
+00:00:18.500 --> 00:00:19.813
+Phóng to mặt cầu.
+
+8
+00:00:19.813 --> 00:00:25.759
+Trường yếu đi theo một trên R bình, nhưng diện tích mặt cầu tăng theo R bình.
+
+9
+00:00:25.759 --> 00:00:31.628
+Hai thứ triệt tiêu nhau, nên tích của chúng, tức thông lượng, luôn bằng một.
+
+10
+00:00:31.628 --> 00:00:33.250
+Thu nhỏ lại cũng vậy.
+
+11
+00:00:33.400 --> 00:00:36.362
+Giờ bóp méo mặt thành một hình bất kỳ.
+
+12
+00:00:36.362 --> 00:00:40.338
+Mỗi hạt phun ra vẫn phải băng qua mặt đúng một lần.
+
+13
+00:00:40.338 --> 00:00:45.015
+Vì vậy hình dạng không quan trọng: thông lượng vẫn bằng một.
+
+14
+00:00:50.400 --> 00:00:52.427
+Kéo nguồn ra khỏi mặt cầu.
+
+15
+00:00:52.427 --> 00:00:56.794
+Bây giờ hạt nào đi vào mặt cũng sẽ đi ra ở phía bên kia.
+
+16
+00:00:56.794 --> 00:01:01.785
+Phần đi vào tính âm, phần đi ra tính dương, cộng lại bằng không.
+
+17
+00:01:08.900 --> 00:01:11.859
+Thêm một nguồn cường độ hai bên trong.
+
+18
+00:01:11.859 --> 00:01:15.596
+Thông lượng bằng tổng cường độ bên trong, là ba.
+
+19
+00:01:15.596 --> 00:01:20.969
+Đẩy nguồn thứ nhất ra ngoài, chỉ còn nguồn hai: thông lượng bằng hai.
+
+20
+00:01:20.969 --> 00:01:27.977
+Đó là định luật Gauss: thông lượng điện qua mặt kín chỉ phụ thuộc điện tích nằm bên trong.
+
+21
+00:01:32.400 --> 00:01:40.015
+Đổi nguồn thành giếng, cường độ trừ một: chất lỏng chảy vào từ mọi phía, thông lượng bằng trừ một.
+
+22
+00:01:40.015 --> 00:01:43.977
+Đặt một nguồn cộng một cạnh giếng: đó là lưỡng cực.
+
+23
+00:01:43.977 --> 00:01:50.038
+Trường khác không, nhưng tổng bên trong bằng không nên thông lượng bằng không.
+
+24
+00:01:50.038 --> 00:01:55.477
+Kéo giếng ra ngoài, chỉ còn nguồn bên trong, thông lượng lại bằng một.
+
+25
+00:01:59.000 --> 00:02:01.263
+Trọng trường cũng tuân theo định luật này.
+
+26
+00:02:01.263 --> 00:02:04.657
+Lấy mặt cầu Gauss bán kính r quanh một hành tinh đặc đồng chất.
+
+27
+00:02:04.657 --> 00:02:08.375
+g nhân bốn pi r bình bằng bốn pi G nhân khối lượng nằm bên trong mặt.
+
+28
+00:02:08.375 --> 00:02:12.578
+Bên trong hành tinh, khối lượng bên trong tỉ lệ r mũ ba nên g tăng tuyến tính.
+
+29
+00:02:12.578 --> 00:02:17.750
+Ra ngoài, toàn bộ khối lượng đã nằm trong mặt nên g giảm theo một trên r bình, đúng luật Newton.
+
+30
+00:02:17.900 --> 00:02:22.142
+Tổng quát hơn, thông lượng ra bằng tổng các nguồn nhỏ bên trong, tức tích phân ba lớp của div F.
+
+31
+00:02:22.142 --> 00:02:27.798
+Với F bằng x, y, z thì div F bằng ba ở mọi nơi, nên thông lượng qua mặt cầu bán kính R là ba nhân thể tích, bằng bốn pi R mũ ba.
+
+32
+00:02:27.798 --> 00:02:32.350
+Kiểm tra trực tiếp: trên mặt cầu F chấm n bằng R, nhân diện tích bốn pi R bình, ra đúng bốn pi R mũ ba.
+
+33
+00:02:32.500 --> 00:02:36.612
+Ứng dụng: lượng chất trong một vùng giảm đúng bằng thông lượng chảy ra qua biên.
+
+34
+00:02:36.612 --> 00:02:43.550
+Áp dụng định lý Gauss cho mọi vùng nhỏ, ta được phương trình liên tục: đạo hàm của mật độ theo thời gian cộng div của rho v bằng không.
+
+35
+00:02:43.700 --> 00:02:48.634
+Tóm lại: thông lượng ra khỏi mặt kín bằng tích phân ba lớp của div F bên trong.
+
+36
+00:02:48.634 --> 00:02:53.380
+Nguồn bên trong cho thông lượng bằng cường độ của nó, với mọi hình dạng mặt.
+
+37
+00:02:53.380 --> 00:02:55.628
+Nguồn bên ngoài cho tổng bằng không.
+
+38
+00:02:55.628 --> 00:02:59.250
+Giếng cho thông lượng âm, lưỡng cực cho thông lượng không.
+
+39
+00:02:59.400 --> 00:03:03.259
+Đố bạn: đặt nguồn q bằng một đúng tâm một hình lập phương.
+
+40
+00:03:03.259 --> 00:03:07.052
+Thông lượng qua một mặt của hình lập phương là bao nhiêu?
+
+41
+00:03:07.052 --> 00:03:08.250
+Để lại đáp án nhé.
+

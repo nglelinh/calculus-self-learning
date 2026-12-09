@@ -1,0 +1,174 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:05.712
+Hai điểm chạy dọc đồ thị y bằng x bình, từ hai phía về x bằng hai.
+
+2
+00:00:05.712 --> 00:00:07.147
+Giá trị tiến tới bốn.
+
+3
+00:00:07.147 --> 00:00:09.950
+Nhưng tiến tới, nói cho chính xác, là gì?
+
+4
+00:00:10.100 --> 00:00:11.878
+Mình chơi một trò chơi.
+
+5
+00:00:11.878 --> 00:00:16.750
+Người thách chọn một sai số ép xi lon: một dải ngang quanh bốn.
+
+6
+00:00:16.750 --> 00:00:20.461
+Mình đáp lại bằng đen ta: một dải dọc quanh hai.
+
+7
+00:00:20.461 --> 00:00:23.863
+Đen ta rộng quá thì có điểm rơi ra khỏi dải.
+
+8
+00:00:23.863 --> 00:00:24.250
+Thua.
+
+9
+00:00:24.400 --> 00:00:28.974
+Thu hẹp đen ta lại, đến khi cả đoạn cong nằm gọn trong dải.
+
+10
+00:00:28.974 --> 00:00:34.323
+Với ép xi lon bằng một, đen ta khoảng không phẩy hai ba sáu là thắng.
+
+11
+00:00:36.300 --> 00:00:39.332
+Người thách siết ép xi lon còn một nửa.
+
+12
+00:00:39.332 --> 00:00:43.531
+Mình phóng to khung hình, rồi tìm đen ta mới, nhỏ hơn.
+
+13
+00:00:49.700 --> 00:00:51.667
+Ép xi lon không phẩy hai.
+
+14
+00:00:51.667 --> 00:00:53.240
+Vẫn tìm được đen ta.
+
+15
+00:00:53.240 --> 00:00:56.623
+Để ý cột cuối: tỉ số ép xi lon chia đen ta.
+
+16
+00:01:03.100 --> 00:01:07.316
+Ép xi lon không phẩy không năm, phóng to hai mươi lần.
+
+17
+00:01:07.316 --> 00:01:08.331
+Ta vẫn thắng.
+
+18
+00:01:16.500 --> 00:01:21.896
+Phóng đủ gần thì đồ thị gần như một đường thẳng, nên đen ta xấp xỉ ép xi lon chia bốn.
+
+19
+00:01:21.896 --> 00:01:24.342
+Số bốn đó là độ dốc của x bình tại hai.
+
+20
+00:01:24.342 --> 00:01:26.350
+Chương sau ta gọi nó là đạo hàm.
+
+21
+00:01:26.500 --> 00:01:30.849
+Giờ đổi sang một hàm nhảy lên một đơn vị tại x bằng hai.
+
+22
+00:01:30.849 --> 00:01:37.916
+Với ép xi lon bằng không phẩy năm, đen ta nhỏ đến mấy thì nhánh bên phải vẫn nằm ngoài dải.
+
+23
+00:01:37.916 --> 00:01:42.731
+Không đen ta nào thắng, nên hàm này không có giới hạn tại hai.
+
+24
+00:01:51.800 --> 00:01:54.603
+Thử hàm x bình trừ bốn, chia x trừ hai.
+
+25
+00:01:54.603 --> 00:01:59.203
+Nó không xác định tại hai, nhưng ở mọi chỗ khác bằng x cộng hai.
+
+26
+00:01:59.203 --> 00:02:03.300
+Độ dốc bằng một, nên chọn đen ta bằng ép xi lon là thắng.
+
+27
+00:02:03.300 --> 00:02:06.750
+Giới hạn vẫn là bốn, dù f của hai không tồn tại.
+
+28
+00:02:06.900 --> 00:02:13.171
+Hàm bốn cộng hai nhân x trừ hai nhân sin của một chia x trừ hai dao động vô hạn lần gần hai.
+
+29
+00:02:13.171 --> 00:02:18.215
+Nhưng nó luôn bị kẹp: cách bốn không quá hai lần khoảng cách từ x tới hai.
+
+30
+00:02:18.215 --> 00:02:22.850
+Chọn đen ta bằng nửa ép xi lon là luôn thắng, nên giới hạn bằng bốn.
+
+31
+00:02:23.000 --> 00:02:31.118
+Còn hàm bốn cộng sin của một chia x trừ hai thì dao động giữa ba và năm mãi mãi, càng gần hai càng nhanh.
+
+32
+00:02:31.118 --> 00:02:38.540
+Với ép xi lon bằng không phẩy năm, đen ta nhỏ đến đâu cũng chứa chỗ f bằng năm và chỗ f bằng ba.
+
+33
+00:02:38.540 --> 00:02:40.550
+Không có giới hạn tại hai.
+
+34
+00:02:40.700 --> 00:02:43.047
+Thật ra không cần vẽ cũng thắng được, bằng một công thức dùng cho mọi ép-xi-lon.
+
+35
+00:02:43.047 --> 00:02:44.397
+x bình trừ bốn bằng x trừ hai nhân x cộng hai.
+
+36
+00:02:44.397 --> 00:02:46.010
+Nếu x cách hai chưa tới một thì x cộng hai nhỏ hơn năm.
+
+37
+00:02:46.010 --> 00:02:48.269
+Vậy chọn đen-ta bằng số nhỏ hơn giữa một và ép-xi-lon chia năm là luôn thắng.
+
+38
+00:02:48.269 --> 00:02:51.731
+Với ép-xi-lon bằng không phẩy không năm, đen-ta bằng không phẩy không một, nhỏ hơn mức tốt nhất một chút nhưng vẫn đủ.
+
+39
+00:02:51.731 --> 00:02:53.550
+Một công thức thắng mọi ép-xi-lon, đó chính là một chứng minh.
+
+40
+00:02:53.700 --> 00:03:00.600
+Tóm lại: giới hạn bằng L nghĩa là với mọi ép xi lon dương, luôn có đen ta dương, sao cho x cách a dưới đen ta thì f của x cách L dưới ép xi lon.
+
+41
+00:03:00.600 --> 00:03:04.050
+f tại a không cần tồn tại, còn dao động không tắt thì không có giới hạn.
+
+42
+00:03:04.200 --> 00:03:09.529
+Đố bạn: với f của x bằng ba x cộng một tại a bằng một, nên chọn đen ta theo ép xi lon thế nào?
+
+43
+00:03:09.529 --> 00:03:10.550
+Để lại đáp án nhé.
+

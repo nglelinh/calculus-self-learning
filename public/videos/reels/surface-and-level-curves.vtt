@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:06.240
+Hàm hai biến z bằng f của x, y gán cho mỗi điểm trên mặt phẳng một độ cao.
+
+2
+00:00:06.240 --> 00:00:09.731
+Vẽ hết lên, ta được một ngọn đồi có hai đỉnh.
+
+3
+00:00:10.000 --> 00:00:13.980
+Cắt ngọn đồi bằng một mặt phẳng nằm ngang z bằng c.
+
+4
+00:00:13.980 --> 00:00:18.037
+Vết cắt là một đường mức: mọi điểm có cùng độ cao c.
+
+5
+00:00:18.037 --> 00:00:20.222
+In nó xuống bản đồ bên dưới.
+
+6
+00:00:20.222 --> 00:00:25.139
+Tăng c đều đặn: không phẩy hai, không phẩy bốn, không phẩy sáu.
+
+7
+00:00:25.139 --> 00:00:31.615
+Lên trên một, chỉ còn đỉnh cao, và đường mức thu lại thành một vòng nhỏ quanh đỉnh.
+
+8
+00:00:37.000 --> 00:00:40.952
+Giờ nâng camera lên thẳng đứng, nhìn từ trên xuống.
+
+9
+00:00:40.952 --> 00:00:47.538
+Mặt cong hoá thành chính tấm bản đồ đường mức, giống bản đồ địa hình của dân leo núi.
+
+10
+00:00:53.500 --> 00:00:57.394
+Một người leo núi đi theo đường thẳng trên bản đồ.
+
+11
+00:00:57.394 --> 00:01:02.845
+Chỗ các đường mức sít nhau, độ cao đổi rất nhanh: đó là sườn dốc đứng.
+
+12
+00:01:02.845 --> 00:01:06.038
+Chỗ đường mức thưa ra là chỗ thoai thoải.
+
+13
+00:01:10.100 --> 00:01:17.444
+Đổi sang hàm z bằng không phẩy tám cộng không phẩy ba nhân x bình trừ y bình: một cái yên ngựa.
+
+14
+00:01:17.444 --> 00:01:25.562
+Đường mức giờ là các hyperbol, và mức không phẩy tám đi qua điểm yên ngựa thành hai đường thẳng cắt nhau.
+
+15
+00:01:31.300 --> 00:01:33.010
+Thử thêm vài mặt khác.
+
+16
+00:01:33.010 --> 00:01:39.774
+Mặt nón z bằng không phẩy năm nhân căn x bình cộng y bình: đường mức là các đường tròn.
+
+17
+00:01:39.774 --> 00:01:45.915
+Các vòng tròn cách đều nhau không phẩy năm, vì sườn nón dốc như nhau ở mọi nơi.
+
+18
+00:01:48.000 --> 00:01:53.427
+Mặt phẳng nghiêng: đường mức là các đường thẳng song song và cách đều.
+
+19
+00:01:53.427 --> 00:01:57.846
+Mặt phẳng dốc y hệt nhau ở mọi điểm, theo cùng một hướng.
+
+20
+00:02:06.600 --> 00:02:14.185
+Khay trứng: z bằng không phẩy tám cộng không phẩy bốn lăm sin một phẩy bốn x nhân cos một phẩy bốn y.
+
+21
+00:02:14.185 --> 00:02:16.964
+Nhiều đỉnh, nhiều hố, nhiều yên ngựa.
+
+22
+00:02:16.964 --> 00:02:19.593
+Quanh đỉnh và hố là những vòng kín.
+
+23
+00:02:19.593 --> 00:02:25.150
+Mức không phẩy tám là một lưới đường thẳng cắt nhau tại các điểm yên ngựa.
+
+24
+00:02:25.300 --> 00:02:32.279
+Đặt vài mũi tên chỉ hướng lên dốc nhất: mũi tên nào cũng vuông góc với đường mức đi qua điểm đó.
+
+25
+00:02:32.279 --> 00:02:38.750
+Đi dọc đường mức thì độ cao không đổi, còn đi vuông góc với nó thì độ cao đổi nhanh nhất.
+
+26
+00:02:38.900 --> 00:02:41.361
+Tóm lại: đồ thị của f là một mặt trong không gian.
+
+27
+00:02:41.361 --> 00:02:43.478
+Đường mức là tập các điểm x, y có f bằng c.
+
+28
+00:02:43.478 --> 00:02:45.940
+Với các mức cách đều, đường sít nhau nghĩa là dốc.
+
+29
+00:02:45.940 --> 00:02:52.536
+Đồi cho những vòng kín quanh đỉnh, yên ngựa cho các hyperbol, nón cho các vòng tròn cách đều, mặt phẳng cho các đường thẳng song song.
+
+30
+00:02:52.536 --> 00:02:54.850
+Và hướng dốc nhất luôn vuông góc với đường mức.
+
+31
+00:02:55.000 --> 00:03:03.759
+Đố bạn: với f bằng x bình cộng y bình, các đường mức c bằng một, hai, ba, bốn có cách đều nhau trên bản đồ không?
+
+32
+00:03:03.759 --> 00:03:05.154
+Để lại đáp án nhé.
+

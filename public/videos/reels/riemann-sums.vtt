@@ -1,0 +1,130 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:04.855
+Đây là parabol y bằng x bình, từ không tới hai.
+
+2
+00:00:04.855 --> 00:00:08.354
+Phần tô vàng bên dưới có diện tích bao nhiêu?
+
+3
+00:00:10.700 --> 00:00:15.381
+Thử xấp xỉ bằng bốn hình chữ nhật, chiều cao lấy ở mép trái.
+
+4
+00:00:15.381 --> 00:00:17.331
+Tổng là một phẩy bảy lăm.
+
+5
+00:00:17.331 --> 00:00:21.700
+Hơi thiếu, vì đồ thị đi lên, nên mép trái luôn thấp hơn.
+
+6
+00:00:22.100 --> 00:00:26.408
+Chia đôi mỗi hình chữ nhật: tám, mười sáu, ba mươi hai.
+
+7
+00:00:26.408 --> 00:00:27.897
+Phần thiếu nhỏ dần.
+
+8
+00:00:27.897 --> 00:00:30.638
+Biểu đồ bên dưới ghi lại từng tổng.
+
+9
+00:00:39.100 --> 00:00:41.747
+Lấy mép phải thì ngược lại, bị dư.
+
+10
+00:00:41.747 --> 00:00:44.705
+Diện tích thật bị kẹp ở giữa hai tổng.
+
+11
+00:00:44.705 --> 00:00:52.100
+Khe hở giữa chúng đúng bằng tám chia en, nên khi en lớn, hai tổng dính vào nhau, ở tám phần ba.
+
+12
+00:01:11.400 --> 00:01:14.046
+Còn nếu lấy chiều cao ở điểm giữa?
+
+13
+00:01:14.046 --> 00:01:16.925
+Phần dư và phần thiếu gần như bù trừ.
+
+14
+00:01:16.925 --> 00:01:24.708
+Sai số giảm như một chia en bình, nhanh hơn hẳn: en bằng sáu mươi tư đã chỉ sai một phần mười nghìn.
+
+15
+00:01:37.700 --> 00:01:42.143
+Thay vì hình chữ nhật, nối các điểm trên đồ thị bằng đoạn thẳng, ta được các hình thang.
+
+16
+00:01:42.143 --> 00:01:45.375
+Tổng hình thang đúng bằng trung bình của tổng trái và tổng phải.
+
+17
+00:01:45.375 --> 00:01:50.778
+Sai số của nó là cộng bốn chia ba en bình, còn tổng giữa sai trừ hai chia ba en bình: gấp đôi và ngược dấu.
+
+18
+00:01:50.778 --> 00:01:58.150
+Trộn hai lần tổng giữa với một lần hình thang rồi chia ba thì hai sai số triệt tiêu: đó là quy tắc Simpson, và với x bình nó cho đúng tám phần ba.
+
+19
+00:01:58.300 --> 00:01:59.810
+Ta có thể tính đúng giới hạn.
+
+20
+00:01:59.810 --> 00:02:04.079
+Tổng phải với en hình có chiều cao hai k chia en bình phương, bề rộng hai chia en.
+
+21
+00:02:04.079 --> 00:02:09.806
+Dùng công thức tổng các bình phương, ta được bốn phần ba nhân một cộng một chia en, nhân hai cộng một chia en.
+
+22
+00:02:09.806 --> 00:02:12.826
+Cho en ra vô cùng: bốn phần ba nhân hai, bằng tám phần ba.
+
+23
+00:02:12.826 --> 00:02:15.950
+Thử en bằng bốn: ra ba phẩy bảy lăm, đúng tổng phải lúc đầu.
+
+24
+00:02:16.100 --> 00:02:18.499
+Nếu đồ thị đi xuống dưới trục thì sao?
+
+25
+00:02:18.499 --> 00:02:23.232
+Với f bằng x bình trừ một, các hình dưới trục có chiều cao âm và bị trừ đi.
+
+26
+00:02:23.232 --> 00:02:28.850
+Tích phân là diện tích có dấu: phần trên trục trừ phần dưới trục, ở đây bằng hai phần ba.
+
+27
+00:02:29.000 --> 00:02:36.117
+Cuối cùng, chiều cao có thể lấy tại bất kỳ điểm nào trong mỗi khoảng, kể cả chọn ngẫu nhiên.
+
+28
+00:02:36.117 --> 00:02:42.769
+Cách chọn nào cũng bị kẹp giữa tổng trái và tổng phải, nên cũng hội tụ về tám phần ba.
+
+29
+00:02:45.700 --> 00:02:49.597
+Tóm lại: tổng Riemann cộng các chiều cao nhân bề rộng.
+
+30
+00:02:49.597 --> 00:02:59.050
+Tổng trái, tổng phải kẹp diện tích, khe hở về không, và diện tích chính là tích phân từ không tới hai của x bình, bằng tám phần ba.
+
+31
+00:02:59.200 --> 00:03:04.414
+Đố bạn: cần en bằng bao nhiêu để tổng trái sai dưới một phần nghìn?
+
+32
+00:03:04.414 --> 00:03:05.815
+Để lại đáp án nhé.
+

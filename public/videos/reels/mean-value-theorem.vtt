@@ -1,0 +1,178 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.107
+Một chiếc xe đi một trăm hai mươi ki lô mét hết đúng hai giờ.
+
+2
+00:00:04.107 --> 00:00:07.064
+Có lúc nào đồng hồ tốc độ chỉ đúng sáu mươi không?
+
+3
+00:00:07.064 --> 00:00:13.450
+Xe lúc nhanh lúc chậm, nhưng tính trung bình là một trăm hai mươi chia hai, bằng sáu mươi ki lô mét một giờ.
+
+4
+00:00:13.600 --> 00:00:15.935
+Vẽ quãng đường theo thời gian.
+
+5
+00:00:15.935 --> 00:00:20.138
+Độ dốc của đồ thị tại mỗi lúc chính là vận tốc lúc đó.
+
+6
+00:00:26.700 --> 00:00:30.274
+Nối điểm đầu với điểm cuối, ta được cát tuyến.
+
+7
+00:00:30.274 --> 00:00:34.392
+Độ dốc của cát tuyến là vận tốc trung bình, sáu mươi.
+
+8
+00:00:34.600 --> 00:00:38.345
+Chạy lại chuyến đi, lần này nhìn đồng hồ tốc độ.
+
+9
+00:00:38.345 --> 00:00:40.530
+Vạch vàng đánh dấu sáu mươi.
+
+10
+00:00:40.530 --> 00:00:48.645
+Ở khoảng không phẩy ba bốn giờ, kim chỉ đúng sáu mươi, và tiếp tuyến của đồ thị song song với cát tuyến.
+
+11
+00:00:48.645 --> 00:00:52.468
+Ở khoảng một phẩy sáu sáu giờ, lại đúng sáu mươi.
+
+12
+00:00:52.468 --> 00:00:56.369
+Kim đã vượt qua vạch vàng thì phải chạm vạch vàng.
+
+13
+00:01:04.600 --> 00:01:06.435
+Vì sao luôn có một lúc như vậy?
+
+14
+00:01:06.435 --> 00:01:10.521
+Trừ đi phần chạy đều sáu mươi t, ta được hàm d bằng s trừ sáu mươi t.
+
+15
+00:01:10.521 --> 00:01:15.909
+Cát tuyến trở thành nằm ngang: d bắt đầu và kết thúc ở cùng độ cao, như đi lên rồi quay về.
+
+16
+00:01:15.909 --> 00:01:21.474
+Đi lên rồi quay về thì phải có đỉnh, và ở đỉnh tiếp tuyến nằm ngang, đạo hàm của d bằng không.
+
+17
+00:01:21.474 --> 00:01:24.790
+Mà đạo hàm của d là v trừ sáu mươi, nên v bằng sáu mươi.
+
+18
+00:01:24.790 --> 00:01:27.750
+Đó là định lý Rolle; nghiêng hình trở lại là xong.
+
+19
+00:01:27.900 --> 00:01:29.991
+Thử với f bằng x bình phương.
+
+20
+00:01:29.991 --> 00:01:35.687
+Cát tuyến từ a tới b có độ dốc b bình trừ a bình chia b trừ a, tức là a cộng b.
+
+21
+00:01:35.687 --> 00:01:40.445
+Đạo hàm hai c bằng a cộng b khi c bằng trung bình cộng của a và b.
+
+22
+00:01:40.445 --> 00:01:44.050
+Kéo a và b đi đâu, điểm c vẫn nằm đúng chính giữa.
+
+23
+00:01:44.200 --> 00:01:45.816
+Điều kiện khả vi là cần thiết.
+
+24
+00:01:45.816 --> 00:01:48.724
+Lấy f bằng trị tuyệt đối của x trên đoạn trừ một, một.
+
+25
+00:01:48.724 --> 00:01:50.825
+Cát tuyến nằm ngang, độ dốc bằng không.
+
+26
+00:01:50.825 --> 00:01:55.134
+Nhưng độ dốc tiếp tuyến nhảy từ trừ một sang cộng một, không bao giờ bằng không.
+
+27
+00:01:55.134 --> 00:01:57.450
+Định lý sai, vì đồ thị có góc nhọn tại gốc.
+
+28
+00:01:57.600 --> 00:01:59.500
+Định lý còn dùng để ước lượng.
+
+29
+00:01:59.500 --> 00:02:03.362
+Với f bằng sin x, đạo hàm cos x luôn nằm giữa trừ một và một.
+
+30
+00:02:03.362 --> 00:02:06.909
+Độ dốc mọi cát tuyến bằng cos c, nên không vượt quá một.
+
+31
+00:02:06.909 --> 00:02:12.924
+Vậy trị tuyệt đối của sin b trừ sin a không vượt quá trị tuyệt đối của b trừ a, với mọi a và b.
+
+32
+00:02:12.924 --> 00:02:18.750
+Lấy a bằng không thì được sin x nhỏ hơn hoặc bằng x với mọi x không âm, và tương tự cho cos.
+
+33
+00:02:18.900 --> 00:02:20.347
+Tính nhẩm căn một trăm lẻ một.
+
+34
+00:02:20.347 --> 00:02:22.905
+Lấy f bằng căn x trên đoạn một trăm, một trăm lẻ một.
+
+35
+00:02:22.905 --> 00:02:27.488
+Căn một trăm lẻ một trừ mười bằng một chia hai căn c, với c ở giữa một trăm và một trăm lẻ một.
+
+36
+00:02:27.488 --> 00:02:31.010
+Nên kết quả nằm giữa mười phẩy không bốn chín bảy và mười phẩy không năm.
+
+37
+00:02:31.010 --> 00:02:35.883
+Giá trị thật là mười phẩy không bốn chín tám tám: không cần máy tính, sai số dưới ba phần mười nghìn.
+
+38
+00:02:35.883 --> 00:02:39.550
+Tương tự, căn hai mươi sáu xấp xỉ năm cộng một phần mười, bằng năm phẩy một.
+
+39
+00:02:39.700 --> 00:02:45.595
+Tóm lại: nếu f liên tục trên đoạn a b và khả vi bên trong, thì có một điểm c mà f phẩy của c bằng f của b trừ f của a, chia cho b trừ a.
+
+40
+00:02:45.595 --> 00:02:49.192
+Tiếp tuyến tại c song song với cát tuyến: vận tốc tức thời bằng vận tốc trung bình.
+
+41
+00:02:49.192 --> 00:02:54.350
+Hàm có góc nhọn thì định lý hỏng, còn khi dùng được, nó cho những ước lượng như sin b trừ sin a không vượt quá b trừ a.
+
+42
+00:02:54.500 --> 00:03:02.291
+Đố bạn: hai trạm thu phí cách nhau một trăm năm mươi ki lô mét, xe đi qua hết hai giờ, đường giới hạn bảy mươi.
+
+43
+00:03:02.291 --> 00:03:03.836
+Có phạt được xe không?
+
+44
+00:03:03.836 --> 00:03:05.099
+Để lại đáp án nhé.
+

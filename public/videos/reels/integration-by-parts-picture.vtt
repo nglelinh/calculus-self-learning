@@ -1,0 +1,186 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.035
+Công thức tích phân từng phần, tích phân u dv bằng u v trừ tích phân v du, trông khô khan.
+
+2
+00:00:05.035 --> 00:00:06.950
+Thật ra nó là một bức tranh diện tích.
+
+3
+00:00:07.100 --> 00:00:10.876
+Vẽ một đường cong trong mặt phẳng u, v, đi từ điểm u một, v một tới điểm u hai, v hai.
+
+4
+00:00:10.876 --> 00:00:13.950
+Miền nằm dưới đường cong, quét theo u, có diện tích là tích phân v du.
+
+5
+00:00:14.100 --> 00:00:19.792
+Miền nằm bên trái đường cong, quét theo v, có diện tích là tích phân u dv.
+
+6
+00:00:21.100 --> 00:00:26.319
+Ghép hai miền lại, ta được hình chữ nhật lớn u hai v hai, bỏ đi góc nhỏ u một v một.
+
+7
+00:00:26.319 --> 00:00:30.792
+Vậy tích phân u dv cộng tích phân v du bằng u hai v hai trừ u một v một.
+
+8
+00:00:30.792 --> 00:00:33.650
+Chuyển vế là ra công thức tích phân từng phần.
+
+9
+00:00:33.800 --> 00:00:39.262
+Kéo hai đầu mút đi đâu, đẳng thức vẫn đúng: hai số cuối luôn bằng nhau.
+
+10
+00:00:45.800 --> 00:00:48.108
+Ví dụ tích phân từ không tới một của x e mũ x.
+
+11
+00:00:48.108 --> 00:00:51.970
+Đặt u bằng x, v bằng e mũ x, đúng là đường cong này, từ x bằng không tới một.
+
+12
+00:00:51.970 --> 00:00:52.924
+Góc nhỏ bằng không.
+
+13
+00:00:52.924 --> 00:00:55.482
+Miền xanh dễ tính: tích phân e mũ x bằng e trừ một.
+
+14
+00:00:55.482 --> 00:00:57.539
+Hình chữ nhật lớn bằng một nhân e, tức e.
+
+15
+00:00:57.539 --> 00:01:00.950
+Vậy miền đỏ, tích phân của x e mũ x, bằng e trừ e trừ một, bằng một.
+
+16
+00:01:01.100 --> 00:01:01.695
+Vì sao vậy?
+
+17
+00:01:01.695 --> 00:01:06.077
+Hình chữ nhật u v lớn thêm một chút: thêm một dải u dv ở trên và v du ở bên phải.
+
+18
+00:01:06.077 --> 00:01:09.486
+Tức d của u v bằng u dv cộng v du, góc trắng nhỏ không đáng kể.
+
+19
+00:01:09.486 --> 00:01:11.650
+Cộng dồn dọc đường cong là ra công thức.
+
+20
+00:01:11.800 --> 00:01:15.519
+Ví dụ hai: tích phân x cos x từ không đến pi trên hai.
+
+21
+00:01:15.519 --> 00:01:19.239
+Đặt u bằng x, v bằng sin x, ta có đường cong x, sin x.
+
+22
+00:01:19.239 --> 00:01:21.925
+Miền xanh là tích phân sin x, bằng một.
+
+23
+00:01:21.925 --> 00:01:23.509
+Miền đỏ là thứ cần tìm.
+
+24
+00:01:23.509 --> 00:01:32.050
+Hình chữ nhật pi trên hai nhân một, góc nhỏ bằng không, nên miền đỏ bằng pi trên hai trừ một, khoảng không phẩy năm bảy một.
+
+25
+00:01:32.200 --> 00:01:36.186
+Ví dụ ba: tích phân x bình e mũ x từ không đến một.
+
+26
+00:01:36.186 --> 00:01:38.765
+Đặt u bằng x bình, v bằng e mũ x.
+
+27
+00:01:38.765 --> 00:01:45.174
+Miền xanh là tích phân e mũ x nhân hai x, bằng hai lần kết quả ví dụ đầu, tức hai.
+
+28
+00:01:45.174 --> 00:01:49.003
+Hình chữ nhật bằng e, nên miền đỏ bằng e trừ hai.
+
+29
+00:01:49.003 --> 00:01:51.738
+Đây là từng phần hai lần liên tiếp.
+
+30
+00:01:52.600 --> 00:01:55.935
+Mẹo vòng lặp: I bằng tích phân e mũ x sin x.
+
+31
+00:01:55.935 --> 00:02:02.758
+Từng phần hai lần, tích phân quay lại chính nó: I bằng e mũ x nhân sin x trừ cos x, trừ I.
+
+32
+00:02:02.758 --> 00:02:09.050
+Chuyển vế, hai I bằng e mũ x nhân sin x trừ cos x, nên I bằng một nửa biểu thức đó.
+
+33
+00:02:09.200 --> 00:02:10.763
+Chọn u và v rất quan trọng.
+
+34
+00:02:10.763 --> 00:02:15.454
+Nếu chọn ngược, u bằng e mũ x, v bằng x bình trên hai, tích phân mới còn khó hơn.
+
+35
+00:02:15.454 --> 00:02:22.750
+Quy tắc gợi ý: chọn u là hàm trở nên đơn giản hơn khi lấy đạo hàm, theo thứ tự log, lượng giác ngược, đa thức, lượng giác, mũ.
+
+36
+00:02:22.900 --> 00:02:27.207
+Tích phân ln x từ một đến e: đặt u bằng ln x, v bằng x.
+
+37
+00:02:27.207 --> 00:02:31.983
+Đường cong ln x, x chính là đường cong v bằng e mũ u ban đầu.
+
+38
+00:02:31.983 --> 00:02:36.525
+Miền xanh bằng tích phân x nhân một trên x, tức e trừ một.
+
+39
+00:02:36.525 --> 00:02:38.169
+Hình chữ nhật bằng e.
+
+40
+00:02:38.169 --> 00:02:40.362
+Vậy tích phân ln x bằng một.
+
+41
+00:02:43.200 --> 00:02:47.673
+Tóm lại: tích phân u dv cộng tích phân v du bằng hiệu hai tích u v ở hai đầu.
+
+42
+00:02:47.673 --> 00:02:50.403
+Đó là tích phân từng phần, nhìn bằng diện tích.
+
+43
+00:02:50.403 --> 00:02:55.050
+Chọn u, v để miền xanh dễ tính; có thể lặp lại, hoặc vòng về chính tích phân cũ.
+
+44
+00:02:55.200 --> 00:03:02.540
+Đố bạn: vẽ bức tranh này cho tích phân từ không tới một của arctan x, với u bằng arctan x, v bằng x.
+
+45
+00:03:02.540 --> 00:03:04.229
+Kết quả bằng bao nhiêu?
+
+46
+00:03:04.229 --> 00:03:05.550
+Để lại đáp án nhé.
+

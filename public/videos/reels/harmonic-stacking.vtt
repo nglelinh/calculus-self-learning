@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.683
+Một khối gỗ dài một đơn vị nằm trên bàn.
+
+2
+00:00:02.683 --> 00:00:04.975
+Đẩy nó ra mép bàn được bao xa mà không đổ?
+
+3
+00:00:04.975 --> 00:00:09.450
+Chỉ cần trọng tâm, chấm vàng này, còn nằm trên bàn: vậy là nhô được đúng nửa khối.
+
+4
+00:00:09.600 --> 00:00:16.963
+Mẹo là thế này: mỗi lần, chèn một khối mới xuống đáy, rồi đẩy cả chồng ra thêm một chia hai en.
+
+5
+00:00:16.963 --> 00:00:23.784
+Trọng tâm của mỗi chồng con luôn nằm đúng trên mép khối bên dưới, nên không khối nào đổ.
+
+6
+00:00:23.784 --> 00:00:32.387
+Đến khối thứ tư, độ nhô là hai mươi lăm phần hai mươi tư, lớn hơn một: khối trên cùng đã nằm hẳn ngoài mép bàn!
+
+7
+00:00:32.387 --> 00:00:40.292
+Thêm khối thì nhô thêm, nhưng mỗi lần một ít hơn: một phần mười, một phần mười hai, một phần mười bốn.
+
+8
+00:00:45.400 --> 00:00:52.472
+Độ nhô chính là một nửa của một cộng một phần hai cộng một phần ba, cứ thế tới một phần en.
+
+9
+00:00:52.472 --> 00:01:00.710
+Muốn nhô hai khối cần ba mươi mốt khối, ba khối cần hai trăm hai mươi bảy, bốn khối cần hơn một nghìn sáu.
+
+10
+00:01:00.710 --> 00:01:03.973
+Chậm kinh khủng, nhưng không bao giờ dừng.
+
+11
+00:01:03.973 --> 00:01:08.092
+Một triệu khối thì nhô khoảng bảy phẩy hai chiều dài.
+
+12
+00:01:12.500 --> 00:01:14.136
+Vì sao không có trần?
+
+13
+00:01:14.136 --> 00:01:21.224
+Gom các số hạng thành nhóm: một phần ba cộng một phần tư, rồi bốn số tiếp theo, rồi tám số.
+
+14
+00:01:21.224 --> 00:01:25.041
+Nhóm nào cũng phủ kín vạch vàng dài một phần hai.
+
+15
+00:01:25.041 --> 00:01:30.962
+Có vô hạn nhóm, mỗi nhóm thêm ít nhất một nửa, nên tổng vượt qua mọi con số.
+
+16
+00:01:38.500 --> 00:01:43.272
+So với diện tích dưới đường y bằng một chia x: cột thứ k cao một chia k, rộng một, và trùm lên đường cong.
+
+17
+00:01:43.272 --> 00:01:49.349
+Nên H tám, bằng hai phẩy bảy một tám, lớn hơn lô-ga-rít của chín, và nói chung H en lớn hơn lô-ga-rít của en cộng một, tiến ra vô cùng.
+
+18
+00:01:49.349 --> 00:01:53.850
+Còn hiệu H en trừ lô-ga-rít en thì tiến về hằng số Euler, gam-ma, khoảng không phẩy năm bảy bảy hai.
+
+19
+00:01:54.000 --> 00:02:00.511
+Với các bình phương thì khác: một cộng một phần tư cộng một phần chín, cứ thế, hội tụ về pi bình chia sáu, khoảng một phẩy sáu bốn năm.
+
+20
+00:02:00.511 --> 00:02:02.440
+Euler tìm ra điều này năm một bảy ba tư.
+
+21
+00:02:02.440 --> 00:02:06.250
+Số hạng phải nhỏ đi đủ nhanh: một chia en thì chưa đủ, một chia en bình thì đủ.
+
+22
+00:02:06.400 --> 00:02:13.251
+Đổi dấu xen kẽ: một trừ một phần hai cộng một phần ba trừ một phần tư, cứ thế, thì chuỗi lại hội tụ, về lô-ga-rít của hai, khoảng không phẩy sáu chín ba.
+
+23
+00:02:13.251 --> 00:02:17.550
+Mỗi bước nhỏ hơn bước trước và đổi chiều, nên tổng riêng zíc zắc và kẹp dần quanh lô-ga-rít hai.
+
+24
+00:02:17.700 --> 00:02:20.554
+Lạ hơn nữa: bỏ đi mọi số hạng một chia en mà en có chữ số chín.
+
+25
+00:02:20.554 --> 00:02:23.273
+Phần còn lại hội tụ, tổng khoảng hai mươi hai phẩy chín hai.
+
+26
+00:02:23.273 --> 00:02:27.350
+Lý do: số càng nhiều chữ số càng dễ chứa chữ số chín, nên hầu hết các số hạng đã bị bỏ đi.
+
+27
+00:02:27.500 --> 00:02:30.668
+Còn ngược lại, nếu chỉ giữ một trên p với p là số nguyên tố thì sao?
+
+28
+00:02:30.668 --> 00:02:33.556
+Một phần hai, một phần ba, một phần năm, một phần bảy, cứ thế.
+
+29
+00:02:33.556 --> 00:02:36.911
+Tới một triệu, tổng mới được khoảng hai phẩy chín, tăng như ln của ln n.
+
+30
+00:02:36.911 --> 00:02:41.150
+Chậm kinh khủng, nhưng vẫn tiến ra vô cùng: số nguyên tố đủ dày để tổng không bao giờ dừng.
+
+31
+00:02:41.300 --> 00:02:44.151
+Tóm lại: độ nhô của en khối bằng một nửa tổng điều hoà H en.
+
+32
+00:02:44.151 --> 00:02:48.046
+H en xấp xỉ lô-ga-rít tự nhiên của en, và tiến ra vô cùng: chuỗi điều hoà phân kỳ.
+
+33
+00:02:48.046 --> 00:02:50.374
+Số hạng dần về không vẫn chưa đủ để chuỗi hội tụ.
+
+34
+00:02:50.374 --> 00:02:54.650
+Còn một chia en bình hội tụ về pi bình chia sáu, và chuỗi đan dấu hội tụ về lô-ga-rít hai.
+
+35
+00:02:54.800 --> 00:02:59.460
+Đố bạn: cần khoảng bao nhiêu khối để chồng nhô ra mười chiều dài khối?
+
+36
+00:02:59.460 --> 00:03:03.720
+Gợi ý: H en xấp xỉ lô-ga-rít của en cộng không phẩy năm bảy bảy.
+
+37
+00:03:03.720 --> 00:03:04.918
+Để lại đáp án nhé.
+

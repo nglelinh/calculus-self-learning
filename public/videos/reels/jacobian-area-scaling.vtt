@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:01.917
+Đổi biến trong tích phân kép giống như uốn một tờ lưới u, v thành lưới x, y.
+
+2
+00:00:01.917 --> 00:00:02.850
+Câu hỏi là: mỗi ô vuông nhỏ bị kéo giãn bao nhiêu?
+
+3
+00:00:03.000 --> 00:00:05.492
+Bắt đầu với một phép tuyến tính A.
+
+4
+00:00:05.492 --> 00:00:11.502
+Ô vuông vàng biến thành hình bình hành, và diện tích của nó thành một phẩy ba tám.
+
+5
+00:00:11.502 --> 00:00:13.481
+Đó đúng là định thức của A.
+
+6
+00:00:13.481 --> 00:00:20.150
+Với phép tuyến tính, mọi ô đều phóng đúng chừng ấy lần: định thức là hệ số phóng diện tích.
+
+7
+00:00:20.300 --> 00:00:25.102
+Giờ đến một phép cong: u, v đi tới u bình trừ v bình, hai u v.
+
+8
+00:00:25.102 --> 00:00:31.144
+Lần này mỗi chỗ phóng một kiểu: ô gần gốc gần như giữ nguyên, ô ở xa phình to.
+
+9
+00:00:31.144 --> 00:00:42.762
+Nhưng nhìn gần, ô nhỏ nào cũng gần như một hình bình hành, và tỉ lệ phóng đúng bằng định thức Jacobi tại chỗ đó, ở đây là bốn nhân u bình cộng v bình.
+
+10
+00:00:50.500 --> 00:00:53.461
+Với toạ độ cực, định thức Jacobi là r.
+
+11
+00:00:53.461 --> 00:00:59.306
+Dùng nó để tính tích phân của e mũ trừ x bình trừ y bình trên cả mặt phẳng.
+
+12
+00:00:59.306 --> 00:01:06.943
+Cắt thành các vành khăn: vành bán kính r có diện tích xấp xỉ hai pi r d r, độ cao e mũ trừ r bình.
+
+13
+00:01:06.943 --> 00:01:10.138
+Cộng dồn từng vành, tổng tiến về đúng pi.
+
+14
+00:01:10.138 --> 00:01:15.749
+Mà tích phân kép này lại bằng bình phương của tích phân e mũ trừ x bình.
+
+15
+00:01:15.749 --> 00:01:20.269
+Vậy tích phân e mũ trừ x bình trên cả trục số bằng căn pi.
+
+16
+00:01:21.100 --> 00:01:23.910
+Vì sao toạ độ cực có thêm thừa số r?
+
+17
+00:01:23.910 --> 00:01:27.188
+Uốn lưới chữ nhật r, theta thành lưới cực.
+
+18
+00:01:27.188 --> 00:01:34.290
+Ô ở xa tâm bị kéo dài: cung tròn dài r d theta, bề dày d r, nên diện tích là r d r d theta.
+
+19
+00:01:34.290 --> 00:01:37.100
+Đó chính là định thức Jacobi bằng r.
+
+20
+00:01:41.800 --> 00:01:46.752
+Ví dụ: tích phân của x bình cộng y bình trên hình tròn bán kính hai.
+
+21
+00:01:46.752 --> 00:01:54.762
+Đổi sang cực, hàm là r bình, d A là r d r d theta, tích phân bằng hai pi nhân hai mũ bốn trên bốn, tức tám pi.
+
+22
+00:01:54.762 --> 00:01:59.350
+Tương tự, thể tích nửa cầu bán kính hai là mười sáu pi trên ba.
+
+23
+00:01:59.500 --> 00:02:00.835
+Định thức có thể âm.
+
+24
+00:02:00.835 --> 00:02:08.042
+Phép đổi chỗ u và v có định thức trừ một: ô bị lật mặt, chiều đi quanh ô bị đảo, nhưng diện tích giữ nguyên.
+
+25
+00:02:08.042 --> 00:02:11.913
+Giữa chừng định thức bằng không, lưới dẹt thành một đường.
+
+26
+00:02:11.913 --> 00:02:15.250
+Vì vậy công thức dùng trị tuyệt đối của định thức.
+
+27
+00:02:15.400 --> 00:02:18.566
+Đổi biến khéo: u bằng x cộng y, v bằng y trừ x.
+
+28
+00:02:18.566 --> 00:02:24.091
+Hình thoi trị tuyệt đối x cộng trị tuyệt đối y không quá một trở thành hình vuông.
+
+29
+00:02:24.091 --> 00:02:28.402
+Định thức Jacobi bằng một nửa, nên d x d y bằng một nửa d u d v.
+
+30
+00:02:28.402 --> 00:02:36.150
+Tích phân x cộng y bình phương trên hình thoi trở thành một nửa tích phân u bình trên hình vuông, bằng hai phần ba.
+
+31
+00:02:36.300 --> 00:02:41.117
+Tóm lại: d x d y bằng giá trị tuyệt đối định thức Jacobi nhân d u d v.
+
+32
+00:02:41.117 --> 00:02:43.663
+Phép tuyến tính phóng mọi ô như nhau.
+
+33
+00:02:43.663 --> 00:02:49.650
+Toạ độ cực cho d x d y bằng r d r d thê-ta, và từ đó ta có tích phân Gauss bằng căn pi.
+
+34
+00:02:49.800 --> 00:02:55.662
+Đố bạn: phép u, v đi tới hai u, ba v biến đường tròn đơn vị thành một elip.
+
+35
+00:02:55.662 --> 00:02:58.085
+Diện tích elip đó là bao nhiêu?
+
+36
+00:02:58.085 --> 00:02:59.492
+Để lại đáp án nhé.
+

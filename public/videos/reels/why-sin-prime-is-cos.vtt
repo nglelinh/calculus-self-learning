@@ -1,0 +1,162 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.499
+Một điểm chạy đều trên đường tròn bán kính một.
+
+2
+00:00:03.499 --> 00:00:05.350
+Góc tăng một radian mỗi giây.
+
+3
+00:00:05.500 --> 00:00:07.673
+Chiều cao của điểm là sin t.
+
+4
+00:00:07.673 --> 00:00:14.038
+Chiếu chiều cao sang bên phải và vẽ theo thời gian, ta được đồ thị sin quen thuộc.
+
+5
+00:00:21.600 --> 00:00:27.805
+Vận tốc của điểm là một mũi tên tiếp tuyến với đường tròn, vuông góc với bán kính.
+
+6
+00:00:27.805 --> 00:00:35.750
+Bán kính bằng một, góc tăng một radian mỗi giây, nên mỗi giây điểm đi được cung dài một: tốc độ bằng một.
+
+7
+00:00:35.900 --> 00:00:38.852
+Tách vận tốc thành hai phần, ngang và dọc.
+
+8
+00:00:38.852 --> 00:00:42.016
+Phần dọc chính là tốc độ đi lên hay đi xuống.
+
+9
+00:00:42.016 --> 00:00:47.850
+Mũi tên vận tốc lệch khỏi phương thẳng đứng đúng một góc t, nên phần dọc dài cos t.
+
+10
+00:00:48.000 --> 00:00:53.614
+Vẽ chiều dài phần dọc theo thời gian, dương khi đi lên, âm khi đi xuống.
+
+11
+00:00:53.614 --> 00:00:59.463
+Đường tiếp tuyến màu hồng trên đồ thị sin có độ dốc đúng bằng phần dọc này.
+
+12
+00:00:59.463 --> 00:01:02.660
+Và đường vừa vẽ ra chính là đồ thị cos t.
+
+13
+00:01:02.660 --> 00:01:05.077
+Vậy đạo hàm của sin t là cos t.
+
+14
+00:01:13.000 --> 00:01:14.798
+Còn phần ngang thì sao?
+
+15
+00:01:14.798 --> 00:01:20.035
+Hoành độ của điểm là cos t, và phần ngang của vận tốc là trừ sin t.
+
+16
+00:01:20.035 --> 00:01:24.803
+Ở nửa trên đường tròn, điểm chạy sang trái nên phần ngang âm.
+
+17
+00:01:24.803 --> 00:01:27.538
+Vậy đạo hàm của cos t là trừ sin t.
+
+18
+00:01:32.300 --> 00:01:34.747
+Vì sao tốc độ ở t bằng không đúng bằng một?
+
+19
+00:01:34.747 --> 00:01:38.161
+Phóng to gần không: cung tròn dài t, còn chiều cao là sin t.
+
+20
+00:01:38.161 --> 00:01:41.973
+Càng gần không, chiều cao càng bằng cung: sin t chia t tiến về một.
+
+21
+00:01:41.973 --> 00:01:44.022
+Đó chính là độ dốc bằng một tại gốc.
+
+22
+00:01:44.022 --> 00:01:46.241
+Điều này chỉ đúng khi t đo bằng radian.
+
+23
+00:01:46.241 --> 00:01:54.150
+Nếu đo bằng độ, mỗi độ chỉ ứng với cung dài pi chia một trăm tám mươi, nên đạo hàm của sin x độ là pi chia một trăm tám mươi nhân cos x độ.
+
+24
+00:01:54.300 --> 00:01:59.376
+Lấy đạo hàm thêm lần nữa: gia tốc của điểm chỉ vào tâm và dài một.
+
+25
+00:01:59.376 --> 00:02:01.606
+Phần dọc của nó là trừ sin t.
+
+26
+00:02:01.606 --> 00:02:07.759
+Vậy đạo hàm cấp hai của sin t là trừ sin t: gia tốc luôn ngược chiều với độ cao.
+
+27
+00:02:07.759 --> 00:02:11.450
+Đó chính là phương trình của một lò xo dao động.
+
+28
+00:02:11.600 --> 00:02:17.050
+Thêm một cách nhìn nữa: dịch đồ thị sin sang trái một phần tư chu kỳ, tức pi chia hai, thì được đồ thị cos.
+
+29
+00:02:17.050 --> 00:02:23.417
+Cos t bằng sin của t cộng pi chia hai: lấy đạo hàm là đi trước một phần tư vòng, vận tốc chính là bán kính quay chín mươi độ.
+
+30
+00:02:23.417 --> 00:02:27.950
+Đạo hàm bốn lần thì quay đủ ba trăm sáu mươi độ: sin, cos, trừ sin, trừ cos, rồi lại sin.
+
+31
+00:02:28.100 --> 00:02:31.375
+Nếu điểm chạy nhanh gấp đôi, góc là hai t.
+
+32
+00:02:31.375 --> 00:02:35.429
+Mỗi giây điểm đi được cung dài hai, tốc độ bằng hai.
+
+33
+00:02:35.429 --> 00:02:41.043
+Chiều cao đổi nhanh gấp đôi, nên đạo hàm của sin hai t là hai cos hai t.
+
+34
+00:02:41.043 --> 00:02:45.254
+Đó là quy tắc dây chuyền: nhân thêm đạo hàm của hai t.
+
+35
+00:02:45.900 --> 00:02:50.230
+Tóm lại: vị trí là cos t, sin t; vận tốc là trừ sin t, cos t, vuông góc bán kính và dài một.
+
+36
+00:02:50.230 --> 00:02:55.314
+Từ đó đạo hàm của sin là cos, đạo hàm của cos là trừ sin, với t đo bằng radian, vì sin t chia t tiến về một.
+
+37
+00:02:55.314 --> 00:03:00.350
+Đạo hàm cấp hai của sin là trừ sin, bốn lần đạo hàm thì quay về sin, và sin hai t có đạo hàm hai cos hai t.
+
+38
+00:03:00.500 --> 00:03:04.266
+Đố bạn: nếu điểm chạy ngược chiều, góc là trừ t.
+
+39
+00:03:04.266 --> 00:03:06.934
+Đạo hàm của sin của trừ t bằng gì?
+
+40
+00:03:06.934 --> 00:03:08.346
+Để lại đáp án nhé.
+

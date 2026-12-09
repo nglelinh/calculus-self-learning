@@ -1,0 +1,194 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.160
+Đây là một ngọn núi.
+
+2
+00:00:02.160 --> 00:00:06.215
+Mỗi điểm x, y trên mặt đất có một độ cao h của x, y.
+
+3
+00:00:07.000 --> 00:00:08.952
+Bạn đứng ở chấm vàng này.
+
+4
+00:00:08.952 --> 00:00:12.154
+Hỏi: đi hướng nào thì lên cao nhanh nhất?
+
+5
+00:00:14.000 --> 00:00:17.341
+Trước hết, cắt ngang ngọn núi ở một độ cao.
+
+6
+00:00:17.341 --> 00:00:21.769
+Vết cắt là một đường mức: mọi điểm trên đó cao bằng nhau.
+
+7
+00:00:24.000 --> 00:00:30.308
+Cắt ở nhiều độ cao, mỗi lần cách nhau không phẩy hai lăm, ta được cả họ đường mức.
+
+8
+00:00:32.000 --> 00:00:35.355
+Chỗ nào các đường mức sát nhau là sườn dốc.
+
+9
+00:00:35.355 --> 00:00:37.462
+Chỗ nào thưa là sườn thoải.
+
+10
+00:00:40.000 --> 00:00:41.095
+Giờ đo độ dốc.
+
+11
+00:00:41.095 --> 00:00:47.352
+Chọn một hướng, đi một đơn vị theo phương ngang, xem độ cao tăng thêm bao nhiêu.
+
+12
+00:00:47.352 --> 00:00:49.308
+Đó là đạo hàm theo hướng.
+
+13
+00:00:52.000 --> 00:00:54.981
+Xoay mũi tên một vòng quanh chấm vàng.
+
+14
+00:00:54.981 --> 00:00:58.198
+Hướng này đi xuống, âm không phẩy ba tám.
+
+15
+00:00:58.198 --> 00:01:00.630
+Hướng này đi ngang, bằng không.
+
+16
+00:01:00.630 --> 00:01:03.846
+Hướng này đi lên, cộng không phẩy ba hai.
+
+17
+00:01:04.000 --> 00:01:07.184
+Dọc theo đường mức thì độ dốc bằng không.
+
+18
+00:01:07.184 --> 00:01:12.231
+Và có đúng một hướng dốc nhất: mũi tên vàng, cộng không phẩy năm.
+
+19
+00:01:14.000 --> 00:01:17.110
+Mũi tên vàng đó chính là gradient của h.
+
+20
+00:01:17.110 --> 00:01:21.231
+Nhìn kỹ: nó vuông góc với đường mức đi qua điểm đứng.
+
+21
+00:01:24.000 --> 00:01:29.802
+Lệch khỏi gradient một góc an-pha thì độ dốc chỉ còn độ dài gradient nhân cos an-pha.
+
+22
+00:01:29.802 --> 00:01:31.850
+Lệch chín mươi độ là đi ngang.
+
+23
+00:01:32.000 --> 00:01:39.850
+Vẽ gradient ở nhiều điểm: mũi tên nào cũng cắt vuông góc đường mức, và dài hơn ở chỗ đường mức sát nhau.
+
+24
+00:01:40.000 --> 00:01:40.943
+Giờ leo núi.
+
+25
+00:01:40.943 --> 00:01:43.615
+Đi một bước nhỏ theo mũi tên vàng.
+
+26
+00:01:52.000 --> 00:01:53.867
+Tới điểm mới thì đo lại.
+
+27
+00:01:53.867 --> 00:01:59.000
+Gradient đổi hướng và đổi độ dài, nên đường leo uốn theo sườn núi.
+
+28
+00:02:04.000 --> 00:02:07.885
+Giữa sườn, độ dài gradient lớn, độ cao tăng nhanh.
+
+29
+00:02:07.885 --> 00:02:11.769
+Gần đỉnh, gradient ngắn dần, độ cao tăng chậm lại.
+
+30
+00:02:14.000 --> 00:02:16.433
+Tới đỉnh, gradient co về không.
+
+31
+00:02:16.433 --> 00:02:18.866
+Không còn hướng nào đi lên nữa.
+
+32
+00:02:18.866 --> 00:02:21.769
+Độ cao lớn nhất là hai phẩy chín sáu.
+
+33
+00:02:26.000 --> 00:02:28.344
+Nhưng thả từ chỗ khác thì sao?
+
+34
+00:02:28.344 --> 00:02:33.814
+Chấm tím leo lên đỉnh thấp rồi dừng, vì ở đó gradient cũng bằng không.
+
+35
+00:02:33.814 --> 00:02:35.846
+Đây là cực đại địa phương.
+
+36
+00:02:38.000 --> 00:02:40.716
+Giữa hai đỉnh có một điểm yên ngựa.
+
+37
+00:02:40.716 --> 00:02:46.769
+Gradient bằng không, nhưng đi theo hai hướng thì lên, hai hướng kia thì xuống.
+
+38
+00:02:48.000 --> 00:02:53.133
+Hai điểm xuất phát sát nhau, ở hai bên điểm yên ngựa, lại leo lên hai đỉnh khác nhau.
+
+39
+00:02:53.133 --> 00:02:55.850
+Gradient chỉ nhìn thấy độ dốc ngay dưới chân.
+
+40
+00:02:56.000 --> 00:03:00.586
+Giờ lật ngược ngọn núi: f bằng trừ h, núi thành thung lũng.
+
+41
+00:03:00.586 --> 00:03:03.462
+Muốn xuống đáy thì đi ngược gradient.
+
+42
+00:03:04.000 --> 00:03:07.999
+Mỗi bước: x mới bằng x trừ eta nhân gradient của f.
+
+43
+00:03:07.999 --> 00:03:09.488
+Eta là độ dài bước.
+
+44
+00:03:09.488 --> 00:03:12.154
+Thả ba viên bi với ba giá trị eta.
+
+45
+00:03:14.000 --> 00:03:14.989
+Eta nhỏ thì bò rất chậm.
+
+46
+00:03:14.989 --> 00:03:16.350
+Eta vừa thì tới đáy sau vài bước.
+
+47
+00:03:16.350 --> 00:03:18.288
+Eta lớn thì nhảy qua nhảy lại, không chịu dừng.
+
+48
+00:03:18.288 --> 00:03:20.184
+Máy học huấn luyện mô hình đúng theo cách này.
+

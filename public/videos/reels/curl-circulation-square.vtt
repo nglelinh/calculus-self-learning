@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.857
+Nhìn ba bánh xe cánh quạt này.
+
+2
+00:00:02.857 --> 00:00:07.178
+Chúng đang quay giữa dòng chảy, trường F bằng trừ y, x.
+
+3
+00:00:07.178 --> 00:00:08.592
+Vì sao chúng quay?
+
+4
+00:00:08.592 --> 00:00:11.577
+Và làm sao đo được độ xoáy ở một điểm?
+
+5
+00:00:19.030 --> 00:00:26.338
+Ta lấy một hình vuông nhỏ và cho một chấm sáng đi một vòng quanh biên, ngược chiều kim đồng hồ.
+
+6
+00:00:35.130 --> 00:00:40.696
+Trên mỗi đoạn nhỏ của đường đi, trường F có thể đẩy xuôi hoặc đẩy ngược hướng đi.
+
+7
+00:00:40.696 --> 00:00:44.819
+Ta chỉ cộng phần của F nằm theo hướng đi, tức là F chấm d r.
+
+8
+00:00:44.819 --> 00:00:46.880
+Tổng cả vòng gọi là lưu thông.
+
+9
+00:00:47.030 --> 00:00:48.995
+Chia vòng thành bốn cạnh.
+
+10
+00:00:48.995 --> 00:00:54.104
+Cạnh đáy: đi sang phải, F cũng đẩy sang phải, góp một phần dương.
+
+11
+00:00:54.104 --> 00:00:56.697
+Cạnh bên phải: đi lên, F đẩy lên.
+
+12
+00:00:56.697 --> 00:00:59.920
+Cạnh trên: đi sang trái, F đẩy sang trái.
+
+13
+00:00:59.920 --> 00:01:02.828
+Cạnh bên trái: đi xuống, F đẩy xuống.
+
+14
+00:01:02.828 --> 00:01:05.107
+Cạnh nào cũng góp phần dương.
+
+15
+00:01:07.630 --> 00:01:11.460
+Cộng bốn cạnh lại, ta được lưu thông quanh hình vuông.
+
+16
+00:01:11.460 --> 00:01:13.020
+Ở đây lưu thông dương.
+
+17
+00:01:13.170 --> 00:01:13.715
+Vì sao?
+
+18
+00:01:13.715 --> 00:01:19.864
+Thành phần ngang P của trường đổi theo y, nên cạnh trên và cạnh dưới khác nhau.
+
+19
+00:01:19.864 --> 00:01:24.691
+Thành phần dọc Q đổi theo x, nên hai cạnh trái phải khác nhau.
+
+20
+00:01:24.691 --> 00:01:32.708
+Chênh lệch đó cho lưu thông xấp xỉ đạo hàm của Q theo x trừ đạo hàm của P theo y, nhân với diện tích ô.
+
+21
+00:01:42.430 --> 00:01:44.524
+Giờ thu nhỏ hình vuông lại.
+
+22
+00:01:44.524 --> 00:01:51.738
+Lưu thông giảm, diện tích cũng giảm, nhưng tỉ số lưu thông chia diện tích vẫn đứng yên ở hai.
+
+23
+00:02:00.630 --> 00:02:03.428
+Đổi sang dòng trượt F bằng y, không.
+
+24
+00:02:03.428 --> 00:02:08.168
+Dòng chảy thẳng, nhưng bánh xe vẫn quay, và quay ngược chiều.
+
+25
+00:02:09.330 --> 00:02:15.722
+Đi quanh hình vuông: cạnh trên bị đẩy ngược hướng đi, cạnh dưới cũng bị đẩy ngược.
+
+26
+00:02:15.722 --> 00:02:18.216
+Hai cạnh trái phải không góp gì.
+
+27
+00:02:18.216 --> 00:02:21.022
+Lưu thông âm, và tỉ số bằng trừ một.
+
+28
+00:02:30.270 --> 00:02:36.805
+Tóm lại: lưu thông quanh biên ô vuông cạnh h xấp xỉ Q x trừ P y, nhân h bình phương.
+
+29
+00:02:36.805 --> 00:02:45.675
+Cho ô nhỏ dần, tỉ số lưu thông trên diện tích tiến tới curl F, bằng đạo hàm của Q theo x trừ đạo hàm của P theo y.
+
+30
+00:02:45.675 --> 00:02:48.086
+Với trường xoáy, curl bằng hai.
+
+31
+00:02:48.086 --> 00:02:50.732
+Với dòng trượt, curl bằng trừ một.
+
+32
+00:02:53.630 --> 00:03:01.079
+Đố bạn: với F bằng hai y, trừ x, tỉ số lưu thông trên diện tích của ô vuông nhỏ tiến tới số nào?
+
+33
+00:03:01.079 --> 00:03:02.476
+Để lại đáp án nhé.
+

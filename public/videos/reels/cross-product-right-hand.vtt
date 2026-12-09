@@ -1,0 +1,174 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:01.376
+Hai vectơ trong không gian.
+
+2
+00:00:01.376 --> 00:00:02.350
+Tích có hướng của chúng là gì?
+
+3
+00:00:02.500 --> 00:00:05.654
+Lấy u bằng hai, không, không, và v bằng một, hai, không.
+
+4
+00:00:05.654 --> 00:00:07.850
+Hai vectơ cùng nằm trong mặt phẳng x y.
+
+5
+00:00:08.000 --> 00:00:09.734
+u và v dựng nên một hình bình hành.
+
+6
+00:00:09.734 --> 00:00:13.350
+Diện tích của nó bằng độ dài u nhân độ dài v nhân sin của góc giữa chúng.
+
+7
+00:00:13.500 --> 00:00:16.753
+Tích có hướng u nhân có hướng v là một vectơ vuông góc với cả u và v.
+
+8
+00:00:16.753 --> 00:00:19.063
+Độ dài của nó đúng bằng diện tích hình bình hành.
+
+9
+00:00:19.063 --> 00:00:22.363
+Ở đây u nhân có hướng v bằng không, không, bốn, và diện tích bằng bốn.
+
+10
+00:00:22.363 --> 00:00:25.050
+Xoay hình để thấy vectơ này dựng đứng lên khỏi mặt phẳng.
+
+11
+00:00:25.200 --> 00:00:31.050
+Hướng của vectơ theo quy tắc bàn tay phải: các ngón tay cuộn từ u sang v, ngón cái chỉ hướng của u nhân có hướng v.
+
+12
+00:00:31.200 --> 00:00:35.945
+Nếu đổi thứ tự, v nhân có hướng u bằng trừ u nhân có hướng v.
+
+13
+00:00:35.945 --> 00:00:38.123
+Vectơ quay ngược xuống dưới.
+
+14
+00:00:38.700 --> 00:00:41.648
+Bây giờ xoay v để đổi góc giữa u và v.
+
+15
+00:00:41.648 --> 00:00:49.638
+Khi góc bằng chín mươi độ, sin bằng một, diện tích lớn nhất: hai nhân căn năm, khoảng bốn phẩy bốn bảy.
+
+16
+00:00:49.638 --> 00:00:57.085
+Khi v song song với u, sin bằng không, hình bình hành dẹt lại và tích có hướng bằng vectơ không.
+
+17
+00:01:02.200 --> 00:01:04.483
+Quay v trọn một vòng quanh trục z.
+
+18
+00:01:04.483 --> 00:01:10.998
+Thành phần z của u nhân có hướng v bằng độ dài u nhân độ dài v nhân sin theta: lúc dương, lúc âm.
+
+19
+00:01:10.998 --> 00:01:18.050
+Khi v vượt qua u, góc tính từ u sang v vượt quá một trăm tám mươi độ, sin âm, và u nhân v chỉ xuống dưới.
+
+20
+00:01:18.200 --> 00:01:20.446
+Nhấc v ra khỏi mặt phẳng x y.
+
+21
+00:01:20.446 --> 00:01:29.508
+Vectơ u nhân v nghiêng theo, nhưng tích vô hướng của nó với u và với v luôn bằng không: nó luôn vuông góc với cả hai.
+
+22
+00:01:33.100 --> 00:01:34.038
+Thêm vectơ w.
+
+23
+00:01:34.038 --> 00:01:41.471
+Hộp dựng bởi u, v, w có thể tích bằng trị tuyệt đối của u nhân v, chấm w: diện tích đáy nhân chiều cao.
+
+24
+00:01:41.471 --> 00:01:47.750
+Nghiêng w qua lại, chiều cao theo hướng u nhân v không đổi, nên thể tích luôn bằng tám.
+
+25
+00:01:47.900 --> 00:01:56.354
+Công thức theo thành phần: u hai v ba trừ u ba v hai, u ba v một trừ u một v ba, u một v hai trừ u hai v một.
+
+26
+00:01:56.354 --> 00:02:02.327
+Với u bằng một, hai, ba và v bằng bốn, năm, sáu, ta được trừ ba, sáu, trừ ba.
+
+27
+00:02:02.327 --> 00:02:06.515
+Kiểm tra: tích vô hướng với u và với v đều bằng không.
+
+28
+00:02:06.900 --> 00:02:08.276
+Ứng dụng: vặn cờ lê.
+
+29
+00:02:08.276 --> 00:02:14.878
+Mômen lực tau bằng r nhân có hướng F, độ lớn bằng r nhân F nhân sin phi, hướng ra khỏi màn hình.
+
+30
+00:02:14.878 --> 00:02:18.798
+Kéo vuông góc với cán thì mạnh nhất, mười lăm niutơn mét.
+
+31
+00:02:18.798 --> 00:02:22.650
+Kéo dọc theo cán thì sin phi bằng không, không vặn được.
+
+32
+00:02:22.800 --> 00:02:28.247
+Ứng dụng nữa: diện tích tam giác trong không gian với ba đỉnh A, B, C.
+
+33
+00:02:28.247 --> 00:02:32.526
+AB nhân có hướng AC bằng sáu, ba, hai, độ dài bằng bảy.
+
+34
+00:02:32.526 --> 00:02:36.338
+Diện tích tam giác bằng một nửa, tức ba phẩy năm.
+
+35
+00:02:37.000 --> 00:02:44.148
+Tóm lại: u nhân có hướng v là vectơ vuông góc với cả u và v, độ dài bằng diện tích hình bình hành, hướng theo quy tắc bàn tay phải.
+
+36
+00:02:44.148 --> 00:02:45.512
+Đổi thứ tự thì đổi chiều.
+
+37
+00:02:45.512 --> 00:02:48.185
+Hai vectơ song song cho tích có hướng bằng không.
+
+38
+00:02:48.185 --> 00:02:52.550
+Thể tích hộp bằng trị tuyệt đối của u nhân v chấm w, và mômen lực bằng r nhân F.
+
+39
+00:02:52.700 --> 00:02:56.204
+Đố bạn: u bằng một, không, không, v bằng không, một, không.
+
+40
+00:02:56.204 --> 00:02:57.570
+Tính u nhân có hướng v.
+
+41
+00:02:57.570 --> 00:02:58.877
+Còn v nhân có hướng u?
+
+42
+00:02:58.877 --> 00:03:00.481
+Hai vectơ này hướng về đâu?
+
+43
+00:03:00.481 --> 00:03:01.550
+Để lại đáp án nhé.
+

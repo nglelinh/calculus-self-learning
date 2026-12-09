@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:08.319
+Lấy miền nằm dưới đường y bằng căn x, từ không tới bốn, rồi quay nó quanh trục hoành một vòng.
+
+2
+00:00:08.319 --> 00:00:11.278
+Ta được một vật thể trông như cái loa.
+
+3
+00:00:11.278 --> 00:00:13.692
+Thể tích của nó bằng bao nhiêu?
+
+4
+00:00:16.400 --> 00:00:19.520
+Cách thứ nhất: cắt thành những đĩa mỏng.
+
+5
+00:00:19.520 --> 00:00:25.058
+Đĩa thứ i có bán kính căn x i, nên thể tích là pi nhân x i nhân bề dày.
+
+6
+00:00:25.058 --> 00:00:30.752
+Bốn đĩa cho mười tám phẩy tám lăm, còn thiếu, vì bán kính lấy ở mép trái.
+
+7
+00:00:30.752 --> 00:00:36.836
+Thêm đĩa, cho mỏng hơn: tám, mười sáu, sáu mươi tư, hai trăm năm mươi sáu đĩa.
+
+8
+00:00:36.836 --> 00:00:38.708
+Tổng tiến dần về tám pi.
+
+9
+00:00:45.600 --> 00:00:51.292
+Xoay góc nhìn một chút: các đĩa giống như những đồng xu xếp dọc theo trục.
+
+10
+00:00:57.600 --> 00:01:02.956
+Cách thứ hai: cuộn vật thể thành các vỏ trụ lồng vào nhau quanh trục.
+
+11
+00:01:02.956 --> 00:01:12.272
+Vỏ có bán kính y, dài bốn trừ y bình, dày một chút đen-ta y, nên thể tích là hai pi y nhân bốn trừ y bình nhân đen-ta y.
+
+12
+00:01:12.272 --> 00:01:14.523
+Càng nhiều vỏ, tổng càng sát.
+
+13
+00:01:28.100 --> 00:01:34.792
+Hai cách cắt khác nhau, nhưng cùng một đáp số: tám pi, khoảng hai mươi lăm phẩy một ba.
+
+14
+00:01:39.100 --> 00:01:45.198
+Cùng cách cắt đĩa cho hình cầu bán kính hai: quay nửa đường tròn, đĩa tại x có bán kính căn bốn trừ x trừ hai bình.
+
+15
+00:01:45.198 --> 00:01:50.661
+Tám, mười sáu, sáu mươi tư đĩa cho tổng tiến về ba mươi hai pi chia ba, khoảng ba mươi ba phẩy năm một.
+
+16
+00:01:50.661 --> 00:01:54.850
+Đúng công thức bốn phần ba pi R mũ ba: công thức thể tích cầu đến từ tích phân.
+
+17
+00:01:55.000 --> 00:01:58.669
+Quay đường thẳng y bằng x chia hai thì được hình nón bán kính hai, cao bốn.
+
+18
+00:01:58.669 --> 00:02:01.702
+Thể tích là mười sáu pi chia ba, đúng một phần ba pi r bình h.
+
+19
+00:02:01.702 --> 00:02:04.050
+Thừa số một phần ba đến từ tích phân của x bình.
+
+20
+00:02:04.200 --> 00:02:07.590
+Giờ quay miền nằm giữa y bằng căn x và y bằng x chia hai.
+
+21
+00:02:07.590 --> 00:02:10.802
+Mỗi lát là một vòng đệm: đĩa lớn bị khoét một đĩa nhỏ.
+
+22
+00:02:10.802 --> 00:02:16.750
+Thể tích bằng tám pi trừ mười sáu pi chia ba, bằng tám pi chia ba: thể tích cái loa trừ đi hình nón.
+
+23
+00:02:16.900 --> 00:02:21.397
+Cách thứ ba là định lý Pappus: thể tích bằng diện tích miền nhân quãng đường mà trọng tâm của nó đi được.
+
+24
+00:02:21.397 --> 00:02:26.451
+Miền dưới căn x có diện tích mười sáu phần ba, trọng tâm ở độ cao không phẩy bảy lăm, đi một vòng dài một phẩy năm pi.
+
+25
+00:02:26.451 --> 00:02:28.250
+Nhân lại: tám pi, khớp với hai cách trước.
+
+26
+00:02:28.400 --> 00:02:29.298
+Pappus còn biến bài khó thành dễ.
+
+27
+00:02:29.298 --> 00:02:32.425
+Quay một hình tròn bán kính không phẩy năm, tâm cách trục một phẩy hai, ta được hình xuyến, giống chiếc bánh donut.
+
+28
+00:02:32.425 --> 00:02:36.478
+Diện tích hình tròn là pi trên bốn, tâm đi một vòng dài hai pi nhân một phẩy hai, nên thể tích bằng không phẩy sáu pi bình, khoảng năm phẩy chín hai.
+
+29
+00:02:36.478 --> 00:02:37.674
+Tổng quát là hai pi bình nhân R nhân a bình.
+
+30
+00:02:37.674 --> 00:02:39.850
+Làm bằng vòng đệm thì phải tính một tích phân, còn Pappus chỉ cần một phép nhân.
+
+31
+00:02:40.000 --> 00:02:47.048
+Tóm lại: theo đĩa, thể tích là tích phân pi f x bình, bằng tích phân pi x từ không tới bốn, bằng tám pi.
+
+32
+00:02:47.048 --> 00:02:53.350
+Theo vỏ trụ, là tích phân hai pi y nhân bốn trừ y bình, y từ không tới hai, cũng bằng tám pi.
+
+33
+00:02:53.500 --> 00:02:59.254
+Đố bạn: nếu quay cùng miền đó quanh trục tung thì thể tích bằng bao nhiêu?
+
+34
+00:02:59.254 --> 00:03:00.654
+Để lại đáp án nhé.
+

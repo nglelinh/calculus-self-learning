@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.616
+Một lon hình trụ phải đựng đúng ba trăm ba mươi xăng ti mét khối.
+
+2
+00:00:03.616 --> 00:00:05.150
+Làm sao để tốn ít kim loại nhất?
+
+3
+00:00:05.300 --> 00:00:12.058
+Bán kính nhỏ thì lon cao và gầy, phần thân rất tốn, dù thể tích vẫn là ba trăm ba mươi.
+
+4
+00:00:12.058 --> 00:00:16.485
+Bán kính lớn thì lon lùn và bè, hai nắp tròn lại rất tốn.
+
+5
+00:00:16.485 --> 00:00:21.223
+Hai phần kéo ngược nhau, nên ở giữa phải có một chỗ tốt nhất.
+
+6
+00:00:25.300 --> 00:00:30.629
+Thể tích pi r bình phương h bằng ba trăm ba mươi, nên h bằng ba trăm ba mươi chia pi r bình phương.
+
+7
+00:00:30.629 --> 00:00:35.150
+Thay vào diện tích: A của r bằng hai pi r bình phương cộng sáu trăm sáu mươi chia r.
+
+8
+00:00:35.300 --> 00:00:36.244
+Vẽ A theo r.
+
+9
+00:00:36.244 --> 00:00:39.470
+Kéo bán kính, điểm vàng chạy trên đồ thị.
+
+10
+00:00:39.470 --> 00:00:42.854
+Đáy của đồ thị chính là chiếc lon tốt nhất.
+
+11
+00:00:42.854 --> 00:00:45.608
+Nhưng tìm nó thế nào cho chính xác?
+
+12
+00:00:51.300 --> 00:00:54.901
+Tiếp tuyến màu hồng có độ dốc là A phẩy của r.
+
+13
+00:00:54.901 --> 00:00:57.327
+Vẽ độ dốc đó ở đồ thị bên dưới.
+
+14
+00:00:57.327 --> 00:01:00.536
+Bên trái, đồ thị dốc xuống nên A phẩy âm.
+
+15
+00:01:00.536 --> 00:01:04.372
+Tới đáy, tiếp tuyến nằm ngang, A phẩy bằng không.
+
+16
+00:01:04.372 --> 00:01:09.146
+Qua khỏi đáy, A phẩy đổi sang dương: lon to thêm lại tốn hơn.
+
+17
+00:01:12.400 --> 00:01:22.240
+Giải A phẩy bằng bốn pi r trừ sáu trăm sáu mươi chia r bình phương bằng không, ta được r mũ ba bằng ba trăm ba mươi chia hai pi, r khoảng ba phẩy bảy bốn xăng ti mét.
+
+18
+00:01:22.240 --> 00:01:26.745
+Khi đó h bằng bảy phẩy bốn chín, đúng bằng hai r: chiều cao bằng đường kính.
+
+19
+00:01:26.745 --> 00:01:32.850
+Lon thật thường cao hơn một chút, vì mép gấp và nắp dày hơn cũng tốn kim loại, nên điểm tối ưu lệch đi.
+
+20
+00:01:33.000 --> 00:01:35.062
+Làm sao chắc đó là nhỏ nhất?
+
+21
+00:01:35.062 --> 00:01:41.543
+Đồ thị A phẩy đi lên suốt, tức A hai phẩy luôn dương: đồ thị A cong lên như một cái bát.
+
+22
+00:01:41.543 --> 00:01:47.950
+Tiếp tuyến quay ngược chiều kim đồng hồ đều đặn, nên chỉ có một đáy, và đó là cực tiểu.
+
+23
+00:01:48.100 --> 00:01:49.126
+Thực tế nắp lon dày hơn thân.
+
+24
+00:01:49.126 --> 00:01:52.627
+Giả sử kim loại làm nắp đắt gấp đôi: chi phí tỉ lệ với bốn pi r bình cộng sáu trăm sáu mươi chia r.
+
+25
+00:01:52.627 --> 00:01:58.568
+Cho đạo hàm bằng không, ta được r bằng căn bậc ba của V chia bốn pi, khoảng hai phẩy chín bảy xăng ti mét, và chiều cao khoảng mười một phẩy chín, gấp bốn lần bán kính.
+
+26
+00:01:58.568 --> 00:02:01.150
+Đáy dịch sang trái, lon cao hẳn lên, rất gần với lon nước ngọt ngoài đời.
+
+27
+00:02:01.300 --> 00:02:04.534
+Đổi thể tích: năm trăm xăng ti mét khối, rồi một lít.
+
+28
+00:02:04.534 --> 00:02:11.062
+Bán kính tối ưu thay đổi theo căn bậc ba của V chia hai pi, nhưng chiều cao vẫn luôn bằng hai lần bán kính.
+
+29
+00:02:11.062 --> 00:02:15.150
+Hình dạng tối ưu không phụ thuộc kích cỡ, chỉ phóng to hay thu nhỏ.
+
+30
+00:02:15.300 --> 00:02:24.734
+So với các hình khác cùng ba trăm ba mươi xăng ti mét khối: hộp lập phương tốn khoảng hai trăm tám mươi sáu xăng ti mét vuông, lon tối ưu hai trăm sáu mươi tư, còn quả cầu chỉ khoảng hai trăm ba mươi mốt.
+
+31
+00:02:24.734 --> 00:02:28.850
+Nhưng quả cầu khó xếp, khó cầm: lon hình trụ là thỏa hiệp giữa ít kim loại và dễ chế tạo.
+
+32
+00:02:29.000 --> 00:02:31.608
+Một điều dễ chịu: đáy của đồ thị rất phẳng.
+
+33
+00:02:31.608 --> 00:02:36.277
+Lệch bán kính mười phần trăm, lon chỉ tốn thêm khoảng một phần trăm kim loại.
+
+34
+00:02:36.277 --> 00:02:42.099
+Lý do là quanh đáy, A gần như một parabol: lệch một khoảng x thì phần tốn thêm cỡ x bình phương.
+
+35
+00:02:42.099 --> 00:02:46.950
+Lệch hai mươi phần trăm thì tốn thêm bốn phẩy bảy phần trăm, gấp khoảng bốn lần.
+
+36
+00:02:47.100 --> 00:02:50.255
+Tóm lại: dùng ràng buộc để đưa diện tích về một biến, A của r.
+
+37
+00:02:50.255 --> 00:02:57.123
+Điểm tối ưu là nơi A phẩy bằng không, tiếp tuyến nằm ngang; A phẩy đổi dấu từ âm sang dương nên đó là cực tiểu, và lúc ấy h bằng hai r.
+
+38
+00:02:57.123 --> 00:03:01.550
+Nếu nắp đắt gấp đôi thì h bằng bốn r, và đạo hàm cấp hai dương xác nhận đó là cực tiểu.
+
+39
+00:03:01.700 --> 00:03:06.394
+Đố bạn: một cái cốc hình trụ không có nắp, thể tích cố định.
+
+40
+00:03:06.394 --> 00:03:09.446
+Tỉ số h chia r tốt nhất bằng bao nhiêu?
+
+41
+00:03:09.446 --> 00:03:10.854
+Để lại đáp án nhé.
+

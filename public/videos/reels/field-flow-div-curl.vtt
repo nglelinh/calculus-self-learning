@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:01.303
+Một trường vectơ gắn cho mỗi điểm một mũi tên vận tốc, như dòng nước.
+
+2
+00:00:01.303 --> 00:00:01.850
+Thả những hạt bụi vào, chúng trôi theo mũi tên.
+
+3
+00:00:02.000 --> 00:00:04.183
+Trường xoáy F bằng trừ y, x.
+
+4
+00:00:04.183 --> 00:00:12.057
+Ta đặt hai dụng cụ đo: một bánh xe nhỏ màu vàng đo độ xoáy, và một vòng chất lỏng màu tím đo độ giãn.
+
+5
+00:00:12.057 --> 00:00:14.551
+Bánh xe quay đều: curl bằng hai.
+
+6
+00:00:14.551 --> 00:00:19.463
+Vòng tím xoay theo dòng nước nhưng không to ra: div bằng không.
+
+7
+00:00:19.463 --> 00:00:25.154
+Các hạt chạy vòng tròn quanh gốc, và vòng tím giữ đúng diện tích ban đầu.
+
+8
+00:00:32.500 --> 00:00:37.875
+Trường nguồn F bằng không phẩy sáu nhân x, y: mọi hạt chạy ra xa gốc.
+
+9
+00:00:37.875 --> 00:00:43.017
+Vòng tím phình to theo e mũ một phẩy hai t: div bằng một phẩy hai.
+
+10
+00:00:43.017 --> 00:00:45.666
+Bánh xe đứng yên: curl bằng không.
+
+11
+00:00:45.666 --> 00:00:50.808
+Không có xoáy, các hạt chạy thẳng theo những tia xuất phát từ gốc.
+
+12
+00:00:54.500 --> 00:01:00.954
+Trường trượt F bằng y, không: dòng chảy thẳng, nhưng tầng trên nhanh hơn tầng dưới.
+
+13
+00:01:00.954 --> 00:01:05.542
+Bất ngờ: dòng thẳng mà bánh xe vẫn quay, curl bằng trừ một.
+
+14
+00:01:05.542 --> 00:01:09.274
+Vòng tím bị kéo méo, nhưng diện tích giữ nguyên.
+
+15
+00:01:09.274 --> 00:01:15.962
+Bánh xe quay vì nước phía trên đẩy mạnh hơn phía dưới, và curl đo chính chênh lệch đó.
+
+16
+00:01:22.500 --> 00:01:27.879
+Trường giếng F bằng trừ không phẩy năm nhân x, y: mọi hạt chảy dồn về gốc.
+
+17
+00:01:27.879 --> 00:01:32.604
+Vòng tím co lại theo e mũ trừ t: div bằng trừ một, nhỏ hơn không.
+
+18
+00:01:32.604 --> 00:01:35.367
+Bánh xe vẫn đứng yên: curl bằng không.
+
+19
+00:01:35.367 --> 00:01:39.147
+Div âm nghĩa là chất lỏng bị hút vào, như cái giếng.
+
+20
+00:01:39.147 --> 00:01:42.636
+Div dương nghĩa là chất lỏng phun ra, như nguồn.
+
+21
+00:01:42.636 --> 00:01:50.850
+Lượng chất lỏng chảy ra khỏi một vòng nhỏ xấp xỉ bằng div nhân diện tích: ở đây số đó âm, chất lỏng chỉ chảy vào.
+
+22
+00:01:51.000 --> 00:01:56.669
+Ghép cả hai lại: F bằng trừ không phẩy ba x trừ y, x trừ không phẩy ba y.
+
+23
+00:01:56.669 --> 00:01:58.532
+Các hạt xoắn ốc vào gốc.
+
+24
+00:01:58.532 --> 00:02:05.288
+Bánh xe quay, curl bằng hai, còn vòng tím vừa xoay vừa co, div bằng trừ không phẩy sáu.
+
+25
+00:02:05.288 --> 00:02:15.538
+Mẹo nhanh: với trường tuyến tính F bằng M nhân p, div là tổng đường chéo của M, còn curl là phần tử dưới trái trừ phần tử trên phải.
+
+26
+00:02:19.000 --> 00:02:26.001
+Trường yên ngựa F bằng không phẩy sáu x, trừ không phẩy sáu y: kéo dãn theo phương x, ép lại theo phương y.
+
+27
+00:02:26.001 --> 00:02:33.723
+Vòng tím bị kéo dài thành elip, nhưng diện tích giữ nguyên, vì div bằng không phẩy sáu trừ không phẩy sáu, bằng không.
+
+28
+00:02:33.723 --> 00:02:36.405
+Bánh xe cũng không quay: curl bằng không.
+
+29
+00:02:36.405 --> 00:02:39.350
+Biến dạng rất mạnh mà không giãn, không xoáy.
+
+30
+00:02:39.500 --> 00:02:44.748
+Tóm lại: với F bằng P, Q, div F bằng đạo hàm riêng của P theo x cộng của Q theo y, là tốc độ giãn diện tích.
+
+31
+00:02:44.748 --> 00:02:48.831
+Curl F bằng đạo hàm của Q theo x trừ đạo hàm của P theo y, bằng hai lần tốc độ quay.
+
+32
+00:02:48.831 --> 00:02:53.350
+Sáu ví dụ: xoáy, nguồn, trượt, giếng, xoắn ốc và yên ngựa, mỗi cái một cặp div và curl riêng.
+
+33
+00:02:53.500 --> 00:03:00.641
+Đố bạn: với F bằng x trừ y, x cộng y, vòng chất lỏng giãn hay co, và bánh xe quay chiều nào?
+
+34
+00:03:00.641 --> 00:03:02.038
+Để lại đáp án nhé.
+
