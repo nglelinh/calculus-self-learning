@@ -31,6 +31,9 @@ Cho hàm $f(x, y) = x^3 y^2 + e^{xy}$. Hãy thử tính:
 
 ## 2. Trực giác và Khám phá: Sai phân kép trên hình vuông nhỏ
 
+![Định lý Schwarz: f_xy = f_yx]({{ site.baseurl }}/img/chapter10/10_05_schwarz_symmetry.svg)
+*Tính đối xứng $f_{xy} = f_{yx}$ phản ánh việc lấy sai phân theo $x$ rồi $y$ hay theo $y$ rồi $x$ trên hình chữ nhật nhỏ cho cùng kết quả.*
+
 Đạo hàm riêng cấp hai đo "tốc độ biến thiên của độ dốc" — tức **độ cong** của mặt:
 
 <div class="textbook-definition" markdown="1">

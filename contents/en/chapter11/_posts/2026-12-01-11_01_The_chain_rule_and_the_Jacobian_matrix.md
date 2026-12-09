@@ -26,6 +26,9 @@ In practice variables are rarely independent: temperature depends on position, p
 
 ## The chain rule with one parameter
 
+![Multivariable chain rule and Jacobian matrix]({{ site.baseurl }}/img/chapter11/11_01_chain_rule_jacobian.svg)
+*The Jacobian matrix $J_f$ maps differentials linearly, and composition multiplies Jacobians: $J_{g\circ f} = J_g J_f$.*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** If $x(t)$, $y(t)$ are differentiable at $t$ and $f$ is differentiable at $(x(t),y(t))$, then $z(t)=f(x(t),y(t))$ is differentiable at $t$ and
 

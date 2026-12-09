@@ -36,6 +36,9 @@ The answer is **analytic curve sketching**: using limits, $f'$, and $f''$ to bui
 
 ## 2. Geometric Intuition: Four Layers of Information in a Graph
 
+![Curve sketching for f(x) = x + 1/x]({{ site.baseurl }}/img/chapter03/03_03_curve_sketching.svg)
+*Full sketch of $f(x) = x + \frac{1}{x}$ combining vertical asymptote $x=0$, slant asymptote $y=x$, and extrema.*
+
 To understand the complete shape of $y = f(x)$, we peel back the graph in four layers from coarse to fine:
 
 1. **Boundary walls and behaviour at infinity (Asymptotes):** Lines that act as impassable "walls" (vertical asymptotes) or "guide rails" that the graph approaches as $x \to \pm\infty$ (horizontal and oblique asymptotes).

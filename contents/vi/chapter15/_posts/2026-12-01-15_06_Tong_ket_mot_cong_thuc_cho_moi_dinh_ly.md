@@ -29,6 +29,9 @@ Từ Chương 4 đến Chương 15, ta đã gặp năm định lý lớn: Newton
 
 ## 2. Bảng đối chiếu: Năm định lý dưới cùng một mái nhà
 
+![Sơ đồ hợp nhất năm định lý lớn dưới công thức Stokes tổng quát]({{ site.baseurl }}/img/chapter15/15_06_unified_stokes_diagram.svg)
+*Năm định lý lớn từ Newton–Leibniz, tích phân đường, Green, Stokes đến Gauss đều quy về một công thức duy nhất $\int_{\partial\Omega}\omega = \int_\Omega d\omega$.*
+
 | Định lý | Miền $\Omega$ | Biên $\partial\Omega$ | Công thức |
 |---|---|---|---|
 | Newton–Leibniz (bài 04_03) | đoạn $[a,b]$ | hai điểm $a$, $b$ | $\int_a^b f\'\,dx=f(b)-f(a)$ |

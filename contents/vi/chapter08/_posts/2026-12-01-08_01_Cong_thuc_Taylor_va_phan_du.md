@@ -39,6 +39,9 @@ Công thức Taylor trả lời trọn vẹn cả hai câu hỏi đó.
 
 ## 2. Trực giác hình học: Khớp từ vị trí, độ dốc đến độ cong
 
+![Đa thức Taylor T1, T3, T5 xấp xỉ sin x]({{ site.baseurl }}/img/chapter08/08_01_taylor_polynomials.svg)
+*Khi bậc đa thức Taylor tăng ($T_1 \to T_3 \to T_5$), đường cong đa thức ôm sát $\sin x$ trên khoảng ngày càng rộng quanh $0$.*
+
 Muốn một đa thức $T_n(x)$ bậc không quá $n$ bám sát nhất có thể vào đồ thị $y = f(x)$ gần điểm $x = a$, chiến lược tự nhiên là bắt $T_n(x)$ và $f(x)$ phải "giống hệt nhau" tại $x = a$ ở nhiều cấp độ nhất có thể:
 
 1. **Bậc $0$ (Hằng số):** Khớp *vị trí* $T_0(a) = f(a) \implies T_0(x) = f(a)$. Đồ thị là đường nằm ngang.

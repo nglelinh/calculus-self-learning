@@ -38,6 +38,9 @@ We need a set of "algebraic rules" to break a large expression into smaller piec
 
 ## 2. Geometric intuition and core ideas
 
+![Squeeze theorem for x^2 sin(1/x)]({{ site.baseurl }}/img/chapter01/01_03_squeeze_theorem.svg)
+*The graph of $f(x) = x^2\sin(1/x)$ is squeezed between $-x^2$ and $x^2$, forcing $\lim_{x\to 0} f(x) = 0$.*
+
 1. **Algebra of limits:** If as $x \to a$, $f(x)$ approaches $L$ and $g(x)$ approaches $M$, then the sum $f(x)+g(x)$ naturally approaches $L+M$, the product approaches $LM$, and the quotient approaches $L/M$ (provided the denominator does not approach $0$).
 2. **Squeeze intuition:** Imagine walking continuously between two friends $g(x)$ and $h(x)$ ($g(x) \le f(x) \le h(x)$). If both friends pass through the exact same doorway at height $L$, you have no choice but to pass through height $L$ too—even if you bounce back and forth wildly between them along the way!
 3. **One-sided and infinite behavior:** When a graph breaks at $x = a$, we examine the left branch ($x \to a^-$) and right branch ($x \to a^+$) separately. As $x \to \pm\infty$, a graph that flattens onto a horizontal line $y = L$ has a **horizontal asymptote**; when $f(x) \to \pm\infty$ near $x = a$, the graph shoots vertically along the wall $x = a$, called a **vertical asymptote**.

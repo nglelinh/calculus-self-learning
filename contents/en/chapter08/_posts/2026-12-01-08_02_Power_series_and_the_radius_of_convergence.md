@@ -27,6 +27,9 @@ Lesson 08_01 used Taylor polynomials of finite degree. Letting the degree go to 
 
 ## Power series
 
+![Disk of convergence for 1/(1+x^2)]({{ site.baseurl }}/img/chapter08/08_02_radius_of_convergence.svg)
+*Although $\frac{1}{1+x^2}$ is smooth on $\mathbb{R}$, its Maclaurin series stops at $R = 1$ due to complex poles at $z = \pm i$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A **power series centred at $a$** is a series of the form
 

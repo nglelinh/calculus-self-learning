@@ -42,6 +42,9 @@ In lesson 01_01, we said $\lim_{x\to a}f(x)=L$ means "$f(x)$ is arbitrarily clos
 
 ## 2. Geometric intuition: The horizontal-band, vertical-band game
 
+![Epsilon-delta band definition]({{ site.baseurl }}/img/chapter01/01_02_epsilon_delta.svg)
+*Horizontal tolerance band $(L-\varepsilon, L+\varepsilon)$ and matching vertical band $(a-\delta, a+\delta)$ in the $\varepsilon\text{--}\delta$ definition.*
+
 Think of the $\varepsilon$–$\delta$ definition as a two-player game on the graph of $y = f(x)$:
 
 1. **The challenger picks $\varepsilon > 0$:** They draw a **horizontal band** $(L - \varepsilon,\, L + \varepsilon)$ centered on the line $y = L$. Their demand: *"Keep the graph inside this horizontal corridor!"*

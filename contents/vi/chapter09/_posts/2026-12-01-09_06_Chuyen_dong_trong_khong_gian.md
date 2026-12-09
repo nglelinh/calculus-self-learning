@@ -31,6 +31,9 @@ Câu trả lời nằm ở việc **tách gia tốc $\mathbf{a}$ thành hai thà
 
 ## 2. Trực giác hình học: Khung $\mathbf{T}, \mathbf{N}$ và Độ cong
 
+![Vector tiếp tuyến đơn vị T và pháp tuyến N trên quỹ đạo cong]({{ site.baseurl }}/img/chapter09/09_06_space_motion_frenet.svg)
+*Gia tốc chuyển động phân tách thành thành phần tiếp tuyến dọc theo $\mathbf{T}$ (đổi tốc độ) và thành phần pháp tuyến dọc theo $\mathbf{N}$ (bẻ cong quỹ đạo, $a_N = \kappa v^2$).*
+
 Xét chất điểm chuyển động theo quỹ đạo $\mathbf{r}(t)$ trong $\mathbb{R}^3$. Khi $t$ thay đổi, tại mỗi vị trí trên đường cong ta gắn một hệ trục di động gồm hai vector đơn vị trực giao với nhau:
 - **Vector tiếp tuyến đơn vị $\mathbf{T}(t)$:** chỉ đúng hướng đang đi tới của chất điểm.
 - **Vector pháp tuyến chính đơn vị $\mathbf{N}(t)$:** vì $\lVert\mathbf{T}(t)\rVert = 1$ không đổi nên theo bài 09_03, $\mathbf{T}'(t) \perp \mathbf{T}(t)$. Chuẩn hóa $\mathbf{T}'(t)$ cho $\mathbf{N}(t)$—mũi tên luôn **chỉ vào phía lõm** nơi đường cong đang uốn vào!

@@ -31,6 +31,9 @@ excerpt: "Công của lực dọc đường đi, dạng P dx + Q dy, chứng min
 
 ## 2. Trực giác và Định nghĩa: Cộng thành phần tiếp tuyến dọc đường
 
+![Tích phân đường loại hai tính công dọc đường cong C]({{ site.baseurl }}/img/chapter14/14_03_line_integral_work.svg)
+*Công nguyên tố $\mathbf{F}\cdot d\mathbf{r}$ chỉ giữ lại thành phần lực $\mathbf{F}$ chiếu dọc theo hướng chuyển động $d\mathbf{r}$.*
+
 Chia đường cong có hướng $C$ từ $A$ đến $B$ thành các mẩu nhỏ $\Delta r_i \approx r'(t_i)\,\Delta t_i$. Trên mỗi mẩu nhỏ, chỉ có thành phần lực **dọc theo hướng chuyển động** mới sinh công:
 
 $$\Delta W_i \approx F(r(t_i)) \cdot \Delta r_i = F(r(t_i)) \cdot r'(t_i)\,\Delta t_i.$$

@@ -26,6 +26,9 @@ Lesson 12_01 finds *local* extrema. In practice we need the *absolute* maximum a
 
 ## The extreme value theorem
 
+![Global extrema on closed domain]({{ site.baseurl }}/img/chapter12/12_02_global_extrema_domain.svg)
+*Finding global extrema on a closed domain $D$ requires checking interior critical points ($\nabla f = 0$) and the boundary $\partial D$.*
+
 A set $D\subset\mathbb R^2$ is **closed** if it contains all its boundary points, and **bounded** if it lies inside some disc.
 
 <div class="textbook-theorem" markdown="1">

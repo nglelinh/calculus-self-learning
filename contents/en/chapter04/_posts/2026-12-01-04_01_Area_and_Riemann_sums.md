@@ -43,6 +43,9 @@ The derivative answers the question *"at a given instant, how fast is a quantity
 
 ## 2. Geometric Intuition: From Rectangles to Area Under a Curve
 
+![Riemann sum for f(x) = x^2 on [0, 1]]({{ site.baseurl }}/img/chapter04/04_01_riemann_sums.svg)
+*Midpoint Riemann rectangles ($n=6$) under $y = x^2$ on $[0, 1]$, converging to $\frac{1}{3}$ as $n \to \infty$.*
+
 On the velocity–time graph $v(t)$, each product "$\text{velocity} \times \text{time}$" is the **area of a rectangle** of width $\Delta t$ and height equal to the representative velocity. Thus, the total distance is approximated by the total area of the rectangles, and the true distance is the **area under the curve** $v(t)$.
 
 When we divide $[a, b]$ into $n$ equal subintervals of width $\Delta x = \dfrac{b-a}{n}$, with partition points $x_i = a + i\Delta x$, there are three natural ways to choose the height of each rectangle on $[x_{i-1}, x_i]$:

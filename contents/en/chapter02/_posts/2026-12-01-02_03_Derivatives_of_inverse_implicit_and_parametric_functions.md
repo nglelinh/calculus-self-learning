@@ -33,6 +33,9 @@ How do we compute $\dfrac{dy}{dx}$ in all three situations? The answer turns out
 
 ## 2. Geometric Intuition Before Formulas
 
+![Inverse function derivative]({{ site.baseurl }}/img/chapter02/02_03_inverse_implicit.svg)
+*Reflecting $f$ across $y = x$ flips $\Delta x$ and $\Delta y$, giving $(f^{-1})'(y_0) = 1/f'(x_0)$.*
+
 Let us visualize the geometry of all three cases:
 
 1. **Inverse functions — Flipping across $y = x$:** The graph of $f^{-1}$ is the reflection of the graph of $f$ across the line $y = x$. Reflecting across $y = x$ swaps the horizontal and vertical coordinates ($\Delta x \leftrightarrow \Delta y$). Consequently, the slope of the new tangent line is $\dfrac{\Delta x}{\Delta y} = \dfrac{1}{\Delta y / \Delta x}$ — the **reciprocal** of the old slope! Where $f$ is steep, $f^{-1}$ is flat, and a horizontal tangent on $f$ ($f'(x) = 0$) becomes a vertical tangent on $f^{-1}$.

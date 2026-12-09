@@ -27,6 +27,9 @@ In school physics, work is force times distance. When the force varies with posi
 
 ## Definition
 
+![Work line integral along curve C]({{ site.baseurl }}/img/chapter14/14_03_line_integral_work.svg)
+*Elemental work $\mathbf{F}\cdot d\mathbf{r}$ projects the force vector $\mathbf{F}$ onto the displacement $d\mathbf{r}$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** Let $C$ be an oriented curve with parametrisation $r:[a,b]\to\mathbb R^n$ (from $r(a)$ to $r(b)$) and $F$ a continuous field. The **line integral of $F$ along $C$** is
 

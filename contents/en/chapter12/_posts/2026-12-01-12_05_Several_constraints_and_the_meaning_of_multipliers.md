@@ -26,6 +26,9 @@ Lesson 12_03 treated $\lambda$ as an auxiliary unknown. In fact it carries valua
 
 ## Two constraints
 
+![Multiple constraints Lagrange condition]({{ site.baseurl }}/img/chapter12/12_05_multiple_constraints.svg)
+*With two constraints $g_1 = 0, g_2 = 0$, optimality requires $\nabla f \in \operatorname{span}(\nabla g_1, \nabla g_2)$.*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** Suppose $f$, $g$, $h$ (three variables) have continuous partial derivatives, $f$ has a local extremum on the set $\lbrace g=c_1,\ h=c_2\rbrace$ at $a$, and $\nabla g(a)$, $\nabla h(a)$ are not parallel. Then there are $\lambda$, $\mu$ with
 

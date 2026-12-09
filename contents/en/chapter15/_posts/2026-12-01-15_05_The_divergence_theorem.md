@@ -27,6 +27,9 @@ Lesson 14_01 said that div is the outward flux per unit volume of a small box. A
 
 ## The theorem
 
+![Gauss' divergence theorem]({{ site.baseurl }}/img/chapter15/15_05_gauss_divergence.svg)
+*Gauss' divergence theorem equates outward flux across closed surface $\partial E$ to the volume integral of $\operatorname{div}\mathbf{F}$ inside $E$.*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1 (Gauss).** Let $E$ be a bounded solid whose boundary $S$ is piecewise smooth and oriented by the outward normal, and let $F$ have continuous partial derivatives on an open set containing $E$. Then
 

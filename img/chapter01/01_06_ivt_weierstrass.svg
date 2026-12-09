@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380">
+<defs>
+  <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="1" y="1" width="678" height="378" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="20" y="26" fill="#0f172a" font-size="14" font-weight="600" font-family="system-ui, -apple-system, sans-serif">01_06: IVT (Root c) &amp; Weierstrass (Max / Min on [a, b])</text>
+<line x1="102.5" y1="48.0" x2="102.5" y2="340.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<line x1="227.5" y1="48.0" x2="227.5" y2="340.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="227.5" y="246.5" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >1</text>
+<line x1="352.5" y1="48.0" x2="352.5" y2="340.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="352.5" y="246.5" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >2</text>
+<line x1="477.5" y1="48.0" x2="477.5" y2="340.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="477.5" y="246.5" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >3</text>
+<line x1="602.5" y1="48.0" x2="602.5" y2="340.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="602.5" y="246.5" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >4</text>
+<line x1="65.0" y1="291.3" x2="640.0" y2="291.3" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="94.5" y="295.3" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >-1</text>
+<line x1="65.0" y1="230.5" x2="640.0" y2="230.5" stroke="#e2e8f0" stroke-width="1.0"/>
+<line x1="65.0" y1="169.7" x2="640.0" y2="169.7" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="94.5" y="173.7" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >1</text>
+<line x1="65.0" y1="108.8" x2="640.0" y2="108.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="94.5" y="112.8" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >2</text>
+<line x1="65.0" y1="48.0" x2="640.0" y2="48.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="94.5" y="52.0" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >3</text>
+<line x1="57.0" y1="230.5" x2="652.0" y2="230.5" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+<text x="656.0" y="234.5" fill="#334155" font-size="13" font-weight="normal" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-style="italic">x</text>
+<line x1="102.5" y1="348.0" x2="102.5" y2="36.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+<text x="110.5" y="38.0" fill="#334155" font-size="13" font-weight="normal" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-style="italic">y</text>
+<path d="M 177.5,245.8 L 179.2,244.4 L 180.8,242.9 L 182.5,241.6 L 184.2,240.2 L 185.8,238.9 L 187.5,237.6 L 189.2,236.3 L 190.8,235.1 L 192.5,233.9 L 194.2,232.7 L 195.8,231.6 L 197.5,230.5 L 199.2,229.4 L 200.8,228.4 L 202.5,227.4 L 204.2,226.4 L 205.8,225.4 L 207.5,224.5 L 209.2,223.6 L 210.8,222.7 L 212.5,221.9 L 214.2,221.1 L 215.8,220.3 L 217.5,219.5 L 219.2,218.8 L 220.8,218.1 L 222.5,217.4 L 224.2,216.8 L 225.8,216.1 L 227.5,215.5 L 229.2,215.0 L 230.8,214.4 L 232.5,213.9 L 234.2,213.4 L 235.8,212.9 L 237.5,212.4 L 239.2,212.0 L 240.8,211.6 L 242.5,211.2 L 244.2,210.8 L 245.8,210.5 L 247.5,210.2 L 249.2,209.9 L 250.8,209.6 L 252.5,209.3 L 254.2,209.1 L 255.8,208.9 L 257.5,208.7 L 259.2,208.5 L 260.8,208.3 L 262.5,208.2 L 264.2,208.1 L 265.8,208.0 L 267.5,207.9 L 269.2,207.8 L 270.8,207.8 L 272.5,207.7 L 274.2,207.7 L 275.8,207.7 L 277.5,207.7 L 279.2,207.8 L 280.8,207.8 L 282.5,207.9 L 284.2,207.9 L 285.8,208.0 L 287.5,208.1 L 289.2,208.3 L 290.8,208.4 L 292.5,208.5 L 294.2,208.7 L 295.8,208.9 L 297.5,209.1 L 299.2,209.3 L 300.8,209.5 L 302.5,209.7 L 304.2,209.9 L 305.8,210.2 L 307.5,210.4 L 309.2,210.7 L 310.8,211.0 L 312.5,211.3 L 314.2,211.6 L 315.8,211.9 L 317.5,212.2 L 319.2,212.5 L 320.8,212.8 L 322.5,213.2 L 324.2,213.5 L 325.8,213.9 L 327.5,214.2 L 329.2,214.6 L 330.8,215.0 L 332.5,215.3 L 334.2,215.7 L 335.8,216.1 L 337.5,216.5 L 339.2,216.9 L 340.8,217.3 L 342.5,217.7 L 344.2,218.2 L 345.8,218.6 L 347.5,219.0 L 349.2,219.4 L 350.8,219.8 L 352.5,220.3 L 354.2,220.7 L 355.8,221.1 L 357.5,221.6 L 359.2,222.0 L 360.8,222.5 L 362.5,222.9 L 364.2,223.3 L 365.8,223.8 L 367.5,224.2 L 369.2,224.7 L 370.8,225.1 L 372.5,225.5 L 374.2,226.0 L 375.8,226.4 L 377.5,226.8 L 379.2,227.3 L 380.8,227.7 L 382.5,228.1 L 384.2,228.6 L 385.8,229.0 L 387.5,229.4 L 389.2,229.8 L 390.8,230.2 L 392.5,230.6 L 394.2,231.0 L 395.8,231.4 L 397.5,231.8 L 399.2,232.2 L 400.8,232.5 L 402.5,232.9 L 404.2,233.3 L 405.8,233.6 L 407.5,234.0 L 409.2,234.3 L 410.8,234.6 L 412.5,235.0 L 414.2,235.3 L 415.8,235.6 L 417.5,235.9 L 419.2,236.2 L 420.8,236.4 L 422.5,236.7 L 424.2,237.0 L 425.8,237.2 L 427.5,237.4 L 429.2,237.7 L 430.8,237.9 L 432.5,238.1 L 434.2,238.3 L 435.8,238.4 L 437.5,238.6 L 439.2,238.7 L 440.8,238.9 L 442.5,239.0 L 444.2,239.1 L 445.8,239.2 L 447.5,239.3 L 449.2,239.3 L 450.8,239.4 L 452.5,239.4 L 454.2,239.4 L 455.8,239.4 L 457.5,239.4 L 459.2,239.4 L 460.8,239.3 L 462.5,239.3 L 464.2,239.2 L 465.8,239.1 L 467.5,238.9 L 469.2,238.8 L 470.8,238.6 L 472.5,238.5 L 474.2,238.3 L 475.8,238.0 L 477.5,237.8 L 479.2,237.5 L 480.8,237.3 L 482.5,237.0 L 484.2,236.6 L 485.8,236.3 L 487.5,235.9 L 489.2,235.5 L 490.8,235.1 L 492.5,234.7 L 494.2,234.2 L 495.8,233.8 L 497.5,233.3 L 499.2,232.7 L 500.8,232.2 L 502.5,231.6 L 504.2,231.0 L 505.8,230.4 L 507.5,229.7 L 509.2,229.0 L 510.8,228.3 L 512.5,227.6 L 514.2,226.8 L 515.8,226.1 L 517.5,225.2 L 519.2,224.4 L 520.8,223.5 L 522.5,222.6 L 524.2,221.7 L 525.8,220.8 L 527.5,219.8 L 529.2,218.8 L 530.8,217.7 L 532.5,216.6 L 534.2,215.5 L 535.8,214.4 L 537.5,213.2 L 539.2,212.0 L 540.8,210.8 L 542.5,209.6 L 544.2,208.3 L 545.8,206.9 L 547.5,205.6 L 549.2,204.2 L 550.8,202.8 L 552.5,201.3 L 554.2,199.8 L 555.8,198.3 L 557.5,196.7 L 559.2,195.1 L 560.8,193.5 L 562.5,191.8 L 564.2,190.1 L 565.8,188.4 L 567.5,186.6 L 569.2,184.8 L 570.8,182.9 L 572.5,181.1 L 574.2,179.1 L 575.8,177.2 L 577.5,175.2" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="177.5" y1="245.8" x2="177.5" y2="230.5" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="177.5" y1="245.8" x2="102.5" y2="245.8" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="577.5" y1="175.2" x2="577.5" y2="230.5" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="577.5" y1="175.2" x2="102.5" y2="175.2" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,4"/>
+<circle cx="177.5" cy="245.8" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="577.5" cy="175.2" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="358.7" cy="230.5" r="5.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+<text x="364.7" y="220.5" fill="#7c3aed" font-size="12" font-weight="600" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >c (f(c)=0)</text>
+<circle cx="258.8" cy="208.5" r="5.0" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+<text x="238.8" y="198.5" fill="#d97706" font-size="12" font-weight="600" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >max M</text>
+<circle cx="477.5" cy="237.8" r="5.0" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+<text x="483.5" y="251.8" fill="#0d9488" font-size="12" font-weight="600" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >min m</text>
+</svg>

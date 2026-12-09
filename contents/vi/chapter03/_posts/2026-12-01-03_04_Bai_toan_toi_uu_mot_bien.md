@@ -38,6 +38,9 @@ Hầu hết mọi bài toán "tốt nhất", "rẻ nhất", "nhanh nhất" trong
 
 ## 2. Trực giác hình học và mô hình hóa: Đưa thực tế về một biến
 
+![Đồ thị diện tích toàn phần vỏ lon theo bán kính r]({{ site.baseurl }}/img/chapter03/03_04_optimization_can.svg)
+*Diện tích vỏ lon $A(r) = 2\pi r^2 + \frac{660}{r}$ (thể tích $330\text{ ml}$) đạt cực tiểu khi chiều cao bằng đường kính ($h = 2r$).*
+
 Tại sao một hàm một biến lại có điểm tối ưu? Hãy nắm bốn trực giác cốt lõi sau:
 
 1. **Sự đánh đổi (Trade-off):** Trong bài toán lon nước, diện tích vỏ gồm hai phần đối nghịch: diện tích hai đáy $2\pi r^2$ (tăng khi $r$ tăng) và diện tích thân $\frac{2V}{r}$ (giảm khi $r$ tăng). Cực tiểu nằm đúng tại điểm cân bằng giữa hai xu hướng đó.

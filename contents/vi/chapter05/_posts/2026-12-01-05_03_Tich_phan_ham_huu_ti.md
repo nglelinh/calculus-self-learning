@@ -37,6 +37,9 @@ Tình huống này gặp rất thường xuyên trong phương trình vi phân, 
 
 ## 2. Trực giác đại số: Quy đồng mẫu số đọc ngược
 
+![Tách phân thức hữu tỷ 1/(x^2 - 1)]({{ site.baseurl }}/img/chapter05/05_03_partial_fractions.svg)
+*Tách $\frac{1}{x^2-1}$ thành tổng hai phân thức đơn giản $\frac{1/2}{x-1} - \frac{1/2}{x+1}$ tách riêng hai tiệm cận đứng $x = \pm 1$.*
+
 Khi học đại số phổ thông, ta quen với phép **quy đồng mẫu số** — gộp nhiều phân thức đơn giản thành một phân thức cồng kềnh:
 
 $$\frac{1}{P} + \frac{1}{M - P} = \frac{(M - P) + P}{P(M - P)} = \frac{M}{P(M - P)}.$$

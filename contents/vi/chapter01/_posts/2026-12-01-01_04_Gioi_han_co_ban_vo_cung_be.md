@@ -34,6 +34,9 @@ Tương tự, trong tài chính, nếu gửi $1$ đồng với lãi suất năm 
 
 ## 2. Trực giác hình học: Đường tròn đơn vị và tốc độ tiến về 0
 
+![So sánh sin x < x < tan x trên đường tròn đơn vị]({{ site.baseurl }}/img/chapter01/01_04_sinx_over_x.svg)
+*So sánh hình học $\sin x < x < \tan x$ trên đường tròn đơn vị (trái) và đồ thị $\frac{\sin x}{x} \to 1$ khi $x \to 0$ (phải).*
+
 1. **Hình học của $\frac{\sin x}{x}$:** Hãy nhìn lên đường tròn đơn vị tâm $O$, bán kính $1$. Với một góc nhọn $x$ rất nhỏ, cung tròn $AP$ có độ dài $x$, đoạn thẳng đứng $PH$ (chiều cao) có độ dài $\sin x$, và đoạn tiếp tuyến $AT$ có độ dài $\tan x$. Khi góc $x$ khép sát về $0$, cung tròn $x$ gần như thẳng đứng và trùng khít với dây cung $\sin x$ — đó là lý do tỉ số $\frac{\sin x}{x}$ tiến sát về $1$. Về diện tích, tam giác $OAP$ luôn nằm lọt trong hình quạt $OAP$, và hình quạt lại nằm lọt trong tam giác $OAT$.
 2. **Trực giác "tốc độ tiến về $0$":** Khi $x \to 0$, cả $x$, $\sin x$, $x^2$, và $1 - \cos x$ đều tiến về $0$ (ta gọi là các **vô cùng bé**). Tuy nhiên, tốc độ về $0$ của chúng khác nhau: $\sin x$ về $0$ *cùng nhịp* với $x$, trong khi $1 - \cos x$ về $0$ *nhanh hơn hẳn* (cùng nhịp với $\frac{x^2}{2}$).
 

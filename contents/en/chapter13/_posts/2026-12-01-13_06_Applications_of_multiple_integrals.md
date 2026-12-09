@@ -26,6 +26,9 @@ Multiple integrals are the common language of mechanics (mass, centre of mass, i
 
 ## Mass and centre of mass
 
+![Gaussian integral via 2D polar coordinates]({{ site.baseurl }}/img/chapter13/13_06_multiple_integral_apps.svg)
+*Squaring the 1D Gaussian integral to $\mathbb{R}^2$ and switching to polar coordinates yields $I^2 = \pi$, so $I = \sqrt{\pi}$.*
+
 A lamina occupying $D$ with density $\rho(x,y)$ has
 
 $$m=\iint_D\rho\,dA,\qquad\bar x=\frac1m\iint_Dx\rho\,dA,\qquad\bar y=\frac1m\iint_Dy\rho\,dA,\qquad I_0=\iint_D(x^2+y^2)\rho\,dA.$$

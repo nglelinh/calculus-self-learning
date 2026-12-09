@@ -27,6 +27,9 @@ In one variable, extrema occur where $f\'=0$, and the sign of $f\'\'$ tells a va
 
 ## The necessary condition
 
+![Hessian classification: local minimum vs saddle point]({{ site.baseurl }}/img/chapter12/12_01_critical_points_hessian.svg)
+*Closed elliptical contours when $\det H > 0, f_{xx} > 0$ (local min, left) versus hyperbolic contours when $\det H < 0$ (saddle, right).*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1 (Fermat).** If $f$ has a local extremum at an interior point $a$ and has partial derivatives there, then $\nabla f(a)=0$.
 </div>

@@ -34,6 +34,9 @@ Nhưng trong thực tế khoa học và dữ liệu, mọi thứ phức tạp h�
 
 ## 2. Trực giác hình học: Độ mịn phân hoạch và diện tích có dấu
 
+![Diện tích có dấu và tính cộng tính của tích phân xác định]({{ site.baseurl }}/img/chapter04/04_02_definite_integral_props.svg)
+*Tích phân xác định tính diện tích có dấu: phần trên trục hoành mang dấu dương (xanh), phần dưới mang dấu âm (đỏ), và cộng tính qua điểm $c$.*
+
 Để mọi tổng Riemann đều hội tụ về cùng một con số bất kể ta chia đều hay không đều, ta không chỉ đòi hỏi số đoạn $n \to \infty$, mà phải đòi hỏi **bề rộng của mảnh lớn nhất tiến về $0$**:
 
 $$\lVert P\rVert = \max_{1\le i\le n} \Delta x_i \to 0.$$

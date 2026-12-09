@@ -32,6 +32,9 @@ Bài toán này đòi hỏi phải **đi ngược từ đạo hàm về hàm g�
 
 ## 2. Trực giác hình học: Họ các đường cong song song
 
+![Họ nguyên hàm F(x) = x^2 + C]({{ site.baseurl }}/img/chapter04/04_04_antiderivative_family.svg)
+*Các nguyên hàm $x^2 + C$ chỉ khác nhau một hằng số dịch chuyển theo phương thẳng đứng và có cùng hệ số góc tiếp tuyến tại mọi $x$.*
+
 Biết đạo hàm $F\'(x) = f(x)$ có nghĩa là tại mỗi hoành độ $x$, ta biết **độ dốc tiếp tuyến** của đồ thị $y = F(x)$.
 
 Hãy tưởng tượng ta vẽ được một đường cong $y = F(x)$ khớp với mọi độ dốc đó. Nếu ta dịch chuyển toàn bộ đường cong này lên hoặc xuống theo phương thẳng đứng một đoạn $C$ bất kỳ để được $y = F(x) + C$, thì độ dốc tiếp tuyến tại mọi điểm $x$ **không hề thay đổi**.

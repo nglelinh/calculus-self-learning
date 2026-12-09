@@ -27,6 +27,9 @@ Quadric surfaces are the "second-degree graphs" of space, like parabolas, ellips
 
 ## The method of traces
 
+![Quadric surfaces: elliptic paraboloid vs saddle]({{ site.baseurl }}/img/chapter09/09_05_quadric_surfaces.svg)
+*Comparison of two classic quadric surfaces: elliptic paraboloid $z = x^2 + y^2$ (left) and hyperbolic paraboloid saddle $z = x^2 - y^2$ (right).*
+
 To picture a surface $F(x,y,z)=0$, cut it with planes $z=k$ (then $x=k$, $y=k$) and identify the plane curves obtained. Stacking the traces gives the shape of the surface, much like a CT scanner.
 
 ## The six standard quadrics

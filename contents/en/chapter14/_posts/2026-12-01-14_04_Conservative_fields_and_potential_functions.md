@@ -27,6 +27,9 @@ Example 3 of lesson 14_03 showed that the work of gravity depends only on the st
 
 ## The fundamental theorem
 
+![Path independence in a conservative field]({{ site.baseurl }}/img/chapter14/14_04_conservative_field_potential.svg)
+*For a conservative field $\mathbf{F} = \nabla f$, line integrals along $C_1$ and $C_2$ from $A$ to $B$ both equal $f(B) - f(A)$.*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** If $f$ has continuous partial derivatives and $C$ is a piecewise smooth curve from $A$ to $B$, then
 

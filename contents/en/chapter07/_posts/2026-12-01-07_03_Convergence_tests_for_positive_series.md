@@ -36,6 +36,9 @@ For a positive series ($a_n \ge 0$), the sequence of partial sums $S_N = a_1 + \
 
 ## 2. Geometric intuition: Three ways to test for an "upper ceiling"
 
+![Integral test for sum 1/n^2]({{ site.baseurl }}/img/chapter07/07_03_integral_comparison_test.svg)
+*Each rectangle $1/n^2$ fits beneath $1/x^2$ on $[n-1, n]$, proving convergence of $\sum 1/n^2$.*
+
 To tell whether an infinitely ascending staircase ($S_N$) stays below a finite ceiling, we have three natural geometric intuitions:
 
 1. **Comparing with area under a curve (Integral test):** View each term $a_n = f(n)$ as the area of a rectangle of width $1$ and height $f(n)$. When $f(x)$ is positive and decreasing, these rectangles hug the graph $y = f(x)$ tightly — so the sum of the staircase $\sum f(n)$ and the continuous area $\int_1^\infty f(x)\,dx$ must **both be finite or both be infinite**.

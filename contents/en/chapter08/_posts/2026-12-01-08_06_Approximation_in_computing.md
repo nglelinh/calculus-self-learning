@@ -27,6 +27,9 @@ The previous lessons gave series that converge to exact values. But a computer c
 
 ## How a computer evaluates $e^x$
 
+![Taylor truncation error decay on log10 scale]({{ site.baseurl }}/img/chapter08/08_06_numerical_approx_error.svg)
+*Taylor truncation error for $e^1$ decays super-exponentially with polynomial degree $n$ on a $\log_{10}$ scale.*
+
 Truncating $\sum\tfrac{x^n}{n!}$ directly is a poor idea for large $\vert x\vert $: it needs many terms, and large terms cause errors. Libraries use three steps.
 
 1. **Range reduction.** Write $x=k\ln2+r$ with $k$ an integer and $\vert r\vert \le\tfrac{\ln2}2\approx0.347$. Then $e^x=2^k e^r$, and multiplying by $2^k$ in binary just adds to the exponent.

@@ -32,6 +32,9 @@ Both existence questions are settled completely by three cornerstone theorems ab
 
 ## 2. Geometric intuition: Crossing the river without jumping and the safe closed interval
 
+![Intermediate Value and Weierstrass Theorems]({{ site.baseurl }}/img/chapter01/01_06_ivt_weierstrass.svg)
+*A continuous function on $[a, b]$ changing sign crosses zero at $c$ (IVT) and attains global max $M$ and min $m$ (Weierstrass).*
+
 1. **Intermediate value (Bolzano–Cauchy theorem):** Picture the $x$-axis as a river. The graph of a continuous function $f$ starts on the lower bank ($f(a) < 0$) and ends on the upper bank ($f(b) > 0$). Because it cannot "leap" across the river (there are no jump discontinuities), the path is *forced* to cross the $x$-axis at some point $c \in (a, b)$.
 2. **Weierstrass (Extrema on a closed interval):** If you walk continuously along a finite trail that includes both its starting and ending points ($[a, b]$), you cannot climb to infinite height (the path is bounded), nor can you approach a peak that has been "punched out" and miss it (the trail is continuous and includes both endpoints). Hence there must be both a highest step and a lowest step.
 3. **Uniform continuity:** For $f(x) = \frac{1}{x}$ on $(0, 1]$, the closer you get to $0$ the steeper the curve becomes, so the tolerance $\delta$ must shrink toward $0$ depending on position $a$. On a closed interval $[a, b]$, by contrast, a continuous function cannot grow infinitely steep anywhere, so **one shared $\delta$** works at every point on the interval.

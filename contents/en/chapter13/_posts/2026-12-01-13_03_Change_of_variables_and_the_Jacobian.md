@@ -26,6 +26,9 @@ In one variable, the substitution $x=g(u)$ gives $dx=g\'(u)\,du$. In two variabl
 
 ## The change-of-variables formula
 
+![Polar area element dA = r dr dtheta]({{ site.baseurl }}/img/chapter13/13_03_jacobian_area_scaling.svg)
+*In polar coordinates, a $(dr, d\theta)$ box maps to a curved sector of area $dA = r\,dr\,d\theta$ (Jacobian determinant $r$).*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** Let $T(u,v)=(x(u,v),y(u,v))$ have continuous partial derivatives and map a region $S$ one-to-one onto $D$, with Jacobian $J=\dfrac{\partial(x,y)}{\partial(u,v)}=\det\begin{pmatrix}x_u&x_v\\\\y_u&y_v\end{pmatrix}\ne0$ (except on a set of zero area). For $f$ continuous on $D$:
 

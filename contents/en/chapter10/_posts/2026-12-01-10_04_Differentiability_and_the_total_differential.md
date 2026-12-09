@@ -27,6 +27,9 @@ In lesson 10_03 the function $\tfrac{xy}{x^2+y^2}$ had both partial derivatives 
 
 ## The definition
 
+![Total differentiability vs directional smoothness]({{ site.baseurl }}/img/chapter10/10_04_differentiability_error.svg)
+*A differentiable function fits a single tangent plane in all directions (left), unlike a function with a crease along $y = x$ (right).*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** $f$ is **differentiable** at $(a,b)$ if there are numbers $A$, $B$ with
 

@@ -34,6 +34,9 @@ Nhưng trên mặt cong $z = f(x, y)$ trong $3\text{D}$, xét mặt $z = x^2 - y
 
 ## 2. Trực giác hình học và Khám phá qua ma trận Hessian
 
+![Phân loại cực tiểu địa phương và điểm yên ngựa bằng ma trận Hessian]({{ site.baseurl }}/img/chapter12/12_01_critical_points_hessian.svg)
+*Đường đồng mức elip khép kín khi $\det H > 0, f_{xx} > 0$ (cực tiểu, trái) và đường đồng mức hyperbol khi $\det H < 0$ (điểm yên ngựa, phải).*
+
 Từ công thức Taylor bậc hai (bài 11_04), tại điểm có $\nabla f(a) = 0$, dáng điệu của $f(a+h) - f(a)$ hoàn toàn do dạng toàn phương của ma trận Hessian $H(a)$ chi phối:
 
 $$f(a+h) - f(a) \approx \frac{1}{2} h^\top H(a) h = \frac{1}{2}\bigl(A p^2 + 2B pq + C q^2\bigr), \qquad h = (p, q).$$

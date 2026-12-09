@@ -26,6 +26,9 @@ Pipes, wheels, balls, cones: in $x,y,z$ their limits are messy, but in cylindric
 
 ## Cylindrical coordinates
 
+![Spherical coordinates and volume element dV]({{ site.baseurl }}/img/chapter13/13_05_cylindrical_spherical_dv.svg)
+*In spherical coordinates $(\rho, \theta, \phi)$, the volume element is $dV = \rho^2\sin\phi\,d\rho\,d\phi\,d\theta$.*
+
 $x=r\cos\theta$, $y=r\sin\theta$, $z=z$. The Jacobian is $r$ (polar coordinates, with $z$ unchanged), so
 
 $$dV=r\,dr\,d\theta\,dz.$$

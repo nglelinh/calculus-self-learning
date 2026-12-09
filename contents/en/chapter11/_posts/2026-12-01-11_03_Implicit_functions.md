@@ -26,6 +26,9 @@ Many relations come as equations rather than formulas: the circle $x^2+y^2=25$, 
 
 ## The implicit function theorem
 
+![Implicit function theorem geometry]({{ site.baseurl }}/img/chapter11/11_03_implicit_function.svg)
+*Along $F(x, y) = 0$, the tangent is orthogonal to $\nabla F = (F_x, F_y)$, yielding $\frac{dy}{dx} = -\frac{F_x}{F_y}$.*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1 (Implicit functions).** Suppose $F$ has continuous partial derivatives near $(a,b)$, $F(a,b)=0$ and $F_y(a,b)\ne0$. Then there are intervals $I\ni a$, $J\ni b$ such that for each $x\in I$ there is exactly one $y=g(x)\in J$ with $F(x,g(x))=0$. Moreover $g$ is differentiable and
 

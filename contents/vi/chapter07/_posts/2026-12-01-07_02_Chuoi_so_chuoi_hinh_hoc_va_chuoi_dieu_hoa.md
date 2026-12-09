@@ -33,6 +33,9 @@ Cả ba bài toán đều yêu cầu ta cộng **vô hạn** số hạng. Trực
 
 ## 2. Trực giác hình học: Chiếc bánh chia đôi vs. chồng khối nhô khỏi mép bàn
 
+![Chuỗi hình học hội tụ so với chuỗi điều hòa phân kỳ]({{ site.baseurl }}/img/chapter07/07_02_geometric_harmonic_series.svg)
+*Số hạng $(1/2)^{n-1}$ (xanh) giảm theo cấp số nhân cho tổng bằng $2$, trong khi $1/n$ (đỏ) giảm quá chậm khiến tổng tiến ra $\infty$.*
+
 Để thấy rõ ranh giới đó, hãy xét hai bức tranh đối lập:
 
 1. **Chia đôi hình vuông đơn vị (Chuỗi hình học):** Lấy một tờ giấy hình vuông diện tích $1$. Cắt một nửa ($\tfrac{1}{2}$), rồi cắt một nửa phần còn lại ($\tfrac{1}{4}$), rồi $\tfrac{1}{8}, \tfrac{1}{16}, \dots$ Dù cắt vô hạn lần, toàn bộ các mảnh ghép lại **không bao giờ vượt quá tờ giấy ban đầu**:

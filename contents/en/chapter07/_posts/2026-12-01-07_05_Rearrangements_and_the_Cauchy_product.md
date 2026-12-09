@@ -31,6 +31,9 @@ One of the most startling discoveries of 19th-century analysis is that **commuta
 
 ## 2. Geometric intuition: Two infinite warehouses
 
+![Rearrangement of conditionally convergent series]({{ site.baseurl }}/img/chapter07/07_05_rearrangement_cauchy.svg)
+*Reordering a conditionally convergent series (two positive terms per negative) shifts its sum from $\ln 2$ to $\frac{3}{2}\ln 2$.*
+
 Why can merely reordering terms alter a sum? Picture a conditionally convergent series like $1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \cdots$ as **two warehouses of terms**:
 - **The positive warehouse** contains $1, \tfrac{1}{3}, \tfrac{1}{5}, \tfrac{1}{7}, \dots$ (whose sum is $+\infty$!).
 - **The negative warehouse** contains $-\tfrac{1}{2}, -\tfrac{1}{4}, -\tfrac{1}{6}, -\tfrac{1}{8}, \dots$ (whose sum is $-\infty$!).

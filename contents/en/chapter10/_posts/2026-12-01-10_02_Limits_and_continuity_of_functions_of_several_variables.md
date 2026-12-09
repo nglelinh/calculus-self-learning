@@ -27,6 +27,9 @@ For a function of one variable, $x$ approaches $a$ from only two sides. In the p
 
 ## The definition
 
+![Path-dependent 2D limit at (0, 0)]({{ site.baseurl }}/img/chapter10/10_02_2d_limit_paths.svg)
+*Approaching $(0, 0)$ along $y = 0$ gives $0$, whereas along $y = x$ gives $\frac{1}{2}$, so the 2D limit does not exist.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** We say $\displaystyle\lim_{(x,y)\to(a,b)}f(x,y)=L$ if for every $\varepsilon>0$ there is $\delta>0$ such that
 

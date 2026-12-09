@@ -33,6 +33,9 @@ Nếu bạn cố gắng tính thẳng lớp trong $\int_x^1 \sin(y^2)\,dy$, bạ
 
 ## 2. Trực giác và Khám phá: Quét miền bằng tia dọc hoặc tia ngang
 
+![Tích phân kép trên miền tổng quát loại I]({{ site.baseurl }}/img/chapter13/13_02_general_region_slicing.svg)
+*Trên miền loại I, cận trong chạy từ đường dưới $y = g_1(x)$ đến đường trên $y = g_2(x)$, rồi $x$ quét từ $a$ đến $b$.*
+
 Miền thực tế hiếm khi là hình chữ nhật: chúng có thể là tam giác, hình trăng khuyết giữa hai parabol, hay vùng $X < Y$ trong xác suất. Để đặt cận trên một miền $D$ bất kỳ, ta tưởng tượng dùng một tia laser quét qua $D$:
 - **Miền loại I (quét tia dọc):** Cố định $x \in [a, b]$, kẻ đường thẳng đứng từ dưới lên: tia đi vào miền tại $y = g_1(x)$ và thoát khỏi miền tại $y = g_2(x)$.
 - **Miền loại II (quét tia ngang):** Cố định $y \in [c, d]$, kẻ đường nằm ngang từ trái sang phải: tia đi vào tại $x = h_1(y)$ và thoát ra tại $x = h_2(y)$.

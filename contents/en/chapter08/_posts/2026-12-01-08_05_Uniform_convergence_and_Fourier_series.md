@@ -27,6 +27,9 @@ In lesson 08_04 we swapped "integral" and "infinite sum". Such swaps are not alw
 
 ## Pointwise and uniform convergence
 
+![Fourier series and Gibbs phenomenon]({{ site.baseurl }}/img/chapter08/08_05_fourier_gibbs.svg)
+*Fourier partial sums of a square wave exhibit a persistent $\approx 9\%$ Gibbs overshoot near the jump discontinuity.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A sequence of functions $f_n$ on a set $I$:
 

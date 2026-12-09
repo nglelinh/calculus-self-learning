@@ -43,6 +43,9 @@ Chiến lược tự nhiên nhất là:
 
 ## 2. Trực giác hình học: Từ hình chữ nhật đến diện tích dưới đường cong
 
+![Tổng Riemann cho f(x) = x^2 trên [0, 1]]({{ site.baseurl }}/img/chapter04/04_01_riemann_sums.svg)
+*Xấp xỉ diện tích dưới $y = x^2$ trên $[0, 1]$ bằng $6$ hình chữ nhật trung điểm; khi $n \to \infty$, tổng hội tụ về $\frac{1}{3}$.*
+
 Trên đồ thị vận tốc theo thời gian $v(t)$, mỗi tích "$\text{vận tốc} \times \text{thời gian}$" chính là **diện tích của một hình chữ nhật** có chiều rộng $\Delta t$ và chiều cao là vận tốc đại diện. Do đó, tổng quãng đường xấp xỉ tổng diện tích các hình chữ nhật, và quãng đường thật chính là **diện tích nằm dưới đường cong** $v(t)$.
 
 Khi chia đoạn $[a, b]$ thành $n$ mảnh bằng nhau có bề rộng $\Delta x = \dfrac{b-a}{n}$, với các điểm chia $x_i = a + i\Delta x$, ta có ba cách tự nhiên để chọn chiều cao của mỗi hình chữ nhật trên mảnh $[x_{i-1}, x_i]$:

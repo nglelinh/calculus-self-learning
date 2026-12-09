@@ -27,6 +27,9 @@ The linear approximation $f(x)\approx f(a)+f\'(a)(x-a)$ (lesson 02_04) matches t
 
 ## Taylor polynomials
 
+![Taylor polynomials approximating sin(x)]({{ site.baseurl }}/img/chapter08/08_01_taylor_polynomials.svg)
+*Increasing Taylor degree ($T_1 \to T_3 \to T_5$) hugs $\sin x$ over a progressively wider interval around $0$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** Let $f$ have derivatives up to order $n$ at $a$. The **Taylor polynomial of degree $n$** of $f$ at $a$ is
 

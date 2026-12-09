@@ -32,6 +32,9 @@ Both questions lead to the two most important improper integrals in applied anal
 
 ## 2. Intuition: The tug-of-war $x^{s-1}e^{-x}$ and the hidden circle in $e^{-x^2}$
 
+![Gaussian bell curve e^(-x^2)]({{ site.baseurl }}/img/chapter05/05_06_gaussian_gamma.svg)
+*The Gaussian curve $e^{-x^2}$ decays rapidly in both tails, enclosing total area $\sqrt{\pi}$.*
+
 1. **The Gamma function as a "smooth bridge" between factorials:**
    Consider the integrand $f_s(x) = x^{s-1} e^{-x}$ on $(0, \infty)$. As $x$ grows, $x^{s-1}$ pulls the curve upward while $e^{-x}$ drives it down to $0$, creating a single hump (peaking at $x = s-1$ when $s > 1$). Integration by parts shows that increasing $s$ by $1$ multiplies the total area by exactly $s$—mirroring $n! = n\cdot (n-1)!$, except now it works continuously for **every** real number $s > 0$.
 2. **Why does $\pi$ appear in $\int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$?**

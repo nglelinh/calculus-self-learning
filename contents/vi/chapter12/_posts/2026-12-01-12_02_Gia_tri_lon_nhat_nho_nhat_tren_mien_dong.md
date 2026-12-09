@@ -31,6 +31,9 @@ Nếu bạn chỉ giải $\nabla T = (2x - 1, 4y) = 0$, bạn tìm được đú
 
 ## 2. Trực giác và Định lý Weierstrass
 
+![Cực trị toàn cục trên miền đóng gồm điểm dừng bên trong và trên biên]({{ site.baseurl }}/img/chapter12/12_02_global_extrema_domain.svg)
+*Để tìm giá trị lớn nhất, nhỏ nhất trên miền đóng $D$, cần xét cả các điểm dừng $\nabla f = 0$ bên trong lẫn các ứng viên trên biên $\partial D$.*
+
 Ở hàm một biến trên đoạn đóng $[a, b]$, ta tìm cực trị tại $f'(x) = 0$ bên trong $(a, b)$ rồi so sánh với hai đầu mút $x = a, x = b$. Trên mặt phẳng $\mathbb{R}^2$, vai trò của đoạn $[a, b]$ là một tập $D$ vừa **đóng** (chứa trọn đường biên) vừa **bị chặn** (nằm gọn trong một hình tròn hữu hạn).
 
 <div class="textbook-theorem" markdown="1">

@@ -27,6 +27,9 @@ Green's theorem (lesson 14_05) says the circulation around the boundary of a pla
 
 ## The theorem
 
+![Stokes' theorem relating surface curl and boundary circulation]({{ site.baseurl }}/img/chapter15/15_04_stokes_theorem.svg)
+*Stokes' theorem equates the surface flux of $\nabla \times \mathbf{F}$ over $S$ to the circulation around $\partial S$.*
+
 An oriented surface $S$ with boundary $C$ is **compatibly oriented** if, walking along $C$ with your head in the direction of $n$, the surface $S$ is on your left (right-hand rule: fingers along $C$, thumb along $n$).
 
 <div class="textbook-theorem" markdown="1">

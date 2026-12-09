@@ -32,6 +32,9 @@ Cả hai câu hỏi này dẫn đến hai tích phân suy rộng quan trọng nh
 
 ## 2. Trực giác: Cuộc kéo co $x^{s-1}e^{-x}$ và vòng tròn ẩn trong $e^{-x^2}$
 
+![Đường cong Gauss e^(-x^2) với diện tích căn pi]({{ site.baseurl }}/img/chapter05/05_06_gaussian_gamma.svg)
+*Đường cong chuông Gauss $e^{-x^2}$ suy giảm siêu nhanh ở hai đuôi, cho tổng diện tích đúng bằng $\sqrt{\pi}$.*
+
 1. **Hàm Gamma như một "chiếc cầu trơn" nối các giai thừa:**
    Xét hàm dưới dấu tích phân $f_s(x) = x^{s-1} e^{-x}$ trên $(0, \infty)$. Khi $x$ tăng, nhân tử $x^{s-1}$ kéo đồ thị đi lên, còn $e^{-x}$ dìm đồ thị về $0$, tạo ra một đỉnh nhô lên (đạt cực đại tại $x = s-1$ khi $s > 1$). Tích phân từng phần cho thấy việc tăng $s$ thêm $1$ đơn vị chỉ nhân tổng diện tích lên đúng $s$ lần—giống hệt quy luật $(n)! = n\cdot (n-1)!$, nhưng giờ đây hoạt động liên tục cho **mọi** số thực $s > 0$.
 2. **Tại sao số $\pi$ lại xuất hiện trong $\int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$?**

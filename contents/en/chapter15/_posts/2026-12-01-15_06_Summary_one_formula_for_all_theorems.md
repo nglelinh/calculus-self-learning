@@ -27,6 +27,9 @@ From chapter 4 until now we have met five theorems that look very different. In 
 
 ## Demidovich Problem Set (Chapter 15)
 
+![Unification of the five integral theorems]({{ site.baseurl }}/img/chapter15/15_06_unified_stokes_diagram.svg)
+*Newton–Leibniz, Line FTC, Green, Stokes, and Gauss all unify under the single formula $\int_{\partial\Omega}\omega = \int_\Omega d\omega$.*
+
 Ten Surface Integrals, Stokes' Theorem, and Divergence Theorem problems from Demidovich (Ch. 7, Sec. 6–7):
 
 1. Find the surface area of the paraboloid $z = x^2 + y^2$ below $z = 4$.

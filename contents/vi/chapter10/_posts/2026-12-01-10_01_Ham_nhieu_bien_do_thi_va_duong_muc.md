@@ -32,6 +32,9 @@ Hãy tưởng tượng bạn đang quy hoạch một tuyến đường leo núi 
 
 ## 2. Trực giác hình học: Lát cắt ngang và bản đồ địa hình
 
+![Bản đồ đường đồng mức của f(x, y) = x^2 + 2y^2]({{ site.baseurl }}/img/chapter10/10_01_level_curves_contours.svg)
+*Các đường đồng mức $x^2 + 2y^2 = c$ tạo thành họ elip đồng tâm; vùng đường đồng mức sít nhau cho biết hàm biến thiên dốc hơn.*
+
 Câu trả lời đã được các nhà địa lý dùng từ hàng trăm năm trước: **bản đồ đường đồng mức**.
 
 Thay vì vẽ cả ngọn núi $z = f(x, y)$ trong $3\text{D}$, ta cắt ngọn núi bằng các mặt phẳng ngang $z = c$ ở những độ cao cách đều nhau (ví dụ $c = 0, 10, 20, \dots$), rồi chiếu các giao tuyến xuống mặt phẳng $Oxy$:

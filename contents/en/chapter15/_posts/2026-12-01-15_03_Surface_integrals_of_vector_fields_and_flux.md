@@ -26,6 +26,9 @@ Put a net into a stream: how much water passes through it each second? Only the 
 
 ## Oriented surfaces
 
+![Vector surface flux across oriented surface]({{ site.baseurl }}/img/chapter15/15_03_surface_flux.svg)
+*Flux $\iint_S \mathbf{F}\cdot\mathbf{n}\,dS$ measures the net flow of $\mathbf{F}$ across $S$ aligned with unit normal $\mathbf{n}$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A surface $S$ is **orientable** if one can choose a unit normal $n$ that varies continuously over the whole surface. Such a choice is an **orientation** of $S$. A closed surface (the boundary of a solid) is usually oriented by the **outward normal**.
 </div>

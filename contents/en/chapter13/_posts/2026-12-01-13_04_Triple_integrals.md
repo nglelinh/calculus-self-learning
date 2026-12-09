@@ -26,6 +26,9 @@ The mass of an object with varying density, the charge in a region of space, the
 
 ## Definition and Fubini's theorem
 
+![Triple integral volume element dV]({{ site.baseurl }}/img/chapter13/13_04_triple_integral_box.svg)
+*Triple integration sums $f(x, y, z)\,dV$ over infinitesimal boxes $dV = dx\,dy\,dz$ filling $E$.*
+
 The triple integral $\iiint_Ef\,dV$ is defined with Riemann sums over small boxes, as for double integrals. For $f$ continuous on a box $B=[a,b]\times[c,d]\times[r,s]$, Fubini's theorem (proved exactly as in lesson 13_01) gives
 
 $$\iiint_Bf\,dV=\int_r^s\int_c^d\int_a^bf(x,y,z)\,dx\,dy\,dz,$$

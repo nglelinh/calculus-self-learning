@@ -29,6 +29,9 @@ Nếu ép cả ba bài toán vào hệ lưới vuông Descartes $(x, y, z)$, cá
 
 ## 2. Trực giác hình học: Lưới cực và các đường cong cực
 
+![Đường cong cực cardioid r = 1 + cos theta]({{ site.baseurl }}/img/chapter09/09_04_polar_cyl_sph.svg)
+*Đường cong hình tim (cardioid) $r = 1 + \cos\theta$ biểu diễn tự nhiên trong hệ tọa độ cực $(r, \theta)$.*
+
 Thay vì đi sang phải $x$ bước rồi đi lên $y$ bước, **toạ độ cực** xác định vị trí điểm $P$ bằng **khoảng cách** $r$ từ gốc cực $O$ và **góc quay** $\theta$ tính từ tia $Ox$ dương (ngược chiều kim đồng hồ).
 
 <div class="textbook-definition" markdown="1">

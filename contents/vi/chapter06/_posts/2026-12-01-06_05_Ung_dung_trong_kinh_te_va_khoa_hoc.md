@@ -33,6 +33,9 @@ Thoạt nhìn, kinh tế, tài chính và y học chẳng liên quan gì đến 
 
 ## 2. Trực giác kinh tế và vật lý
 
+![Thặng dư tiêu dùng và thặng dư sản xuất]({{ site.baseurl }}/img/chapter06/06_05_consumer_producer_surplus.svg)
+*Tại điểm cân bằng thị trường $(Q^*, P^*)$, diện tích xanh dương là thặng dư tiêu dùng ($\text{CS}$) và diện tích xanh lá là thặng dư sản xuất ($\text{PS}$).*
+
 1. **Thặng dư trên đường cung – cầu:** Hàm cầu $p = D(q)$ cho biết giá tối đa người mua chấp nhận cho đơn vị hàng thứ $q$; hàm cung $p = S(q)$ cho biết giá tối thiểu người bán chấp nhận. Với mỗi lượng nhỏ $dq$ giao dịch ở mức giá thị trường $p^*$, người mua tiết kiệm được $\bigl(D(q) - p^*\bigr)\,dq$ và người bán lời thêm $\bigl(p^* - S(q)\bigr)\,dq$. Cộng tất cả từ $0$ đến lượng cân bằng $q^*$ cho diện tích hai miền kẹp giữa đường cầu (cung) và đường giá $p = p^*$.
 2. **Dòng tiền và chiết khấu liên tục:** Một khoản tiền nhỏ $R(t)\,dt$ nhận tại thời điểm $t$ không có cùng giá trị với hôm nay vì tiền sinh lãi theo hàm mũ. Để quy về thời điểm $t = 0$, ta chiết khấu bằng cách nhân $e^{-rt}$; để đẩy về thời điểm cuối $T$, ta nhân $e^{r(T-t)}$.
 3. **Lưu lượng chất lỏng qua tiết diện tròn:** Máu chảy trong mạch máu bị ma sát với thành mạch nên ở sát thành vận tốc bằng $0$, còn ở tâm mạch vận tốc lớn nhất. Ta chia tiết diện tròn bán kính $R$ thành vô số **vành khuyên đồng tâm** bán kính $r$, độ dày $dr$, có diện tích $2\pi r\,dr$. Trên mỗi vành khuyên mỏng đó, vận tốc $v(r)$ coi như không đổi, nên lưu lượng qua vành khuyên là $v(r)\cdot 2\pi r\,dr$.

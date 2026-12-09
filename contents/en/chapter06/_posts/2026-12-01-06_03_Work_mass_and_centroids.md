@@ -32,6 +32,9 @@ We cannot multiply a single force $F$ by a single distance $d$. The general stra
 
 ## 2. Physical and Geometric Intuition
 
+![Variable-density rod and center of mass]({{ site.baseurl }}/img/chapter06/06_03_work_mass_centroid.svg)
+*With density $\rho(x)$ increasing to the right, the balance point $\bar{x}$ shifts toward the heavier end.*
+
 1. **Work of a variable force:** Partition the displacement $[a, b]$ into tiny steps $dx$. On each step $dx$, the force is nearly constant at $F(x)$, doing elementary work $dW = F(x)\,dx$.
 2. **Pumping water / hauling a cable:** Partition the water column or cable into thin horizontal layers (or short segments). Each layer at position $y$ has weight $dF$ and must be lifted through its own distance $h(y)$, contributing work $dW = h(y)\,dF$.
 3. **The centre of mass is the balance point:** Imagine balancing a long rod on a knife-edge at $\bar x$. A tiny piece $dx$ at position $x$ has mass $dm = \rho(x)\,dx$ and creates a turning moment $(x - \bar x)\,dm$. The rod balances when the moments on both sides cancel out.

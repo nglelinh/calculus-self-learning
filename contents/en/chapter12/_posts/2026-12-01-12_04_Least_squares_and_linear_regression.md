@@ -27,6 +27,9 @@ Given data $(x_i,y_i)$, we want the line $y=ax+b$ that "fits best". We choose $a
 
 ## The normal equations
 
+![Least squares linear regression]({{ site.baseurl }}/img/chapter12/12_04_least_squares_regression.svg)
+*The regression line $\hat{y} = ax + b$ minimizes the sum of squared vertical residuals $r_i$.*
+
 For $n$ data points the error is
 
 $$E(a,b)=\sum_{i=1}^n(y_i-ax_i-b)^2.$$

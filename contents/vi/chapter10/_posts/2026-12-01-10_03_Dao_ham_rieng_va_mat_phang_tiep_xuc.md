@@ -29,6 +29,9 @@ Bạn đang đứng trên một sườn núi có độ cao $z = f(x, y)$ (trong 
 
 ## 2. Trực giác hình học: Cắt mặt cong bằng lát cắt đứng
 
+![Đạo hàm riêng và mặt phẳng tiếp xúc trên mặt 3D]({{ site.baseurl }}/img/chapter10/10_03_partial_deriv_tangent_plane.svg)
+*Hai đạo hàm riêng $f_x, f_y$ là độ dốc theo hai lát cắt song song trục tọa độ, cùng xác định mặt phẳng tiếp xúc tại điểm xét.*
+
 Khi bạn đi thẳng về phía Đông tại điểm $(a, b)$, tọa độ $y$ bị **đóng băng** ở $y = b$. Mặt cong $z = f(x, y)$ bị mặt phẳng đứng $y = b$ cắt thành một đường cong một biến quen thuộc: $z = f(x, b)$. Độ dốc của đường cong này tại $x = a$ chính là đạo hàm riêng theo $x$, ký hiệu $f_x(a, b)$.
 
 Tương tự, đóng băng $x = a$ cho lát cắt $z = f(a, y)$, có độ dốc là $f_y(a, b)$. Hai lát cắt này tạo thành hai đường tiếp tuyến vuông góc nhau về hình chiếu trên $Oxy$ — khung xương để dựng nên mặt phẳng tiếp xúc.

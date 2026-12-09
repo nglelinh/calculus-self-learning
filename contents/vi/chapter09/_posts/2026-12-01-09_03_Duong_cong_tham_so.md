@@ -32,6 +32,9 @@ Giải pháp tự nhiên nhất là tách từng tọa độ thành hàm theo m�
 
 ## 2. Trực giác hình học: Quỹ đạo, tiếp tuyến và điều kiện trơn
 
+![Đường cong tham số cycloid và vector vận tốc r'(t)]({{ site.baseurl }}/img/chapter09/09_03_parametric_cycloid.svg)
+*Đường cycloid $(t - \sin t, 1 - \cos t)$ cùng vector tiếp tuyến $\mathbf{r}'(t)$ chỉ hướng chuyển động tức thời.*
+
 Hãy hình dung một chất điểm chuyển động trong không gian; tại thời điểm $t$, vị trí của nó là đầu mút của vector vị trí $\mathbf{r}(t) = (x(t), y(t), z(t))$. Khi $t$ thay đổi trên một khoảng $I$, đầu mút ấy vạch ra một **đường cong tham số**.
 
 Để tìm hướng chuyển động tức thời tại $t$, ta xét dây cung $\mathbf{r}(t+h) - \mathbf{r}(t)$ nối vị trí lúc $t$ với vị trí lúc $t+h$. Chia cho khoảng thời gian $h$ được vận tốc trung bình; khi $h \to 0$, dây cung xoay dần về tiếp tuyến của đường cong và tỉ số tiến tới **vector tiếp tuyến** $\mathbf{r}'(t)$.

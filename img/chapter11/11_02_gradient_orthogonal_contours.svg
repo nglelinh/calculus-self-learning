@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380">
+<defs>
+  <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="1" y="1" width="678" height="378" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="20" y="26" fill="#0f172a" font-size="14" font-weight="600" font-family="system-ui, -apple-system, sans-serif">11_02: Gradient ∇f ⊥ Level Curves (Steepest Ascent)</text>
+<line x1="148.0" y1="55.0" x2="148.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="148.0" y="211.0" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >-2</text>
+<line x1="244.0" y1="55.0" x2="244.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="244.0" y="211.0" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >-1</text>
+<line x1="340.0" y1="55.0" x2="340.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<line x1="436.0" y1="55.0" x2="436.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="436.0" y="211.0" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >1</text>
+<line x1="532.0" y1="55.0" x2="532.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="532.0" y="211.0" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >2</text>
+<line x1="100.0" y1="272.8" x2="580.0" y2="272.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="332.0" y="276.8" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >-1</text>
+<line x1="100.0" y1="195.0" x2="580.0" y2="195.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<line x1="100.0" y1="117.2" x2="580.0" y2="117.2" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="332.0" y="121.2" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >1</text>
+<line x1="92.0" y1="195.0" x2="592.0" y2="195.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+<text x="596.0" y="199.0" fill="#334155" font-size="13" font-weight="normal" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-style="italic">x</text>
+<line x1="340.0" y1="343.0" x2="340.0" y2="43.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+<text x="348.0" y="45.0" fill="#334155" font-size="13" font-weight="normal" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-style="italic">y</text>
+<ellipse cx="340.0" cy="195.0" rx="96.0" ry="55.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="340.0" cy="195.0" rx="151.8" ry="87.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="340.0" cy="195.0" rx="203.6" ry="116.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="436.0" y1="127.6" x2="503.2" y2="33.3" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+<circle cx="436.0" cy="127.6" r="5.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="511.2" y="39.3" fill="#dc2626" font-size="12" font-weight="600" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >∇f (⊥ contour)</text>
+</svg>

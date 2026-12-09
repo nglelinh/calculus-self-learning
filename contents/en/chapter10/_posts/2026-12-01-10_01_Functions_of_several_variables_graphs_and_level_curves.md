@@ -27,6 +27,9 @@ Most real quantities depend on several variables: temperature depends on positio
 
 ## Functions of several variables
 
+![Level curves (contours) of f(x, y) = x^2 + 2y^2]({{ site.baseurl }}/img/chapter10/10_01_level_curves_contours.svg)
+*Level curves $x^2 + 2y^2 = c$ form concentric ellipses; closer contours indicate steeper slopes.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A **function of two variables** $f:D\to\mathbb R$ with $D\subset\mathbb R^2$ assigns a number $f(x,y)$ to each point $(x,y)\in D$. $D$ is the **domain**. The **graph** of $f$ is the surface $\lbrace (x,y,z):z=f(x,y)\rbrace $ in $\mathbb R^3$. The **level curve** for the value $c$ is the set $\lbrace (x,y):f(x,y)=c\rbrace $ in the plane.
 </div>

@@ -33,6 +33,9 @@ Trong thực tế, ta hiếm khi được tự do chọn $(x, y)$ tùy thích:
 
 ## 2. Trực giác hình học: Đường đồng mức vừa chạm đường ràng buộc
 
+![Nhân tử Lagrange: tiếp xúc đường đồng mức và điều kiện song song gradient]({{ site.baseurl }}/img/chapter12/12_03_lagrange_tangent_contours.svg)
+*Tại điểm cực trị có điều kiện, đường đồng mức của $f$ tiếp xúc với đường ràng buộc $g = k$, tương đương hai vector pháp tuyến song song: $\nabla f = \lambda \nabla g$.*
+
 Hãy tưởng tượng bạn đi bộ dọc theo con đường ràng buộc $g(x, y) = c$ trên một bản đồ địa hình có các đường đồng mức $f(x, y) = k$:
 - Nếu con đường $g=c$ **cắt ngang** một đường đồng mức $f=k$, thì đi tiếp một bước bạn sẽ sang đường đồng mức cao hơn hoặc thấp hơn — tức là bạn **chưa** ở cực trị!
 - Tại điểm cao nhất (hoặc thấp nhất) dọc theo con đường, con đường $g=c$ không thể cắt ngang đường đồng mức $f=k$ được nữa; hai đường buộc phải **tiếp xúc** nhau.

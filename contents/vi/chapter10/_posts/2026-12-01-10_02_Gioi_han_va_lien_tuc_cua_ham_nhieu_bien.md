@@ -35,6 +35,9 @@ Trên hai trục tọa độ ($x = 0$ hoặc $y = 0$, trừ gốc), hàm luôn b
 
 ## 2. Khám phá bằng thí nghiệm: Khi nào các đường tiến bất đồng?
 
+![Giới hạn hai biến phụ thuộc đường đi tại (0, 0)]({{ site.baseurl }}/img/chapter10/10_02_2d_limit_paths.svg)
+*Tiến về $(0, 0)$ theo trục $y = 0$ cho giới hạn $0$, nhưng theo đường $y = x$ lại cho $\frac{1}{2}$ — chứng tỏ giới hạn hai biến không tồn tại.*
+
 Hãy thử tính giá trị của $f(x, y) = \dfrac{xy}{x^2 + y^2}$ dọc theo các tia $y = mx$ tiến về gốc:
 
 $$f(x, mx) = \frac{x \cdot mx}{x^2 + m^2x^2} = \frac{m}{1 + m^2} \quad (x \ne 0).$$

@@ -39,6 +39,9 @@ To answer these questions, we need to master the system of **elementary function
 
 ## 2. Geometric intuition: The unit circle, exponential growth, and the hyperbola
 
+![Exponential, logarithm, and inverse sine]({{ site.baseurl }}/img/chapter00/00_03_elementary_functions.svg)
+*Reflection across $y = x$ for $e^x$ and $\ln x$ (left), and restricted $\sin x$ on $[-\pi/2, \pi/2]$ with $\arcsin x$ (right).*
+
 Before diving into individual formulas, picture the four characteristic "shapes" of the basic function families:
 - **Polynomials and rational functions:** When $\lvert x\rvert$ is very large, a polynomial $p(x)=a_nx^n+\dots+a_0$ is completely dominated by its leading term $a_nx^n$. Meanwhile, a rational function $\tfrac{p(x)}{q(x)}$ can have "holes" or vertical asymptotes wherever the denominator $q(x)=0$.
 - **Exponentials $a^x$ and logarithms $\log_a x$:** An exponential $a^x$ ($a>1$) grows explosively to the right and hugs the $x$-axis to the left (always positive). Reflecting the graph of $a^x$ across the diagonal $y=x$ immediately produces the graph of $\log_a x$, which grows ever more slowly and is defined only for $x>0$.

@@ -42,6 +42,9 @@ Nếu mạch đo đòi hỏi khắt khe hơn, chẳng hạn $\varepsilon = 0{,}0
 
 ## 2. Trực giác hình học: Trò chơi dải ngang – dải dọc
 
+![Định nghĩa giới hạn bằng dải ngang epsilon và dải dọc delta]({{ site.baseurl }}/img/chapter01/01_02_epsilon_delta.svg)
+*Dải dung sai ngang $(L-\varepsilon, L+\varepsilon)$ và dải dọc tương ứng $(a-\delta, a+\delta)$ trong định nghĩa $\varepsilon\text{--}\delta$.*
+
 Hãy tưởng tượng định nghĩa $\varepsilon$–$\delta$ như một trò chơi hai người trên đồ thị hàm $y = f(x)$:
 
 1. **Người thách đấu chọn $\varepsilon > 0$:** Họ kẻ một **dải ngang** $(L - \varepsilon,\, L + \varepsilon)$ bao quanh đường thẳng $y = L$. Thông điệp: *"Hãy giữ đồ thị nằm gọn bên trong hành lang ngang này!"*

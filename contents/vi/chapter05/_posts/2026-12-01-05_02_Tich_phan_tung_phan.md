@@ -35,6 +35,9 @@ Hãy thử áp dụng phép đổi biến ở bài 05_01: nếu đặt $u = -t$,
 
 ## 2. Trực giác hình học: Chia đôi hình chữ nhật
 
+![Minh họa hình học tích phân từng phần]({{ site.baseurl }}/img/chapter05/05_02_integration_by_parts.svg)
+*Hình chữ nhật trên mặt phẳng $(u, v)$ được tách thành hai phần diện tích $\int u\,dv$ và $\int v\,du$, cho trực tiếp công thức $uv - \int v\,du$.*
+
 Trước khi nhớ công thức đại số, hãy nhìn tích phân từng phần như một bức tranh hình học thuần túy trong mặt phẳng $(u, v)$.
 
 Giả sử $u(x)$ và $v(x)$ cùng tăng từ điểm $A\bigl(u(a), v(a)\bigr)$ đến điểm $B\bigl(u(b), v(b)\bigr)$, tạo thành một đường cong nối $A$ và $B$:

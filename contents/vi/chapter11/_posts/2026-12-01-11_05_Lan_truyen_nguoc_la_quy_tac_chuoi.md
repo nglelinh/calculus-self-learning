@@ -31,6 +31,9 @@ Nếu tính theo kiểu thông thường (cho từng $w_i$ nhích một lượng
 
 ## 2. Trực giác: Đồ thị tính toán và sự tái sử dụng phép tính
 
+![Đồ thị tính toán minh họa lan truyền ngược là quy tắc chuỗi]({{ site.baseurl }}/img/chapter11/11_05_backprop_comp_graph.svg)
+*Lượt xuôi (xanh) tính các giá trị trung gian; lượt ngược (đỏ) nhân dần các đạo hàm cục bộ theo đúng quy tắc chuỗi để thu toàn bộ gradient.*
+
 Mọi biểu thức phức tạp đều có thể tách thành chuỗi các phép toán sơ cấp (cộng, nhân, $\exp$, $\text{ReLU}$, …) biểu diễn trên một **đồ thị tính toán không chu trình**:
 - **Lượt xuôi (Forward pass):** tính giá trị từng nút từ đầu vào đến đầu ra $L$, lưu lại các giá trị trung gian.
 - **Lượt ngược (Backward pass):** bắt đầu từ đầu ra với $\bar L = \dfrac{\partial L}{\partial L} = 1$, đi ngược về đầu vào để tính **adjoint** $\bar v = \dfrac{\partial L}{\partial v}$ cho mọi nút $v$.

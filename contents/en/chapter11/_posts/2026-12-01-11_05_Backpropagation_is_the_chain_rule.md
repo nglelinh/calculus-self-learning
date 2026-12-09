@@ -27,6 +27,9 @@ Every neural network is trained by gradient descent, and the gradient is compute
 
 ## Computational graphs
 
+![Computation graph for backpropagation]({{ site.baseurl }}/img/chapter11/11_05_backprop_comp_graph.svg)
+*Forward pass (blue) caches intermediates; backward pass (red) multiplies local derivatives via the multivariable chain rule.*
+
 An expression is broken into elementary operations; each node is an intermediate variable, and an edge $v\to w$ means $w$ is computed directly from $v$. The **forward pass** computes the node values in order. The **backward pass** computes $\bar v=\partial L/\partial v$ (the *adjoint* of $v$) from the output back to the inputs, starting from $\bar L=1$.
 
 <div class="textbook-theorem" markdown="1">

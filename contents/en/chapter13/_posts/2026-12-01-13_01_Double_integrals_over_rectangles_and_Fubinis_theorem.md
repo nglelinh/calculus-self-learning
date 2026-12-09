@@ -26,6 +26,9 @@ A single integral adds up values along an interval. Many quantities are spread o
 
 ## Definition
 
+![Fubini's theorem slicing volume]({{ site.baseurl }}/img/chapter13/13_01_double_integral_fubini.svg)
+*Fubini's theorem: volume under $z = f(x, y)$ equals the integral of slice areas $A(x) = \int f(x, y)\,dy$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** Let $f$ be bounded on the rectangle $R=[a,b]\times[c,d]$. Divide $R$ into cells $R_{ij}$ of area $\Delta A_{ij}$ and pick points $(x_{ij}^*,y_{ij}^*)\in R_{ij}$. If the Riemann sums
 

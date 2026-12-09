@@ -41,6 +41,9 @@ Both $y = w$ and $u(w) = \ln w$ are increasing functions ($u' > 0$). What makes 
 
 ## 2. Geometric Intuition: Chords, Tangents, and Curvature
 
+![Convexity, chord, and inflection point]({{ site.baseurl }}/img/chapter03/03_02_convexity_jensen.svg)
+*A convex curve ($f'' > 0$) lies below its secant chord and changes concavity at the inflection point ($f'' = 0$).*
+
 Observe the two ways a graph can bend on an interval $I$:
 
 1. **Rate of change of slope:** For $f(x) = x^2$ or $e^x$, as we move to the right, the tangent line gets steeper upward ($f'$ increases, i.e. $f'' \ge 0$) — the graph curves upward like an open bowl. Conversely, for $\ln x$ or $\sqrt{x}$, the slope decreases ($f'$ decreases, i.e. $f'' \le 0$) — the graph curves downward like a dome.

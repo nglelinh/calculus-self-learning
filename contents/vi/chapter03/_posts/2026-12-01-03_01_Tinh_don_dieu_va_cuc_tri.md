@@ -41,6 +41,9 @@ Thay vì thử hàng trăm giá trị $t$ khác nhau, đạo hàm $C'(t)$ cho ta
 
 ## 2. Trực giác hình học: Độ dốc tiếp tuyến và đỉnh, đáy đồ thị
 
+![Tính đơn điệu và cực trị của x^3 - 3x]({{ site.baseurl }}/img/chapter03/03_01_monotonicity_extrema.svg)
+*Dấu của đạo hàm $f'(x)$ quyết định khoảng đồng biến ($f'>0$), nghịch biến ($f'<0$) và các điểm cực đại, cực tiểu của $f(x) = x^3 - 3x$.*
+
 Trước khi phát biểu các định lý, hãy quan sát mối liên hệ trực quan giữa hình dáng đồ thị $y = f(x)$ và độ dốc $f'(x)$ của tiếp tuyến:
 
 1. **Tiếp tuyến dốc lên hay dốc xuống:** Nếu $f'(x) > 0$ trên một khoảng, tiếp tuyến luôn nghiêng lên sang phải nên đồ thị đi lên ($f$ tăng). Ngược lại, $f'(x) < 0$ làm tiếp tuyến nghiêng xuống nên đồ thị đi xuống ($f$ giảm).

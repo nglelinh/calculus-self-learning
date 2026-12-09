@@ -39,6 +39,9 @@ Khi $u \to 0$, cả tử lẫn mẫu đều tiến về $0$: đây là **dạng 
 
 ## 2. Trực giác hình học: Phóng to quanh giao điểm
 
+![Trực giác quy tắc L'Hôpital khi phóng đại quanh giao điểm]({{ site.baseurl }}/img/chapter02/02_06_lhopital_zoom.svg)
+*Gần nghiệm chung $a$ (nơi $f(a)=g(a)=0$), hai đường cong xấp xỉ hai đường thẳng $f'(a)(x-a)$ và $g'(a)(x-a)$.*
+
 Giả sử $f(a) = g(a) = 0$ và cả hai hàm đều khả vi tại $a$ với $g'(a) \ne 0$. Khi nhìn đồ thị của $f$ và $g$ gần $x = a$, hai đường cong cùng cắt trục hoành tại $a$. Nếu ta **phóng to** thật sát vào điểm $a$, theo xấp xỉ tuyến tính (bài 02_04), mỗi đường cong đều trông như đường tiếp tuyến của nó:
 
 $$f(x) \approx f'(a)(x - a), \qquad g(x) \approx g'(a)(x - a).$$

@@ -38,6 +38,9 @@ Almost every "best", "cheapest", or "fastest" problem in engineering, physics, a
 
 ## 2. Geometric Intuition and Modelling: Reducing Reality to One Variable
 
+![Surface area optimization for a 330 ml can]({{ site.baseurl }}/img/chapter03/03_04_optimization_can.svg)
+*Can surface area $A(r) = 2\pi r^2 + \frac{660}{r}$ attains its minimum when height equals diameter ($h = 2r$).*
+
 Why does a one-variable function have an optimal point? Keep these four core intuitions in mind:
 
 1. **Trade-off:** In the can problem, the surface area consists of two opposing parts: the area of the two ends $2\pi r^2$ (which grows as $r$ increases) and the wall area $\frac{2V}{r}$ (which shrinks as $r$ increases). The minimum sits right at the balance point between these two competing trends.

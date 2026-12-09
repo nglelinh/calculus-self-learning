@@ -38,6 +38,9 @@ By contrast, look at the **marginal price** (the price of the next kilowatt-hour
 
 ## 2. Geometric intuition: "No breaks" and matching at $a$
 
+![Three types of discontinuities]({{ site.baseurl }}/img/chapter01/01_05_discontinuities.svg)
+*Three classic discontinuities: (1) removable, (2) jump, and (3) infinite.*
+
 Everyday intuition pictures a continuous function on an interval as a curve you can **"draw in one stroke without lifting your pen from the paper."** That picture works well for standard elementary functions, yet to handle all functions (including rapidly oscillating ones), we tie it directly to limits:
 
 - $\lim_{x\to a} f(x)$ is the height the graph **promises** to reach as you approach $a$ from both sides.

@@ -27,6 +27,9 @@ To know how temperature changes as you walk east, keep the latitude fixed and va
 
 ## The definition
 
+![Partial derivatives and tangent plane]({{ site.baseurl }}/img/chapter10/10_03_partial_deriv_tangent_plane.svg)
+*Partial derivatives $f_x, f_y$ give directional slice slopes and jointly span the tangent plane.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** The partial derivatives of $f$ with respect to $x$ and to $y$ at $(a,b)$ are
 

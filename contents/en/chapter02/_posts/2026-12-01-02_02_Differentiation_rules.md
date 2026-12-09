@@ -37,6 +37,9 @@ This is also the exact principle behind automatic differentiation libraries such
 
 ## 2. Geometric Intuition and Mechanics of the Rules
 
+![Chain rule as coupled stretch factors]({{ site.baseurl }}/img/chapter02/02_02_chain_rule_gears.svg)
+*Chain rule: a small change $\Delta x$ is scaled sequentially by $g'(x)$ and $f'(u)$.*
+
 Before writing down the formulas, let us visualize the mechanics behind the two rules that most often cause confusion:
 
 1. **Product rule — Expanding rectangle area:** Consider a rectangle whose side lengths vary as $f(x)$ and $g(x)$, with area $S = f(x)g(x)$. When $x$ increases by a small amount $dx$, side $f$ grows by $df$ and side $g$ grows by $dg$. The added area consists of three pieces:

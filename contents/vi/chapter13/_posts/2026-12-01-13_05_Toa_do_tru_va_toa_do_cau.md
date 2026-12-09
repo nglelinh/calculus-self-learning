@@ -35,6 +35,9 @@ Nhưng nếu tính $I_z$ trên quả cầu $x^2+y^2+z^2 \le R^2$ bằng tọa đ
 
 ## 2. Trực giác hình học của $dV$ trong Tọa độ trụ và Tọa độ cầu
 
+![Hệ tọa độ cầu và phần tử thể tích dV = rho^2 sin phi drho dphi dtheta]({{ site.baseurl }}/img/chapter13/13_05_cylindrical_spherical_dv.svg)
+*Trong tọa độ cầu $(\rho, \theta, \phi)$, phần tử thể tích là $dV = \rho^2\sin\phi\,d\rho\,d\phi\,d\theta$.*
+
 - **Tọa độ trụ** $(r, \theta, z)$: chỉ là tọa độ cực trên mặt phẳng $Oxy$ ghép thêm chiều cao $z$ giữ nguyên. Ô đáy có diện tích $r\,dr\,d\theta$, nhân chiều cao $dz$ cho ngay phần tử thể tích:
   $$dV = r\,dr\,d\theta\,dz.$$
 - **Tọa độ cầu** $(\rho, \varphi, \theta)$: $x=\rho\sin\varphi\cos\theta$, $y=\rho\sin\varphi\sin\theta$, $z=\rho\cos\varphi$ ($\rho\ge 0$, $0\le\varphi\le\pi$, $0\le\theta<2\pi$).

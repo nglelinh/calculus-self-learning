@@ -32,6 +32,9 @@ This problem requires **working backward from the derivative to the original fun
 
 ## 2. Geometric Intuition: A Family of Parallel Curves
 
+![Family of antiderivatives F(x) = x^2 + C]({{ site.baseurl }}/img/chapter04/04_04_antiderivative_family.svg)
+*Antiderivatives $x^2 + C$ differ by a vertical shift and share the exact same slope at every $x$.*
+
 Knowing the derivative $F\'(x) = f(x)$ means that at every abscissa $x$, we know the **tangent slope** of the graph $y = F(x)$.
 
 Imagine sketching one curve $y = F(x)$ that matches all those slopes. If we shift this entire curve vertically up or down by any amount $C$ to obtain $y = F(x) + C$, the tangent slope at every $x$ **does not change at all**.

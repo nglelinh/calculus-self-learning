@@ -27,6 +27,9 @@ Wind, water currents, gravity, electric fields: each point of space carries a ve
 
 ## Definitions
 
+![Source field (div > 0) vs vortex field (curl > 0)]({{ site.baseurl }}/img/chapter14/14_01_vector_field_div_curl.svg)
+*Radial source $\mathbf{F}=(x,y)$ has $\operatorname{div}\mathbf{F}=2$ (left), while vortex $\mathbf{F}=(-y,x)$ has $\operatorname{curl}\mathbf{F}=2$ (right).*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A **vector field** on a region $D\subset\mathbb R^3$ is a function $F=(P,Q,R):D\to\mathbb R^3$. When the partial derivatives exist,
 

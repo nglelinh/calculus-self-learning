@@ -27,6 +27,9 @@ Lines and planes are the "linear" objects of space. They are first-order approxi
 
 ## Lines
 
+![Plane defined by point P0 and normal vector n]({{ site.baseurl }}/img/chapter09/09_02_lines_planes.svg)
+*The plane through $P_0$ with normal $\mathbf{n}$ consists of all points $P$ satisfying $\mathbf{n}\cdot(P - P_0) = 0$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** The line through $P_0$ (position vector $\mathbf r_0$) with direction vector $\mathbf d\ne\mathbf 0$ is the set of points
 

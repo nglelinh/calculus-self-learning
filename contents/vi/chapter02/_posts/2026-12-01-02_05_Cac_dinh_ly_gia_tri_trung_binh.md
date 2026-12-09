@@ -33,6 +33,9 @@ Trực giác nói không — nhưng toán học cần một lời khẳng địn
 
 ## 2. Trực giác hình học: Đường dây cung và tiếp tuyến song song
 
+![Định lý giá trị trung bình Lagrange]({{ site.baseurl }}/img/chapter02/02_05_mvt_rolle.svg)
+*Định lý giá trị trung bình: tồn tại ít nhất một điểm $c \in (a, b)$ có tiếp tuyến song song với dây cung nối $(a, f(a))$ và $(b, f(b))$.*
+
 Hãy quan sát chuỗi logic hình học đi từ đỉnh đồi đến dây cung nghiêng:
 
 1. **Đỉnh đồi nằm ngang (Fermat):** Nếu một đường cong trơn đạt đỉnh cao nhất (cực đại) hoặc đáy thấp nhất (cực tiểu) tại điểm trong $c$, tiếp tuyến tại $c$ không thể chúc lên hay chúc xuống — nó buộc phải **nằm ngang** ($f'(c) = 0$).

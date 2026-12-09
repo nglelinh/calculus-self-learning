@@ -34,6 +34,9 @@ Similarly, in finance, if you deposit $1$ unit at an annual interest rate $r = 1
 
 ## 2. Geometric intuition: The unit circle and rates of approach to 0
 
+![Unit circle bounds for sin(x)/x]({{ site.baseurl }}/img/chapter01/01_04_sinx_over_x.svg)
+*Geometric inequality $\sin x < x < \tan x$ on the unit circle (left) and $\frac{\sin x}{x} \to 1$ as $x \to 0$ (right).*
+
 1. **Geometry of $\frac{\sin x}{x}$:** Look at the unit circle of radius $1$ centered at $O$. For a very small acute angle $x$, the circular arc $AP$ has length $x$, the vertical segment $PH$ (height) has length $\sin x$, and the tangent segment $AT$ has length $\tan x$. As the angle $x$ closes toward $0$, the arc $x$ becomes nearly vertical and practically coincides with the chord/altitude $\sin x$—which is why $\frac{\sin x}{x}$ approaches $1$. In terms of area, triangle $OAP$ always sits inside sector $OAP$, which in turn sits inside triangle $OAT$.
 2. **Intuition of "rate of approach to $0$":** As $x \to 0$, the quantities $x$, $\sin x$, $x^2$, and $1 - \cos x$ all tend to $0$ (we call them **infinitesimals**). Yet they approach $0$ at different speeds: $\sin x$ vanishes *in step* with $x$, whereas $1 - \cos x$ vanishes *much faster* (in step with $\frac{x^2}{2}$).
 

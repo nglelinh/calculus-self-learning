@@ -51,6 +51,9 @@ Trong khoa học và kỹ thuật, ta liên tục gặp những câu hỏi mà p
 
 ## 2. Trực giác hình học: "Lỗ thủng" trên đồ thị và góc nhìn lân cận
 
+![Giới hạn tại lỗ thủng trên đồ thị]({{ site.baseurl }}/img/chapter01/01_01_limit_hole.svg)
+*Hàm $f(x) = \frac{x^2-1}{x-1}$ không xác định tại $x = 1$ (lỗ thủng tại $(1, 2)$), nhưng tiến về giới hạn $L = 2$ từ cả hai phía.*
+
 Trước khi viết ký hiệu toán học, hãy hình dung đồ thị của hàm số $y = f(x)$ như một con đường trên mặt phẳng tọa độ.
 
 Giả sử bạn đang đi bộ dọc theo đồ thị từ cả bên trái ($x < a$) lẫn bên phải ($x > a$) hướng về hoành độ $x = a$. Giới hạn $\lim_{x\to a} f(x) = L$ trả lời đúng một câu hỏi: **"Khi bước gần sát $x = a$, độ cao $y$ của bạn đang nhắm tới mức nào?"**

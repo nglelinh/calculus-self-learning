@@ -35,6 +35,9 @@ To handle them, we need a tool that can **trade roles** between the factors: dif
 
 ## 2. Geometric intuition: Splitting the rectangle
 
+![Geometric proof of integration by parts]({{ site.baseurl }}/img/chapter05/05_02_integration_by_parts.svg)
+*Splitting the $(u, v)$ rectangle into $\int u\,dv$ and $\int v\,du$ yields $\int u\,dv = uv - \int v\,du$.*
+
 Before memorising the algebraic formula, picture integration by parts as a purely geometric diagram in the $(u, v)$-plane.
 
 Suppose $u(x)$ and $v(x)$ both increase from point $A\bigl(u(a), v(a)\bigr)$ to point $B\bigl(u(b), v(b)\bigr)$, tracing a curve connecting $A$ and $B$:

@@ -34,6 +34,9 @@ $$f(x, y) = \sqrt{\lvert xy\rvert}.$$
 
 ## 2. Trực giác hình học: Phóng to tại một điểm
 
+![So sánh hàm khả vi toàn phần với hàm chỉ có đạo hàm riêng]({{ site.baseurl }}/img/chapter10/10_04_differentiability_error.svg)
+*Hàm khả vi toàn phần có mặt phẳng tiếp xúc áp sát theo mọi hướng (trái), khác với hàm chỉ mượt trên hai trục nhưng gãy góc theo hướng chéo (phải).*
+
 Trong giải tích một biến, hàm khả vi là hàm mà khi phóng to đồ thị quanh điểm $x = a$, đường cong duỗi thẳng dần thành tiếp tuyến với sai số nhỏ hơn hẳn khoảng cách $\lvert h\rvert$ (tức $o(h)$).
 
 Ở hàm hai biến, mặt cong $z = f(x, y)$ **khả vi** tại $(a, b)$ nếu khi phóng to quanh $(a, b, f(a, b))$, mặt cong duỗi phẳng dần thành một mặt phẳng với sai số nhỏ hơn hẳn khoảng cách $r = \sqrt{h^2+k^2}$ từ $(a+h, b+k)$ tới $(a, b)$.

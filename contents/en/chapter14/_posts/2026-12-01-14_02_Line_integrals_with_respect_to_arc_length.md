@@ -26,6 +26,9 @@ A curved wire has varying density: what is its mass? We need to add up the densi
 
 ## Definition
 
+![Scalar line integral as curtain area]({{ site.baseurl }}/img/chapter14/14_02_line_integral_scalar.svg)
+*The scalar line integral $\int_C f(x, y)\,ds$ measures the area of the vertical curtain above $C$ of height $f(x, y)$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** Let $C$ be a smooth curve with parametrisation $r:[a,b]\to\mathbb R^n$, $r\'(t)\ne0$, and $f$ continuous on $C$. The **line integral with respect to arc length** is
 

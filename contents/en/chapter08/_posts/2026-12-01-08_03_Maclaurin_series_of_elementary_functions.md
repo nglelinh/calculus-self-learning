@@ -27,6 +27,9 @@ A pocket calculator does not "know" $\sin$ or $\ln$; it only adds and multiplies
 
 ## Taylor series
 
+![Maclaurin polynomials for e^x]({{ site.baseurl }}/img/chapter08/08_03_maclaurin_exp_cos.svg)
+*Maclaurin polynomials $T_1, T_2, T_3$ approximate $e^x$ near $0$ and converge everywhere on $\mathbb{R}$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** If $f$ has derivatives of all orders at $a$, the **Taylor series** of $f$ at $a$ is $\displaystyle\sum_{n=0}^\infty\frac{f^{(n)}(a)}{n!}(x-a)^n$. When $a=0$ it is the **Maclaurin series**.
 </div>

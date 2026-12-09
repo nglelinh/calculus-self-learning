@@ -31,6 +31,9 @@ Tích phân một biến cộng các giá trị dọc theo một đoạn thẳng
 
 ## 2. Trực giác hình học: Cắt lát ổ bánh mì theo hai hướng
 
+![Định lý Fubini cắt lát thể tích trên hình chữ nhật]({{ site.baseurl }}/img/chapter13/13_01_double_integral_fubini.svg)
+*Định lý Fubini: thể tích dưới mặt $z = f(x, y)$ tính bằng cách lấy diện tích lát cắt $A(x) = \int f(x, y)\,dy$ rồi tích phân theo $x$.*
+
 Hãy hình dung một khối đặc nằm dưới mặt cong $z = f(x, y) \ge 0$ trên đáy hình chữ nhật $R = [a, b] \times [c, d]$. Để tính thể tích khối đó:
 - **Cách 1 (Cắt lát vuông góc trục $Ox$):** Tại mỗi $x$ cố định, diện tích mặt cắt là $A(x) = \int_c^d f(x, y)\,dy$; sau đó cộng tất cả các lát từ $a$ đến $b$: $\int_a^b A(x)\,dx$.
 - **Cách 2 (Cắt lát vuông góc trục $Oy$):** Tại mỗi $y$ cố định, diện tích mặt cắt là $B(y) = \int_a^b f(x, y)\,dx$; sau đó cộng tất cả các lát từ $c$ đến $d$: $\int_c^d B(y)\,dy$.

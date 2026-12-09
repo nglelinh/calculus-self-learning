@@ -35,6 +35,9 @@ Hai câu hỏi cốt lõi đặt ra:
 
 ## 2. Trực giác hình học: Con lắc thu hẹp trên trục số
 
+![Tổng riêng chuỗi điều hòa đan dấu hội tụ về ln 2]({{ site.baseurl }}/img/chapter07/07_04_alternating_series.svg)
+*Các tổng riêng $S_n$ của chuỗi $1 - \frac{1}{2} + \frac{1}{3} - \cdots$ dao động kẹp chặt dần về $\ln 2 \approx 0{,}693$.*
+
 Hãy hình dung bạn đứng tại gốc $0$ trên trục số thực và đi theo các bước của chuỗi đan dấu $b_1 - b_2 + b_3 - b_4 + \cdots$ (với $b_n > 0$ giảm dần về $0$):
 - Bước 1: Tiến sang phải $b_1$ đến $S_1 = b_1$.
 - Bước 2: Lùi sang trái $b_2 < b_1$, nên $S_2 = b_1 - b_2$ vẫn nằm bên phải $0$ ($0 < S_2 < S_1$).

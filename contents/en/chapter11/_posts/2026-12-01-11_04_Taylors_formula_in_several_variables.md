@@ -26,6 +26,9 @@ The linear approximation (lesson 10_04) is the tangent plane; it cannot see whet
 
 ## The formula
 
+![2D Taylor approximation with gradient and Hessian]({{ site.baseurl }}/img/chapter11/11_04_taylor_2d_hessian.svg)
+*Linear approximation $T_1$ captures $\nabla f$, while $T_2$ adds $\frac{1}{2}\mathbf{h}^T H\mathbf{h}$ to match surface curvature.*
+
 With $h=(h_1,h_2)$ and the Hessian matrix $H=\begin{pmatrix}f_{xx}&f_{xy}\\\\f_{xy}&f_{yy}\end{pmatrix}$ (symmetric by Schwarz's theorem):
 
 $$h^\top Hh=f_{xx}h_1^2+2f_{xy}h_1h_2+f_{yy}h_2^2.$$

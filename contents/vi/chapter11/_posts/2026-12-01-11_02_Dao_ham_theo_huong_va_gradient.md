@@ -32,6 +32,9 @@ excerpt: "Đạo hàm theo hướng, vector gradient, chứng minh gradient là 
 
 ## 2. Trực giác và Định nghĩa: Kết hợp từ hai hướng trục
 
+![Vector gradient vuông góc với đường đồng mức]({{ site.baseurl }}/img/chapter11/11_02_gradient_orthogonal_contours.svg)
+*Vector gradient $\nabla f$ luôn vuông góc với đường đồng mức đi qua điểm xét và chỉ theo hướng hàm tăng nhanh nhất.*
+
 Nhờ quy tắc chuỗi (bài 11_01), nếu hàm $f$ khả vi tại $a$, thì chuyển động thẳng $a + h\mathbf{u}$ với vector đơn vị $\mathbf{u} = (u_1, u_2)$ chỉ là sự kết hợp tuyến tính của hai thành phần $u_1$ theo trục $Ox$ và $u_2$ theo trục $Oy$. Do đó, ta không cần tính giới hạn lại cho từng hướng: chỉ cần gom $(f_x, f_y)$ thành một vector — **vector gradient** $\nabla f$ — rồi lấy tích vô hướng với $\mathbf{u}$!
 
 <div class="textbook-definition" markdown="1">

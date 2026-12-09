@@ -39,6 +39,9 @@ Khi nắm vững tư duy "phần tử nhỏ" này, bạn không cần học thu�
 
 ## 2. Trực giác hình học: Từ dải hẹp đến lát cắt, đĩa và vỏ trụ
 
+![Diện tích miền phẳng giữa y = x và y = x^2]({{ site.baseurl }}/img/chapter06/06_01_area_volume_solids.svg)
+*Miền phẳng kẹp giữa $y = x$ và $y = x^2$ trên $[0, 1]$ có diện tích bằng $\int_0^1 (x - x^2)\,dx = \frac{1}{6}$.*
+
 Trước khi viết các định nghĩa chính thức, hãy hình dung bốn bức tranh hình học cốt lõi:
 
 1. **Diện tích phẳng (cắt theo dải dọc hoặc dải ngang):** Giữa hai đường $y = f(x)$ (trên) và $y = g(x)$ (dưới), một dải thẳng đứng rất hẹp tại $x$ gần như là một hình chữ nhật có chiều cao $f(x) - g(x)$ và bề rộng $dx$. Nếu hai đường cong dễ viết theo $y$ ($x = u(y)$ bên phải, $x = v(y)$ bên trái), ta xoay $90^\circ$ và cắt thành các dải nằm ngang có chiều dài $u(y) - v(y)$, bề rộng $dy$.

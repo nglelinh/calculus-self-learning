@@ -31,6 +31,9 @@ Consider two classic problems that the basic table of antiderivatives cannot sol
 
 ## 2. Geometric intuition: Right triangles and the unit circle
 
+![Reference triangle for x = a sin(theta)]({{ site.baseurl }}/img/chapter05/05_04_trig_substitution.svg)
+*Reference right triangle for $x = a\sin\theta$, turning $\sqrt{a^2 - x^2}$ into $a\cos\theta$.*
+
 Rather than memorising a disconnected table of formulas, rely on two simple geometric pictures:
 
 **1. Pythagorean right triangles for irrational integrands:**

@@ -44,6 +44,9 @@ And in the following lessons, even the notion of an infinite sum (a series) will
 
 ## 2. Geometric intuition: The $\varepsilon$-tube and the "challenge–response" game
 
+![Monotone bounded sequence converging to L]({{ site.baseurl }}/img/chapter07/07_01_monotone_bounded_seq.svg)
+*An increasing sequence bounded above by $L = \sup\{a_n\}$ eventually enters every $\varepsilon$-band around $L$.*
+
 Picture the terms $a_1, a_2, a_3, \dots$ as points hopping along the real number line, and $L$ as the target point.
 
 Saying $a_n \to L$ does **not** mean that $a_n$ ever has to equal $L$, nor does it mean that every term is close to $L$. The exact idea is a game between two players:

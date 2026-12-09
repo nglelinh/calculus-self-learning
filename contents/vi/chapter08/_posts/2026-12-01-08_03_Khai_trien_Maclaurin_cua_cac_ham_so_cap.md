@@ -33,6 +33,9 @@ Bài học này cung cấp bộ $5$ khai triển Maclaurin nền tảng mà mọ
 
 ## 2. Trực giác và định nghĩa: Chuỗi Taylor có luôn bằng $f(x)$?
 
+![Khai triển Maclaurin của e^x]({{ site.baseurl }}/img/chapter08/08_03_maclaurin_exp_cos.svg)
+*Các đa thức Maclaurin $T_1, T_2, T_3$ bám sát $e^x$ gần $0$ và hội tụ trên toàn bộ trục số thực.*
+
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Chuỗi Taylor và chuỗi Maclaurin).** Nếu hàm $f$ có đạo hàm mọi cấp tại $a$, **chuỗi Taylor** của $f$ tại $a$ là
 

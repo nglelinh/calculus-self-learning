@@ -33,6 +33,9 @@ All three problems ask us to add **infinitely many** terms. Everyday intuition s
 
 ## 2. Geometric intuition: Halving a square vs. stacking blocks over a table edge
 
+![Geometric vs harmonic series]({{ site.baseurl }}/img/chapter07/07_02_geometric_harmonic_series.svg)
+*Geometric terms $(1/2)^{n-1}$ (blue) sum to $2$, whereas harmonic terms $1/n$ (red) decay too slowly and diverge.*
+
 To see that remarkable boundary, picture two contrasting images:
 
 1. **Halving the unit square (Geometric series):** Take a square sheet of paper of area $1$. Cut off half ($\tfrac{1}{2}$), then half of what remains ($\tfrac{1}{4}$), then $\tfrac{1}{8}, \tfrac{1}{16}, \dots$ Even after infinitely many cuts, all the pieces put together **never exceed the original sheet**:

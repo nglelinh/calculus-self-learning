@@ -33,6 +33,9 @@ Hàm $e^{-x^2}$ **không có nguyên hàm sơ cấp** — mọi kỹ thuật đ�
 
 ## 2. Ứng dụng Cơ học: Khối lượng, Trọng tâm và Mômen quán tính
 
+![Tính tích phân Gauss bằng bình phương lên tọa độ cực]({{ site.baseurl }}/img/chapter13/13_06_multiple_integral_apps.svg)
+*Bình phương tích phân Gauss 1D thành tích phân kép trên $\mathbb{R}^2$ rồi chuyển sang tọa độ cực $r\,dr\,d\theta$ cho ngay $I^2 = \pi \Rightarrow I = \sqrt{\pi}$.*
+
 Tấm phẳng chiếm miền $D$ với mật độ khối lượng $\rho(x,y)$ có:
 
 $$m=\iint_D\rho\,dA,\qquad\bar x=\frac1m\iint_D x\rho\,dA,\qquad\bar y=\frac1m\iint_D y\rho\,dA,\qquad I_0=\iint_D(x^2+y^2)\rho\,dA.$$

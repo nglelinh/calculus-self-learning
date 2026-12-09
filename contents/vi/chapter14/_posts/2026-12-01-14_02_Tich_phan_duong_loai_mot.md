@@ -31,6 +31,9 @@ Khác với đoạn thẳng trên trục $Ox$ (dùng $dx$), sợi dây nằm u�
 
 ## 2. Trực giác hình học: Diện tích bức rèm cong
 
+![Tích phân đường loại một như diện tích bức màn đứng]({{ site.baseurl }}/img/chapter14/14_02_line_integral_scalar.svg)
+*Tích phân đường loại một $\int_C f(x, y)\,ds$ chính là diện tích bức màn dựng thẳng đứng dọc theo đường cong $C$ với chiều cao $f(x, y)$.*
+
 Nếu $f(x, y) \ge 0$, hãy tưởng tượng dựng thẳng đứng trên đường cong $C$ một **bức rèm** có chiều cao tại mỗi điểm bằng $f(x, y)$. Cắt bức rèm thành nhiều dải hẹp có bề rộng là độ dài cung nhỏ $\Delta s_i$:
 - Trên mỗi mẩu cung rất ngắn, đường cong gần như thẳng nên $\Delta s_i \approx \lVert r'(t_i)\rVert\,\Delta t_i$.
 - Diện tích dải rèm thứ $i$ xấp xỉ $f(r(t_i))\,\lVert r'(t_i)\rVert\,\Delta t_i$.

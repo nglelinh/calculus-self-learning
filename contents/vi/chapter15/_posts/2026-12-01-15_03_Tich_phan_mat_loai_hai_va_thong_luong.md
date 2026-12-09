@@ -32,6 +32,9 @@ excerpt: "Mặt có hướng, thông lượng của trường vector qua mặt, 
 
 ## 2. Trực giác hình học: Mặt định hướng được và Dải Möbius
 
+![Thông lượng trường vector xuyên qua mặt định hướng]({{ site.baseurl }}/img/chapter15/15_03_surface_flux.svg)
+*Thông lượng $\iint_S \mathbf{F}\cdot\mathbf{n}\,dS$ đo lượng dòng chảy $\mathbf{F}$ xuyên qua mặt $S$ theo chiều pháp tuyến đơn vị $\mathbf{n}$.*
+
 Muốn nói dòng chảy đi "xuyên qua" mặt $S$ theo chiều nào, trên toàn mặt $S$ ta phải chọn được một trường vector pháp tuyến đơn vị $n$ biến thiên liên tục (gọi là chọn **hướng** cho mặt). Với mặt kín bao quanh một khối (như mặt cầu), quy ước chuẩn là **pháp tuyến hướng ra ngoài**.
 
 Nhưng hãy thử làm thí nghiệm với một **dải Möbius** (cắt một băng giấy dài, xoắn nửa vòng $180^\circ$ rồi dán hai đầu lại): đặt một mũi tên pháp tuyến vuông góc với mặt giấy tại điểm xuất phát và trượt nó đi một vòng quanh dải. Khi quay về đúng chỗ cũ, mũi tên lại chỉ **ngược chiều** với chính nó! Dải Möbius chỉ có một mặt duy nhất — nó **không định hướng được**, nên không thể định nghĩa thông lượng qua dải Möbius.

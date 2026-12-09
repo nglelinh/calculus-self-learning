@@ -41,6 +41,9 @@ Hãy thử thay số:
 
 ## 2. Trực giác hình học: Cuộc đua giữa lũy thừa $(x-a)^n$ và hệ số $c_n$
 
+![Đĩa hội tụ bán kính R = 1 của 1/(1+x^2)]({{ site.baseurl }}/img/chapter08/08_02_radius_of_convergence.svg)
+*Dù $\frac{1}{1+x^2}$ trơn trên toàn $\mathbb{R}$, chuỗi Maclaurin chỉ hội tụ trên $(-1, 1)$ vì vướng hai cực phức tại $z = \pm i$.*
+
 Trong bài 08_01, ta dừng lại ở đa thức Taylor bậc hữu hạn $n$. Khi cho $n \to \infty$, ta thu được một **"đa thức bậc vô hạn"** quanh tâm $a$:
 
 <div class="textbook-definition" markdown="1">

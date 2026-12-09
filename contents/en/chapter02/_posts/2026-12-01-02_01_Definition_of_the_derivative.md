@@ -39,6 +39,9 @@ The answer to all three questions leads to one central concept of calculus: **th
 
 ## 2. Geometric Intuition: From Secant to Tangent
 
+![Secant lines converging to the tangent line]({{ site.baseurl }}/img/chapter02/02_01_secant_to_tangent.svg)
+*As $h \to 0$, secant lines through $P(1,1)$ and $Q$ on $y = x^2$ converge to the tangent with slope $f'(1) = 2$.*
+
 To find the slope of the graph $y = f(x)$ at the point $P(a, f(a))$, we cannot use a single point alone, so we borrow a nearby point $Q(a+h, f(a+h))$ with $h \ne 0$.
 
 1. The line passing through $P$ and $Q$ is a **secant line**. Its slope is the **difference quotient**:

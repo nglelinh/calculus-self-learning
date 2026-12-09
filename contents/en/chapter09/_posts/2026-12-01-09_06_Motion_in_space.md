@@ -27,6 +27,9 @@ Newton's law $\mathbf F=m\mathbf a$ is a vector equation. To understand why a ca
 
 ## Velocity and acceleration
 
+![Unit tangent T and normal N along a curved trajectory]({{ site.baseurl }}/img/chapter09/09_06_space_motion_frenet.svg)
+*Acceleration splits into tangential along $\mathbf{T}$ (speed change) and normal along $\mathbf{N}$ (bending, $a_N = \kappa v^2$).*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** For a position $\mathbf r(t)$: the **velocity** is $\mathbf v=\mathbf r\'(t)$, the **speed** is $\lVert\mathbf v\rVert=\tfrac{ds}{dt}$, the **acceleration** is $\mathbf a=\mathbf r\'\'(t)$. When $\mathbf v\ne\mathbf 0$: the **unit tangent vector** is $\mathbf T=\tfrac{\mathbf v}{\lVert\mathbf v\rVert}$; the **unit normal vector** is $\mathbf N=\tfrac{\mathbf T\'}{\lVert\mathbf T\'\rVert}$ (when $\mathbf T\'\ne\mathbf 0$).
 </div>

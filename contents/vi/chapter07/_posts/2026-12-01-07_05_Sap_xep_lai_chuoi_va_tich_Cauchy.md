@@ -31,6 +31,9 @@ Câu trả lời gây bất ngờ bậc nhất của giải tích thế kỷ 19 
 
 ## 2. Trực giác hình học: Hai chiếc kho vô tận
 
+![Sắp xếp lại chuỗi bán hội tụ làm thay đổi tổng]({{ site.baseurl }}/img/chapter07/07_05_rearrangement_cauchy.svg)
+*Chuỗi bán hội tụ khi đổi thứ tự cộng hai số dương trước một số âm cho tổng mới $\frac{3}{2}\ln 2$ khác hẳn $\ln 2$ ban đầu.*
+
 Tại sao chỉ đổi thứ tự cộng lại có thể làm thay đổi tổng? Hãy hình dung một chuỗi bán hội tụ như $1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \cdots$ dưới dạng **hai chiếc kho chứa số hạng**:
 - **Kho dương** gồm $1, \tfrac{1}{3}, \tfrac{1}{5}, \tfrac{1}{7}, \dots$ (tổng bằng $+\infty$!).
 - **Kho âm** gồm $-\tfrac{1}{2}, -\tfrac{1}{4}, -\tfrac{1}{6}, -\tfrac{1}{8}, \dots$ (tổng bằng $-\infty$!).

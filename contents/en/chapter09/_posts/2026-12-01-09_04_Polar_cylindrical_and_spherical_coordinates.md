@@ -27,6 +27,9 @@ A good coordinate system makes a problem much easier. The circle $x^2+y^2=4$ is 
 
 ## Polar coordinates
 
+![Polar cardioid r = 1 + cos(theta)]({{ site.baseurl }}/img/chapter09/09_04_polar_cyl_sph.svg)
+*The cardioid $r = 1 + \cos\theta$ expressed naturally in polar coordinates $(r, \theta)$.*
+
 A point $P$ in the plane is given by its distance $r$ from the origin and the angle $\theta$ from the positive $x$-axis:
 
 $$x=r\cos\theta,\quad y=r\sin\theta;\qquad r=\sqrt{x^2+y^2},\quad\tan\theta=\frac yx .$$

@@ -31,6 +31,9 @@ Nếu bạn chỉ lấy trung bình cộng theo góc vĩ độ $\varphi$, bạn 
 
 ## 2. Trực giác và Định nghĩa
 
+![Tích phân mặt loại một cộng dồn trên từng mảnh dS]({{ site.baseurl }}/img/chapter15/15_02_surface_integral_scalar.svg)
+*Mỗi mảnh nhỏ $dS = \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert\,du\,dv$ được nhân với mật độ $f$ rồi cộng dồn trên toàn mặt $S$.*
+
 Nếu tích phân đường loại một (bài 14_02) cộng một đại lượng vô hướng dọc theo sợi dây ($ds$), thì **tích phân mặt loại một** cộng đại lượng vô hướng $f(x, y, z)$ trên từng mảnh diện tích nhỏ $dS$ của một tấm vỏ mỏng.
 
 <div class="textbook-definition" markdown="1">

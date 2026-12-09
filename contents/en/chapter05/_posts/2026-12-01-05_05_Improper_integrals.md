@@ -32,6 +32,9 @@ In many real-world problems, either the interval of integration or the integrand
 
 ## 2. Geometric intuition: A thin tail and a narrow chimney
 
+![Improper integrals: 1/x^2 converges while 1/x diverges]({{ site.baseurl }}/img/chapter05/05_05_improper_integral.svg)
+*On $[1, \infty)$, the area under $1/x^2$ (green) converges to $1$, whereas $1/x$ (red) diverges.*
+
 Picture two ways a geometric region can "stretch to infinity" yet still hold a finite area:
 
 1. **An infinitely long tail (Type 1, domain $[1, \infty)$):** The area under $y = \dfrac{1}{x^p}$ from $1$ to $\infty$ extends endlessly to the right. If the curve hugs the horizontal axis **fast enough** ($p > 1$, e.g. $1/x^2$), the incremental area out in the tail shrinks so rapidly that the total remains finite. Conversely, if it decays too slowly ($p \le 1$, such as $1/x$), area keeps accumulating without bound.

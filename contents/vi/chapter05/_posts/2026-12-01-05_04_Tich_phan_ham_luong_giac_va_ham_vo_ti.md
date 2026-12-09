@@ -31,6 +31,9 @@ Hãy xét hai bài toán kinh điển mà bảng nguyên hàm cơ bản chưa gi
 
 ## 2. Trực giác hình học: Tam giác vuông và đường tròn đơn vị
 
+![Tam giác vuông cho phép thế lượng giác x = a sin theta]({{ site.baseurl }}/img/chapter05/05_04_trig_substitution.svg)
+*Tam giác vuông tham chiếu cho phép thế $x = a\sin\theta$, biến căn thức $\sqrt{a^2 - x^2}$ thành $a\cos\theta$.*
+
 Thay vì học thuộc lòng một bảng công thức rời rạc, hãy dùng hai hình ảnh hình học đơn giản:
 
 **1. Tam giác vuông Pythagoras cho hàm vô tỉ:**

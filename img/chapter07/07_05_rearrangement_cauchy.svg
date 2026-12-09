@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380">
+<defs>
+  <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="1" y="1" width="678" height="378" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="20" y="26" fill="#0f172a" font-size="14" font-weight="600" font-family="system-ui, -apple-system, sans-serif">07_05: Conditionally Convergent Series — Rearrangement Changes Sum</text>
+<line x1="70.0" y1="135.0" x2="610.0" y2="135.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-axis)"/>
+<line x1="70.0" y1="255.0" x2="610.0" y2="255.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arr-axis)"/>
+<text x="80.0" y="111.0" fill="#2563eb" font-size="13" font-weight="700" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >Standard order: 1 − ½ + ⅓ − ¼ + ⋯ = ln 2</text>
+<text x="80.0" y="231.0" fill="#dc2626" font-size="13" font-weight="700" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >Rearranged (+ + −): 1 + ⅓ − ½ + ⅕ + ⋯ = (3/2) ln 2</text>
+<circle cx="130.0" cy="135.0" r="4.0" fill="#334155" stroke="#ffffff" stroke-width="1.5"/>
+<text x="130.0" y="155.0" fill="#334155" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >0</text>
+<circle cx="351.8" cy="135.0" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="351.8" y="157.0" fill="#2563eb" font-size="12" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >ln 2 ≈ 0.693</text>
+<circle cx="130.0" cy="255.0" r="4.0" fill="#334155" stroke="#ffffff" stroke-width="1.5"/>
+<text x="130.0" y="275.0" fill="#334155" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >0</text>
+<circle cx="462.7" cy="255.0" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="462.7" y="277.0" fill="#dc2626" font-size="12" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >1.5 ln 2 ≈ 1.040</text>
+</svg>

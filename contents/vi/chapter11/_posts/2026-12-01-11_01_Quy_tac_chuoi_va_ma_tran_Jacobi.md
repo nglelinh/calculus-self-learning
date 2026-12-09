@@ -31,6 +31,9 @@ Trong thực tế, các đại lượng hiếm khi phụ thuộc trực tiếp v
 
 ## 2. Trực giác: Cộng đóng góp theo từng nhánh
 
+![Quy tắc chuỗi nhiều biến và ma trận Jacobi]({{ site.baseurl }}/img/chapter11/11_01_chain_rule_jacobian.svg)
+*Ma trận Jacobi $J_f$ ánh xạ vi phân đầu vào $dt$ sang $du$, và đạo hàm hàm hợp là phép nhân ma trận $J_g J_f$.*
+
 Khi $t$ nhích một lượng nhỏ $\Delta t$:
 - Biến $x$ thay đổi xấp xỉ $\Delta x \approx x'(t)\,\Delta t$.
 - Biến $y$ thay đổi xấp xỉ $\Delta y \approx y'(t)\,\Delta t$.

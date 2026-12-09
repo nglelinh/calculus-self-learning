@@ -37,6 +37,9 @@ This situation arises constantly in differential equations, Laplace transforms o
 
 ## 2. Algebraic intuition: Common denominator in reverse
 
+![Partial fraction decomposition of 1/(x^2 - 1)]({{ site.baseurl }}/img/chapter05/05_03_partial_fractions.svg)
+*Decomposing $\frac{1}{x^2-1} = \frac{1/2}{x-1} - \frac{1/2}{x+1}$ isolates each vertical asymptote.*
+
 In school algebra, we are used to **combining fractions over a common denominator**—merging simple fractions into a single bulky one:
 
 $$\frac{1}{P} + \frac{1}{M - P} = \frac{(M - P) + P}{P(M - P)} = \frac{M}{P(M - P)}.$$

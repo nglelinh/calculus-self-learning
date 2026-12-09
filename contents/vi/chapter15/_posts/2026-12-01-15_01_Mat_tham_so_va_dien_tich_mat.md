@@ -31,6 +31,9 @@ excerpt: "Tham số hoá mặt cầu, mặt trụ, đồ thị và mặt xuyến
 
 ## 2. Trực giác hình học: Lưới cong $r(u, v)$ và Hình bình hành tiếp xúc
 
+![Mặt tham số r(u, v) và vector pháp tuyến r_u x r_v]({{ site.baseurl }}/img/chapter15/15_01_parametric_surface_normal.svg)
+*Mặt tham số $\mathbf{r}(u, v)$ mang hai họ đường tọa độ; tích có hướng $\mathbf{r}_u \times \mathbf{r}_v$ cho vector pháp tuyến và diện tích mảnh mặt.*
+
 Tương tự đường cong $r(t)$ uốn đoạn thẳng $t \in [a,b]$ vào không gian, một **mặt tham số** $r(u, v) = (x(u,v), y(u,v), z(u,v))$ uốn một miền phẳng $D \subset \mathbb{R}^2$ thành một mặt cong $S \subset \mathbb{R}^3$.
 
 Xét một ô nhỏ $[u, u+\Delta u] \times [v, v+\Delta v]$ trong $D$:

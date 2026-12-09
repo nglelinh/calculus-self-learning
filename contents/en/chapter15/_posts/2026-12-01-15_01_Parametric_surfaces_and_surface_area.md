@@ -26,6 +26,9 @@ Chapter 14 integrated along curves (one parameter). To compute the flux of fluid
 
 ## Parametric surfaces
 
+![Parametric surface and normal vector]({{ site.baseurl }}/img/chapter15/15_01_parametric_surface_normal.svg)
+*A parametric surface $\mathbf{r}(u, v)$ has coordinate tangents whose cross product $\mathbf{r}_u \times \mathbf{r}_v$ gives the normal and area scaling.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A **parametric surface** is the image of a function $r(u,v)=(x(u,v),y(u,v),z(u,v))$ for $(u,v)$ in a region $D\subset\mathbb R^2$. The vectors $r_u=\partial r/\partial u$ and $r_v=\partial r/\partial v$ are tangent to the surface; if $r_u\times r_v\ne0$, the surface is **smooth** there and $r_u\times r_v$ is a **normal vector**.
 </div>

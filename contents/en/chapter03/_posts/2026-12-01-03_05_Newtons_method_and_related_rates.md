@@ -32,6 +32,9 @@ Both problems come down to replacing a curved, nonlinear relationship by a **loc
 
 ## 2. Geometric Intuition: Tangents Replacing Curves & Constrained Motion
 
+![Newton's method converging to sqrt(2)]({{ site.baseurl }}/img/chapter03/03_05_newtons_method.svg)
+*Newton's method starting at $x_0 = 2$ follows tangent x-intercepts on $y = x^2 - 2$ to converge rapidly to $\sqrt{2}$.*
+
 - **Intuition for Newton's method:** A curve $y = f(x)$ is hard to solve directly, whereas a straight line is trivial! At our current guess $x_n$, we replace the graph of $f(x)$ by its **tangent line** at $(x_n, f(x_n))$, and take the $x$-intercept of that tangent as our next guess $x_{n+1}$. Closer to the root, the curve hugs the tangent line tightly, so $x_{n+1}$ races toward the root at astonishing speed.
 - **Intuition for related rates:** When two quantities $x(t)$ and $y(t)$ are tied together by a geometric equation $F(x, y) = 0$ (such as $x^2 + y^2 = 25$), they cannot vary independently. Differentiating both sides with respect to time $t$ turns a constraint on *positions* into a constraint on *rates* $\frac{dx}{dt}$ and $\frac{dy}{dt}$.
 

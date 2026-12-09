@@ -27,6 +27,9 @@ Lesson 14_01 showed that the curl is the circulation per unit area of a small ce
 
 ## The theorem
 
+![Green's theorem internal cancellation]({{ site.baseurl }}/img/chapter14/14_05_greens_theorem.svg)
+*In Green's theorem, counter-clockwise micro-loops cancel along shared interior edges, leaving only the boundary integral on $\partial D$.*
+
 A closed curve $C$ bounding a region $D$ is **positively oriented** if $D$ lies on the left as we walk along $C$ (for a disc: counter-clockwise).
 
 <div class="textbook-theorem" markdown="1">

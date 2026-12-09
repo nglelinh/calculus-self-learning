@@ -30,6 +30,9 @@ Consider two familiar questions that conceal two completely different notions of
 
 ## 2. Geometric and Physical Intuition
 
+![Average value vs RMS of sin(x)]({{ site.baseurl }}/img/chapter06/06_04_avg_rms_value.svg)
+*On $[0, \pi]$, $\sin x$ has mean value $\frac{2}{\pi} \approx 0.637$ and root-mean-square $\frac{1}{\sqrt{2}} \approx 0.707$.*
+
 1. **From discrete to continuous (Average value):** Partition $[a, b]$ into $n$ equal subintervals of width $\Delta x = \tfrac{b-a}{n}$ and sample $f(x_i)$. The arithmetic mean of the $n$ samples is:
    $$\frac{1}{n}\sum_{i=1}^n f(x_i) = \frac{1}{b-a}\sum_{i=1}^n f(x_i)\,\Delta x \xrightarrow{n \to \infty} \frac{1}{b-a}\int_a^b f(x)\,dx.$$
    Geometrically, $\bar f$ is the **height of a rectangle** on base $[a, b]$ that has the *same (signed) area* as the region under $y = f(x)$ — just like levelling hilltops to fill valleys until the water surface sits flat at height $\bar f$.

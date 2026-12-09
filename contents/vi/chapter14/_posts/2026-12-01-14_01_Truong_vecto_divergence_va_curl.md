@@ -33,6 +33,9 @@ Hãy tưởng tượng một dòng nước chảy trên mặt hồ hoặc gió t
 
 ## 2. Trực giác và Khám phá: Thông lượng và Lưu thông trên một ô nhỏ
 
+![Trường nguồn (div > 0) và trường xoáy (curl > 0)]({{ site.baseurl }}/img/chapter14/14_01_vector_field_div_curl.svg)
+*Trường $\mathbf{F} = (x, y)$ tỏa ra như nguồn ($\operatorname{div}\mathbf{F} = 2, \operatorname{curl} = 0$, trái); trường $\mathbf{F} = (-y, x)$ xoay tròn ($\operatorname{div} = 0, \operatorname{curl}\mathbf{F} = 2$, phải).*
+
 Xét một ô vuông nhỏ cạnh $h$ tâm $(a, b)$ trong mặt phẳng với trường $F=(P, Q)$:
 - **Thông lượng ra (Flux out):** lượng chất lỏng chảy ra qua cạnh phải xấp xỉ $P(a+\tfrac h2, b)\,h$, qua cạnh trái là $-P(a-\tfrac h2, b)\,h$; cộng lại xấp xỉ $P_x\,h^2$. Tương tự, hai cạnh trên dưới cho $Q_y\,h^2$. Do đó:
   $$\frac{\text{thông lượng ra}}{\text{diện tích ô}} \to P_x + Q_y = \operatorname{div} F \qquad (h \to 0).$$

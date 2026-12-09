@@ -39,6 +39,9 @@ Once you master this "small-element" way of thinking, you never need to memorise
 
 ## 2. Geometric Intuition: From Thin Strips to Slices, Discs, and Shells
 
+![Area between y = x and y = x^2]({{ site.baseurl }}/img/chapter06/06_01_area_volume_solids.svg)
+*The region bounded by $y = x$ and $y = x^2$ on $[0, 1]$ has area $\int_0^1 (x - x^2)\,dx = \frac{1}{6}$.*
+
 Before writing formal definitions, picture four core geometric images:
 
 1. **Plane area (vertical or horizontal strips):** Between two curves $y = f(x)$ (top) and $y = g(x)$ (bottom), a very thin vertical strip at $x$ is nearly a rectangle of height $f(x) - g(x)$ and width $dx$. If the curves are easier to express in terms of $y$ ($x = u(y)$ on the right, $x = v(y)$ on the left), rotate your perspective by $90^\circ$ and cut into horizontal strips of length $u(y) - v(y)$ and width $dy$.

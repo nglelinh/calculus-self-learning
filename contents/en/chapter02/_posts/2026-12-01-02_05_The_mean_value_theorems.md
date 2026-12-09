@@ -33,6 +33,9 @@ Intuition says no — and mathematics provides a rigorous guarantee: if position
 
 ## 2. Geometric Intuition: Chords and Parallel Tangents
 
+![Mean Value Theorem]({{ site.baseurl }}/img/chapter02/02_05_mvt_rolle.svg)
+*Mean Value Theorem: at least one point $c \in (a, b)$ has a tangent parallel to the secant chord.*
+
 Observe the geometric progression from a hilltop to a tilted chord:
 
 1. **Flat hilltop (Fermat):** If a smooth curve reaches a highest peak (local maximum) or lowest valley (local minimum) at an interior point $c$, the tangent at $c$ cannot tilt upward or downward — it must be **horizontal** ($f'(c) = 0$).

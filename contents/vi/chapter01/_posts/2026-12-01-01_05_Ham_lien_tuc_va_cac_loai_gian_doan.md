@@ -38,6 +38,9 @@ Ngược lại, hãy nhìn vào **giá biên** (giá của kWh tiếp theo): tr�
 
 ## 2. Trực giác hình học: "Không đứt gãy" và sự ăn khớp tại điểm $a$
 
+![Ba loại điểm gián đoạn]({{ site.baseurl }}/img/chapter01/01_05_discontinuities.svg)
+*Ba dạng gián đoạn thường gặp: (1) khử được, (2) bước nhảy và (3) vô cực.*
+
 Trực giác phổ thông thường ví hàm liên tục trên một khoảng như đường cong **"vẽ một nét không nhấc bút khỏi giấy"**. Hình ảnh này rất tốt cho các hàm sơ cấp thường gặp, nhưng để dùng được cho mọi hàm (kể cả những hàm dao động nhanh), ta cần liên kết nó với khái niệm giới hạn:
 
 - $\lim_{x\to a} f(x)$ là độ cao mà đồ thị **hứa hẹn** sẽ tới khi đi từ hai phía lại gần $a$.

@@ -40,6 +40,9 @@ Answering these questions requires the foundational toolkit of **functions, comp
 
 ## 2. Geometric intuition: The transformation machine and the two line tests
 
+![Graph transformations f(x), f(x-2), and 2f(x)]({{ site.baseurl }}/img/chapter00/00_02_function_transforms.svg)
+*Horizontal shift $y = f(x - 2)$ (red) and vertical stretch $y = 2f(x)$ (green) of $f(x) = x^2$.*
+
 Picture a function $f$ as a **processing machine**: feed in an input $x$ (from the domain $D$), and the machine outputs a **unique** value $f(x)$.
 - **Vertical Line Test:** In the $xy$-plane, a curve is the graph of a function $y = f(x)$ if and only if every vertical line $x = x_0$ intersects the curve at **most once** (because one input $x_0$ cannot yield two different outputs). For instance, the circle $x^2+y^2=1$ is not the graph of a function $y=f(x)$, since the line $x=0$ intersects it at two points, $(0, 1)$ and $(0, -1)$.
 - **Composition as machines in series:** The composition $f \circ g$ sends $x$ through machine $g$ first to produce $u = g(x)$, and then feeds $u$ into machine $f$ to produce $f(g(x))$. Reversing the two machines to $g \circ f$ generally gives a completely different result (just as putting on socks then shoes differs from putting on shoes then socks!).

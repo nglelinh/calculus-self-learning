@@ -41,6 +41,9 @@ Instead of testing hundreds of values of $t$, the derivative $C'(t)$ tells us pr
 
 ## 2. Geometric Intuition: Tangent Slopes, Peaks, and Valleys
 
+![Monotonicity and local extrema of x^3 - 3x]({{ site.baseurl }}/img/chapter03/03_01_monotonicity_extrema.svg)
+*The sign of $f'(x)$ determines increasing ($f'>0$), decreasing ($f'<0$), and local extrema of $f(x) = x^3 - 3x$.*
+
 Before stating the theorems, observe the visual relationship between the shape of the graph $y = f(x)$ and the tangent slope $f'(x)$:
 
 1. **Upward vs. downward tangents:** If $f'(x) > 0$ on an interval, the tangent line tilts upward to the right, so the graph rises ($f$ increases). Conversely, $f'(x) < 0$ tilts the tangent downward, so the graph falls ($f$ decreases).

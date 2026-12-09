@@ -33,6 +33,9 @@ Câu hỏi đặt ra là: **có quy tắc nào cho ta biết ngay độ nhạy c
 
 ## 2. Trực giác hình học: Đường thẳng tiếp tuyến và độ cong
 
+![Xấp xỉ tuyến tính L(x) quanh x = a]({{ site.baseurl }}/img/chapter02/02_04_linear_approx.svg)
+*Đường tiếp tuyến $L(x) = f(a) + f'(a)(x-a)$ xấp xỉ $f(x)$ gần $a$ với sai số tỷ lệ với $(\Delta x)^2$.*
+
 1. **Xấp xỉ tuyến tính (Vi phân) — Phóng đại đường cong:** Khi phóng đại thật lớn đồ thị hàm khả vi $y = f(x)$ quanh điểm $(a, f(a))$, đường cong trông gần như trùng khít với đường tiếp tuyến:
    $$L(x) = f(a) + f'(a)(x - a).$$
    Độ cao của tiếp tuyến thay đổi một lượng $dy = f'(a)\,h$ (gọi là **vi phân**), trong khi độ cao thật của đường cong thay đổi $\Delta y = f(a+h) - f(a)$.

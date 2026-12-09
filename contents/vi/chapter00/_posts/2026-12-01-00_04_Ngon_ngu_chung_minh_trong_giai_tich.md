@@ -36,6 +36,9 @@ Trong kỹ thuật điều khiển, một bản đặc tả ổn định hệ th
 
 ## 2. Trực giác trò chơi hai người: Lượng từ và thứ tự lượng từ
 
+![Trò chơi hai người minh họa thứ tự lượng từ]({{ site.baseurl }}/img/chapter00/00_04_quantifier_game.svg)
+*Sự khác biệt quyết định của thứ tự lượng từ: $\forall\varepsilon > 0, \exists\delta > 0$ (chọn $\delta$ phụ thuộc $\varepsilon$) so với $\exists\delta > 0, \forall\varepsilon > 0$ ($\delta$ cố định).*
+
 Cách trực quan nhất để hiểu một câu nhiều lượng từ là tưởng tượng một **trò chơi thách đấu hai người** giữa **Đối thủ** (người chọn $\forall$) và **Bạn** (người chọn $\exists$):
 - Mệnh đề $\forall x\ \exists y:\ y > x$ nghĩa là: Đối thủ đưa ra một số $x$ bất kỳ trước, rồi Bạn chọn $y$ sau sao cho $y > x$. Bạn **luôn thắng** vì chỉ cần đợi Đối thủ ra $x$ rồi chọn $y = x + 1$ ($y$ được phép phụ thuộc vào $x$).
 - Mệnh đề $\exists y\ \forall x:\ y > x$ nghĩa là: Bạn phải chốt một số $y$ *cố định trước*, rồi Đối thủ mới chọn $x$ để phá. Bạn **luôn thua** vì Đối thủ chỉ việc chọn $x = y + 1$.

@@ -27,6 +27,9 @@ Partial derivatives only give rates of change along the two axes. A hiker wants 
 
 ## Directional derivatives and the gradient
 
+![Gradient orthogonal to level curves]({{ site.baseurl }}/img/chapter11/11_02_gradient_orthogonal_contours.svg)
+*The gradient $\nabla f$ is perpendicular to the level curve and points in the direction of steepest ascent.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** For a unit vector $u$, the **directional derivative** of $f$ at $a$ in the direction $u$ is
 

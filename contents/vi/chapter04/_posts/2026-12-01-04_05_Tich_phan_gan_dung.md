@@ -47,6 +47,9 @@ Trong thực hành khoa học và kỹ thuật, điều này xảy ra rất thư
 
 ## 2. Trực giác hình học: Xấp xỉ diện tích dưới đường cong
 
+![Quy tắc hình thang và quy tắc Simpson]({{ site.baseurl }}/img/chapter04/04_05_trapezoid_simpson.svg)
+*Xấp xỉ tích phân bằng dây cung tuyến tính (quy tắc hình thang) so với cung parabol bậc hai (quy tắc Simpson).*
+
 Thay vì học rời rạc ba công thức, hãy đặt một câu hỏi chung: **Làm thế nào tính diện tích dưới đồ thị $y = f(x)$ trên $[a, b]$ khi không biết nguyên hàm?**
 
 Chia $[a, b]$ thành $n$ đoạn bằng nhau có độ dài $h = \dfrac{b-a}{n}$, với các điểm chia $x_i = a + ih$ và giá trị $y_i = f(x_i)$ ($i = 0, 1, \dots, n$). Ta đi qua bốn ý tưởng cải tiến dần:

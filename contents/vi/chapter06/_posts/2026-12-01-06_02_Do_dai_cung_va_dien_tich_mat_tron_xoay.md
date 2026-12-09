@@ -29,6 +29,9 @@ Với đoạn thẳng nối $(x_1, y_1)$ và $(x_2, y_2)$, định lý Pythagora
 
 ## 2. Trực giác hình học và "Cái bẫy bậc thang"
 
+![Xấp xỉ độ dài cung bằng đường gấp khúc]({{ site.baseurl }}/img/chapter06/06_02_arc_length_polyline.svg)
+*Đường gấp khúc nội tiếp chia cung $y = \sin x$ thành các đoạn nhỏ $\Delta s_i = \sqrt{(\Delta x_i)^2 + (\Delta y_i)^2}$.*
+
 Chia đoạn $[a, b]$ thành $n$ phần bởi $x_0 < x_1 < \dots < x_n$. Trên mỗi đoạn nhỏ $[x_{i-1}, x_i]$, ta nối hai điểm $(x_{i-1}, f(x_{i-1}))$ và $(x_i, f(x_i))$ bằng một đoạn thẳng. Đoạn thẳng đó là cạnh huyền của tam giác vuông có hai cạnh góc vuông $\Delta x_i$ và $\Delta y_i$:
 
 $$\Delta s_i = \sqrt{\Delta x_i^2 + \Delta y_i^2}.$$

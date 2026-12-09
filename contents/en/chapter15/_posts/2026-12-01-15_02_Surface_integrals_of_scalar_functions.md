@@ -26,6 +26,9 @@ The arc-length line integral (lesson 14_02) adds up a quantity along a wire. The
 
 ## Definition
 
+![Scalar surface integral over patches dS]({{ site.baseurl }}/img/chapter15/15_02_surface_integral_scalar.svg)
+*Each curved surface patch $dS = \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert\,du\,dv$ is weighted by $f$ and summed over $S$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** Let $S$ be a smooth surface parametrised by $r:D\to\mathbb R^3$ and $f$ continuous on $S$:
 

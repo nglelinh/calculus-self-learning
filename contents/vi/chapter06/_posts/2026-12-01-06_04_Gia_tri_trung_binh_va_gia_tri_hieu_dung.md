@@ -30,6 +30,9 @@ Hãy xét hai câu hỏi quen thuộc nhưng ẩn chứa hai khái niệm trung 
 
 ## 2. Trực giác hình học và vật lý
 
+![Giá trị trung bình và giá trị hiệu dụng RMS trên sin x]({{ site.baseurl }}/img/chapter06/06_04_avg_rms_value.svg)
+*Trên $[0, \pi]$, giá trị trung bình của $\sin x$ là $\frac{2}{\pi} \approx 0{,}637$ còn giá trị hiệu dụng $\text{RMS} = \frac{1}{\sqrt{2}} \approx 0{,}707$.*
+
 1. **Chuyển từ rời rạc sang liên tục (Giá trị trung bình):** Chia $[a, b]$ thành $n$ khoảng đều nhau $\Delta x = \tfrac{b-a}{n}$ và lấy mẫu $f(x_i)$. Trung bình cộng của $n$ mẫu là:
    $$\frac{1}{n}\sum_{i=1}^n f(x_i) = \frac{1}{b-a}\sum_{i=1}^n f(x_i)\,\Delta x \xrightarrow{n \to \infty} \frac{1}{b-a}\int_a^b f(x)\,dx.$$
    Về mặt hình học, $\bar f$ chính là **chiều cao của một hình chữ nhật** có đáy $[a, b]$ và có *cùng diện tích (có dấu)* với miền nằm dưới đồ thị $y = f(x)$ — giống như ta san phẳng các đỉnh đồi để lấp đầy các thung lũng cho đến khi mặt nước nằm ngang ở độ cao $\bar f$.

@@ -37,6 +37,9 @@ Giải pháp của giải tích là chiến lược **"chia để trị"**:
 
 ## 2. Trực giác hình học và cơ chế bên trong các quy tắc
 
+![Quy tắc dây chuyền như hai tầng khuếch đại tốc độ]({{ site.baseurl }}/img/chapter02/02_02_chain_rule_gears.svg)
+*Quy tắc dây chuyền: thay đổi nhỏ $\Delta x$ được khuếch đại qua hai tầng liên tiếp với hệ số $g'(x)$ rồi $f'(u)$.*
+
 Trước khi viết công thức, hãy hình dung bản chất của hai quy tắc dễ gây nhầm lẫn nhất:
 
 1. **Quy tắc tích — Diện tích hình chữ nhật nở ra:** Xét hình chữ nhật có hai cạnh thay đổi theo thời gian là $f(x)$ và $g(x)$, diện tích $S = f(x)g(x)$. Khi $x$ tăng một lượng nhỏ $dx$, cạnh $f$ tăng $df$ và cạnh $g$ tăng $dg$. Diện tích tăng thêm gồm ba mảnh:

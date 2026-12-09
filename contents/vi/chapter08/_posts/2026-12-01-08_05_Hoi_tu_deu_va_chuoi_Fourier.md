@@ -39,6 +39,9 @@ Tại sao $\lim \int f_n \ne \int \lim f_n$? Bởi vì đỉnh của $f_n$ cao t
 
 ## 2. Trực giác hình học: "Cái ống" bề rộng $2\varepsilon$
 
+![Chuỗi Fourier của sóng vuông và hiện tượng Gibbs]({{ site.baseurl }}/img/chapter08/08_05_fourier_gibbs.svg)
+*Tổng riêng Fourier xấp xỉ sóng vuông xuất hiện vọt lố $\approx 9\%$ (hiện tượng Gibbs) ngay sát điểm nhảy gián đoạn.*
+
 Để phân biệt hai kiểu hội tụ của dãy hàm $f_n$ trên tập $I$, hãy hình dung đồ thị của hàm giới hạn $f$:
 - **Hội tụ từng điểm:** Bạn đứng tại từng hoành độ $x$ riêng lẻ và đợi $f_n(x)$ tiến sát $f(x)$. Nhưng ở chỗ này $f_n$ đã sát, ở chỗ khác $f_n$ vẫn có thể vọt lên thành cái gai khổng lồ miễn là gai đó chạy đi chỗ khác khi $n$ tăng.
 - **Hội tụ đều:** Bạn vẽ một **"cái ống"** bề rộng $2\varepsilon$ bao quanh toàn bộ đồ thị $y = f(x)$ (từ $f(x)-\varepsilon$ đến $f(x)+\varepsilon$). Kể từ một chỉ số $N$ nào đó trở đi, **toàn bộ đồ thị của $f_n$ cùng một lúc** phải chui gọn vào bên trong cái ống đó trên khắp tập $I$!

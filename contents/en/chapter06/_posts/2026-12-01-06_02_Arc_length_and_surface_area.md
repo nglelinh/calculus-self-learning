@@ -29,6 +29,9 @@ For a straight segment connecting $(x_1, y_1)$ and $(x_2, y_2)$, Pythagoras' the
 
 ## 2. Geometric Intuition and the "Staircase Trap"
 
+![Arc length approximation by inscribed polyline]({{ site.baseurl }}/img/chapter06/06_02_arc_length_polyline.svg)
+*An inscribed polygonal path approximates the arc length of $y = \sin x$ via $\Delta s_i = \sqrt{(\Delta x_i)^2 + (\Delta y_i)^2}$.*
+
 Partition $[a, b]$ into $n$ subintervals by $x_0 < x_1 < \dots < x_n$. On each subinterval $[x_{i-1}, x_i]$, connect $(x_{i-1}, f(x_{i-1}))$ and $(x_i, f(x_i))$ with a straight segment. That segment is the hypotenuse of a right triangle with legs $\Delta x_i$ and $\Delta y_i$:
 
 $$\Delta s_i = \sqrt{\Delta x_i^2 + \Delta y_i^2}.$$

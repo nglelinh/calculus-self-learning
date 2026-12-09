@@ -44,6 +44,9 @@ Và sang các bài sau, ngay cả khái niệm tổng vô hạn (chuỗi số) c
 
 ## 2. Trực giác hình học: Ống $\varepsilon$ và cuộc chơi "thách thức – đáp trả"
 
+![Dãy đơn điệu tăng và bị chặn trên hội tụ về L]({{ site.baseurl }}/img/chapter07/07_01_monotone_bounded_seq.svg)
+*Dãy số tăng $a_n$ bị chặn trên bởi $L = \sup\{a_n\}$ buộc phải tiến vào mọi dải $\varepsilon$ quanh $L$.*
+
 Hãy hình dung các số hạng $a_1, a_2, a_3, \dots$ là các điểm nhảy trên trục số thực, còn $L$ là điểm đích.
 
 Nói $a_n \to L$ **không** có nghĩa là $a_n$ phải chạm tới $L$, cũng **không** có nghĩa là mọi số hạng đều gần $L$. Ý tưởng chính xác là một cuộc chơi giữa hai người:

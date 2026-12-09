@@ -39,6 +39,9 @@ That tool is **L'Hôpital's Rule**.
 
 ## 2. Geometric Intuition: Zooming In Around an Intersection
 
+![L'Hôpital intuition via local linearity]({{ site.baseurl }}/img/chapter02/02_06_lhopital_zoom.svg)
+*Near a common root $a$ ($f(a)=g(a)=0$), both curves behave like $f'(a)(x-a)$ and $g'(a)(x-a)$.*
+
 Suppose $f(a) = g(a) = 0$ and both functions are differentiable at $a$ with $g'(a) \ne 0$. Near $x = a$, both curves cross the horizontal axis at $a$. If we **zoom in** tightly around $a$, by linear approximation (lesson 02_04) each curve looks just like its tangent line:
 
 $$f(x) \approx f'(a)(x - a), \qquad g(x) \approx g'(a)(x - a).$$

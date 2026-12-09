@@ -39,6 +39,9 @@ Answering these three questions means mastering the three pillars of this openin
 
 ## 2. Geometric intuition: Absolute value as distance on the number line
 
+![Distance abs(x - a) < delta and supremum/infimum]({{ site.baseurl }}/img/chapter00/00_01_abs_inequality_sup.svg)
+*Distance $\lvert x - a\rvert < \delta$ on the real line (top) and $\inf S = 1$, $\sup S = 3 \notin S$ for $S = [1, 3)$ (bottom).*
+
 The set $\mathbb{R}$ of real numbers consists of the rationals ($\tfrac{1}{2}$, $-3$, $0.75$) and the irrationals ($\sqrt{2}$, $\pi$, $e$), pictured as all points filling a continuous straight line (the number line). On $\mathbb{R}$ we have two fundamental order rules:
 - if $a<b$ then $a+c<b+c$ for all $c\in\mathbb{R}$ (shifting the number line preserves order);
 - if $a<b$ and $c>0$ then $ac<bc$; if $c<0$ then $ac>bc$ (multiplying by a negative number flips the number line and reverses the inequality).

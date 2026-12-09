@@ -41,6 +41,9 @@ Cả $y = w$ và $u(w) = \ln w$ đều là hàm tăng ($u' > 0$). Điều làm n
 
 ## 2. Trực giác hình học: Dây cung, tiếp tuyến và độ cong
 
+![Hàm lồi, dây cung và điểm uốn]({{ site.baseurl }}/img/chapter03/03_02_convexity_jensen.svg)
+*Hàm lồi ($f'' > 0$) luôn nằm dưới dây cung nối hai điểm trên đồ thị (bất đẳng thức Jensen) và đổi chiều uốn tại $f'' = 0$.*
+
 Hãy quan sát hai cách cong của một đồ thị trên khoảng $I$:
 
 1. **Tốc độ thay đổi của độ dốc:** Với $f(x) = x^2$ hay $e^x$, càng đi sang phải, tiếp tuyến càng dốc lên ($f'$ tăng, tức $f'' \ge 0$) — đồ thị uốn lên như một cái bát ngửa. Ngược lại, với $\ln x$ hay $\sqrt{x}$, độ dốc giảm dần ($f'$ giảm, tức $f'' \le 0$) — đồ thị uốn xuống như một mái vòm.

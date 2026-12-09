@@ -32,6 +32,9 @@ Trong nhiều bài toán thực tế, khoảng tích phân hoặc giá trị hà
 
 ## 2. Trực giác hình học: Chiếc đuôi mảnh và ống khói hẹp
 
+![Tích phân suy rộng 1/x^2 hội tụ và 1/x phân kỳ]({{ site.baseurl }}/img/chapter05/05_05_improper_integral.svg)
+*Trên $[1, \infty)$, diện tích dưới $1/x^2$ (xanh) hội tụ về $1$, trong khi $1/x$ (đỏ) suy giảm quá chậm nên phân kỳ ra $\infty$.*
+
 Hãy hình dung hai cách một miền hình học có thể "vươn tới vô cùng" nhưng vẫn chứa diện tích hữu hạn:
 
 1. **Chiếc đuôi kéo dài vô tận (Loại 1, miền $[1, \infty)$):** Diện tích dưới đường cong $y = \dfrac{1}{x^p}$ từ $1$ đến $\infty$ kéo dài mãi sang phải. Nếu đường cong ép sát trục hoành **đủ nhanh** ($p > 1$, ví dụ $1/x^2$), phần diện tích tăng thêm ở phía xa co nhỏ lại nhanh đến mức tổng cộng lại vẫn hữu hạn. Ngược lại, nếu ép quá chậm ($p \le 1$, như $1/x$), diện tích cứ tích tụ mãi và vượt mọi giới hạn.

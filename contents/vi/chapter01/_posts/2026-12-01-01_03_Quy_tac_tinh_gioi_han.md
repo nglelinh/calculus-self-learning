@@ -38,6 +38,9 @@ Ta cần một bộ "quy tắc đại số" để tách biểu thức lớn thà
 
 ## 2. Trực giác hình học và ý tưởng cốt lõi
 
+![Định lý kẹp cho x^2 sin(1/x)]({{ site.baseurl }}/img/chapter01/01_03_squeeze_theorem.svg)
+*Đồ thị $f(x) = x^2\sin(1/x)$ bị kẹp giữa $-x^2$ và $x^2$, nên buộc phải hội tụ về $0$ khi $x \to 0$.*
+
 1. **Đại số giới hạn:** Nếu khi $x \to a$, đại lượng $f(x)$ tiến sát $L$ và $g(x)$ tiến sát $M$, thì tổng $f(x)+g(x)$ đương nhiên tiến sát $L+M$, tích tiến sát $LM$, và thương tiến sát $L/M$ (miễn là mẫu không tiến về $0$).
 2. **Trực giác "kẹp" (Squeeze):** Giả sử bạn luôn đi giữa hai người bạn $g(x)$ và $h(x)$ ($g(x) \le f(x) \le h(x)$). Nếu cả hai người bạn cùng bước qua một cánh cửa duy nhất có độ cao $L$, bạn không còn lựa chọn nào khác ngoài việc đi qua đúng độ cao $L$ — kể cả khi trên đường đi bạn liên tục nhảy nhót dao động qua lại giữa hai người bạn!
 3. **Một phía và vô cực:** Khi đồ thị bị đứt gãy tại $x = a$, ta xét riêng nhánh trái ($x \to a^-$) và nhánh phải ($x \to a^+$). Khi $x \to \pm\infty$, đồ thị ép sát một đường nằm ngang $y = L$ gọi là **tiệm cận ngang**; khi $f(x) \to \pm\infty$ quanh $x = a$, đồ thị dựng đứng áp sát bức tường $x = a$ gọi là **tiệm cận đứng**.

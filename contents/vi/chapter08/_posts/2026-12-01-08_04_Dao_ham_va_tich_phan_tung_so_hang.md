@@ -37,6 +37,9 @@ thì từng số hạng chỉ là lũy thừa $x^{2n}$—thứ mà ta lấy tíc
 
 ## 2. Trực giác: Chuỗi lũy thừa hành xử như đa thức khổng lồ bên trong $(a-R, a+R)$
 
+![Tích phân từng số hạng cho chuỗi arctan x]({{ site.baseurl }}/img/chapter08/08_04_term_by_term_ops.svg)
+*Tích phân từng số hạng chuỗi hình học $\frac{1}{1+t^2}$ cho khai triển $\arctan x = x - \frac{x^3}{3} + \frac{x^5}{5} - \cdots$.*
+
 Với một đa thức $P(x) = \sum_{n=0}^N c_n (x-a)^n$, ta mặc nhiên:
 - Lấy đạo hàm từng số hạng: $P'(x) = \sum_{n=1}^N n c_n (x-a)^{n-1}$.
 - Lấy tích phân từng số hạng: $\int_a^x P(t)\,dt = \sum_{n=0}^N \frac{c_n}{n+1}(x-a)^{n+1}$.

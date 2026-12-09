@@ -36,6 +36,9 @@ In control engineering, a system stability specification has the exact same stru
 
 ## 2. Two-player game intuition: Quantifiers and their order
 
+![Two-player quantifier game]({{ site.baseurl }}/img/chapter00/00_04_quantifier_game.svg)
+*Quantifier order matters: $\forall\varepsilon > 0, \exists\delta > 0$ ($\delta$ depends on $\varepsilon$) versus $\exists\delta > 0, \forall\varepsilon > 0$ (fixed $\delta$).*
+
 The most intuitive way to understand a multi-quantifier statement is to imagine a **two-player challenge game** between an **Adversary** (who picks $\forall$) and **You** (who picks $\exists$):
 - The statement $\forall x\ \exists y:\ y > x$ means: the Adversary chooses any number $x$ first, and then You choose $y$ so that $y > x$. You **always win** because you can wait for the Adversary's $x$ and pick $y = x + 1$ ($y$ is allowed to depend on $x$).
 - The statement $\exists y\ \forall x:\ y > x$ means: You must lock in a *fixed* number $y$ *first*, and then the Adversary chooses $x$ to beat it. You **always lose** because the Adversary simply picks $x = y + 1$.

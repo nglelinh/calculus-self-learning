@@ -27,6 +27,9 @@ The second derivative of a function of one variable measures curvature and class
 
 ## Second partial derivatives
 
+![Schwarz's theorem: f_xy = f_yx]({{ site.baseurl }}/img/chapter10/10_05_schwarz_symmetry.svg)
+*Symmetry of mixed partials $f_{xy} = f_{yx}$ reflects matching second differences around an infinitesimal rectangle.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** Take partial derivatives of the partial derivatives:
 

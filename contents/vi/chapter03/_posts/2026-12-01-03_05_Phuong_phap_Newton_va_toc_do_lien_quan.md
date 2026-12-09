@@ -32,6 +32,9 @@ Cả hai bài toán đều quy về việc thay thế một quan hệ cong phứ
 
 ## 2. Trực giác hình học: Tiếp tuyến thay đường cong & Ràng buộc chuyển động
 
+![Phương pháp Newton hội tụ về căn bậc hai của 2]({{ site.baseurl }}/img/chapter03/03_05_newtons_method.svg)
+*Phương pháp Newton xuất phát từ $x_0 = 2$ lần theo giao điểm của các tiếp tuyến trên $y = x^2 - 2$ để hội tụ nhanh về $\sqrt{2}$.*
+
 - **Trực giác của phương pháp Newton:** Đường cong $y = f(x)$ khó giải trực tiếp, nhưng đường thẳng thì giải ngay được! Tại điểm đoán hiện tại $x_n$, ta thay đồ thị $f(x)$ bằng **đường tiếp tuyến** tại $(x_n, f(x_n))$, rồi tìm giao điểm của tiếp tuyến đó với trục hoành làm điểm đoán mới $x_{n+1}$. Càng gần nghiệm, đường cong càng giống tiếp tuyến, nên $x_{n+1}$ lao về nghiệm với tốc độ chóng mặt.
 - **Trực giác của tốc độ liên quan:** Khi hai đại lượng $x(t)$ và $y(t)$ bị "buộc" vào nhau bởi một phương trình hình học $F(x, y) = 0$ (như $x^2 + y^2 = 25$), chúng không thể biến thiên độc lập. Đạo hàm hai vế theo thời gian $t$ sẽ biến ràng buộc về *vị trí* thành ràng buộc về *tốc độ* $\frac{dx}{dt}$ và $\frac{dy}{dt}$.
 

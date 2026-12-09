@@ -33,6 +33,9 @@ Làm thế nào tính $\dfrac{dy}{dx}$ trong cả ba tình huống này? Câu tr
 
 ## 2. Trực giác hình học trước công thức
 
+![Đạo hàm hàm ngược qua đối xứng y = x]({{ site.baseurl }}/img/chapter02/02_03_inverse_implicit.svg)
+*Đồ thị $f^{-1}$ là ảnh đối xứng của $f$ qua $y = x$, nên hệ số góc tiếp tuyến tại $(y_0, x_0)$ bằng nghịch đảo $1/f'(x_0)$.*
+
 Hãy nhìn bức tranh hình học của cả ba trường hợp:
 
 1. **Hàm ngược — Lật qua đường chéo $y = x$:** Đồ thị của $f^{-1}$ là ảnh đối xứng của đồ thị $f$ qua đường thẳng $y = x$. Khi lật qua $y = x$, hoành độ và tung độ đổi chỗ cho nhau ($\Delta x \leftrightarrow \Delta y$). Vì thế độ dốc của tiếp tuyến mới là $\dfrac{\Delta x}{\Delta y} = \dfrac{1}{\Delta y / \Delta x}$ — tức **nghịch đảo** độ dốc cũ! Tiếp tuyến càng dốc đứng ở $f$ thì càng thoải ở $f^{-1}$, và tiếp tuyến nằm ngang ở $f$ ($f'(x) = 0$) biến thành tiếp tuyến thẳng đứng ở $f^{-1}$.

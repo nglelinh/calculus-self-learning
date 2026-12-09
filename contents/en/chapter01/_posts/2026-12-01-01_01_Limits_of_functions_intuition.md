@@ -51,6 +51,9 @@ This is why the **limit of a function** was created.
 
 ## 2. Geometric intuition: "Holes" on a graph and the neighborhood view
 
+![Limit at a removable hole]({{ site.baseurl }}/img/chapter01/01_01_limit_hole.svg)
+*The function $f(x) = \frac{x^2-1}{x-1}$ has a hole at $(1, 2)$, yet approaches $L = 2$ from both sides.*
+
 Before introducing formal notation, picture the graph of $y = f(x)$ as a road on the coordinate plane.
 
 Imagine walking along the graph from both the left ($x < a$) and the right ($x > a$) toward the horizontal position $x = a$. The limit $\lim_{x\to a} f(x) = L$ answers a single question: **"As you step arbitrarily close to $x = a$, what height $y$ are you heading toward?"**

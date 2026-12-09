@@ -27,6 +27,9 @@ Real regions are rarely rectangles: a triangular plate, the region between two c
 
 ## Type I and type II regions
 
+![Double integral over Type-I region]({{ site.baseurl }}/img/chapter13/13_02_general_region_slicing.svg)
+*On a Type-I region, inner integration runs vertically from $y = g_1(x)$ to $y = g_2(x)$ while $x$ spans $[a, b]$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A **type I** region is $D=\lbrace a\le x\le b,\ g_1(x)\le y\le g_2(x)\rbrace$. A **type II** region is $D=\lbrace c\le y\le d,\ h_1(y)\le x\le h_2(y)\rbrace$. For $f$ defined on $D$, set $\iint_Df\,dA=\iint_R\tilde f\,dA$, where $R\supset D$ is a rectangle and $\tilde f$ equals $f$ on $D$ and 0 outside $D$.
 </div>

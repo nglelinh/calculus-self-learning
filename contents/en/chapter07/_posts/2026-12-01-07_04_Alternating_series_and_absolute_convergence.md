@@ -35,6 +35,9 @@ Two core questions arise:
 
 ## 2. Geometric intuition: A shrinking pendulum on the number line
 
+![Alternating harmonic partial sums]({{ site.baseurl }}/img/chapter07/07_04_alternating_series.svg)
+*Partial sums $S_n$ of $1 - \frac{1}{2} + \frac{1}{3} - \cdots$ oscillate inward around $\ln 2 \approx 0.693$.*
+
 Imagine standing at $0$ on the real number line and taking steps according to the alternating series $b_1 - b_2 + b_3 - b_4 + \cdots$ (with $b_n > 0$ decreasing to $0$):
 - Step 1: Move right by $b_1$ to $S_1 = b_1$.
 - Step 2: Step back left by $b_2 < b_1$, so $S_2 = b_1 - b_2$ stays to the right of $0$ ($0 < S_2 < S_1$).

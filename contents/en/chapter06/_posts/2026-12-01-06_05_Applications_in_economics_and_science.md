@@ -33,6 +33,9 @@ At first glance, economics, finance, and medicine seem unrelated. Yet all three 
 
 ## 2. Economic and Physical Intuition
 
+![Consumer and producer surplus]({{ site.baseurl }}/img/chapter06/06_05_consumer_producer_surplus.svg)
+*At equilibrium $(Q^*, P^*)$, the blue area is Consumer Surplus ($\text{CS}$) and the green area is Producer Surplus ($\text{PS}$).*
+
 1. **Surplus on supply and demand curves:** The demand curve $p = D(q)$ gives the maximum price buyers will pay for the $q$-th unit; the supply curve $p = S(q)$ gives the minimum price sellers will accept. For each small quantity $dq$ traded at the market price $p^*$, buyers save $\bigl(D(q) - p^*\bigr)\,dq$ and sellers gain extra profit $\bigl(p^* - S(q)\bigr)\,dq$. Summing from $0$ to the equilibrium quantity $q^*$ gives the areas of the two regions between the demand/supply curves and the horizontal price line $p = p^*$.
 2. **Cash flows and continuous discounting:** A small payment $R(t)\,dt$ received at time $t$ does not have the same value as cash today because money earns exponential interest. To discount it back to $t = 0$, multiply by $e^{-rt}$; to compound it forward to the horizon $T$, multiply by $e^{r(T-t)}$.
 3. **Fluid flow across a circular cross-section:** Blood flowing through a vessel experiences friction against the wall, so its velocity is $0$ at the wall and fastest at the centre. Partition the circular cross-section of radius $R$ into infinitely many **concentric rings** of radius $r$ and width $dr$, each having area $2\pi r\,dr$. On each thin ring, the velocity $v(r)$ is nearly constant, so the flow through the ring is $v(r)\cdot 2\pi r\,dr$.

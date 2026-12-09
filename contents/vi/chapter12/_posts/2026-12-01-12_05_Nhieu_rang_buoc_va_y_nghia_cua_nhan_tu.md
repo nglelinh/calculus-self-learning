@@ -31,6 +31,9 @@ Giả sử bạn quản lý một nhà máy đang tối đa hóa lợi nhuận $
 
 ## 2. Trực giác và Mở rộng cho hai ràng buộc
 
+![Điều kiện Lagrange với nhiều ràng buộc]({{ site.baseurl }}/img/chapter12/12_05_multiple_constraints.svg)
+*Với hai ràng buộc $g_1 = 0, g_2 = 0$, tại điểm tối ưu vector $\nabla f$ phải nằm trong không gian sinh bởi $\nabla g_1$ và $\nabla g_2$: $\nabla f = \lambda_1\nabla g_1 + \lambda_2\nabla g_2$.*
+
 Trong $\mathbb{R}^3$, một ràng buộc $g(x,y,z) = c_1$ xác định một **mặt**; hai ràng buộc $g = c_1$ và $h = c_2$ giao nhau tạo thành một **đường cong** $r(t)$. Tại điểm cực trị trên đường cong đó, vector tiếp tuyến $T = r'(0)$ phải vuông góc đồng thời với $\nabla f$, $\nabla g$ và $\nabla h$. Mà trong $\mathbb{R}^3$, tập mọi vector vuông góc với $T$ tạo thành một mặt phẳng do $\nabla g$ và $\nabla h$ sinh ra (nếu chúng không cùng phương), nên $\nabla f$ phải là tổ hợp tuyến tính của $\nabla g$ và $\nabla h$:
 
 <div class="textbook-theorem" markdown="1">

@@ -26,6 +26,9 @@ Most optimisation problems have constraints: maximise utility within a budget, m
 
 ## Lagrange's theorem
 
+![Lagrange multipliers: tangent contours]({{ site.baseurl }}/img/chapter12/12_03_lagrange_tangent_contours.svg)
+*At a constrained extremum, a level curve of $f$ is tangent to $g = k$, giving parallel gradients $\nabla f = \lambda \nabla g$.*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** Suppose $f$ and $g$ have continuous partial derivatives, $f$ has a local extremum on the set $\lbrace g=c\rbrace$ at $a$, and $\nabla g(a)\ne0$. Then there is a number $\lambda$ (the Lagrange multiplier) such that
 

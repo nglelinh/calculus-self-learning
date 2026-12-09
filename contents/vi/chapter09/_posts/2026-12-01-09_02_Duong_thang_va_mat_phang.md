@@ -34,6 +34,9 @@ Hãy xét tình huống trong **đồ họa máy tính (ray tracing)**: một ca
 
 ## 2. Trực giác hình học: Chỉ phương và Pháp tuyến
 
+![Mặt phẳng xác định bởi điểm P0 và vector pháp tuyến n]({{ site.baseurl }}/img/chapter09/09_02_lines_planes.svg)
+*Mặt phẳng đi qua $P_0$ nhận vector pháp tuyến $\mathbf{n}$ gồm mọi điểm $P$ sao cho $\mathbf{n}\cdot(P - P_0) = 0$.*
+
 **Đường thẳng ($1$ bậc tự do):** Một đường thẳng hoàn toàn được xác định nếu biết *nơi xuất phát* $P_0$ và *hướng đi* $\mathbf{d} \ne \mathbf{0}$. Hãy hình dung một hạt xuất phát tại $P_0$ ở thời điểm $t = 0$ và chuyển động thẳng đều với vận tốc $\mathbf{d}$: tại thời điểm $t$, vị trí của hạt là $\mathbf{r}_0 + t\mathbf{d}$.
 
 **Mặt phẳng ($2$ bậc tự do):** Ta có thể mô tả mặt phẳng bằng $P_0$ và *hai* vector chỉ phương không cùng phương nằm trên nó. Tuy nhiên, có một cách gọn hơn nhiều: thay vì chỉ ra hai hướng nằm *trong* mặt phẳng, ta chỉ ra **một hướng duy nhất vuông góc** với mặt phẳng đó—gọi là **vector pháp tuyến** $\mathbf{n} \ne \mathbf{0}$. Một điểm $P$ nằm trên mặt phẳng khi và chỉ khi mũi tên nối từ $P_0$ đến $P$ vuông góc với $\mathbf{n}$.

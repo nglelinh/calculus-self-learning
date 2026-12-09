@@ -39,6 +39,9 @@ Trả lời ba câu hỏi này chính là nắm được ba trụ cột của b�
 
 ## 2. Trực giác hình học: Trị tuyệt đối là khoảng cách trên trục số
 
+![Khoảng cách trị tuyệt đối x - a nhỏ hơn delta và cận trên đúng sup S]({{ site.baseurl }}/img/chapter00/00_01_abs_inequality_sup.svg)
+*Khoảng cách $\lvert x - a\rvert < \delta$ trên trục số (trên) và minh họa $\inf S = 1$, $\sup S = 3 \notin S$ cho $S = [1, 3)$ (dưới).*
+
 Tập số thực $\mathbb{R}$ gồm các số hữu tỉ ($\tfrac{1}{2}$, $-3$, $0{,}75$) và vô tỉ ($\sqrt{2}$, $\pi$, $e$), được hình dung như toàn bộ các điểm lấp đầy một đường thẳng liên tục (trục số). Trên $\mathbb{R}$ có hai quy tắc thứ tự cơ bản:
 - nếu $a<b$ thì $a+c<b+c$ với mọi $c\in\mathbb{R}$ (tịnh tiến trục số giữ nguyên thứ tự);
 - nếu $a<b$ và $c>0$ thì $ac<bc$; nếu $c<0$ thì $ac>bc$ (nhân số âm làm lật ngược trục số nên đổi chiều bất đẳng thức).

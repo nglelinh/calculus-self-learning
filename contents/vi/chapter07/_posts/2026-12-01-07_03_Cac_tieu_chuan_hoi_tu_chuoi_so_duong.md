@@ -36,6 +36,9 @@ Với chuỗi số dương ($a_n \ge 0$), dãy tổng riêng $S_N = a_1 + \dots 
 
 ## 2. Trực giác hình học: Ba cách kiểm tra "có trần chặn trên"
 
+![Tiêu chuẩn tích phân cho chuỗi 1/n^2]({{ site.baseurl }}/img/chapter07/07_03_integral_comparison_test.svg)
+*Mỗi hình chữ nhật $1/n^2$ nằm hoàn toàn dưới đường cong $1/x^2$ trên $[n-1, n]$, chứng minh $\sum 1/n^2$ hội tụ.*
+
 Để biết một cầu thang đi lên vô hạn bước ($S_N$) có chạm trần hữu hạn hay không, ta có ba trực giác hình học tự nhiên:
 
 1. **So với diện tích dưới đường cong (Tiêu chuẩn tích phân):** Xem mỗi số hạng $a_n = f(n)$ là diện tích một hình chữ nhật rộng $1$, cao $f(n)$. Nếu $f(x)$ là hàm dương và giảm, các hình chữ nhật này kẹp sát lấy đồ thị $y = f(x)$ — nên tổng các bậc thang $\sum f(n)$ và diện tích liên tục $\int_1^\infty f(x)\,dx$ buộc phải **cùng hữu hạn hoặc cùng vô hạn**.

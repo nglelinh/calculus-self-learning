@@ -32,6 +32,9 @@ Các bài học trước cho ta chuỗi Taylor hội tụ về đúng giá trị
 
 ## 2. Trực giác và định nghĩa: Số dấu phẩy động và hai nguồn sai số
 
+![Tốc độ giảm sai số chặt cụt Taylor theo log10]({{ site.baseurl }}/img/chapter08/08_06_numerical_approx_error.svg)
+*Sai số chặt cụt của khai triển Taylor $e^1$ giảm siêu nhanh theo bậc $n$ trên thang $\log_{10}$.*
+
 Trên lý thuyết, tập số thực $\mathbb{R}$ là liên tục vô hạn. Nhưng máy tính chỉ dùng hữu hạn bit ($64$ bit cho `double` / `float64`, hoặc $16$ bit cho `float16`), nên tập các số máy biểu diễn được là **rời rạc và có khoảng trống**.
 
 <div class="textbook-definition" markdown="1">

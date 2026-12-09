@@ -27,6 +27,9 @@ Many curves are not graphs of a function $y=f(x)$: circles, the path of a point 
 
 ## Vector functions and curves
 
+![Parametric cycloid and velocity vector r'(t)]({{ site.baseurl }}/img/chapter09/09_03_parametric_cycloid.svg)
+*The cycloid $(t - \sin t, 1 - \cos t)$ with its tangent velocity vector $\mathbf{r}'(t)$.*
+
 <div class="textbook-definition" markdown="1">
 **Definition.** A **vector function** is $\mathbf r(t)=(x(t),y(t),z(t))$ for $t\in I$. The set of points $\mathbf r(t)$ is a **parametric curve**. Limits, continuity and derivatives are taken coordinate by coordinate:
 

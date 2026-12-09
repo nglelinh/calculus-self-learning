@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380">
+<defs>
+  <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/></marker>
+</defs>
+<rect x="1" y="1" width="678" height="378" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="20" y="26" fill="#0f172a" font-size="14" font-weight="600" font-family="system-ui, -apple-system, sans-serif">08_02: Radius of Convergence R = 1 for 1/(1 + x²) (Poles at ±i)</text>
+<ellipse cx="340.0" cy="195.0" rx="112.5" ry="93.3" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="227.5" y1="55.0" x2="227.5" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="227.5" y="211.0" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >-1</text>
+<line x1="340.0" y1="55.0" x2="340.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<line x1="452.5" y1="55.0" x2="452.5" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="452.5" y="211.0" fill="#64748b" font-size="11" font-weight="normal" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" >1</text>
+<line x1="160.0" y1="288.3" x2="520.0" y2="288.3" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="332.0" y="292.3" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >-1</text>
+<line x1="160.0" y1="195.0" x2="520.0" y2="195.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<line x1="160.0" y1="101.7" x2="520.0" y2="101.7" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="332.0" y="105.7" fill="#64748b" font-size="11" font-weight="normal" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" >1</text>
+<line x1="152.0" y1="195.0" x2="532.0" y2="195.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+<text x="536.0" y="199.0" fill="#334155" font-size="13" font-weight="normal" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-style="italic">Re(z)</text>
+<line x1="340.0" y1="343.0" x2="340.0" y2="43.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+<text x="348.0" y="45.0" fill="#334155" font-size="13" font-weight="normal" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-style="italic">Im(z)</text>
+<line x1="227.5" y1="195.0" x2="452.5" y2="195.0" stroke="#059669" stroke-width="4" opacity="0.50"/>
+<circle cx="340.0" cy="101.7" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="340.0" cy="288.3" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="350.0" y="105.7" fill="#dc2626" font-size="12" font-weight="600" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >Pole z = +i</text>
+<text x="350.0" y="292.3" fill="#dc2626" font-size="12" font-weight="600" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >Pole z = −i</text>
+<text x="401.9" y="213.0" fill="#059669" font-size="12" font-weight="600" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" >(−1, 1), R = 1</text>
+</svg>

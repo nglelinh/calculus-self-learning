@@ -47,6 +47,9 @@ That is why **quadrature rules (numerical integration)** exist.
 
 ## 2. Geometric Intuition: Approximating the Area Under a Curve
 
+![Trapezoidal and Simpson's rules]({{ site.baseurl }}/img/chapter04/04_05_trapezoid_simpson.svg)
+*Numerical integration via piecewise linear chords (trapezoid) versus quadratic parabolas (Simpson).*
+
 Rather than memorizing three isolated formulas, let us ask a unifying question: **How do we compute the area under $y = f(x)$ on $[a, b]$ when no antiderivative is known?**
 
 Divide $[a, b]$ into $n$ equal subintervals of length $h = \dfrac{b-a}{n}$, with partition points $x_i = a + ih$ and values $y_i = f(x_i)$ ($i = 0, 1, \dots, n$). We step through four progressively better ideas:

@@ -34,6 +34,9 @@ In real-world science and data, however, things are more complex:
 
 ## 2. Geometric Intuition: Partition Mesh and Signed Area
 
+![Signed area and additivity of definite integral]({{ site.baseurl }}/img/chapter04/04_02_definite_integral_props.svg)
+*Definite integral measures signed area—positive above the axis (green), negative below (red)—and splits additively at $c$.*
+
 To ensure every Riemann sum converges to the same number regardless of whether the partition is uniform or uneven, we cannot merely require the number of pieces $n \to \infty$; we must require **the width of the widest subinterval to tend to $0$**:
 
 $$\lVert P\rVert = \max_{1\le i\le n} \Delta x_i \to 0.$$

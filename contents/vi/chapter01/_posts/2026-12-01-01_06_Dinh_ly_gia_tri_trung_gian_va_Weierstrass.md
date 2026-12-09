@@ -32,6 +32,9 @@ Cả hai câu hỏi về "sự tồn tại" này được giải quyết trọn 
 
 ## 2. Trực giác hình học: Vượt sông không nhảy cóc và đoạn đóng an toàn
 
+![Định lý giá trị trung gian và Weierstrass]({{ site.baseurl }}/img/chapter01/01_06_ivt_weierstrass.svg)
+*Hàm liên tục trên đoạn đóng $[a, b]$ đổi dấu chắc chắn cắt trục hoành tại $c$ (IVT) và đạt cực đại $M$, cực tiểu $m$ (Weierstrass).*
+
 1. **Giá trị trung gian (Định lý Bolzano–Cauchy):** Hãy coi trục hoành là một dòng sông. Đồ thị của hàm liên tục $f$ xuất phát ở bờ dưới ($f(a) < 0$) và kết thúc ở bờ trên ($f(b) > 0$). Vì không thể "nhảy cóc" qua dòng sông (không có bước nhảy gián đoạn), con đường *bắt buộc* phải cắt trục hoành tại ít nhất một điểm $c \in (a, b)$.
 2. **Weierstrass (Cực trị trên đoạn đóng):** Nếu bạn đi bộ liên tục trên một đoạn đường hữu hạn có cả điểm đầu và điểm cuối ($[a, b]$), bạn không thể leo lên độ cao vô hạn (vì bị chặn), cũng không thể tiến sát một đỉnh bị "khoét lỗ" rồi tụt mất (vì đường liên tục và chứa cả hai đầu mút). Do đó, chắc chắn có một bước cao nhất và một bước thấp nhất.
 3. **Liên tục đều:** Với $f(x) = \frac{1}{x}$ trên $(0, 1]$, càng lại gần $0$ đường cong càng dựng đứng, nên dung sai $\delta$ phải co nhỏ dần về $0$ theo vị trí $a$. Ngược lại, nếu xét trên một đoạn đóng $[a, b]$, hàm liên tục không thể dựng đứng vô hạn tại bất kỳ đâu, nên tồn tại **một $\delta$ dùng chung** cho mọi điểm trên đoạn.

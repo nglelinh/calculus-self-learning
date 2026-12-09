@@ -33,6 +33,9 @@ That is precisely the role of the **differential** (first-order approximation) a
 
 ## 2. Geometric Intuition: The Tangent Line and Curvature
 
+![Linear approximation around a]({{ site.baseurl }}/img/chapter02/02_04_linear_approx.svg)
+*The tangent line $L(x) = f(a) + f'(a)(x-a)$ approximates $f(x)$ near $a$ with error of order $(\Delta x)^2$.*
+
 1. **Linear approximation (Differential) — Zooming in on a curve:** When we zoom in closely on the graph of a differentiable function $y = f(x)$ around $(a, f(a))$, the curve looks nearly indistinguishable from its tangent line:
    $$L(x) = f(a) + f'(a)(x - a).$$
    The height of the tangent line changes by $dy = f'(a)\,h$ (the **differential**), whereas the true height of the curve changes by $\Delta y = f(a+h) - f(a)$.

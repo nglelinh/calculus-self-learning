@@ -27,6 +27,9 @@ The antiderivative of $e^{-x^2}$ (the normal curve of statistics) or of $\tfrac{
 
 ## The main theorem
 
+![Term-by-term integration for arctan(x)]({{ site.baseurl }}/img/chapter08/08_04_term_by_term_ops.svg)
+*Term-by-term integration of $\frac{1}{1+t^2}$ yields the power series for $\arctan x$.*
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** Suppose $f(x)=\sum_{n=0}^\infty c_n(x-a)^n$ has radius of convergence $R>0$. Then on $(a-R,a+R)$:
 

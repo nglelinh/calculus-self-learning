@@ -32,6 +32,9 @@ Ta không thể lấy một con số $F$ hay $d$ duy nhất để nhân với nh
 
 ## 2. Trực giác vật lý và hình học
 
+![Thanh có khối lượng riêng biến thiên và trọng tâm]({{ site.baseurl }}/img/chapter06/06_03_work_mass_centroid.svg)
+*Thanh có khối lượng riêng $\rho(x)$ tăng dần sang phải nên điểm cân bằng (trọng tâm $\bar{x}$) lệch về phía nặng hơn.*
+
 1. **Công của lực biến thiên:** Chia đoạn dịch chuyển $[a, b]$ thành các bước nhỏ $dx$. Trên bước $dx$, lực gần như bằng hằng số $F(x)$, sinh công nhỏ $dW = F(x)\,dx$.
 2. **Công bơm nước / kéo dây:** Chia cột nước hoặc sợi dây thành các lớp mỏng (đoạn nhỏ). Mỗi lớp ở vị trí $y$ có trọng lượng $dF$ và phải di chuyển một quãng đường riêng $h(y)$, nên công nhỏ là $dW = h(y)\,dF$.
 3. **Khối tâm là điểm thăng bằng:** Tưởng tượng đặt một thanh dài trên lưỡi dao tại điểm $\bar x$. Mỗi đoạn nhỏ $dx$ tại vị trí $x$ có khối lượng $dm = \rho(x)\,dx$ và tạo ra một mômen xoay $(x - \bar x)\,dm$. Thanh cân bằng khi tổng mômen hai bên triệt tiêu nhau.

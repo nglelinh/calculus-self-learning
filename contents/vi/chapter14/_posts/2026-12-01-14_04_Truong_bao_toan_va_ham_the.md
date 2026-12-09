@@ -29,6 +29,9 @@ excerpt: "Định lý cơ bản cho tích phân đường, sự tương đương
 
 ## 2. Định lý cơ bản và Sự tương đương
 
+![Trường bảo toàn không phụ thuộc đường đi từ A đến B]({{ site.baseurl }}/img/chapter14/14_04_conservative_field_potential.svg)
+*Với trường bảo toàn $\mathbf{F} = \nabla f$, tích phân đường từ $A$ đến $B$ dọc theo $C_1$ hay $C_2$ đều bằng $f(B) - f(A)$.*
+
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Định lý cơ bản của tích phân đường).** Nếu $f$ có các đạo hàm riêng liên tục và $C$ là đường trơn từng khúc nối $A$ tới $B$ thì
 

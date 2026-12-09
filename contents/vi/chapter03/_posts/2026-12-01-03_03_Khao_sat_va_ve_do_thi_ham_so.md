@@ -36,6 +36,9 @@ Câu trả lời là **khảo sát hàm số**: dùng giới hạn, $f'$ và $f'
 
 ## 2. Trực giác hình học: Bốn lớp thông tin của một đồ thị
 
+![Khảo sát đồ thị y = x + 1/x với tiệm cận đứng và tiệm cận xiên]({{ site.baseurl }}/img/chapter03/03_03_curve_sketching.svg)
+*Đồ thị $f(x) = x + \frac{1}{x}$ kết hợp tiệm cận đứng $x = 0$, tiệm cận xiên $y = x$ và hai điểm cực trị $(1,2)$, $(-1,-2)$.*
+
 Để hiểu toàn bộ hình dáng của $y = f(x)$, ta bóc tách đồ thị theo 4 lớp thông tin từ thô đến tinh:
 
 1. **Khung biên và hành vi ở vô cực (Tiệm cận):** Những đường thẳng đóng vai trò "bức tường" không vượt qua (tiệm cận đứng) hoặc "đường ray dẫn hướng" mà đồ thị áp sát dần khi $x \to \pm\infty$ (tiệm cận ngang, tiệm cận xiên).

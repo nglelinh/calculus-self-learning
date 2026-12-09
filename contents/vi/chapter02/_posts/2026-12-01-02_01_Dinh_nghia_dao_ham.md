@@ -39,6 +39,9 @@ Câu trả lời cho cả ba bài toán đều dẫn về một khái niệm tru
 
 ## 2. Trực giác hình học: Từ cát tuyến đến tiếp tuyến
 
+![Cát tuyến tiến về tiếp tuyến tại (1, 1)]({{ site.baseurl }}/img/chapter02/02_01_secant_to_tangent.svg)
+*Khi $h \to 0$, các cát tuyến qua $P(1,1)$ và $Q$ trên parabol $y = x^2$ xoay dần về tiếp tuyến có hệ số góc $f'(1) = 2$.*
+
 Để tìm độ dốc của đồ thị $y = f(x)$ tại điểm $P(a, f(a))$, ta không thể dùng một điểm duy nhất, nên ta mượn thêm một điểm lân cận $Q(a+h, f(a+h))$ với $h \ne 0$.
 
 1. Đường thẳng đi qua hai điểm $P$ và $Q$ là một **cát tuyến**. Hệ số góc của nó chính là **tỉ số sai phân**:

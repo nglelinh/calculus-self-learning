@@ -32,6 +32,9 @@ Hãy nhìn sang một manh mối từ vật lý: nếu $v(t)$ là vận tốc v�
 
 ## 2. Trực giác hình học: Tốc độ lớn lên của hàm diện tích
 
+![Định lý cơ bản của giải tích]({{ site.baseurl }}/img/chapter04/04_03_ftc_area_derivative.svg)
+*Độ biến thiên diện tích $\Delta A \approx f(x)\,\Delta x$ giải thích vì sao đạo hàm của hàm tích lũy $A(x)$ chính là $f(x)$.*
+
 Cho $f$ liên tục trên $[a, b]$. Thay vì giữ cố định cận trên $b$, ta biến cận trên thành một biến số $x \in [a, b]$ và định nghĩa **hàm diện tích tích lũy**:
 
 $$F(x) = \int_a^x f(t)\,dt.$$

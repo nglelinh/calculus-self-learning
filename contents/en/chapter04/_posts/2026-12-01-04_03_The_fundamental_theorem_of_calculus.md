@@ -32,6 +32,9 @@ Look at a clue from physics: if $v(t)$ is velocity and $s(t)$ is position in rec
 
 ## 2. Geometric Intuition: How Fast the Area Function Grows
 
+![Fundamental Theorem of Calculus]({{ site.baseurl }}/img/chapter04/04_03_ftc_area_derivative.svg)
+*The incremental area strip $\Delta A \approx f(x)\,\Delta x$ shows why $A'(x) = f(x)$.*
+
 Let $f$ be continuous on $[a, b]$. Instead of keeping the upper limit $b$ fixed, we turn the upper limit into a variable $x \in [a, b]$ and define the **accumulated area function**:
 
 $$F(x) = \int_a^x f(t)\,dt.$$
