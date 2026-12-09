@@ -11,7 +11,7 @@ Toàn bộ khóa học gồm **86 bài giảng** (mỗi bài có đầy đủ ha
 
 ---
 
-## Phần I. Giải tích 1 — Nền tảng, Giới hạn và Phép tính Vi phân (Chương 00–03 | 21 bài)
+## Phần I. Giải tích 1 — Nền tảng, Giới hạn và Phép tính Vi phân (Chương 00–03, 21 bài)
 
 ### [Chương 00: Chuẩn bị — Số thực, hàm số và ngôn ngữ chứng minh]({{ site.baseurl }}/contents/vi/chapter00/) (4 bài)
 *Câu hỏi trung tâm: Hệ số thực $\mathbb{R}$ có cấu trúc gì mà số hữu tỷ $\mathbb{Q}$ còn thiếu để phép lấy giới hạn luôn hợp lệ?*
@@ -31,7 +31,7 @@ Phân tích tính đơn điệu, cực trị, tính lồi/lõm, điểm uốn v�
 
 ---
 
-## Phần II. Giải tích 1 — Tích phân và Chuỗi vô hạn (Chương 04–08 | 27 bài)
+## Phần II. Giải tích 1 — Tích phân và Chuỗi vô hạn (Chương 04–08, 27 bài)
 
 ### [Chương 04: Tích phân xác định]({{ site.baseurl }}/contents/vi/chapter04/) (5 bài)
 *Câu hỏi trung tâm: Vì sao hai bài toán tưởng chừng độc lập — tìm tiếp tuyến và đo diện tích — lại là hai phép toán ngược nhau?*
@@ -55,7 +55,7 @@ Xây dựng công thức Taylor với phần dư Lagrange, bán kính hội tụ
 
 ---
 
-## Phần III. Giải tích 2 — Hình học Không gian, Vi phân nhiều biến và Tối ưu (Chương 09–12 | 21 bài)
+## Phần III. Giải tích 2 — Hình học Không gian, Vi phân nhiều biến và Tối ưu (Chương 09–12, 21 bài)
 
 ### [Chương 09: Vector, đường cong và mặt trong không gian]({{ site.baseurl }}/contents/vi/chapter09/) (6 bài)
 *Câu hỏi trung tâm: Làm thế nào mô tả hình học và chuyển động trong không gian ba chiều bằng đại số và tham số hóa?*
@@ -75,7 +75,7 @@ Phân loại điểm tới hạn bằng dấu định thức/trị riêng ma tr�
 
 ---
 
-## Phần IV. Giải tích 2 — Tích phân bội và Giải tích Vector (Chương 13–15 | 17 bài)
+## Phần IV. Giải tích 2 — Tích phân bội và Giải tích Vector (Chương 13–15, 17 bài)
 
 ### [Chương 13: Tích phân bội]({{ site.baseurl }}/contents/vi/chapter13/) (6 bài)
 *Câu hỏi trung tâm: Khi đổi hệ tọa độ cong trên mặt phẳng hoặc trong không gian, phần tử diện tích và thể tích bị co giãn theo hệ số nào?*
