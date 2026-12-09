@@ -9,7 +9,7 @@ chapter: home
 
 Thước kẻ chỉ đo được đoạn thẳng; đại số sơ cấp chỉ xử lý được những đại lượng đứng yên. Nhưng tự nhiên và kỹ thuật lại vận hành liên tục: quỹ đạo hành tinh đổi hướng theo từng khoảnh khắc, dòng nhiệt khuếch tán qua vật rắn, tín hiệu điện biến thiên theo tần số, hay hàng tỷ tham số của mạng nơ-ron dịch chuyển trên mặt mất mát để tìm cực tiểu.
 
-**Giải tích** là ngôn ngữ toán học nghiên cứu **sự biến thiên, tính liên tục, cấu trúc cục bộ và sự tích lũy** trong các hệ thống định lượng. Hai bài toán kinh điển về *tiếp tuyến* và *diện tích* là hai biểu hiện nền tảng của tư duy đó — nhưng toàn bộ tòa nhà Giải tích được dựng trên **năm trụ cột gắn kết chặt chẽ**:
+**Giải tích** là ngôn ngữ toán học nghiên cứu **sự biến thiên, tính liên tục, cấu trúc cục bộ và sự tích lũy** trong các hệ thống định lượng. Hai bài toán kinh điển về *tiếp tuyến* và *diện tích* là hai biểu hiện nền tảng của tư duy đó — nhưng toàn bộ môn Giải tích này tập trung vào **năm chủ đề gắn kết chặt chẽ**:
 
 - **Giới hạn:** tạo nền tảng logic và toán học để chuyển từ hữu hạn sang vô hạn — là cơ sở để định nghĩa chặt chẽ tính liên tục, đạo hàm, tích phân và sự hội tụ.
 - **Đạo hàm:** mô tả sự biến thiên cục bộ và xấp xỉ tuyến tính tại lân cận mỗi điểm.
@@ -23,7 +23,9 @@ Thước kẻ chỉ đo được đoạn thẳng; đại số sơ cấp chỉ x�
 
 $$\int_{\partial\Omega} \omega = \int_{\Omega} d\omega$$
 
-Đó là **Công thức Stokes tổng quát** ([Bài 15_06]({{ site.baseurl }}/contents/vi/chapter15/15_06_Tong_ket_mot_cong_thuc_cho_moi_dinh_ly/)). Công thức Newton–Leibniz trên đoạn thẳng, Định lý cơ bản cho tích phân đường, Định lý Green trên mặt phẳng, Định lý Stokes trên mặt cong và Định lý Gauss trong không gian ba chiều đều là năm biểu hiện của cùng một định lý: *tích phân của một đại lượng vi phân bên trong miền $\Omega$ luôn bằng tổng đóng góp trên biên $\partial\Omega$ của miền đó*.
+Đó là **Công thức Stokes tổng quát** ([Bài 15_06]({{ site.baseurl }}/contents/vi/chapter15/15_06_Tong_ket_mot_cong_thuc_cho_moi_dinh_ly/)). 
+
+Hiểu nôm na là : Khi ta cộng dồn những biến thiên vô cùng nhỏ bên trong một miền, kết quả thu được có thể được xác định hoàn toàn bằng cách quan sát những gì xảy ra trên biên của miền đó.
 
 </div>
 
