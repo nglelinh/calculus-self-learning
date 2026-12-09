@@ -5,30 +5,40 @@ order: 1
 chapter: home
 ---
 
-# Giải tích 1 và 2: Ngôn ngữ Toán học của Sự biến thiên
+# Giải tích 1 và 2: Ngôn ngữ Toán học của Sự biến thiên và Tích lũy
 
-Thước kẻ chỉ đo được đoạn thẳng; đại số sơ cấp chỉ giải được những đại lượng đứng yên. Nhưng tự nhiên và kỹ thuật lại vận hành trong trạng thái chuyển động liên tục: một hành tinh đổi hướng theo từng khoảnh khắc trên quỹ đạo, dòng nhiệt khuếch tán qua tấm kim loại, tín hiệu điện biến thiên theo tần số, hay hàng tỷ trọng số của một mạng nơ-ron liên tục dịch chuyển trên mặt mất mát để tìm cực tiểu.
+Thước kẻ chỉ đo được đoạn thẳng; đại số sơ cấp chỉ xử lý được những đại lượng đứng yên. Nhưng tự nhiên và kỹ thuật lại vận hành liên tục: quỹ đạo hành tinh đổi hướng theo từng khoảnh khắc, dòng nhiệt khuếch tán qua vật rắn, tín hiệu điện biến thiên theo tần số, hay hàng tỷ tham số của mạng nơ-ron dịch chuyển trên mặt mất mát để tìm cực tiểu.
 
-**Giải tích (Calculus)** ra đời để trả lời đúng hai câu hỏi tưởng như tách rời nhau khi đối diện với thế giới liên tục ấy:
+**Giải tích** là ngôn ngữ toán học nghiên cứu **sự biến thiên, tính liên tục, cấu trúc cục bộ và sự tích lũy** trong các hệ thống định lượng. Hai bài toán kinh điển về *tiếp tuyến* và *diện tích* là hai biểu hiện nền tảng của tư duy đó — nhưng toàn bộ tòa nhà Giải tích được dựng trên **năm trụ cột gắn kết chặt chẽ**:
 
-1. **Bài toán tiếp tuyến (Phép tính vi phân):** Biết quy luật chuyển động, làm sao xác định tốc độ tức thời tại *một khoảnh khắc* có độ dài bằng không? Khi phóng đại đủ lớn một đường cong trơn hay một mặt cong nhiều chiều, hình dạng cong phức tạp đó trông giống đường thẳng hay mặt phẳng nào?
-2. **Bài toán diện tích (Phép tính tích phân):** Làm sao cộng gộp *vô hạn* các mảnh nhỏ vô cùng bé để đo được quãng đường, thể tích, công cơ học, thông lượng trường lực, hay xác suất tích lũy trên một miền liên tục?
+- **Giới hạn:** tạo nền tảng logic và toán học để chuyển từ hữu hạn sang vô hạn — là cơ sở để định nghĩa chặt chẽ tính liên tục, đạo hàm, tích phân và sự hội tụ.
+- **Đạo hàm:** mô tả sự biến thiên cục bộ và xấp xỉ tuyến tính tại lân cận mỗi điểm.
+- **Tích phân:** mô tả sự tích lũy toàn cục từ vô hạn thành phần vô cùng bé.
+- **Chuỗi:** biểu diễn và xấp xỉ các đối tượng phức tạp bằng những thành phần đơn giản hơn (đa thức Taylor, sóng điều hòa Fourier).
+- **Giải tích nhiều biến:** mở rộng đồng thời sự biến thiên, tính liên tục và sự tích lũy sang không gian nhiều chiều (đạo hàm riêng, gradient, ma trận Jacobi, tích phân bội và trường vector).
 
 <div class="content-box insight-box textbook-block" markdown="1">
 
-**Mạch thống nhất xuyên suốt 16 chương.** Từ Chương 04 đến Chương 15, toàn bộ khóa học dẫn tới một nguyên lý đối ngẫu duy nhất nối liền phép lấy đạo hàm với phép lấy tích phân:
+**Mạch thống nhất xuyên suốt 16 chương.** Từ Chương 04 đến Chương 15, toàn bộ khóa học hội tụ về một nguyên lý đối ngẫu nối liền sự biến thiên cục bộ bên trong miền với sự tích lũy trên biên:
 
 $$\int_{\partial\Omega} \omega = \int_{\Omega} d\omega$$
 
-Đó là **Công thức Stokes tổng quát** ([Bài 15_06]({{ site.baseurl }}/contents/vi/chapter15/15_06_Tong_ket_mot_cong_thuc_cho_moi_dinh_ly/)). Công thức Newton–Leibniz trên đoạn thẳng, Định lý cơ bản cho tích phân đường, Định lý Green trên mặt phẳng, Định lý Stokes trên mặt cong và Định lý Gauss trong không gian ba chiều đều là năm biểu hiện khác nhau của cùng một định lý: *tích phân của một đại lượng "vi phân" bên trong miền $\Omega$ luôn bằng tổng đóng góp trên biên $\partial\Omega$ của miền đó*.
+Đó là **Công thức Stokes tổng quát** ([Bài 15_06]({{ site.baseurl }}/contents/vi/chapter15/15_06_Tong_ket_mot_cong_thuc_cho_moi_dinh_ly/)). Công thức Newton–Leibniz trên đoạn thẳng, Định lý cơ bản cho tích phân đường, Định lý Green trên mặt phẳng, Định lý Stokes trên mặt cong và Định lý Gauss trong không gian ba chiều đều là năm biểu hiện của cùng một định lý: *tích phân của một đại lượng vi phân bên trong miền $\Omega$ luôn bằng tổng đóng góp trên biên $\partial\Omega$ của miền đó*.
 
 </div>
 
+## Bốn giai đoạn nhận thức của khóa học
+
+Khóa học gồm **16 chương (86 bài giảng song ngữ Việt – Anh)**, chia thành **Giải tích 1** (Chương 00–08, 48 bài) và **Giải tích 2** (Chương 09–15, 38 bài), được sắp xếp theo bốn bước phát triển của tư duy toán học:
+
+1. **Giai đoạn I · Chương 00–03 — Từ đại lượng đến sự biến thiên:** Số thực, hàm số, giới hạn, đạo hàm và cấu trúc cục bộ.
+2. **Giai đoạn II · Chương 04–08 — Từ sự biến thiên đến tích lũy và biểu diễn:** Tích phân, chuỗi vô hạn, khai triển Taylor và chuỗi Fourier.
+3. **Giai đoạn III · Chương 09–12 — Từ một chiều đến nhiều chiều:** Hình học không gian, vi phân nhiều biến, gradient, Hessian và tối ưu.
+4. **Giai đoạn IV · Chương 13–15 — Từ biến thiên cục bộ đến cấu trúc toàn cục:** Tích phân bội, trường vector, thông lượng và các định lý tích phân (Green, Stokes, Gauss).
+
 ## Phương pháp giảng dạy: Từ trực giác đến chứng minh chặt chẽ
 
-Khóa học gồm **16 chương (86 bài giảng song ngữ Việt – Anh)**, chia thành **Giải tích 1** (Chương 00–08, 48 bài) và **Giải tích 2** (Chương 09–15, 38 bài), được biên soạn cho sinh viên đại học khối kỹ thuật, công nghệ thông tin, khoa học dữ liệu và người tự học muốn nắm vững cả *bản chất hình học* lẫn *tư duy chứng minh*.
-
-Khác với cách học chỉ thuộc công thức tính nhanh hay ngược lại chỉ sa vào ký hiệu trừu tượng ngay từ trang đầu, mỗi bài học được thiết kế theo **quy trình sư phạm 8 bước**:
+Khóa học được biên soạn cho sinh viên đại học khối kỹ thuật, công nghệ thông tin, khoa học dữ liệu và người tự học muốn nắm vững cả *bản chất hình học* lẫn *tư duy chứng minh*. Thay vì chỉ học thuộc công thức tính nhanh hoặc sa ngay vào ký hiệu trừu tượng, mỗi bài học đi theo **quy trình sư phạm 8 bước**:
 
 - **Mục tiêu học tập & Bài toán mở đầu:** Xuất phát từ một tình huống vật lý, hình học, kinh tế hoặc học máy cụ thể trước khi phát biểu hình thức.
 - **Trực giác và Khám phá:** Khai thác **82 Minh hoạ tương tác** (chạy trực tiếp trên trình duyệt để thay đổi tham số, kéo điểm $\varepsilon\text{--}\delta$, xoay mặt 3D, quan sát trường vector) và **38 video ngắn Manim** trực quan hóa chuyển động.
@@ -44,7 +54,7 @@ Tùy mục tiêu học tập, bạn có thể chọn một trong ba lộ trình:
 
 | Đối tượng | Lộ trình đề xuất | Trọng tâm cần nắm |
 |---|---|---|
-| **Sinh viên kỹ thuật & CNTT** | Học tuần tự **Giải tích 1** (Chương 00–08) $\rightarrow$ **Giải tích 2** (Chương 09–15) | Làm chủ công cụ vi tích phân, chuỗi Taylor, đạo hàm riêng, tích phân bội và giải tích vector |
+| **Sinh viên kỹ thuật & CNTT** | Học tuần tự **Giải tích 1** (Chương 00–08) $\rightarrow$ **Giải tích 2** (Chương 09–15) | Làm chủ giới hạn, vi tích phân, chuỗi Taylor, đạo hàm riêng, tích phân bội và giải tích vector |
 | **Người làm AI, Tối ưu & Khoa học dữ liệu** | Chương 02–03 $\rightarrow$ Chương 08 $\rightarrow$ Chương 10–12 $\rightarrow$ Bài `13_06` | Xấp xỉ Taylor bậc hai, gradient, ma trận Jacobi/Hessian, [Lan truyền ngược]({{ site.baseurl }}/contents/vi/chapter11/11_05_Lan_truyen_nguoc_la_quy_tac_chuoi/), [Nhân tử Lagrange]({{ site.baseurl }}/contents/vi/chapter12/12_03_Cuc_tri_co_dieu_kien_nhan_tu_Lagrange/), [Bình phương tối thiểu]({{ site.baseurl }}/contents/vi/chapter12/12_04_Binh_phuong_toi_thieu_va_hoi_quy_tuyen_tinh/) |
 | **Người rèn tư duy chứng minh toán học** | Chú trọng Chương 00–02, Chương 07–08 và Chương 15 | [Ngôn ngữ chứng minh]({{ site.baseurl }}/contents/vi/chapter00/00_04_Ngon_ngu_chung_minh_trong_giai_tich/), [Định nghĩa $\varepsilon\text{--}\delta$]({{ site.baseurl }}/contents/vi/chapter01/01_02_Dinh_nghia_epsilon_delta/), Định lý giá trị trung gian & Weierstrass, hội tụ đều, [Tổng kết Stokes]({{ site.baseurl }}/contents/vi/chapter15/15_06_Tong_ket_mot_cong_thuc_cho_moi_dinh_ly/) |
 

@@ -1,14 +1,14 @@
-# Group chapters into four cohesive parts in the sidebar.
+# Group chapters into four conceptual stages in the sidebar.
 parts:
-  - title_vi: "Phần I: Nền tảng, Giới hạn & Vi phân"
-    title_en: "Part I: Foundations, Limits & Derivatives"
+  - title_vi: "Giai đoạn I: Từ đại lượng đến sự biến thiên"
+    title_en: "Stage I: From Quantities to Change"
     chapters: [0, 1, 2, 3]
-  - title_vi: "Phần II: Tích phân & Chuỗi (Giải tích 1)"
-    title_en: "Part II: Integrals & Series (Calculus I)"
+  - title_vi: "Giai đoạn II: Tích lũy và biểu diễn"
+    title_en: "Stage II: Accumulation and Representation"
     chapters: [4, 5, 6, 7, 8]
-  - title_vi: "Phần III: Hàm nhiều biến & Tối ưu"
-    title_en: "Part III: Multivariable & Optimization"
+  - title_vi: "Giai đoạn III: Từ một chiều đến nhiều chiều"
+    title_en: "Stage III: From One to Many Dimensions"
     chapters: [9, 10, 11, 12]
-  - title_vi: "Phần IV: Tích phân bội & Giải tích Vector (Giải tích 2)"
-    title_en: "Part IV: Multiple Integrals & Vector Calculus (Calculus II)"
+  - title_vi: "Giai đoạn IV: Từ cục bộ đến toàn cục"
+    title_en: "Stage IV: From Local Change to Global Structure"
     chapters: [13, 14, 15]

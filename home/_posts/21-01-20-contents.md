@@ -5,25 +5,27 @@ chapter: home
 order: 2
 ---
 
-# Tổng quan 16 chương (Giải tích 1 và 2)
+# Tổng quan 16 chương theo bốn giai đoạn nhận thức
 
-Toàn bộ khóa học gồm **86 bài giảng** (mỗi bài có đầy đủ hai bản tiếng Việt và tiếng Anh), tổ chức thành bốn chặng từ nền tảng một biến đến giải tích vector trên mặt cong.
+Toàn bộ khóa học gồm **86 bài giảng** (mỗi bài có đầy đủ hai bản tiếng Việt và tiếng Anh), tổ chức thành bốn giai đoạn phản ánh đúng sự phát triển của tư duy giải tích: từ đại lượng và giới hạn một biến đến cấu trúc toàn cục trong không gian nhiều chiều.
 
 ---
 
-## Phần I. Giải tích 1 — Nền tảng, Giới hạn và Phép tính Vi phân (Chương 00–03, 21 bài)
+## Giai đoạn I · Chương 00–03 — Từ đại lượng đến sự biến thiên (21 bài)
+
+*Số thực, hàm số, giới hạn, đạo hàm và cấu trúc cục bộ.*
 
 ### [Chương 00: Chuẩn bị — Số thực, hàm số và ngôn ngữ chứng minh]({{ site.baseurl }}/contents/vi/chapter00/) (4 bài)
 *Câu hỏi trung tâm: Hệ số thực $\mathbb{R}$ có cấu trúc gì mà số hữu tỷ $\mathbb{Q}$ còn thiếu để phép lấy giới hạn luôn hợp lệ?*
 Hệ thống hóa bất đẳng thức giá trị tuyệt đối, tính đầy đủ qua cận trên đúng ($\sup$) và cận dưới đúng ($\inf$), biến đổi đồ thị hàm sơ cấp, cùng ngôn ngữ lượng từ ($\forall, \exists$), chứng minh phản chứng và quy nạp dùng xuyên suốt khóa học.
 
 ### [Chương 01: Giới hạn và liên tục]({{ site.baseurl }}/contents/vi/chapter01/) (6 bài)
-*Câu hỏi trung tâm: Làm thế nào diễn đạt chuẩn xác trạng thái "tiến sát tùy ý nhưng chưa chạm tới"?*
-Chuyển từ trực giác đồ thị sang "trò chơi $\varepsilon\text{--}\delta$", quy tắc tính giới hạn, vô cùng bé tương đương, phân loại điểm gián đoạn và hai định lý tồn tại nền tảng của giải tích cổ điển: **Định lý giá trị trung gian** và **Định lý Weierstrass** về giá trị lớn nhất, nhỏ nhất trên đoạn đóng.
+*Câu hỏi trung tâm: Làm thế nào chuyển từ hữu hạn sang vô hạn một cách chặt chẽ về mặt logic?*
+Xây dựng nền tảng của toàn bộ Giải tích qua định nghĩa $\varepsilon\text{--}\delta$, quy tắc tính giới hạn, vô cùng bé tương đương, phân loại điểm gián đoạn và hai định lý tồn tại trụ cột: **Định lý giá trị trung gian** và **Định lý Weierstrass** trên đoạn đóng.
 
 ### [Chương 02: Đạo hàm]({{ site.baseurl }}/contents/vi/chapter02/) (6 bài)
 *Câu hỏi trung tâm: Một đường cong trơn trông giống đường thẳng nào khi ta phóng đại quanh một điểm?*
-Xây dựng đạo hàm qua xấp xỉ tuyến tính địa phương và vi phân; nắm vững quy tắc dây chuyền, đạo hàm hàm ngược, hàm ẩn, hàm tham số; chứng minh bộ ba **Định lý giá trị trung bình (Rolle, Lagrange, Cauchy)** và dùng quy tắc L'Hôpital giải quyết các dạng vô định.
+Xây dựng đạo hàm qua xấp xỉ tuyến tính cục bộ và vi phân; nắm vững quy tắc dây chuyền, đạo hàm hàm ngược, hàm ẩn, hàm tham số; chứng minh bộ ba **Định lý giá trị trung bình (Rolle, Lagrange, Cauchy)** và dùng quy tắc L'Hôpital giải quyết các dạng vô định.
 
 ### [Chương 03: Ứng dụng của đạo hàm]({{ site.baseurl }}/contents/vi/chapter03/) (5 bài)
 *Câu hỏi trung tâm: Thông tin cục bộ của $f\'$ và $f\'\'$ tiết lộ điều gì về hình dáng toàn cục của đồ thị?*
@@ -31,18 +33,20 @@ Phân tích tính đơn điệu, cực trị, tính lồi/lõm, điểm uốn v�
 
 ---
 
-## Phần II. Giải tích 1 — Tích phân và Chuỗi vô hạn (Chương 04–08, 27 bài)
+## Giai đoạn II · Chương 04–08 — Từ sự biến thiên đến tích lũy và biểu diễn (27 bài)
+
+*Tích phân, chuỗi vô hạn, khai triển Taylor và chuỗi Fourier.*
 
 ### [Chương 04: Tích phân xác định]({{ site.baseurl }}/contents/vi/chapter04/) (5 bài)
-*Câu hỏi trung tâm: Vì sao hai bài toán tưởng chừng độc lập — tìm tiếp tuyến và đo diện tích — lại là hai phép toán ngược nhau?*
+*Câu hỏi trung tâm: Vì sao sự biến thiên cục bộ (đạo hàm) và sự tích lũy toàn cục (tích phân) lại là hai phép toán ngược nhau?*
 Khởi đầu từ tổng Riemann và khái niệm tích phân xác định, chương này đi tới bước ngoặt lớn nhất của Giải tích một biến — **Định lý cơ bản của giải tích** (công thức Newton–Leibniz) — đồng thời giới thiệu tính tích phân bằng phương pháp số (hình thang, Simpson).
 
 ### [Chương 05: Kỹ thuật tích phân và tích phân suy rộng]({{ site.baseurl }}/contents/vi/chapter05/) (6 bài)
-*Câu hỏi trung tâm: Làm sao tính tích phân khi hàm phức tạp hoặc khi miền lấy tích phân vươn ra vô cực?*
+*Câu hỏi trung tâm: Làm sao tính tích phân khi hàm phức tạp hoặc khi miền tích lũy vươn ra vô cực?*
 Trang bị đầy đủ phép đổi biến, tích phân từng phần, tách phân thức hữu tỷ, phép thế lượng giác/vô tỷ; mở rộng sang tích phân suy rộng, đồng thời khảo sát hai công cụ đặc biệt của xác suất và vật lý: **tích phân Gauss** $\int_{-\infty}^{\infty} e^{-x^2}\,dx$ và **hàm Gamma**.
 
 ### [Chương 06: Ứng dụng của tích phân]({{ site.baseurl }}/contents/vi/chapter06/) (5 bài)
-*Câu hỏi trung tâm: Tư duy "chia nhỏ – cộng dồn" biến tích phân thành thước đo vạn năng như thế nào?*
+*Câu hỏi trung tâm: Tư duy "chia nhỏ – cộng dồn" biến tích phân thành thước đo định lượng tổng quát như thế nào?*
 Tính diện tích miền phẳng, thể tích vật tròn xoay (đĩa, vòng đệm, vỏ trụ), độ dài cung đường cong, diện tích mặt tròn xoay, công cơ học, khối lượng, trọng tâm, giá trị hiệu dụng (RMS) và các ứng dụng trong thặng dư kinh tế.
 
 ### [Chương 07: Dãy số và chuỗi số]({{ site.baseurl }}/contents/vi/chapter07/) (5 bài)
@@ -50,12 +54,14 @@ Tính diện tích miền phẳng, thể tích vật tròn xoay (đĩa, vòng đ
 Khảo sát hội tụ của dãy đơn điệu bị chặn, đối chiếu chuỗi hình học hội tụ với chuỗi điều hòa phân kỳ, hệ thống hóa các tiêu chuẩn so sánh, tỷ số, căn thức, tích phân và làm rõ nghịch lý **sắp xếp lại chuỗi bán hội tụ** (Định lý Riemann).
 
 ### [Chương 08: Chuỗi lũy thừa và khai triển Taylor]({{ site.baseurl }}/contents/vi/chapter08/) (6 bài)
-*Câu hỏi trung tâm: Làm sao biểu diễn một hàm giải tích thành "đa thức bậc vô hạn" với sai số kiểm soát được?*
+*Câu hỏi trung tâm: Làm sao biểu diễn và xấp xỉ một hàm phức tạp bằng những thành phần đơn giản với sai số kiểm soát được?*
 Xây dựng công thức Taylor với phần dư Lagrange, bán kính hội tụ, khai triển Maclaurin các hàm sơ cấp, phép lấy đạo hàm và tích phân từng số hạng, giới thiệu **hội tụ đều**, **chuỗi Fourier** và ứng dụng xấp xỉ trong tính toán khoa học.
 
 ---
 
-## Phần III. Giải tích 2 — Hình học Không gian, Vi phân nhiều biến và Tối ưu (Chương 09–12, 21 bài)
+## Giai đoạn III · Chương 09–12 — Từ một chiều đến nhiều chiều (21 bài)
+
+*Hình học không gian, vi phân nhiều biến, gradient, Hessian và tối ưu.*
 
 ### [Chương 09: Vector, đường cong và mặt trong không gian]({{ site.baseurl }}/contents/vi/chapter09/) (6 bài)
 *Câu hỏi trung tâm: Làm thế nào mô tả hình học và chuyển động trong không gian ba chiều bằng đại số và tham số hóa?*
@@ -66,7 +72,7 @@ Xây dựng công thức Taylor với phần dư Lagrange, bán kính hội tụ
 Đọc bản đồ **đường đồng mức** và mặt đồ thị; nhận diện bẫy giới hạn phụ thuộc đường đi trong $\mathbb{R}^2$; phân biệt đạo hàm riêng với **tính khả vi toàn phần** (xấp xỉ tuyến tính tốt theo mọi hướng) và chứng minh điều kiện đối xứng đạo hàm bậc hai (Định lý Schwarz).
 
 ### [Chương 11: Quy tắc chuỗi, gradient và hàm ẩn]({{ site.baseurl }}/contents/vi/chapter11/) (5 bài)
-*Câu hỏi trung tâm: Trong không gian nhiều chiều, đại lượng nào đóng vai trò "đạo hàm tổng quát" và chỉ hướng dốc lên nhanh nhất?*
+*Câu hỏi trung tâm: Trong không gian nhiều chiều, đại lượng nào đóng vai trò "đạo hàm tổng quát" và chỉ hướng tăng nhanh nhất?*
 Tổng quát hóa đạo hàm thành **ma trận Jacobi**, giải thích ý nghĩa hình học của vector gradient $\nabla f$ (vuông góc với đường đồng mức và chỉ hướng tăng nhanh nhất), định lý hàm ẩn, khai triển Taylor nhiều biến với ma trận Hessian, và chứng minh thuật toán **lan truyền ngược (backpropagation)** chính là quy tắc chuỗi trên đồ thị tính toán.
 
 ### [Chương 12: Cực trị của hàm nhiều biến]({{ site.baseurl }}/contents/vi/chapter12/) (5 bài)
@@ -75,7 +81,9 @@ Phân loại điểm tới hạn bằng dấu định thức/trị riêng ma tr�
 
 ---
 
-## Phần IV. Giải tích 2 — Tích phân bội và Giải tích Vector (Chương 13–15, 17 bài)
+## Giai đoạn IV · Chương 13–15 — Từ biến thiên cục bộ đến cấu trúc toàn cục (17 bài)
+
+*Tích phân bội, trường vector, thông lượng và các định lý tích phân.*
 
 ### [Chương 13: Tích phân bội]({{ site.baseurl }}/contents/vi/chapter13/) (6 bài)
 *Câu hỏi trung tâm: Khi đổi hệ tọa độ cong trên mặt phẳng hoặc trong không gian, phần tử diện tích và thể tích bị co giãn theo hệ số nào?*
@@ -99,4 +107,4 @@ Tham số hóa mặt cong, tính diện tích mặt và **thông lượng (flux)
 
 ---
 
-*English summary: **Calculus Self-Learning** covers single-variable and multivariable calculus across **16 chapters and 86 bilingual lessons** (Calculus I: Chapters 00–08; Calculus II: Chapters 09–15), accompanied by **82 interactive HTML visualizations** and **38 Manim motion reels**. Each lesson follows an 8-step pedagogical flow from intuition and interactive exploration to formal proofs ($\varepsilon\text{--}\delta$, MVT, Taylor, Jacobian, Lagrange multipliers) and 5-tier exercises, culminating in the generalized Stokes theorem $\int_{\partial\Omega}\omega = \int_\Omega d\omega$. Start with [Chapter 00 (English)]({{ site.baseurl }}/contents/en/chapter00/) or switch language from any lesson.*
+*English summary: **Calculus Self-Learning** presents calculus as the mathematical language of change, continuity, local structure, and accumulation across **16 chapters and 86 bilingual lessons**, organized into four conceptual stages—from real numbers, limits, and derivatives (Chapters 00–03), integrals and Taylor/Fourier series (04–08), multivariable differentiation and optimization (09–12), to multiple integrals, vector fields, and the unified Stokes theorem $\int_{\partial\Omega}\omega = \int_\Omega d\omega$ (13–15). Start with [Chapter 00 (English)]({{ site.baseurl }}/contents/en/chapter00/) or switch language from any lesson.*
