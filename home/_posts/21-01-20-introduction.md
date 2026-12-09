@@ -20,13 +20,13 @@ Thước kẻ chỉ đo được đoạn thẳng; đại số sơ cấp chỉ gi
 
 $$\int_{\partial\Omega} \omega = \int_{\Omega} d\omega$$
 
-Đó là **Công thức Stokes tổng quát** ([Bài 15_06]({{ site.baseurl }}/contents/vi/chapter15/15_06_Tong_ket_mot_cong_thuc_cho_moi_dinh_ly/)). Công thức Newton–Leibniz trên đoạn thẳng, Định lý cơ bản cho tích phân đường, Định lý Green trên mặt phẳng, Định lý Stokes trên mặt cong và Định lý Gauss trong không gian ba chiều đều là năm gương mặt khác nhau của cùng một định lý: *tích phân của một đại lượng "vi phân" bên trong miền $\Omega$ luôn bằng tổng đóng góp trên biên $\partial\Omega$ của miền đó*.
+Đó là **Công thức Stokes tổng quát** ([Bài 15_06]({{ site.baseurl }}/contents/vi/chapter15/15_06_Tong_ket_mot_cong_thuc_cho_moi_dinh_ly/)). Công thức Newton–Leibniz trên đoạn thẳng, Định lý cơ bản cho tích phân đường, Định lý Green trên mặt phẳng, Định lý Stokes trên mặt cong và Định lý Gauss trong không gian ba chiều đều là năm biểu hiện khác nhau của cùng một định lý: *tích phân của một đại lượng "vi phân" bên trong miền $\Omega$ luôn bằng tổng đóng góp trên biên $\partial\Omega$ của miền đó*.
 
 </div>
 
-## Triết lý sư phạm: Trực giác đi trước, chặt chẽ theo sau
+## Phương pháp giảng dạy: Từ trực giác đến chứng minh chặt chẽ
 
-Khóa học gồm **16 chương (86 bài giảng song ngữ Việt – Anh)**, chia thành **Giải tích 1** (Chương 00–08, 48 bài) và **Giải tích 2** (Chương 09–15, 38 bài), được biên soạn cho sinh viên đại học khối kỹ thuật, công nghệ thông tin, khoa học dữ liệu và người tự học muốn nắm vững cả *bản chất hình học* lẫn *kỷ luật chứng minh*.
+Khóa học gồm **16 chương (86 bài giảng song ngữ Việt – Anh)**, chia thành **Giải tích 1** (Chương 00–08, 48 bài) và **Giải tích 2** (Chương 09–15, 38 bài), được biên soạn cho sinh viên đại học khối kỹ thuật, công nghệ thông tin, khoa học dữ liệu và người tự học muốn nắm vững cả *bản chất hình học* lẫn *tư duy chứng minh*.
 
 Khác với cách học chỉ thuộc công thức tính nhanh hay ngược lại chỉ sa vào ký hiệu trừu tượng ngay từ trang đầu, mỗi bài học được thiết kế theo **quy trình sư phạm 8 bước**:
 
