@@ -93,7 +93,7 @@ Tại $(0.1,0.2)$: xấp xỉ bậc một cho $1.10000$, xấp xỉ bậc hai ch
 
 $$h = -H^{-1}\nabla f.$$
 
-Quay lại hàm mất mát dẹt $L=(w_1-1)^2+10w_2^2$ từ $(0,1)$ ở bài 11_02: $\nabla L=(-2,20)$, $H=\operatorname{diag}(2,20)$, bước Newton cho $h=(1,-1)$, đưa ta tới ngay cực tiểu $(1,0)$ **chỉ sau đúng $1$ bước**, hoàn toàn miễn nhiễm với độ dẹt đường mức! (Cái giá phải trả là chi phí tính và nghịch đảo ma trận $H$ kích thước $n\times n$ rất lớn trong mạng nơ-ron sâu.)
+Quay lại hàm mất mát dẹt $L=(w_1-1)^2+10w_2^2$ từ $(0,1)$ ở bài 11_02: $\nabla L=(-2,20)$, $H=\operatorname{diag}(2,20)$, bước Newton cho $h=(1,-1)$, đưa ta tới ngay cực tiểu $(1,0)$ **chỉ sau đúng $1$ bước**, hoàn toàn miễn nhiễm với độ dẹt đường đồng mức! (Cái giá phải trả là chi phí tính và nghịch đảo ma trận $H$ kích thước $n\times n$ rất lớn trong mạng nơ-ron sâu.)
 
 **Vật lý: Dao động điều hòa nhỏ.** Gần vị trí cân bằng $\nabla V(a)=0$, thế năng $V(a+h)\approx V(a)+\tfrac12h^\top Hh$, nên mọi hệ cơ học dao động quanh cân bằng đều hành xử như các dao động điều hòa độc lập, với tần số riêng do các trị riêng của $H$ quyết định.
 
@@ -144,7 +144,7 @@ Quay lại hàm mất mát dẹt $L=(w_1-1)^2+10w_2^2$ từ $(0,1)$ ở bài 11_
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. Tại sao phương pháp Newton giải quyết được hàm bậc hai lồi trong $1$ bước bất kể đường mức dẹt đến đâu, nhưng khi tối ưu mạng nơ-ron hàng triệu tham số người ta vẫn ưu tiên các biến thể gradient bậc một (như Adam)?
+7. Tại sao phương pháp Newton giải quyết được hàm bậc hai lồi trong $1$ bước bất kể đường đồng mức dẹt đến đâu, nhưng khi tối ưu mạng nơ-ron hàng triệu tham số người ta vẫn ưu tiên các biến thể gradient bậc một (như Adam)?
 {: start="7"}
 
 <details markdown="1">

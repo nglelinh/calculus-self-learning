@@ -243,7 +243,7 @@ function arrows3d(pts, vecs, len, color) {
 <div class="wrap">
 <h1>Tích vô hướng và tích có hướng</h1>
 <div class="ctl">
-  <span class="hint">Kéo đầu mút của hai vectơ <b style="color:#2b6cb0">u</b> và <b style="color:#dd6b20">v</b>.</span>
+  <span class="hint">Kéo đầu mút của hai vector <b style="color:#2b6cb0">u</b> và <b style="color:#dd6b20">v</b>.</span>
   <label><input type="checkbox" id="pr" checked> Hình chiếu của v lên u</label>
   <label><input type="checkbox" id="pa" checked> Hình bình hành</label>
 </div>
@@ -251,7 +251,7 @@ function arrows3d(pts, vecs, len, color) {
 <div class="readout" id="ro"></div>
 <div class="note">
 <p><b>Tích vô hướng</b> $u\cdot v=u_1v_1+u_2v_2=|u|\,|v|\cos\theta$. Nó dương khi góc nhọn, bằng 0 khi vuông góc, âm khi góc tù. Hình chiếu của $v$ lên $u$ (đoạn tím) có độ dài đại số $\dfrac{u\cdot v}{|u|}$.</p>
-<p><b>Tích có hướng</b> của hai vectơ trong mặt phẳng $z=0$ là $u\times v=(0,0,\,u_1v_2-u_2v_1)$. Độ dài của nó bằng diện tích hình bình hành $|u|\,|v|\sin\theta$; dấu cho biết chiều quay từ $u$ sang $v$ (dương: ngược chiều kim đồng hồ, vectơ hướng ra khỏi màn hình).</p>
+<p><b>Tích có hướng</b> của hai vector trong mặt phẳng $z=0$ là $u\times v=(0,0,\,u_1v_2-u_2v_1)$. Độ dài của nó bằng diện tích hình bình hành $|u|\,|v|\sin\theta$; dấu cho biết chiều quay từ $u$ sang $v$ (dương: ngược chiều kim đồng hồ, vector hướng ra khỏi màn hình).</p>
 </div>
 <script>
 const P = new Plot('cv', {equal: true});

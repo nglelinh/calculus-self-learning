@@ -57,7 +57,7 @@ $$x = r\cos\theta, \quad y = r\sin\theta; \qquad r^2 = x^2 + y^2, \quad \tan\the
 
 Tại sao diện tích miền giới hạn bởi đường cong cực $r = f(\theta)$ trên $[\alpha, \beta]$ lại là $\dfrac{1}{2}\int_\alpha^\beta r^2\,d\theta$, chứ không phải $\int_\alpha^\beta r\,d\theta$?
 
-Bởi khi chia $[a, b]$ trong tọa độ Descartes, mỗi mảnh con là một **hình chữ nhật** rộng $\Delta x$, cao $y$. Còn trong tọa độ cực, khi chia góc $[\alpha, \beta]$ thành các góc nhỏ $\Delta\theta_i$, mỗi mảnh con không phải hình chữ nhật mà là một **hình quạt tròn** bán kính $r = f(\theta_i^*)$! Một hình quạt góc $\Delta\theta$ chiếm tỉ lệ $\dfrac{\Delta\theta}{2\pi}$ của cả hình tròn diện tích $\pi r^2$, nên diện tích của nó là $\dfrac{\Delta\theta}{2\pi}\cdot \pi r^2 = \dfrac{1}{2}r^2\Delta\theta$.
+Bởi khi chia $[a, b]$ trong tọa độ Descartes, mỗi mảnh con là một **hình chữ nhật** rộng $\Delta x$, cao $y$. Còn trong tọa độ cực, khi chia góc $[\alpha, \beta]$ thành các góc nhỏ $\Delta\theta_i$, mỗi mảnh con không phải hình chữ nhật mà là một **hình quạt tròn** bán kính $r = f(\theta_i^*)$! Một hình quạt góc $\Delta\theta$ chiếm tỷ lệ $\dfrac{\Delta\theta}{2\pi}$ của cả hình tròn diện tích $\pi r^2$, nên diện tích của nó là $\dfrac{\Delta\theta}{2\pi}\cdot \pi r^2 = \dfrac{1}{2}r^2\Delta\theta$.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Diện tích trong toạ độ cực).** Nếu $f(\theta) \ge 0$ liên tục trên $[\alpha, \beta]$ với $0 < \beta - \alpha \le 2\pi$, thì diện tích miền giới hạn bởi $r = f(\theta)$ và hai tia $\theta = \alpha$, $\theta = \beta$ là
@@ -163,7 +163,7 @@ Hệ tọa độ cực, trụ và cầu là nền tảng cho định vị địa
 
 ### Nhóm A – Địa lý: Khoảng cách đường tròn lớn trên mặt Trái Đất
 
-- **Tính khoảng cách giữa hai thành phố:** Trên quả cầu Trái Đất bán kính $R = 6371\text{ km}$, mỗi vị trí có vĩ độ $\lambda = 90^\circ - \varphi$ và kinh độ $\theta$. Đổi hai vị trí về vectơ đơn vị Descartes $(\cos\lambda\cos\theta,\ \cos\lambda\sin\theta,\ \sin\lambda)$ rồi lấy tích vô hướng để tìm góc ở tâm $\Delta\sigma$: khoảng cách ngắn nhất dọc theo mặt cầu là $d = R\,\Delta\sigma$.
+- **Tính khoảng cách giữa hai thành phố:** Trên quả cầu Trái Đất bán kính $R = 6371\text{ km}$, mỗi vị trí có vĩ độ $\lambda = 90^\circ - \varphi$ và kinh độ $\theta$. Đổi hai vị trí về vector đơn vị Descartes $(\cos\lambda\cos\theta,\ \cos\lambda\sin\theta,\ \sin\lambda)$ rồi lấy tích vô hướng để tìm góc ở tâm $\Delta\sigma$: khoảng cách ngắn nhất dọc theo mặt cầu là $d = R\,\Delta\sigma$.
 - Với **Hà Nội** ($21.03^\circ\text{B}, 105.85^\circ\text{Đ}$) và **TP. Hồ Chí Minh** ($10.78^\circ\text{B}, 106.70^\circ\text{Đ}$), góc ở tâm là $\Delta\sigma \approx 0.1795\text{ rad}$, cho khoảng cách chim bay là $6371 \times 0.1795 \approx 1143\text{ km}$.
 
 ### Nhóm B – Kỹ thuật Radar và Robot

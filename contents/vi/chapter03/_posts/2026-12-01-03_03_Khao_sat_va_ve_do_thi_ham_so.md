@@ -78,7 +78,7 @@ Tương tự khi $x \to -\infty$.
 - *(Chiều đảo)* Ngược lại, nếu $a = \lim_{x \to +\infty} \frac{f(x)}{x}$ và $b = \lim_{x \to +\infty} (f(x) - ax)$ hữu hạn thì $\lim_{x \to +\infty} (f(x) - ax - b) = b - b = 0$.
 </div>
 
-**Điểm tinh tế cần nhớ:**
+**Điểm cần lưu ý:**
 - **Hai phía $\pm\infty$ có thể có hai tiệm cận khác nhau:** Với hàm phân thức hữu tỉ, tiệm cận xiên ở $+\infty$ và $-\infty$ là một. Nhưng với hàm chứa căn như $f(x) = \sqrt{x^2 + 2x}$, khi $x \to +\infty$ ta có $\sqrt{x^2} = x$ cho tiệm cận $y = x + 1$, còn khi $x \to -\infty$ thì $\sqrt{x^2} = -x$ lại cho tiệm cận $y = -x - 1$!
 - **Cực đại địa phương có thể nhỏ hơn cực tiểu địa phương:** Ở các hàm có tiệm cận đứng chia đồ thị thành hai nhánh rời nhau (như $\frac{x^2}{x-1}$), đỉnh của nhánh trái có thể nằm thấp hơn hẳn đáy của nhánh phải.
 - **Đồ thị *có thể* cắt tiệm cận ngang hoặc xiên:** Tiệm cận chỉ mô tả hành vi khi $x \to \pm\infty$, không cấm đồ thị cắt qua nó ở vùng hữu hạn (ví dụ $y = \frac{\sin x}{x}$ cắt tiệm cận ngang $y = 0$ vô số lần!).

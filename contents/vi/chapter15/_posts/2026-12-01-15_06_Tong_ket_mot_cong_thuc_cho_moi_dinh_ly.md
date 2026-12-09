@@ -167,7 +167,7 @@ với tốc độ truyền sóng $c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \appr
 9. Cho $2$-dạng $\omega=x\,dy\wedge dz+y\,dz\wedge dx+z\,dx\wedge dy$. Tính $d\omega$ và giải thích vì sao $\iint_{\partial E}\omega=\iiint_E d\omega$ khôi phục công thức thể tích $V(E)=\tfrac13\iint_{\partial E}r\cdot n\,dS$.
 10. Tính đạo hàm ngoài $d\omega$ của $1$-dạng $\omega=f\,dg$ với $f,g$ là các hàm trơn trên $\mathbb R^2$, từ đó suy ra dạng $\oint_{\partial D}f\,dg=\iint_D df\wedge dg$ của định lý Green.
 11. Xác định định lý cổ điển tương ứng với $\int_{\partial M}\omega=\int_M d\omega$ khi: *(a)* $\omega$ là $0$-dạng trên $[a,b]$; *(b)* $\omega$ là $1$-dạng trên mặt cong có biên trong $\mathbb R^3$; *(c)* $\omega$ là $2$-dạng trên khối đặc trong $\mathbb R^3$.
-12. Kiểm tra trực tiếp $d(d\omega)=0$ cho mọi $1$-dạng $\omega=P\,dx+Q\,dy+R\,dz$ khả vi cấp $2$ trên $\mathbb R^3$, và nêu đồng nhất thức giải tích vectơ tương ứng.
+12. Kiểm tra trực tiếp $d(d\omega)=0$ cho mọi $1$-dạng $\omega=P\,dx+Q\,dy+R\,dz$ khả vi cấp $2$ trên $\mathbb R^3$, và nêu đồng nhất thức giải tích vector tương ứng.
 13. Xét $1$-dạng $\omega=\dfrac{-y\,dx+x\,dy}{x^2+y^2}$ trên $\mathbb R^2\setminus\lbrace 0\rbrace$. Kiểm tra $d\omega=0$, nhưng $\oint_{x^2+y^2=1}\omega=2\pi\ne 0$. Vì sao điều này không mâu thuẫn với định lý Stokes/Green?
 {: start="9"}
 

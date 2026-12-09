@@ -75,9 +75,9 @@ $$f(e) \ge f(c) > f(d) \implies e \ne d.$$
 Vậy không thể có $d \in I$ nào với $f(d) < f(c)$, tức $c$ là cực tiểu toàn cục trên $I$.
 </div>
 
-**Điểm tinh tế cần nhớ:**
+**Điểm cần lưu ý:**
 - **Địa phương $\ne$ Toàn cục:** Giải $f'(c) = 0$ và thấy $f''(c) > 0$ chỉ mới bảo đảm $c$ là cực tiểu *trong một lân cận nhỏ*. Nếu miền là khoảng mở $(0, \infty)$ mà hàm có nhiều hơn một điểm tới hạn (hoặc có tiệm cận), ta **bắt buộc** phải lập bảng biến thiên hoặc dùng Định lý 1 / tính lồi để khẳng định toàn cục.
-- **Độ nhạy bậc hai quanh điểm tối ưu:** Theo xấp xỉ Taylor bậc hai tại điểm tối ưu $f'(x^*) = 0$, ta có $\Delta f = f(x^* + \Delta x) - f(x^*) \approx \frac{1}{2}f''(x^*)(\Delta x)^2$. Sai số hàm mục tiêu chỉ tỉ lệ với *bình phương* độ lệch biến!
+- **Độ nhạy bậc hai quanh điểm tối ưu:** Theo xấp xỉ Taylor bậc hai tại điểm tối ưu $f'(x^*) = 0$, ta có $\Delta f = f(x^* + \Delta x) - f(x^*) \approx \frac{1}{2}f''(x^*)(\Delta x)^2$. Sai số hàm mục tiêu chỉ tỷ lệ với *bình phương* độ lệch biến!
 
 ## 5. Ví dụ minh họa và thí nghiệm khám phá
 
@@ -113,14 +113,14 @@ Kết luận: lon tiết kiệm nhôm nhất có **chiều cao bằng đường 
 
 Hãy tự trả lời 3 câu hỏi khám phá sau:
 1. Tại sao lệch bán kính tới $\pm 10\%$ mà diện tích nhôm chỉ tăng khoảng $1\%$?
-2. Nếu giữ nguyên tỉ lệ vật liệu (nắp/đáy dày gấp $k$ lần thân), điều kiện $h = 2r$ sẽ thay đổi thành gì (xem thêm bài tập 5)?
+2. Nếu giữ nguyên tỷ lệ vật liệu (nắp/đáy dày gấp $k$ lần thân), điều kiện $h = 2r$ sẽ thay đổi thành gì (xem thêm bài tập 5)?
 3. Nếu bỏ đi một nắp trên (làm cốc trụ không nắp), chiều cao tối ưu sẽ bằng $r$ hay $2r$?
 
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Vì tại $r^*$, $S'(r^*) = 0$: sai số cấp một triệt tiêu, độ tăng tỉ lệ với $(\Delta r)^2$, mà $(0{,}1)^2 = 0{,}01 = 1\%$.
-2. Khi nắp và đáy dày gấp $k$ lần thân, lượng vật liệu tỉ lệ với $2k\pi r^2 + \frac{2V}{r}$, cực tiểu đạt tại $h = 2kr$ (nắp dày hơn $\implies$ thu nhỏ bán kính và tăng chiều cao!).
+1. Vì tại $r^*$, $S'(r^*) = 0$: sai số cấp một triệt tiêu, độ tăng tỷ lệ với $(\Delta r)^2$, mà $(0{,}1)^2 = 0{,}01 = 1\%$.
+2. Khi nắp và đáy dày gấp $k$ lần thân, lượng vật liệu tỷ lệ với $2k\pi r^2 + \frac{2V}{r}$, cực tiểu đạt tại $h = 2kr$ (nắp dày hơn $\implies$ thu nhỏ bán kính và tăng chiều cao!).
 3. Không nắp: $S = \pi r^2 + \frac{2V}{r}$, đạo hàm $2\pi r - \frac{2V}{r^2} = 0 \implies V = \pi r^3 \implies h = r$ (chiều cao bằng bán kính).
 
 </details>
@@ -203,7 +203,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. Vật liệu tỉ lệ với $M = 2k\pi r^2 + 2\pi rh = 2k\pi r^2 + \tfrac{2V}{r}$. $M' = 0$ cho $r^3 = \tfrac{V}{2k\pi}$, tức $\pi r^2 h = V = 2k\pi r^3$, suy ra $h = 2kr$.
+5. Vật liệu tỷ lệ với $M = 2k\pi r^2 + 2\pi rh = 2k\pi r^2 + \tfrac{2V}{r}$. $M' = 0$ cho $r^3 = \tfrac{V}{2k\pi}$, tức $\pi r^2 h = V = 2k\pi r^3$, suy ra $h = 2kr$.
 6. $b = \bar{y}$ (trung bình cộng). Với trị tuyệt đối, đạo hàm (khi tồn tại) bằng số điểm $y_i < b$ trừ số điểm $y_i > b$; cực tiểu đạt tại **trung vị** (median).
 {: start="5"}
 

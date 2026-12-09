@@ -7,14 +7,14 @@ lang: vi
 categories:
 - chapter09
 lesson_type: required
-excerpt: "Vận tốc, tốc độ, gia tốc; vectơ tiếp tuyến và pháp tuyến đơn vị; độ cong; thành phần tiếp tuyến và pháp tuyến của gia tốc; chuyển động ném xiên và quỹ đạo vệ tinh."
+excerpt: "Vận tốc, tốc độ, gia tốc; vector tiếp tuyến và pháp tuyến đơn vị; độ cong; thành phần tiếp tuyến và pháp tuyến của gia tốc; chuyển động ném xiên và quỹ đạo vệ tinh."
 ---
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- tính vận tốc, tốc độ, gia tốc và dựng các vectơ đơn vị $\mathbf{T}, \mathbf{N}$ của chuyển động $\mathbf{r}(t)$;
+- tính vận tốc, tốc độ, gia tốc và dựng các vector đơn vị $\mathbf{T}, \mathbf{N}$ của chuyển động $\mathbf{r}(t)$;
 - hiểu bản chất hình học và tính được độ cong $\kappa$ của đường cong phẳng và đường cong không gian;
 - phân tách gia tốc thành thành phần tiếp tuyến $a_T$ (đổi tốc độ) và pháp tuyến $a_N$ (đổi hướng);
 - vận dụng phân tách gia tốc để giải bài toán ném xiên, quỹ đạo vệ tinh và thiết kế khúc cua an toàn.
@@ -31,16 +31,16 @@ Câu trả lời nằm ở việc **tách gia tốc $\mathbf{a}$ thành hai thà
 
 ## 2. Trực giác hình học: Khung $\mathbf{T}, \mathbf{N}$ và Độ cong
 
-Xét chất điểm chuyển động theo quỹ đạo $\mathbf{r}(t)$ trong $\mathbb{R}^3$. Khi $t$ thay đổi, tại mỗi vị trí trên đường cong ta gắn một hệ trục di động gồm hai vectơ đơn vị trực giao với nhau:
-- **Vectơ tiếp tuyến đơn vị $\mathbf{T}(t)$:** chỉ đúng hướng đang đi tới của chất điểm.
-- **Vectơ pháp tuyến chính đơn vị $\mathbf{N}(t)$:** vì $\lVert\mathbf{T}(t)\rVert = 1$ không đổi nên theo bài 09_03, $\mathbf{T}'(t) \perp \mathbf{T}(t)$. Chuẩn hóa $\mathbf{T}'(t)$ cho $\mathbf{N}(t)$—mũi tên luôn **chỉ vào phía lõm** nơi đường cong đang uốn vào!
+Xét chất điểm chuyển động theo quỹ đạo $\mathbf{r}(t)$ trong $\mathbb{R}^3$. Khi $t$ thay đổi, tại mỗi vị trí trên đường cong ta gắn một hệ trục di động gồm hai vector đơn vị trực giao với nhau:
+- **Vector tiếp tuyến đơn vị $\mathbf{T}(t)$:** chỉ đúng hướng đang đi tới của chất điểm.
+- **Vector pháp tuyến chính đơn vị $\mathbf{N}(t)$:** vì $\lVert\mathbf{T}(t)\rVert = 1$ không đổi nên theo bài 09_03, $\mathbf{T}'(t) \perp \mathbf{T}(t)$. Chuẩn hóa $\mathbf{T}'(t)$ cho $\mathbf{N}(t)$—mũi tên luôn **chỉ vào phía lõm** nơi đường cong đang uốn vào!
 
 Để đo xem đường cong "gắt" hay "thoai thoải" đến mức nào, ta không thể dùng $\lVert\mathbf{T}'(t)\rVert$ trực tiếp vì nó phụ thuộc vào tốc độ chạy nhanh hay chậm. Thay vào đó, ta đo tốc độ quay của $\mathbf{T}$ theo **độ dài cung $s$** (tức đi với tốc độ chuẩn $1\text{ m/s}$): đại lượng đó chính là **độ cong $\kappa$**.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Vận tốc, Gia tốc, Khung $\mathbf{T}, \mathbf{N}$ và Độ cong).** Với hàm vị trí $\mathbf{r}(t)$ khả vi hai lần:
 - **Vận tốc:** $\mathbf{v}(t) = \mathbf{r}'(t)$; **tốc độ:** $v = \lVert\mathbf{v}(t)\rVert = \dfrac{ds}{dt}$; **gia tốc:** $\mathbf{a}(t) = \mathbf{r}''(t)$.
-- Khi $\mathbf{v} \ne \mathbf{0}$: **vectơ tiếp tuyến đơn vị** $\mathbf{T} = \dfrac{\mathbf{v}}{\lVert\mathbf{v}\rVert}$; và khi $\mathbf{T}' \ne \mathbf{0}$: **vectơ pháp tuyến đơn vị** $\mathbf{N} = \dfrac{\mathbf{T}'}{\lVert\mathbf{T}'\rVert}$.
+- Khi $\mathbf{v} \ne \mathbf{0}$: **vector tiếp tuyến đơn vị** $\mathbf{T} = \dfrac{\mathbf{v}}{\lVert\mathbf{v}\rVert}$; và khi $\mathbf{T}' \ne \mathbf{0}$: **vector pháp tuyến đơn vị** $\mathbf{N} = \dfrac{\mathbf{T}'}{\lVert\mathbf{T}'\rVert}$.
 - **Độ cong** là tốc độ thay đổi hướng của tiếp tuyến theo độ dài cung $s$:
   $$\kappa = \left\lVert\frac{d\mathbf{T}}{ds}\right\rVert.$$
   Nghịch đảo $R = \dfrac{1}{\kappa}$ (khi $\kappa > 0$) gọi là **bán kính cong** (bán kính của đường tròn bám sát đường cong nhất tại điểm đó).
@@ -65,7 +65,7 @@ $$a_T = \frac{d\lVert\mathbf{v}\rVert}{dt} = \frac{\mathbf{v}\cdot\mathbf{a}}{\l
 
 $$\mathbf{a} = \mathbf{v}' = \frac{d\lVert\mathbf{v}\rVert}{dt}\,\mathbf{T} + \lVert\mathbf{v}\rVert\,\mathbf{T}'.$$
 
-Theo quy tắc dây chuyền, $\mathbf{T}' = \dfrac{d\mathbf{T}}{ds}\dfrac{ds}{dt} = \dfrac{d\mathbf{T}}{ds}\lVert\mathbf{v}\rVert$. Vì $\mathbf{N}$ là vectơ đơn vị cùng hướng với $\mathbf{T}'$ (nên cùng hướng với $\dfrac{d\mathbf{T}}{ds}$) và độ dài của $\dfrac{d\mathbf{T}}{ds}$ bằng $\kappa$, ta có $\dfrac{d\mathbf{T}}{ds} = \kappa\mathbf{N}$. Suy ra $\mathbf{T}' = \kappa\lVert\mathbf{v}\rVert\mathbf{N}$. Thay vào biểu thức $\mathbf{a}$ thu được:
+Theo quy tắc dây chuyền, $\mathbf{T}' = \dfrac{d\mathbf{T}}{ds}\dfrac{ds}{dt} = \dfrac{d\mathbf{T}}{ds}\lVert\mathbf{v}\rVert$. Vì $\mathbf{N}$ là vector đơn vị cùng hướng với $\mathbf{T}'$ (nên cùng hướng với $\dfrac{d\mathbf{T}}{ds}$) và độ dài của $\dfrac{d\mathbf{T}}{ds}$ bằng $\kappa$, ta có $\dfrac{d\mathbf{T}}{ds} = \kappa\mathbf{N}$. Suy ra $\mathbf{T}' = \kappa\lVert\mathbf{v}\rVert\mathbf{N}$. Thay vào biểu thức $\mathbf{a}$ thu được:
 
 $$\mathbf{a} = \frac{d\lVert\mathbf{v}\rVert}{dt}\,\mathbf{T} + \kappa\lVert\mathbf{v}\rVert^2\,\mathbf{N}.$$
 
@@ -74,8 +74,8 @@ Bây giờ, lấy tích vô hướng với $\mathbf{v} = \lVert\mathbf{v}\rVert\
 Tương tự, lấy tích có hướng với $\mathbf{v} = \lVert\mathbf{v}\rVert\mathbf{T}$ (nhớ $\mathbf{T}\times\mathbf{T}=\mathbf{0}$): $\mathbf{v}\times\mathbf{a} = \kappa\lVert\mathbf{v}\rVert^3(\mathbf{T}\times\mathbf{N})$. Vì $\mathbf{T}$ và $\mathbf{N}$ vuông góc và đều có độ dài $1$, nên $\lVert\mathbf{T}\times\mathbf{N}\rVert = 1$. Lấy độ dài hai vế được $\lVert\mathbf{v}\times\mathbf{a}\rVert = \kappa\lVert\mathbf{v}\rVert^3$, cho cả công thức $\kappa$ lẫn $a_N = \kappa\lVert\mathbf{v}\rVert^2 = \dfrac{\lVert\mathbf{v}\times\mathbf{a}\rVert}{\lVert\mathbf{v}\rVert}$.
 </div>
 
-**Điểm tinh tế cần nhớ:**
-- Thành phần pháp tuyến $a_N = \kappa v^2$ tỉ lệ với **bình phương tốc độ** $v^2$: nếu bạn chạy vào cùng một khúc cua với tốc độ tăng gấp đôi, gia tốc ngang (và lực ma sát cần để xe không trượt) tăng gấp **4 lần**!
+**Điểm cần lưu ý:**
+- Thành phần pháp tuyến $a_N = \kappa v^2$ tỷ lệ với **bình phương tốc độ** $v^2$: nếu bạn chạy vào cùng một khúc cua với tốc độ tăng gấp đôi, gia tốc ngang (và lực ma sát cần để xe không trượt) tăng gấp **4 lần**!
 - Với đồ thị phẳng $y = f(x)$ (coi như đường cong không gian $\mathbf{r}(t) = (t, f(t), 0)$), công thức Định lý 1 rút gọn thành:
   $$\kappa(x) = \frac{\lvert f''(x)\rvert}{\bigl(1 + f'(x)^2\bigr)^{3/2}}.$$
 
@@ -212,7 +212,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Bộ đôi $(\mathbf{T}, \mathbf{N})$ mới chỉ mô tả độ uốn của đường cong trong mặt phẳng mật tiếp. Trong không gian 3D, đường cong còn có thể "xoắn" ra khỏi mặt phẳng đó (như đường xoắn ốc). Hãy tìm hiểu **vectơ binormal** $\mathbf{B} = \mathbf{T}\times\mathbf{N}$, **độ xoắn (torsion) $\tau$** và hệ phương trình **Frenet–Serret** mô tả trọn vẹn hình học của mọi đường cong 3D!
+9. *(Đọc thêm)* Bộ đôi $(\mathbf{T}, \mathbf{N})$ mới chỉ mô tả độ uốn của đường cong trong mặt phẳng mật tiếp. Trong không gian 3D, đường cong còn có thể "xoắn" ra khỏi mặt phẳng đó (như đường xoắn ốc). Hãy tìm hiểu **vector binormal** $\mathbf{B} = \mathbf{T}\times\mathbf{N}$, **độ xoắn (torsion) $\tau$** và hệ phương trình **Frenet–Serret** mô tả trọn vẹn hình học của mọi đường cong 3D!
 {: start="9"}
 
 <details markdown="1">
@@ -230,7 +230,7 @@ Tuyển chọn $10$ bài tập Hình học giải tích không gian và Đườn
 1. Cho $\vec{a} = (1, -2, 2)$ và $\vec{b} = (2, 1, -2)$. Tính $\vec{a}\cdot\vec{b}$ và $\vec{a}\times\vec{b}$.
 2. Viết phương trình mặt phẳng qua $M(1, 2, 3)$ và vuông góc với $\vec{n} = (2, -1, 4)$.
 3. Tìm khoảng cách từ gốc toạ độ $O$ tới mặt phẳng $2x - 2y + z - 9 = 0$.
-4. Tìm vectơ tiếp tuyến đơn vị $\vec{T}(t)$ của đường xoắn ốc $\vec{r}(t) = (a\cos t, a\sin t, bt)$.
+4. Tìm vector tiếp tuyến đơn vị $\vec{T}(t)$ của đường xoắn ốc $\vec{r}(t) = (a\cos t, a\sin t, bt)$.
 5. Tính độ dài một vòng của đường xoắn ốc $\vec{r}(t) = (3\cos t, 3\sin t, 4t)$ ($0 \le t \le 2\pi$).
 6. Tính độ cong $\kappa$ của đường tròn bán kính $R$: $\vec{r}(t) = (R\cos t, R\sin t, 0)$.
 7. Tính độ cong của parabol $y = x^2$ tại đỉnh $(0, 0)$.

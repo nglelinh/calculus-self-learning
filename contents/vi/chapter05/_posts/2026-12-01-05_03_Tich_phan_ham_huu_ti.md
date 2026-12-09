@@ -23,7 +23,7 @@ excerpt: "Chia đa thức, phân tích phân thức thành các phân thức đ�
 
 ## 1. Bài toán mở đầu: Tăng trưởng bị giới hạn
 
-Khi một sản phẩm công nghệ mới ra mắt trong thị trường có tối đa $M$ khách hàng tiềm năng, tốc độ tăng trưởng số người dùng $P(t)$ tỉ lệ với cả số người đang dùng $P$ lẫn phần thị trường còn trống $(1 - P/M)$:
+Khi một sản phẩm công nghệ mới ra mắt trong thị trường có tối đa $M$ khách hàng tiềm năng, tốc độ tăng trưởng số người dùng $P(t)$ tỷ lệ với cả số người đang dùng $P$ lẫn phần thị trường còn trống $(1 - P/M)$:
 
 $$\frac{dP}{dt} = kP\left(1 - \frac{P}{M}\right).$$
 

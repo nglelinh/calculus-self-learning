@@ -89,7 +89,7 @@ Phần sai số $(\Delta x)^2$ nhỏ hơn bậc của $\Delta x$, nên triệt t
 
 ### Khi nào chọn Đĩa/Vòng đệm, khi nào chọn Vỏ trụ?
 
-Điểm tinh tế cần nhớ là mối quan hệ giữa **dải cắt** và **trục quay**:
+Điểm cần lưu ý là mối quan hệ giữa **dải cắt** và **trục quay**:
 - **Dải cắt vuông góc trục quay $\implies$ Đĩa hoặc Vòng đệm.**
 - **Dải cắt song song trục quay $\implies$ Vỏ trụ.**
 
@@ -138,11 +138,11 @@ Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính
 **Thí nghiệm 1.** Xét ba bồn chứa có cùng chiều cao $H$:
 - **Bồn 1 (Hình trụ):** bán kính không đổi $R$ ($V(h) = \pi R^2 h$).
 - **Bồn 2 (Paraboloid):** quay $y = x^2$ quanh $Oy$, tức bán kính ở độ cao $y$ là $\sqrt{y}$ ($V(h) = \pi\int_0^h y\,dy = \tfrac{\pi}{2}h^2$).
-- **Bồn 3 (Hình nón ngược đỉnh dưới):** bán kính ở độ cao $y$ tỉ lệ thuận với $y$, tức $r(y) = ky$ ($V(h) = \pi\int_0^h k^2 y^2\,dy = \tfrac{\pi k^2}{3}h^3$).
+- **Bồn 3 (Hình nón ngược đỉnh dưới):** bán kính ở độ cao $y$ tỷ lệ thuận với $y$, tức $r(y) = ky$ ($V(h) = \pi\int_0^h k^2 y^2\,dy = \tfrac{\pi k^2}{3}h^3$).
 
-Ta lập bảng tỉ lệ phần trăm dung tích $\dfrac{V(h)}{V(H)}$ theo tỉ lệ chiều cao mực nước $\dfrac{h}{H}$:
+Ta lập bảng tỷ lệ phần trăm dung tích $\dfrac{V(h)}{V(H)}$ theo tỷ lệ chiều cao mực nước $\dfrac{h}{H}$:
 
-| Tỉ lệ chiều cao $h/H$ | Bồn trụ ($h/H$) | Bồn paraboloid $(h/H)^2$ | Bồn nón ngược $(h/H)^3$ |
+| Tỷ lệ chiều cao $h/H$ | Bồn trụ ($h/H$) | Bồn paraboloid $(h/H)^2$ | Bồn nón ngược $(h/H)^3$ |
 |---|---|---|---|
 | $0.25$ ($1/4$ chiều cao) | $25.0\%$ | $6.25\%$ | $1.56\%$ |
 | $0.50$ ($1/2$ chiều cao) | $50.0\%$ | $25.0\%$ | $12.5\%$ |

@@ -1,20 +1,20 @@
 ---
 layout: post
-title: "Trường vectơ, divergence và curl"
+title: "Trường vector, divergence và curl"
 chapter: '14'
 order: 1
 lang: vi
 categories:
 - chapter14
 lesson_type: required
-excerpt: "Trường vectơ trong mặt phẳng và không gian, divergence là mật độ thông lượng, curl là mật độ lưu thông; chứng minh curl của gradient và div của curl bằng 0; trường hấp dẫn và dòng chất lỏng."
+excerpt: "Trường vector trong mặt phẳng và không gian, divergence là mật độ thông lượng, curl là mật độ lưu thông; chứng minh curl của gradient và div của curl bằng 0; trường hấp dẫn và dòng chất lỏng."
 ---
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
-- đọc hiểu hình ảnh trực quan của trường vectơ (nguồn, giếng, xoáy, trượt);
+- đọc hiểu hình ảnh trực quan của trường vector (nguồn, giếng, xoáy, trượt);
 - giải thích $\operatorname{div} F$ là **mật độ thông lượng** (nguồn/hút) và $\operatorname{curl} F$ là **mật độ lưu thông** (độ xoáy);
 - tính thành thạo $\operatorname{div} F$, $\operatorname{curl} F$ và chứng minh $\operatorname{curl}(\nabla f)=0$, $\operatorname{div}(\operatorname{curl} F)=0$;
 - liên hệ với trường hấp dẫn và dòng chảy chất lỏng không nén được.
@@ -23,13 +23,13 @@ excerpt: "Trường vectơ trong mặt phẳng và không gian, divergence là m
 
 ## 1. Bài toán mở đầu: Làm sao đo "độ phun" và "độ xoáy" của một dòng chảy?
 
-Hãy tưởng tượng một dòng nước chảy trên mặt hồ hoặc gió thổi trong không khí: tại mỗi điểm $(x, y, z)$, ta gắn một mũi tên vận tốc $F(x, y, z)$. Ta gọi đó là một **trường vectơ**.
+Hãy tưởng tượng một dòng nước chảy trên mặt hồ hoặc gió thổi trong không khí: tại mỗi điểm $(x, y, z)$, ta gắn một mũi tên vận tốc $F(x, y, z)$. Ta gọi đó là một **trường vector**.
 
 Đặt tại điểm $P$ một cái vòng rất nhỏ hoặc một chiếc chong chóng tí hon:
 1. Lượng nước **phun ra** nhiều hơn **chảy vào** vòng nhỏ đó (như có một cái vòi ngầm bên dưới) hay ngược lại?
 2. Chiếc chong chóng có bị dòng chảy làm **quay tròn** quanh trục của nó không, dù dòng chảy trông có vẻ đi thẳng?
 
-**Câu hỏi:** Hai phép đo vật lý địa phương này ("nguồn" và "xoáy") tương ứng với hai phép toán vi phân nào trên các thành phần $(P, Q, R)$ của trường vectơ $F$?
+**Câu hỏi:** Hai phép đo vật lý địa phương này ("nguồn" và "xoáy") tương ứng với hai phép toán vi phân nào trên các thành phần $(P, Q, R)$ của trường vector $F$?
 
 ## 2. Trực giác và Khám phá: Thông lượng và Lưu thông trên một ô nhỏ
 
@@ -48,7 +48,7 @@ Xét một ô vuông nhỏ cạnh $h$ tâm $(a, b)$ trong mặt phẳng với tr
 ## 3. Định nghĩa chính thức và Tính toán
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa.** Một **trường vectơ** trên miền $D\subset\mathbb R^3$ là ánh xạ $F=(P,Q,R):D\to\mathbb R^3$. Khi các đạo hàm riêng tồn tại:
+**Định nghĩa.** Một **trường vector** trên miền $D\subset\mathbb R^3$ là ánh xạ $F=(P,Q,R):D\to\mathbb R^3$. Khi các đạo hàm riêng tồn tại:
 
 $$\operatorname{div}F=\nabla\cdot F=P_x+Q_y+R_z,\qquad\operatorname{curl}F=\nabla\times F=(R_y-Q_z,\ P_z-R_x,\ Q_x-P_y).$$
 
@@ -122,7 +122,7 @@ $$\operatorname{div}\operatorname{curl}F=(R_y-Q_z)_x+(P_z-R_x)_y+(Q_x-P_y)_z=(R_
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Chứng minh thành phần $x$ của $\operatorname{curl}(\operatorname{curl}F)$ bằng $\partial_x(\operatorname{div}F)-\Delta P$, với $\Delta P=P_{xx}+P_{yy}+P_{zz}$.
-6. Với vectơ góc $\omega=(0,0,\omega)$ và $v=\omega\times r$, chứng minh $\operatorname{curl}v=2\omega$ và $\operatorname{div}v=0$.
+6. Với vector góc $\omega=(0,0,\omega)$ và $v=\omega\times r$, chứng minh $\operatorname{curl}v=2\omega$ và $\operatorname{div}v=0$.
 {: start="5"}
 
 <details markdown="1">
@@ -149,7 +149,7 @@ $$\operatorname{div}\operatorname{curl}F=(R_y-Q_z)_x+(P_z-R_x)_y+(Q_x-P_y)_z=(R_
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Kiểm tra xem phương trình Maxwell $\nabla \cdot \mathbf{B} = 0$ (không có đơn cực từ) liên hệ gì với đồng nhất thức $\operatorname{div}(\operatorname{curl}\mathbf{A}) = 0$ trong Định lý 1: tại sao từ trường $\mathbf{B}$ luôn viết được dưới dạng $\mathbf{B} = \operatorname{curl}\mathbf{A}$ (thế vectơ từ)?
+8. Kiểm tra xem phương trình Maxwell $\nabla \cdot \mathbf{B} = 0$ (không có đơn cực từ) liên hệ gì với đồng nhất thức $\operatorname{div}(\operatorname{curl}\mathbf{A}) = 0$ trong Định lý 1: tại sao từ trường $\mathbf{B}$ luôn viết được dưới dạng $\mathbf{B} = \operatorname{curl}\mathbf{A}$ (thế vector từ)?
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**
@@ -158,7 +158,7 @@ $$\operatorname{div}\operatorname{curl}F=(R_y-Q_z)_x+(P_z-R_x)_y+(Q_x-P_y)_z=(R_
 10. Với trường xuyên tâm $F=\dfrac{r}{\lVert r\rVert^3}$ trên $\mathbb R^3\setminus\lbrace 0\rbrace$ ($r=(x,y,z)$), chứng minh $\operatorname{div}F=0$ và $\operatorname{curl}F=0$.
 11. Chứng minh hằng đẳng thức $\operatorname{curl}(fF)=f\operatorname{curl}F+\nabla f\times F$ với hàm vô hướng $f$ và trường $F$ khả vi liên tục.
 12. Tìm điều kiện của các hằng số $a,b,c$ để trường $F=(ax+2y+z,\ 2x+by-z,\ x-y+cz)$ vừa không xoáy ($\operatorname{curl}F=0$) vừa không nguồn ($\operatorname{div}F=0$).
-13. Cho vectơ hằng $a=(a_1,a_2,a_3)$ và $r=(x,y,z)$. Tính $\operatorname{div}(r\times a)$ và $\operatorname{curl}(r\times a)$.
+13. Cho vector hằng $a=(a_1,a_2,a_3)$ và $r=(x,y,z)$. Tính $\operatorname{div}(r\times a)$ và $\operatorname{curl}(r\times a)$.
 {: start="9"}
 
 <details markdown="1">

@@ -143,7 +143,7 @@ So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx 0.424R$
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Trong bài 14_03 tiếp theo, ta sẽ học tích phân đường loại hai (công của lực $\int_C F\cdot dr$), vốn **đổi dấu** khi đi ngược chiều. Hãy dự đoán: giữa "khối lượng một sợi dây" và "công của lực đẩy dọc đường", đại lượng nào gắn với $ds$ và đại lượng nào gắn với vectơ tiếp tuyến $dr$?
+8. Trong bài 14_03 tiếp theo, ta sẽ học tích phân đường loại hai (công của lực $\int_C F\cdot dr$), vốn **đổi dấu** khi đi ngược chiều. Hãy dự đoán: giữa "khối lượng một sợi dây" và "công của lực đẩy dọc đường", đại lượng nào gắn với $ds$ và đại lượng nào gắn với vector tiếp tuyến $dr$?
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

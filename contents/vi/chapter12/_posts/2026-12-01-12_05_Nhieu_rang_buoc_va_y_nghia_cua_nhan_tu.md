@@ -31,7 +31,7 @@ Giả sử bạn quản lý một nhà máy đang tối đa hóa lợi nhuận $
 
 ## 2. Trực giác và Mở rộng cho hai ràng buộc
 
-Trong $\mathbb{R}^3$, một ràng buộc $g(x,y,z) = c_1$ xác định một **mặt**; hai ràng buộc $g = c_1$ và $h = c_2$ giao nhau tạo thành một **đường cong** $r(t)$. Tại điểm cực trị trên đường cong đó, vectơ tiếp tuyến $T = r'(0)$ phải vuông góc đồng thời với $\nabla f$, $\nabla g$ và $\nabla h$. Mà trong $\mathbb{R}^3$, tập mọi vectơ vuông góc với $T$ tạo thành một mặt phẳng do $\nabla g$ và $\nabla h$ sinh ra (nếu chúng không cùng phương), nên $\nabla f$ phải là tổ hợp tuyến tính của $\nabla g$ và $\nabla h$:
+Trong $\mathbb{R}^3$, một ràng buộc $g(x,y,z) = c_1$ xác định một **mặt**; hai ràng buộc $g = c_1$ và $h = c_2$ giao nhau tạo thành một **đường cong** $r(t)$. Tại điểm cực trị trên đường cong đó, vector tiếp tuyến $T = r'(0)$ phải vuông góc đồng thời với $\nabla f$, $\nabla g$ và $\nabla h$. Mà trong $\mathbb{R}^3$, tập mọi vector vuông góc với $T$ tạo thành một mặt phẳng do $\nabla g$ và $\nabla h$ sinh ra (nếu chúng không cùng phương), nên $\nabla f$ phải là tổ hợp tuyến tính của $\nabla g$ và $\nabla h$:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Hai ràng buộc).** Giả sử $f, g, h$ có đạo hàm riêng liên tục trong $\mathbb{R}^3$, $f$ đạt cực trị địa phương trên tập $\lbrace g=c_1,\ h=c_2\rbrace$ tại $a$, và $\nabla g(a), \nabla h(a)$ không cùng phương. Khi đó tồn tại $\lambda, \mu$ sao cho
@@ -40,7 +40,7 @@ $$\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh (phác thảo).** Khi $\nabla g(a), \nabla h(a)$ không cùng phương, định lý hàm ẩn cho hệ (bài 11_03) bảo đảm gần $a$ tập ràng buộc là đường cong khả vi $r(t)$, $r(0)=a$, $T=r\'(0)\ne 0$. Như bài 12_03, $\nabla f(a)\cdot T=0$ và $\nabla g(a)\cdot T=\nabla h(a)\cdot T=0$. Trong $\mathbb R^3$, không gian trực giao với $T$ có số chiều $2$, được sinh bởi hai vectơ độc lập $\nabla g(a)$ và $\nabla h(a)$, suy ra $\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a)$.
+**Chứng minh (phác thảo).** Khi $\nabla g(a), \nabla h(a)$ không cùng phương, định lý hàm ẩn cho hệ (bài 11_03) bảo đảm gần $a$ tập ràng buộc là đường cong khả vi $r(t)$, $r(0)=a$, $T=r\'(0)\ne 0$. Như bài 12_03, $\nabla f(a)\cdot T=0$ và $\nabla g(a)\cdot T=\nabla h(a)\cdot T=0$. Trong $\mathbb R^3$, không gian trực giao với $T$ có số chiều $2$, được sinh bởi hai vector độc lập $\nabla g(a)$ và $\nabla h(a)$, suy ra $\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a)$.
 </div>
 
 <div class="textbook-example" markdown="1">

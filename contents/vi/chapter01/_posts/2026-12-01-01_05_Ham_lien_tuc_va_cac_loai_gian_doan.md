@@ -34,7 +34,7 @@ Dùng $49{,}9\text{ kWh}$ hay $50{,}1\text{ kWh}$ thì tiền điện chỉ chê
 
 Ngược lại, hãy nhìn vào **giá biên** (giá của kWh tiếp theo): trước mức $50\text{ kWh}$ nó bằng $2000\text{ đ}$, vừa bước qua $50\text{ kWh}$ nó nhảy vọt lên $2100\text{ đ}$ — có một bước nhảy **gián đoạn**.
 
-**Câu hỏi:** Ở bài 01_01, ta nhấn mạnh rằng giới hạn $\lim_{x\to a} f(x)$ không quan tâm đến $f(a)$. Nhưng trong đời sống và kỹ thuật, ta thường muốn *không có bất ngờ tại $x = a$*: thay đổi nhỏ ở đầu vào chỉ gây thay đổi nhỏ ở đầu ra. Làm sao diễn đạt tính chất "không đứt gãy" này một cách chặt chẽ và phân loại các kiểu đứt gãy có thể xảy ra?
+**Câu hỏi:** Ở bài 01_01, ta nhấn mạnh rằng giới hạn $\lim_{x\to a} f(x)$ không quan tâm đến $f(a)$. Nhưng trong đời sống và kỹ thuật, ta thường muốn *không có bất ngờ tại $x = a$*: thay đổi nhỏ ở đầu vào chỉ gây thay đổi nhỏ ở đầu ra. Làm sao phát biểu chặt chẽ tính chất "không đứt gãy" này và phân loại các kiểu đứt gãy có thể xảy ra?
 
 ## 2. Trực giác hình học: "Không đứt gãy" và sự ăn khớp tại điểm $a$
 

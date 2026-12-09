@@ -28,7 +28,7 @@ Trong nhiều bài toán thực tế, khoảng tích phân hoặc giá trị hà
 1. **Hàng không vũ trụ:** Để đưa một vệ tinh khối lượng $m$ từ mặt đất (bán kính $R$) thoát hẳn khỏi lực hút Trái Đất ra vô cùng, ta cần thực hiện công $W = \displaystyle\int_R^\infty \frac{GMm}{r^2}\,dr$. Cận trên là $+\infty$!
 2. **Nghịch lý cũ từ bài 04_03:** Nếu áp dụng mù quáng công thức Newton–Leibniz cho $\displaystyle\int_{-1}^1 \frac{dx}{x^2}$, ta ra $\left[-\dfrac{1}{x}\right]_{-1}^1 = -1 - 1 = -2 < 0$, dù hàm $\dfrac{1}{x^2} > 0$ tại mọi điểm!
 
-**Câu hỏi:** Tích phân Riemann (Chương 4) chỉ định nghĩa cho hàm *bị chặn* trên đoạn *hữu hạn*. Khi cận chạy ra $\pm\infty$ hoặc hàm vọt lên $\infty$ tại một điểm, làm sao ta định nghĩa tích phân một cách chặt chẽ và biết được khi nào diện tích đó là một con số hữu hạn?
+**Câu hỏi:** Tích phân Riemann (Chương 4) chỉ định nghĩa cho hàm *bị chặn* trên đoạn *hữu hạn*. Khi cận chạy ra $\pm\infty$ hoặc hàm vọt lên $\infty$ tại một điểm, làm sao ta định nghĩa chặt chẽ tích phân và biết được khi nào diện tích đó là một con số hữu hạn?
 
 ## 2. Trực giác hình học: Chiếc đuôi mảnh và ống khói hẹp
 

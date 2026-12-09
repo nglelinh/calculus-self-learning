@@ -37,7 +37,7 @@ Cả hai câu hỏi này dẫn đến hai tích phân suy rộng quan trọng nh
 2. **Tại sao số $\pi$ lại xuất hiện trong $\int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$?**
    Thoạt nhìn, $e^{-x^2}$ không liên quan gì đến đường tròn. Nhưng nếu xét tích phân hai chiều trên toàn mặt phẳng $\mathbb{R}^2$:
    $$I^2 = \left(\int_{-\infty}^\infty e^{-x^2}\,dx\right)\left(\int_{-\infty}^\infty e^{-y^2}\,dy\right) = \iint_{\mathbb{R}^2} e^{-(x^2+y^2)}\,dx\,dy,$$
-   ta nhận ra $x^2+y^2 = r^2$ chỉ phụ thuộc vào **bán kính $r$**! Đường mức của hàm mũ $2$ chiều chính là các **đường tròn đồng tâm**—tích phân theo góc $\theta \in [0, 2\pi]$ sinh ra thừa số $\pi$, và lấy căn bậc hai cho $\sqrt{\pi}$.
+   ta nhận ra $x^2+y^2 = r^2$ chỉ phụ thuộc vào **bán kính $r$**! Đường đồng mức của hàm mũ $2$ chiều chính là các **đường tròn đồng tâm**—tích phân theo góc $\theta \in [0, 2\pi]$ sinh ra thừa số $\pi$, và lấy căn bậc hai cho $\sqrt{\pi}$.
 
 ## 3. Khám phá quy luật qua bảng giá trị
 
@@ -158,7 +158,7 @@ Hàm Gamma và tích phân Gauss là hai trụ cột tính toán của xác su�
 
 ### Nhóm B – Vật lý thống kê
 
-**Phân bố vận tốc phân tử khí Maxwell–Boltzmann.** Tốc độ $v \ge 0$ của các phân tử khí lý tưởng có mật độ tỉ lệ với $v^2 e^{-av^2}$ (trong đó $a = \frac{m}{2k_B T}$). Để tìm hằng số chuẩn hóa và tốc độ trung bình, ta cần hai tích phân:
+**Phân bố vận tốc phân tử khí Maxwell–Boltzmann.** Tốc độ $v \ge 0$ của các phân tử khí lý tưởng có mật độ tỷ lệ với $v^2 e^{-av^2}$ (trong đó $a = \frac{m}{2k_B T}$). Để tìm hằng số chuẩn hóa và tốc độ trung bình, ta cần hai tích phân:
 
 $$\int_0^\infty v^2 e^{-av^2}\,dv=\dfrac{\sqrt{\pi}}{4a^{3/2}}, \qquad \int_0^\infty v^3 e^{-av^2}\,dv=\dfrac{1}{2a^2},$$
 

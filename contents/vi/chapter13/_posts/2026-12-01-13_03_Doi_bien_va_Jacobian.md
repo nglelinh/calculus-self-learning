@@ -31,7 +31,7 @@ Khi tính tích phân trên đĩa tròn $x^2 + y^2 \le 4$ trong hệ Descartes, 
 
 ## 2. Trực giác hình học: Ô lưới cong và Hình bình hành Jacobi
 
-Lấy một ô chữ nhật nhỏ $du \times dv$ tại $(u, v)$. Nhờ xấp xỉ tuyến tính (bài 11_01), ánh xạ $T(u, v)$ biến hai cạnh $du$ và $dv$ thành hai vectơ $T_u\,du$ và $T_v\,dv$ nằm gần như thẳng:
+Lấy một ô chữ nhật nhỏ $du \times dv$ tại $(u, v)$. Nhờ xấp xỉ tuyến tính (bài 11_01), ánh xạ $T(u, v)$ biến hai cạnh $du$ và $dv$ thành hai vector $T_u\,du$ và $T_v\,dv$ nằm gần như thẳng:
 
 $$T_u = (x_u, y_u), \qquad T_v = (x_v, y_v).$$
 

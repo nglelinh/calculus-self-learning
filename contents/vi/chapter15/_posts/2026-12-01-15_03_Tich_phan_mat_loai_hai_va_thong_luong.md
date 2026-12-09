@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter15
 lesson_type: required
-excerpt: "Mặt có hướng, thông lượng của trường vectơ qua mặt, công thức cho đồ thị và mặt cầu; dải Möbius không định hướng được; thông lượng điện trường của điện tích điểm."
+excerpt: "Mặt có hướng, thông lượng của trường vector qua mặt, công thức cho đồ thị và mặt cầu; dải Möbius không định hướng được; thông lượng điện trường của điện tích điểm."
 ---
 
 <div class="textbook-objectives" markdown="1">
@@ -32,14 +32,14 @@ excerpt: "Mặt có hướng, thông lượng của trường vectơ qua mặt, 
 
 ## 2. Trực giác hình học: Mặt định hướng được và Dải Möbius
 
-Muốn nói dòng chảy đi "xuyên qua" mặt $S$ theo chiều nào, trên toàn mặt $S$ ta phải chọn được một trường vectơ pháp tuyến đơn vị $n$ biến thiên liên tục (gọi là chọn **hướng** cho mặt). Với mặt kín bao quanh một khối (như mặt cầu), quy ước chuẩn là **pháp tuyến hướng ra ngoài**.
+Muốn nói dòng chảy đi "xuyên qua" mặt $S$ theo chiều nào, trên toàn mặt $S$ ta phải chọn được một trường vector pháp tuyến đơn vị $n$ biến thiên liên tục (gọi là chọn **hướng** cho mặt). Với mặt kín bao quanh một khối (như mặt cầu), quy ước chuẩn là **pháp tuyến hướng ra ngoài**.
 
 Nhưng hãy thử làm thí nghiệm với một **dải Möbius** (cắt một băng giấy dài, xoắn nửa vòng $180^\circ$ rồi dán hai đầu lại): đặt một mũi tên pháp tuyến vuông góc với mặt giấy tại điểm xuất phát và trượt nó đi một vòng quanh dải. Khi quay về đúng chỗ cũ, mũi tên lại chỉ **ngược chiều** với chính nó! Dải Möbius chỉ có một mặt duy nhất — nó **không định hướng được**, nên không thể định nghĩa thông lượng qua dải Möbius.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Mặt có hướng & Thông lượng).** Mặt $S$ **định hướng được** nếu tồn tại trường pháp tuyến đơn vị $n$ biến thiên liên tục trên toàn $S$.
 
-**Thông lượng** của trường vectơ liên tục $F$ qua mặt có hướng $S$ là
+**Thông lượng** của trường vector liên tục $F$ qua mặt có hướng $S$ là
 
 $$\iint_S F\cdot dS = \iint_S F\cdot n\,dS.$$
 
@@ -119,7 +119,7 @@ Kết quả $q/\varepsilon_0$ **hoàn toàn không phụ thuộc bán kính $R$*
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Chứng minh thông lượng của trường xuyên tâm $F=\dfrac{r}{\lVert r\rVert^3}$ qua một mảnh mặt cầu tâm gốc đúng bằng **góc khối** (diện tích của mảnh khi chiếu xuyên tâm lên mặt cầu đơn vị).
-6. Viết tham số hóa dải Möbius $r(u,v)=\big((1+\tfrac v2\cos\tfrac u2)\cos u,\,(1+\tfrac v2\cos\tfrac u2)\sin u,\,\tfrac v2\sin\tfrac u2\big)$ và kiểm tra rằng tại đường giữa $v=0$, vectơ pháp tuyến $r_u\times r_v$ ở $u=0$ và $u=2\pi$ ngược chiều nhau.
+6. Viết tham số hóa dải Möbius $r(u,v)=\big((1+\tfrac v2\cos\tfrac u2)\cos u,\,(1+\tfrac v2\cos\tfrac u2)\sin u,\,\tfrac v2\sin\tfrac u2\big)$ và kiểm tra rằng tại đường giữa $v=0$, vector pháp tuyến $r_u\times r_v$ ở $u=0$ và $u=2\pi$ ngược chiều nhau.
 {: start="5"}
 
 <details markdown="1">

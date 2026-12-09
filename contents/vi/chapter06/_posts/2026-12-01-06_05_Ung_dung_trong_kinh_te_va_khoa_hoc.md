@@ -40,7 +40,7 @@ Thoạt nhìn, kinh tế, tài chính và y học chẳng liên quan gì đến 
 ## 3. Khám phá quy luật: Tác động lũy thừa bậc $4$ trong định luật Poiseuille
 
 <div class="textbook-example" markdown="1">
-**Thí nghiệm 1 (Mạch máu hẹp đi ảnh hưởng thế nào?).** Theo định luật Poiseuille (sẽ chứng minh ở mục 5), lưu lượng máu $F$ qua một mạch máu tỉ lệ thuận với **lũy thừa bậc bốn** của bán kính mạch ($F \propto R^4$) khi giữ nguyên chênh áp $P$:
+**Thí nghiệm 1 (Mạch máu hẹp đi ảnh hưởng thế nào?).** Theo định luật Poiseuille (sẽ chứng minh ở mục 5), lưu lượng máu $F$ qua một mạch máu tỷ lệ thuận với **lũy thừa bậc bốn** của bán kính mạch ($F \propto R^4$) khi giữ nguyên chênh áp $P$:
 
 | Độ hẹp bán kính mạch | Bán kính còn lại $R/R_0$ | Lưu lượng còn lại $(R/R_0)^4$ | Độ giảm lưu lượng | Chênh áp cần tăng để giữ nguyên lưu lượng |
 |---|---|---|---|---|

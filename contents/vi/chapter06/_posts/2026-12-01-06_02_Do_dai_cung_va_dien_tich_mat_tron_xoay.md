@@ -109,7 +109,7 @@ $$\Delta s_i = \sqrt{\Delta x_i^2 + \Delta y_i^2} = \sqrt{1 + \left(\frac{\Delta
 Tổng độ dài đường gấp khúc là $\sum_{i=1}^n \sqrt{1 + f'(\xi_i)^2}\,\Delta x_i$ — chính là một tổng Riemann của hàm liên tục $\sqrt{1 + f'(x)^2}$. Khi $\max \Delta x_i \to 0$, tổng này hội tụ về $\int_a^b \sqrt{1 + f'(x)^2}\,dx$.
 </div>
 
-**Hai điểm tinh tế cần nhớ:**
+**Hai điểm cần lưu ý:**
 1. **Ý nghĩa vật lý của công thức tham số:** Vector vận tốc tại thời điểm $t$ là $\bigl(x'(t), y'(t)\bigr)$, nên $\sqrt{x'(t)^2 + y'(t)^2}$ chính là **tốc độ tức thời** $v(t)$. Do đó $L = \int_\alpha^\beta v(t)\,dt$: *độ dài cung chính là quãng đường đi được khi tích phân tốc độ theo thời gian*.
 2. **Tại sao diện tích mặt tròn xoay không dùng $2\pi f(x)\,dx$?** Nếu thay $ds$ bằng $dx$, ta đang xấp xỉ dải mặt cong bằng một hình trụ nằm ngang thay vì hình nón cụt nghiêng. Dù $dx \to 0$, tỉ số $\dfrac{ds}{dx} = \sqrt{1 + f'(x)^2}$ không tiến về $1$ (trừ khi $f'(x)=0$). Bỏ mất nhân tử $\sqrt{1+f'(x)^2}$ sẽ làm sai lệch diện tích hoàn toàn — ví dụ với hình nón tạo bởi $y = x$ trên $[0, 1]$, thiếu $\sqrt{2}$ sẽ làm diện tích mặt xung quanh bị hụt mất gần $30\%$!
 

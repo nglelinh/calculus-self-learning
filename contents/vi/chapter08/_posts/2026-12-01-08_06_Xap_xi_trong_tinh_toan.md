@@ -85,9 +85,9 @@ Sai số đạt cực tiểu khi $h_{\text{opt}} = 2\sqrt{\dfrac{\varepsilon \lv
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Giải thích.** Theo công thức Taylor (bài 08_01), $f(x+h) = f(x) + f'(x)h + \frac{h^2}{2}f''(c)$, suy ra sai số chặt cụt là $\lvert D(h) - f'(x)\rvert = \frac{h}{2}\lvert f''(c)\rvert$, tỉ lệ thuận với $h$.
+**Giải thích.** Theo công thức Taylor (bài 08_01), $f(x+h) = f(x) + f'(x)h + \frac{h^2}{2}f''(c)$, suy ra sai số chặt cụt là $\lvert D(h) - f'(x)\rvert = \frac{h}{2}\lvert f''(c)\rvert$, tỷ lệ thuận với $h$.
 
-Ngược lại, khi tính trên máy, $f(x+h)$ và $f(x)$ mỗi số mang sai số làm tròn cỡ $\varepsilon\lvert f(x)\rvert$. Trừ nhau rồi chia cho $h$ làm sai số làm tròn bị khuếch đại lên cỡ $\frac{2\varepsilon\lvert f(x)\rvert}{h}$, tỉ lệ nghịch với $h$.
+Ngược lại, khi tính trên máy, $f(x+h)$ và $f(x)$ mỗi số mang sai số làm tròn cỡ $\varepsilon\lvert f(x)\rvert$. Trừ nhau rồi chia cho $h$ làm sai số làm tròn bị khuếch đại lên cỡ $\frac{2\varepsilon\lvert f(x)\rvert}{h}$, tỷ lệ nghịch với $h$.
 
 Tổng hai đại lượng $A h + \frac{B}{h}$ (theo bất đẳng thức AM-GM) nhỏ nhất khi $A h = \frac{B}{h}$, tức $h = \sqrt{B/A} \sim \sqrt{\varepsilon}$.
 </div>

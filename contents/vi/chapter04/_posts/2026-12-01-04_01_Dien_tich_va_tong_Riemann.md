@@ -83,7 +83,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 
 1. Cả ba cột đều tiến về $\dfrac{1}{3} \approx 0.333333\dots$
 2. Vì $f(x) = x^2$ **tăng** trên $[0, 1]$, giá trị tại đầu trái luôn nhỏ nhất trên từng đoạn con còn giá trị tại đầu phải luôn lớn nhất, nên diện tích thật bị kẹp chặt giữa $L_n$ và $R_n$.
-3. Ở $n = 10$: $R_{10} - L_{10} = 0.1$; ở $n = 100$: $R_{100} - L_{100} = 0.01$. Hiệu giảm đúng $10$ lần, tỉ lệ nghịch với $n$.
+3. Ở $n = 10$: $R_{10} - L_{10} = 0.1$; ở $n = 100$: $R_{100} - L_{100} = 0.01$. Hiệu giảm đúng $10$ lần, tỷ lệ nghịch với $n$.
 4. Ở tổng giữa $M_n$, phần diện tích thừa và phần diện tích thiếu trên mỗi đoạn con gần như triệt tiêu lẫn nhau, khiến sai số giảm nhanh hơn nhiều.
 
 </details>

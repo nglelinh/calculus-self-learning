@@ -45,7 +45,7 @@ Trước khi viết công thức, hãy hình dung bản chất của hai quy t�
    - một ô vuông nhỏ ở góc có diện tích $df\,dg$ (vô cùng bé bậc hai, biến mất khi chia cho $dx$ và lấy giới hạn).
    Vì vậy tốc độ thay đổi diện tích không phải là $f'g'$, mà là $f'g + fg'$.
 2. **Quy tắc hàm hợp — Bánh răng truyền động:** Giả sử bánh răng $x$ quay làm bánh răng trung gian $u = g(x)$ quay nhanh gấp $2$ lần ($\frac{du}{dx} = 2$), và bánh răng $u$ lại làm bánh răng cuối $y = f(u)$ quay nhanh gấp $3$ lần ($\frac{dy}{du} = 3$). Khi đó $y$ quay nhanh gấp $3 \times 2 = 6$ lần so với $x$: tốc độ thay đổi **nhân** với nhau!
-3. **Đạo hàm của $\sin t$ — Điểm quay trên đường tròn đơn vị:** Một điểm chuyển động tròn đều với tọa độ $(\cos t, \sin t)$ ở vận tốc góc $1\text{ rad/s}$. Vectơ vận tốc luôn tiếp xúc với đường tròn và có độ lớn $1$; hình chiếu đứng của nó đúng bằng $\cos t$, nên $(\sin t)' = \cos t$.
+3. **Đạo hàm của $\sin t$ — Điểm quay trên đường tròn đơn vị:** Một điểm chuyển động tròn đều với tọa độ $(\cos t, \sin t)$ ở vận tốc góc $1\text{ rad/s}$. Vector vận tốc luôn tiếp xúc với đường tròn và có độ lớn $1$; hình chiếu đứng của nó đúng bằng $\cos t$, nên $(\sin t)' = \cos t$.
 
 {% include reel.html src="why-sin-prime-is-cos.mp4" caption="Vì sao đạo hàm của sin là cos: vận tốc của điểm chuyển động tròn đều, phần dọc của vận tốc là cos t; vì sao sin t / t → 1 (và vì sao phải dùng radian), gia tốc cho (sin t)'' = −sin t, dịch pha π/2 với 4 lần đạo hàm quay về sin, và điểm chạy nhanh gấp đôi cho (sin 2t)' = 2 cos 2t (video không lời, khoảng 3 phút 11 giây)." %}
 
@@ -134,7 +134,7 @@ $$\frac{f(g(x+h)) - f(g(x))}{h} = \varphi(k)\cdot\frac{g(x+h) - g(x)}{h}.$$
 Khi $h \to 0$ thì $k \to 0$ (vì $g$ liên tục), nên $\varphi(k) \to \varphi(0) = f'(b)$, còn thừa số sau tiến tới $g'(x)$.
 </div>
 
-**Điểm tinh tế cần nhớ:** Tại sao phải dựng hàm phụ $\varphi(k)$ thay vì viết ngay $\dfrac{f(g(x+h)) - f(g(x))}{g(x+h) - g(x)}\cdot\dfrac{g(x+h) - g(x)}{h}$? Vì ngay cả khi $h \ne 0$, hiệu $g(x+h) - g(x)$ vẫn có thể bằng $0$ (chẳng hạn $g$ là hàm hằng, hoặc hàm dao động cắt qua $g(x)$ vô hạn lần gần $x$). Hàm phụ $\varphi$ lấp kín lỗ hổng chia cho $0$ đó.
+**Điểm cần lưu ý:** Tại sao phải dựng hàm phụ $\varphi(k)$ thay vì viết ngay $\dfrac{f(g(x+h)) - f(g(x))}{g(x+h) - g(x)}\cdot\dfrac{g(x+h) - g(x)}{h}$? Vì ngay cả khi $h \ne 0$, hiệu $g(x+h) - g(x)$ vẫn có thể bằng $0$ (chẳng hạn $g$ là hàm hằng, hoặc hàm dao động cắt qua $g(x)$ vô hạn lần gần $x$). Hàm phụ $\varphi$ lấp kín lỗ hổng chia cho $0$ đó.
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh Định lý 3.** Dùng công thức cộng lượng giác cho $\sin$:
@@ -171,7 +171,7 @@ Một vật dao động theo phương trình $s(t) = 5\sin 2t$ (cm). Áp dụng 
 - Vận tốc: $v(t) = s'(t) = 10\cos 2t$ (cm/s).
 - Gia tốc: $a(t) = v'(t) = -20\sin 2t = -4s(t)$ (cm/s²).
 
-Gia tốc tỉ lệ với li độ và ngược dấu: đó chính là phương trình đặc trưng của **dao động điều hòa** $s'' = -\omega^2 s$ với tần số góc $\omega = 2\text{ rad/s}$.
+Gia tốc tỷ lệ với li độ và ngược dấu: đó chính là phương trình đặc trưng của **dao động điều hòa** $s'' = -\omega^2 s$ với tần số góc $\omega = 2\text{ rad/s}$.
 
 ### Nhóm B – Học máy: Đạo hàm của Sigmoid và Lan truyền ngược
 

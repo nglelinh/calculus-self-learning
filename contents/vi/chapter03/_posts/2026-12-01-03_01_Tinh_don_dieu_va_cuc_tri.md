@@ -103,7 +103,7 @@ Theo tính giữ dấu của giới hạn, với $h \ne 0$ đủ nhỏ ta có $\
 Như vậy $f'$ đổi dấu từ $+$ sang $-$ khi qua $c$. Áp dụng Định lý 1, $f$ đạt cực đại địa phương tại $c$.
 </div>
 
-**Điểm tinh tế cần nhớ:**
+**Điểm cần lưu ý:**
 - **Bản chất hình học của $f''(c)$:** Đạo hàm cấp hai $f''(c)$ đo tốc độ thay đổi của độ dốc. Nếu $f'(c) = 0$ và $f''(c) < 0$, độ dốc đang bằng $0$ và *đang giảm* — nghĩa là trước $c$ độ dốc dương (đồ thị đi lên) và sau $c$ độ dốc âm (đồ thị đi xuống), tạo thành đỉnh lồi lên!
 - **Tại sao $f''(c) = 0$ vô định?** Ba hàm $f(x) = x^4$, $g(x) = -x^4$, $h(x) = x^3$ đều có $f'(0) = f''(0) = 0$, nhưng tại $x = 0$ chúng lần lượt là cực tiểu, cực đại, và không phải cực trị.
 - **Đừng bỏ sót điểm không khả vi:** Định lý 2 chỉ áp dụng được khi $f'(c) = 0$ và $f''(c)$ tồn tại. Tại các điểm góc nhọn như $x = 0$ của $\lvert x\rvert$ hay $x^{2/3}$, dấu hiệu bậc hai bất lực, chỉ có dấu hiệu bậc nhất phát hiện được cực trị.

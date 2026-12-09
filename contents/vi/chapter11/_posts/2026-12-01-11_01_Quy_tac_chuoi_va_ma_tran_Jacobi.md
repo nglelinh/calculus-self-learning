@@ -84,7 +84,7 @@ Thử với $f=x^2+y^2$: $z_r=2x\cos\theta+2y\sin\theta=2r$, khớp với $z=r^2
 
 ## 4. Ma trận Jacobi: Quy tắc chuỗi ở dạng tổng quát
 
-Khi ánh xạ đi từ $\mathbb{R}^n$ vào $\mathbb{R}^m$, đạo hàm không còn là một số hay một vectơ, mà là một **ma trận** gom toàn bộ đạo hàm riêng cấp một:
+Khi ánh xạ đi từ $\mathbb{R}^n$ vào $\mathbb{R}^m$, đạo hàm không còn là một số hay một vector, mà là một **ma trận** gom toàn bộ đạo hàm riêng cấp một:
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa.** Với $F=(F_1,\dots,F_m):\mathbb R^n\to\mathbb R^m$ khả vi, **ma trận Jacobi** là ma trận $m\times n$:

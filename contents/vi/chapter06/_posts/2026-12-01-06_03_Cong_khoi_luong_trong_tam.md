@@ -24,7 +24,7 @@ excerpt: "Biến bài toán cộng nhiều phần nhỏ thành tích phân: côn
 ## 1. Bài toán mở đầu: Khi lực và quãng đường cùng thay đổi
 
 Ở vật lý phổ thông, công cơ học được tính đơn giản bằng công thức $W = F \cdot d$ (lực nhân quãng đường). Nhưng thực tế hiếm khi chiều chuộng ta bằng một lực không đổi:
-- Khi kéo giãn một lò xo, lực đàn hồi $F(x) = kx$ tăng tỉ lệ thuận với độ giãn $x$.
+- Khi kéo giãn một lò xo, lực đàn hồi $F(x) = kx$ tăng tỷ lệ thuận với độ giãn $x$.
 - Khi kéo một sợi dây cáp nặng dài $20\text{ m}$ từ nóc nhà lên, phần dây càng ngắn thì lực kéo càng nhẹ dần.
 - Khi bơm hết nước ra khỏi một bồn trụ sâu $3\text{ m}$, lớp nước trên mặt chỉ cần nâng gần $0\text{ m}$, trong khi lớp nước dưới đáy phải nâng đủ $3\text{ m}$.
 
@@ -82,7 +82,7 @@ Với tấm phẳng dưới $y = f(x)$, dải thẳng đứng tại $x$ gần nh
 $$V = \pi \int_a^b f(x)^2\,dx = 2\pi \int_a^b \frac{f(x)^2}{2}\,dx = 2\pi \bar y\,A.$$
 </div>
 
-**Điểm tinh tế cần nhớ:** Trọng tâm là một khái niệm *hình học trung bình*, không nhất thiết phải nằm bên trong vật thể! Ví dụ, trọng tâm của một chiếc nhẫn tròn hoặc một chữ C nằm ở khoảng trống ở giữa. Tuy nhiên, định lý Pappus vẫn đúng tuyệt đối miễn là trục quay không cắt qua miền phẳng.
+**Điểm cần lưu ý:** Trọng tâm là một khái niệm *hình học trung bình*, không nhất thiết phải nằm bên trong vật thể! Ví dụ, trọng tâm của một chiếc nhẫn tròn hoặc một chữ C nằm ở khoảng trống ở giữa. Tuy nhiên, định lý Pappus vẫn đúng tuyệt đối miễn là trục quay không cắt qua miền phẳng.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Lò xo).** Lực $10\text{ N}$ kéo lò xo giãn $5\text{ cm}$. Theo định luật Hooke $F=kx$, ta có $k=\tfrac{10}{0.05}=200\text{ N/m}$. Công để kéo lò xo từ độ giãn $5\text{ cm}$ đến $15\text{ cm}$ là:
@@ -185,7 +185,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Đáp án Tầng 2</summary>
 
-5. Nửa trên chứa $\tfrac{1}{2}$ lượng nước, trọng tâm ở độ sâu $\tfrac{H}{4}$; cả bồn chứa $1$ phần lượng nước, trọng tâm ở độ sâu $\tfrac{H}{2}$. Do đó tỉ lệ công là $\dfrac{\frac{1}{2}\cdot\frac{H}{4}}{1\cdot\frac{H}{2}} = \dfrac{1}{4} = 25\%$. Nửa dưới nặng việc gấp $3$ lần nửa trên!
+5. Nửa trên chứa $\tfrac{1}{2}$ lượng nước, trọng tâm ở độ sâu $\tfrac{H}{4}$; cả bồn chứa $1$ phần lượng nước, trọng tâm ở độ sâu $\tfrac{H}{2}$. Do đó tỷ lệ công là $\dfrac{\frac{1}{2}\cdot\frac{H}{4}}{1\cdot\frac{H}{2}} = \dfrac{1}{4} = 25\%$. Nửa dưới nặng việc gấp $3$ lần nửa trên!
 
 </details>
 

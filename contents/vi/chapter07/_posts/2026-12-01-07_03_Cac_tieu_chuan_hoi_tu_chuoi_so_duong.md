@@ -138,7 +138,7 @@ Nếu $\int_1^\infty f$ hội tụ thì $S_N\le a_1+\int_1^\infty f$ bị chặn
 - Khi $\rho>1$: từ một chỉ số $N$ trở đi $\dfrac{a_{n+1}}{a_n} > 1$, nên dãy $(a_n)$ tăng ngặt và $a_n > a_N > 0$, không thể dần về $0$. Chuỗi phân kỳ theo điều kiện cần.
 </div>
 
-**Điểm tinh tế cần nhớ ("Tại sao $\rho = 1$ lại bất phân?"):**
+**Điểm cần lưu ý ("Tại sao $\rho = 1$ lại bất phân?"):**
 Cả tiêu chuẩn d'Alembert và Cauchy thực chất đều đang **so sánh ngầm chuỗi $\sum a_n$ với một chuỗi hình học $\sum q^n$**. Chúng cực kỳ mạnh khi số hạng giảm (hoặc tăng) ở cấp độ hàm mũ/giai thừa, nhưng lại quá "thô" đối với cấp độ đa thức $1/n^p$:
 
 $$\frac{a_{n+1}}{a_n} = \left(\frac{n}{n+1}\right)^p \to 1 \quad \text{với mọi } p \in \mathbb{R}!$$

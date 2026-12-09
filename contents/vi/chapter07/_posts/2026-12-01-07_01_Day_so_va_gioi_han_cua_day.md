@@ -128,7 +128,7 @@ $$L-\varepsilon<a_N\le a_n\le L,$$
 tức là $\lvert a_n-L\rvert<\varepsilon$. Vậy $a_n \to L$.
 </div>
 
-**Điểm tinh tế cần nhớ ("Tại sao lại thế?"):**
+**Điểm cần lưu ý ("Tại sao lại thế?"):**
 1. **Vai trò của tiên đề đầy đủ $\mathbb{R}$:** Nếu ta chỉ sống trong tập số hữu tỉ $\mathbb{Q}$, dãy xấp xỉ $\sqrt{2}$ ở mục 1 vẫn tăng/giảm và bị chặn, nhưng lại *không* có giới hạn trong $\mathbb{Q}$! Định lý 2 đúng chính xác là nhờ tập số thực $\mathbb{R}$ "không có lỗ hổng".
 2. **Chiến lược cho dãy truy hồi $a_{n+1} = g(a_n)$:** Nếu $g$ liên tục và ta biết $a_n \to L$, thì lấy giới hạn hai vế ta được $L = g(L)$ (giới hạn là **điểm bất động** của $g$). Định lý 2 cho ta phép chứng minh $L$ *tồn tại* mà không cần đoán trước $L$.
 
@@ -198,7 +198,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Dãy Fibonacci $F_1=F_2=1$, $F_{n+2}=F_{n+1}+F_n$. Giả sử $r_n=F_{n+1}/F_n$ hội tụ, chứng minh giới hạn là tỉ lệ vàng $\varphi=\tfrac{1+\sqrt{5}}{2}$.
+5. Dãy Fibonacci $F_1=F_2=1$, $F_{n+2}=F_{n+1}+F_n$. Giả sử $r_n=F_{n+1}/F_n$ hội tụ, chứng minh giới hạn là tỷ lệ vàng $\varphi=\tfrac{1+\sqrt{5}}{2}$.
 6. Cho $a_1=1$, $a_{n+1}=\dfrac{a_n}{2}+\dfrac{1}{a_n}$ (phương pháp Newton cho $x^2=2$). Chứng minh $a_n\ge\sqrt{2}$ với mọi $n\ge 2$, dãy giảm kể từ $n=2$, và suy ra $a_n\to\sqrt{2}$.
 {: start="5"}
 

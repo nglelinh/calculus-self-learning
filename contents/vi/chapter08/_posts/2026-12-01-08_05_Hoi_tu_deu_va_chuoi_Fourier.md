@@ -164,11 +164,11 @@ Một nốt nhạc phát ra từ nhạc cụ là tổng của tần số cơ b�
 
 ### Nhóm B – Học máy: Mã hóa vị trí (Positional Encoding) trong Transformer
 
-Mô hình ngôn ngữ lớn (Transformer) xử lý các từ song song nên tự thân không biết thứ tự từ trong câu. Để dạy mô hình khái niệm vị trí, kiến trúc Transformer gốc mã hóa vị trí $p$ của mỗi từ thành một vectơ gồm các cặp sóng ở nhiều thang tần số $\omega_k$ khác nhau:
+Mô hình ngôn ngữ lớn (Transformer) xử lý các từ song song nên tự thân không biết thứ tự từ trong câu. Để dạy mô hình khái niệm vị trí, kiến trúc Transformer gốc mã hóa vị trí $p$ của mỗi từ thành một vector gồm các cặp sóng ở nhiều thang tần số $\omega_k$ khác nhau:
 
 $$\big(\sin(\omega_k p),\, \cos(\omega_k p)\big)_k.$$
 
-Tương tự như chuỗi Fourier, các tần số thấp nắm bắt vị trí thô ở đầu/cuối đoạn văn, còn các tần số cao phân biệt khoảng cách tinh tế giữa các từ đứng cạnh nhau.
+Tương tự như chuỗi Fourier, các tần số thấp nắm bắt vị trí thô ở đầu/cuối đoạn văn, còn các tần số cao phân biệt vị trí chi tiết giữa các từ đứng cạnh nhau.
 
 ## 7. Bài tập và mở rộng
 

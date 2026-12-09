@@ -33,7 +33,7 @@ Cả ba bài toán đều yêu cầu ta cộng **vô hạn** số hạng. Trực
 
 ## 2. Trực giác hình học: Chiếc bánh chia đôi vs. chồng khối nhô khỏi mép bàn
 
-Để thấy ranh giới kỳ diệu đó, hãy hình dung hai bức tranh đối lập:
+Để thấy rõ ranh giới đó, hãy xét hai bức tranh đối lập:
 
 1. **Chia đôi hình vuông đơn vị (Chuỗi hình học):** Lấy một tờ giấy hình vuông diện tích $1$. Cắt một nửa ($\tfrac{1}{2}$), rồi cắt một nửa phần còn lại ($\tfrac{1}{4}$), rồi $\tfrac{1}{8}, \tfrac{1}{16}, \dots$ Dù cắt vô hạn lần, toàn bộ các mảnh ghép lại **không bao giờ vượt quá tờ giấy ban đầu**:
 

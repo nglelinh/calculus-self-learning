@@ -97,7 +97,7 @@ $$\int_{-h}^{h} p(x)\,dx = \frac{h}{3}\bigl(p(-h) + 4p(0) + p(h)\bigr).$$
 - Với $p(x) = x$ và $p(x) = x^3$ (hàm lẻ trên $[-h, h]$): vế trái bằng $0$, và do $p(-h) = -p(h)$, $p(0) = 0$ nên vế phải cũng bằng $0$.
 </div>
 
-**Điểm tinh tế cần nhớ:** Simpson được xây dựng bằng cách nội suy đa thức *bậc hai*, nhưng nó tự động cho kết quả chính xác với cả đa thức *bậc ba*. Điều này không phải vì parabol trùng với đường bậc ba, mà **nhờ tính đối xứng** của các trọng số $(1, 4, 1)$ quanh tâm đoạn $[-h, h]$ khiến phần sai số bậc ba tự triệt tiêu.
+**Điểm cần lưu ý:** Simpson được xây dựng bằng cách nội suy đa thức *bậc hai*, nhưng nó tự động cho kết quả chính xác với cả đa thức *bậc ba*. Điều này không phải vì parabol trùng với đường bậc ba, mà **nhờ tính đối xứng** của các trọng số $(1, 4, 1)$ quanh tâm đoạn $[-h, h]$ khiến phần sai số bậc ba tự triệt tiêu.
 
 ## 4. Phân tích sai số và bậc hội tụ
 

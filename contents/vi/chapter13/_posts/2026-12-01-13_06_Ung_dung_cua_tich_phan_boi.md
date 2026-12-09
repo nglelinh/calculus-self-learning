@@ -29,7 +29,7 @@ $$I = \int_0^\infty e^{-x^2}\,dx.$$
 
 Hàm $e^{-x^2}$ **không có nguyên hàm sơ cấp** — mọi kỹ thuật đổi biến hay từng phần một chiều đều bó tay! Vậy làm sao các nhà toán học tìm ra chính xác giá trị $\dfrac{\sqrt{\pi}}{2}$ mà không cần xấp xỉ số?
 
-**Câu hỏi:** Điều kỳ diệu nào xảy ra nếu ta bình phương $I$ lên thành tích hai tích phân một chiều, biến nó thành tích phân kép trên góc phần tư mặt phẳng $\mathbb{R}^2$, rồi xoay bằng tọa độ cực?
+**Câu hỏi:** Điều gì xảy ra nếu ta bình phương $I$ lên thành tích hai tích phân một chiều, biến nó thành tích phân kép trên góc phần tư mặt phẳng $\mathbb{R}^2$, rồi xoay bằng tọa độ cực?
 
 ## 2. Ứng dụng Cơ học: Khối lượng, Trọng tâm và Mômen quán tính
 

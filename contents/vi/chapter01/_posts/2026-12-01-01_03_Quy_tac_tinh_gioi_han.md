@@ -23,7 +23,7 @@ excerpt: "Quy tắc tổng, tích, thương, định lý kẹp, giới hạn tr�
 
 ## 1. Bài toán mở đầu: Vận tốc giới hạn của người nhảy dù
 
-Một người nhảy dù có khối lượng $m = 70\text{ kg}$ rơi tự do trong không khí với lực cản tỉ lệ thuận với vận tốc (hệ số cản $k = 14\text{ kg/s}$, gia tốc trọng trường $g = 9{,}8\text{ m/s}^2$). Theo cơ học, vận tốc tại thời điểm $t$ giây là:
+Một người nhảy dù có khối lượng $m = 70\text{ kg}$ rơi tự do trong không khí với lực cản tỷ lệ thuận với vận tốc (hệ số cản $k = 14\text{ kg/s}$, gia tốc trọng trường $g = 9{,}8\text{ m/s}^2$). Theo cơ học, vận tốc tại thời điểm $t$ giây là:
 
 $$
 v(t)=\frac{mg}{k}\left(1-e^{-kt/m}\right).

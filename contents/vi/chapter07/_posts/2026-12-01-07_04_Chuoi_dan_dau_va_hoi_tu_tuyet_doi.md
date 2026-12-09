@@ -23,7 +23,7 @@ excerpt: "Tiêu chuẩn Leibniz với chứng minh và ước lượng sai số;
 
 ## 1. Bài toán mở đầu: Phép bù trừ dấu có cứu được chuỗi phân kỳ?
 
-Ở bài 07_02, ta đã biết chuỗi điều hoà $1+\tfrac{1}{2}+\tfrac{1}{3}+\cdots$ phân kỳ ra vô cùng. Nhưng hãy tưởng tượng một bài toán vật lý thực tế: trên một đường thẳng dài vô tận có một hàng ion dương và âm xếp xen kẽ cách đều nhau khoảng $d$. Thế năng tĩnh điện tác dụng lên một ion gốc tỉ lệ với tổng:
+Ở bài 07_02, ta đã biết chuỗi điều hoà $1+\tfrac{1}{2}+\tfrac{1}{3}+\cdots$ phân kỳ ra vô cùng. Nhưng hãy tưởng tượng một bài toán vật lý thực tế: trên một đường thẳng dài vô tận có một hàng ion dương và âm xếp xen kẽ cách đều nhau khoảng $d$. Thế năng tĩnh điện tác dụng lên một ion gốc tỷ lệ với tổng:
 
 $$1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \cdots$$
 
@@ -119,7 +119,7 @@ $$a_n = \bigl(a_n + \lvert a_n\rvert\bigr) - \lvert a_n\rvert.$$
 Là hiệu của hai chuỗi hội tụ, $\sum a_n$ chắc chắn hội tụ!
 </div>
 
-**Điểm tinh tế cần nhớ ("Hai thế giới hội tụ"):**
+**Điểm cần lưu ý ("Hai thế giới hội tụ"):**
 - **Hội tụ tuyệt đối** là sự hội tụ *bền vững*: độ lớn $\lvert a_n\rvert$ tự nó đã co đủ nhanh để tổng hữu hạn, bất chấp dấu của các số hạng có đổi loạn xạ thế nào. Nhờ thế, tiêu chuẩn tỉ số và căn (bài 07_03) áp dụng cho $\lvert a_n\rvert$ cho phép kết luận thẳng chuỗi hội tụ tuyệt đối khi $\rho < 1$ (và phân kỳ khi $\rho > 1$ vì $a_n \not\to 0$).
 - **Bán hội tụ** là sự hội tụ *mong manh*: phần dương cộng riêng ra $+\infty$, phần âm cộng riêng ra $-\infty$ (ta sẽ thấy rõ điều này ở bài 07_05), nhưng nhờ thứ tự đan xen mà hai nửa vô hạn triệt tiêu nhau tạo ra một giới hạn hữu hạn! Chính vì thế, chỉ cần thay đổi thứ tự cộng ở chuỗi bán hội tụ, tổng có thể biến đổi thành bất kỳ số nào (Định lý Riemann, bài 07_05).
 
@@ -148,7 +148,7 @@ Theo Định lý 1, sai số không vượt quá số hạng kế tiếp $\tfrac
 
 ### Nhóm A – Vật lý chất rắn (Mạng tinh thể ion)
 
-- **Thế năng của tinh thể (Hằng số Madelung):** Quay lại bài toán mở đầu, trong một chuỗi 1 chiều các ion dương và âm xen kẽ cách nhau khoảng $d$, thế năng tương tác tĩnh điện của một ion tỉ lệ với:
+- **Thế năng của tinh thể (Hằng số Madelung):** Quay lại bài toán mở đầu, trong một chuỗi 1 chiều các ion dương và âm xen kẽ cách nhau khoảng $d$, thế năng tương tác tĩnh điện của một ion tỷ lệ với:
 
   $$M_{1\text{D}} = 2\left(1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots\right) = 2\ln 2 \approx 1.3863.$$
 
@@ -224,7 +224,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Với $B$, dãy $b_n = \dfrac{1}{\sqrt{n}+(-1)^n}$ không đơn điệu giảm! Viết lại $\dfrac{(-1)^n}{\sqrt{n}+(-1)^n} = \dfrac{(-1)^n}{\sqrt{n}} - \dfrac{1}{n + (-1)^n\sqrt{n}}$. Chuỗi đầu $\sum \dfrac{(-1)^n}{\sqrt{n}}$ hội tụ theo Leibniz, nhưng chuỗi sau tương đương $\sum \dfrac{1}{n}$ nên **phân kỳ**; vậy $B$ **phân kỳ**!
-8. Chuỗi thứ hai chỉ cần $N = 10$ số hạng, chuỗi thứ nhất cần $N = 10^4$ số hạng (chênh nhau $1000$ lần!). Nguyên nhân là chặn sai số Leibniz tỉ lệ trực tiếp với $b_{N+1}$: một bên co theo $N^{-4}$, một bên chỉ co theo $N^{-1}$.
+8. Chuỗi thứ hai chỉ cần $N = 10$ số hạng, chuỗi thứ nhất cần $N = 10^4$ số hạng (chênh nhau $1000$ lần!). Nguyên nhân là chặn sai số Leibniz tỷ lệ trực tiếp với $b_{N+1}$: một bên co theo $N^{-4}$, một bên chỉ co theo $N^{-1}$.
 {: start="7"}
 
 </details>

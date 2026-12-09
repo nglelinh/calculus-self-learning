@@ -65,11 +65,11 @@ Cũng với $f(x,y)=e^x\sin y$: $f_x=e^x\sin y$, $f_y=e^x\cos y$.
 
 $$z = f(a,b) + f_x(a,b)(x-a) + f_y(a,b)(y-b),$$
 
-với vectơ pháp tuyến $\mathbf{n} = (f_x(a,b),\, f_y(a,b),\, -1)$.
+với vector pháp tuyến $\mathbf{n} = (f_x(a,b),\, f_y(a,b),\, -1)$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Lát cắt $y=b$ là đường cong $t\mapsto(t,b,f(t,b))$, có vectơ tiếp tuyến tại $t=a$ là $\mathbf u=(1,0,f_x)$. Lát cắt $x=a$ là $t\mapsto(a,t,f(a,t))$, có tiếp tuyến $\mathbf v=(0,1,f_y)$. Hai vectơ không cùng phương, nên mặt phẳng chứa chúng có vectơ pháp tuyến là tích có hướng (bài 09_01):
+**Chứng minh.** Lát cắt $y=b$ là đường cong $t\mapsto(t,b,f(t,b))$, có vector tiếp tuyến tại $t=a$ là $\mathbf u=(1,0,f_x)$. Lát cắt $x=a$ là $t\mapsto(a,t,f(a,t))$, có tiếp tuyến $\mathbf v=(0,1,f_y)$. Hai vector không cùng phương, nên mặt phẳng chứa chúng có vector pháp tuyến là tích có hướng (bài 09_01):
 
 $$\mathbf u\times\mathbf v = (-f_x,\,-f_y,\,1),$$
 

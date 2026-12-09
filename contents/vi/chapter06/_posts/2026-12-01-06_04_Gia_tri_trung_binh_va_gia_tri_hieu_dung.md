@@ -70,7 +70,7 @@ $$m(b-a) \le \int_a^b f(x)\,dx \le M(b-a) \implies m \le \bar f \le M.$$
 Theo Định lý giá trị trung gian (bài 01_06), một hàm liên tục nhận mọi giá trị nằm giữa $m$ và $M$. Do đó tồn tại $c \in [a, b]$ sao cho $f(c) = \bar f$.
 </div>
 
-**Hai điểm tinh tế cần nhớ:**
+**Hai điểm cần lưu ý:**
 1. **Giả thiết liên tục là bắt buộc:** Nếu hàm bị gián đoạn, Định lý 1 có thể sai. Chẳng hạn hàm bằng $0$ trên $[0, 1)$ và bằng $1$ trên $[1, 2]$ có giá trị trung bình $\bar f = \tfrac{1}{2}$, nhưng bản thân hàm chỉ nhận giá trị $0$ và $1$, không bao giờ đạt $\tfrac{1}{2}$.
 2. **Liên hệ với Định lý Lagrange:** Nếu $F$ là một nguyên hàm của $f$ trên $[a, b]$, thì $\tfrac{1}{b-a}\int_a^b f(x)\,dx = \tfrac{F(b)-F(a)}{b-a}$. Vậy $f(c) = \bar f$ chính là $F'(c) = \tfrac{F(b)-F(a)}{b-a}$ — Định lý giá trị trung bình cho tích phân thực chất là Định lý Lagrange viết dưới ngôn ngữ tích phân!
 
@@ -99,7 +99,7 @@ Lưới điện Việt Nam ghi $220\text{ V}$ là giá trị hiệu dụng; vậ
 1. **Điện một chiều không đổi:** $f(t) = V_0$.
 2. **Sóng vuông đối xứng:** $f(t) = +V_0$ trên nửa đầu chu kỳ, $-V_0$ trên nửa sau.
 3. **Sóng sin:** $f(t) = V_0\sin(2\pi t/T)$.
-4. **Sóng tam giác đối xứng:** tăng tuyến tính từ $-V_0$ đến $+V_0$ (tỉ lệ với $t$).
+4. **Sóng tam giác đối xứng:** tăng tuyến tính từ $-V_0$ đến $+V_0$ (tỷ lệ với $t$).
 
 | Dạng tín hiệu | Trung bình $\bar f$ | Giá trị hiệu dụng $f_{\text{rms}}$ | Hệ số đỉnh ($V_0 / f_{\text{rms}}$) |
 |---|---|---|---|

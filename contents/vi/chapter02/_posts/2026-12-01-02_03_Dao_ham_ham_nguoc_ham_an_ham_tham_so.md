@@ -36,7 +36,7 @@ Làm thế nào tính $\dfrac{dy}{dx}$ trong cả ba tình huống này? Câu tr
 Hãy nhìn bức tranh hình học của cả ba trường hợp:
 
 1. **Hàm ngược — Lật qua đường chéo $y = x$:** Đồ thị của $f^{-1}$ là ảnh đối xứng của đồ thị $f$ qua đường thẳng $y = x$. Khi lật qua $y = x$, hoành độ và tung độ đổi chỗ cho nhau ($\Delta x \leftrightarrow \Delta y$). Vì thế độ dốc của tiếp tuyến mới là $\dfrac{\Delta x}{\Delta y} = \dfrac{1}{\Delta y / \Delta x}$ — tức **nghịch đảo** độ dốc cũ! Tiếp tuyến càng dốc đứng ở $f$ thì càng thoải ở $f^{-1}$, và tiếp tuyến nằm ngang ở $f$ ($f'(x) = 0$) biến thành tiếp tuyến thẳng đứng ở $f^{-1}$.
-2. **Hàm ẩn — Khóa chặt trên đường mức:** Phương trình $F(x, y) = 0$ ràng buộc điểm $(x, y)$ phải nằm trên một đường cong cố định. Nếu $x$ nhúc nhích một chút, $y$ buộc phải dịch theo đúng tỷ lệ $\dfrac{dy}{dx}$ để giữ $F(x, y)$ không đổi bằng $0$.
+2. **Hàm ẩn — Khóa chặt trên đường đồng mức:** Phương trình $F(x, y) = 0$ ràng buộc điểm $(x, y)$ phải nằm trên một đường cong cố định. Nếu $x$ nhúc nhích một chút, $y$ buộc phải dịch theo đúng tỷ lệ $\dfrac{dy}{dx}$ để giữ $F(x, y)$ không đổi bằng $0$.
 3. **Đường cong tham số — Tỷ số hai vận tốc:** Một hạt chạy theo tọa độ $(x(t), y(t))$ có vận tốc ngang $x'(t)$ và vận tốc đứng $y'(t)$. Độ dốc của quỹ đạo chính là $\dfrac{\text{tốc độ đi lên}}{\text{tốc độ sang ngang}} = \dfrac{y'(t)}{x'(t)}$.
 
 ## 3. Khám phá quy luật qua ví dụ số

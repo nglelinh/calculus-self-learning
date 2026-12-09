@@ -101,7 +101,7 @@ $$\frac{\varphi(a) - \varphi(x)}{\psi(a) - \psi(x)} = \frac{\varphi'(c)}{\psi'(c
 suy ra $R_n(x) = \varphi(a) = \dfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$.
 </div>
 
-**Điểm tinh tế cần nhớ:**
+**Điểm cần lưu ý:**
 - Với $n = 0$, Định lý 1 chính là **định lý giá trị trung bình Lagrange**: $f(x) - f(a) = f'(c)(x-a)$. Như vậy công thức Taylor là sự tổng quát tự nhiên của định lý Lagrange lên bậc cao!
 - Trong thực hành, ta thường không biết chính xác $c$, nhưng chỉ cần chặn được đạo hàm cấp $n+1$: nếu $\lvert f^{(n+1)}(t)\rvert \le M$ với mọi $t$ giữa $a$ và $x$ thì
 

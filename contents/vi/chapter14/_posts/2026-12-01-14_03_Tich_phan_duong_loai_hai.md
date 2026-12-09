@@ -36,14 +36,14 @@ Chia đường cong có hướng $C$ từ $A$ đến $B$ thành các mẩu nhỏ
 $$\Delta W_i \approx F(r(t_i)) \cdot \Delta r_i = F(r(t_i)) \cdot r'(t_i)\,\Delta t_i.$$
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tích phân đường loại hai).** Cho đường cong có hướng $C$ tham số hóa bởi $r:[a,b]\to\mathbb R^n$ (đi từ $r(a)$ tới $r(b)$) và trường vectơ liên tục $F$. **Tích phân đường loại hai** là
+**Định nghĩa (Tích phân đường loại hai).** Cho đường cong có hướng $C$ tham số hóa bởi $r:[a,b]\to\mathbb R^n$ (đi từ $r(a)$ tới $r(b)$) và trường vector liên tục $F$. **Tích phân đường loại hai** là
 
 $$\int_C F\cdot dr = \int_a^b F(r(t))\cdot r'(t)\,dt.$$
 
 Trong mặt phẳng, với $F=(P,Q)$, $r=(x(t),y(t))$, ta viết $\int_C P\,dx+Q\,dy = \int_a^b\big(P\,x\'(t)+Q\,y\'(t)\big)dt$.
 </div>
 
-**Liên hệ với tích phân loại một:** Đặt $T=r\'/\lVert r\'\rVert$ là vectơ tiếp tuyến đơn vị, khi đó $F\cdot r\'\,dt=(F\cdot T)\lVert r\'\rVert\,dt = (F\cdot T)\,ds$, nên $\int_C F\cdot dr = \int_C (F\cdot T)\,ds$.
+**Liên hệ với tích phân loại một:** Đặt $T=r\'/\lVert r\'\rVert$ là vector tiếp tuyến đơn vị, khi đó $F\cdot r\'\,dt=(F\cdot T)\lVert r\'\rVert\,dt = (F\cdot T)\,ds$, nên $\int_C F\cdot dr = \int_C (F\cdot T)\,ds$.
 
 ## 3. Tính chất định hướng và Chứng minh
 

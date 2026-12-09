@@ -60,7 +60,7 @@ Ví dụ quen thuộc nhất là chuỗi hình học $\sum_{n=0}^\infty x^n = \f
 
 ## 3. Bản chất toán học: Bổ đề Abel và bán kính hội tụ
 
-Điều kỳ diệu của chuỗi lũy thừa là: chỉ cần chuỗi hội tụ tại *một điểm* $x_0 \ne 0$, nó lập tức bị ép phải hội tụ tuyệt đối trên *toàn bộ* khoảng mở $(- \lvert x_0\rvert, \lvert x_0\rvert)$ gần tâm hơn.
+Tính chất đặc biệt của chuỗi lũy thừa là: chỉ cần chuỗi hội tụ tại *một điểm* $x_0 \ne 0$, nó lập tức bị ép phải hội tụ tuyệt đối trên *toàn bộ* khoảng mở $(- \lvert x_0\rvert, \lvert x_0\rvert)$ gần tâm hơn.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Bổ đề Abel).** Nếu chuỗi $\sum_{n=0}^\infty c_n x_0^n$ hội tụ tại một điểm $x_0 \ne 0$, thì $\sum_{n=0}^\infty c_n x^n$ hội tụ tuyệt đối với mọi $x$ thỏa mãn $\lvert x\rvert < \lvert x_0\rvert$.
@@ -86,7 +86,7 @@ Từ bổ đề Abel (dịch tâm về $a$), đặt $R = \sup \{ \lvert x-a\rver
 Tại hai đầu mút $x = a - R$ và $x = a + R$, chuỗi có thể hội tụ hoặc phân kỳ và phải xét riêng.
 </div>
 
-**Điểm tinh tế cần nhớ:** Vì sao tại hai đầu mút $\lvert x - a\rvert = R$ lại không có quy tắc chung? Bởi vì tại biên, tỉ số lũy thừa $q = \frac{\lvert x-a\rvert}{R} = 1$ không còn co chuỗi lại theo cấp số nhân nữa! Sự sống còn của chuỗi tại $x = a \pm R$ hoàn toàn phụ thuộc vào tốc độ giảm chậm của $c_n$ (như $\frac{1}{n}$ hay $\frac{1}{n^2}$) và dấu đan xen, nên ta phải dùng các tiêu chuẩn chuỗi số ở Chương 7 để kiểm tra từng đầu mút.
+**Điểm cần lưu ý:** Vì sao tại hai đầu mút $\lvert x - a\rvert = R$ lại không có quy tắc chung? Bởi vì tại biên, tỉ số lũy thừa $q = \frac{\lvert x-a\rvert}{R} = 1$ không còn co chuỗi lại theo cấp số nhân nữa! Sự sống còn của chuỗi tại $x = a \pm R$ hoàn toàn phụ thuộc vào tốc độ giảm chậm của $c_n$ (như $\frac{1}{n}$ hay $\frac{1}{n^2}$) và dấu đan xen, nên ta phải dùng các tiêu chuẩn chuỗi số ở Chương 7 để kiểm tra từng đầu mút.
 
 ## 4. Cách tìm bán kính hội tụ và miền hội tụ
 

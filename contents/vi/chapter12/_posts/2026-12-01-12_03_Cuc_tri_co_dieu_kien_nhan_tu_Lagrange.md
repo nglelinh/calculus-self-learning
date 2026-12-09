@@ -7,14 +7,14 @@ lang: vi
 categories:
 - chapter12
 lesson_type: required
-excerpt: "Phương pháp nhân tử Lagrange với một ràng buộc, chứng minh bằng hàm ẩn và tiếp tuyến đường mức; hộp có thể tích lớn nhất với diện tích cho trước; tối đa hoá thoả dụng với ràng buộc ngân sách."
+excerpt: "Phương pháp nhân tử Lagrange với một ràng buộc, chứng minh bằng hàm ẩn và tiếp tuyến đường đồng mức; hộp có thể tích lớn nhất với diện tích cho trước; tối đa hoá thoả dụng với ràng buộc ngân sách."
 ---
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
-- giải thích trực giác đường mức tiếp xúc đứng sau điều kiện $\nabla f=\lambda\nabla g$;
+- giải thích trực giác đường đồng mức tiếp xúc đứng sau điều kiện $\nabla f=\lambda\nabla g$;
 - chứng minh định lý Lagrange từ định lý hàm ẩn và quy tắc chuỗi;
 - giải hệ phương trình Lagrange $\nabla f=\lambda\nabla g$, $g=c$ cho hai và ba biến;
 - nhận biết các điểm suy biến $\nabla g=0$ nơi phương pháp Lagrange có thể bỏ sót cực trị.
@@ -29,15 +29,15 @@ Trong thực tế, ta hiếm khi được tự do chọn $(x, y)$ tùy thích:
 
 Đôi khi ta có thể rút một biến từ ràng buộc rồi thế vào hàm mục tiêu, nhưng với những ràng buộc phức tạp như $x^3 + y^3 - 6xy = 0$ hay ràng buộc nhiều biến, việc thế trực tiếp là bất khả thi hoặc phá vỡ tính đối xứng đẹp đẽ của bài toán.
 
-**Câu hỏi:** Tại điểm cực trị nằm trên đường ràng buộc $g(x, y) = c$, mối quan hệ hình học nào xảy ra giữa đường mức của $f$ và đường ràng buộc $g = c$?
+**Câu hỏi:** Tại điểm cực trị nằm trên đường ràng buộc $g(x, y) = c$, mối quan hệ hình học nào xảy ra giữa đường đồng mức của $f$ và đường ràng buộc $g = c$?
 
-## 2. Trực giác hình học: Đường mức vừa chạm đường ràng buộc
+## 2. Trực giác hình học: Đường đồng mức vừa chạm đường ràng buộc
 
 Hãy tưởng tượng bạn đi bộ dọc theo con đường ràng buộc $g(x, y) = c$ trên một bản đồ địa hình có các đường đồng mức $f(x, y) = k$:
-- Nếu con đường $g=c$ **cắt ngang** một đường mức $f=k$, thì đi tiếp một bước bạn sẽ sang đường mức cao hơn hoặc thấp hơn — tức là bạn **chưa** ở cực trị!
-- Tại điểm cao nhất (hoặc thấp nhất) dọc theo con đường, con đường $g=c$ không thể cắt ngang đường mức $f=k$ được nữa; hai đường buộc phải **tiếp xúc** nhau.
+- Nếu con đường $g=c$ **cắt ngang** một đường đồng mức $f=k$, thì đi tiếp một bước bạn sẽ sang đường đồng mức cao hơn hoặc thấp hơn — tức là bạn **chưa** ở cực trị!
+- Tại điểm cao nhất (hoặc thấp nhất) dọc theo con đường, con đường $g=c$ không thể cắt ngang đường đồng mức $f=k$ được nữa; hai đường buộc phải **tiếp xúc** nhau.
 
-Vì hai đường tiếp xúc nhau có chung đường tiếp tuyến, hai vectơ pháp tuyến của chúng — $\nabla f$ và $\nabla g$ (bài 11_02) — phải **cùng phương**: $\nabla f = \lambda \nabla g$.
+Vì hai đường tiếp xúc nhau có chung đường tiếp tuyến, hai vector pháp tuyến của chúng — $\nabla f$ và $\nabla g$ (bài 11_02) — phải **cùng phương**: $\nabla f = \lambda \nabla g$.
 
 {% include reel.html src="lagrange-tangent-contours.mp4" caption="Đường mức xy = c phồng dần cho tới khi vừa chạm elip x²/4 + y² = 1; tại điểm chạm ∇f song song ∇g; cực tiểu −1 với λ âm, ý nghĩa của λ khi nới ràng buộc (giá bóng), và bài toán hàng rào x + 2y = 2 (video không lời, khoảng 3 phút 5 giây)." %}
 
@@ -52,7 +52,7 @@ $$\nabla f(a)=\lambda\nabla g(a).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh (hai biến).** Vì $\nabla g(a)\ne 0$, theo định lý hàm ẩn (bài 11_03), gần $a$ tập $g=c$ là đồ thị của một hàm khả vi, nên có thể tham số hóa bởi đường cong khả vi $r(t)$ với $r(0)=a$ và $r\'(0)\ne 0$. Hàm một biến $t\mapsto f(r(t))$ đạt cực trị địa phương tại $t=0$, nên theo quy tắc chuỗi: $\nabla f(a)\cdot r\'(0)=0$. Mặt khác, $g(r(t))=c$ với mọi $t$ cho $\nabla g(a)\cdot r\'(0)=0$. Trong mặt phẳng $\mathbb{R}^2$, hai vectơ cùng vuông góc với vectơ khác không $r\'(0)$ thì song song; do $\nabla g(a)\ne 0$, tồn tại $\lambda$ để $\nabla f(a)=\lambda\nabla g(a)$.
+**Chứng minh (hai biến).** Vì $\nabla g(a)\ne 0$, theo định lý hàm ẩn (bài 11_03), gần $a$ tập $g=c$ là đồ thị của một hàm khả vi, nên có thể tham số hóa bởi đường cong khả vi $r(t)$ với $r(0)=a$ và $r\'(0)\ne 0$. Hàm một biến $t\mapsto f(r(t))$ đạt cực trị địa phương tại $t=0$, nên theo quy tắc chuỗi: $\nabla f(a)\cdot r\'(0)=0$. Mặt khác, $g(r(t))=c$ với mọi $t$ cho $\nabla g(a)\cdot r\'(0)=0$. Trong mặt phẳng $\mathbb{R}^2$, hai vector cùng vuông góc với vector khác không $r\'(0)$ thì song song; do $\nabla g(a)\ne 0$, tồn tại $\lambda$ để $\nabla f(a)=\lambda\nabla g(a)$.
 
 Trong không gian ba biến, lập luận tương tự cho mọi đường cong nằm trên mặt $g=c$ qua $a$: $\nabla f(a)$ vuông góc với mặt phẳng tiếp xúc, nên song song với pháp tuyến $\nabla g(a)$.
 </div>
@@ -82,7 +82,7 @@ Nhân phương trình đầu với $x$, phương trình hai với $y$ rồi tr�
 
 $$\frac{U_x}{U_y} = \frac{y}{x} = \frac{2}{3},$$
 
-tức **tỉ lệ thay thế biên** (bài 11_03) bằng **tỉ lệ giá**. Thay $y=2x/3$ vào ngân sách được $x=15, y=10$, $\lambda = U_x/2 \approx 0.204$. (Ý nghĩa kinh tế của $\lambda$ sẽ được giải thích ở bài 12_05.)
+tức **tỷ lệ thay thế biên** (bài 11_03) bằng **tỷ lệ giá**. Thay $y=2x/3$ vào ngân sách được $x=15, y=10$, $\lambda = U_x/2 \approx 0.204$. (Ý nghĩa kinh tế của $\lambda$ sẽ được giải thích ở bài 12_05.)
 </div>
 
 ## 5. Cảnh giác: Khi phương pháp Lagrange thất bại
@@ -117,7 +117,7 @@ không có $\lambda$ nào thỏa $(1,0)=\lambda(0,0)$! Vì vậy, luôn phải *
 <details markdown="1">
 <summary>Đáp án Tầng 2</summary>
 
-3. $(x,y,z)$ tỉ lệ với $(1,2,2)$: điểm $(1,2,2)$, khoảng cách $3$.
+3. $(x,y,z)$ tỷ lệ với $(1,2,2)$: điểm $(1,2,2)$, khoảng cách $3$.
 4. $y=\lambda x/4, x=\lambda y \implies \lambda=\pm 2$; với $x=2y$ được $y^2=1$, GTLN $xy=2$ tại $\pm(2,1)$.
 {: start="3"}
 
@@ -126,14 +126,14 @@ không có $\lambda$ nào thỏa $(1,0)=\lambda(0,0)$! Vì vậy, luôn phải *
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Dùng Lagrange chứng minh bất đẳng thức AM-GM cho ba số dương: $xyz\le\big(\tfrac{x+y+z}{3}\big)^3$.
-6. Giải thích bằng hình vẽ các đường mức vì sao trong Ví dụ 1, điểm $(\pm 1,0)$ cho giá trị nhỏ nhất của $x^2+2y^2$ trên $x^2+y^2=1$.
+6. Giải thích bằng hình vẽ các đường đồng mức vì sao trong Ví dụ 1, điểm $(\pm 1,0)$ cho giá trị nhỏ nhất của $x^2+2y^2$ trên $x^2+y^2=1$.
 {: start="5"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
 5. Tối đa $xyz$ với $x+y+z=S$ ($x,y,z\ge 0$): $yz=xz=xy=\lambda \implies x=y=z=S/3$. Trên biên tam giác đóng thì $xyz=0$, nên đó là GTLN.
-6. Đường mức $x^2+2y^2=k$ là họ elip dẹt theo trục $Oy$. Elip nhỏ nhất còn chạm đường tròn đơn vị ứng với $k=1$ (tiếp xúc ngoài tại $(\pm 1,0)$); elip lớn nhất còn chạm ứng với $k=2$ (tiếp xúc trong tại $(0,\pm 1)$).
+6. Đường đồng mức $x^2+2y^2=k$ là họ elip dẹt theo trục $Oy$. Elip nhỏ nhất còn chạm đường tròn đơn vị ứng với $k=1$ (tiếp xúc ngoài tại $(\pm 1,0)$); elip lớn nhất còn chạm ứng với $k=2$ (tiếp xúc trong tại $(0,\pm 1)$).
 {: start="5"}
 
 </details>
@@ -181,6 +181,6 @@ không có $\lambda$ nào thỏa $(1,0)=\lambda(0,0)$! Vì vậy, luôn phải *
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Điều kiện Lagrange:** tại cực trị có điều kiện $g=c$ (với $\nabla g\ne 0$), $\nabla f=\lambda\nabla g$.
-- **Hình học:** đường mức của $f$ tiếp xúc với đường/mặt ràng buộc tại điểm cực trị.
+- **Hình học:** đường đồng mức của $f$ tiếp xúc với đường/mặt ràng buộc tại điểm cực trị.
 - **Lưu ý thực hành:** luôn kiểm tra riêng các điểm suy biến $\nabla g=0$ và kiểm tra tính đóng/bị chặn của tập ràng buộc.
 </div>

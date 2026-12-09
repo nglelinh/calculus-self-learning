@@ -129,7 +129,7 @@ $$\lvert L-M\rvert\le\lvert L-f(x)\rvert+\lvert f(x)-M\rvert<2\varepsilon=\lvert
 mâu thuẫn. Vậy bắt buộc $L = M$.
 </div>
 
-**Điểm tinh tế cần nhớ:** Ở đây hai dải ngang $(L-\varepsilon, L+\varepsilon)$ và $(M-\varepsilon, M+\varepsilon)$ hoàn toàn rời nhau vì $\varepsilon = \frac{\lvert L-M\rvert}{2}$. Một điểm $f(x)$ không thể nằm đồng thời trong cả hai dải rời nhau! Chính thứ tự $\forall\varepsilon\ \exists\delta$ đảm bảo điều này: nếu đảo ngược thành $\exists\delta\ \forall\varepsilon$ thì định nghĩa sẽ trở nên vô nghĩa (chỉ còn đúng với hàm hằng).
+**Điểm cần lưu ý:** Ở đây hai dải ngang $(L-\varepsilon, L+\varepsilon)$ và $(M-\varepsilon, M+\varepsilon)$ hoàn toàn rời nhau vì $\varepsilon = \frac{\lvert L-M\rvert}{2}$. Một điểm $f(x)$ không thể nằm đồng thời trong cả hai dải rời nhau! Chính thứ tự $\forall\varepsilon\ \exists\delta$ đảm bảo điều này: nếu đảo ngược thành $\exists\delta\ \forall\varepsilon$ thì định nghĩa sẽ trở nên vô nghĩa (chỉ còn đúng với hàm hằng).
 
 ### Phủ định định nghĩa: Khi nào giới hạn không tồn tại?
 

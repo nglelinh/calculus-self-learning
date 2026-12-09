@@ -25,7 +25,7 @@ excerpt: "Định lý cơ bản cho tích phân đường, sự tương đương
 
 Ở bài 14_03, công của trọng lực khi đi từ độ cao $h_1$ lên $h_2$ luôn là $-mg(h_2-h_1)$ bất kể bạn leo cầu thang xoắn ốc hay đi cáp treo thẳng đứng. Ngược lại, công của $F=(x^2, xy)$ từ $(0,0)$ đến $(1,1)$ lại phụ thuộc hoàn toàn vào con đường bạn chọn!
 
-**Câu hỏi:** Đặc tính toán học kỳ diệu nào biến một tích phân đường phức tạp thành một phép trừ đơn giản $f(B) - f(A)$ chỉ phụ thuộc hai đầu mút? Và nếu một trường thỏa mãn $P_y = Q_x$ ở mọi nơi, liệu nó có *chắc chắn* bảo toàn không?
+**Câu hỏi:** Điều kiện toán học nào biến một tích phân đường phức tạp thành một phép trừ đơn giản $f(B) - f(A)$ chỉ phụ thuộc hai đầu mút? Và nếu một trường thỏa mãn $P_y = Q_x$ ở mọi nơi, liệu nó có *chắc chắn* bảo toàn không?
 
 ## 2. Định lý cơ bản và Sự tương đương
 
@@ -161,7 +161,7 @@ $$\frac{d}{dt}\Big(\frac12 m\lVert\dot r\rVert^2+V(r)\Big)=m\dot r\cdot\ddot r+\
 10. Tìm các hằng số $a,b$ để $F=(ax^2y+y^3+1,\ x^3+bxy^2-2)$ là trường bảo toàn, rồi tìm hàm thế tương ứng.
 11. Chứng minh trường $F=\left(\dfrac{x}{x^2+y^2+z^2},\ \dfrac{y}{x^2+y^2+z^2},\ \dfrac{z}{x^2+y^2+z^2}\right)$ bảo toàn trên $\mathbb R^3\setminus\lbrace 0\rbrace$ và tìm hàm thế.
 12. Tính $\int_C\dfrac{x\,dx+y\,dy}{\sqrt{x^2+y^2}}$ dọc theo bất kỳ đường trơn nào nối $(3,4)$ với $(5,12)$ không đi qua gốc $(0,0)$.
-13. Chứng minh: nếu $F=\nabla f$ bảo toàn và $C$ nằm trên một đường mức $f(x,y)=c$ thì $\int_C F\cdot dr=0$. Giải thích ý nghĩa hình học.
+13. Chứng minh: nếu $F=\nabla f$ bảo toàn và $C$ nằm trên một đường đồng mức $f(x,y)=c$ thì $\int_C F\cdot dr=0$. Giải thích ý nghĩa hình học.
 {: start="9"}
 
 <details markdown="1">
@@ -171,7 +171,7 @@ $$\frac{d}{dt}\Big(\frac12 m\lVert\dot r\rVert^2+V(r)\Big)=m\dot r\cdot\ddot r+\
 10. $a=3, b=3$; $f=x^3y+xy^3+x-2y$.
 11. $f=\tfrac12\ln(x^2+y^2+z^2)$.
 12. $f=\sqrt{x^2+y^2} \implies 13-5=8$.
-13. $f(B)-f(A)=c-c=0$ (hình học: $\nabla f$ vuông góc đường mức nên $F\cdot T=0$).
+13. $f(B)-f(A)=c-c=0$ (hình học: $\nabla f$ vuông góc đường đồng mức nên $F\cdot T=0$).
 {: start="9"}
 
 </details>

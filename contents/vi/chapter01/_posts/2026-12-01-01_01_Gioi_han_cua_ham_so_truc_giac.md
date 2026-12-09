@@ -127,7 +127,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Vì $\sin(-x) = -\sin x$ nên $\dfrac{\sin(-x)}{-x} = \dfrac{\sin x}{x}$: đây là hàm chẵn, hai phía đối xứng cho giá trị giống hệt nhau.
-2. Sai lệch lần lượt là $1{,}666\cdot 10^{-3} \to 1{,}667\cdot 10^{-5} \to 1{,}667\cdot 10^{-7}$: khi $x$ giảm $10$ lần, sai lệch giảm khoảng $100$ lần (tức tỉ lệ với $x^2$, sau này sẽ thấy $1 - \frac{\sin x}{x} \approx \frac{x^2}{6}$).
+2. Sai lệch lần lượt là $1{,}666\cdot 10^{-3} \to 1{,}667\cdot 10^{-5} \to 1{,}667\cdot 10^{-7}$: khi $x$ giảm $10$ lần, sai lệch giảm khoảng $100$ lần (tức tỷ lệ với $x^2$, sau này sẽ thấy $1 - \frac{\sin x}{x} \approx \frac{x^2}{6}$).
 3. Ở chế độ độ, $\sin(x^\circ) = \sin\left(\frac{\pi x}{180}\right)$, nên tỉ số sẽ tiến tới $\frac{\pi}{180} \approx 0{,}017453$ chứ không phải $1$. Trong giải tích, các hàm lượng giác luôn dùng đơn vị radian.
 
 </details>

@@ -129,7 +129,7 @@ $$h(x) = \big(f(b) - f(a)\big)g(x) - \big(g(b) - g(a)\big)f(x).$$
 Tính trực tiếp được $h(a) = f(b)g(a) - g(b)f(a) = h(b)$. Theo Rolle có $c \in (a, b)$ với $h'(c) = 0$, tức $\big(f(b) - f(a)\big)g'(c) = \big(g(b) - g(a)\big)f'(c)$. Chia hai vế cho $g'(c)\big(g(b) - g(a)\big)$ là xong.
 </div>
 
-**Điểm tinh tế cần nhớ:**
+**Điểm cần lưu ý:**
 - Hệ quả 1.1 (*"$f' = 0$ trên khoảng thì $f$ hằng"*) là lý do hai nguyên hàm bất kỳ của cùng một hàm trên một khoảng chỉ khác nhau một hằng số (Chương 4). Lưu ý từ khóa **"trên một khoảng"**: nếu miền xác định bị tách làm hai khoảng rời nhau (như $f(x) = \operatorname{sgn}(x)$ trên $\mathbb{R}\setminus\{0\}$), $f'$ vẫn bằng $0$ khắp nơi nhưng $f$ không hằng trên toàn miền!
 - Định lý Lagrange là trường hợp riêng của Định lý Cauchy khi $g(x) = x$. Còn Định lý Cauchy chính là chìa khóa để chứng minh Quy tắc L'Hôpital ở bài sau.
 

@@ -34,7 +34,7 @@ $$E(a,b)=\sum_{i=1}^n(y_i-ax_i-b)^2.$$
 ## 2. Trực giác hình học: Hai góc nhìn (Giải tích và Chiếu vuông góc)
 
 - **Góc nhìn giải tích:** $E(a, b)$ là một đa thức bậc hai hướng lên (một paraboloid tròn xoay/elip trong $\mathbb{R}^3$). Điểm có mặt phẳng tiếp xúc nằm ngang $\nabla E = 0$ chính là đáy duy nhất của cái bát.
-- **Góc nhìn đại số tuyến tính:** Đặt $y = (y_1, \dots, y_n)^\top$ và $A$ là ma trận $n \times 2$ có hàng thứ $i$ là $(x_i, 1)$, $\beta = (a, b)^\top$. Khi đó $E(\beta) = \lVert y - A\beta\rVert^2$ chính là bình phương khoảng cách từ vectơ $y \in \mathbb{R}^n$ tới không gian cột của $A$. Điểm gần $y$ nhất trong không gian cột chính là **hình chiếu vuông góc** của $y$, tức vectơ phần dư $r = y - A\beta^*$ phải vuông góc với mọi cột của $A$: $A^\top r = 0 \iff A^\top A\beta^* = A^\top y$.
+- **Góc nhìn đại số tuyến tính:** Đặt $y = (y_1, \dots, y_n)^\top$ và $A$ là ma trận $n \times 2$ có hàng thứ $i$ là $(x_i, 1)$, $\beta = (a, b)^\top$. Khi đó $E(\beta) = \lVert y - A\beta\rVert^2$ chính là bình phương khoảng cách từ vector $y \in \mathbb{R}^n$ tới không gian cột của $A$. Điểm gần $y$ nhất trong không gian cột chính là **hình chiếu vuông góc** của $y$, tức vector phần dư $r = y - A\beta^*$ phải vuông góc với mọi cột của $A$: $A^\top r = 0 \iff A^\top A\beta^* = A^\top y$.
 
 {% include interactive-frame.html path="interactives/chapter12/least-squares.html" title="Khớp đường thẳng bằng bình phương tối thiểu" description="Kéo điểm dữ liệu, chỉnh a, b và so với nghiệm tối ưu; thử thêm ridge." height="720px" %}
 

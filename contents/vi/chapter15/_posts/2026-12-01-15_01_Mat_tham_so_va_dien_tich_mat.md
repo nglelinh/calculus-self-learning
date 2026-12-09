@@ -7,7 +7,7 @@ lang: vi
 categories:
 - chapter15
 lesson_type: required
-excerpt: "Tham số hoá mặt cầu, mặt trụ, đồ thị và mặt xuyến; vectơ pháp tuyến r_u × r_v và công thức diện tích mặt; định lý của Archimedes về đới cầu và phép chiếu bảo toàn diện tích."
+excerpt: "Tham số hoá mặt cầu, mặt trụ, đồ thị và mặt xuyến; vector pháp tuyến r_u × r_v và công thức diện tích mặt; định lý của Archimedes về đới cầu và phép chiếu bảo toàn diện tích."
 ---
 
 <div class="textbook-objectives" markdown="1">
@@ -15,7 +15,7 @@ excerpt: "Tham số hoá mặt cầu, mặt trụ, đồ thị và mặt xuyến
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
 - tham số hóa mặt cầu, mặt trụ, mặt nón, đồ thị $z=g(x,y)$ và mặt xuyến;
-- giải thích trực giác $dS = \lVert r_u\times r_v\rVert\,du\,dv$ và $r_u\times r_v$ là vectơ pháp tuyến;
+- giải thích trực giác $dS = \lVert r_u\times r_v\rVert\,du\,dv$ và $r_u\times r_v$ là vector pháp tuyến;
 - tính diện tích mặt cong bằng tích phân kép;
 - hiểu định lý Archimedes về đới cầu và ứng dụng trong phép chiếu bản đồ bảo toàn diện tích.
 
@@ -34,19 +34,19 @@ excerpt: "Tham số hoá mặt cầu, mặt trụ, đồ thị và mặt xuyến
 Tương tự đường cong $r(t)$ uốn đoạn thẳng $t \in [a,b]$ vào không gian, một **mặt tham số** $r(u, v) = (x(u,v), y(u,v), z(u,v))$ uốn một miền phẳng $D \subset \mathbb{R}^2$ thành một mặt cong $S \subset \mathbb{R}^3$.
 
 Xét một ô nhỏ $[u, u+\Delta u] \times [v, v+\Delta v]$ trong $D$:
-- Khi $u$ tăng $\Delta u$ (giữ $v$), điểm trên mặt dịch chuyển xấp xỉ theo vectơ tiếp tuyến $r_u\,\Delta u$.
-- Khi $v$ tăng $\Delta v$ (giữ $u$), điểm dịch chuyển theo vectơ tiếp tuyến $r_v\,\Delta v$.
+- Khi $u$ tăng $\Delta u$ (giữ $v$), điểm trên mặt dịch chuyển xấp xỉ theo vector tiếp tuyến $r_u\,\Delta u$.
+- Khi $v$ tăng $\Delta v$ (giữ $u$), điểm dịch chuyển theo vector tiếp tuyến $r_v\,\Delta v$.
 
 Do đó, mảnh mặt cong nhỏ xấp xỉ một **hình bình hành** căng trên $r_u\,\Delta u$ và $r_v\,\Delta v$. Trong $\mathbb{R}^3$, diện tích hình bình hành đó chính là độ dài tích có hướng (bài 09_01):
 
 $$\Delta S \approx \lVert r_u \times r_v\rVert\,\Delta u\,\Delta v,$$
 
-và bản thân vectơ $r_u \times r_v$ vuông góc với cả hai tiếp tuyến nên chính là **vectơ pháp tuyến** của mặt!
+và bản thân vector $r_u \times r_v$ vuông góc với cả hai tiếp tuyến nên chính là **vector pháp tuyến** của mặt!
 
 ## 3. Định nghĩa và Công thức Diện tích mặt
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa.** Một **mặt tham số** là ảnh của hàm $r(u,v)=(x(u,v),y(u,v),z(u,v))$ với $(u,v)\in D\subset\mathbb R^2$. Các vectơ $r_u=\partial r/\partial u$ và $r_v=\partial r/\partial v$ tiếp xúc với mặt; nếu $r_u\times r_v\ne 0$, mặt **trơn** tại đó và $r_u\times r_v$ là một **vectơ pháp tuyến**.
+**Định nghĩa.** Một **mặt tham số** là ảnh của hàm $r(u,v)=(x(u,v),y(u,v),z(u,v))$ với $(u,v)\in D\subset\mathbb R^2$. Các vector $r_u=\partial r/\partial u$ và $r_v=\partial r/\partial v$ tiếp xúc với mặt; nếu $r_u\times r_v\ne 0$, mặt **trơn** tại đó và $r_u\times r_v$ là một **vector pháp tuyến**.
 </div>
 
 Các tham số hóa chuẩn cần nhớ:
@@ -95,7 +95,7 @@ $$\int_0^{2\pi}\int_{\varphi_1}^{\varphi_2}R^2\sin\varphi\,d\varphi\,d\theta=2\p
 
 **chỉ phụ thuộc vào chiều cao $h$**, hoàn toàn không phụ thuộc đới đó nằm ở xích đạo hay gần cực! Con số $2\pi R h$ này trùng khớp với diện tích phần mặt trụ bao quanh mặt cầu có cùng chiều cao $h$. Đây là kết quả mà Archimedes tự hào nhất (và cho khắc lên bia mộ mình).
 
-**Hệ quả bản đồ học:** Phép chiếu ngang từ quả địa cầu lên hình trụ tiếp xúc (phép chiếu trụ diện tích bằng nhau của Lambert) **bảo toàn chính xác tỉ lệ diện tích** của mọi quốc gia, dù làm dẹt hình dạng gần hai cực!
+**Hệ quả bản đồ học:** Phép chiếu ngang từ quả địa cầu lên hình trụ tiếp xúc (phép chiếu trụ diện tích bằng nhau của Lambert) **bảo toàn chính xác tỷ lệ diện tích** của mọi quốc gia, dù làm dẹt hình dạng gần hai cực!
 
 ## 6. Bài tập và mở rộng
 
@@ -184,7 +184,7 @@ $$\int_0^{2\pi}\int_{\varphi_1}^{\varphi_2}R^2\sin\varphi\,d\varphi\,d\theta=2\p
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Mặt tham số $r(u,v)$:** $r_u, r_v$ tiếp xúc với mặt; $r_u\times r_v$ là vectơ pháp tuyến.
+- **Mặt tham số $r(u,v)$:** $r_u, r_v$ tiếp xúc với mặt; $r_u\times r_v$ là vector pháp tuyến.
 - **Diện tích mặt:** $A(S)=\iint_D\lVert r_u\times r_v\rVert\,du\,dv$; với đồ thị $z=g(x,y)$ là $\iint_D\sqrt{1+g_x^2+g_y^2}\,dA$.
 - **Mặt cầu:** $dS=R^2\sin\varphi\,d\varphi\,d\theta$, diện tích $4\pi R^2$; đới cầu cao $h$ có diện tích $2\pi Rh$.
 </div>

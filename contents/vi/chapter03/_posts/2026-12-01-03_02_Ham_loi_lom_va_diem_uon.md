@@ -100,7 +100,7 @@ Giả sử bất đẳng thức đúng với $n$ điểm. Xét $n+1$ điểm v�
 $$f(sy + \lambda_{n+1}x_{n+1}) \le s f(y) + \lambda_{n+1} f(x_{n+1}) \le s \sum_{i=1}^n \frac{\lambda_i}{s} f(x_i) + \lambda_{n+1} f(x_{n+1}) = \sum_{i=1}^{n+1} \lambda_i f(x_i).$$
 </div>
 
-**Điểm tinh tế cần nhớ:**
+**Điểm cần lưu ý:**
 - **Tại sao $f''(c) = 0$ chưa đủ để có điểm uốn?** Điểm uốn đòi hỏi $f''$ phải **đổi dấu** qua $c$ (tức lồi sang lõm hoặc ngược lại). Chẳng hạn $f(x) = x^4$ có $f''(0) = 0$, nhưng $f''(x) = 12x^2 \ge 0$ ở cả hai phía nên $x^4$ lồi trên toàn $\mathbb{R}$ và *không có điểm uốn*.
 - **Tính lồi vượt xa đạo hàm:** Định nghĩa dây cung không đòi hỏi $f$ phải khả vi! Chẳng hạn $f(x) = \lvert x\rvert$ không có đạo hàm tại $0$, nhưng vẫn là hàm lồi chuẩn mực vì dây cung nối hai điểm bất kỳ luôn nằm trên đồ thị hình chữ V.
 

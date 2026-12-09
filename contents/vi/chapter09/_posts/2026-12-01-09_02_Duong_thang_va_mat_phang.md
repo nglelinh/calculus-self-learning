@@ -15,7 +15,7 @@ excerpt: "Phương trình tham số của đường thẳng, phương trình t�
 **Mục tiêu.** Sau bài này bạn có thể:
 
 - viết phương trình tham số và chính tắc của đường thẳng qua một điểm theo một hướng;
-- viết phương trình mặt phẳng qua một điểm với vectơ pháp tuyến, hoặc qua ba điểm không thẳng hàng;
+- viết phương trình mặt phẳng qua một điểm với vector pháp tuyến, hoặc qua ba điểm không thẳng hàng;
 - tìm giao điểm đường thẳng với mặt phẳng, giao tuyến hai mặt phẳng và góc giữa chúng;
 - chứng minh và tính khoảng cách từ điểm đến mặt phẳng, từ điểm đến đường thẳng và giữa hai đường thẳng chéo nhau.
 
@@ -30,24 +30,24 @@ Hãy xét tình huống trong **đồ họa máy tính (ray tracing)**: một ca
 2. Tia sáng cắt mặt phẳng tường tại điểm nào và nghiêng với pháp tuyến góc bao nhiêu?
 3. Nếu có một nguồn sáng tại $Q(1,1,1)$ hoặc một thanh xà thứ hai trong phòng, khoảng cách ngắn nhất từ $Q$ tới tường (hoặc giữa hai thanh xà chéo nhau) là bao nhiêu?
 
-Để giải quyết trọn vẹn, ta cần phân biệt rõ vai trò của **vectơ chỉ phương** (cho vật 1 chiều là đường thẳng) và **vectơ pháp tuyến** (cho vật 2 chiều là mặt phẳng).
+Để giải quyết trọn vẹn, ta cần phân biệt rõ vai trò của **vector chỉ phương** (cho vật 1 chiều là đường thẳng) và **vector pháp tuyến** (cho vật 2 chiều là mặt phẳng).
 
 ## 2. Trực giác hình học: Chỉ phương và Pháp tuyến
 
 **Đường thẳng ($1$ bậc tự do):** Một đường thẳng hoàn toàn được xác định nếu biết *nơi xuất phát* $P_0$ và *hướng đi* $\mathbf{d} \ne \mathbf{0}$. Hãy hình dung một hạt xuất phát tại $P_0$ ở thời điểm $t = 0$ và chuyển động thẳng đều với vận tốc $\mathbf{d}$: tại thời điểm $t$, vị trí của hạt là $\mathbf{r}_0 + t\mathbf{d}$.
 
-**Mặt phẳng ($2$ bậc tự do):** Ta có thể mô tả mặt phẳng bằng $P_0$ và *hai* vectơ chỉ phương không cùng phương nằm trên nó. Tuy nhiên, có một cách gọn hơn nhiều: thay vì chỉ ra hai hướng nằm *trong* mặt phẳng, ta chỉ ra **một hướng duy nhất vuông góc** với mặt phẳng đó—gọi là **vectơ pháp tuyến** $\mathbf{n} \ne \mathbf{0}$. Một điểm $P$ nằm trên mặt phẳng khi và chỉ khi mũi tên nối từ $P_0$ đến $P$ vuông góc với $\mathbf{n}$.
+**Mặt phẳng ($2$ bậc tự do):** Ta có thể mô tả mặt phẳng bằng $P_0$ và *hai* vector chỉ phương không cùng phương nằm trên nó. Tuy nhiên, có một cách gọn hơn nhiều: thay vì chỉ ra hai hướng nằm *trong* mặt phẳng, ta chỉ ra **một hướng duy nhất vuông góc** với mặt phẳng đó—gọi là **vector pháp tuyến** $\mathbf{n} \ne \mathbf{0}$. Một điểm $P$ nằm trên mặt phẳng khi và chỉ khi mũi tên nối từ $P_0$ đến $P$ vuông góc với $\mathbf{n}$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Đường thẳng và Mặt phẳng).**
-- **Đường thẳng** qua điểm $P_0(x_0, y_0, z_0)$ (vectơ vị trí $\mathbf{r}_0$) với vectơ chỉ phương $\mathbf{d} = (d_1, d_2, d_3) \ne \mathbf{0}$ là tập các điểm có vectơ vị trí:
+- **Đường thẳng** qua điểm $P_0(x_0, y_0, z_0)$ (vector vị trí $\mathbf{r}_0$) với vector chỉ phương $\mathbf{d} = (d_1, d_2, d_3) \ne \mathbf{0}$ là tập các điểm có vector vị trí:
   $$\mathbf{r}(t) = \mathbf{r}_0 + t\,\mathbf{d}, \qquad t \in \mathbb{R},$$
   tức dạng tham số $x = x_0 + td_1$, $y = y_0 + td_2$, $z = z_0 + td_3$. Khi $d_1, d_2, d_3 \ne 0$, khử $t$ cho **dạng chính tắc** $\dfrac{x-x_0}{d_1} = \dfrac{y-y_0}{d_2} = \dfrac{z-z_0}{d_3}$.
-- **Mặt phẳng** qua $P_0$ với vectơ pháp tuyến $\mathbf{n} = (a, b, c) \ne \mathbf{0}$ là tập các điểm $P(x,y,z)$ thỏa mãn $\overrightarrow{P_0P} \perp \mathbf{n}$:
+- **Mặt phẳng** qua $P_0$ với vector pháp tuyến $\mathbf{n} = (a, b, c) \ne \mathbf{0}$ là tập các điểm $P(x,y,z)$ thỏa mãn $\overrightarrow{P_0P} \perp \mathbf{n}$:
   $$\mathbf{n}\cdot(\mathbf{r} - \mathbf{r}_0) = 0 \iff ax + by + cz = d, \qquad d = \mathbf{n}\cdot\mathbf{r}_0.$$
 </div>
 
-Khi biết **ba điểm không thẳng hàng** $A, B, C$ trên mặt phẳng, hai vectơ $\overrightarrow{AB}$ và $\overrightarrow{AC}$ nằm trong mặt phẳng, nên tích có hướng $\mathbf{n} = \overrightarrow{AB} \times \overrightarrow{AC}$ (bài 09_01) lập tức cho ta một vectơ pháp tuyến.
+Khi biết **ba điểm không thẳng hàng** $A, B, C$ trên mặt phẳng, hai vector $\overrightarrow{AB}$ và $\overrightarrow{AC}$ nằm trong mặt phẳng, nên tích có hướng $\mathbf{n} = \overrightarrow{AB} \times \overrightarrow{AC}$ (bài 09_01) lập tức cho ta một vector pháp tuyến.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Viết phương trình mặt phẳng qua $A(1,0,0)$, $B(0,2,0)$, $C(0,0,3)$:
@@ -64,7 +64,7 @@ Thay tọa độ $A(1,0,0)$ để tìm $d = 6(1) + 3(0) + 2(0) = 6$, ta được
 Từ phương trình tham số của đường thẳng và phương trình pháp tuyến của mặt phẳng, các bài toán hình học không gian đều quy về những phép tính tích vô hướng và tích có hướng đơn giản.
 
 - **Giao điểm đường thẳng và mặt phẳng:** Thay $(x(t), y(t), z(t))$ của đường thẳng vào $ax + by + cz = d$ để giải tìm $t$. Nếu phương trình bậc nhất theo $t$ có nghiệm duy nhất, đường thẳng cắt mặt phẳng; nếu vô nghiệm ($0\cdot t = \text{số} \ne 0$), đường thẳng song song; nếu đúng với mọi $t$, đường thẳng nằm trọn trong mặt phẳng.
-- **Góc giữa hai mặt phẳng:** Hai mặt phẳng cắt nhau tạo thành góc $\varphi \in [0, \tfrac{\pi}{2}]$ đúng bằng góc nhọn giữa hai vectơ pháp tuyến $\mathbf{n}_1, \mathbf{n}_2$:
+- **Góc giữa hai mặt phẳng:** Hai mặt phẳng cắt nhau tạo thành góc $\varphi \in [0, \tfrac{\pi}{2}]$ đúng bằng góc nhọn giữa hai vector pháp tuyến $\mathbf{n}_1, \mathbf{n}_2$:
   $$\cos\varphi = \frac{\lvert\mathbf{n}_1\cdot\mathbf{n}_2\rvert}{\lVert\mathbf{n}_1\rVert\,\lVert\mathbf{n}_2\rVert}.$$
 
 <div class="textbook-example" markdown="1">
@@ -87,9 +87,9 @@ Bây giờ, tại sao công thức khoảng cách từ điểm đến mặt ph�
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh.**
-1. Lấy một điểm $P_0$ bất kỳ trên mặt phẳng (vectơ vị trí $\mathbf{r}_0$, nên $\mathbf{n}\cdot\mathbf{r}_0 = d$). Khoảng cách ngắn nhất từ $Q$ (vectơ vị trí $\mathbf{q}$) đến mặt phẳng chính là độ dài hình chiếu vuông góc của $\overrightarrow{P_0Q} = \mathbf{q} - \mathbf{r}_0$ lên vectơ pháp tuyến $\mathbf{n} = (a,b,c)$:
+1. Lấy một điểm $P_0$ bất kỳ trên mặt phẳng (vector vị trí $\mathbf{r}_0$, nên $\mathbf{n}\cdot\mathbf{r}_0 = d$). Khoảng cách ngắn nhất từ $Q$ (vector vị trí $\mathbf{q}$) đến mặt phẳng chính là độ dài hình chiếu vuông góc của $\overrightarrow{P_0Q} = \mathbf{q} - \mathbf{r}_0$ lên vector pháp tuyến $\mathbf{n} = (a,b,c)$:
    $$\operatorname{dist}(Q, \text{mp}) = \frac{\lvert\mathbf{n}\cdot(\mathbf{q} - \mathbf{r}_0)\rvert}{\lVert\mathbf{n}\rVert} = \frac{\lvert\mathbf{n}\cdot\mathbf{q} - \mathbf{n}\cdot\mathbf{r}_0\rvert}{\lVert\mathbf{n}\rVert} = \frac{\lvert ax_1 + by_1 + cz_1 - d\rvert}{\sqrt{a^2 + b^2 + c^2}}.$$
-2. Hai đường thẳng $L_1, L_2$ nằm trên hai mặt phẳng song song có cùng vectơ pháp tuyến chung $\mathbf{n} = \mathbf{u}\times\mathbf{v}$ (vuông góc với cả hai hướng $\mathbf{u}$ và $\mathbf{v}$). Lấy đoạn nối $\mathbf{b} - \mathbf{a}$ từ điểm $A \in L_1$ đến điểm $B \in L_2$ rồi chiếu lên phương pháp tuyến $\mathbf{n}$: độ dài hình chiếu chính là khoảng cách giữa hai mặt phẳng song song đó, tức công thức (2). (Lưu ý tử số là thể tích hình hộp và mẫu số là diện tích đáy!) Khi $L_1$ và $L_2$ cắt nhau, $\mathbf{b}-\mathbf{a}, \mathbf{u}, \mathbf{v}$ đồng phẳng nên khoảng cách bằng $0$.
+2. Hai đường thẳng $L_1, L_2$ nằm trên hai mặt phẳng song song có cùng vector pháp tuyến chung $\mathbf{n} = \mathbf{u}\times\mathbf{v}$ (vuông góc với cả hai hướng $\mathbf{u}$ và $\mathbf{v}$). Lấy đoạn nối $\mathbf{b} - \mathbf{a}$ từ điểm $A \in L_1$ đến điểm $B \in L_2$ rồi chiếu lên phương pháp tuyến $\mathbf{n}$: độ dài hình chiếu chính là khoảng cách giữa hai mặt phẳng song song đó, tức công thức (2). (Lưu ý tử số là thể tích hình hộp và mẫu số là diện tích đáy!) Khi $L_1$ và $L_2$ cắt nhau, $\mathbf{b}-\mathbf{a}, \mathbf{u}, \mathbf{v}$ đồng phẳng nên khoảng cách bằng $0$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -137,12 +137,12 @@ Từ hình học tuyến tính của đường thẳng và mặt phẳng, hai l�
 
 ### Nhóm A – Đồ họa 3D: Chiếu sáng Lambert và Dò tia
 
-- **Chiếu sáng bề mặt:** Mọi mô hình 3D trong game hay hoạt hình đều được ghép từ hàng triệu mặt tam giác. Mỗi tam giác $ABC$ có vectơ pháp tuyến $\mathbf{n} = \overrightarrow{AB}\times\overrightarrow{AC}$ (thứ tự các đỉnh theo quy tắc bàn tay phải quy định mặt nào hướng ra ngoài). Theo mô hình phản xạ khuếch tán **Lambert**, độ sáng của tam giác tỉ lệ với $\max(0, \hat{\mathbf{n}}\cdot\hat{\mathbf{l}})$, trong đó $\hat{\mathbf{l}}$ là vectơ đơn vị hướng tới nguồn sáng. Nếu mặt quay lưng lại nguồn sáng ($\hat{\mathbf{n}}\cdot\hat{\mathbf{l}} < 0$), tam giác nhận độ sáng $0$ (nằm trong bóng tối).
+- **Chiếu sáng bề mặt:** Mọi mô hình 3D trong game hay hoạt hình đều được ghép từ hàng triệu mặt tam giác. Mỗi tam giác $ABC$ có vector pháp tuyến $\mathbf{n} = \overrightarrow{AB}\times\overrightarrow{AC}$ (thứ tự các đỉnh theo quy tắc bàn tay phải quy định mặt nào hướng ra ngoài). Theo mô hình phản xạ khuếch tán **Lambert**, độ sáng của tam giác tỷ lệ với $\max(0, \hat{\mathbf{n}}\cdot\hat{\mathbf{l}})$, trong đó $\hat{\mathbf{l}}$ là vector đơn vị hướng tới nguồn sáng. Nếu mặt quay lưng lại nguồn sáng ($\hat{\mathbf{n}}\cdot\hat{\mathbf{l}} < 0$), tam giác nhận độ sáng $0$ (nằm trong bóng tối).
 
-### Nhóm B – Học máy: Máy vectơ hỗ trợ (SVM)
+### Nhóm B – Học máy: Máy vector hỗ trợ (SVM)
 
 - **Siêu phẳng phân cách và lề cực đại:** Trong bài toán phân loại nhị phân (ví dụ phân biệt email rác và email thường dựa trên $n$ đặc trưng), bộ phân loại tuyến tính dùng một **siêu phẳng** $\mathbf{w}\cdot\mathbf{x} + b = 0$ trong $\mathbb{R}^n$ để chia đôi không gian dữ liệu. Theo Định lý 1 (tổng quát hóa cho $\mathbb{R}^n$), khoảng cách từ một điểm dữ liệu $\mathbf{x}_i$ đến siêu phẳng là $\dfrac{\lvert\mathbf{w}\cdot\mathbf{x}_i + b\rvert}{\lVert\mathbf{w}\rVert}$.
-- Với quy ước chuẩn hóa $\lvert\mathbf{w}\cdot\mathbf{x}_i + b\rvert = 1$ tại các điểm gần siêu phẳng nhất (gọi là các *vectơ hỗ trợ*), bề rộng của hành lang an toàn (**lề** – margin) giữa hai lớp dữ liệu đúng bằng $\dfrac{2}{\lVert\mathbf{w}\rVert}$. Thuật toán **SVM** tìm siêu phẳng tốt nhất bằng cách cực đại hóa lề, tức cực tiểu hóa $\lVert\mathbf{w}\rVert$.
+- Với quy ước chuẩn hóa $\lvert\mathbf{w}\cdot\mathbf{x}_i + b\rvert = 1$ tại các điểm gần siêu phẳng nhất (gọi là các *vector hỗ trợ*), bề rộng của hành lang an toàn (**lề** – margin) giữa hai lớp dữ liệu đúng bằng $\dfrac{2}{\lVert\mathbf{w}\rVert}$. Thuật toán **SVM** tìm siêu phẳng tốt nhất bằng cách cực đại hóa lề, tức cực tiểu hóa $\lVert\mathbf{w}\rVert$.
 
 ## 6. Bài tập và mở rộng
 
@@ -245,8 +245,8 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Đường thẳng ($1$ bậc tự do):** $\mathbf{r}(t) = \mathbf{r}_0 + t\mathbf{d}$, đặc trưng bởi điểm đi qua và vectơ chỉ phương $\mathbf{d}$.
-- **Mặt phẳng ($2$ bậc tự do):** $\mathbf{n}\cdot(\mathbf{r} - \mathbf{r}_0) = 0 \iff ax + by + cz = d$, đặc trưng bởi điểm đi qua và vectơ pháp tuyến $\mathbf{n}$; qua ba điểm không thẳng hàng lấy $\mathbf{n} = \overrightarrow{AB}\times\overrightarrow{AC}$.
+- **Đường thẳng ($1$ bậc tự do):** $\mathbf{r}(t) = \mathbf{r}_0 + t\mathbf{d}$, đặc trưng bởi điểm đi qua và vector chỉ phương $\mathbf{d}$.
+- **Mặt phẳng ($2$ bậc tự do):** $\mathbf{n}\cdot(\mathbf{r} - \mathbf{r}_0) = 0 \iff ax + by + cz = d$, đặc trưng bởi điểm đi qua và vector pháp tuyến $\mathbf{n}$; qua ba điểm không thẳng hàng lấy $\mathbf{n} = \overrightarrow{AB}\times\overrightarrow{AC}$.
 - **Khoảng cách (bản chất là hình chiếu lên pháp tuyến):** từ điểm đến mặt phẳng là $\frac{\lvert ax_1+by_1+cz_1-d\rvert}{\sqrt{a^2+b^2+c^2}}$; giữa hai đường chéo nhau là $\frac{\lvert(\mathbf{b}-\mathbf{a})\cdot(\mathbf{u}\times\mathbf{v})\rvert}{\lVert\mathbf{u}\times\mathbf{v}\rVert}$.
 - **Ứng dụng:** chiếu sáng Lambert & dò tia trong đồ họa 3D, siêu phẳng phân cách có lề cực đại trong SVM.
 </div>

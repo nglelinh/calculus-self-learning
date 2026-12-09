@@ -138,7 +138,7 @@ Vì $\tfrac23 > \tfrac25$, một quả bóng rỗng có mômen quán tính lớn
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Trong bài tập 5, nếu điểm $P = (0, 0, d)$ nằm **bên trong** vỏ cầu ($0 < d < 1$), tích phân $\iint_S \frac{dS}{\lVert X - P\rVert}$ sẽ cho kết quả là bao nhiêu (chú ý $\sqrt{(1-d)^2} = 1 - d$)? Điều này nói lên tính chất kỳ diệu gì của trọng lực bên trong một vỏ cầu rỗng?
+8. Trong bài tập 5, nếu điểm $P = (0, 0, d)$ nằm **bên trong** vỏ cầu ($0 < d < 1$), tích phân $\iint_S \frac{dS}{\lVert X - P\rVert}$ sẽ cho kết quả là bao nhiêu (chú ý $\sqrt{(1-d)^2} = 1 - d$)? Kết quả này cho thấy tính chất gì của trọng lực bên trong một vỏ cầu rỗng?
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

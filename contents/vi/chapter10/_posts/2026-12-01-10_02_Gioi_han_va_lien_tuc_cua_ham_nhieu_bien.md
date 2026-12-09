@@ -96,7 +96,7 @@ Trong tọa độ cực: $\left\lvert\dfrac{r^3\cos^2\theta\sin\theta}{r^2}\righ
 
 **Vật lý: thế năng của điện tích điểm.** Thế năng $V(x,y,z)=\dfrac{kq}{\sqrt{x^2+y^2+z^2}}$ liên tục mọi nơi trừ gốc, nơi nó tiến ra $+\infty$ đồng đều theo mọi hướng. Ngược lại, hàm $\tfrac{xy}{x^2+y^2}$ bị chặn trên $[-1/2, 1/2]$ nhưng không có giới hạn tại gốc: giá trị phụ thuộc góc tiếp cận (gián đoạn theo hướng, thường xuất hiện ở các đại lượng lưỡng cực).
 
-**Học máy: hàm mất mát liên tục.** Các thuật toán tối ưu đòi hỏi hàm mất mát liên tục (thay đổi nhỏ tham số dẫn đến thay đổi nhỏ mất mát). Tỉ lệ phân loại sai (0–1 loss) là hàm bậc thang gián đoạn, nên người ta tối ưu hàm **cross-entropy** — một hàm liên tục và khả vi thay thế.
+**Học máy: hàm mất mát liên tục.** Các thuật toán tối ưu đòi hỏi hàm mất mát liên tục (thay đổi nhỏ tham số dẫn đến thay đổi nhỏ mất mát). Tỷ lệ phân loại sai (0–1 loss) là hàm bậc thang gián đoạn, nên người ta tối ưu hàm **cross-entropy** — một hàm liên tục và khả vi thay thế.
 
 ## 6. Bài tập và mở rộng
 

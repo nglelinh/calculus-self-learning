@@ -7,15 +7,15 @@ lang: vi
 categories:
 - chapter09
 lesson_type: required
-excerpt: "Hàm vectơ và đường cong tham số trong mặt phẳng và không gian; vectơ tiếp tuyến, tiếp tuyến, độ dốc; độ dài cung và tham số hoá theo độ dài cung."
+excerpt: "Hàm vector và đường cong tham số trong mặt phẳng và không gian; vector tiếp tuyến, tiếp tuyến, độ dốc; độ dài cung và tham số hoá theo độ dài cung."
 ---
 
 <div class="textbook-objectives" markdown="1">
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- mô tả đường cong phẳng và đường cong không gian bằng hàm vectơ $\mathbf{r}(t)$ và vẽ phác các đường quen thuộc;
-- tính vectơ tiếp tuyến $\mathbf{r}'(t)$, viết phương trình tiếp tuyến, tính độ dốc $\dfrac{dy}{dx}$ và nhận diện điểm không trơn;
+- mô tả đường cong phẳng và đường cong không gian bằng hàm vector $\mathbf{r}(t)$ và vẽ phác các đường quen thuộc;
+- tính vector tiếp tuyến $\mathbf{r}'(t)$, viết phương trình tiếp tuyến, tính độ dốc $\dfrac{dy}{dx}$ và nhận diện điểm không trơn;
 - chứng minh và tính độ dài cung $\int_a^b\lVert\mathbf{r}'(t)\rVert\,dt$;
 - tham số hoá lại một đường cong theo độ dài cung để chuẩn hoá tốc độ về $1$.
 
@@ -32,12 +32,12 @@ Giải pháp tự nhiên nhất là tách từng tọa độ thành hàm theo m�
 
 ## 2. Trực giác hình học: Quỹ đạo, tiếp tuyến và điều kiện trơn
 
-Hãy hình dung một chất điểm chuyển động trong không gian; tại thời điểm $t$, vị trí của nó là đầu mút của vectơ vị trí $\mathbf{r}(t) = (x(t), y(t), z(t))$. Khi $t$ thay đổi trên một khoảng $I$, đầu mút ấy vạch ra một **đường cong tham số**.
+Hãy hình dung một chất điểm chuyển động trong không gian; tại thời điểm $t$, vị trí của nó là đầu mút của vector vị trí $\mathbf{r}(t) = (x(t), y(t), z(t))$. Khi $t$ thay đổi trên một khoảng $I$, đầu mút ấy vạch ra một **đường cong tham số**.
 
-Để tìm hướng chuyển động tức thời tại $t$, ta xét dây cung $\mathbf{r}(t+h) - \mathbf{r}(t)$ nối vị trí lúc $t$ với vị trí lúc $t+h$. Chia cho khoảng thời gian $h$ được vận tốc trung bình; khi $h \to 0$, dây cung xoay dần về tiếp tuyến của đường cong và tỉ số tiến tới **vectơ tiếp tuyến** $\mathbf{r}'(t)$.
+Để tìm hướng chuyển động tức thời tại $t$, ta xét dây cung $\mathbf{r}(t+h) - \mathbf{r}(t)$ nối vị trí lúc $t$ với vị trí lúc $t+h$. Chia cho khoảng thời gian $h$ được vận tốc trung bình; khi $h \to 0$, dây cung xoay dần về tiếp tuyến của đường cong và tỉ số tiến tới **vector tiếp tuyến** $\mathbf{r}'(t)$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Hàm vectơ và đường cong trơn).** Một **hàm vectơ** là ánh xạ $\mathbf{r}(t) = (x(t), y(t), z(t))$ với $t \in I$. Tập các điểm $\mathbf{r}(t)$ là một **đường cong tham số**. Giới hạn, tính liên tục và đạo hàm được tính theo từng tọa độ:
+**Định nghĩa 1 (Hàm vector và đường cong trơn).** Một **hàm vector** là ánh xạ $\mathbf{r}(t) = (x(t), y(t), z(t))$ với $t \in I$. Tập các điểm $\mathbf{r}(t)$ là một **đường cong tham số**. Giới hạn, tính liên tục và đạo hàm được tính theo từng tọa độ:
 
 $$\mathbf{r}'(t) = \lim_{h\to 0}\frac{\mathbf{r}(t+h)-\mathbf{r}(t)}{h} = \bigl(x'(t),\, y'(t),\, z'(t)\bigr).$$
 
@@ -55,7 +55,7 @@ $$\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{y'(t)}{x'(t)}.$$
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.**
 - **Elip** $\mathbf{r}(t) = (2\cos t, \sin t)$ tại $t = \tfrac{\pi}{4}$: đi qua điểm $\left(\sqrt{2}, \tfrac{\sqrt{2}}{2}\right)$, độ dốc tiếp tuyến là $\dfrac{dy}{dx} = \dfrac{\cos t}{-2\sin t}\Big|_{t=\pi/4} = -\dfrac{1}{2}$.
-- **Đường xoắn** $\mathbf{r}(t) = (\cos t, \sin t, t)$ tại $t = \tfrac{\pi}{2}$: đi qua $\left(0, 1, \tfrac{\pi}{2}\right)$, vectơ tiếp tuyến $\mathbf{r}'(t) = (-\sin t, \cos t, 1) = (-1, 0, 1)$. Tiếp tuyến là $\left(0, 1, \tfrac{\pi}{2}\right) + s(-1, 0, 1)$.
+- **Đường xoắn** $\mathbf{r}(t) = (\cos t, \sin t, t)$ tại $t = \tfrac{\pi}{2}$: đi qua $\left(0, 1, \tfrac{\pi}{2}\right)$, vector tiếp tuyến $\mathbf{r}'(t) = (-\sin t, \cos t, 1) = (-1, 0, 1)$. Tiếp tuyến là $\left(0, 1, \tfrac{\pi}{2}\right) + s(-1, 0, 1)$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -124,7 +124,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Vì tốc độ thay đổi tỉ lệ nghịch với độ dài khoảng thời gian: đi nhanh gấp đôi ($\mathbf{r}_2$) thì chỉ mất nửa thời gian ($\tfrac{\pi}{2}$), nên quãng đường tích phân vẫn là $\pi$ (đây chính là phép đổi biến trong tích phân xác định).
+1. Vì tốc độ thay đổi tỷ lệ nghịch với độ dài khoảng thời gian: đi nhanh gấp đôi ($\mathbf{r}_2$) thì chỉ mất nửa thời gian ($\tfrac{\pi}{2}$), nên quãng đường tích phân vẫn là $\pi$ (đây chính là phép đổi biến trong tích phân xác định).
 2. $\mathbf{r}_1(t)$ vì tốc độ luôn bằng $1$, nên $s(t) = \int_0^t 1\,du = t$.
 3. Tại $t = 0$, $\mathbf{r}_3'(0) = (0,0)$ chỉ vì chất điểm *khởi hành từ trạng thái đứng yên* (tốc độ bằng $0$ rồi tăng dần theo $2t$), chứ bản thân hình học của đường tròn vẫn trơn. Điều này nhắc ta rằng $\mathbf{r}'(t_0) = \mathbf{0}$ là điều kiện *cần* để có góc nhọn/điểm lùi, nhưng có thể tránh được bằng cách đổi tham số tốt hơn (như $\mathbf{r}_1$).
 4. Tích phân cho $3\pi$ — đó là **tổng quãng đường đi được** sau $1.5$ vòng quay, vi phạm điều kiện "đi qua đúng một lần" của Định lý 1.
@@ -146,9 +146,9 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau:
 
 ### Nhóm B – Đồ họa máy tính: Đường cong Bézier
 
-- **Thiết kế phông chữ và đồ họa vectơ:** Các phần mềm như Illustrator, Figma hay trình dựng phông chữ TrueType/OpenType dùng **đường cong Bézier bậc ba** nối hai đầu mút $\mathbf{P}_0, \mathbf{P}_3$ nhờ hai điểm điều khiển $\mathbf{P}_1, \mathbf{P}_2$:
+- **Thiết kế phông chữ và đồ họa vector:** Các phần mềm như Illustrator, Figma hay trình dựng phông chữ TrueType/OpenType dùng **đường cong Bézier bậc ba** nối hai đầu mút $\mathbf{P}_0, \mathbf{P}_3$ nhờ hai điểm điều khiển $\mathbf{P}_1, \mathbf{P}_2$:
   $$\mathbf{B}(t) = (1-t)^3\mathbf{P}_0 + 3(1-t)^2 t\,\mathbf{P}_1 + 3(1-t)t^2\mathbf{P}_2 + t^3\mathbf{P}_3, \qquad t \in [0, 1].$$
-  Lấy đạo hàm tại $t = 0$ và $t = 1$, ta được $\mathbf{B}'(0) = 3(\mathbf{P}_1 - \mathbf{P}_0)$ và $\mathbf{B}'(1) = 3(\mathbf{P}_3 - \mathbf{P}_2)$. Điều này giải thích trực tiếp thao tác quen thuộc khi vẽ vectơ: **"tay nắm"** $\mathbf{P}_1$ bạn kéo ra khỏi điểm neo $\mathbf{P}_0$ chính là vectơ chỉ hướng tiếp tuyến ban đầu, và kéo tay nắm càng dài thì đường cong càng "bám" theo hướng đó lâu hơn trước khi uốn về $\mathbf{P}_3$!
+  Lấy đạo hàm tại $t = 0$ và $t = 1$, ta được $\mathbf{B}'(0) = 3(\mathbf{P}_1 - \mathbf{P}_0)$ và $\mathbf{B}'(1) = 3(\mathbf{P}_3 - \mathbf{P}_2)$. Điều này giải thích trực tiếp thao tác quen thuộc khi vẽ vector: **"tay nắm"** $\mathbf{P}_1$ bạn kéo ra khỏi điểm neo $\mathbf{P}_0$ chính là vector chỉ hướng tiếp tuyến ban đầu, và kéo tay nắm càng dài thì đường cong càng "bám" theo hướng đó lâu hơn trước khi uốn về $\mathbf{P}_3$!
 
 ## 6. Bài tập và mở rộng
 
@@ -157,13 +157,13 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 **Tầng 1 – Tính toán (Computational).**
 
 1. Tìm tiếp tuyến của $(t^2,t^3)$ tại $t=1$.
-2. Tìm vectơ tiếp tuyến đơn vị của $(e^t\cos t,e^t\sin t)$ tại $t=0$.
+2. Tìm vector tiếp tuyến đơn vị của $(e^t\cos t,e^t\sin t)$ tại $t=0$.
 
 <details markdown="1">
 <summary>Đáp án Tầng 1</summary>
 
 1. Điểm $(1,1)$, $\mathbf{r}'=(2,3)$: $(1,1)+s(2,3)$, độ dốc $\tfrac32$.
-2. $\mathbf{r}'=e^t(\cos t-\sin t,\sin t+\cos t)=(1,1)$ tại $0$; vectơ đơn vị $\tfrac1{\sqrt2}(1,1)$.
+2. $\mathbf{r}'=e^t(\cos t-\sin t,\sin t+\cos t)=(1,1)$ tại $0$; vector đơn vị $\tfrac1{\sqrt2}(1,1)$.
 
 </details>
 
@@ -232,7 +232,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 12. Tính độ dài một nhịp của đường cycloid $x = a(t - \sin t)$, $y = a(1 - \cos t)$ với $0 \le t \le 2\pi$ ($a > 0$).
 13. Tham số hóa đường xoắn ốc $\mathbf{r}(t) = (a\cos t,\, a\sin t,\, bt)$ ($a, b > 0$) theo độ dài cung $s$ tính từ $t = 0$.
 14. Tính độ cong $\kappa(0)$ của đường cong $\mathbf{r}(t) = (e^t\cos t,\, e^t\sin t,\, e^t)$ tại $t = 0$.
-15. Chứng minh rằng nếu $\lVert\mathbf{r}(t)\rVert = c$ (hằng số) với mọi $t$, thì vectơ vị trí $\mathbf{r}(t)$ luôn vuông góc với vectơ tiếp tuyến $\mathbf{r}'(t)$.
+15. Chứng minh rằng nếu $\lVert\mathbf{r}(t)\rVert = c$ (hằng số) với mọi $t$, thì vector vị trí $\mathbf{r}(t)$ luôn vuông góc với vector tiếp tuyến $\mathbf{r}'(t)$.
 {: start="10"}
 
 <details markdown="1">
@@ -251,8 +251,8 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Hàm vectơ $\mathbf{r}(t) = (x(t), y(t), z(t))$:** biểu diễn đường cong theo một tham số $t$; đạo hàm từng tọa độ cho vectơ tiếp tuyến (vận tốc) $\mathbf{r}'(t)$.
+- **Hàm vector $\mathbf{r}(t) = (x(t), y(t), z(t))$:** biểu diễn đường cong theo một tham số $t$; đạo hàm từng tọa độ cho vector tiếp tuyến (vận tốc) $\mathbf{r}'(t)$.
 - **Độ trơn và tiếp tuyến:** đường cong trơn khi $\mathbf{r}'(t)$ liên tục và $\ne \mathbf{0}$; tiếp tuyến là $\mathbf{r}(t_0) + s\,\mathbf{r}'(t_0)$, độ dốc phẳng là $\frac{y'(t)}{x'(t)}$.
 - **Độ dài cung:** $L = \int_a^b \lVert\mathbf{r}'(t)\rVert\,dt$ (khi đi qua đường cong đúng một lần); tham số hóa theo $s(t) = \int_a^t \lVert\mathbf{r}'(u)\rVert\,du$ chuẩn hóa tốc độ thành $\lVert d\mathbf{r}/ds\rVert = 1$.
-- **Ứng dụng:** quỹ đạo cánh tay robot, đường cong Bézier trong đồ họa vectơ và thiết kế phông chữ.
+- **Ứng dụng:** quỹ đạo cánh tay robot, đường cong Bézier trong đồ họa vector và thiết kế phông chữ.
 </div>
