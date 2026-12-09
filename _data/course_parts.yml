@@ -1,12 +1,14 @@
-# Optional: group chapters into parts in the sidebar.
-# Leave `parts` empty (or delete this file) for a flat chapter list.
-# Lessons are NOT listed here: the sidebar reads posts and sorts them by `order`.
-#
-# parts:
-#   - title_vi: "Phần I: Nền tảng"
-#     title_en: "Part I: Foundations"
-#     chapters: [0, 1, 2]
-#   - title_vi: "Phần II: ..."
-#     title_en: "Part II: ..."
-#     chapters: [3, 4]
-parts: []
+# Group chapters into four cohesive parts in the sidebar.
+parts:
+  - title_vi: "Phần I: Nền tảng, Giới hạn & Vi phân"
+    title_en: "Part I: Foundations, Limits & Derivatives"
+    chapters: [0, 1, 2, 3]
+  - title_vi: "Phần II: Tích phân & Chuỗi (Giải tích 1)"
+    title_en: "Part II: Integrals & Series (Calculus I)"
+    chapters: [4, 5, 6, 7, 8]
+  - title_vi: "Phần III: Hàm nhiều biến & Tối ưu"
+    title_en: "Part III: Multivariable & Optimization"
+    chapters: [9, 10, 11, 12]
+  - title_vi: "Phần IV: Tích phân bội & Giải tích Vector (Giải tích 2)"
+    title_en: "Part IV: Multiple Integrals & Vector Calculus (Calculus II)"
+    chapters: [13, 14, 15]
