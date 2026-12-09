@@ -59,3 +59,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `line_integral_curtain.py` | `LineIntegralCurtain` | `line-integral-curtain.mp4` (4:20, không lời) | 14_02 |
 | `monotone_extrema_probe.py` | `MonotoneExtremaProbe` | `monotone-extrema-probe.mp4` (3:04, không lời) | 03_01 |
 | `convexity_chord_jensen.py` | `ConvexityChordJensen` | `convexity-chord-jensen.mp4` (3:16, không lời) | 03_02 |
+| `calc_0001_abs_inequality_sup.py` | `AbsInequalitySup` | `calc-0001-abs-inequality-sup.mp4` (vi, ~3:05, có lời) | 00_01 |
+| `calc_0004_quantifiers_proofs.py` | `QuantifiersProofs` | `calc-0004-quantifiers-proofs.mp4` (vi, ~3:05, có lời) | 00_04 |
+| `calc_0101_limit_intuition.py` | `LimitIntuition` | `calc-0101-limit-intuition.mp4` (vi, ~3:05, có lời) | 01_01 |
+| `calc_0103_limit_laws_squeeze.py` | `LimitLawsSqueeze` | `calc-0103-limit-laws-squeeze.mp4` (vi, ~3:05, có lời) | 01_03 |
+| `calc_0105_continuity_discontinuities.py` | `ContinuityDiscontinuities` | `calc-0105-continuity-discontinuities.mp4` (vi, ~3:05, có lời) | 01_05 |
+| `calc_0106_ivt_weierstrass.py` | `IVTWeierstrass` | `calc-0106-ivt-weierstrass.mp4` (vi, ~3:05, có lời) | 01_06 |
