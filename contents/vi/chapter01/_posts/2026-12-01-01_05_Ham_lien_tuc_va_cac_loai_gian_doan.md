@@ -60,6 +60,10 @@ Dạng $\varepsilon$–$\delta$: $\forall\varepsilon>0\ \exists\delta>0:\ \lvert
 
 So với định nghĩa giới hạn (bài 01_02), chỉ khác ở hai chỗ: $L$ được thay bằng $f(a)$ và bỏ điều kiện $x\ne a$ (vì tại $x = a$, $\lvert f(a) - f(a)\rvert = 0 < \varepsilon$ luôn đúng).
 
+### Video ngắn: Hàm liên tục và phân loại ba kiểu điểm gián đoạn
+
+{% include reel.html src="calc-0105-continuity-discontinuities.mp4" caption="Biểu giá điện bậc thang, đẩy dấu lim vào hàm liên tục, phân biệt gián đoạn khử được, loại một và loại hai." %}
+
 ## 3. Tính chất bảo toàn liên tục và bản chất "đưa giới hạn vào trong hàm"
 
 <div class="textbook-theorem" markdown="1">

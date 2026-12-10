@@ -39,6 +39,10 @@ Cả hai câu hỏi về "sự tồn tại" này được giải quyết trọn 
 2. **Weierstrass (Cực trị trên đoạn đóng):** Nếu bạn đi bộ liên tục trên một đoạn đường hữu hạn có cả điểm đầu và điểm cuối ($[a, b]$), bạn không thể leo lên độ cao vô hạn (vì bị chặn), cũng không thể tiến sát một đỉnh bị "khoét lỗ" rồi tụt mất (vì đường liên tục và chứa cả hai đầu mút). Do đó, chắc chắn có một bước cao nhất và một bước thấp nhất.
 3. **Liên tục đều:** Với $f(x) = \frac{1}{x}$ trên $(0, 1]$, càng lại gần $0$ đường cong càng dựng đứng, nên dung sai $\delta$ phải co nhỏ dần về $0$ theo vị trí $a$. Ngược lại, nếu xét trên một đoạn đóng $[a, b]$, hàm liên tục không thể dựng đứng vô hạn tại bất kỳ đâu, nên tồn tại **một $\delta$ dùng chung** cho mọi điểm trên đoạn.
 
+### Video ngắn: Định lý giá trị trung gian, chia đôi, Weierstrass và liên tục đều
+
+{% include reel.html src="calc-0106-ivt-weierstrass.mp4" caption="Qua sông không nhảy cóc (IVT), thuật toán chia đôi, ba phản ví dụ của Weierstrass và định lý Cantor về liên tục đều." %}
+
 ## 3. Định lý giá trị trung gian và bản chất của tính đầy đủ
 
 <div class="textbook-theorem" markdown="1">
