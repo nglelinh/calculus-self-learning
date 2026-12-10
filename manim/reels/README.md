@@ -89,3 +89,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0806_computational_approx.py` (`ComputationalApprox`) | `~` | `calc-0806-computational-approx.mp4` (vi, ~3:08, có lời) | 08_06 |
 | `calc_0902_lines_planes_3d.py` (`LinesPlanes3D`) | `~` | `calc-0902-lines-planes-3d.mp4` (vi, ~3:02, có lời) | 09_02 |
 | `calc_0903_parametric_curves.py` (`ParametricCurves`) | `~` | `calc-0903-parametric-curves.mp4` (vi, ~3:02, có lời) | 09_03 |
+| `calc_0905_quadric_surfaces.py` (`QuadricSurfaces`) | `~` | `calc-0905-quadric-surfaces.mp4` (vi, ~3:01, có lời) | 09_05 |
+| `calc_0906_space_motion_curvature.py` (`SpaceMotionCurvature`) | `~` | `calc-0906-space-motion-curvature.mp4` (vi, ~3:02, có lời) | 09_06 |
+| `calc_1002_multivar_limits_cont.py` (`MultivarLimitsCont`) | `~` | `calc-1002-multivar-limits-cont.mp4` (vi, ~3:02, có lời) | 10_02 |
+| `calc_1004_differentiability_total_diff.py` (`DifferentiabilityTotalDiff`) | `~` | `calc-1004-differentiability-total-diff.mp4` (vi, ~3:05, có lời) | 10_04 |
+| `calc_1005_higher_partials_schwarz.py` (`HigherPartialsSchwarz`) | `~` | `calc-1005-higher-partials-schwarz.mp4` (vi, ~3:08, có lời) | 10_05 |
+| `calc_1103_implicit_functions.py` (`ImplicitFunctions`) | `~` | `calc-1103-implicit-functions.mp4` (vi, ~3:08, có lời) | 11_03 |
