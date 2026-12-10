@@ -71,3 +71,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
 | `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
 | `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |
+| `calc_0604_average_rms_value.py` (`AverageRmsValue`) | `~` | `calc-0604-average-rms-value.mp4` (vi, ~3:02, có lời) | 06_04 |
+| `calc_0605_economics_science_apps.py` (`EconomicsScienceApps`) | `~` | `calc-0605-economics-science-apps.mp4` (vi, ~3:02, có lời) | 06_05 |
+| `calc_0701_sequences_limits.py` (`SequencesLimits`) | `~` | `calc-0701-sequences-limits.mp4` (vi, ~3:02, có lời) | 07_01 |
+| `calc_0703_positive_series_tests.py` (`PositiveSeriesTests`) | `~` | `calc-0703-positive-series-tests.mp4` (vi, ~3:02, có lời) | 07_03 |
+| `calc_0704_alternating_absolute_series.py` (`AlternatingAbsoluteSeries`) | `~` | `calc-0704-alternating-absolute-series.mp4` (vi, ~3:03, có lời) | 07_04 |
+| `calc_0801_taylor_formula_remainder.py` (`TaylorFormulaRemainder`) | `~` | `calc-0801-taylor-formula-remainder.mp4` (vi, ~3:01, có lời) | 08_01 |
