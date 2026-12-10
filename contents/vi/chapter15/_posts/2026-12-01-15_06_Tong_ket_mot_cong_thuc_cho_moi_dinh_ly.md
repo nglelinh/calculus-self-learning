@@ -42,6 +42,10 @@ Từ Chương 4 đến Chương 15, ta đã gặp năm định lý lớn: Newton
 
 Trong mọi hàng: **bên trái** là tích phân trên *biên có hướng* $\partial\Omega$, **bên phải** là tích phân của một *"đạo hàm"* ($f'$, $\nabla$, $\operatorname{curl}$, $\operatorname{div}$) trên toàn *miền* $\Omega$.
 
+### Video ngắn: Tổng kết: một công thức cho mọi định lý
+
+{% include reel.html src="calc-1506-unified-stokes-summary.mp4" caption="Tổng hợp năm định lý lớn của giải tích dưới công thức Stokes tổng quát ∫_{∂Ω} ω = ∫_Ω dω, ngôn ngữ dạng vi phân, đạo hàm ngoài d và tính chất đối ngẫu ∂² = ∅, d² = 0." %}
+
 ## 3. Ngôn ngữ thống nhất: Dạng vi phân và Định lý Stokes tổng quát
 
 Để gom cả $5$ hàng vào một công thức, Élie Cartan đưa ra ngôn ngữ **dạng vi phân (differential forms)** và **đạo hàm ngoài $d$**:

@@ -71,3 +71,7 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
 | `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
 | `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |
+| `calc_1501_parametric_surfaces_area.py` (`ParametricSurfacesArea`) | `~` | `calc-1501-parametric-surfaces-area.mp4` (vi, ~3:03, có lời) | 15_01 |
+| `calc_1502_surface_integral_scalar.py` (`SurfaceIntegralScalar`) | `~` | `calc-1502-surface-integral-scalar.mp4` (vi, ~3:03, có lời) | 15_02 |
+| `calc_1503_surface_flux.py` (`SurfaceFlux`) | `~` | `calc-1503-surface-flux.mp4` (vi, ~3:11, có lời) | 15_03 |
+| `calc_1506_unified_stokes_summary.py` (`UnifiedStokesSummary`) | `~` | `calc-1506-unified-stokes-summary.mp4` (vi, ~3:03, có lời) | 15_06 |

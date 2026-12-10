@@ -46,6 +46,10 @@ Tương tự tích phân đường loại một, giá trị của $\iint_S f\,dS
 - **Mặt cầu** bán kính $R$: $dS = R^2\sin\varphi\,d\varphi\,d\theta$.
 - **Đồ thị** $z=g(x,y)$: $dS = \sqrt{1+g_x^2+g_y^2}\,dA$.
 
+### Video ngắn: Tích phân mặt loại một
+
+{% include reel.html src="calc-1502-surface-integral-scalar.mp4" caption="Trực quan hóa tích phân mặt vô hướng trên dS, mẹo đối xứng trên mặt cầu đơn vị, trọng tâm và mômen quán tính vỏ bán cầu cùng bài toán nhiệt độ trung bình hành tinh." %}
+
 ## 3. Khám phá sức mạnh của Đối xứng và Tính toán
 
 <div class="textbook-example" markdown="1">
