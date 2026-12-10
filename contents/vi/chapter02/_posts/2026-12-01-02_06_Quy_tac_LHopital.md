@@ -54,6 +54,11 @@ Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$
 
 {% include interactive-frame.html path="interactives/chapter02/lhopital-limit.html" title="f/g và f′/g′ gần a" description="Phóng to quanh a: f và g gần như hai đường thẳng." height="700px" %}
 
+
+### Video ngắn: Quy tắc L'Hôpital và các dạng vô định
+
+{% include reel.html src="calc-0206-lhopital-indeterminate.mp4" caption="Quy tắc L'Hôpital, thang tốc độ tăng trưởng và các dạng vô định." %}
+
 ## 3. Khám phá quy luật qua bảng số liệu
 
 <div class="textbook-example" markdown="1">

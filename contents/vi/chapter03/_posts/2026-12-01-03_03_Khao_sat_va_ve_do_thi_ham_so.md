@@ -46,6 +46,11 @@ Câu trả lời là **khảo sát hàm số**: dùng giới hạn, $f'$ và $f'
 3. **Độ cong và điểm chuyển hướng (Dấu $f''$):** Cùng là đi lên, đồ thị có thể cong lên như cái bát ($f'' > 0$) hay cong xuống như mái vòm ($f'' < 0$), và chuyển nét tại các điểm uốn.
 4. **Đối xứng và điểm tựa (Chẵn/lẻ, giao trục):** Hàm chẵn đối xứng qua trục $Oy$, hàm lẻ đối xứng qua gốc $O$, giúp giảm một nửa khối lượng khảo sát.
 
+
+### Video ngắn: Khảo sát hàm số và tiệm cận đồ thị
+
+{% include reel.html src="calc-0303-curve-sketching-asymptotes.mp4" caption="Khảo sát hàm số, tiệm cận đứng, tiệm cận xiên và điểm uốn." %}
+
 ## 3. Định nghĩa, Định lý và Quy trình chuẩn xác
 
 <div class="textbook-definition" markdown="1">
