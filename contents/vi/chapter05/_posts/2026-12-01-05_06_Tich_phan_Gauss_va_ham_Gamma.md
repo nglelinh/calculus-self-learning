@@ -42,6 +42,11 @@ Cả hai câu hỏi này dẫn đến hai tích phân suy rộng quan trọng nh
    $$I^2 = \left(\int_{-\infty}^\infty e^{-x^2}\,dx\right)\left(\int_{-\infty}^\infty e^{-y^2}\,dy\right) = \iint_{\mathbb{R}^2} e^{-(x^2+y^2)}\,dx\,dy,$$
    ta nhận ra $x^2+y^2 = r^2$ chỉ phụ thuộc vào **bán kính $r$**! Đường đồng mức của hàm mũ $2$ chiều chính là các **đường tròn đồng tâm**—tích phân theo góc $\theta \in [0, 2\pi]$ sinh ra thừa số $\pi$, và lấy căn bậc hai cho $\sqrt{\pi}$.
 
+
+### Video ngắn: Tích phân Gauss và Hàm Gamma
+
+{% include reel.html src="calc-0506-gaussian-gamma-integrals.mp4" caption="Tích phân Gauss, mẹo tọa độ cực, Hàm Gamma và cầu nối √π." %}
+
 ## 3. Khám phá quy luật qua bảng giá trị
 
 <div class="textbook-example" markdown="1">
