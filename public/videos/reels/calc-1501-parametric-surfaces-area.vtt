@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:14.131
+00:00:00.400 --> 00:00:17.432
 Làm sao đo được diện tích một mái vòm cong hay một mặt xuyến tự khép kín không thể viết dưới dạng z bằng g của x, y? Mặt tham số sẽ giải quyết bài toán này!
 
 2
-00:00:05.000 --> 00:00:10.354
+00:00:17.782 --> 00:00:24.143
 Phần một: uốn miền phẳng u, v thành mặt cong r u, v.
 
 3
-00:00:11.000 --> 00:00:31.558
+00:00:24.493 --> 00:00:43.360
 Tương tự đường cong uốn một đoạn thẳng, mặt tham số r u, v uốn một miền phẳng D hai chiều thành một bề mặt cong trong không gian ba chiều. Hai họ đường lưới u và v phủ kín toàn bộ mặt cong.
 
 4
-00:00:39.000 --> 00:00:44.177
+00:00:43.710 --> 00:00:48.835
 Phần hai: hình bình hành tiếp xúc và vector pháp tuyến.
 
 5
-00:00:45.000 --> 00:01:11.858
+00:00:49.185 --> 00:01:17.069
 Mỗi ô chữ nhật nhỏ delta u nhân delta v trên miền phẳng bị biến thành một hình bình hành tiếp xúc căng bởi hai vector r u và r v. Độ dài tích có hướng r u nhân r v chính là hệ số co giãn diện tích, còn bản thân tích có hướng là vector pháp tuyến vuông góc với mặt.
 
 6
-00:01:14.000 --> 00:01:17.665
+00:01:17.419 --> 00:01:21.074
 Phần ba: diện tích các mặt kinh điển.
 
 7
-00:01:20.000 --> 00:01:43.810
+00:01:21.424 --> 00:01:44.573
 Với mặt cầu bán kính R, hệ số diện tích là R bình sin phi, tích phân ra ngay bốn pi R bình. Còn với mặt xuyến bán kính a và b, diện tích bằng chu vi vòng nhỏ nhân quãng đường tâm đi được, tức bốn pi bình a b.
 
 8
-00:01:49.000 --> 00:01:54.360
+00:01:49.000 --> 00:01:54.116
 Phần bốn: ví dụ tính diện tích chỏm paraboloid.
 
 9
-00:01:55.000 --> 00:02:17.110
+00:01:55.000 --> 00:02:15.365
 Với đồ thị z bằng x bình cộng y bình bên dưới cao độ một, hệ số diện tích là căn bậc hai của một cộng bốn r bình. Chuyển sang tọa độ cực, ta tính được ngay diện tích chỏm xấp xỉ năm phẩy ba mươi ba.
 
 10
-00:02:24.000 --> 00:02:28.311
+00:02:24.000 --> 00:02:28.566
 Phần năm: định lý chiếc mũ của Archimedes.
 
 11
-00:02:30.000 --> 00:02:50.894
+00:02:30.000 --> 00:02:49.833
 Một đới cầu có chiều cao h luôn có diện tích hai pi R h, bằng đúng diện tích hình trụ ngoại tiếp có cùng chiều cao. Phép chiếu ngang từ mặt cầu sang hình trụ tạo ra bản đồ bảo toàn hoàn toàn diện tích!
