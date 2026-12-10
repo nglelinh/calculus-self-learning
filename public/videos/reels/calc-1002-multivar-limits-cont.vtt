@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:11.180
+00:00:00.400 --> 00:00:14.286
 Với hàm một biến, tiến tới một điểm chỉ có hai ngả trái và phải. Nhưng trên mặt phẳng hai chiều, có vô số con đường đổ về gốc tọa độ!
 
 2
-00:00:05.000 --> 00:00:09.879
+00:00:14.636 --> 00:00:19.300
 Phần một: vô số đường tiến trong không gian nhiều biến.
 
 3
-00:00:11.000 --> 00:00:29.927
+00:00:19.650 --> 00:00:38.491
 Để giới hạn của f x y tồn tại bằng L khi x y tiến về không không, giá trị hàm số phải hội tụ về cùng một con số L bất kể bạn đi theo đường thẳng, đường parabol hay đường xoắn ốc!
 
 4
-00:00:38.000 --> 00:00:43.330
+00:00:38.841 --> 00:00:45.025
 Phần hai: dùng hai đường thẳng để chứng minh không có giới hạn.
 
 5
-00:00:44.000 --> 00:01:06.627
+00:00:45.375 --> 00:01:07.326
 Xét hàm x y chia x bình cộng y bình. Nếu đi theo đường y bằng k x, giới hạn thu được phụ thuộc hoàn toàn vào hệ số góc k: lúc bằng không, lúc bằng một phần hai. Chỉ cần hai đường bất đồng là giới hạn không tồn tại!
 
 6
-00:01:13.000 --> 00:01:16.650
+00:01:13.000 --> 00:01:17.125
 Phần ba: cạm bẫy kinh điển của đường thẳng.
 
 7
-00:01:19.000 --> 00:01:44.977
+00:01:19.000 --> 00:01:46.077
 Với hàm x bình y chia x mũ bốn cộng y bình, mọi đường thẳng y bằng k x đều cho giới hạn bằng không! Nhưng đừng vội tin: đi theo đường cong parabol y bằng x bình, giá trị lại nhảy vọt lên một phần hai. Thử đường thẳng không bao giờ đủ để chứng minh tồn tại!
 
 8
-00:01:49.000 --> 00:01:53.587
+00:01:49.000 --> 00:01:53.729
 Phần bốn: vũ khí tọa độ cực và nguyên lý kẹp.
 
 9
-00:01:55.000 --> 00:02:19.690
+00:01:55.000 --> 00:02:19.572
 Đổi sang tọa độ cực x bằng r cos theta, y bằng r sin theta. Nếu bạn chặn được sai số bởi một hàm g r tiến về không mà không còn dính dáng gì tới góc theta, nguyên lý kẹp sẽ chứng minh giới hạn tồn tại trên mọi con đường cùng lúc!
 
 10
-00:02:25.000 --> 00:02:30.363
+00:02:25.000 --> 00:02:30.336
 Phần năm: tính liên tục và ứng dụng trong tối ưu hóa.
 
 11
-00:02:31.000 --> 00:02:48.955
+00:02:31.000 --> 00:02:49.618
 Hàm liên tục trên miền đóng bị chặn luôn có giá trị lớn nhất và nhỏ nhất theo định lý Weierstrass, đảm bảo các thuật toán tối ưu hóa và học máy hoạt động trơn tru không bị vấp vách gãy!

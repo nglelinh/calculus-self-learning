@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:14.125
+00:00:00.400 --> 00:00:17.278
 Tích phân kép của e mũ x bình theo d x trước là bài toán bất khả thi vì không có nguyên hàm sơ cấp. Nhưng chỉ cần xoay hướng quét, bài toán tự giải trong hai dòng!
 
 2
-00:00:05.000 --> 00:00:09.884
+00:00:17.628 --> 00:00:22.160
 Phần một: cái bẫy khi lấy tích phân sai thứ tự.
 
 3
-00:00:11.000 --> 00:00:32.842
+00:00:22.510 --> 00:00:43.808
 Nếu lớp tích phân bên trong bắt bạn tính nguyên hàm của e mũ x bình theo x, bạn sẽ kẹt cứng ngay lập tức vì định lý Liouville. Lối thoát duy nhất là vẽ miền lấy tích phân ra mặt phẳng và đổi thứ tự d y trước, d x sau!
 
 4
-00:00:38.000 --> 00:00:42.365
+00:00:44.158 --> 00:00:48.929
 Phần hai: phân biệt miền loại một và miền loại hai.
 
 5
-00:00:44.000 --> 00:01:04.355
+00:00:49.279 --> 00:01:08.844
 Với miền loại một, ta bắn một tia thẳng đứng từ dưới lên trên: x chạy giữa hai hằng số cố định, còn y đi từ đường cong đáy lên đường cong nắp. Miền loại hai thì ngược lại, bắn tia nằm ngang từ trái sang phải!
 
 6
-00:01:13.000 --> 00:01:21.209
+00:01:13.000 --> 00:01:22.411
 Phần ba: vẽ hình tam giác không nhỏ hơn hoặc bằng y nhỏ hơn hoặc bằng x nhỏ hơn hoặc bằng một.
 
 7
-00:01:19.000 --> 00:01:37.021
+00:01:22.761 --> 00:01:41.043
 Nguyên tắc vàng là không bao giờ đổi cận bằng cách đoán mò. Khi vẽ tam giác dưới đường y bằng x và bắn tia thẳng đứng, ta thấy ngay x chạy từ không đến một, còn y chạy từ không lên đến x!
 
 8
-00:01:49.000 --> 00:01:54.361
+00:01:49.000 --> 00:01:53.995
 Phần bốn: giải gọn tích phân e mũ x bình trong hai dòng.
 
 9
-00:01:55.000 --> 00:02:15.424
+00:01:55.000 --> 00:02:15.151
 Sau khi đổi thứ tự, hàm e mũ x bình thoát ra ngoài lớp tích phân theo y, tự động sinh ra nhân tử x nằm phía trước! Đặt u bằng x bình, đáp số một phần hai mở ngoặc e trừ một lộ ra tức thì!
 
 10
-00:02:25.000 --> 00:02:28.976
+00:02:25.000 --> 00:02:29.793
 Phần năm: ứng dụng trong xác suất và hình học.
 
 11
-00:02:31.000 --> 00:02:47.197
+00:02:31.000 --> 00:02:48.004
 Tích phân kép trên miền tổng quát là công cụ chuẩn để tính xác suất hai biến ngẫu nhiên liên tục, tìm diện tích miền phẳng và tính thể tích khối nằm giữa hai bề mặt cong 3D!

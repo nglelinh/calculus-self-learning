@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:10.886
+00:00:00.400 --> 00:00:12.707
 Giữa một đám mây điểm dữ liệu đầy nhiễu, làm sao tìm ra đường thẳng khớp đẹp nhất? Bí quyết nằm ở phương pháp bình phương tối thiểu!
 
 2
-00:00:05.000 --> 00:00:09.996
+00:00:13.057 --> 00:00:18.014
 Phần một: tối thiểu hóa tổng bình phương phần dư dọc.
 
 3
-00:00:11.000 --> 00:00:34.539
+00:00:18.364 --> 00:00:39.127
 Ta đo sai số bằng khoảng cách thẳng đứng từ mỗi điểm dữ liệu tới đường thẳng, bình phương lên rồi cộng lại. Bình phương giúp hàm tổng sai số trơn tru và phạt nặng những điểm lệch xa, kéo đường thẳng về vị trí cân bằng nhất!
 
 4
-00:00:38.000 --> 00:00:42.107
+00:00:39.477 --> 00:00:43.655
 Phần hai: hai góc nhìn giải tích và hình học.
 
 5
-00:00:44.000 --> 00:01:04.255
+00:00:44.005 --> 00:01:04.144
 Về giải tích, ta giải đạo hàm riêng theo a và b bằng không. Về hình học, đây chính là phép chiếu vuông góc vectơ dữ liệu y xuống không gian cột của ma trận X. Hai con đường gặp nhau tại đúng một phương trình!
 
 6
-00:01:13.000 --> 00:01:17.975
+00:01:13.000 --> 00:01:17.462
 Phần ba: phương trình chuẩn và nghiệm đóng tuyệt đẹp.
 
 7
-00:01:19.000 --> 00:01:38.399
+00:01:19.000 --> 00:01:38.380
 Hệ phương trình chuẩn cho nghiệm duy nhất beta sao bằng X chuyển vị X nghịch đảo nhân X chuyển vị y. Đường hồi quy hai biến luôn đi qua điểm trung bình x ngang y ngang và chắc chắn là cực tiểu toàn cục!
 
 8
-00:01:49.000 --> 00:01:53.445
+00:01:49.000 --> 00:01:53.403
 Phần bốn: mở rộng sang đường cong phi tuyến.
 
 9
-00:01:55.000 --> 00:02:16.486
+00:01:55.000 --> 00:02:15.654
 Muốn khớp đường parabol hay sóng sin, bạn chỉ cần thêm cột x bình hoặc sin x vào ma trận X. Vì mô hình vẫn tuyến tính theo các hệ số beta, bộ máy bình phương tối thiểu vẫn giải gọn trong một dòng!
 
 10
-00:02:25.000 --> 00:02:29.841
+00:02:25.000 --> 00:02:29.769
 Phần năm: ứng dụng trong hồi quy Ridge và học máy.
 
 11
-00:02:31.000 --> 00:02:48.183
+00:02:31.000 --> 00:02:48.899
 Khi dữ liệu có nhiều biến tương quan mạnh, thêm thành phần phạt lambda chuẩn beta bình phương sẽ tạo ra hồi quy Ridge, vừa chống quá khớp vừa đảm bảo ma trận luôn khả nghịch ổn định!
