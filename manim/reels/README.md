@@ -95,3 +95,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_1004_differentiability_total_diff.py` (`DifferentiabilityTotalDiff`) | `~` | `calc-1004-differentiability-total-diff.mp4` (vi, ~3:05, có lời) | 10_04 |
 | `calc_1005_higher_partials_schwarz.py` (`HigherPartialsSchwarz`) | `~` | `calc-1005-higher-partials-schwarz.mp4` (vi, ~3:08, có lời) | 10_05 |
 | `calc_1103_implicit_functions.py` (`ImplicitFunctions`) | `~` | `calc-1103-implicit-functions.mp4` (vi, ~3:08, có lời) | 11_03 |
+| `calc_1104_multivar_taylor.py` (`MultivarTaylor`) | `~` | `calc-1104-multivar-taylor.mp4` (vi, ~3:08, có lời) | 11_04 |
+| `calc_1105_backprop_chain_rule.py` (`BackpropChainRule`) | `~` | `calc-1105-backprop-chain-rule.mp4` (vi, ~3:05, có lời) | 11_05 |
+| `calc_1202_extrema_closed_domain.py` (`ExtremaClosedDomain`) | `~` | `calc-1202-extrema-closed-domain.mp4` (vi, ~3:05, có lời) | 12_02 |
+| `calc_1204_least_squares_regression.py` (`LeastSquaresRegression`) | `~` | `calc-1204-least-squares-regression.mp4` (vi, ~3:05, có lời) | 12_04 |
+| `calc_1205_multi_constraints_lagrange.py` (`MultiConstraintsLagrange`) | `~` | `calc-1205-multi-constraints-lagrange.mp4` (vi, ~3:08, có lời) | 12_05 |
+| `calc_1302_double_integral_general.py` (`DoubleIntegralGeneral`) | `~` | `calc-1302-double-integral-general.mp4` (vi, ~3:05, có lời) | 13_02 |

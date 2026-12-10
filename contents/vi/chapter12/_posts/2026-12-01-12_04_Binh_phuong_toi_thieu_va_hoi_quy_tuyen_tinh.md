@@ -41,6 +41,10 @@ $$E(a,b)=\sum_{i=1}^n(y_i-ax_i-b)^2.$$
 
 {% include interactive-frame.html path="interactives/chapter12/least-squares.html" title="Khớp đường thẳng bằng bình phương tối thiểu" description="Kéo điểm dữ liệu, chỉnh a, b và so với nghiệm tối ưu; thử thêm ridge." height="720px" %}
 
+### Video ngắn: Bình phương tối thiểu và hồi quy tuyến tính
+
+{% include reel.html src="calc-1204-least-squares-regression.mp4" caption="Hai góc nhìn giải tích và chiếu vuông góc cho phương trình chuẩn XᵀXβ = Xᵀy, mở rộng khớp đường cong phi tuyến theo x và hồi quy Ridge chống quá khớp (video có lời, khoảng 3 phút 5 giây)." %}
+
 ## 3. Phương trình chuẩn và Chứng minh cực tiểu toàn cục
 
 Đặt $\dfrac{\partial E}{\partial a} = 0$ và $\dfrac{\partial E}{\partial b} = 0$:
