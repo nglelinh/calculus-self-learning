@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:11.483
+Nếu một khối lập phương càng lên cao càng nặng hơn thì trọng tâm của nó nằm ở đâu? Tích phân ba chính là công cụ để tìm ra câu trả lời!
+
+2
+00:00:05.000 --> 00:00:09.809
+Phần một: ý nghĩa của tích phân ba trong không gian.
+
+3
+00:00:11.000 --> 00:00:34.660
+Ta cắt khối vật thể E thành vô số hộp siêu nhỏ d V bằng d x d y d z. Nhân thể tích từng hộp với mật độ khối lượng tại đó rồi cộng hết lại, ta được tổng khối lượng M. Khi hàm mật độ bằng một, tích phân ba cho ra đúng thể tích khối!
+
+4
+00:00:38.000 --> 00:00:43.358
+Phần hai: chiến lược chiếu xuống sàn 2D cộng tia 1D.
+
+5
+00:00:44.000 --> 00:01:07.348
+Cách phổ biến nhất là chiếu toàn bộ khối E xuống mặt phẳng O x y để được bóng D, rồi bắn một tia thẳng đứng theo trục z từ mặt đáy lên mặt nắp. Ta tính tích phân theo z trước, sau đó mới tính tích phân kép trên cái bóng D!
+
+6
+00:01:13.000 --> 00:01:18.029
+Phần ba: chiến lược cắt lát ngang 1D cộng 2D.
+
+7
+00:01:19.000 --> 00:01:36.631
+Ngược lại, nếu mỗi lát cắt ngang ở cao độ z có diện tích dễ tính như hình tròn hay hình vuông, ta tính diện tích lát cắt D z trước rồi tích phân theo biến z từ đáy lên đỉnh!
+
+8
+00:01:49.000 --> 00:01:54.045
+Phần bốn: ví dụ tính thể tích khối tứ diện đơn vị.
+
+9
+00:01:55.000 --> 00:02:18.367
+Với tứ diện giới hạn bởi x cộng y cộng z nhỏ hơn hoặc bằng một, chiếu xuống đáy được tam giác x từ không đến một, y từ không đến một trừ x. Còn z chạy từ không lên mặt nghiêng một trừ x trừ y. Tính lần lượt ra ngay thể tích một phần sáu!
+
+10
+00:02:25.000 --> 00:02:30.292
+Phần năm: giải bài toán trọng tâm khối không đồng chất.
+
+11
+00:02:31.000 --> 00:02:50.614
+Với khối lập phương đơn vị có mật độ x cộng y cộng z, tích phân ba cho khối lượng bằng một phẩy năm và tọa độ trọng tâm bằng năm phần chín, bị kéo lệch rõ rệt về phía góc đặc nặng hơn!

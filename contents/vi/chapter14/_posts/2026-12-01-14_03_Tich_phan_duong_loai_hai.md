@@ -48,6 +48,10 @@ Trong mặt phẳng, với $F=(P,Q)$, $r=(x(t),y(t))$, ta viết $\int_C P\,dx+Q
 
 **Liên hệ với tích phân loại một:** Đặt $T=r\'/\lVert r\'\rVert$ là vector tiếp tuyến đơn vị, khi đó $F\cdot r\'\,dt=(F\cdot T)\lVert r\'\rVert\,dt = (F\cdot T)\,ds$, nên $\int_C F\cdot dr = \int_C (F\cdot T)\,ds$.
 
+### Video ngắn: Tích phân đường loại hai
+
+{% include reel.html src="calc-1403-line-integral-vector.mp4" caption="Hiểu tích phân đường loại hai như công cơ học của trường vector F dọc theo đường cong định hướng C và sự đổi dấu khi đảo chiều đi (video có lời, khoảng 3 phút 8 giây)." %}
+
 ## 3. Tính chất định hướng và Chứng minh
 
 <div class="textbook-theorem" markdown="1">

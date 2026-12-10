@@ -64,6 +64,10 @@ $$\frac{f(x+h,y)-f(x,y)}{h}=\frac1h\int_0^h P(x+s,y)\,ds\to P(x,y)$$
 nhờ định lý cơ bản và tính liên tục của $P$. Vậy $f_x=P$; tương tự với đoạn dọc cho $f_y=Q$.
 </div>
 
+### Video ngắn: Trường bảo toàn và hàm thế
+
+{% include reel.html src="calc-1404-conservative-fields.mp4" caption="Định lý cơ bản cho tích phân đường, tính không phụ thuộc đường đi của trường bảo toàn F = ∇f, phép thử Curl và bẫy lỗ hổng tôpô (video có lời, khoảng 3 phút 5 giây)." %}
+
 ## 3. Phép thử Curl và Bẫy "lỗ hổng" trên miền
 
 Nhờ định lý Schwarz ($f_{xy}=f_{yx}$), điều kiện **cần** để $F=(P,Q)$ bảo toàn là $P_y = Q_x$ (hay $\operatorname{curl}F=0$ trong $\mathbb{R}^3$). Nhưng điều kiện này **chỉ đủ khi miền $D$ không có lỗ** (đơn liên — bài 14_05 sẽ chứng minh bằng định lý Green).

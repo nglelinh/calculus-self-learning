@@ -71,3 +71,8 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
 | `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
 | `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |
+| `calc_1304_triple_integrals.py` (`TripleIntegrals`) | `~` | `calc-1304-triple-integrals.mp4` (vi, ~3:05, có lời) | 13_04 |
+| `calc_1305_cylindrical_spherical.py` (`CylindricalSpherical`) | `~` | `calc-1305-cylindrical-spherical.mp4` (vi, ~3:05, có lời) | 13_05 |
+| `calc_1306_multiple_integral_apps.py` (`MultipleIntegralApps`) | `~` | `calc-1306-multiple-integral-apps.mp4` (vi, ~3:05, có lời) | 13_06 |
+| `calc_1403_line_integral_vector.py` (`LineIntegralVector`) | `~` | `calc-1403-line-integral-vector.mp4` (vi, ~3:05, có lời) | 14_03 |
+| `calc_1404_conservative_fields.py` (`ConservativeFields`) | `~` | `calc-1404-conservative-fields.mp4` (vi, ~3:05, có lời) | 14_04 |
