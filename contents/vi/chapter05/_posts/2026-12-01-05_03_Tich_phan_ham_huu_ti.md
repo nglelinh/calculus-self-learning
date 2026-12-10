@@ -51,6 +51,11 @@ $$\frac{1}{P} + \frac{1}{M - P} = \frac{(M - P) + P}{P(M - P)} = \frac{M}{P(M - 
 
 Nói cách khác, thay vì vật lộn với một đa thức mẫu bậc cao, ta **chia để trị** thành các mẫu bậc $1$ và bậc $2$.
 
+
+### Video ngắn: Tích phân hàm hữu tỷ và phân tích nhân tử
+
+{% include reel.html src="calc-0503-partial-fractions.mp4" caption="Phân tích phân thức hữu tỷ, mẹo che tay Heaviside và đường cong Logistic." %}
+
 ## 3. Khám phá quy luật phân tích hệ số
 
 <div class="textbook-example" markdown="1">

@@ -45,6 +45,11 @@ Thay vì học thuộc lòng một bảng công thức rời rạc, hãy dùng h
 **2. Chiếu đường tròn đơn vị cho phép thế $t = \tan\frac{x}{2}$:**
 Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng đi qua điểm cực tây $(-1, 0)$ với hệ số góc $t = \tan\frac{x}{2}$. Đường thẳng này cắt đường tròn tại điểm $P(\cos x, \sin x)$. Nhờ đồng nhất thức hình học này, mọi tọa độ $(\cos x, \sin x)$ trên đường tròn đều biến thành **phân thức hữu tỉ** theo độ dốc $t$!
 
+
+### Video ngắn: Tích phân lượng giác và phép thế tam giác
+
+{% include reel.html src="calc-0504-trig-irrational-integrals.mp4" caption="Tích phân lượng giác, phép thế tam giác vuông, Weierstrass và RMS." %}
+
 ## 3. Khám phá quy luật qua bảng nhận dạng
 
 <div class="textbook-example" markdown="1">

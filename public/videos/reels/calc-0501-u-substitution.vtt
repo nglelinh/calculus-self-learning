@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:11.302
+Phép đổi biến u không phải mẹo đại số khô khan! Về bản chất, đó là nghệ thuật bóp méo trục hoành mà vẫn giữ nguyên diện tích.
+
+2
+00:00:05.000 --> 00:00:09.607
+Phần một: co giãn trục hoành và bảo toàn diện tích.
+
+3
+00:00:10.500 --> 00:00:25.950
+Khi đặt u bằng x bình phương, trục hoành bị kéo dãn ra hai x lần. Để diện tích không đổi, chiều cao hình chữ nhật phải nén lại đúng một phần hai x, chính là thừa số d u bằng hai x d x!
+
+4
+00:00:25.500 --> 00:00:29.787
+Phần hai: bí quyết nhận dạng cặp u và d u.
+
+5
+00:00:31.000 --> 00:00:46.362
+Hãy tìm hàm bọc bên ngoài nhân với đạo hàm của lõi bên trong. Với lốc nepe x chia x, đặt u bằng lốc x có d u bằng một phần x d x, giải gọn trong một dòng!
+
+6
+00:00:46.500 --> 00:00:55.224
+Nhớ kỹ: ta có thể thêm bớt hằng số, nhưng tuyệt đối không thể tự bịa ra biến x bị thiếu.
+
+7
+00:01:02.500 --> 00:01:07.400
+Phần ba: quy tắc vàng khi gặp tích phân xác định.
+
+8
+00:01:08.000 --> 00:01:23.748
+Đổi biến là phải đổi cận ngay lập tức! Khi x chạy từ không đến căn ba, biến mới u bằng x bình cộng một chạy từ một đến bốn, giúp ta tính thẳng kết quả bằng một mà không cần quay lại biến x.
+
+9
+00:01:23.500 --> 00:01:28.675
+Phần bốn: xử lý phần x còn dư bằng phép thế ngược.
+
+10
+00:01:29.000 --> 00:01:45.251
+Với x nhân căn x cộng một, đặt u bằng x cộng một vẫn còn dư một chữ x bên ngoài. Chỉ cần rút ngược x bằng u trừ một, biểu thức lập tức tách thành hai lũy thừa cơ bản!
+
+11
+00:01:54.000 --> 00:01:58.487
+Phần năm: ứng dụng trong xác suất và học máy.
+
+12
+00:01:59.500 --> 00:02:17.895
+Khi chuẩn hóa phân phối chuẩn bằng phép đổi biến z bằng x trừ mi chia xích ma, mọi đường cong chuông dù rộng hay hẹp đều quy về đúng một đường chuẩn có tổng xác suất luôn bằng một!

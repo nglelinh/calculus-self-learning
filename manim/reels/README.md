@@ -65,3 +65,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0303_curve_sketching_asymptotes.py` (`CurveSketchingAsymptotes`) | `~` | `calc-0303-curve-sketching-asymptotes.mp4` (vi, ~3:02, có lời) | 03_03 |
 | `calc_0402_definite_integral_properties.py` (`DefiniteIntegralProperties`) | `~` | `calc-0402-definite-integral-properties.mp4` (vi, ~3:02, có lời) | 04_02 |
 | `calc_0404_antiderivative_family.py` (`AntiderivativeFamily`) | `~` | `calc-0404-antiderivative-family.mp4` (vi, ~3:02, có lời) | 04_04 |
+| `calc_0405_numerical_integration.py` (`NumericalIntegration`) | `~` | `calc-0405-numerical-integration.mp4` (vi, ~3:02, có lời) | 04_05 |
+| `calc_0501_u_substitution.py` (`USubstitution`) | `~` | `calc-0501-u-substitution.mp4` (vi, ~3:02, có lời) | 05_01 |
+| `calc_0503_partial_fractions.py` (`PartialFractions`) | `~` | `calc-0503-partial-fractions.mp4` (vi, ~3:02, có lời) | 05_03 |
+| `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
+| `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
+| `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |

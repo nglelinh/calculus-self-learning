@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:11.822
+Không phải tích phân nào cũng giải được bằng công thức! Khi gặp e mũ trừ x bình hay bảng số liệu cảm biến, ta phải dùng tích phân gần đúng.
+
+2
+00:00:05.000 --> 00:00:10.361
+Phần một: phương pháp hình thang cho hàm không có nguyên hàm sơ cấp.
+
+3
+00:00:10.500 --> 00:00:25.362
+Chia đoạn không đến một thành n dải nhỏ và nối các đỉnh bằng đoạn thẳng, ta tạo thành các hình thang. Với mười sáu hình thang, tổng diện tích xấp xỉ không phẩy bảy bốn sáu tám!
+
+4
+00:00:25.500 --> 00:00:30.863
+Phần hai: tại sao trung điểm lại tốt gấp đôi hình thang?
+
+5
+00:00:31.000 --> 00:00:46.728
+Trên đường cong lõm lên, dây cung hình thang luôn nằm trên đồ thị nên bị dư diện tích. Ngược lại, tiếp tuyến tại trung điểm nằm dưới nên bị thiếu, nhưng độ thiếu chỉ bằng đúng một nửa độ dư!
+
+6
+00:00:46.500 --> 00:01:01.973
+Nhờ sai số ngược dấu tỷ lệ hai một, trộn hai phần trung điểm với một phần hình thang sẽ triệt tiêu sạch sai số bậc hai, sinh ra quy tắc Simpson!
+
+7
+00:01:02.500 --> 00:01:06.538
+Phần ba: phép màu của parabol Simpson.
+
+8
+00:01:08.000 --> 00:01:20.840
+Simpson dùng parabol bậc hai đi qua ba điểm liên tiếp, nhưng kỳ diệu thay nó lại tính chính xác tuyệt đối cho cả đa thức bậc ba!
+
+9
+00:01:23.000 --> 00:01:34.493
+Lý do là phần chênh lệch bậc ba mang tính đối xứng lẻ quanh tâm, nên diện tích dương và âm tự triệt tiêu hoàn toàn bằng không.
+
+10
+00:01:38.500 --> 00:01:43.537
+Phần bốn: sự bùng nổ của tốc độ hội tụ bậc bốn.
+
+11
+00:01:44.000 --> 00:01:57.394
+Khi chia nhỏ đoạn thêm mười lần, sai số hình thang giảm một trăm lần. Nhưng cùng công sức đó, sai số Simpson giảm tới mười nghìn lần!
+
+12
+00:01:59.500 --> 00:02:04.303
+Phần năm: ứng dụng thực tế trên dữ liệu rời rạc.
+
+13
+00:02:05.000 --> 00:02:25.884
+Khi đo lưu lượng nước qua trạm thủy văn theo từng giờ, không hề có hàm số liên tục nào. Chỉ cần nhân các điểm đo với trọng số một bốn hai bốn một của Simpson, ta tính ngay tổng thể tích nước với độ chính xác cực cao!

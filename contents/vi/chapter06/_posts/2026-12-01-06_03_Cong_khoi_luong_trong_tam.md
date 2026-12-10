@@ -40,6 +40,11 @@ Ta không thể lấy một con số $F$ hay $d$ duy nhất để nhân với nh
 3. **Khối tâm là điểm thăng bằng:** Tưởng tượng đặt một thanh dài trên lưỡi dao tại điểm $\bar x$. Mỗi đoạn nhỏ $dx$ tại vị trí $x$ có khối lượng $dm = \rho(x)\,dx$ và tạo ra một mômen xoay $(x - \bar x)\,dm$. Thanh cân bằng khi tổng mômen hai bên triệt tiêu nhau.
 4. **Định lý Pappus:** Khi quay một miền phẳng quanh một trục, các điểm xa trục đi quãng đường dài hơn các điểm gần trục. Nhưng tổng hợp lại, thể tích quét được đúng bằng diện tích miền phẳng nhân với quãng đường mà *trọng tâm* của nó đi được.
 
+
+### Video ngắn: Công, khối lượng, trọng tâm và định lý Pappus
+
+{% include reel.html src="calc-0603-work-mass-centroid.mp4" caption="Công cơ học biến thiên, bơm nước, khối lượng không đồng chất và định lý Pappus." %}
+
 ## 3. Định nghĩa và Định lý chuẩn xác
 
 <div class="textbook-definition" markdown="1">

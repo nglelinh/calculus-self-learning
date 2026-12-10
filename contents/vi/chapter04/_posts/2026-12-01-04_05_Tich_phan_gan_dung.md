@@ -67,6 +67,11 @@ Chia $[a, b]$ thành $n$ đoạn bằng nhau có độ dài $h = \dfrac{b-a}{n}$
 - **Simpson ($n$ chẵn):** $S_n = \dfrac{h}{3}\bigl(y_0 + 4y_1 + 2y_2 + 4y_3 + \dots + 2y_{n-2} + 4y_{n-1} + y_n\bigr)$.
 </div>
 
+
+### Video ngắn: Tích phân gần đúng: Hình thang và Simpson
+
+{% include reel.html src="calc-0405-numerical-integration.mp4" caption="Tích phân gần đúng bằng quy tắc hình thang, trung điểm và Simpson." %}
+
 ## 3. Bản chất toán học: Nội suy đa thức và sự đặc biệt của Simpson
 
 Tại sao hình chữ nhật, hình thang và parabol lại là nền tảng của tính tích phân gần đúng?
