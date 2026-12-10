@@ -61,6 +61,10 @@ Trực giác của miền hội tụ là một **cuộc đua** khi $n \to \infty
 
 Ví dụ quen thuộc nhất là chuỗi hình học $\sum_{n=0}^\infty x^n = \frac{1}{1-x}$ hội tụ đúng trên khoảng $(-1, 1)$ (bài 07_02).
 
+### Video ngắn: Chuỗi lũy thừa và bán kính hội tụ
+
+{% include reel.html src="calc-0802-power-series-radius.mp4" caption="Cuộc đua giữa hệ số và lũy thừa trên khoảng hội tụ, lý giải cực phức khiến 1/(1+x²) có bán kính bằng 1, công thức tìm R và kiểm tra hai đầu mút (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Bản chất toán học: Bổ đề Abel và bán kính hội tụ
 
 Tính chất đặc biệt của chuỗi lũy thừa là: chỉ cần chuỗi hội tụ tại *một điểm* $x_0 \ne 0$, nó lập tức bị ép phải hội tụ tuyệt đối trên *toàn bộ* khoảng mở $(- \lvert x_0\rvert, \lvert x_0\rvert)$ gần tâm hơn.

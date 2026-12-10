@@ -55,6 +55,10 @@ Như vậy, mọi phép tính xấp xỉ số luôn chịu sự chi phối của
 1. **Sai số chặt cụt (Truncation error):** Do ta cắt bỏ phần dư vô hạn của chuỗi Taylor hay bước chia $h$ hữu hạn.
 2. **Sai số làm tròn (Round-off error):** Do máy tính làm tròn từng phép tính theo $\varepsilon$.
 
+### Video ngắn: Xấp xỉ trong tính toán và sai số dấu phẩy động
+
+{% include reel.html src="calc-0806-computational-approx.mp4" caption="Triệt tiêu thảm họa trong chuẩn IEEE 754, đường cong chữ U của sai số chặt cụt và làm tròn, sơ đồ Horner O(n), thu gọn miền tính hàm chuẩn và ứng dụng trong AI FP16 (video có lời, khoảng 3 phút 8 giây)." %}
+
 ## 3. Chiến lược tính $e^x$, $\sin x$ chuẩn công nghiệp & Sơ đồ Horner
 
 Nếu cắt chuỗi $e^x = \sum \frac{x^n}{n!}$ trực tiếp tại $x = 20$ hoặc $x = -20$, các số hạng ở giữa phình to lên cỡ $\frac{20^{20}}{20!} \approx 4 \times 10^7$ rồi mới giảm. Khi cộng trừ các số khổng lồ này trong `double`, phần đuôi nhỏ bị mất sạch chữ số có nghĩa!

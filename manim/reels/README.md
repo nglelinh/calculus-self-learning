@@ -71,3 +71,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
 | `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
 | `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |
+| `calc_0802_power_series_radius.py` (`PowerSeriesRadius`) | `~` | `calc-0802-power-series-radius.mp4` (vi, ~3:02, có lời) | 08_02 |
+| `calc_0804_termwise_diff_int.py` (`TermwiseDiffInt`) | `~` | `calc-0804-termwise-diff-int.mp4` (vi, ~3:02, có lời) | 08_04 |
+| `calc_0805_uniform_conv_fourier.py` (`UniformConvFourier`) | `~` | `calc-0805-uniform-conv-fourier.mp4` (vi, ~3:02, có lời) | 08_05 |
+| `calc_0806_computational_approx.py` (`ComputationalApprox`) | `~` | `calc-0806-computational-approx.mp4` (vi, ~3:08, có lời) | 08_06 |
+| `calc_0902_lines_planes_3d.py` (`LinesPlanes3D`) | `~` | `calc-0902-lines-planes-3d.mp4` (vi, ~3:02, có lời) | 09_02 |
+| `calc_0903_parametric_curves.py` (`ParametricCurves`) | `~` | `calc-0903-parametric-curves.mp4` (vi, ~3:02, có lời) | 09_03 |
