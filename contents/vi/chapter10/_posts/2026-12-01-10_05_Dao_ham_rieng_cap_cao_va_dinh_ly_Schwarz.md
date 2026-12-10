@@ -53,6 +53,10 @@ $$\Delta(h) = f(a+h,b+h) - f(a+h,b) - f(a,b+h) + f(a,b).$$
 
 Vì $\Delta(h)$ là **cùng một đại lượng** trên hình vuông đó, nếu $f_{xy}$ và $f_{yx}$ biến thiên liên tục quanh $(a, b)$, chúng buộc phải bằng nhau!
 
+### Video ngắn: Đạo hàm riêng cấp cao và định lý Schwarz
+
+{% include reel.html src="calc-1005-higher-partials-schwarz.mp4" caption="Ma trận Hessian và 4 đạo hàm riêng cấp 2, trực giác sai phân kép đối xứng, định lý Schwarz f_xy = f_yx cùng phản ví dụ Peano và các phương trình PDE cổ điển của vật lý (video có lời, khoảng 3 phút 8 giây)." %}
+
 ## 3. Định lý Schwarz, Chứng minh và Phản ví dụ
 
 <div class="textbook-theorem" markdown="1">

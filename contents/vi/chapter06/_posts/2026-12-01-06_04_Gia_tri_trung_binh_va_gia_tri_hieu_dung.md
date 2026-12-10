@@ -43,6 +43,10 @@ Hãy xét hai câu hỏi quen thuộc nhưng ẩn chứa hai khái niệm trung 
    - **Khai căn bậc hai** (*Root*) để đưa kết quả về đúng đơn vị Volt.
    Đó chính là tên gọi **Root Mean Square (RMS)** — giá trị hiệu dụng.
 
+### Video ngắn: Giá trị trung bình và giá trị hiệu dụng RMS
+
+{% include reel.html src="calc-0604-average-rms-value.mp4" caption="San phẳng diện tích dưới đường cong để tìm giá trị trung bình, định lý giá trị trung bình tích phân và giá trị hiệu dụng RMS của dòng điện xoay chiều 220 V (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Định nghĩa và Định lý chuẩn xác
 
 <div class="textbook-definition" markdown="1">

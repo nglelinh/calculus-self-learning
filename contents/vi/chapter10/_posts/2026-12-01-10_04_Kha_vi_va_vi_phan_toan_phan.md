@@ -41,6 +41,10 @@ Trong giải tích một biến, hàm khả vi là hàm mà khi phóng to đồ 
 
 Ở hàm hai biến, mặt cong $z = f(x, y)$ **khả vi** tại $(a, b)$ nếu khi phóng to quanh $(a, b, f(a, b))$, mặt cong duỗi phẳng dần thành một mặt phẳng với sai số nhỏ hơn hẳn khoảng cách $r = \sqrt{h^2+k^2}$ từ $(a+h, b+k)$ tới $(a, b)$.
 
+### Video ngắn: Khả vi và vi phân toàn phần
+
+{% include reel.html src="calc-1004-differentiability-total-diff.mp4" caption="Phân biệt tồn tại đạo hàm riêng và tính khả vi, phóng to tại điểm khả vi để thấy mặt phẳng tiếp xúc, điều kiện đủ C¹ và ứng dụng vi phân toàn phần tính lan truyền sai số (video có lời, khoảng 3 phút 5 giây)." %}
+
 ## 3. Định nghĩa và các định lý cốt lõi
 
 <div class="textbook-definition" markdown="1">

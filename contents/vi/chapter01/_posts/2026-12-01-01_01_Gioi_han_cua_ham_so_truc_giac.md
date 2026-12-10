@@ -84,6 +84,10 @@ Hàm không xác định tại $x=1$ (nếu thay $x=1$ được $\frac{0}{0}$). 
 Giới hạn bằng $2$. Lý do hình học: với mọi $x \ne 1$, $\dfrac{x^2-1}{x-1}=\dfrac{(x-1)(x+1)}{x-1}=x+1$. Đồ thị là đường thẳng $y=x+1$ bị khoét một lỗ tròn tại $(1,2)$ — hai phía đường thẳng đều chĩa thẳng vào lỗ $(1, 2)$.
 </div>
 
+### Video ngắn: Giới hạn hàm số: trực giác lỗ thủng và vận tốc tức thời
+
+{% include reel.html src="calc-0101-limit-intuition.mp4" caption="Thoát bẫy 0/0 khi tính vận tốc tức thời, lỗ thủng trên đồ thị, ba kiểu không tồn tại giới hạn và bẫy radian/dấu phẩy động." %}
+
 ## 3. Bản chất toán học: Tại sao được phép "rút gọn rồi thay số"?
 
 Ở Ví dụ 1, ta đã rút gọn thừa số $(x-1)$ ở tử và mẫu rồi thay $x = 1$ vào $x + 1$. Tại sao thao tác đó lại hợp lệ về mặt toán học khi hàm ban đầu thậm chí không xác định tại $x = 1$?
