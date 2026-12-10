@@ -71,3 +71,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
 | `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
 | `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |
+| `calc_0905_quadric_surfaces.py` (`QuadricSurfaces`) | `~` | `calc-0905-quadric-surfaces.mp4` (vi, ~3:01, có lời) | 09_05 |
+| `calc_0906_space_motion_curvature.py` (`SpaceMotionCurvature`) | `~` | `calc-0906-space-motion-curvature.mp4` (vi, ~3:02, có lời) | 09_06 |
+| `calc_1002_multivar_limits_cont.py` (`MultivarLimitsCont`) | `~` | `calc-1002-multivar-limits-cont.mp4` (vi, ~3:02, có lời) | 10_02 |
+| `calc_1004_differentiability_total_diff.py` (`DifferentiabilityTotalDiff`) | `~` | `calc-1004-differentiability-total-diff.mp4` (vi, ~3:05, có lời) | 10_04 |
+| `calc_1005_higher_partials_schwarz.py` (`HigherPartialsSchwarz`) | `~` | `calc-1005-higher-partials-schwarz.mp4` (vi, ~3:08, có lời) | 10_05 |
+| `calc_1103_implicit_functions.py` (`ImplicitFunctions`) | `~` | `calc-1103-implicit-functions.mp4` (vi, ~3:08, có lời) | 11_03 |

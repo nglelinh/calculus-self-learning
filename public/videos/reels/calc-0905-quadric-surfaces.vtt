@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:11.269
+Làm sao nhận diện hình dáng của một phương trình bậc hai ba biến x, y, z trong không gian? Bí quyết nằm ở máy quét CT toán học!
+
+2
+00:00:05.000 --> 00:00:10.366
+Phần một: phương pháp lát cắt ngang qua khối Ellipsoid.
+
+3
+00:00:11.000 --> 00:00:35.565
+Khi ta cho mặt phẳng z bằng c quét từ đáy lên đỉnh của một khối Ellipsoid, mỗi lát cắt hiện ra một đường ellipse phình to nhất ở xích đạo rồi thu về một điểm ở hai cực. Chỉ cần nhìn các lát cắt 2D, hình khối 3D tự động hiện hình!
+
+4
+00:00:38.000 --> 00:00:42.763
+Phần hai: phân biệt chảo Paraboloid và mặt Yên ngựa.
+
+5
+00:00:44.000 --> 00:01:09.852
+Nếu z bằng x bình cộng y bình cùng dấu, mọi lát cắt ngang đều là đường tròn, tạo thành cái chảo paraboloid. Nhưng chỉ cần đổi một dấu trừ thành y bình trừ x bình, lát cắt ngang biến thành hyperbol, tạo ra mặt yên ngựa vừa cong lên vừa cong xuống!
+
+6
+00:01:13.000 --> 00:01:17.374
+Phần ba: Hyperboloid một tầng và hai tầng.
+
+7
+00:01:19.000 --> 00:01:40.577
+Khi phương trình có hai dấu cộng và một dấu trừ như x bình cộng y bình trừ z bình bằng k, chỉ cần đổi dấu hằng số k từ âm sang dương, mặt cong liền mạch ở giữa thắt lại thành mặt nón rồi tách đôi thành hai chỏm rời nhau!
+
+8
+00:01:49.000 --> 00:01:52.613
+Phần bốn: bí mật kiến trúc của mặt kẻ.
+
+9
+00:01:55.000 --> 00:02:16.407
+Dù trông cong mềm mại, nhưng mặt Hyperboloid một tầng lại được dệt hoàn toàn từ hai họ đường thẳng đan chéo nhau! Nhờ tính chất kỳ diệu này, kỹ sư có thể dựng những tháp cong khổng lồ chỉ bằng các thanh thép thẳng!
+
+10
+00:02:25.000 --> 00:02:29.580
+Phần năm: ứng dụng từ viễn thông đến kiến trúc.
+
+11
+00:02:31.000 --> 00:02:51.150
+Chảo parabol hội tụ sóng vệ tinh về đúng một tiêu điểm. Tháp làm mát nhà máy điện dùng dáng hyperboloid để tối ưu độ bền gió. Còn mái vòm yên ngựa giúp các sân vận động hiện đại vừa nhẹ vừa siêu vững!

@@ -49,6 +49,10 @@ Xét chất điểm chuyển động theo quỹ đạo $\mathbf{r}(t)$ trong $\m
   Nghịch đảo $R = \dfrac{1}{\kappa}$ (khi $\kappa > 0$) gọi là **bán kính cong** (bán kính của đường tròn bám sát đường cong nhất tại điểm đó).
 </div>
 
+### Video ngắn: Chuyển động trong không gian và độ cong quỹ đạo
+
+{% include reel.html src="calc-0906-space-motion-curvature.mp4" caption="Khung động Frenet T, N trượt theo quỹ đạo, độ cong kappa và đường tròn mật tiếp, phân tách gia tốc thành thành phần tiếp tuyến a_T và hướng tâm a_N = kappa v², cùng đường xoắn ốc 3D (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Bản chất toán học: Phân tách gia tốc $a_T$ và $a_N$
 
 Việc tính $\kappa$ trực tiếp theo tham số độ dài cung $s$ thường rất cồng kềnh. Định lý dưới đây vừa giải thích cấu trúc vật lý của gia tốc $\mathbf{a}$, vừa cho công thức tính $\kappa, a_T, a_N$ trực tiếp từ $\mathbf{r}'(t)$ và $\mathbf{r}''(t)$.
