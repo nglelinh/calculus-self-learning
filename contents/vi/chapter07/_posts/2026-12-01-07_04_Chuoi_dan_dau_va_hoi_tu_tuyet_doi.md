@@ -46,6 +46,10 @@ Hãy hình dung bạn đứng tại gốc $0$ trên trục số thực và đi t
 
 Mỗi lần bước, bạn đảo chiều và **không bao giờ vượt ra khỏi đoạn được tạo bởi hai điểm dừng trước đó**. Các đoạn lồng nhau $[S_2, S_1] \supset [S_2, S_3] \supset [S_4, S_3] \supset \cdots$ có độ dài $b_2, b_3, b_4, \dots \to 0$, nên chúng siết chặt lại quanh đúng **một điểm giới hạn $S$ duy nhất**! Hơn nữa, vì $S$ luôn bị kẹp giữa $S_N$ và $S_{N+1}$, khoảng cách từ điểm dừng hiện tại $S_N$ tới đích $S$ không bao giờ lớn hơn đúng một bước nhảy tiếp theo $b_{N+1}$.
 
+### Video ngắn: Chuỗi đan dấu và hội tụ tuyệt đối
+
+{% include reel.html src="calc-0704-alternating-absolute-series.mp4" caption="Tiêu chuẩn Leibniz cho chuỗi đan dấu thu hẹp, phân biệt hội tụ tuyệt đối và bán hội tụ, nghịch lý sắp xếp lại Riemann và ước lượng phần dư chuỗi đan dấu (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Khám phá quy luật: Thí nghiệm số với chuỗi điều hoà đan dấu
 
 <div class="textbook-example" markdown="1">

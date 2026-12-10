@@ -40,6 +40,10 @@ Thoạt nhìn, kinh tế, tài chính và y học chẳng liên quan gì đến 
 2. **Dòng tiền và chiết khấu liên tục:** Một khoản tiền nhỏ $R(t)\,dt$ nhận tại thời điểm $t$ không có cùng giá trị với hôm nay vì tiền sinh lãi theo hàm mũ. Để quy về thời điểm $t = 0$, ta chiết khấu bằng cách nhân $e^{-rt}$; để đẩy về thời điểm cuối $T$, ta nhân $e^{r(T-t)}$.
 3. **Lưu lượng chất lỏng qua tiết diện tròn:** Máu chảy trong mạch máu bị ma sát với thành mạch nên ở sát thành vận tốc bằng $0$, còn ở tâm mạch vận tốc lớn nhất. Ta chia tiết diện tròn bán kính $R$ thành vô số **vành khuyên đồng tâm** bán kính $r$, độ dày $dr$, có diện tích $2\pi r\,dr$. Trên mỗi vành khuyên mỏng đó, vận tốc $v(r)$ coi như không đổi, nên lưu lượng qua vành khuyên là $v(r)\cdot 2\pi r\,dr$.
 
+### Video ngắn: Ứng dụng tích phân trong kinh tế và khoa học
+
+{% include reel.html src="calc-0605-economics-science-apps.mp4" caption="Thặng dư tiêu dùng và thặng dư sản xuất dưới góc nhìn tích phân, dòng tiền liên tục và định luật Poiseuille lưu lượng ống mạch tỷ lệ với lũy thừa bậc bốn của bán kính (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Khám phá quy luật: Tác động lũy thừa bậc $4$ trong định luật Poiseuille
 
 <div class="textbook-example" markdown="1">

@@ -59,6 +59,12 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `line_integral_curtain.py` | `LineIntegralCurtain` | `line-integral-curtain.mp4` (4:20, không lời) | 14_02 |
 | `monotone_extrema_probe.py` | `MonotoneExtremaProbe` | `monotone-extrema-probe.mp4` (3:04, không lời) | 03_01 |
 | `convexity_chord_jensen.py` | `ConvexityChordJensen` | `convexity-chord-jensen.mp4` (3:16, không lời) | 03_02 |
+| `calc_0001_abs_inequality_sup.py` | `AbsInequalitySup` | `calc-0001-abs-inequality-sup.mp4` (vi, ~3:05, có lời) | 00_01 |
+| `calc_0004_quantifiers_proofs.py` | `QuantifiersProofs` | `calc-0004-quantifiers-proofs.mp4` (vi, ~3:05, có lời) | 00_04 |
+| `calc_0101_limit_intuition.py` | `LimitIntuition` | `calc-0101-limit-intuition.mp4` (vi, ~3:05, có lời) | 01_01 |
+| `calc_0103_limit_laws_squeeze.py` | `LimitLawsSqueeze` | `calc-0103-limit-laws-squeeze.mp4` (vi, ~3:05, có lời) | 01_03 |
+| `calc_0105_continuity_discontinuities.py` | `ContinuityDiscontinuities` | `calc-0105-continuity-discontinuities.mp4` (vi, ~3:05, có lời) | 01_05 |
+| `calc_0106_ivt_weierstrass.py` | `IVTWeierstrass` | `calc-0106-ivt-weierstrass.mp4` (vi, ~3:05, có lời) | 01_06 |
 | `calc_0203_inverse_implicit_parametric.py` (`InverseImplicitParametric`) | `~` | `calc-0203-inverse-implicit-parametric.mp4` (vi, ~3:02, có lời) | 02_03 |
 | `calc_0204_higher_deriv_linear_approx.py` (`HigherDerivLinearApprox`) | `~` | `calc-0204-higher-deriv-linear-approx.mp4` (vi, ~3:02, có lời) | 02_04 |
 | `calc_0206_lhopital_indeterminate.py` (`LHopitalIndeterminate`) | `~` | `calc-0206-lhopital-indeterminate.mp4` (vi, ~3:02, có lời) | 02_06 |
@@ -71,6 +77,12 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
 | `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
 | `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |
+| `calc_0604_average_rms_value.py` (`AverageRmsValue`) | `~` | `calc-0604-average-rms-value.mp4` (vi, ~3:02, có lời) | 06_04 |
+| `calc_0605_economics_science_apps.py` (`EconomicsScienceApps`) | `~` | `calc-0605-economics-science-apps.mp4` (vi, ~3:02, có lời) | 06_05 |
+| `calc_0701_sequences_limits.py` (`SequencesLimits`) | `~` | `calc-0701-sequences-limits.mp4` (vi, ~3:02, có lời) | 07_01 |
+| `calc_0703_positive_series_tests.py` (`PositiveSeriesTests`) | `~` | `calc-0703-positive-series-tests.mp4` (vi, ~3:02, có lời) | 07_03 |
+| `calc_0704_alternating_absolute_series.py` (`AlternatingAbsoluteSeries`) | `~` | `calc-0704-alternating-absolute-series.mp4` (vi, ~3:03, có lời) | 07_04 |
+| `calc_0801_taylor_formula_remainder.py` (`TaylorFormulaRemainder`) | `~` | `calc-0801-taylor-formula-remainder.mp4` (vi, ~3:01, có lời) | 08_01 |
 | `calc_0802_power_series_radius.py` (`PowerSeriesRadius`) | `~` | `calc-0802-power-series-radius.mp4` (vi, ~3:02, có lời) | 08_02 |
 | `calc_0804_termwise_diff_int.py` (`TermwiseDiffInt`) | `~` | `calc-0804-termwise-diff-int.mp4` (vi, ~3:02, có lời) | 08_04 |
 | `calc_0805_uniform_conv_fourier.py` (`UniformConvFourier`) | `~` | `calc-0805-uniform-conv-fourier.mp4` (vi, ~3:02, có lời) | 08_05 |
