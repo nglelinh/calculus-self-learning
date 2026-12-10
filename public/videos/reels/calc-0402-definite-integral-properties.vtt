@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:09.289
+00:00:00.400 --> 00:00:11.585
 Tích phân xác định không chỉ là diện tích! Nó là cỗ máy cộng dồn vô hạn với những tính chất hình học cực kỳ đẹp.
 
 2
-00:00:05.000 --> 00:00:10.352
+00:00:11.935 --> 00:00:17.944
 Phần một: độ mịn phân hoạch tiến về không và tính cộng tính.
 
 3
-00:00:10.500 --> 00:00:25.227
+00:00:18.294 --> 00:00:33.475
 Dù chia đoạn a b thành các hình chữ nhật đều nhau hay lệch nhau, chỉ cần cạnh lớn nhất tiến về không thì tổng Riemann hội tụ về đúng một giá trị duy nhất!
 
 4
-00:00:25.500 --> 00:00:34.443
+00:00:33.825 --> 00:00:43.290
 Ta còn có thể tách đoạn a b tại điểm c ở giữa, giống hệt việc nối hai chặng đường liên tiếp.
 
 5
-00:00:41.500 --> 00:00:46.862
+00:00:43.640 --> 00:00:49.749
 Phần hai: diện tích có dấu và bất đẳng thức tam giác cho tích phân.
 
 6
-00:00:47.000 --> 00:01:02.353
+00:00:50.099 --> 00:01:05.190
 Tích phân của sin x từ không đến hai pi bằng không vì vòm dương và vòm âm triệt tiêu nhau. Nhưng nếu lấy trị tuyệt đối sin x, cả hai vòm cộng lại thành bốn!
 
 7
-00:01:02.500 --> 00:01:12.266
+00:01:05.540 --> 00:01:15.782
 Trong vật lý, tích phân vận tốc cho độ dời, còn tích phân tốc độ mới cho tổng quãng đường đi được.
 
 8
-00:01:17.500 --> 00:01:22.860
+00:01:17.500 --> 00:01:22.601
 Phần ba: ranh giới giữa hàm khả tích và hàm Dirichlet.
 
 9
-00:01:23.000 --> 00:01:34.889
+00:01:23.000 --> 00:01:35.262
 Thay đổi giá trị tại hữu hạn điểm như g không phẩy năm bằng một không hề làm đổi tích phân, vì một điểm có bề rộng bằng không.
 
 10
-00:01:38.500 --> 00:01:51.902
+00:01:38.500 --> 00:01:50.927
 Ngược lại, hàm Dirichlet nhảy loạn xạ giữa một trên số hữu tỷ và không trên số vô tỷ nên không thể khả tích Riemann.
 
 11
-00:01:53.500 --> 00:01:58.568
+00:01:53.500 --> 00:01:58.327
 Phần bốn: mẹo đối xứng chẵn lẻ trên đoạn trừ a đến a.
 
 12
-00:01:59.500 --> 00:02:14.344
+00:01:59.500 --> 00:02:13.681
 Với hàm lẻ như x lập phương, nửa âm và nửa dương tự triệt tiêu về không ngay lập tức. Với hàm chẵn, ta chỉ việc nhân đôi tích phân từ không đến a!
 
 13
-00:02:14.500 --> 00:02:23.554
+00:02:14.500 --> 00:02:23.157
 Nhờ thế, tích phân của x lập phương cộng năm từ trừ hai đến hai nhẩm ngay ra bằng hai mươi.
 
 14
-00:02:29.500 --> 00:02:34.853
+00:02:29.500 --> 00:02:35.064
 Phần năm: dùng hình học giải tích phân không cần nguyên hàm.
 
 15
-00:02:35.000 --> 00:02:49.406
+00:02:35.414 --> 00:02:49.398
 Đường cong căn bốn trừ x bình chính là nửa trên đường tròn bán kính hai, nên tích phân từ trừ hai đến hai bằng đúng nửa diện tích hình tròn là hai pi!

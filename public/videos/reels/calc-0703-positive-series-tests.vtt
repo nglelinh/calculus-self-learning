@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:11.186
+00:00:00.400 --> 00:00:12.715
 Làm sao biết tổng của vô hạn số dương có hữu hạn hay bùng nổ ra vô cùng mà không cần tính tổng? Ta có ba bộ lọc vàng!
 
 2
-00:00:05.000 --> 00:00:09.636
+00:00:13.065 --> 00:00:17.871
 Phần một: tiêu chuẩn tích phân và họ chuỗi p.
 
 3
-00:00:10.500 --> 00:00:26.860
+00:00:18.221 --> 00:00:39.071
 Xếp các số hạng một trên n mũ p thành bậc thang cạnh một phần x mũ p. Khi p lớn hơn một như một trên n bình, diện tích dưới đường cong hữu hạn nên chuỗi hội tụ! Còn p bằng một thì phân kỳ.
 
 4
-00:00:27.000 --> 00:00:31.074
+00:00:39.421 --> 00:00:43.530
 Phần hai: tiêu chuẩn so sánh trực tiếp.
 
 5
-00:00:32.500 --> 00:00:46.347
+00:00:43.880 --> 00:00:56.402
 Nếu chuỗi của bạn luôn nhỏ hơn hoặc bằng một chuỗi đã biết hội tụ như một trên n bình, nó bị chặn trần và chắc chắn hội tụ theo!
 
 6
-00:00:49.500 --> 00:00:54.860
+00:00:56.752 --> 00:01:01.962
 Phần ba: tiêu chuẩn tỷ số d'Alembert và căn Cauchy.
 
 7
-00:00:55.000 --> 00:01:11.362
+00:01:02.312 --> 00:01:21.281
 Khi thấy giai thừa n chấm than hay lũy thừa mũ n, hãy lấy tỷ số hai số hạng liên tiếp. Với hai mũ n chia n giai thừa, tỷ số tiến về không nhỏ hơn một nên chuỗi hội tụ cực nhanh!
 
 8
-00:01:11.500 --> 00:01:15.686
+00:01:21.631 --> 00:01:26.259
 Phần bốn: sơ đồ quyết định trong năm giây.
 
 9
-00:01:17.000 --> 00:01:34.859
+00:01:26.609 --> 00:01:46.068
 Luôn kiểm tra số hạng tổng quát có tiến về không trước. Nếu có giai thừa dùng tỷ số, có phân thức thì so sánh với chuỗi p, và đừng quên khi tỷ số bằng một thì d'Alembert bất lực!
 
 10
-00:01:35.000 --> 00:01:40.354
+00:01:46.418 --> 00:01:51.711
 Phần năm: ứng dụng trong PageRank và thuật toán ngẫu nhiên.
 
 11
-00:01:40.500 --> 00:01:59.192
+00:01:52.061 --> 00:02:11.069
 Từ hệ số tắt dần không phẩy tám lăm giúp thuật toán xếp hạng web của Google hội tụ, đến việc tính kỳ vọng số bước lặp trong thuật toán ngẫu nhiên, mọi tổng vô hạn đều nằm trong tầm kiểm soát!
