@@ -70,6 +70,10 @@ và $\lvert x-a\rvert>r \iff x<a-r$ hoặc $x>a+r$.
 **Chứng minh.** Nếu $x\ge a$ thì $\lvert x-a\rvert=x-a$, nên $\lvert x-a\rvert<r\iff x<a+r$; kết hợp với $x\ge a>a-r$ ta được $a-r<x<a+r$. Nếu $x<a$ thì $\lvert x-a\rvert=a-x$, nên $\lvert x-a\rvert<r\iff x>a-r$; kết hợp với $x<a<a+r$ ta lại được $a-r<x<a+r$. Phần thứ hai chứng minh giống hệt: với $x\ge a$ điều kiện thành $x>a+r$, với $x<a$ điều kiện thành $x<a-r$.
 </div>
 
+### Video ngắn: Giá trị tuyệt đối, bất đẳng thức tam giác và cận trên đúng
+
+{% include reel.html src="calc-0001-abs-inequality-sup.mp4" caption="Trực giác |x−a| < r là khoảng cách trên trục số, giải |x−1|+|x+2|=5, bất đẳng thức tam giác và tiêu chuẩn ε cho sup." %}
+
 ## 3. Bản chất toán học: Bất đẳng thức tam giác và kỹ thuật chia khoảng
 
 Tại sao $\lvert a+b\rvert \le \lvert a\rvert + \lvert b\rvert$ lại mang tên *bất đẳng thức tam giác* và xuất hiện ở khắp mọi nơi trong giải tích?

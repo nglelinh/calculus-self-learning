@@ -57,6 +57,10 @@ Chỉ được phép có **hữu hạn** số hạng đầu tiên nằm ngoài �
 
 Ngược lại, dãy $a_n = (-1)^n$ nhảy qua lại giữa $-1$ và $1$ mãi mãi: nếu chọn ống bán kính $\varepsilon = 0.5$ quanh bất kỳ điểm $L$ nào, luôn có vô hạn số hạng nằm ngoài ống, nên dãy **phân kỳ**.
 
+### Video ngắn: Dãy số và giới hạn qua ống Epsilon
+
+{% include reel.html src="calc-0701-sequences-limits.mp4" caption="Định nghĩa giới hạn dãy qua ống epsilon quanh L, ba kiểu hành vi dãy, định lý kẹp và định lý Weierstrass cho dãy đơn điệu bị chặn (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Khám phá quy luật: Thí nghiệm số với ba kiểu dãy
 
 <div class="textbook-example" markdown="1">

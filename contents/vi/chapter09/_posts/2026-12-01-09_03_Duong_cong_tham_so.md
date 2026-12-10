@@ -65,6 +65,10 @@ $$\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{y'(t)}{x'(t)}.$$
 **Ví dụ 2 (Điểm không trơn).** Xét $\mathbf{r}(t) = (t^2, t^3)$. Dù $x(t) = t^2$ và $y(t) = t^3$ là các đa thức trơn tru, nhưng $\mathbf{r}'(t) = (2t, 3t^2)$ triệt tiêu tại $t = 0$. Khử $t$ cho đường $y^2 = x^3$ có một **điểm lùi** (mũi nhọn) tại gốc tọa độ: chất điểm đi theo nhánh dưới tới gốc, dừng lại ở $t=0$, rồi bật ngược ra theo nhánh trên.
 </div>
 
+### Video ngắn: Đường cong tham số và độ dài cung
+
+{% include reel.html src="calc-0903-parametric-curves.mp4" caption="Quỹ đạo tham số tự cắt, vectơ tiếp tuyến và điểm gãy mũi nhọn khi r'(t) = 0, công thức độ dài cung và tham số hóa theo độ dài cung cho tốc độ đơn vị (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Bản chất toán học: Độ dài cung và Tham số hóa theo độ dài cung
 
 Làm sao đo chiều dài một sợi dây cong $\mathbf{r}(t)$ khi $t$ chạy từ $a$ đến $b$? Ý tưởng vẫn là "chia nhỏ rồi lấy tổng" của tích phân xác định.

@@ -45,6 +45,10 @@ Cách trực quan nhất để hiểu một câu nhiều lượng từ là tư�
 
 Trong định nghĩa $\varepsilon$–$\delta$ ($\forall\varepsilon>0\ \exists\delta>0\dots$), thứ tự $\forall\varepsilon$ đứng trước $\exists\delta$ có nghĩa là **Đối thủ ra đề bài sai số $\varepsilon$ trước, rồi Bạn mới chọn $\delta$ phụ thuộc vào $\varepsilon$** (như $\delta = \varepsilon/3$ hoặc $\delta = \min(1, \varepsilon/5)$).
 
+### Video ngắn: Ngôn ngữ chứng minh, lượng từ và kỹ thuật nháp ngược ε–δ
+
+{% include reel.html src="calc-0004-quantifiers-proofs.mp4" caption="Trò chơi hai người giải thích thứ tự ∀ và ∃, phủ định lượng từ, phản đảo, phản chứng, quy nạp và quy trình nháp ngược – viết xuôi." %}
+
 ## 3. Định nghĩa và định lý chuẩn xác: Lượng từ, phủ định, phản đảo và quy nạp
 
 <div class="textbook-definition" markdown="1">

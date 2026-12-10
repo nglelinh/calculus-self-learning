@@ -64,6 +64,10 @@ tức là với mọi $\varepsilon > 0$, tồn tại $N$ (*không phụ thuộc 
 **Ví dụ 2 (Tích phân không đổi chỗ được).** Với $f_n(x) = nxe^{-nx^2}$ trên $[0, 1]$ ở mục 1, $\sup_{[0,1]} \lvert f_n(x)\rvert = \sqrt{n/2}\,e^{-1/2} \to \infty$, nên sự hội tụ không đều và $\int_0^1 f_n\,dx \to \frac{1}{2} \ne 0$.
 </div>
 
+### Video ngắn: Hội tụ đều và chuỗi Fourier
+
+{% include reel.html src="calc-0805-uniform-conv-fourier.mp4" caption="Phân biệt hội tụ điểm và hội tụ đều qua ống 2ε, tiêu chuẩn Weierstrass M-test, phân tích sóng vuông thành chuỗi Fourier và hiện tượng Gibbs tại điểm gián đoạn (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Bản chất toán học: Các định lý bảo toàn và Tiêu chuẩn Weierstrass
 
 Khi đồ thị $f_n$ đã nằm gọn trong "cái ống" bề rộng $2\varepsilon$ quanh $f$, mọi hiện tượng gai nhọn hay đứt gãy bị triệt tiêu hoàn toàn:
