@@ -83,3 +83,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0703_positive_series_tests.py` (`PositiveSeriesTests`) | `~` | `calc-0703-positive-series-tests.mp4` (vi, ~3:02, có lời) | 07_03 |
 | `calc_0704_alternating_absolute_series.py` (`AlternatingAbsoluteSeries`) | `~` | `calc-0704-alternating-absolute-series.mp4` (vi, ~3:03, có lời) | 07_04 |
 | `calc_0801_taylor_formula_remainder.py` (`TaylorFormulaRemainder`) | `~` | `calc-0801-taylor-formula-remainder.mp4` (vi, ~3:01, có lời) | 08_01 |
+| `calc_0802_power_series_radius.py` (`PowerSeriesRadius`) | `~` | `calc-0802-power-series-radius.mp4` (vi, ~3:02, có lời) | 08_02 |
+| `calc_0804_termwise_diff_int.py` (`TermwiseDiffInt`) | `~` | `calc-0804-termwise-diff-int.mp4` (vi, ~3:02, có lời) | 08_04 |
+| `calc_0805_uniform_conv_fourier.py` (`UniformConvFourier`) | `~` | `calc-0805-uniform-conv-fourier.mp4` (vi, ~3:02, có lời) | 08_05 |
+| `calc_0806_computational_approx.py` (`ComputationalApprox`) | `~` | `calc-0806-computational-approx.mp4` (vi, ~3:08, có lời) | 08_06 |
+| `calc_0902_lines_planes_3d.py` (`LinesPlanes3D`) | `~` | `calc-0902-lines-planes-3d.mp4` (vi, ~3:02, có lời) | 09_02 |
+| `calc_0903_parametric_curves.py` (`ParametricCurves`) | `~` | `calc-0903-parametric-curves.mp4` (vi, ~3:02, có lời) | 09_03 |

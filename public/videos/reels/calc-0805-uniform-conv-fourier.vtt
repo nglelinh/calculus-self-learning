@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:09.650
+Có những dãy hàm liên tục hoàn hảo nhưng giới hạn của chúng lại bị đứt gãy, khiến tích phân và giới hạn phản bội lẫn nhau!
+
+2
+00:00:05.000 --> 00:00:11.197
+Phần một: phân biệt hội tụ điểm và hội tụ đều qua cái ống hai epsilon.
+
+3
+00:00:11.000 --> 00:00:35.846
+Xét x mũ n trên đoạn không đến một. Tại mọi điểm nhỏ hơn một nó tiến về không, nhưng tại một nó bằng một. Đồ thị không thể chui trọn vào ống epsilon quanh hàm không vì khoảng cách lớn nhất sup luôn bằng một. Đó là hội tụ điểm chứ không đều!
+
+4
+00:00:38.000 --> 00:00:43.891
+Phần hai: ba định lý bảo toàn và tiêu chuẩn Weierstrass M-test.
+
+5
+00:00:44.000 --> 00:01:03.891
+Hội tụ đều là chiếc khiên bảo vệ tính liên tục và cho phép bạn hoán đổi dấu giới hạn với dấu tích phân một cách hợp pháp. Để kiểm tra nhanh, ta chỉ cần chặn từng số hạng bởi một chuỗi số dương M n hội tụ!
+
+6
+00:01:13.000 --> 00:01:18.364
+Phần ba: chuỗi Fourier ghép các sóng sin thành sóng vuông.
+
+7
+00:01:19.000 --> 00:01:41.671
+Năm một tám không bảy, Fourier chứng minh mọi tín hiệu tuần hoàn đều viết được thành tổng các sóng sin và cos. Càng cộng thêm các hài bậc lẻ sin ba x trên ba, sin năm x trên năm, đường cong càng ép sát thành xung vuông sắc cạnh!
+
+8
+00:01:49.000 --> 00:01:52.616
+Phần bốn: hiện tượng Gibbs ở cạnh bước nhảy.
+
+9
+00:01:55.000 --> 00:02:14.611
+Dù bạn cộng tới hàng nghìn sóng sin, ngay cạnh điểm gián đoạn vẫn luôn mọc lên một cái sừng vọt lố khoảng chín phần trăm không bao giờ biến mất. Đây là dấu hiệu kinh điển của việc hội tụ điểm mà không hội tụ đều!
+
+10
+00:02:25.000 --> 00:02:30.129
+Phần năm: ứng dụng từ nén nhạc đến phương trình vật lý.
+
+11
+00:02:31.000 --> 00:02:44.754
+Chuỗi và biến đổi Fourier là trái tim của nén âm thanh MP3, ảnh JPEG, lọc nhiễu tín hiệu radar và giải phương trình truyền nhiệt trong vật lý toán!
