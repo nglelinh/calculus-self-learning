@@ -63,6 +63,10 @@ Khi $a = 0$, ta gọi là **đa thức Maclaurin**. Hiệu $R_n(x) = f(x) - T_n(
 - Với $f(x) = \sin x$ tại $a = 0$: dãy đạo hàm tại $0$ lặp lại chu kỳ $0, 1, 0, -1$, nên các số hạng bậc chẵn biến mất: $T_5(x) = x - \dfrac{x^3}{6} + \dfrac{x^5}{120}$ (và $T_6(x) = T_5(x)$).
 </div>
 
+### Video ngắn: Công thức Taylor và phần dư Lagrange, Peano
+
+{% include reel.html src="calc-0801-taylor-formula-remainder.mp4" caption="Đa thức Taylor bám sát sin x qua các bậc, ý nghĩa hệ số chia k giai thừa, chặn sai số phần dư Lagrange và ứng dụng phần dư Peano tính giới hạn 0/0 (video có lời, khoảng 3 phút 1 giây)." %}
+
 ## 3. Bản chất toán học: Tại sao hệ số có $k!$ và phần dư dạng Lagrange
 
 Tại sao hệ số bắt buộc phải là $\dfrac{f^{(k)}(a)}{k!}$? Nếu viết một đa thức bất kỳ quanh tâm $a$ dưới dạng $P(x) = \sum_{j=0}^n c_j (x-a)^j$, khi lấy đạo hàm cấp $k$ rồi thay $x = a$:
