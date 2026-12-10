@@ -71,3 +71,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0504_trig_irrational_integrals.py` (`TrigIrrationalIntegrals`) | `~` | `calc-0504-trig-irrational-integrals.mp4` (vi, ~3:02, có lời) | 05_04 |
 | `calc_0506_gaussian_gamma_integrals.py` (`GaussianGammaIntegrals`) | `~` | `calc-0506-gaussian-gamma-integrals.mp4` (vi, ~3:02, có lời) | 05_06 |
 | `calc_0603_work_mass_centroid.py` (`WorkMassCentroid`) | `~` | `calc-0603-work-mass-centroid.mp4` (vi, ~3:02, có lời) | 06_03 |
+| `calc_1104_multivar_taylor.py` (`MultivarTaylor`) | `~` | `calc-1104-multivar-taylor.mp4` (vi, ~3:08, có lời) | 11_04 |
+| `calc_1105_backprop_chain_rule.py` (`BackpropChainRule`) | `~` | `calc-1105-backprop-chain-rule.mp4` (vi, ~3:05, có lời) | 11_05 |
+| `calc_1202_extrema_closed_domain.py` (`ExtremaClosedDomain`) | `~` | `calc-1202-extrema-closed-domain.mp4` (vi, ~3:05, có lời) | 12_02 |
+| `calc_1204_least_squares_regression.py` (`LeastSquaresRegression`) | `~` | `calc-1204-least-squares-regression.mp4` (vi, ~3:05, có lời) | 12_04 |
+| `calc_1205_multi_constraints_lagrange.py` (`MultiConstraintsLagrange`) | `~` | `calc-1205-multi-constraints-lagrange.mp4` (vi, ~3:08, có lời) | 12_05 |
+| `calc_1302_double_integral_general.py` (`DoubleIntegralGeneral`) | `~` | `calc-1302-double-integral-general.mp4` (vi, ~3:05, có lời) | 13_02 |

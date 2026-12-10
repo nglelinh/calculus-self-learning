@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:09.698
+Tại điểm đứng có gradient bằng không, mặt phẳng tiếp xúc nằm ngang y hệt nhau dù đó là đáy thung lũng, đỉnh đồi hay yên ngựa!
+
+2
+00:00:05.000 --> 00:00:08.682
+Phần một: giới hạn của xấp xỉ bậc một.
+
+3
+00:00:11.000 --> 00:00:30.660
+Mặt phẳng tiếp xúc chỉ chứa thông tin độ dốc bậc một nên hoàn toàn mù tịt trước độ cong của bề mặt. Để phân biệt cực tiểu, cực đại hay yên ngựa, ta bắt buộc phải nâng cấp lên công thức Taylor bậc hai!
+
+4
+00:00:38.000 --> 00:00:43.384
+Phần hai: cắt mặt cong theo hướng h để suy ra Taylor bậc hai.
+
+5
+00:00:44.000 --> 00:01:02.608
+Bằng cách xét hàm một biến g t dọc theo hướng vectơ h rồi áp dụng quy tắc chuỗi, số hạng bậc hai tự động xuất hiện dưới dạng một phần hai h chuyển vị nhân ma trận Hessian H nhân h!
+
+6
+00:01:13.000 --> 00:01:17.558
+Phần ba: tiêu chuẩn Hessian phân loại điểm dừng.
+
+7
+00:01:19.000 --> 00:01:42.105
+Tính định thức D của ma trận Hessian. Nếu D dương và f x x dương, mọi hướng đều cong lên tạo thành đáy cực tiểu. Nếu D dương và f x x âm là đỉnh cực đại. Còn D âm tức là có hướng lên hướng xuống, chính là điểm yên ngựa!
+
+8
+00:01:49.000 --> 00:01:53.120
+Phần bốn: trực quan hóa mặt xấp xỉ bậc hai.
+
+9
+00:01:55.000 --> 00:02:15.038
+Khác với mặt phẳng tiếp xúc nằm ngang cứng nhắc, đa thức Taylor bậc hai uốn cong theo đúng độ cong của hàm cos x cos y quanh gốc tọa độ, tạo thành một chiếc mũ paraboloid ôm khít bề mặt gốc!
+
+10
+00:02:25.000 --> 00:02:30.354
+Phần năm: ứng dụng trong tối ưu hóa Newton và vật lý.
+
+11
+00:02:31.000 --> 00:02:49.216
+Thuật toán Newton nhiều biến nhảy thẳng tới đáy paraboloid bậc hai chỉ sau vài bước. Trong vật lý, khai triển thế năng đến bậc hai quanh điểm cân bằng chính là nguồn gốc của mọi mô hình dao động nhỏ!

@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:10.524
+Một mạng nơ-ron có hàng trăm triệu tham số. Làm thế nào máy tính tính được đạo hàm riêng cho tất cả chúng chỉ trong tích tắc?
+
+2
+00:00:05.000 --> 00:00:10.180
+Phần một: vì sao không thể tính từng đạo hàm riêng lẻ.
+
+3
+00:00:11.000 --> 00:00:34.375
+Nếu tính gradient cho một trăm triệu trọng số bằng cách nhích từng trọng số một, ta phải chạy xuôi mạng một trăm triệu lần cho mỗi bước học! Thuật toán lan truyền ngược giải quyết triệt để vấn đề này chỉ bằng đúng một lượt xuôi và một lượt ngược!
+
+4
+00:00:38.000 --> 00:00:42.353
+Phần hai: lượt xuôi trên đồ thị tính toán.
+
+5
+00:00:44.000 --> 00:01:04.181
+Trong lượt xuôi từ trái sang phải, biểu thức phức tạp được tách thành từng phép toán sơ cấp như nhân, cộng và hàm kích hoạt. Mọi giá trị trung gian đều được lưu lại trong bộ nhớ để chuẩn bị cho lượt quay về!
+
+6
+00:01:13.000 --> 00:01:17.176
+Phần ba: lượt ngược áp dụng quy tắc chuỗi.
+
+7
+00:01:19.000 --> 00:01:41.578
+Bắt đầu từ hàm mất mát L ở cuối với đạo hàm bằng một, tín hiệu gradient truyền ngược từ phải sang trái. Mỗi nút chỉ việc lấy gradient nhận từ phía sau nhân với đạo hàm cục bộ của chính nó, đúng hệt quy tắc chuỗi hàm hợp!
+
+8
+00:01:49.000 --> 00:01:52.709
+Phần bốn: tính tay một ví dụ cụ thể.
+
+9
+00:01:55.000 --> 00:02:20.054
+Với L bằng mở ngoặc w x cộng b trừ y đóng ngoặc bình phương, lượt xuôi ra sai số e bằng hai và L bằng bốn. Lượt ngược đẩy về đạo hàm theo e là bốn, nhân với x bằng hai ra ngay đạo hàm theo w bằng tám và theo b bằng bốn!
+
+10
+00:02:25.000 --> 00:02:30.361
+Phần năm: ứng dụng trong kiểm tra gradient và trí tuệ nhân tạo.
+
+11
+00:02:31.000 --> 00:02:52.022
+Khi tự cài đặt lan truyền ngược, kỹ sư luôn kiểm chứng lại bằng sai phân trung tâm. Còn các thư viện như PyTorch hay JAX đều tự động hóa hoàn toàn quy tắc chuỗi ngược này để huấn luyện mọi mô hình AI hiện đại!
