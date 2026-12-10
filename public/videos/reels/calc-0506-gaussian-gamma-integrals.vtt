@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:10.399
+Tại sao hằng số hình tròn pi lại xuất hiện ngay giữa đường cong chuông xác suất? Hãy khám phá tích phân Gauss và hàm Gamma!
+
+2
+00:00:05.000 --> 00:00:10.355
+Phần một: bí ẩn diện tích dưới đường cong e mũ trừ x bình.
+
+3
+00:00:10.500 --> 00:00:26.861
+Hàm e mũ trừ x bình không có nguyên hàm sơ cấp, nhưng toàn bộ diện tích từ âm vô cùng đến dương vô cùng lại hội tụ chính xác về căn bậc hai của pi, xấp xỉ một phẩy bảy bảy hai lăm!
+
+4
+00:00:27.000 --> 00:00:32.362
+Phần hai: mẹo bình phương I và vòng tròn ẩn trong không gian hai chiều.
+
+5
+00:00:32.500 --> 00:00:47.987
+Khi nhân hai tích phân Gauss theo x và y lại thành I bình phương, ta thu được e mũ trừ của x bình cộng y bình. Mặt phẳng biến thành những vòng tròn đồng tâm đối xứng!
+
+6
+00:00:49.500 --> 00:01:04.849
+Chỉ cần đổi sang tọa độ cực r và thê ta, thừa số r xuất hiện làm vi phân, giúp tích phân giải gọn trong một nốt nhạc ra đúng pi, suy ra I bằng căn pi!
+
+7
+00:01:05.000 --> 00:01:10.350
+Phần ba: hàm Gamma là cuộc kéo co giữa lũy thừa và hàm mũ.
+
+8
+00:01:10.500 --> 00:01:23.536
+Số hạng x mũ s trừ một kéo đường cong đi lên, còn e mũ trừ x ghì nó tắt về không, tạo nên đỉnh đúng tại x bằng s trừ một.
+
+9
+00:01:25.500 --> 00:01:39.979
+Bằng tích phân từng phần, ta chứng minh ngay Gamma tại s cộng một bằng s nhân Gamma tại s, mở rộng khái niệm giai thừa n chấm than sang toàn bộ số thực!
+
+10
+00:01:41.000 --> 00:01:46.352
+Phần bốn: cầu nối vàng Gamma tại một phần hai bằng căn pi.
+
+11
+00:01:46.500 --> 00:02:00.759
+Chỉ cần đặt x bằng t bình phương, hàm Gamma tại một phần hai lập tức biến thành hai lần nửa tích phân Gauss, cho kết quả chính xác bằng căn pi!
+
+12
+00:02:06.000 --> 00:02:10.396
+Phần năm: ứng dụng trong thống kê và vật lý.
+
+13
+00:02:11.500 --> 00:02:30.795
+Từ phân phối chuẩn, kiểm định Chi bình phương, đến tốc độ phân tử khí Maxwell-Boltzmann và công thức xấp xỉ Stirling cho giai thừa lớn, tất cả đều đứng trên đôi vai của Gauss và Gamma!

@@ -41,6 +41,11 @@ Câu hỏi đặt ra là: **có quy tắc nào cho ta biết ngay độ nhạy c
    Độ cao của tiếp tuyến thay đổi một lượng $dy = f'(a)\,h$ (gọi là **vi phân**), trong khi độ cao thật của đường cong thay đổi $\Delta y = f(a+h) - f(a)$.
 2. **Đạo hàm cấp hai — Vì sao tiếp tuyến vẫn lệch khỏi đường cong?** Tiếp tuyến có độ dốc không đổi, nhưng đường cong thật sự lại **uốn cong** lên hoặc xuống. Tốc độ thay đổi của độ dốc — tức $f''(a)$ — quyết định đường cong tách khỏi tiếp tuyến nhanh hay chậm. Độ cong $|f''|$ càng nhỏ thì xấp xỉ tuyến tính càng chính xác trên một khoảng rộng.
 
+
+### Video ngắn: Đạo hàm cấp cao, vi phân và xấp xỉ tuyến tính
+
+{% include reel.html src="calc-0204-higher-deriv-linear-approx.mp4" caption="Đạo hàm cấp cao, quy tắc Leibniz, vi phân và xấp xỉ tuyến tính." %}
+
 ## 3. Khám phá quy luật qua bảng số liệu
 
 <div class="textbook-example" markdown="1">

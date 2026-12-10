@@ -48,6 +48,11 @@ Về mặt hình học, tích phân xác định $\int_a^b f(x)\,dx$ mang ba tr�
 2. **Hộp chữ nhật bao quanh:** Nếu $m \le f(x) \le M$ trên $[a, b]$, vùng dưới đồ thị luôn chứa hình chữ nhật cao $m$ và nằm gọn trong hình chữ nhật cao $M$, tức là diện tích bị chặn giữa $m(b-a)$ và $M(b-a)$.
 3. **Tính đối xứng qua trục $Oy$ hoặc gốc $O$:** Trên đoạn đối xứng $[-a, a]$, hai nửa đồ thị của hàm lẻ triệt tiêu nhau hoàn toàn về $0$; còn của hàm chẵn thì cộng hưởng gấp đôi.
 
+
+### Video ngắn: Tích phân xác định và tính chất hình học
+
+{% include reel.html src="calc-0402-definite-integral-properties.mp4" caption="Tích phân xác định, diện tích có dấu, hàm khả tích và đối xứng chẵn lẻ." %}
+
 ## 3. Khám phá quy luật: Khi nào tổng Riemann hội tụ?
 
 Hãy so sánh ba hàm số sau trên đoạn $[0, 1]$ khi $\lVert P\rVert \to 0$:

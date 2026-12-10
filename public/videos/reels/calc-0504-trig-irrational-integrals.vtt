@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:10.022
+Làm sao tính tích phân chứa căn thức như căn a bình trừ x bình? Bí mật nằm ở một tam giác vuông và đường tròn đơn vị!
+
+2
+00:00:05.000 --> 00:00:10.409
+Phần một: mẹo tách mũ lẻ và hạ bậc mũ chẵn cho sin và cos.
+
+3
+00:00:10.500 --> 00:00:27.409
+Khi gặp mũ lẻ, ta bớt lại một thừa số đưa vào vi phân. Khi cả hai đều mũ chẵn, hãy dùng công thức hạ bậc như sin bình bằng một phần hai của một trừ cos hai x, cho giá trị trung bình đúng bằng không phẩy năm!
+
+4
+00:00:27.000 --> 00:00:31.893
+Phần hai: phép thế lượng giác qua tam giác vuông.
+
+5
+00:00:32.500 --> 00:00:49.915
+Thay vì học thuộc lòng, hãy vẽ tam giác vuông có cạnh huyền a và cạnh đối x. Khi đặt x bằng a sin thê ta, cạnh kề lập tức biến thành căn a bình trừ x bình bằng a cos thê ta, xóa sạch dấu căn!
+
+6
+00:00:49.500 --> 00:00:59.341
+Tương tự, căn a bình cộng x bình dùng a tan thê ta, còn căn x bình trừ a bình dùng a sec thê ta.
+
+7
+00:01:04.500 --> 00:01:09.806
+Phần ba: tính diện tích hình tròn bằng phép thế tam giác.
+
+8
+00:01:10.000 --> 00:01:28.999
+Tích phân của căn R bình trừ x bình chính là nửa hình tròn. Sau khi đặt x bằng R sin thê ta, nó biến thành R bình nhân tích phân cos bình, trả ra ngay công thức huyền thoại pi R bình!
+
+9
+00:01:29.500 --> 00:01:34.853
+Phần bốn: phép thế vạn năng Weierstrass t bằng tan x trên hai.
+
+10
+00:01:35.000 --> 00:01:50.684
+Khi tia sáng xuất phát từ điểm trừ một không trên đường tròn đơn vị quét qua tung độ t, mọi hàm sin x và cos x đều biến thành phân thức hữu tỷ theo t!
+
+11
+00:01:54.500 --> 00:02:00.144
+Phần năm: ứng dụng điện xoay chiều RMS và phép thế Euler.
+
+12
+00:02:00.000 --> 00:02:16.089
+Chính nhờ tích phân sin bình bằng một phần hai mà điện áp hiệu dụng bằng đỉnh chia căn hai: ổ cắm hai trăm hai mươi vôn thực chất có đỉnh lên tới ba trăm mười một vôn!

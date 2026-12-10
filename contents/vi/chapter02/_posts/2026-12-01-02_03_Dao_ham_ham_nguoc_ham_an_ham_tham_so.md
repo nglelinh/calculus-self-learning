@@ -42,6 +42,11 @@ Hãy nhìn bức tranh hình học của cả ba trường hợp:
 2. **Hàm ẩn — Khóa chặt trên đường đồng mức:** Phương trình $F(x, y) = 0$ ràng buộc điểm $(x, y)$ phải nằm trên một đường cong cố định. Nếu $x$ nhúc nhích một chút, $y$ buộc phải dịch theo đúng tỷ lệ $\dfrac{dy}{dx}$ để giữ $F(x, y)$ không đổi bằng $0$.
 3. **Đường cong tham số — Tỷ số hai vận tốc:** Một hạt chạy theo tọa độ $(x(t), y(t))$ có vận tốc ngang $x'(t)$ và vận tốc đứng $y'(t)$. Độ dốc của quỹ đạo chính là $\dfrac{\text{tốc độ đi lên}}{\text{tốc độ sang ngang}} = \dfrac{y'(t)}{x'(t)}$.
 
+
+### Video ngắn: Hàm ngược, hàm ẩn, hàm tham số và đạo hàm logarit
+
+{% include reel.html src="calc-0203-inverse-implicit-parametric.mp4" caption="Hàm ngược, hàm ẩn, hàm tham số và đạo hàm logarit." %}
+
 ## 3. Khám phá quy luật qua ví dụ số
 
 <div class="textbook-example" markdown="1">
