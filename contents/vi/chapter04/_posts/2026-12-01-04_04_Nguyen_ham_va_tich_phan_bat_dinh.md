@@ -41,6 +41,11 @@ Hãy tưởng tượng ta vẽ được một đường cong $y = F(x)$ khớp v
 
 Do đó, phép lấy nguyên hàm không trả về một đường cong đơn lẻ, mà trả về một **họ vô hạn các đường cong song song theo phương $Oy$** (sai khác nhau một hằng số $C$). Việc cho thêm một *điều kiện ban đầu* $(x_0, y_0)$ chính là chọn ra **duy nhất một đường cong** trong họ đó đi qua điểm $(x_0, y_0)$.
 
+
+### Video ngắn: Nguyên hàm và họ đường cong song song
+
+{% include reel.html src="calc-0404-antiderivative-family.mp4" caption="Nguyên hàm, họ đường cong song song, miền rời rạc và bài toán giá trị đầu." %}
+
 ## 3. Khám phá quy luật: Hằng số $C$ và cái bẫy miền không liên thông
 
 Xét hai tình huống đối chiếu sau:

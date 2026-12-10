@@ -59,3 +59,9 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `line_integral_curtain.py` | `LineIntegralCurtain` | `line-integral-curtain.mp4` (4:20, không lời) | 14_02 |
 | `monotone_extrema_probe.py` | `MonotoneExtremaProbe` | `monotone-extrema-probe.mp4` (3:04, không lời) | 03_01 |
 | `convexity_chord_jensen.py` | `ConvexityChordJensen` | `convexity-chord-jensen.mp4` (3:16, không lời) | 03_02 |
+| `calc_0203_inverse_implicit_parametric.py` (`InverseImplicitParametric`) | `~` | `calc-0203-inverse-implicit-parametric.mp4` (vi, ~3:02, có lời) | 02_03 |
+| `calc_0204_higher_deriv_linear_approx.py` (`HigherDerivLinearApprox`) | `~` | `calc-0204-higher-deriv-linear-approx.mp4` (vi, ~3:02, có lời) | 02_04 |
+| `calc_0206_lhopital_indeterminate.py` (`LHopitalIndeterminate`) | `~` | `calc-0206-lhopital-indeterminate.mp4` (vi, ~3:02, có lời) | 02_06 |
+| `calc_0303_curve_sketching_asymptotes.py` (`CurveSketchingAsymptotes`) | `~` | `calc-0303-curve-sketching-asymptotes.mp4` (vi, ~3:02, có lời) | 03_03 |
+| `calc_0402_definite_integral_properties.py` (`DefiniteIntegralProperties`) | `~` | `calc-0402-definite-integral-properties.mp4` (vi, ~3:02, có lời) | 04_02 |
+| `calc_0404_antiderivative_family.py` (`AntiderivativeFamily`) | `~` | `calc-0404-antiderivative-family.mp4` (vi, ~3:02, có lời) | 04_04 |
