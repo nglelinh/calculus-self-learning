@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:12.354
+Đồ thị y bằng f x bị trói bởi quy tắc mỗi x chỉ có một y. Để vẽ đường tròn, nút thắt hay quỹ đạo tên lửa, ta cần đường cong tham số!
+
+2
+00:00:05.000 --> 00:00:10.534
+Phần một: quỹ đạo x t, y t tự do uốn lượn và tự cắt nhau.
+
+3
+00:00:11.000 --> 00:00:32.870
+Khi tách x và y thành hai hàm độc lập theo biến thời gian t, như x bằng sin hai t và y bằng sin ba t, chất điểm tự do quay vòng và cắt qua chính vết cũ của nó, điều mà hàm số y bằng f x không bao giờ làm được!
+
+4
+00:00:38.000 --> 00:00:43.356
+Phần hai: vectơ tiếp tuyến r phẩy t và điều kiện trơn.
+
+5
+00:00:44.000 --> 00:01:08.505
+Đạo hàm r phẩy t chính là vectơ vận tốc tiếp tuyến của quỹ đạo. Chỉ cần r phẩy t khác không, đường cong luôn trơn mượt. Ngược lại với đường t lập, t bình, tại t bằng không vận tốc triệt tiêu nên đồ thị bị gãy thành một mũi nhọn!
+
+6
+00:01:13.000 --> 00:01:17.877
+Phần ba: công thức độ dài cung từ các đoạn dây cung.
+
+7
+00:01:19.000 --> 00:01:39.979
+Chia đường cong thành nhiều đoạn thẳng nhỏ theo định lý Pytago, độ dài mỗi mẩu là căn của dx bình cộng dy bình. Lấy tích phân tốc độ chuẩn r phẩy t từ a đến b, ta thu được chính xác tổng chiều dài sợi dây cung!
+
+8
+00:01:49.000 --> 00:01:53.452
+Phần bốn: tham số hóa theo độ dài cung s.
+
+9
+00:01:55.000 --> 00:02:16.049
+Cùng một đường đi nhưng nếu dùng tham số t bình, điểm chạy lúc chậm lúc vọt rất nhanh. Tham số hóa theo độ dài cung s ép tốc độ luôn bằng một, tách biệt hoàn toàn hình dáng đường cong khỏi tốc độ di chuyển!
+
+10
+00:02:25.000 --> 00:02:30.207
+Phần năm: ứng dụng trong thiết kế đồ họa và robotics.
+
+11
+00:02:31.000 --> 00:02:50.269
+Mọi nét chữ vector và đường cong Bézier đều là đường cong tham số. Trong công nghiệp, tham số độ dài cung giúp cánh tay robot và máy CNC chạy đều đặn, không bị rung giật khi qua khúc cua!

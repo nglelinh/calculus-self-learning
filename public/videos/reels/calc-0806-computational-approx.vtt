@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:11.065
+Một công thức toán học đúng tuyệt đối trên giấy vẫn có thể cho ra kết quả sai hoàn toàn khi chạy trên máy tính! Tại sao vậy?
+
+2
+00:00:05.000 --> 00:00:10.026
+Phần một: triệt tiêu thảm họa với số dấu phẩy động.
+
+3
+00:00:11.000 --> 00:00:35.874
+Máy tính lưu số thực bằng sáu mươi bốn bit theo chuẩn IEEE, chỉ giữ khoảng mười sáu chữ số có nghĩa. Nếu tính căn x bình cộng một rồi trừ x khi x lớn, hai số gần bằng nhau triệt tiêu hết chữ số đầu khiến sai số vọt lên một trăm phần trăm. Chỉ cần nhân liên hợp là hết sạch!
+
+4
+00:00:38.000 --> 00:00:43.357
+Phần hai: cuộc đối đầu giữa sai số chặt cụt và sai số làm tròn.
+
+5
+00:00:44.000 --> 00:01:09.867
+Khi tính đạo hàm số bằng hiệu chia h, ta nghĩ h càng nhỏ càng chính xác. Thực tế sai số chặt cụt giảm theo h, nhưng sai số làm tròn tỷ lệ nghịch với h lại bùng nổ khi h quá bé. Đường cong chữ U chỉ ra bước tối ưu là căn của epsilon, cỡ mười mũ trừ tám!
+
+6
+00:01:13.000 --> 00:01:17.741
+Phần ba: sơ đồ Horner tính đa thức cực nhanh.
+
+7
+00:01:19.000 --> 00:01:39.454
+Thay vì tính từng lũy thừa x bình, x lập tốn bậc n bình phép nhân, sơ đồ Horner lồng các dấu ngoặc từ trong ra ngoài. Số phép nhân giảm xuống chỉ còn đúng n phép, vừa tăng tốc gấp bội vừa giảm sai số làm tròn!
+
+8
+00:01:49.000 --> 00:01:53.736
+Phần bốn: thu gọn miền trước khi dùng chuỗi Taylor.
+
+9
+00:01:55.000 --> 00:02:18.878
+Không thư viện toán học nào thay x bằng một trăm vào chuỗi Taylor cả! Với e mũ x, máy tách x thành k nhân len hai cộng phần dư r nhỏ hơn không phẩy ba lăm, rồi mới chạy Taylor cho e mũ r. Chỉ bảy số hạng là đủ chính xác tuyệt đối!
+
+10
+00:02:25.000 --> 00:02:30.329
+Phần năm: ứng dụng trong trí tuệ nhân tạo và đồ họa.
+
+11
+00:02:31.000 --> 00:02:53.612
+Khi huấn luyện AI bằng số mười sáu bit FP16, hiện tượng mất dấu ở gradient nhỏ phải xử lý bằng kỹ thuật nhân thang. Từ game 3D đến mô phỏng tên lửa, hiểu sai số số học giúp phần mềm chạy vừa nhanh vừa chuẩn xác!

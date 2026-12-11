@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:12.090
+Khi tìm điểm nóng nhất trên một đĩa kim loại, nếu chỉ giải gradient bằng không ở bên trong, bạn rất dễ bỏ sót điểm nóng nhất nằm ngay trên mép biên!
+
+2
+00:00:05.000 --> 00:00:09.825
+Phần một: vì sao cực trị hay trốn ra đường biên.
+
+3
+00:00:11.000 --> 00:00:27.260
+Một hàm số có thể cứ tăng mãi khi đi ra phía ngoài cho tới khi chạm vào bức tường biên giới. Tại mép biên đó, hàm đạt giá trị lớn nhất nhưng gradient không hề bằng không!
+
+4
+00:00:38.000 --> 00:00:43.343
+Phần hai: định lý Weierstrass trên tập đóng bị chặn.
+
+5
+00:00:44.000 --> 00:01:08.403
+Định lý Weierstrass đảm bảo rằng chỉ cần hàm liên tục trên một miền vừa đóng, tức chứa cả biên, vừa bị chặn, thì chắc chắn tồn tại cả giá trị lớn nhất lẫn giá trị nhỏ nhất. Thiếu một trong hai điều kiện này, cực trị có thể biến mất!
+
+6
+00:01:13.000 --> 00:01:16.172
+Phần ba: quy trình ba bước vàng.
+
+7
+00:01:19.000 --> 00:01:44.363
+Bước một: giải gradient bằng không để lấy các điểm dừng nằm trong lòng miền. Bước hai: khảo sát hàm trên từng đoạn biên và nhớ lấy luôn tất cả các đỉnh góc. Bước ba: tính giá trị hàm tại toàn bộ danh sách ứng viên đó để chọn ra lớn nhất và nhỏ nhất!
+
+8
+00:01:49.000 --> 00:01:54.734
+Phần bốn: ví dụ trên hình chữ nhật không đến ba nhân không đến hai.
+
+9
+00:01:55.000 --> 00:02:18.799
+Xét hàm x bình trừ hai x y cộng hai y. Điểm dừng duy nhất bên trong là một một cho giá trị bằng một. Nhưng khi quét bốn cạnh và bốn đỉnh góc, ta thấy giá trị lớn nhất bằng chín nằm tại đỉnh ba không và nhỏ nhất bằng không nằm tại gốc không không!
+
+10
+00:02:25.000 --> 00:02:29.766
+Phần năm: ứng dụng trong kỹ thuật và tài chính.
+
+11
+00:02:31.000 --> 00:02:49.883
+Từ bài toán tối ưu vật liệu làm hộp, phân bổ danh mục đầu tư với tỷ trọng không âm tổng bằng một, cho tới tìm điểm chịu lực lớn nhất trên chi tiết máy, kiểm tra biên luôn là bước sống còn!

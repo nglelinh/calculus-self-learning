@@ -54,6 +54,10 @@ $$m=\int_0^1\int_0^{2-2x}(1+3x+y)\,dy\,dx=\frac83,\qquad\bar x=\frac38,\qquad\ba
 $$\bar y=\frac{1}{\pi R^2/2}\int_0^\pi\int_0^R r\sin\theta\cdot r\,dr\,d\theta=\frac{2}{\pi R^2}\cdot\frac{R^3}{3}\cdot 2=\frac{4R}{3\pi}.$$
 </div>
 
+### Video ngắn: Ứng dụng của tích phân bội
+
+{% include reel.html src="calc-1306-multiple-integral-apps.mp4" caption="Tính khối lượng, tọa độ trọng tâm, mômen quán tính trong cơ học và kỳ vọng của hàm mật độ đồng thời trong xác suất bằng tích phân bội (video có lời, khoảng 3 phút 5 giây)." %}
+
 ## 3. Ứng dụng Xác suất: Mật độ đồng thời và Kỳ vọng
 
 Nếu cặp biến ngẫu nhiên $(X,Y)$ có hàm mật độ đồng thời $p(x,y)\ge 0$ ($\iint_{\mathbb{R}^2} p\,dA=1$) thì $P((X,Y)\in D)=\iint_D p\,dA$ và kỳ vọng $E[g(X,Y)]=\iint_{\mathbb{R}^2} g(x,y)p(x,y)\,dA$.

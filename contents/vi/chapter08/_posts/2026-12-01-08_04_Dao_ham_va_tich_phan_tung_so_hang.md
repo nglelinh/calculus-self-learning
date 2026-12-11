@@ -46,6 +46,10 @@ Với một đa thức $P(x) = \sum_{n=0}^N c_n (x-a)^n$, ta mặc nhiên:
 
 Khi $N = \infty$, điều nguy hiểm có thể xảy ra nếu các tổng riêng hội tụ không đủ "đồng đều" (ta sẽ thấy ví dụ phản bác ở bài 08_05). Nhưng **bên trong khoảng hội tụ mở $(a-R, a+R)$**, chuỗi lũy thừa hội tụ cực kỳ trơn tru và đều đặn: hệ số $n$ (khi đạo hàm) hay $\frac{1}{n+1}$ (khi tích phân) chỉ thay đổi theo lũy thừa bậc $1$ của $n$, quá yếu so với tốc độ co giãn theo cấp số nhân $q^n$ của $(x-a)^n$.
 
+### Video ngắn: Đạo hàm và tích phân từng số hạng
+
+{% include reel.html src="calc-0804-termwise-diff-int.mp4" caption="Bảo toàn bán kính hội tụ khi lấy đạo hàm và tích phân từng số hạng, tạo chuỗi arctan x, tính tích phân e^(−x²), tính ngược tổng chuỗi số và công thức Machin tính pi (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Định nghĩa, Định lý chuẩn xác và Bản chất toán học
 
 <div class="textbook-theorem" markdown="1">

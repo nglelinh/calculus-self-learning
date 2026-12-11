@@ -42,6 +42,10 @@ Miền thực tế hiếm khi là hình chữ nhật: chúng có thể là tam g
 
 {% include interactive-frame.html path="interactives/chapter13/double-integral.html" title="Cận của tích phân kép và đổi thứ tự" description="Kéo đường cắt dọc hoặc ngang để đọc cận trong; hai thứ tự cho cùng kết quả." height="700px" %}
 
+### Video ngắn: Tích phân kép trên miền tổng quát
+
+{% include reel.html src="calc-1302-double-integral-general.mp4" caption="Quét miền loại I và loại II, vẽ hình miền D để đổi thứ tự lấy tích phân theo định lý Fubini giúp giải gọn tích phân e^(x²) trong hai dòng (video có lời, khoảng 3 phút 5 giây)." %}
+
 ## 3. Định nghĩa và Định lý Fubini cho miền tổng quát
 
 <div class="textbook-definition" markdown="1">

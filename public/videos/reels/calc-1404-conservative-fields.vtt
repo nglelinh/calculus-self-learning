@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:16.351
+Khi leo lên đỉnh núi, dù bạn đi đường thẳng dốc đứng hay đường vòng zíc-zắc êm ái, công chống lại trọng lực là y hệt nhau! Đó chính là phép màu của trường bảo toàn!
+
+2
+00:00:16.701 --> 00:00:21.213
+Phần một: tính độc lập với đường đi của trường bảo toàn.
+
+3
+00:00:21.563 --> 00:00:39.414
+Một trường vectơ được gọi là bảo toàn nếu tích phân đường từ điểm A đến điểm B không hề phụ thuộc vào hình dáng đường cong nối giữa chúng, mà chỉ phụ thuộc vào tọa độ hai đầu mút A và B!
+
+4
+00:00:39.764 --> 00:00:44.655
+Phần hai: định lý cơ bản và bộ ba tương đương.
+
+5
+00:00:45.005 --> 00:01:07.535
+Trường bảo toàn luôn có một hàm thế năng f sao cho F bằng gradient của f. Nhờ đó tích phân từ A đến B thu gọn thành f B trừ f A, đúng như công thức Newton-Leibniz, và tích phân trên mọi vòng kín luôn bằng không!
+
+6
+00:01:13.000 --> 00:01:17.050
+Phần ba: phép thử nhanh bằng đạo hàm chéo.
+
+7
+00:01:19.000 --> 00:01:38.862
+Theo định lý Schwarz, nếu F bằng gradient của f thì bắt buộc d Q theo d x phải bằng d P theo d y, tức curl F bằng không. Nếu hai đạo hàm chéo lệch nhau, ta kết luận ngay trường không bảo toàn!
+
+8
+00:01:49.000 --> 00:01:53.280
+Phần bốn: cái bẫy lỗ hổng trên miền không đơn liên.
+
+9
+00:01:55.000 --> 00:02:19.126
+Cẩn thận với trường xoáy chia r bình! Dù d Q theo d x bằng d P theo d y ở mọi nơi khác gốc tọa độ, nhưng gốc không không lại là một lỗ thủng không xác định. Khi đi một vòng kín ôm lấy lỗ thủng đó, tích phân ra đúng hai pi khác không!
+
+10
+00:02:25.000 --> 00:02:31.684
+Phần năm: ứng dụng trong định luật bảo toàn cơ năng và tối ưu hóa.
+
+11
+00:02:32.034 --> 00:02:53.863
+Vì lực hấp dẫn và tĩnh điện đều là trường bảo toàn, tổng động năng cộng thế năng luôn được bảo toàn tuyệt đối. Còn trong học máy, đi ngược hướng gradient của một hàm thế năng giúp thuật toán không bao giờ bị kẹt vào vòng xoáy vô tận!

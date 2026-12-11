@@ -47,6 +47,10 @@ Nhưng nếu tính $I_z$ trên quả cầu $x^2+y^2+z^2 \le R^2$ bằng tọa đ
   3. Dọc theo vĩ tuyến (thay đổi kinh độ $\theta$ trên đường tròn ngang bán kính $\rho\sin\varphi$): $\rho\sin\varphi\,d\theta$.
   Nhân ba cạnh lại cho thể tích hình hộp cong nhỏ: $dV = \rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta$!
 
+### Video ngắn: Tọa độ trụ và tọa độ cầu
+
+{% include reel.html src="calc-1305-cylindrical-spherical.mp4" caption="Trực giác hình học của nhân tử Jacobian r trong tọa độ trụ và ρ² sin φ trong tọa độ cầu khi biến đổi phần tử thể tích cong dV (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Định lý Jacobian tọa độ cầu và Chứng minh
 
 <div class="textbook-theorem" markdown="1">

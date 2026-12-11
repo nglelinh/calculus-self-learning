@@ -51,6 +51,10 @@ $$\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a).$$
 Hệ $(1,2,3)=\lambda(1,-1,1)+\mu(2x,2y,0)$. Thành phần $z$: $\lambda=3$. Suy ra $2\mu x=-2$, $2\mu y=5 \implies x=-1/\mu$, $y=5/(2\mu)$. Thay vào $x^2+y^2=1$ được $\mu=\pm\sqrt{29}/2$. Do $z=1-x+y$, ta có $f=3-2x+5y=3\pm\sqrt{29}$. Lớn nhất $3+\sqrt{29}\approx 8.385$, nhỏ nhất $3-\sqrt{29}$.
 </div>
 
+### Video ngắn: Nhiều ràng buộc và ý nghĩa nhân tử Lagrange
+
+{% include reel.html src="calc-1205-multi-constraints-lagrange.mp4" caption="Mở rộng Lagrange cho nhiều ràng buộc, định lý Bao giải mã nhân tử lambda là giá bóng của ràng buộc, điều kiện KKT cho bất đẳng thức và ứng dụng trong cơ học, kinh tế, SVM (video có lời, khoảng 3 phút 8 giây)." %}
+
 ## 3. Bản chất của nhân tử: Định lý bao
 
 <div class="textbook-theorem" markdown="1">
