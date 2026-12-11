@@ -58,6 +58,10 @@ Vì sao parabol $y = x^2$ lại phát hiện được sự bất thường này?
 
 {% include interactive-frame.html path="interactives/chapter10/limit-two-paths.html" title="Tiến về gốc theo nhiều đường" description="So sánh giới hạn dọc đường thẳng, parabol và xoắn ốc." height="720px" %}
 
+### Video ngắn: Giới hạn và liên tục của hàm nhiều biến
+
+{% include reel.html src="calc-1002-multivar-limits-cont.mp4" caption="Vô số đường tiến về gốc tọa độ trên ℝ², bác bỏ giới hạn bằng đường thẳng y = kx, cạm bẫy đường cong y = x² và cách chứng minh tồn tại giới hạn bằng tọa độ cực r → 0 (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Định nghĩa và định lý nền tảng
 
 <div class="textbook-definition" markdown="1">

@@ -47,6 +47,10 @@ Nếu bạn chỉ giải $\nabla T = (2x - 1, 4y) = 0$, bạn tìm được đú
 - *Đạt giá trị lớn nhất:* Đặt $M=\sup_D f$ và chọn dãy $p_n\in D$ với $f(p_n)>M-1/n$. Trích dãy con hội tụ $p_{n_k}\to p\in D$; khi đó $f(p)=\lim f(p_{n_k})=M$. Áp dụng cho $-f$ thu được giá trị nhỏ nhất.
 </div>
 
+### Video ngắn: Giá trị lớn nhất và nhỏ nhất trên miền đóng bị chặn
+
+{% include reel.html src="calc-1202-extrema-closed-domain.mp4" caption="Định lý Weierstrass trên miền đóng bị chặn và quy trình 3 bước vàng quét điểm dừng bên trong, đường biên và các đỉnh góc để tìm cực trị toàn cục (video có lời, khoảng 3 phút 5 giây)." %}
+
 ## 3. Quy trình 3 bước và Thí nghiệm minh họa
 
 1. **Bước 1 (Bên trong miền):** Giải $\nabla f = 0$ để tìm các điểm tới hạn nằm hẳn bên trong $D$ (cùng các điểm không khả vi nếu có).

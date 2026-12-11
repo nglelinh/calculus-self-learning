@@ -50,6 +50,10 @@ $$f(a+h) = g(1) \approx g(0) + g'(0) + \frac{1}{2}g''(0).$$
 
 $$h^\top Hh = f_{xx}h_1^2 + 2f_{xy}h_1h_2 + f_{yy}h_2^2.$$
 
+### Video ngắn: Công thức Taylor hàm nhiều biến
+
+{% include reel.html src="calc-1104-multivar-taylor.mp4" caption="Khai triển Taylor bậc hai với ma trận Hessian phân biệt đáy cực tiểu, đỉnh cực đại và điểm yên ngựa tại nơi gradient bằng không, cùng ứng dụng phương pháp Newton nhiều biến (video có lời, khoảng 3 phút 8 giây)." %}
+
 ## 3. Định lý Taylor bậc hai và Chứng minh
 
 Với $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{xy}&f_{yy}\end{pmatrix}$ (đối xứng nhờ định lý Schwarz, bài 10_05):

@@ -62,6 +62,10 @@ $$\mathbf{n} = (-1,2,0)\times(-1,0,3) = (6,3,2).$$
 Thay tọa độ $A(1,0,0)$ để tìm $d = 6(1) + 3(0) + 2(0) = 6$, ta được $6x + 3y + 2z = 6$. Chia hai vế cho $6$: $\dfrac{x}{1} + \dfrac{y}{2} + \dfrac{z}{3} = 1$, đây là dạng **đoạn chắn** giúp đọc ngay ba giao điểm với các trục tọa độ.
 </div>
 
+### Video ngắn: Đường thẳng và mặt phẳng trong không gian 3D
+
+{% include reel.html src="calc-0902-lines-planes-3d.mp4" caption="Phương trình tham số đường thẳng qua vectơ chỉ phương, mặt phẳng qua vectơ pháp tuyến, góc và giao tuyến hai mặt phẳng, công thức khoảng cách điểm-mặt và ray-tracing 3D (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Bản chất toán học: Giao điểm, góc và khoảng cách
 
 Từ phương trình tham số của đường thẳng và phương trình pháp tuyến của mặt phẳng, các bài toán hình học không gian đều quy về những phép tính tích vô hướng và tích có hướng đơn giản.

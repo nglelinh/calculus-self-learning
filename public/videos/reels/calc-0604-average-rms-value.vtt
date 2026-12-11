@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:13.059
+Ổ cắm điện ghi hai trăm hai mươi vôn dù dòng điện xoay chiều đảo chiều liên tục và có trung bình bằng không! Bí mật nằm ở giá trị hiệu dụng RMS.
+
+2
+00:00:05.000 --> 00:00:10.362
+Phần một: định nghĩa giá trị trung bình bằng cách san phẳng đường cong.
+
+3
+00:00:10.500 --> 00:00:26.360
+Hãy tưởng tượng diện tích dưới đường cong là một bể nước. Nếu san phẳng mặt nước thành hình chữ nhật có cùng đáy b trừ a, chiều cao mặt nước chính là giá trị trung bình f ngang!
+
+4
+00:00:26.500 --> 00:00:31.091
+Phần hai: định lý giá trị trung bình tích phân.
+
+5
+00:00:32.000 --> 00:00:46.378
+Nếu hàm số liên tục, đường thẳng nằm ngang f ngang chắc chắn cắt đồ thị tại ít nhất một điểm c, nơi giá trị tức thời bằng đúng trung bình toàn đoạn.
+
+6
+00:00:49.000 --> 00:00:54.356
+Phần ba: giải mã con số hai trăm hai mươi vôn của điện xoay chiều.
+
+7
+00:00:54.500 --> 00:01:11.730
+Hàm sin dao động đối xứng nên trung bình bằng không, nhưng công suất tỏa nhiệt lại tỷ lệ với bình phương điện áp! Trung bình của sin bình bằng không phẩy năm, lấy căn bậc hai cho giá trị hiệu dụng bằng đỉnh chia căn hai.
+
+8
+00:01:11.500 --> 00:01:16.862
+Phần bốn: bất đẳng thức Cauchy-Schwarz giữa trung bình và RMS.
+
+9
+00:01:17.000 --> 00:01:33.984
+Trên mọi dạng sóng từ sóng vuông, sóng sin đến sóng tam giác, giá trị RMS luôn lớn hơn hoặc bằng trị tuyệt đối trung bình, và chỉ bằng nhau khi hàm là hằng số.
+
+10
+00:01:35.000 --> 00:01:40.282
+Phần năm: hàm mất mát RMSE trong học máy.
+
+11
+00:01:40.500 --> 00:01:57.076
+Khi huấn luyện mô hình hồi quy, chỉ số RMSE chính là giá trị RMS rời rạc của sai số dự đoán, giúp khuếch đại và trừng phạt mạnh các điểm lệch lớn!

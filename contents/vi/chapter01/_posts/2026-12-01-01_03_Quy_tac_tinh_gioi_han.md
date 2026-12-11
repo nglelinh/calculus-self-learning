@@ -45,6 +45,10 @@ Ta cần một bộ "quy tắc đại số" để tách biểu thức lớn thà
 2. **Trực giác "kẹp" (Squeeze):** Giả sử bạn luôn đi giữa hai người bạn $g(x)$ và $h(x)$ ($g(x) \le f(x) \le h(x)$). Nếu cả hai người bạn cùng bước qua một cánh cửa duy nhất có độ cao $L$, bạn không còn lựa chọn nào khác ngoài việc đi qua đúng độ cao $L$ — kể cả khi trên đường đi bạn liên tục nhảy nhót dao động qua lại giữa hai người bạn!
 3. **Một phía và vô cực:** Khi đồ thị bị đứt gãy tại $x = a$, ta xét riêng nhánh trái ($x \to a^-$) và nhánh phải ($x \to a^+$). Khi $x \to \pm\infty$, đồ thị ép sát một đường nằm ngang $y = L$ gọi là **tiệm cận ngang**; khi $f(x) \to \pm\infty$ quanh $x = a$, đồ thị dựng đứng áp sát bức tường $x = a$ gọi là **tiệm cận đứng**.
 
+### Video ngắn: Quy tắc tính giới hạn, định lý kẹp và tiệm cận
+
+{% include reel.html src="calc-0103-limit-laws-squeeze.mp4" caption="Khử dạng 0/0, định lý kẹp cho x² sin(1/x), tiệm cận ngang của người nhảy dù và bẫy √(x²) = |x| khi x → −∞." %}
+
 ## 3. Các quy tắc cơ bản và Định lý kẹp
 
 <div class="textbook-theorem" markdown="1">

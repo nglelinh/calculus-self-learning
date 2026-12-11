@@ -45,6 +45,10 @@ Với chuỗi số dương ($a_n \ge 0$), dãy tổng riêng $S_N = a_1 + \dots 
 2. **Đo bằng thước chuẩn (Tiêu chuẩn so sánh):** Nếu chuỗi của bạn nhỏ hơn một chuỗi đã biết hội tụ (như $\sum \tfrac{1}{n^2}$ hay $\sum r^n$), tổng riêng của nó không thể vượt trần. Ở xa vô cùng, chỉ cần giữ lại số hạng "trội nhất" ở tử và mẫu là đủ đoán hành vi chuỗi.
 3. **Kiểm tra độ co theo cấp số nhân (Tỉ số & Căn):** Nếu từ một lúc nào đó, số hạng sau chỉ bằng khoảng $\rho < 1$ lần số hạng trước ($a_{n+1} \approx \rho a_n$), thì phần đuôi chuỗi co lại nhanh như một chuỗi hình học công bội $\rho$, chắc chắn bị chặn!
 
+### Video ngắn: Tiêu chuẩn hội tụ chuỗi số dương
+
+{% include reel.html src="calc-0703-positive-series-tests.mp4" caption="Tiêu chuẩn tích phân và chuỗi p, tiêu chuẩn so sánh trực tiếp và giới hạn, tiêu chuẩn tỷ số d'Alembert và căn Cauchy cùng sơ đồ chọn tiêu chuẩn nhanh (video có lời, khoảng 3 phút 2 giây)." %}
+
 ## 3. Khám phá quy luật: Thí nghiệm số với ba chuỗi tiêu biểu
 
 <div class="textbook-example" markdown="1">

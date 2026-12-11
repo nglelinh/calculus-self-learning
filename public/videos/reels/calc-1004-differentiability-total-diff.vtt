@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:12.918
+Nếu một mặt cong cắt theo hai trục x và y đều cho đường thẳng mượt mà, liệu tại điểm giao nhau mặt đó có phẳng mịn không? Câu trả lời là chưa chắc!
+
+2
+00:00:05.000 --> 00:00:10.355
+Phần một: tồn tại đạo hàm riêng chưa đảm bảo tính khả vi.
+
+3
+00:00:11.000 --> 00:00:34.478
+Xét hàm căn trị tuyệt đối x y. Dọc theo trục O x và O y, hàm luôn bằng không nên cả hai đạo hàm riêng đều bằng không. Nhưng đi theo đường chéo y bằng x, mặt cong gập lại thành chữ V sắc nhọn, không hề có mặt phẳng tiếp xúc!
+
+4
+00:00:38.000 --> 00:00:42.108
+Phần hai: phóng to tại một điểm khả vi.
+
+5
+00:00:44.000 --> 00:01:03.854
+Bản chất hình học của khả vi giống hệt hàm một biến: khi bạn phóng to mặt cong quanh điểm x không y không lên hàng chục lần, mọi độ cong đều phẳng dần ra và khớp khít với một mặt phẳng tiếp xúc duy nhất!
+
+6
+00:01:13.000 --> 00:01:17.803
+Phần ba: điều kiện đủ nhờ đạo hàm riêng liên tục.
+
+7
+00:01:19.000 --> 00:01:39.186
+Để kiểm tra khả vi nhanh trong thực tế, ta dùng điều kiện đủ: nếu hai đạo hàm riêng f x và f y cùng liên tục quanh điểm đang xét, hàm số chắc chắn khả vi và có ngay phương trình mặt phẳng tiếp xúc!
+
+8
+00:01:49.000 --> 00:01:54.352
+Phần bốn: vi phân toàn phần và bài toán lan truyền sai số.
+
+9
+00:01:55.000 --> 00:02:19.648
+Vi phân toàn phần d z bằng f x d x cộng f y d y cho phép tính ngay sai số dây chuyền. Với thể tích hình trụ V bằng pi r bình h, sai số tương đối của bán kính bị nhân đôi vì có bình phương, ảnh hưởng gấp đôi sai số chiều cao!
+
+10
+00:02:25.000 --> 00:02:29.752
+Phần năm: ứng dụng trong đo đạc và tối ưu hóa.
+
+11
+00:02:31.000 --> 00:02:52.351
+Từ tính nhẩm giá trị hàm nhiều biến, đánh giá sai số thiết bị thí nghiệm vật lý, cho tới sự tồn tại của vectơ Gradient trong học máy, tính khả vi chính là nền tảng đảm bảo mọi xấp xỉ tuyến tính đều chính xác!
