@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:15.138
+Nếu thả một quả cầu đặc và một bánh xe rỗng cùng khối lượng từ đỉnh dốc, cái nào về đích trước? Tọa độ cầu và mômen quán tính sẽ giải đáp ngay!
+
+2
+00:00:15.488 --> 00:00:21.009
+Phần một: tọa độ trụ biến khối tròn xoay thành hình hộp.
+
+3
+00:00:21.359 --> 00:00:42.407
+Tọa độ trụ đơn giản là tọa độ cực r, theta trên đáy kết hợp với chiều cao z. Hệ số thể tích d V có thêm nhân tử r, giúp xóa sạch căn thức x bình cộng y bình trong các bài toán hình trụ và hình nón!
+
+4
+00:00:42.757 --> 00:00:49.298
+Phần hai: tọa độ cầu với bán kính rho và hai góc phi, theta.
+
+5
+00:00:49.648 --> 00:01:08.953
+Mọi điểm trong không gian được định vị bằng khoảng cách rho tới gốc, góc thiên đỉnh phi tính từ Bắc cực hướng xuống từ không đến pi, và góc phương vị theta quay quanh trục z từ không đến hai pi!
+
+6
+00:01:13.000 --> 00:01:19.932
+Phần ba: vì sao hệ số Jacobian tọa độ cầu là rho bình sin phi?
+
+7
+00:01:20.282 --> 00:01:44.794
+Xét một khối hộp cong nhỏ theo ba phương vuông góc: độ dày d rho, cung kinh tuyến dài rho d phi, và cung vĩ tuyến dài rho sin phi d theta vì bán kính vòng tròn ngang là rho sin phi. Nhân ba cạnh lại ta thu được ngay rho bình sin phi!
+
+8
+00:01:49.000 --> 00:01:54.070
+Phần bốn: tính thể tích khối cầu và khối nón kem.
+
+9
+00:01:55.000 --> 00:02:14.623
+Trong tọa độ cầu, khối cầu bán kính R trở thành hình hộp hoàn hảo nên tích phân tách thành tích ba hàm một biến, ra ngay bốn phần ba pi R lập! Tương tự, khối nón kem cũng tính gọn trong đúng ba dòng!
+
+10
+00:02:25.000 --> 00:02:29.757
+Phần năm: lời giải cho cuộc đua lăn xuống dốc.
+
+11
+00:02:31.000 --> 00:02:55.094
+Tính mômen quán tính I bằng tích phân r bình d m: bánh xe rỗng dồn hết khối lượng ra vành nên I bằng m R bình, còn quả cầu đặc chỉ bằng hai phần năm m R bình. Quả cầu tốn ít năng lượng quay hơn nên luôn lăn về đích trước!

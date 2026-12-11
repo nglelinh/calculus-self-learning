@@ -101,3 +101,8 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_1204_least_squares_regression.py` (`LeastSquaresRegression`) | `~` | `calc-1204-least-squares-regression.mp4` (vi, ~3:05, có lời) | 12_04 |
 | `calc_1205_multi_constraints_lagrange.py` (`MultiConstraintsLagrange`) | `~` | `calc-1205-multi-constraints-lagrange.mp4` (vi, ~3:08, có lời) | 12_05 |
 | `calc_1302_double_integral_general.py` (`DoubleIntegralGeneral`) | `~` | `calc-1302-double-integral-general.mp4` (vi, ~3:05, có lời) | 13_02 |
+| `calc_1304_triple_integrals.py` (`TripleIntegrals`) | `~` | `calc-1304-triple-integrals.mp4` (vi, ~3:05, có lời) | 13_04 |
+| `calc_1305_cylindrical_spherical.py` (`CylindricalSpherical`) | `~` | `calc-1305-cylindrical-spherical.mp4` (vi, ~3:05, có lời) | 13_05 |
+| `calc_1306_multiple_integral_apps.py` (`MultipleIntegralApps`) | `~` | `calc-1306-multiple-integral-apps.mp4` (vi, ~3:05, có lời) | 13_06 |
+| `calc_1403_line_integral_vector.py` (`LineIntegralVector`) | `~` | `calc-1403-line-integral-vector.mp4` (vi, ~3:05, có lời) | 14_03 |
+| `calc_1404_conservative_fields.py` (`ConservativeFields`) | `~` | `calc-1404-conservative-fields.mp4` (vi, ~3:05, có lời) | 14_04 |
