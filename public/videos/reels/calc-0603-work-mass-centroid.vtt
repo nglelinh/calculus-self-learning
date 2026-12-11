@@ -1,45 +1,49 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:13.588
+00:00:00.500 --> 00:00:07.606
 Khi lực kéo thay đổi hoặc thanh vật liệu chỗ nặng chỗ nhẹ, phép nhân thông thường bó tay. Đã đến lúc tích phân bước vào thế giới vật lý!
 
 2
-00:00:13.938 --> 00:00:17.811
-Phần một: công cơ học với lực biến thiên.
+00:00:11.000 --> 00:00:15.809
+Phần một: công cơ học khi lực biến thiên. Kéo dãn lò xo càng dài thì lực cản k x càng tăng.
 
 3
-00:00:18.161 --> 00:00:31.980
-Kéo dãn lò xo càng dài thì lực cản k x càng tăng. Công thực hiện chính là diện tích tam giác dưới đường thẳng lực, bằng một phần hai k x bình phương!
+00:00:22.000 --> 00:00:28.043
+Công thực hiện chính là diện tích tam giác dưới đường thẳng lực, bằng tích phân của F x d x, tức một phần hai k x bình phương.
 
 4
-00:00:32.330 --> 00:00:36.114
-Phần hai: bài toán bơm nước khỏi bể.
+00:00:39.000 --> 00:00:43.680
+Phần hai: bài toán bơm nước khỏi bể. Ta tưởng tượng cắt khối nước thành từng lát ngang mỏng d y.
 
 5
-00:00:36.464 --> 00:00:53.456
-Tưởng tượng cắt khối nước thành từng lát mỏng theo chiều ngang. Mỗi lát ở độ sâu d phải được bơm lên miệng bể với quãng đường khác nhau, nên ta tích phân từng lát để ra tổng công!
+00:00:51.000 --> 00:00:56.960
+Mỗi lát nước ở độ sâu khác nhau phải được bơm lên miệng bể với quãng đường khác nhau, nên ta tích phân từng lát để ra tổng công.
 
 6
-00:00:53.806 --> 00:00:59.650
+00:01:13.500 --> 00:01:16.139
 Phần ba: khối lượng và trọng tâm của thanh không đồng chất.
 
 7
-00:01:00.000 --> 00:01:15.333
+00:01:24.500 --> 00:01:31.665
 Khi mật độ khối lượng rô tăng dần từ trái sang phải, tổng khối lượng là tích phân của rô, còn điểm cân bằng x ngang bị kéo lệch hẳn về phía đầu nặng hơn.
 
 8
-00:01:15.683 --> 00:01:21.771
+00:01:48.500 --> 00:01:51.304
 Phần bốn: trọng tâm bản phẳng và bí ẩn số một phần hai.
 
 9
-00:01:22.121 --> 00:01:40.302
-Tại sao công thức tọa độ đứng y ngang lại xuất hiện thừa số một phần hai f x bình phương? Vì mỗi dải đứng cao f x có trọng tâm nằm đúng ở điểm giữa là một phần hai f x!
+00:01:59.500 --> 00:02:07.062
+Tại sao tọa độ đứng y ngang lại có một phần hai f x bình phương? Vì mỗi dải đứng cao f x có trọng tâm nằm đúng ở điểm giữa là một phần hai f x!
 
 10
-00:01:40.652 --> 00:01:46.336
-Phần năm: định lý Pappus tính thể tích trong một nốt nhạc.
+00:02:22.000 --> 00:02:25.003
+Phần năm: định lý Páp-pớt tính thể tích trong một nốt nhạc.
 
 11
-00:01:46.686 --> 00:02:04.184
-Khi quay một hình phẳng diện tích A quanh trục ngoài, thể tích khối tròn xoay bằng đúng chu vi vòng tròn do trọng tâm vạch ra nhân với diện tích A, tính ngay thể tích bánh xuyến trong một dòng!
+00:02:33.500 --> 00:02:40.732
+Khi quay một miền phẳng diện tích A quanh trục ngoài, thể tích khối tròn xoay bằng đúng chu vi vòng tròn do trọng tâm vạch ra nhân với diện tích A.
+
+12
+00:02:48.500 --> 00:02:53.788
+Nhờ vậy, ta tính ngay được thể tích bánh xuyến trong đúng một dòng! Đọc bài giảng chi tiết bên dưới để thực hành ngay.
