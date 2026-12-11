@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:15.542
+Từ Newton–Leibniz đến Green, Stokes và Gauss, năm định lý lớn của giải tích trông khác nhau hoàn toàn, nhưng thực chất đều chỉ là một phương trình duy nhất!
+
+2
+00:00:15.892 --> 00:00:21.657
+Phần một: cơ chế chung bên trong triệt tiêu, chỉ còn lại biên.
+
+3
+00:00:22.007 --> 00:00:41.710
+Khi chia nhỏ miền ômega thành vô số ô con, mọi cạnh chung ở bên trong đều có hai hướng ngược nhau nên tự triệt tiêu hoàn toàn. Cuối cùng chỉ còn lại tổng trên đường biên ngoài cùng của miền ômega!
+
+4
+00:00:42.060 --> 00:00:46.786
+Phần hai: năm định lý lớn dưới cùng một mái nhà.
+
+5
+00:00:47.136 --> 00:01:12.370
+Trên đoạn một chiều, đó là Newton–Leibniz. Trên đường cong, là định lý cơ bản cho gradient. Trên miền phẳng và mặt cong hai chiều, là Green và Stokes với toán tử curl. Còn trên khối ba chiều, đó là định lý Gauss với toán tử div!
+
+6
+00:01:14.000 --> 00:01:19.032
+Phần ba: ngôn ngữ dạng vi phân và đạo hàm ngoài d.
+
+7
+00:01:20.000 --> 00:01:48.927
+Élie Cartan thống nhất cả năm định lý bằng ngôn ngữ dạng vi phân ômega và đạo hàm ngoài d. Đạo hàm ngoài d nâng bậc dạng lên một đơn vị, lần lượt tương ứng với gradient, curl và div. Mọi định lý đều viết gọn thành tích phân trên biên của ômega bằng tích phân của d ômega trên miền!
+
+8
+00:01:49.277 --> 00:01:55.506
+Phần bốn: vẻ đẹp đối ngẫu d bình bằng không và biên của biên là rỗng.
+
+9
+00:01:55.856 --> 00:02:20.169
+Hai đồng nhất thức nổi tiếng curl của gradient bằng không và div của curl bằng không thực chất chính là đẳng thức d bình bằng không. Về hình học, nó phản ánh một sự thật hiển nhiên rằng biên của một biên, như biên của mặt cầu kín, luôn là tập rỗng!
+
+10
+00:02:24.000 --> 00:02:29.635
+Phần năm: ứng dụng đỉnh cao với bốn phương trình Maxwell.
+
+11
+00:02:30.000 --> 00:02:46.330
+Nhờ định lý Gauss và Stokes, bốn phương trình tích phân của điện từ học chuyển thành dạng vi phân, dự đoán ngay sự tồn tại của sóng điện từ lan truyền với tốc độ ánh sáng!

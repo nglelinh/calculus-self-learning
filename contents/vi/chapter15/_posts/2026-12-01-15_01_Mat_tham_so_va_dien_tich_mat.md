@@ -46,6 +46,10 @@ $$\Delta S \approx \lVert r_u \times r_v\rVert\,\Delta u\,\Delta v,$$
 
 và bản thân vector $r_u \times r_v$ vuông góc với cả hai tiếp tuyến nên chính là **vector pháp tuyến** của mặt!
 
+### Video ngắn: Mặt tham số và diện tích mặt
+
+{% include reel.html src="calc-1501-parametric-surfaces-area.mp4" caption="Trực quan hóa mặt tham số r(u, v), hình bình hành tiếp xúc r_u × r_v, mặt cầu, mặt xuyến, paraboloid và định lý Archimedes về diện tích đới cầu." %}
+
 ## 3. Định nghĩa và Công thức Diện tích mặt
 
 <div class="textbook-definition" markdown="1">

@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:15.381
+Khi nước chảy qua một tấm lưới cong hay nhiệt thoát ra qua vỏ nồi, làm sao đo được lượng dòng chảy thực sự xuyên qua bề mặt đó? Đó chính là thông lượng!
+
+2
+00:00:15.731 --> 00:00:19.666
+Phần một: định nghĩa thông lượng qua mặt định hướng.
+
+3
+00:00:20.016 --> 00:00:43.543
+Chỉ thành phần vận tốc vuông góc với bề mặt, tức tích vô hướng F nhân n, mới đưa dòng chảy xuyên qua lưới. Nếu dòng chảy song song với mặt thì thông lượng bằng không. Cộng dồn F nhân n trên toàn mặt S ta được tích phân mặt loại hai.
+
+4
+00:00:43.893 --> 00:00:48.233
+Phần hai: mặt định hướng được và dải Möbius.
+
+5
+00:00:48.583 --> 00:01:14.655
+Để phân biệt chiều đi ra và đi vào, mặt S phải chọn được vector pháp tuyến n biến thiên liên tục. Nếu trượt mũi tên pháp tuyến hết một vòng trên dải Möbius xoắn nửa vòng, nó sẽ đảo ngược chiều. Dải Möbius chỉ có một mặt nên không thể tính thông lượng.
+
+6
+00:01:15.005 --> 00:01:18.421
+Phần ba: lượng mưa rơi vào mái vòm.
+
+7
+00:01:20.000 --> 00:01:39.725
+Với mưa rơi thẳng đứng đều có vận tốc trừ một theo phương z, lượng mưa đi qua nửa mặt cầu bán kính R tính ra đúng bằng pi R bình, tức chính xác bằng diện tích cái đĩa bóng của mái vòm dưới mặt đất!
+
+8
+00:01:49.000 --> 00:01:53.525
+Phần bốn: thông lượng điện trường của điện tích điểm.
+
+9
+00:01:55.000 --> 00:02:18.597
+Điện trường của điện tích q giảm tỉ lệ nghịch với R bình phương, trong khi diện tích mặt cầu tăng tỉ lệ thuận với bốn pi R bình. Khi nhân lại, bán kính R tự triệt tiêu hoàn toàn, cho tổng thông lượng luôn bằng q chia epsilon không!
+
+10
+00:02:24.000 --> 00:02:29.247
+Phần năm: công thức mặt đồ thị và truyền nhiệt Fourier.
+
+11
+00:02:30.000 --> 00:02:52.472
+Trên đồ thị z bằng g của x, y, thông lượng rút gọn thành tích phân kép trừ P g x trừ Q g y cộng R. Trong truyền nhiệt, thông lượng dòng nhiệt q bằng trừ k nhân gradient nhiệt độ chính là công suất nhiệt thất thoát ra môi trường!

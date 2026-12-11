@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:17.593
+Muốn tính nhiệt độ trung bình trên bề mặt Trái Đất, vì sao ta không thể lấy trung bình cộng đơn thuần theo góc vĩ độ? Tích phân mặt loại một sẽ cho câu trả lời chính xác!
+
+2
+00:00:17.943 --> 00:00:23.776
+Phần một: cộng đại lượng vô hướng trên từng mảnh diện tích d S.
+
+3
+00:00:24.126 --> 00:00:42.724
+Do các vòng vĩ tuyến gần cực rất nhỏ trong khi vùng xích đạo rộng hơn nhiều, ta phải nhân nhiệt độ hoặc mật độ f với diện tích thực tế d S của từng mảnh vỏ rồi cộng dồn trên toàn mặt cong S.
+
+4
+00:00:43.074 --> 00:00:47.570
+Phần hai: mẹo đối xứng mười giây trên mặt cầu.
+
+5
+00:00:47.920 --> 00:01:13.784
+Để tính tích phân mặt của z bình trên mặt cầu đơn vị, nhận xét tính đối xứng hoàn toàn giữa ba trục x, y và z. Tổng ba tích phân bằng tích phân của một, tức diện tích bốn pi. Chia ba ra ngay đáp số bốn pi phần ba mà không cần tính tích phân!
+
+6
+00:01:14.134 --> 00:01:17.738
+Phần ba: trọng tâm vỏ bán cầu rỗng.
+
+7
+00:01:20.000 --> 00:01:44.968
+Tính tích phân mặt của z trên nửa mặt cầu trên bán kính R rồi chia cho diện tích hai pi R bình, ta được cao độ trọng tâm bằng R phần hai. Vỏ rỗng dồn khối lượng ra xa tâm hơn nên trọng tâm cao hơn mức ba phần tám R của bán cầu đặc!
+
+8
+00:01:49.000 --> 00:01:53.182
+Phần bốn: mômen quán tính của vỏ cầu rỗng.
+
+9
+00:01:55.000 --> 00:02:17.480
+Dùng lại mẹo đối xứng cho x bình cộng y bình, mômen quán tính của vỏ cầu rỗng là hai phần ba M R bình, lớn hơn mức hai phần năm M R bình của quả cầu đặc. Vì vậy vỏ rỗng khó quay hơn và lăn xuống dốc chậm hơn!
+
+10
+00:02:24.000 --> 00:02:28.049
+Phần năm: nhiệt độ trung bình của hành tinh.
+
+11
+00:02:30.000 --> 00:02:50.535
+Với mô hình nhiệt độ T không trừ T một cos bình phi, giá trị trung bình của cos bình phi trên mặt cầu đúng bằng một phần ba. Vậy nhiệt độ trung bình toàn cầu gần với xích đạo ấm áp hơn nhiều so với hai cực!

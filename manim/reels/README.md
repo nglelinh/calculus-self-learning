@@ -106,3 +106,7 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_1306_multiple_integral_apps.py` (`MultipleIntegralApps`) | `~` | `calc-1306-multiple-integral-apps.mp4` (vi, ~3:05, có lời) | 13_06 |
 | `calc_1403_line_integral_vector.py` (`LineIntegralVector`) | `~` | `calc-1403-line-integral-vector.mp4` (vi, ~3:05, có lời) | 14_03 |
 | `calc_1404_conservative_fields.py` (`ConservativeFields`) | `~` | `calc-1404-conservative-fields.mp4` (vi, ~3:05, có lời) | 14_04 |
+| `calc_1501_parametric_surfaces_area.py` (`ParametricSurfacesArea`) | `~` | `calc-1501-parametric-surfaces-area.mp4` (vi, ~3:03, có lời) | 15_01 |
+| `calc_1502_surface_integral_scalar.py` (`SurfaceIntegralScalar`) | `~` | `calc-1502-surface-integral-scalar.mp4` (vi, ~3:03, có lời) | 15_02 |
+| `calc_1503_surface_flux.py` (`SurfaceFlux`) | `~` | `calc-1503-surface-flux.mp4` (vi, ~3:11, có lời) | 15_03 |
+| `calc_1506_unified_stokes_summary.py` (`UnifiedStokesSummary`) | `~` | `calc-1506-unified-stokes-summary.mp4` (vi, ~3:03, có lời) | 15_06 |
