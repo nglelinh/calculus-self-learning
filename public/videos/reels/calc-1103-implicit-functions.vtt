@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:11.635
+00:00:00.400 --> 00:00:14.419
 Nhiều phương trình như x mũ ba cộng y mũ ba bằng ba x y không thể rút y theo x thành công thức. Làm sao vẫn tính được tiếp tuyến của nó?
 
 2
-00:00:05.000 --> 00:00:09.528
+00:00:14.769 --> 00:00:19.305
 Phần một: phương trình ẩn F x y bằng không.
 
 3
-00:00:11.000 --> 00:00:32.138
+00:00:19.655 --> 00:00:39.792
 Rất nhiều đường cong quan trọng trong tự nhiên và kinh tế chỉ viết được dưới dạng ràng buộc F x y bằng không. Định lý hàm ẩn cho phép chúng ta tính ngay đạo hàm y phẩy mà không cần mất công giải tường minh y theo x!
 
 4
-00:00:38.000 --> 00:00:42.519
+00:00:40.142 --> 00:00:44.652
 Phần hai: ranh giới đổ vỡ tại tiếp tuyến đứng.
 
 5
-00:00:44.000 --> 00:01:08.268
+00:00:45.002 --> 00:01:09.894
 Trên đường tròn đơn vị x bình cộng y bình bằng một, tại mọi điểm có y khác không ta luôn cắt được một cung trơn y theo x. Nhưng ngay tại điểm một không nơi tiếp tuyến thẳng đứng, đạo hàm riêng F y bằng không, đường cong gập ngược lại và việc tách hàm đổ vỡ!
 
 6
-00:01:13.000 --> 00:01:17.305
+00:01:13.000 --> 00:01:17.008
 Phần ba: định lý hàm ẩn và công thức vàng.
 
 7
-00:01:19.000 --> 00:01:42.968
+00:01:19.000 --> 00:01:44.071
 Chỉ cần F khả vi liên tục, F tại điểm đó bằng không và F y khác không, chắc chắn tồn tại duy nhất một hàm ẩn y theo x. Lấy vi phân toàn phần hai vế bằng không, ta rút ra ngay công thức vàng: y phẩy bằng trừ F x chia F y!
 
 8
-00:01:49.000 --> 00:01:53.961
+00:01:49.000 --> 00:01:54.179
 Phần bốn: mở rộng cho hàm ba biến và hệ phương trình.
 
 9
-00:01:55.000 --> 00:02:18.437
+00:01:55.000 --> 00:02:17.810
 Với mặt cong ba biến F x y z bằng không, nếu F z khác không ta có đạo hàm riêng z theo x bằng trừ F x chia F z. Còn với hệ nhiều phương trình, điều kiện F y khác không được thay bằng định thức ma trận Jacobian khác không!
 
 10
-00:02:25.000 --> 00:02:30.105
+00:02:25.000 --> 00:02:29.970
 Phần năm: ứng dụng từ đường đồng mức đến kinh tế học.
 
 11
-00:02:31.000 --> 00:02:50.346
+00:02:31.000 --> 00:02:49.479
 Công thức hàm ẩn chứng minh tiếp tuyến đường đồng mức luôn vuông góc với Gradient, tính tỷ lệ thay thế cận biên trên đường bàng quan kinh tế, và phân tích độ nhạy cơ cấu khớp nối trong robotics!

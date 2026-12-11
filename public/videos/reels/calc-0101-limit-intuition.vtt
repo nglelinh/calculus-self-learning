@@ -1,43 +1,57 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:11.210
+1
+00:00:00.400 --> 00:00:13.631
 Tại sao không thể thay thẳng số không vào phép chia không trên không, nhưng ta vẫn biết chắc vận tốc tức thời bằng mười chín phẩy sáu mét trên giây?
 
-00:00:04.600 --> 00:00:08.760
+2
+00:00:13.981 --> 00:00:18.502
 Phần một: vận tốc tức thời và giới hạn.
 
-00:00:10.000 --> 00:00:23.760
+3
+00:00:18.852 --> 00:00:32.054
 Với viên bi rơi tự do s bằng bốn phẩy chín t bình phương, vận tốc trung bình trên khoảng h là mười chín phẩy sáu cộng bốn phẩy chín h.
 
-00:00:24.000 --> 00:00:36.480
+4
+00:00:32.404 --> 00:00:45.943
 Khi h co dần về không từ hai phía, cát tuyến xoay sát thành tiếp tuyến và vận tốc trung bình ép sát vào đúng mười chín phẩy sáu.
 
-00:00:42.500 --> 00:00:45.860
+5
+00:00:46.293 --> 00:00:49.438
 Phần hai: lỗ thủng trên đồ thị.
 
-00:00:48.500 --> 00:01:03.763
+6
+00:00:49.788 --> 00:01:06.140
 Hàm x bình trừ một chia x trừ một bị khoét một lỗ tròn tại điểm một, hai. Nhưng vì giới hạn chỉ hỏi đường cong nhắm tới độ cao nào khi lại gần một, cả hai phía đều chỉ thẳng vào hai.
 
-00:01:04.000 --> 00:01:13.280
+7
+00:01:06.490 --> 00:01:15.858
 Giá trị tại chính điểm x bằng một có tồn tại hay không hoàn toàn không làm thay đổi giới hạn!
 
-00:01:19.500 --> 00:01:24.620
+8
+00:01:19.500 --> 00:01:24.123
 Phần ba: ba kịch bản khiến giới hạn không tồn tại.
 
-00:01:25.000 --> 00:01:42.759
+9
+00:01:25.000 --> 00:01:44.457
 Thứ nhất, bước nhảy như trị tuyệt đối x trên x nhảy từ âm một lên dương một. Thứ hai, một trên x bình tăng vọt ra vô cực. Thứ ba, sin của pi trên x dao động vô hạn giữa âm một và một.
 
-00:01:43.000 --> 00:01:53.080
+10
+00:01:44.807 --> 00:01:55.133
 Nếu chỉ thử bảng số tại không phẩy một hay không phẩy không một, máy sẽ báo toàn số không và đánh lừa bạn!
 
-00:01:56.500 --> 00:02:01.140
+11
+00:01:56.500 --> 00:02:01.114
 Phần bốn: hai cạm bẫy tính toán cần tránh.
 
-00:02:02.500 --> 00:02:25.860
+12
+00:02:02.500 --> 00:02:26.056
 Thứ nhất, quên chuyển máy tính sang radian khiến sin x trên x tiến về pi chia một trăm tám mươi thay vì một. Thứ hai, ở x bằng mười mũ trừ tám, làm tròn sáu mươi bốn bit làm mất sạch chữ số trong một trừ cos x!
 
-00:02:33.500 --> 00:02:37.820
+13
+00:02:33.500 --> 00:02:37.743
 Phần năm: hai nguyên tắc vàng của giới hạn.
 
-00:02:39.500 --> 00:02:53.100
+14
+00:02:39.500 --> 00:02:52.027
 Hãy luôn nhớ: giới hạn bỏ qua giá trị ngay tại a, và đòi hỏi hai phía trái phải phải đồng thuận về cùng một giá trị hữu hạn duy nhất!

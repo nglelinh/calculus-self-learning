@@ -1,57 +1,57 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:08.644
+00:00:00.400 --> 00:00:10.633
 Nếu chỉ bấm máy tính vẽ đồ thị ở khung nhìn mặc định, ta rất dễ bỏ sót cực trị hoặc nhìn nhầm tiệm cận!
 
 2
-00:00:05.000 --> 00:00:10.359
+00:00:10.983 --> 00:00:16.934
 Phần một: cạm bẫy khung nhìn và cách bốn lớp giải tích giải cứu.
 
 3
-00:00:10.500 --> 00:00:28.992
+00:00:17.284 --> 00:00:39.441
 Trên khung nhìn rộng trừ hai mươi lăm đến hai mươi lăm, đồ thị x bình chia x trừ một trông như một đường thẳng có vết nứt. Nhưng khi thu khung về trừ năm đến năm, hố cực đại tại không không và cực tiểu tại hai bốn lập tức lộ diện!
 
 4
-00:00:25.500 --> 00:00:35.706
+00:00:39.791 --> 00:00:49.827
 Đường tiệm cận đứng x bằng một và tiệm cận xiên y bằng x cộng một tạo nên khung xương hoàn chỉnh cho đồ thị.
 
 5
-00:00:41.500 --> 00:00:46.894
+00:00:50.177 --> 00:00:56.325
 Phần hai: quy trình khảo sát bốn lớp trên hàm x cộng một phần x.
 
 6
-00:00:47.000 --> 00:01:02.351
+00:00:56.675 --> 00:01:14.313
 Lớp một là tập xác định và tiệm cận đứng x bằng không. Lớp hai là tiệm cận xiên y bằng x. Lớp ba là đạo hàm cấp một xác định điểm dừng một hai và âm một âm hai.
 
 7
-00:01:02.500 --> 00:01:14.364
+00:01:14.663 --> 00:01:26.816
 Lớp bốn là đạo hàm cấp hai chốt tính lồi lõm ở mỗi nhánh. Ghép đủ bốn lớp, ta vẽ chính xác tuyệt đối không cần đoán mò.
 
 8
-00:01:17.500 --> 00:01:22.860
+00:01:27.166 --> 00:01:33.200
 Phần ba: cẩn thận hai tiệm cận xiên khác nhau ở hai đầu vô cùng.
 
 9
-00:01:23.000 --> 00:01:38.358
+00:01:33.550 --> 00:01:48.874
 Với căn bậc hai của x bình cộng hai x, khi x dương căn x bình bằng x cho tiệm cận xiên y bằng x cộng một. Nhưng khi x âm, căn x bình bằng trừ x!
 
 10
-00:01:38.500 --> 00:01:49.898
+00:01:49.224 --> 00:02:00.021
 Chính dấu trừ đó bẻ gãy nhánh bên trái sang tiệm cận xiên y bằng trừ x trừ một, tạo thành hình chữ V đối xứng.
 
 11
-00:01:53.500 --> 00:02:00.649
+00:02:00.371 --> 00:02:09.021
 Phần bốn: điểm uốn và độ lõm trên hàm chuông lệch x nhân e mũ trừ x bình trên hai.
 
 12
-00:01:59.500 --> 00:02:14.304
+00:02:09.371 --> 00:02:25.245
 Đạo hàm cấp một chốt cực trị tại cộng trừ một, còn đạo hàm cấp hai bằng không tại không và cộng trừ căn ba, đánh dấu chính xác ba điểm uốn đổi chiều cong!
 
 13
-00:02:14.500 --> 00:02:20.931
+00:02:25.595 --> 00:02:33.153
 Phần năm: sức mạnh thực tế của khảo sát hàm số trong vật lý và sinh học.
 
 14
-00:02:20.000 --> 00:02:39.814
+00:02:33.503 --> 00:02:52.773
 Thế năng phân tử Lennard-Jones có cực tiểu bền tại vị trí hai mũ một phần sáu sigma và điểm uốn nơi lực hút cực đại, trong khi đường cong Logistic dùng điểm uốn để tìm thời điểm bùng nổ nhanh nhất!

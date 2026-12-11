@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:10.217
+00:00:00.400 --> 00:00:11.770
 Nếu biết gia tốc của tên lửa ở từng giây, làm sao khôi phục lại toàn bộ quỹ đạo bay? Câu trả lời chính là nguyên hàm!
 
 2
-00:00:05.000 --> 00:00:08.673
+00:00:12.120 --> 00:00:15.456
 Phần một: bài toán ngược của chuyển động.
 
 3
-00:00:10.500 --> 00:00:25.359
+00:00:15.806 --> 00:00:31.769
 Một vật ném thẳng đứng với vận tốc ban đầu hai mươi mét trên giây dưới gia tốc trọng trường âm chín phẩy tám. Lấy nguyên hàm lần một cho vận tốc, lần hai cho độ cao!
 
 4
-00:00:25.500 --> 00:00:32.277
+00:00:32.119 --> 00:00:38.789
 Độ cao cực đại đạt hai mươi phẩy bốn mét đúng lúc vận tốc chạm không.
 
 5
-00:00:41.500 --> 00:00:46.155
+00:00:41.500 --> 00:00:46.246
 Phần hai: ý nghĩa hình học của hằng số cộng C.
 
 6
-00:00:47.000 --> 00:01:01.570
+00:00:47.000 --> 00:01:01.018
 Vì đạo hàm của hằng số bằng không, nên khi dịch chuyển parabol lên xuống theo trục tung, độ dốc tiếp tuyến tại cùng một hoành độ x không hề thay đổi!
 
 7
-00:01:02.500 --> 00:01:11.742
+00:01:02.500 --> 00:01:11.122
 Tất cả các nguyên hàm của hai x lập thành một họ đường cong song song dọc theo phương thẳng đứng.
 
 8
-00:01:17.500 --> 00:01:22.310
+00:01:17.500 --> 00:01:22.342
 Phần ba: cạm bẫy miền rời rạc với hàm một phần x.
 
 9
-00:01:23.000 --> 00:01:38.353
+00:01:23.000 --> 00:01:40.046
 Trên tập số thực bỏ đi điểm không, đồ thị bị xẻ đôi thành hai nhánh tách biệt. Nếu viết chung một hằng số C cho cả hai phía, bạn đã vô tình bỏ sót vô số nghiệm!
 
 10
-00:01:38.500 --> 00:01:46.549
+00:01:40.396 --> 00:01:48.589
 Nhánh bên trái có thể nâng hạ tự do bằng C hai mà đạo hàm vẫn khớp một phần x.
 
 11
-00:01:53.500 --> 00:01:58.439
+00:01:53.500 --> 00:01:58.291
 Phần bốn: quy tắc co giãn tuyến tính một phần a.
 
 12
-00:01:59.500 --> 00:02:13.963
+00:01:59.500 --> 00:02:13.896
 Khi thay x bằng a x cộng b trong hàm cos, tần số dao động nén lại a lần nên khi lấy nguyên hàm ta phải chia cho a để bù lại quy tắc dây chuyền!
 
 13
-00:02:14.500 --> 00:02:22.108
+00:02:14.500 --> 00:02:22.629
 Nhìn sóng màu hồng có biên độ giảm đúng bằng một phần ba khi tần số tăng gấp ba.
 
 14
-00:02:29.500 --> 00:02:34.860
+00:02:29.500 --> 00:02:36.354
 Phần năm: chốt duy nhất hằng số C bằng bài toán giá trị đầu.
 
 15
-00:02:35.000 --> 00:02:50.269
+00:02:36.704 --> 00:02:53.008
 Giữa vô số đường cong song song, chỉ cần biết một điểm neo như f một bằng bốn, đường cong lập tức khóa chặt tại C bằng ba, khôi phục duy nhất quỹ đạo thật!

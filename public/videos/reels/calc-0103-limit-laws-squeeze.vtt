@@ -1,37 +1,49 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:09.992
+1
+00:00:00.400 --> 00:00:11.771
 Làm sao tính nhanh những giới hạn phức tạp hay đang dao động điên cuồng mà không cần quay lại định nghĩa epsilon delta?
 
-00:00:04.600 --> 00:00:08.760
+2
+00:00:12.121 --> 00:00:16.432
 Phần một: khử dạng vô định không trên không.
 
-00:00:10.000 --> 00:00:29.520
+3
+00:00:16.782 --> 00:00:36.792
 Quy tắc tổng, tích, thương chỉ dùng được khi từng giới hạn thành phần đều hữu hạn. Với x mũ ba trừ tám chia x bình trừ bốn tại hai, ta phân tích nhân tử và rút gọn x trừ hai để được đáp số ba.
 
-00:00:42.500 --> 00:00:45.380
+4
+00:00:42.500 --> 00:00:44.839
 Phần hai: định lý kẹp.
 
-00:00:48.500 --> 00:01:06.514
+5
+00:00:48.500 --> 00:01:09.509
 Khi gặp hàm dao động mạnh như x bình nhân sin một phần x lúc x tiến về không, quy tắc tích bó tay. Nhưng vì sin luôn nằm giữa âm một và một, đồ thị bị kẹp chặt giữa hai parabol trừ x bình và cộng x bình.
 
-00:01:05.000 --> 00:01:14.120
+6
+00:01:09.859 --> 00:01:18.225
 Hai bức tường ép sát về không tại gốc tọa độ, buộc hàm ở giữa phải tiến về không!
 
-00:01:19.500 --> 00:01:24.140
+7
+00:01:19.500 --> 00:01:23.535
 Phần ba: tiệm cận ngang và vận tốc giới hạn.
 
-00:01:25.000 --> 00:01:43.400
+8
+00:01:25.000 --> 00:01:43.166
 Với người nhảy dù chịu lực cản không khí, vận tốc tăng nhanh ban đầu rồi ép sát vào ngưỡng ổn định bốn mươi chín mét trên giây. Đường nằm ngang đó chính là tiệm cận ngang khi thời gian tiến ra dương vô cực.
 
-00:01:56.500 --> 00:02:01.460
+9
+00:01:56.500 --> 00:02:01.325
 Phần bốn: hai kỹ thuật xử lý căn thức ở vô cực.
 
-00:02:02.500 --> 00:02:26.820
+10
+00:02:02.500 --> 00:02:26.644
 Cảnh giác bẫy kinh điển: căn của x bình bằng trị tuyệt đối của x, nên khi x tiến ra âm vô cực phải lấy dấu trừ x, cho giới hạn âm ba phần hai chứ không phải dương ba phần hai! Còn với dạng vô cực trừ vô cực, hãy nhân lượng liên hợp.
 
-00:02:33.500 --> 00:02:37.820
+11
+00:02:33.500 --> 00:02:37.682
 Phần năm: cuộc đua giữa các bậc lũy thừa.
 
-00:02:39.500 --> 00:02:54.540
+12
+00:02:39.500 --> 00:02:55.676
 Khi x tiến ra vô cực, lũy thừa cao nhất luôn thắng: bậc tử nhỏ hơn bậc mẫu cho không, bằng nhau cho tỉ số hệ số cao nhất, và lớn hơn sẽ tiến ra vô cực!

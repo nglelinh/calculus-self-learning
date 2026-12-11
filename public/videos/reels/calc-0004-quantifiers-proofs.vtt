@@ -1,43 +1,57 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:10.544
+1
+00:00:00.400 --> 00:00:13.262
 Tại sao trong sách giải, người ta lại bỗng dưng đặt delta bằng epsilon chia ba như thể đoán trúng từ trên trời rơi xuống?
 
-00:00:04.600 --> 00:00:09.769
+2
+00:00:13.612 --> 00:00:18.872
 Phần một: trò chơi hai người giải thích thứ tự lượng từ.
 
-00:00:10.000 --> 00:00:21.759
+3
+00:00:19.222 --> 00:00:31.755
 Với mọi x tồn tại y lớn hơn x là trò chơi bạn luôn thắng: đối thủ ra x trước, bạn chỉ cần đáp y bằng x cộng một.
 
-00:00:22.000 --> 00:00:42.264
+4
+00:00:32.105 --> 00:00:52.965
 Ngược lại, tồn tại y với mọi x là bạn phải chốt y cố định trước, nên đối thủ luôn phá được bằng x bằng y cộng một. Trong định nghĩa giới hạn, delta luôn đứng sau epsilon để phụ thuộc vào epsilon.
 
-00:00:42.500 --> 00:00:47.940
+5
+00:00:53.315 --> 00:00:57.402
 Phần hai: quy tắc phủ định mệnh đề nhiều lượng từ.
 
-00:00:48.500 --> 00:01:01.780
+6
+00:00:57.752 --> 00:01:10.825
 Chỉ cần đi từ trái sang phải, đảo mọi với mọi thành tồn tại, tồn tại thành với mọi, rồi phủ định kết luận nhỏ hơn thành lớn hơn hoặc bằng.
 
-00:01:03.000 --> 00:01:15.320
+7
+00:01:11.175 --> 00:01:22.601
 Nhờ đó ta chứng minh ngay dãy âm một mũ n không hội tụ về một bằng cách chọn epsilon bằng một và các chỉ số n lẻ.
 
-00:01:19.500 --> 00:01:23.980
+8
+00:01:22.951 --> 00:01:26.685
 Phần ba: ba vũ khí chứng minh kinh điển.
 
-00:01:25.000 --> 00:01:46.920
+9
+00:01:27.035 --> 00:01:51.355
 Phản đảo biến P kéo theo Q thành phủ định Q kéo theo phủ định P. Phản chứng giả sử điều ngược lại để chỉ ra căn hai không thể viết thành phân số tối giản. Còn quy nạp giúp chứng minh bất đẳng thức Bernoulli cho mọi số tự nhiên.
 
-00:01:56.500 --> 00:02:02.641
+10
+00:01:56.500 --> 00:02:03.434
 Phần bốn: bí mật nháp ngược, viết xuôi của chứng minh epsilon delta.
 
-00:02:02.500 --> 00:02:15.620
+11
+00:02:03.784 --> 00:02:16.192
 Khi làm nháp, ta xuất phát từ đích ba x trừ sáu nhỏ hơn epsilon để suy ngược ra cần chọn delta bằng epsilon chia ba.
 
-00:02:18.000 --> 00:02:33.882
+12
+00:02:18.000 --> 00:02:36.130
 Khi viết bài chính thức, ta lại đặt delta trước rồi suy xuôi ra kết quả. Với epsilon không phẩy không ba, chọn delta không phẩy không một thì x bằng hai phẩy không không chín thỏa mãn ngay!
 
-00:02:33.500 --> 00:02:38.300
+13
+00:02:36.480 --> 00:02:40.326
 Phần năm: chìa khóa bước vào chương giới hạn.
 
-00:02:39.500 --> 00:02:51.980
+14
+00:02:40.676 --> 00:02:51.840
 Nắm vững lượng từ và kỹ thuật nháp ngược, bạn sẽ đọc hiểu và tự chứng minh mọi định lý cốt lõi của Giải tích một cách tự tin!

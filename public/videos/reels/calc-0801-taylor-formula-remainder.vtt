@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:11.566
+00:00:00.400 --> 00:00:13.334
 Máy tính bỏ túi không hề thuộc lòng sin x hay e mũ x! Nó tính mọi hàm phức tạp chỉ bằng phép cộng và nhân nhờ công thức Taylor.
 
 2
-00:00:05.000 --> 00:00:10.173
+00:00:13.684 --> 00:00:19.139
 Phần một: đa thức Taylor ôm sát đường cong sin x.
 
 3
-00:00:10.500 --> 00:00:26.681
+00:00:19.489 --> 00:00:36.926
 Bậc một chỉ là tiếp tuyến y bằng x. Thêm bậc ba, đường cong uốn lượn theo sin x. Đến bậc năm và bậc bảy, đa thức ôm chặt lấy sóng sin trên cả một khoảng rộng!
 
 4
-00:00:27.000 --> 00:00:32.360
+00:00:37.276 --> 00:00:42.928
 Phần hai: tại sao hệ số luôn phải chia cho k giai thừa?
 
 5
-00:00:32.500 --> 00:00:49.929
+00:00:43.278 --> 00:01:04.573
 Khi lấy đạo hàm k lần của x mũ k, số mũ rơi xuống thành tích k giai thừa. Chia cho k giai thừa giúp triệt tiêu chính xác thừa số đó, ép đa thức khớp cả vị trí, độ dốc lẫn độ cong của hàm gốc!
 
 6
-00:00:49.500 --> 00:00:54.866
+00:01:04.923 --> 00:01:10.200
 Phần ba: phần dư Lagrange chốt chặt sai số tối đa.
 
 7
-00:00:55.000 --> 00:01:11.363
+00:01:10.550 --> 00:01:29.570
 Không chỉ xấp xỉ, Taylor còn cho biết chính xác mức lệch xấu nhất: sai số nhỏ hơn hoặc bằng M nhân trị tuyệt đối x trừ a mũ n cộng một chia cho n cộng một giai thừa!
 
 8
-00:01:11.500 --> 00:01:16.863
+00:01:29.920 --> 00:01:36.206
 Phần bốn: phần dư Peano tính giới hạn không trên không trong ba giây.
 
 9
-00:01:17.000 --> 00:01:34.865
+00:01:36.556 --> 00:01:54.865
 Thay vì lấy L'Hôpital ba bốn lần liên tiếp, chỉ cần thay e mũ x bằng một cộng x cộng x bình trên hai cộng x lập trên sáu cộng o nhỏ x lập. Kết quả một phần sáu lộ ra tức thì!
 
 10
-00:01:35.000 --> 00:01:40.353
+00:01:55.215 --> 00:02:01.426
 Phần năm: từ con lắc đơn đến thuật toán Newton trong học máy.
 
 11
-00:01:40.500 --> 00:02:00.046
+00:02:01.776 --> 00:02:22.637
 Nhờ Taylor bậc một, dao động con lắc góc nhỏ biến thành dao động điều hòa đơn giản. Còn trong tối ưu hóa AI, Taylor bậc hai với ma trận Hessian sinh ra phương pháp Newton tìm đáy cực nhanh!

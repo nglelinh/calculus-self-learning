@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:11.128
+00:00:00.400 --> 00:00:12.594
 Tích phân e mũ trừ x bình không hề có nguyên hàm sơ cấp, nhưng chuỗi lũy thừa lại tính được nó chính xác tới từng chữ số thập phân!
 
 2
-00:00:05.000 --> 00:00:11.332
+00:00:12.944 --> 00:00:20.394
 Phần một: bên trong bán kính hội tụ, chuỗi hành xử như một đa thức khổng lồ.
 
 3
-00:00:11.000 --> 00:00:33.948
+00:00:20.744 --> 00:00:43.942
 Nếu f x bằng tổng c n nhân x trừ a mũ n có bán kính hội tụ R, bạn được phép lấy đạo hàm hay tích phân từng số hạng một cách thoải mái. Điều kỳ diệu là bán kính hội tụ R của chuỗi mới vẫn giữ nguyên không đổi!
 
 4
-00:00:38.000 --> 00:00:43.395
+00:00:44.292 --> 00:00:50.562
 Phần hai: tích phân một trên một cộng t bình ra ngay chuỗi arctan x.
 
 5
-00:00:44.000 --> 00:01:08.863
+00:00:50.912 --> 00:01:14.954
 Từ chuỗi hình học quen thuộc, thay trừ t bình vào ta được khai triển của một trên một cộng t bình. Tích phân từng số hạng từ không đến x, ta thu được ngay chuỗi arctan x bằng x trừ x lập trên ba cộng x mũ năm trên năm trên đoạn trừ một đến một!
 
 6
-00:01:13.000 --> 00:01:18.360
+00:01:15.304 --> 00:01:21.375
 Phần ba: tính tích phân từ không đến một của e mũ trừ x bình.
 
 7
-00:01:19.000 --> 00:01:38.642
+00:01:21.725 --> 00:01:40.454
 Ta thay e mũ trừ x bình bằng chuỗi lũy thừa rồi tích phân từng số hạng. Chỉ với sáu số hạng đầu tiên, giá trị đã đạt không phẩy bảy bốn sáu tám hai bốn, chính xác đến hàng phần chục nghìn!
 
 8
-00:01:49.000 --> 00:01:52.819
+00:01:49.000 --> 00:01:52.578
 Phần bốn: mẹo tính ngược tổng chuỗi số.
 
 9
-00:01:55.000 --> 00:02:14.918
+00:01:55.000 --> 00:02:14.679
 Gặp tổng n chia hai mũ n, đừng cộng mò! Hãy lấy đạo hàm hai vế của chuỗi hình học một trên một trừ x, nhân thêm x rồi thay x bằng một phần hai. Tổng vô hạn lập tức rút gọn thành đúng số hai!
 
 10
-00:02:25.000 --> 00:02:30.398
+00:02:25.000 --> 00:02:31.646
 Phần năm: từ chuỗi Leibniz đến công thức Machin tính số pi.
 
 11
-00:02:31.000 --> 00:02:53.000
+00:02:31.996 --> 00:02:54.059
 Thay x bằng một vào arctan x cho ra công thức Leibniz nhưng hội tụ cực chậm. Công thức Machin tách pi trên bốn thành arctan của một phần năm và một phần hai trăm ba mươi chín, giúp chuỗi hội tụ nhanh gấp hàng triệu lần!
