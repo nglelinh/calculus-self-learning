@@ -27,6 +27,43 @@ def chunks(sentence, maxw=3):
             out.append(" ".join(w[i:i + size]))
     return out
 
+
+def hexbgr(c):
+    r, g, b = [max(0, min(255, int(round(x * 255)))) for x in c[:3]]
+    return f"&H{b:02X}{g:02X}{r:02X}&"
+
+def label_events():
+    """2D overlay for every on-screen label (always on top of the 3D picture, crisp at 1080p).
+    Rows sit in the upper part of the frame, above the caption band (y ~ 1140-1290) and the
+    bottom third; x follows the label's old screen x; rows are chosen so labels that are on screen
+    at the same time never overlap."""
+    labs = json.load(open(os.path.join(HERE, "labels.json")))
+    total_f = int(round(TM["total"] * 30)) + 1
+    ROWS = [150 + 118 * k for k in range(8)]          # 150 .. 976
+    placed = []; ev = []
+    for L in sorted(labs, key=lambda l: (l["f_in"], l["sy"])):
+        f0, f1 = L["f_in"], (L["f_out"] or total_f)
+        t0, t1 = (f0 - 1) / 30.0, (f1 - 1) / 30.0
+        body = L["body"]
+        px = max(70, int(L["size"] * 125))
+        px = min(px, int(980 / (0.66 * max(len(body), 1))))
+        w = 0.66 * px * len(body)
+        x = min(max(L["sx"] * 1080, w / 2 + 40), 1080 - w / 2 - 40)
+        want = 150 + (min(max(L["sy"], 0.0), 1.0) * 1920 - 150) * 0.40
+        order = sorted(range(len(ROWS)), key=lambda k: abs(ROWS[k] - want))
+        row = None
+        for k in order:
+            clash = any(p["k"] == k and p["t0"] < t1 + 0.1 and t0 < p["t1"] + 0.1 and abs(p["x"] - x) < (p["w"] + w) / 2 + 30
+                        for p in placed)
+            if not clash: row = k; break
+        if row is None: row = order[0]
+        placed.append(dict(k=row, t0=t0, t1=t1, x=x, w=w))
+        y = ROWS[row]
+        tags = (r"{\an5\pos(%d,%d)\fnDejaVu Sans\b1\fs%d\1c%s\3c&H1A0E0E&\bord7\shad2\fscx55\fscy55\fad(0,140)"
+                r"\t(0,110,\fscx118\fscy118)\t(110,200,\fscx100\fscy100)}" % (x, y, px, hexbgr(L["color"])))
+        ev.append(f"Dialogue: 2,{ts_ass(t0)},{ts_ass(t1)},Cap,,0,0,0,,{tags}{body}")
+    return ev
+
 def build_subs():
     ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 2", "",
            "[V4+ Styles]",
@@ -47,6 +84,7 @@ def build_subs():
                 b = t0 + (t1 - t0) * acc / tot
                 pop = r"{\an5\pos(540,1210)\fscx80\fscy80\t(0,90,\fscx106\fscy106)\t(90,160,\fscx100\fscy100)}"
                 ass.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Cap,,0,0,0,,{pop}{c}")
+    ass += label_events()
     open(os.path.join(MEDIA, "captions.ass"), "w").write("\n".join(ass) + "\n")
     open(OUT.replace(".mp4", ".vtt"), "w").write("\n".join(vtt))
 
@@ -107,11 +145,26 @@ def write_vtt():
             vtt += [str(n), f"{ts_vtt(se['t0'])} --> {ts_vtt(se['t1'])}", se["text"], ""]
     open(OUT.replace(".mp4", ".vtt"), "w").write("\n".join(vtt))
 
+def final():
+    parts = sorted(glob.glob(os.path.join(MEDIA, "parts", "p_*.mp4")))
+    lst = os.path.join(MEDIA, "parts.txt")
+    open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
+    build_subs(); write_vtt()
+    vf = "scale=1080:1920:flags=lanczos,ass=" + os.path.join(MEDIA, "captions.ass")
+    web = os.path.join(MEDIA, "silent.mp4"); hq = os.path.join(MEDIA, "hq_silent.mp4")
+    subprocess.run([FF, "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-vf", vf, "-c:v", "libx264", "-crf", "27",
+                    "-maxrate", "520k", "-bufsize", "1500k", "-preset", "slow", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-an", web], check=True)
+    subprocess.run([FF, "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-vf", vf, "-c:v", "libx264", "-crf", "20",
+                    "-preset", "medium", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-an", hq], check=True)
+    voice_sentences(web, OUT)
+    voice_sentences(hq, os.path.expanduser("~/teaching/_scratch/the-tich-toon-full.mp4"))
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "interim":   # new audio on the already encoded silent.mp4 (captions burned in earlier)
         write_vtt(); voice_sentences(os.path.join(MEDIA, "silent.mp4"), OUT)
     else:
-        {"silent": silent, "voice": voice, "subs": build_subs}[cmd]()
+        {"silent": silent, "voice": voice, "subs": build_subs, "final": final}[cmd]()
+
 
 
