@@ -21,7 +21,7 @@ Hệ thống hóa bất đẳng thức giá trị tuyệt đối, tính đầy �
 
 ### [Chương 01: Giới hạn và liên tục]({{ site.baseurl }}/contents/vi/chapter01/) (6 bài)
 *Câu hỏi trung tâm: Làm thế nào chuyển từ hữu hạn sang vô hạn một cách chặt chẽ về mặt logic?*
-Xây dựng nền tảng của toàn bộ Giải tích qua định nghĩa $\varepsilon\text{--}\delta$, quy tắc tính giới hạn, vô cùng bé tương đương, phân loại điểm gián đoạn và hai định lý tồn tại trụ cột: **Định lý giá trị trung gian** và **Định lý Weierstrass** trên đoạn đóng.
+Xây dựng nền tảng của toàn bộ Giải tích qua định nghĩa $\varepsilon\text{--}\delta$, quy tắc tính giới hạn, vô cùng bé tương đương, phân loại điểm gián đoạn và hai định lý tồn tại phần chính: **Định lý giá trị trung gian** và **Định lý Weierstrass** trên đoạn đóng.
 
 ### [Chương 02: Đạo hàm]({{ site.baseurl }}/contents/vi/chapter02/) (6 bài)
 *Câu hỏi trung tâm: Một đường cong trơn trông giống đường thẳng nào khi ta phóng đại quanh một điểm?*

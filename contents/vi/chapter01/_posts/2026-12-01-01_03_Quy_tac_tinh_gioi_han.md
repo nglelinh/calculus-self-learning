@@ -36,7 +36,7 @@ Ta cần một bộ "quy tắc đại số" để tách biểu thức lớn thà
 - **Hàm dao động hoặc không có giới hạn riêng lẻ:** như $x^2\sin\frac{1}{x}$ khi $x \to 0$.
 - **Giới hạn một phía và giới hạn ở vô cực:** để mô tả điểm gãy, tiệm cận đứng và hành vi dài hạn ($t \to \infty$).
 
-## 2. Trực giác hình học và ý tưởng cốt lõi
+## 2. Trực giác hình học và ý chính
 
 ![Định lý kẹp cho x^2 sin(1/x)]({{ site.baseurl }}/img/chapter01/01_03_squeeze_theorem.svg)
 *Đồ thị $f(x) = x^2\sin(1/x)$ bị kẹp giữa $-x^2$ và $x^2$, nên buộc phải hội tụ về $0$ khi $x \to 0$.*

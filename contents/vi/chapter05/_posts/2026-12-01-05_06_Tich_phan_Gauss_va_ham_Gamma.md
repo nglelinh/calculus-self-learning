@@ -155,7 +155,7 @@ Chẳng hạn với $n=10$: công thức cho $3\,598\,696$ so với giá trị �
 
 ## 6. Ứng dụng
 
-Hàm Gamma và tích phân Gauss là hai trụ cột tính toán của xác suất thống kê hiện đại, học máy và vật lý thống kê.
+Hàm Gamma và tích phân Gauss là hai phần chính tính toán của xác suất thống kê hiện đại, học máy và vật lý thống kê.
 
 ### Nhóm A – Xác suất, Thống kê và Học máy
 

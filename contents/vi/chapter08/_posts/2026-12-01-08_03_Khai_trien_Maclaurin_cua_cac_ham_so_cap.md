@@ -94,13 +94,13 @@ với hệ số nhị thức tổng quát $\binom{\alpha}{n} = \dfrac{\alpha(\al
 
 {% include interactive-frame.html path="interactives/chapter08/taylor-polynomial.html" title="Đa thức Maclaurin của các hàm sơ cấp" description="Để a = 0, tăng bậc n và so sánh sin x, eˣ với ln(1 + x), arctan x." height="720px" %}
 
-## 4. Công thức Euler: Cầu nối giữa hàm mũ và lượng giác
+## 4. Công thức Euler: Liên kết giữa hàm mũ và lượng giác
 
 Một trong những phép màu đẹp nhất của toán học xuất hiện khi thay $x$ bằng $ix$ (với $i^2 = -1$) vào chuỗi Maclaurin của $e^x$ rồi tách các số hạng chẵn và lẻ:
 
 $$e^{ix} = \left(1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots\right) + i\left(x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots\right) = \cos x + i\sin x.$$
 
-Với $x = \pi$, ta thu được đồng nhất thức trứ danh $e^{i\pi} + 1 = 0$, kết nối năm hằng số cơ bản $e, i, \pi, 1, 0$. Công thức Euler là xương sống của kỹ thuật điện xoay chiều, xử lý tín hiệu số và chuỗi Fourier (bài 08_05).
+Với $x = \pi$, ta thu được đồng nhất thức trứ danh $e^{i\pi} + 1 = 0$, kết nối năm hằng số cơ bản $e, i, \pi, 1, 0$. Công thức Euler là phần chính của kỹ thuật điện xoay chiều, xử lý tín hiệu số và chuỗi Fourier (bài 08_05).
 
 ## 5. Thí nghiệm số và khám phá
 

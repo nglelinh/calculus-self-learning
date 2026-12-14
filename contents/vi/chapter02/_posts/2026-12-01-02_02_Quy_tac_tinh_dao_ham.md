@@ -30,7 +30,7 @@ $$f(x) = e^{-x^2/2}\sin(3x),$$
 hoặc hàm mất mát của một mạng nơ-ron gồm hàng triệu phép toán lồng nhau. Nếu mỗi lần đều lập tỉ số sai phân và khử $h$, việc tính toán sẽ bất khả thi.
 
 Giải pháp của giải tích là chiến lược **"chia để trị"**:
-1. Ghi nhớ đạo hàm của một nhóm nhỏ các **viên gạch cơ bản** ($x^n$, $\sin x$, $\cos x$, $e^x$).
+1. Ghi nhớ đạo hàm của một nhóm nhỏ các **thành phần cơ bản** ($x^n$, $\sin x$, $\cos x$, $e^x$).
 2. Xây dựng **bốn quy tắc ghép nối** (tổng, tích, thương, hàm hợp) để tự động suy ra đạo hàm của mọi hàm phức tạp tạo thành từ các viên gạch đó.
 
 Đó cũng chính là cách các thư viện vi phân tự động (như PyTorch hay JAX) vận hành.

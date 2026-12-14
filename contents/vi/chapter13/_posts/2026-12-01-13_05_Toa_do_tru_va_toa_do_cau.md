@@ -16,7 +16,7 @@ excerpt: "Phần tử thể tích trong toạ độ trụ và toạ độ cầu,
 
 - giải thích trực giác hình học của phần tử thể tích $dV=r\,dr\,d\theta\,dz$ (trụ) và $dV=\rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta$ (cầu);
 - chứng minh định thức Jacobian $\rho^2\sin\varphi$ của tọa độ cầu;
-- chọn đúng hệ tọa độ (Descartes, trụ, hay cầu) tùy theo đối xứng của khối;
+- chọn hệ tọa độ (Descartes, trụ, hay cầu) tùy theo đối xứng của khối;
 - tính mômen quán tính và giải thích vì sao quả cầu đặc lăn nhanh hơn bánh xe xuống dốc.
 
 </div>

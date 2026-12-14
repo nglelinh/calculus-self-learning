@@ -163,7 +163,7 @@ As in Example 3: acceleration $\to$ velocity $\to$ position—each step is an an
 ### Group B – Economics & Machine Learning
 
 - **Economics (From marginal revenue to the demand curve):** A product's marginal revenue is $R\'(q)=100-0.4q$ (thousand VND), with $R(0)=0$. Antidifferentiating gives total revenue $R(q)=100q-0.2q^2$, from which the corresponding unit price is $p=\dfrac{R(q)}{q}=100-0.2q$: integrating marginal revenue recovers the demand curve.
-- **Machine learning (Softplus as an antiderivative of the Sigmoid):** The sigmoid function $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ plays a central role in binary classification. Since $\bigl(\ln(1+e^x)\bigr)\'=\dfrac{e^x}{1+e^x}$, we have:
+- **Machine learning (Softplus as an antiderivative of the Sigmoid):** The sigmoid function $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ is important in binary classification. Since $\bigl(\ln(1+e^x)\bigr)\'=\dfrac{e^x}{1+e^x}$, we have:
 
   $$\int\sigma(x)\,dx=\ln(1+e^x)+C .$$
 

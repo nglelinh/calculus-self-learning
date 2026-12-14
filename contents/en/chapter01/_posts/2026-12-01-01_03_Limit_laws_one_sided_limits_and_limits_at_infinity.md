@@ -64,7 +64,7 @@ $$\lvert(f+g)(x)-(L+M)\rvert\le\lvert f(x)-L\rvert+\lvert g(x)-M\rvert<\varepsil
 The product and quotient rules are proved similarly, using the identity $fg-LM=f(g-M)+M(f-L)$ and the fact that $f$ is bounded near $a$.
 </div>
 
-**Crucial point ("Why does this matter?"):** Theorem 1 requires *both* $\lim f(x)$ and $\lim g(x)$ to exist and be finite before splitting the limit. Forgetting this hypothesis leads to errors: for instance, with $f(x) = \frac{1}{x}$ and $g(x) = x$, $\lim_{x\to 0}\big(f(x)g(x)\big) = 1$, yet we cannot split this into $(\lim_{x\to 0}\frac{1}{x})(\lim_{x\to 0} x)$ because $\lim_{x\to 0}\frac{1}{x}$ does not exist finitely!
+**Important point ("Why does this matter?"):** Theorem 1 requires *both* $\lim f(x)$ and $\lim g(x)$ to exist and be finite before splitting the limit. Forgetting this hypothesis leads to errors: for instance, with $f(x) = \frac{1}{x}$ and $g(x) = x$, $\lim_{x\to 0}\big(f(x)g(x)\big) = 1$, yet we cannot split this into $(\lim_{x\to 0}\frac{1}{x})(\lim_{x\to 0} x)$ because $\lim_{x\to 0}\frac{1}{x}$ does not exist finitely!
 
 Direct consequence: for any polynomial $p$, $\lim_{x\to a}p(x)=p(a)$; for any rational function $\tfrac{p}{q}$ with $q(a)\ne0$, the limit is $\tfrac{p(a)}{q(a)}$. You may substitute directly; only when substitution yields $\tfrac{0}{0}$ do you need to transform the expression algebraically first.
 

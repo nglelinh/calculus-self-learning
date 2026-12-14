@@ -49,7 +49,7 @@ Trong khoa học và kỹ thuật, ta liên tục gặp những câu hỏi mà p
 
 Đó chính là lý do ra đời của **giới hạn hàm số**.
 
-## 2. Trực giác hình học: "Lỗ thủng" trên đồ thị và góc nhìn lân cận
+## 2. Trực giác hình học: "Lỗ thủng" trên đồ thị và cách nhìn lân cận
 
 ![Giới hạn tại lỗ thủng trên đồ thị]({{ site.baseurl }}/img/chapter01/01_01_limit_hole.svg)
 *Hàm $f(x) = \frac{x^2-1}{x-1}$ không xác định tại $x = 1$ (lỗ thủng tại $(1, 2)$), nhưng tiến về giới hạn $L = 2$ từ cả hai phía.*
@@ -147,7 +147,7 @@ Bảng số không phải chứng minh; bài 01_04 sẽ chứng minh chặt ch�
 ## 5. Ứng dụng
 
 ### Nhóm A – Vật lý: Vận tốc tức thời và tốc độ biến thiên
-Mọi bài toán đo tốc độ tức thời đều quy về giới hạn của tỉ số sai phân $\dfrac{s(t+h)-s(t)}{h}$ khi $h \to 0$. Như ở mục mở đầu, với $s(t) = 4{,}9t^2$, phép rút gọn $h \ne 0$ cho vận tốc tức thời tại $t = 2$ đúng bằng $19{,}6\text{ m/s}$ — đặt nền móng trực tiếp cho khái niệm đạo hàm ở Chương 2.
+Mọi bài toán đo tốc độ tức thời đều quy về giới hạn của tỉ số sai phân $\dfrac{s(t+h)-s(t)}{h}$ khi $h \to 0$. Như ở mục mở đầu, với $s(t) = 4{,}9t^2$, phép rút gọn $h \ne 0$ cho vận tốc tức thời tại $t = 2$ đúng bằng $19{,}6\text{ m/s}$ — xây dựng cơ sở trực tiếp cho khái niệm đạo hàm ở Chương 2.
 
 ### Nhóm B – Tính toán khoa học: Lỗi triệt tiêu dấu phẩy động
 Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng với số thực dấu phẩy động 64 bit trên máy tính, nếu thay trực tiếp $x = 10^{-8}$ vào công thức gốc, máy sẽ trả về $0$ thay vì $0{,}5$! Lý do là $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ vượt quá độ chính xác khoảng $10^{-16}$ của 64 bit, nên máy làm tròn $\cos(10^{-8})$ thành đúng $1$, khiến tử số $1 - \cos x = 0$.

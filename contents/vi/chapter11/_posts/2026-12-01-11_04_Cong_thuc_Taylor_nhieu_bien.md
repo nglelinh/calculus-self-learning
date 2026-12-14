@@ -37,7 +37,7 @@ Xấp xỉ bậc một nhìn thấy cả ba mặt này... phẳng lì như nhau!
 ![Xấp xỉ Taylor bậc hai nhiều biến qua gradient và Hessian]({{ site.baseurl }}/img/chapter11/11_04_taylor_2d_hessian.svg)
 *Xấp xỉ bậc nhất $T_1$ chỉ giữ độ dốc $\nabla f$, còn $T_2$ bổ sung số hạng bậc hai $\frac{1}{2}\mathbf{h}^T H\mathbf{h}$ để bám sát độ cong mặt.*
 
-Ý tưởng cốt lõi: thay vì xử lý cùng lúc nhiều biến, ta **chiếu xuống một đường thẳng** đi qua $a$ theo hướng $h = (h_1, h_2)$:
+Ý chính: thay vì xử lý cùng lúc nhiều biến, ta **chiếu xuống một đường thẳng** đi qua $a$ theo hướng $h = (h_1, h_2)$:
 
 $$g(t) = f(a + th), \qquad t \in [0, 1].$$
 

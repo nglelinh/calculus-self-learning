@@ -14,7 +14,7 @@ excerpt: "The theorems of Fermat, Rolle, Lagrange and Cauchy with proofs; conseq
 
 **Learning objectives.** After this lesson, you will be able to:
 
-- explain the bridge between the *instantaneous* rate ($f'(c)$) and the *average* change over an interval ($\frac{f(b)-f(a)}{b-a}$);
+- explain the link between the *instantaneous* rate ($f'(c)$) and the *average* change over an interval ($\frac{f(b)-f(a)}{b-a}$);
 - state and prove the chain of four theorems: Fermat, Rolle, Lagrange, and Cauchy;
 - deduce from the sign of $f'$ whether $f$ is constant, strictly monotone, or Lipschitz continuous;
 - apply Lagrange's mean value theorem to prove classic inequalities such as $\lvert\sin a - \sin b\rvert \le \lvert a - b\rvert$ and $\dfrac{x}{1+x} < \ln(1+x) < x$.
@@ -29,7 +29,7 @@ Upon receiving a ticket, the driver protests: *"Both cameras only recorded times
 
 The question is: **Is it possible for a car to travel $15\text{ km}$ in $9$ minutes without its speedometer ever reading $100\text{ km/h}$ along the way?**
 
-Intuition says no — and mathematics provides a rigorous guarantee: if position $s(t)$ varies continuously and has an instantaneous velocity at every moment, then **there must exist at least one instant $c$ at which the instantaneous velocity $s'(c)$ equals the average velocity $100\text{ km/h}$**. This is the content of **Lagrange's Mean Value Theorem** — the most important bridge between *local information* ($f'$) and *global behavior* ($f$).
+Intuition says no — and mathematics provides a rigorous guarantee: if position $s(t)$ varies continuously and has an instantaneous velocity at every moment, then **there must exist at least one instant $c$ at which the instantaneous velocity $s'(c)$ equals the average velocity $100\text{ km/h}$**. This is the content of **Lagrange's Mean Value Theorem** — the most important link between *local information* ($f'$) and *global behavior* ($f$).
 
 ## 2. Geometric Intuition: Chords and Parallel Tangents
 

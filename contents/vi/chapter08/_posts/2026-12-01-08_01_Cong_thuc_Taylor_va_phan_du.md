@@ -177,7 +177,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 
 ## 6. Ứng dụng
 
-Từ cơ học cổ điển đến tối ưu hóa hiện đại trong học máy, xấp xỉ Taylor bậc một và bậc hai đóng vai trò cầu nối biến các phương trình phi tuyến phức tạp thành bài toán đại số giải được ngay.
+Từ cơ học cổ điển đến tối ưu hóa hiện đại trong học máy, xấp xỉ Taylor bậc một và bậc hai đóng vai trò liên kết biến các phương trình phi tuyến phức tạp thành bài toán đại số giải được ngay.
 
 ### Nhóm A – Vật lý: Tuyến tính hóa con lắc nhỏ
 

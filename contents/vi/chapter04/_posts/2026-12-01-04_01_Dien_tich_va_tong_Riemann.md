@@ -297,7 +297,7 @@ $$\lim_{n\to\infty}\frac{1}{n}\sum_{k=1}^n \frac{1}{1 + \tfrac{k}{n}} = \int_0^1
 ## 8. Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Tư tưởng cốt lõi:** Đạo hàm đo tốc độ biến thiên tức thời; tổng Riemann $\sum f(\xi_i)\Delta x_i$ cộng dồn lượng biến thiên đó thành diện tích có dấu dưới đồ thị.
+- **Tư tưởng chính:** Đạo hàm đo tốc độ biến thiên tức thời; tổng Riemann $\sum f(\xi_i)\Delta x_i$ cộng dồn lượng biến thiên đó thành diện tích có dấu dưới đồ thị.
 - **Ba quy tắc cơ bản:** Tổng trái $L_n$, tổng phải $R_n$ và tổng giữa $M_n$ ứng với ba cách chọn điểm mẫu; tổng giữa thường chính xác hơn nhờ triệt tiêu sai số trên từng nửa đoạn.
 - **Hàm đơn điệu:** Diện tích thật bị kẹp giữa $L_n$ và $R_n$, khoảng cách hai tổng bằng $\dfrac{\lvert f(b)-f(a)\rvert(b-a)}{n}$ (giảm theo $O(n^{-1})$).
 - **Tính giới hạn chính xác:** Kết hợp phân hoạch đều với các công thức tổng $\sum i$, $\sum i^2$ cho phép tìm giới hạn diện tích và tính các giới hạn dãy tổng kiểu Demidovich.

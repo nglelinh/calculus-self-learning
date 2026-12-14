@@ -157,7 +157,7 @@ $$\int\frac{x^2+1}{x(x-1)^2}\,dx=\ln\lvert x\rvert-\frac{2}{x-1}+C .$$
 
 ## 6. Ứng dụng
 
-Kỹ thuật phân tích phân thức đơn giản là cầu nối trực tiếp từ giải tích tích phân sang mô hình hóa tăng trưởng và xử lý tín hiệu.
+Kỹ thuật phân tích phân thức đơn giản là liên kết trực tiếp từ giải tích tích phân sang mô hình hóa tăng trưởng và xử lý tín hiệu.
 
 ### Nhóm A – Sinh học, Kinh tế và Học máy
 
@@ -285,5 +285,5 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 - **Bước 1 (Chia đa thức):** Luôn kiểm tra $\deg P < \deg Q$ trước khi phân tích; nếu không, chia lấy thương và phần dư.
 - **Bước 2 (Phân tích theo mẫu):** Nghiệm đơn $a$ góp $\tfrac{A}{x-a}$; nghiệm bội $k$ góp đủ $\tfrac{A_1}{x-a}+\dots+\tfrac{A_k}{(x-a)^k}$; bậc hai vô nghiệm góp $\tfrac{Bx+C}{x^2+px+q}$.
 - **Bước 3 (Tìm hệ số & Tích phân):** Thay nghiệm của mẫu rồi đồng nhất hệ số; kết quả luôn là tổ hợp của đa thức, $\ln$, phân thức và $\arctan$.
-- **Ứng dụng cốt lõi:** Giải phương trình logistic (cho ra hàm sigmoid trong học máy) và biến đổi Laplace ngược.
+- **Ứng dụng chính:** Giải phương trình logistic (cho ra hàm sigmoid trong học máy) và biến đổi Laplace ngược.
 </div>

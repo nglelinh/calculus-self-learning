@@ -9,9 +9,9 @@ chapter: home
 
 Thước thẳng chỉ đo được đoạn thẳng; đại số sơ cấp chỉ xử lý được những đại lượng đứng yên hoặc biến đổi đều đặn. Thế nhưng tự nhiên, kỹ thuật và khoa học dữ liệu lại vận hành liên tục trong từng khoảnh khắc: quỹ đạo tàu vũ trụ bẻ cong dưới trường hấp dẫn biến thiên, dòng nhiệt khuếch tán qua vật rắn không đồng nhất, sóng âm thanh chồng chập từ hàng trăm tần số, hay hàng tỷ tham số của mạng nơ-ron trượt trên mặt mất mát nhiều chiều để tìm cực tiểu.
 
-**Giải tích (Calculus)** ra đời để giải quyết trọn vẹn thách thức đó. Đây là ngôn ngữ toán học nghiên cứu **sự biến thiên cục bộ, tính liên tục, sự tích lũy toàn cục và phép xấp xỉ vô hạn** trong các hệ thống định lượng. Khởi nguồn từ hai bài toán hình học kinh điển là *kẻ tiếp tuyến của đường cong* và *tính diện tích miền cong*, khóa học này thống nhất toàn bộ chương trình Giải tích bậc đại học quanh **năm trụ cột gắn kết chặt chẽ**:
+**Giải tích (Calculus)** ra đời để giải quyết trọn vẹn thách thức đó. Đây là ngôn ngữ toán học nghiên cứu **sự biến thiên cục bộ, tính liên tục, sự tích lũy toàn cục và phép xấp xỉ vô hạn** trong các hệ thống định lượng. Khởi nguồn từ hai bài toán hình học kinh điển là *kẻ tiếp tuyến của đường cong* và *tính diện tích miền cong*, khóa học này thống nhất toàn bộ chương trình Giải tích bậc đại học quanh **năm phần chính gắn kết chặt chẽ**:
 
-- **Giới hạn:** đặt nền móng logic chặt chẽ ($\varepsilon\text{--}\delta$, cận trên đúng $\sup$) để bước qua ranh giới từ hữu hạn sang vô hạn.
+- **Giới hạn:** xây dựng cơ sở logic chặt chẽ ($\varepsilon\text{--}\delta$, cận trên đúng $\sup$) để bước qua ranh giới từ hữu hạn sang vô hạn.
 - **Đạo hàm:** phóng đại một đối tượng cong tại lân cận mỗi điểm để nắm bắt tốc độ biến thiên tức thời và xấp xỉ tuyến tính tốt nhất.
 - **Tích phân:** cộng dồn vô hạn thành phần vô cùng bé để khôi phục đại lượng toàn cục (diện tích, thể tích, công cơ học, xác suất).
 - **Chuỗi vô hạn:** phân tách và xấp xỉ những hàm số phức tạp bằng các viên gạch đơn giản với sai số kiểm soát được (đa thức Taylor, sóng điều hòa Fourier).
@@ -58,7 +58,7 @@ Thay vì ép người học ghi nhớ bảng công thức tính nhanh hoặc né
 
 **Kiến thức cần có trước:** Đại số và lượng giác trung học phổ thông (bất phương trình, hàm mũ – logarit, lượng giác — được hệ thống lại trọn vẹn tại [Chương 00]({{ site.baseurl }}/contents/vi/chapter00/)). Từ Chương 09 có dùng vector, ma trận và định thức ở mức cơ sở và đều được nhắc lại tại chỗ để bạn tự học độc lập.
 
-| Đối tượng người học | Lộ trình đề xuất | Trọng tâm cốt lõi cần nắm vững |
+| Đối tượng người học | Lộ trình đề xuất | Trọng tâm chính cần nắm vững |
 |---|---|---|
 | **Sinh viên Kỹ thuật, CNTT & Khoa học tự nhiên** | Học tuần tự **Giải tích 1** (Chương 00–08) $\rightarrow$ **Giải tích 2** (Chương 09–15) | Giới hạn, vi tích phân một và nhiều biến, khai triển Taylor, đổi biến tích phân bội và giải tích vector |
 | **Người làm AI, Học máy & Tối ưu hóa** | Chương 02–03 $\rightarrow$ Chương 08 $\rightarrow$ Chương 10–12 $\rightarrow$ Bài `05_06`, `13_06` | Xấp xỉ Taylor bậc hai, gradient, Jacobi/Hessian, [Lan truyền ngược]({{ site.baseurl }}/contents/vi/chapter11/11_05_Lan_truyen_nguoc_la_quy_tac_chuoi/), [Nhân tử Lagrange]({{ site.baseurl }}/contents/vi/chapter12/12_03_Cuc_tri_co_dieu_kien_nhan_tu_Lagrange/), [Bình phương tối thiểu]({{ site.baseurl }}/contents/vi/chapter12/12_04_Binh_phuong_toi_thieu_va_hoi_quy_tuyen_tinh/) |

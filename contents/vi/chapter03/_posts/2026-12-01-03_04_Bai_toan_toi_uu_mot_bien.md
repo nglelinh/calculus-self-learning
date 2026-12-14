@@ -17,7 +17,7 @@ excerpt: "Lập hàm mục tiêu từ đề bài, tìm max và min kể cả ở
 - chuyển một bài toán thực tế thành bài toán tìm max, min của một hàm một biến trên một miền xác định rõ;
 - tìm nghiệm tối ưu và chứng minh được nó là cực trị *toàn cục* (kể cả khi nghiệm nằm ở biên);
 - suy ra định luật khúc xạ Snell từ nguyên lý thời gian ngắn nhất của Fermat;
-- giải bài toán bình phương tối thiểu một tham số — viên gạch đầu tiên của hồi quy tuyến tính.
+- giải bài toán bình phương tối thiểu một tham số — thành phần cơ bản của hồi quy tuyến tính.
 
 </div>
 
@@ -41,7 +41,7 @@ Hầu hết mọi bài toán "tốt nhất", "rẻ nhất", "nhanh nhất" trong
 ![Đồ thị diện tích toàn phần vỏ lon theo bán kính r]({{ site.baseurl }}/img/chapter03/03_04_optimization_can.svg)
 *Diện tích vỏ lon $A(r) = 2\pi r^2 + \frac{660}{r}$ (thể tích $330\text{ ml}$) đạt cực tiểu khi chiều cao bằng đường kính ($h = 2r$).*
 
-Tại sao một hàm một biến lại có điểm tối ưu? Hãy nắm bốn trực giác cốt lõi sau:
+Tại sao một hàm một biến lại có điểm tối ưu? Hãy nắm bốn trực giác chính sau:
 
 1. **Sự đánh đổi (Trade-off):** Trong bài toán lon nước, diện tích vỏ gồm hai phần đối nghịch: diện tích hai đáy $2\pi r^2$ (tăng khi $r$ tăng) và diện tích thân $\frac{2V}{r}$ (giảm khi $r$ tăng). Cực tiểu nằm đúng tại điểm cân bằng giữa hai xu hướng đó.
 2. **Dùng ràng buộc để khử biến:** Đề bài thực tế thường có 2–3 biến ($r$ và $h$), nhưng luôn đi kèm một phương trình ràng buộc (như $\pi r^2 h = 330$). Ràng buộc giúp rút mọi thứ về **một biến duy nhất**.

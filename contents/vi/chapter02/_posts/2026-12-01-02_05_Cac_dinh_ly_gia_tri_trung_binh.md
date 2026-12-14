@@ -14,7 +14,7 @@ excerpt: "Định lý Fermat, Rolle, Lagrange và Cauchy, cùng chứng minh; h�
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- giải thích được cầu nối giữa tốc độ *tức thời* ($f'(c)$) và biến thiên *trung bình* trên cả đoạn ($\frac{f(b)-f(a)}{b-a}$);
+- giải thích được liên kết giữa tốc độ *tức thời* ($f'(c)$) và biến thiên *trung bình* trên cả đoạn ($\frac{f(b)-f(a)}{b-a}$);
 - phát biểu và chứng minh được chuỗi bốn định lý Fermat, Rolle, Lagrange, Cauchy;
 - suy ra được từ dấu của $f'$ tính hằng, tính đơn điệu ngặt và điều kiện Lipschitz của $f$;
 - vận dụng định lý Lagrange để chứng minh các bất đẳng thức kinh điển như $\lvert\sin a - \sin b\rvert \le \lvert a - b\rvert$ và $\dfrac{x}{1+x} < \ln(1+x) < x$.
@@ -29,7 +29,7 @@ Khi nhận giấy phạt, tài xế cãi: *"Cả hai camera chỉ đo thời đi
 
 Câu hỏi đặt ra: **Có khả năng nào xe đi được $15\text{ km}$ trong $9$ phút mà đồng hồ tốc độ suốt chặng đường không bao giờ chỉ $100\text{ km/h}$ không?**
 
-Trực giác nói không — nhưng toán học cần một lời khẳng định chặt chẽ: nếu vị trí $s(t)$ thay đổi liên tục và có vận tốc tức thời ở mọi thời điểm, thì **chắc chắn tồn tại ít nhất một thời điểm $c$ mà vận tốc tức thời $s'(c)$ bằng đúng vận tốc trung bình $100\text{ km/h}$**. Đó là nội dung của **Định lý giá trị trung bình Lagrange** — cầu nối quan trọng nhất giữa *thông tin cục bộ* ($f'$) và *hành vi toàn cục* ($f$).
+Trực giác nói không — nhưng toán học cần một lời khẳng định chặt chẽ: nếu vị trí $s(t)$ thay đổi liên tục và có vận tốc tức thời ở mọi thời điểm, thì **chắc chắn tồn tại ít nhất một thời điểm $c$ mà vận tốc tức thời $s'(c)$ bằng đúng vận tốc trung bình $100\text{ km/h}$**. Đó là nội dung của **Định lý giá trị trung bình Lagrange** — liên kết quan trọng nhất giữa *thông tin cục bộ* ($f'$) và *hành vi toàn cục* ($f$).
 
 ## 2. Trực giác hình học: Đường dây cung và tiếp tuyến song song
 
@@ -134,7 +134,7 @@ Tính trực tiếp được $h(a) = f(b)g(a) - g(b)f(a) = h(b)$. Theo Rolle có
 
 **Điểm cần lưu ý:**
 - Hệ quả 1.1 (*"$f' = 0$ trên khoảng thì $f$ hằng"*) là lý do hai nguyên hàm bất kỳ của cùng một hàm trên một khoảng chỉ khác nhau một hằng số (Chương 4). Lưu ý từ khóa **"trên một khoảng"**: nếu miền xác định bị tách làm hai khoảng rời nhau (như $f(x) = \operatorname{sgn}(x)$ trên $\mathbb{R}\setminus\{0\}$), $f'$ vẫn bằng $0$ khắp nơi nhưng $f$ không hằng trên toàn miền!
-- Định lý Lagrange là trường hợp riêng của Định lý Cauchy khi $g(x) = x$. Còn Định lý Cauchy chính là chìa khóa để chứng minh Quy tắc L'Hôpital ở bài sau.
+- Định lý Lagrange là trường hợp riêng của Định lý Cauchy khi $g(x) = x$. Còn Định lý Cauchy chính là điều quan trọng để chứng minh Quy tắc L'Hôpital ở bài sau.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Tìm $c$ trong định lý Lagrange).** Với $f(x) = x^3$ trên $[0, 2]$: hệ số góc dây cung là $\dfrac{8 - 0}{2 - 0} = 4$. Giải $f'(c) = 3c^2 = 4$ được $c = \dfrac{2}{\sqrt{3}} \approx 1{,}1547 \in (0, 2)$.

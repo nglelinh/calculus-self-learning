@@ -55,7 +55,7 @@ Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng �
 <div class="textbook-example" markdown="1">
 **Thí nghiệm khám phá.** Quan sát bảng tổng hợp các chiến lược biến đổi:
 
-| Dạng tích phân | Ý tưởng cốt lõi | Phép biến đổi / Công thức dùng |
+| Dạng tích phân | Ý chính | Phép biến đổi / Công thức dùng |
 |---|---|---|
 | $\int \sin^{2k+1}x \cos^n x\,dx$ | Giữ lại $1$ thừa số $\sin x\,dx$ làm $du$ | $\sin^2 x = 1-\cos^2 x$, đặt $u = \cos x$ |
 | $\int \sin^{2k}x \cos^{2m}x\,dx$ | Hạ bậc tuyến tính hóa | $\sin^2 x = \tfrac{1-\cos 2x}{2}$, $\cos^2 x = \tfrac{1+\cos 2x}{2}$ |

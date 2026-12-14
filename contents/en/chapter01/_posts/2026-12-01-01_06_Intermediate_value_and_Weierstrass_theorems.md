@@ -28,7 +28,7 @@ The equation $x^3+x-1=0$ has no simple closed-form formula for its root. Yet we 
 
 Similarly, in economics, a firm has a continuous profit function $\Pi(q)$ over its capacity range $q \in [0, q_{\max}]$. How can we be certain that an **absolute maximum** profit output $q^*$ exists before searching for it with derivatives in Chapter 3?
 
-Both existence questions are settled completely by three cornerstone theorems about continuous functions on a closed interval $[a, b]$: the **Intermediate Value Theorem**, the **Weierstrass Theorem**, and **Cantor's Theorem**.
+Both existence questions are settled completely by three basis theorems about continuous functions on a closed interval $[a, b]$: the **Intermediate Value Theorem**, the **Weierstrass Theorem**, and **Cantor's Theorem**.
 
 ## 2. Geometric intuition: Crossing the river without jumping and the safe closed interval
 

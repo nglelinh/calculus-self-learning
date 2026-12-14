@@ -256,7 +256,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Định lý cốt lõi:** Bên trong khoảng hội tụ $(a-R, a+R)$, chuỗi lũy thừa được đạo hàm và tích phân từng số hạng như đa thức; bán kính hội tụ $R$ giữ nguyên (nhưng hai đầu mút có thể đổi).
+- **Định lý chính:** Bên trong khoảng hội tụ $(a-R, a+R)$, chuỗi lũy thừa được đạo hàm và tích phân từng số hạng như đa thức; bán kính hội tụ $R$ giữ nguyên (nhưng hai đầu mút có thể đổi).
 - **Tính duy nhất:** Mọi chuỗi lũy thừa đều là chuỗi Taylor của tổng của nó.
 - **Công cụ sinh khai triển & tổng chuỗi:** Từ chuỗi hình học $\frac{1}{1-x}$, tích phân cho $\ln(1+x)$, $\arctan x$; đạo hàm cho $\sum n x^n = \frac{x}{(1-x)^2}$.
 - **Ứng dụng:** Tính $\pi$, tính $\int e^{-x^2}\,dx$, $\int \frac{\sin x}{x}\,dx$, hàm lỗi $\operatorname{erf}(x)$ và kỳ vọng phân phối hình học.

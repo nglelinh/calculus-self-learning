@@ -79,7 +79,7 @@ Nhân với $\Delta x_i$ rồi cộng theo $i$: tổng Riemann kép sai khác $\
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Chọn đúng thứ tự cứu cả bài toán).** Tính $\iint_{[0,1]^2}xe^{xy}\,dA$.
+**Ví dụ 3 (Chọn thứ tự cứu cả bài toán).** Tính $\iint_{[0,1]^2}xe^{xy}\,dA$.
 - Lấy theo $y$ trước: $\int_0^1\big[e^{xy}\big]_{y=0}^{1}dx=\int_0^1(e^x-1)\,dx=e-2$ (chỉ $2$ dòng!).
 - Nếu lấy theo $x$ trước: phải tích phân từng phần theo $x$, rồi sinh ra $\int \frac{e^y}{y}\,dy$ — hàm không có nguyên hàm sơ cấp!
 </div>

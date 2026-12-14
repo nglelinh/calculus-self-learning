@@ -14,14 +14,14 @@ excerpt: "Toạ độ cực và đường cong cực (đường tròn, cardioid,
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- chuyển đổi chính xác giữa toạ độ Descartes và toạ độ cực (kể cả chọn đúng góc phần tư);
+- chuyển đổi chính xác giữa toạ độ Descartes và toạ độ cực (kể cả chọn góc phần tư);
 - vẽ phác các đường cong cực quen thuộc (đường tròn, cardioid, hoa hồng, xoắn ốc);
 - chứng minh và tính diện tích miền giới hạn bởi đường cong cực bằng $\tfrac12\int r^2\,d\theta$;
 - chuyển đổi giữa toạ độ Descartes, trụ và cầu, nhận dạng mặt cơ bản trong mỗi hệ và tính khoảng cách trên mặt cầu Trái Đất.
 
 </div>
 
-## 1. Bài toán mở đầu: Chọn đúng hệ lưới cho bài toán
+## 1. Bài toán mở đầu: Chọn hệ lưới cho bài toán
 
 Một trạm radar hàng hải quét thấy một con tàu cách trạm $12\text{ km}$ ở góc phương vị $120^\circ$; một chiếc máy bay bay ở độ cao $10\text{ km}$ quanh sân bay theo quỹ đạo tròn bán kính $5\text{ km}$; và một vệ tinh GPS xác định vị trí trên Trái Đất bằng vĩ độ, kinh độ và bán kính $R = 6371\text{ km}$.
 
@@ -41,7 +41,7 @@ $$x = r\cos\theta, \quad y = r\sin\theta; \qquad r^2 = x^2 + y^2, \quad \tan\the
 </div>
 
 **Lưu ý quan trọng khi đổi từ $(x,y)$ sang $(r,\theta)$:**
-- Công thức $\theta = \arctan(y/x)$ chỉ trả về góc trong $(-\tfrac{\pi}{2}, \tfrac{\pi}{2})$ (góc phần tư I và IV), nên bạn **phải kiểm tra dấu của $x, y$** để chọn đúng góc phần tư (trong lập trình, hàm `atan2(y, x)` tự động làm việc này).
+- Công thức $\theta = \arctan(y/x)$ chỉ trả về góc trong $(-\tfrac{\pi}{2}, \tfrac{\pi}{2})$ (góc phần tư I và IV), nên bạn **phải kiểm tra dấu của $x, y$** để chọn góc phần tư (trong lập trình, hàm `atan2(y, x)` tự động làm việc này).
 - Khác với Descartes, toạ độ cực **không duy nhất**: cùng một điểm có thể viết là $(r, \theta)$, $(r, \theta + 2\pi k)$, hoặc $(-r, \theta + \pi)$ (nếu cho phép $r < 0$: quay tới tia $\theta + \pi$ rồi lùi ngược lại $r$ đơn vị).
 
 <div class="textbook-example" markdown="1">

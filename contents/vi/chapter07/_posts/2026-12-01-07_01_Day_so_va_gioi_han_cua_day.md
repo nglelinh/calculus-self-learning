@@ -15,7 +15,7 @@ excerpt: "Định nghĩa giới hạn của dãy, các quy tắc tính, định 
 **Mục tiêu.** Sau bài này bạn có thể:
 
 - giải thích trực giác $\varepsilon$–$N$ của giới hạn dãy và áp dụng định nghĩa cho các ví dụ đơn giản;
-- tính giới hạn dãy bằng các quy tắc đại số, nguyên lý kẹp và cầu nối giới hạn hàm số;
+- tính giới hạn dãy bằng các quy tắc đại số, nguyên lý kẹp và liên kết giới hạn hàm số;
 - dùng định lý dãy đơn điệu bị chặn để chứng minh dãy truy hồi hội tụ trước khi giải phương trình điểm bất động;
 - phân tích điều kiện hội tụ của lãi kép, quả bóng nảy và thuật toán gradient descent trên hàm bậc hai.
 
@@ -104,10 +104,10 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 Ta có $\left\lvert\dfrac{n+1}{2n-1}-\dfrac{1}{2}\right\rvert=\dfrac{3}{2(2n-1)}$. Muốn biểu thức này nhỏ hơn $\varepsilon$ chỉ cần $2n-1>\dfrac{3}{2\varepsilon}$, nên chọn $N=\dfrac{3}{4\varepsilon}+\dfrac{1}{2}$. Khi $n>N$, bất đẳng thức $\lvert a_n - \tfrac{1}{2}\rvert < \varepsilon$ luôn đúng.
 </div>
 
-Các quy tắc tính giới hạn tổng, hiệu, tích, thương và nguyên lý kẹp (bài 01_03, 01_04) đều đúng cho dãy với cùng cách chứng minh. Thêm một cầu nối rất tiện lợi với giải tích hàm liên tục:
+Các quy tắc tính giới hạn tổng, hiệu, tích, thương và nguyên lý kẹp (bài 01_03, 01_04) đều đúng cho dãy với cùng cách chứng minh. Thêm một liên kết rất tiện lợi với giải tích hàm liên tục:
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1 (Cầu nối với giới hạn hàm số).** Nếu $\lim_{x\to\infty}f(x)=L$ và $a_n=f(n)$ thì $a_n\to L$. Ngoài ra, nếu $a_n\to L$ và hàm $g$ liên tục tại $L$ thì $g(a_n)\to g(L)$.
+**Định lý 1 (Liên kết với giới hạn hàm số).** Nếu $\lim_{x\to\infty}f(x)=L$ và $a_n=f(n)$ thì $a_n\to L$. Ngoài ra, nếu $a_n\to L$ và hàm $g$ liên tục tại $L$ thì $g(a_n)\to g(L)$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -269,7 +269,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Bản chất giới hạn ($a_n\to L$):** Với mọi ống dung sai $\varepsilon > 0$ quanh $L$, chỉ có hữu hạn số hạng đầu nằm ngoài ống; toàn bộ phần đuôi từ chỉ số $N$ trở đi nằm gọn trong $(L-\varepsilon, L+\varepsilon)$.
-- **Công cụ tính:** Các quy tắc đại số, nguyên lý kẹp và cầu nối hàm liên tục ($f(x)\to L \implies f(n)\to L$). Các giới hạn chuẩn: $r^n\to 0$ ($\lvert r\rvert<1$), $\ln n/n\to 0$, $n^{1/n}\to 1$, $(1+r/n)^n\to e^r$.
+- **Công cụ tính:** Các quy tắc đại số, nguyên lý kẹp và liên kết hàm liên tục ($f(x)\to L \implies f(n)\to L$). Các giới hạn chuẩn: $r^n\to 0$ ($\lvert r\rvert<1$), $\ln n/n\to 0$, $n^{1/n}\to 1$, $(1+r/n)^n\to e^r$.
 - **Dãy truy hồi:** Dãy đơn điệu bị chặn luôn hội tụ (nhờ tính đầy đủ của $\mathbb{R}$). Luôn **chứng minh hội tụ trước**, rồi mới giải phương trình điểm bất động $L=g(L)$.
 - **Ứng dụng:** Lãi kép liên tục ($e^r$) và điều kiện ổn định $0<\eta<2/a$ của gradient descent trên hàm bậc hai.
 </div>

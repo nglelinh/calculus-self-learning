@@ -88,7 +88,7 @@ $$\int_\Omega d(d\omega) = \int_{\partial\Omega} d\omega = \int_{\partial\partia
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Một phép tính, hai góc nhìn).** Thông lượng của $\operatorname{curl}F$ ra khỏi mặt cầu: theo Gauss bằng $\iiint \operatorname{div}(\operatorname{curl}F)\,dV=0$ ($d^2=0$); theo Stokes bằng tích phân trên biên của mặt cầu, mà biên rỗng nên bằng $0$ ($\partial^2=\varnothing$).
+**Ví dụ 3 (Một phép tính, hai cách nhìn).** Thông lượng của $\operatorname{curl}F$ ra khỏi mặt cầu: theo Gauss bằng $\iiint \operatorname{div}(\operatorname{curl}F)\,dV=0$ ($d^2=0$); theo Stokes bằng tích phân trên biên của mặt cầu, mà biên rỗng nên bằng $0$ ($\partial^2=\varnothing$).
 </div>
 
 ## 5. Ứng dụng đỉnh cao: Bốn phương trình Maxwell và Ánh sáng
@@ -166,7 +166,7 @@ với tốc độ truyền sóng $c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \appr
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Hãy nhìn lại toàn bộ hành trình từ Chương 0 đến Chương 15: từ khái niệm xấp xỉ tuyến tính ($f(a+h)\approx f(a)+f'(a)h$, mặt phẳng tiếp xúc, ma trận Jacobi) đến tư tưởng chia nhỏ – cộng lại (tổng Riemann, tích phân bội, tích phân đường/mặt) và kết thúc ở $\int_{\partial\Omega}\omega = \int_\Omega d\omega$. Theo bạn, cầu nối quan trọng nhất nối *phép tính vi phân* và *phép tính tích phân* qua mọi số chiều là gì?
+8. Hãy nhìn lại toàn bộ hành trình từ Chương 0 đến Chương 15: từ khái niệm xấp xỉ tuyến tính ($f(a+h)\approx f(a)+f'(a)h$, mặt phẳng tiếp xúc, ma trận Jacobi) đến tư tưởng chia nhỏ – cộng lại (tổng Riemann, tích phân bội, tích phân đường/mặt) và kết thúc ở $\int_{\partial\Omega}\omega = \int_\Omega d\omega$. Theo bạn, liên kết quan trọng nhất nối *phép tính vi phân* và *phép tính tích phân* qua mọi số chiều là gì?
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

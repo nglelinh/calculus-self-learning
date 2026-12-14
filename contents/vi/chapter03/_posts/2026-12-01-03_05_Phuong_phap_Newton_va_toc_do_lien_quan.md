@@ -184,7 +184,7 @@ $$\frac{dh}{dt} = \frac{4 \cdot 2}{9\pi} = \frac{8}{9\pi} \approx 0{,}283\text{ 
 
 ## 6. Ứng dụng
 
-Phương pháp Newton và đạo hàm theo thời gian là cầu nối trực tiếp sang tối ưu hóa số và phân tích động lực kinh tế.
+Phương pháp Newton và đạo hàm theo thời gian là liên kết trực tiếp sang tối ưu hóa số và phân tích động lực kinh tế.
 
 ### Nhóm A – Học máy: Bước Newton trong tối ưu hóa
 

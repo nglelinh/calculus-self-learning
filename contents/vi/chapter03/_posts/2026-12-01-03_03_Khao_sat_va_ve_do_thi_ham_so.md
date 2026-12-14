@@ -30,7 +30,7 @@ Phần mềm vẽ đồ thị rất mạnh, nhưng nó chỉ vẽ trong đúng k
 | $[-100, 100] \times [-100, 100]$ | Trông giống hệt hai tia thẳng dính nhau | Hoàn toàn không thấy cực đại $(0,0)$, cực tiểu $(2,4)$ và khe tiệm cận đứng $x=1$ |
 | $[0{,}9;\ 1{,}1] \times [-50, 50]$ | Trông như hai cột dựng đứng sát nhau | Không thấy tiệm cận xiên $y = x + 1$ và hai điểm cực trị |
 
-**Câu hỏi:** Nếu máy tính có thể bị "mù" trước cấu trúc đồ thị khi chọn sai tỷ lệ, làm thế nào để ta biết trước mọi điểm đặc biệt (tiệm cận, đỉnh, đáy, điểm uốn) để chọn đúng khung nhìn — hoặc tự tay vẽ chính xác dáng đồ thị?
+**Câu hỏi:** Nếu máy tính có thể bị "mù" trước cấu trúc đồ thị khi chọn sai tỷ lệ, làm thế nào để ta biết trước mọi điểm đặc biệt (tiệm cận, đỉnh, đáy, điểm uốn) để chọn khung nhìn — hoặc tự tay vẽ chính xác dáng đồ thị?
 
 Câu trả lời là **khảo sát hàm số**: dùng giới hạn, $f'$ và $f''$ để dựng "bộ khung xương" hoàn chỉnh của đồ thị trước khi đặt bút vẽ.
 

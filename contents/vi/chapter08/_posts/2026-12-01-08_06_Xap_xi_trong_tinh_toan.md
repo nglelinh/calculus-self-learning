@@ -14,7 +14,7 @@ excerpt: "Máy tính tính exp và sin ra sao: thu gọn khoảng, đa thức, s
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- giải thích $3$ bước cốt lõi mà một thư viện số dùng để tính $e^x$, $\sin x$ chính xác đến $16$ chữ số;
+- giải thích $3$ bước chính mà một thư viện số dùng để tính $e^x$, $\sin x$ chính xác đến $16$ chữ số;
 - tối ưu hóa việc tính đa thức bằng sơ đồ Horner;
 - phân biệt sai số chặt cụt (do cắt chuỗi Taylor) và sai số làm tròn (do số dấu phẩy động IEEE 754);
 - tìm bước chia $h$ tối ưu cho đạo hàm số và nhận diện, khắc phục hiện tượng triệt tiêu thảm họa.

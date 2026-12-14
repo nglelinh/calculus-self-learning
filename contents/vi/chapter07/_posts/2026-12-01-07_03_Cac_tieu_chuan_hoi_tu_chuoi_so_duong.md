@@ -18,7 +18,7 @@ excerpt: "Tiêu chuẩn so sánh, so sánh giới hạn, tích phân, d'Alembert
 - dùng tiêu chuẩn tích phân để chứng minh chuỗi $p$ hội tụ khi và chỉ khi $p>1$, đồng thời chặn sai số phần dư $R_N$;
 - dùng tiêu chuẩn so sánh và so sánh giới hạn với hai "thước đo chuẩn" là chuỗi $p$ và chuỗi hình học;
 - dùng tiêu chuẩn d'Alembert (tỉ số) và Cauchy (căn) cho chuỗi chứa giai thừa hoặc lũy thừa bậc $n$, và hiểu rõ khi nào chúng bất phân ($\rho=1$);
-- chọn đúng tiêu chuẩn cho từng dạng số hạng và áp dụng vào điều kiện Robbins–Monro trong học máy.
+- chọn tiêu chuẩn cho từng dạng số hạng và áp dụng vào điều kiện Robbins–Monro trong học máy.
 
 </div>
 

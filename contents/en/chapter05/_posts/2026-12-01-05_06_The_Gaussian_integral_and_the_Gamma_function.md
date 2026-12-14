@@ -150,7 +150,7 @@ For $n=10$, the formula gives $3\,598\,696$ compared with the exact value $10!=3
 
 ## 6. Applications
 
-The Gamma function and the Gaussian integral are two computational pillars of modern probability, statistics, machine learning, and statistical physics.
+The Gamma function and the Gaussian integral are two computational main parts of modern probability, statistics, machine learning, and statistical physics.
 
 ### Group A – Probability, Statistics, and Machine Learning
 

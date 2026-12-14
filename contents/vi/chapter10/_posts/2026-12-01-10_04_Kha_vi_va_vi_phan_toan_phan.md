@@ -45,7 +45,7 @@ Trong giải tích một biến, hàm khả vi là hàm mà khi phóng to đồ 
 
 {% include reel.html src="calc-1004-differentiability-total-diff.mp4" caption="Phân biệt tồn tại đạo hàm riêng và tính khả vi, phóng to tại điểm khả vi để thấy mặt phẳng tiếp xúc, điều kiện đủ C¹ và ứng dụng vi phân toàn phần tính lan truyền sai số (video có lời, khoảng 3 phút 5 giây)." %}
 
-## 3. Định nghĩa và các định lý cốt lõi
+## 3. Định nghĩa và các định lý chính
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa.** $f$ **khả vi** tại $(a,b)$ nếu tồn tại các số $A$, $B$ sao cho

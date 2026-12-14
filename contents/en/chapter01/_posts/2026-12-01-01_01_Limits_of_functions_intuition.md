@@ -58,7 +58,7 @@ Before introducing formal notation, picture the graph of $y = f(x)$ as a road on
 
 Imagine walking along the graph from both the left ($x < a$) and the right ($x > a$) toward the horizontal position $x = a$. The limit $\lim_{x\to a} f(x) = L$ answers a single question: **"As you step arbitrarily close to $x = a$, what height $y$ are you heading toward?"**
 
-The key insight of this intuition is: **the answer does not depend on whether the road at the exact point $x = a$ has a hole punched in it, or has been lifted to a different height.** As long as points immediately on both sides of $a$ converge to the same height $L$, the limit is still $L$.
+The main idea of this intuition is: **the answer does not depend on whether the road at the exact point $x = a$ has a hole punched in it, or has been lifted to a different height.** As long as points immediately on both sides of $a$ converge to the same height $L$, the limit is still $L$.
 
 <div class="textbook-definition" markdown="1">
 **Definition 1 (Limit, intuitive form).** Let $f$ be defined near $a$ (possibly except at $a$ itself). We write

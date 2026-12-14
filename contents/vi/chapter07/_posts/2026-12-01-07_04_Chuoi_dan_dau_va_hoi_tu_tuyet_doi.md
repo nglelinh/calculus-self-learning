@@ -29,7 +29,7 @@ $$1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \cdots$$
 
 Các số hạng không còn cùng dấu dương nữa, mà **đan dấu** cộng rồi trừ liên tiếp. Nhiều khai triển hàm số quan trọng trong giải tích và tính toán số (như $e^{-1}$, $\sin x$, $\arctan x$) cũng có dạng đan dấu như vậy.
 
-Hai câu hỏi cốt lõi đặt ra:
+Hai câu hỏi chính đặt ra:
 1. Liệu sự bù trừ giữa số hạng dương và âm có đủ giúp chuỗi điều hoà đan dấu hội tụ về một giá trị hữu hạn không?
 2. Nếu một chuỗi chỉ hội tụ nhờ "cân bằng cộng–trừ" chứ không hội tụ khi lấy trị tuyệt đối, nó khác gì với chuỗi hội tụ tuyệt đối?
 

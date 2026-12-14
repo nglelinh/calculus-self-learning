@@ -168,7 +168,7 @@ Như ở Ví dụ 3: từ gia tốc $\to$ vận tốc $\to$ vị trí, mỗi bư
 ### Nhóm B – Kinh tế & Học máy
 
 - **Kinh tế (Từ doanh thu biên đến hàm cầu):** Doanh thu biên của một sản phẩm là $R\'(q)=100-0.4q$ (nghìn đồng), với $R(0)=0$. Lấy nguyên hàm được doanh thu $R(q)=100q-0.2q^2$, từ đó suy ra giá bán tương ứng $p=\dfrac{R(q)}{q}=100-0.2q$: tích phân doanh thu biên cho lại đúng hàm cầu.
-- **Học máy (Softplus là nguyên hàm của Sigmoid):** Hàm sigmoid $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ đóng vai trò cốt lõi trong phân loại nhị phân. Vì $\bigl(\ln(1+e^x)\bigr)\'=\dfrac{e^x}{1+e^x}$, ta có:
+- **Học máy (Softplus là nguyên hàm của Sigmoid):** Hàm sigmoid $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ đóng vai trò quan trọng trong phân loại nhị phân. Vì $\bigl(\ln(1+e^x)\bigr)\'=\dfrac{e^x}{1+e^x}$, ta có:
 
   $$\int\sigma(x)\,dx=\ln(1+e^x)+C .$$
 

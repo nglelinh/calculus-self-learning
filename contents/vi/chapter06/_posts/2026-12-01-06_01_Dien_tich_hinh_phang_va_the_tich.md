@@ -42,7 +42,7 @@ Khi nắm vững tư duy "phần tử nhỏ" này, bạn không cần học thu�
 ![Diện tích miền phẳng giữa y = x và y = x^2]({{ site.baseurl }}/img/chapter06/06_01_area_volume_solids.svg)
 *Miền phẳng kẹp giữa $y = x$ và $y = x^2$ trên $[0, 1]$ có diện tích bằng $\int_0^1 (x - x^2)\,dx = \frac{1}{6}$.*
 
-Trước khi viết các định nghĩa chính thức, hãy hình dung bốn bức tranh hình học cốt lõi:
+Trước khi viết các định nghĩa chính thức, hãy hình dung bốn bức tranh hình học chính:
 
 1. **Diện tích phẳng (cắt theo dải dọc hoặc dải ngang):** Giữa hai đường $y = f(x)$ (trên) và $y = g(x)$ (dưới), một dải thẳng đứng rất hẹp tại $x$ gần như là một hình chữ nhật có chiều cao $f(x) - g(x)$ và bề rộng $dx$. Nếu hai đường cong dễ viết theo $y$ ($x = u(y)$ bên phải, $x = v(y)$ bên trái), ta xoay $90^\circ$ và cắt thành các dải nằm ngang có chiều dài $u(y) - v(y)$, bề rộng $dy$.
 2. **Thể tích theo lát cắt (nguyên lý Cavalieri):** Cắt một ổ bánh mì thành hàng trăm lát mỏng vuông góc với trục $x$. Lát ở vị trí $x$ có mặt cắt diện tích $A(x)$ và độ dày $dx$, nên thể tích gần như một lăng trụ mỏng $A(x)\,dx$.
@@ -169,7 +169,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 ## 6. Ứng dụng
 
-Từ kỹ thuật thiết kế công nghiệp đến kinh tế học và học máy, tích phân diện tích và thể tích xuất hiện dưới hai góc nhìn bổ trợ nhau:
+Từ kỹ thuật thiết kế công nghiệp đến kinh tế học và học máy, tích phân diện tích và thể tích xuất hiện dưới hai cách nhìn bổ trợ nhau:
 
 ### Nhóm A – Kỹ thuật và Thiết kế vật lý
 

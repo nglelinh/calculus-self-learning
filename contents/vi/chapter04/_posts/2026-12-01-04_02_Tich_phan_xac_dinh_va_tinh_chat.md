@@ -65,7 +65,7 @@ Hãy so sánh ba hàm số sau trên đoạn $[0, 1]$ khi $\lVert P\rVert \to 0$
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
 1. Vì sao thay đổi giá trị của một hàm số tại hữu hạn điểm (như hàm $g(x)$) không làm thay đổi tích phân của nó?
-2. Điểm khác biệt cốt lõi nào khiến hàm Dirichlet $D(x)$ không thể có giới hạn chung, dù nó bị chặn ($0 \le D(x) \le 1$)?
+2. Điểm khác biệt chính nào khiến hàm Dirichlet $D(x)$ không thể có giới hạn chung, dù nó bị chặn ($0 \le D(x) \le 1$)?
 3. Không cần tính tổng Riemann, hãy đoán xem $\int_{-2}^2 (x^3 + 5)\,dx$ bằng bao nhiêu dựa trên trực giác đối xứng?
 
 <details markdown="1">
@@ -284,6 +284,6 @@ bằng cách xét $P(t)=\displaystyle\int_a^b \big(f(x)+t\,g(x)\big)^2\,dx \ge 0
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Định nghĩa chuẩn xác:** $\int_a^b f(x)\,dx = \lim_{\lVert P\rVert\to 0}\sum f(\xi_i)\Delta x_i$, độc lập với cách chia và cách chọn điểm mẫu khi bước chia lớn nhất tiến về $0$.
 - **Điều kiện khả tích:** Hàm liên tục, hàm đơn điệu, hàm bị chặn có hữu hạn điểm gián đoạn đều khả tích. Hàm Dirichlet bị chặn nhưng gián đoạn dày đặc nên không khả tích Riemann.
-- **Bộ tính chất cốt lõi:** Tuyến tính, cộng khoảng, so sánh, chặn $m(b-a)\le\int_a^b f\le M(b-a)$, $\left\lvert\int_a^b f\right\rvert\le\int_a^b\lvert f\rvert$, và tính đối xứng chẵn/lẻ trên $[-a, a]$.
+- **Bộ tính chất chính:** Tuyến tính, cộng khoảng, so sánh, chặn $m(b-a)\le\int_a^b f\le M(b-a)$, $\left\lvert\int_a^b f\right\rvert\le\int_a^b\lvert f\rvert$, và tính đối xứng chẵn/lẻ trên $[-a, a]$.
 - **Phân biệt thực tế:** Tích phân của vận tốc $v(t)$ là độ dời (có dấu); tích phân của tốc độ $\lvert v(t)\rvert$ là quãng đường đi được.
 </div>

@@ -109,7 +109,7 @@ Một vòm cycloid ($0 \le t \le 2\pi$, nơi $\sin\tfrac{t}{2} \ge 0$) có độ
 
 $$s(t) = \int_a^t \lVert\mathbf{r}'(u)\rVert\,du.$$
 
-Vì $s'(t) = \lVert\mathbf{r}'(t)\rVert > 0$ (khi đường cong trơn), hàm $s(t)$ đồng biến và khả nghịch: ta có thể viết ngược $t = t(s)$ để biểu diễn đường cong theo biến mới $s$. Khi đó, theo quy tắc dây chuyền, $\left\lVert\dfrac{d\mathbf{r}}{ds}\right\rVert = \dfrac{\lVert\mathbf{r}'(t)\rVert}{s'(t)} = 1$: chất điểm đi với **tốc độ đơn vị** ($1$ đơn vị dài mỗi giây). Chẳng hạn với đường xoắn ở Ví dụ 3, $s = \sqrt{2}\,t \implies t = \dfrac{s}{\sqrt{2}}$, nên $\mathbf{r}(s) = \left(\cos\tfrac{s}{\sqrt{2}}, \sin\tfrac{s}{\sqrt{2}}, \tfrac{s}{\sqrt{2}}\right)$. Tham số $s$ này là chìa khóa để định nghĩa độ cong ở bài 09_06.
+Vì $s'(t) = \lVert\mathbf{r}'(t)\rVert > 0$ (khi đường cong trơn), hàm $s(t)$ đồng biến và khả nghịch: ta có thể viết ngược $t = t(s)$ để biểu diễn đường cong theo biến mới $s$. Khi đó, theo quy tắc dây chuyền, $\left\lVert\dfrac{d\mathbf{r}}{ds}\right\rVert = \dfrac{\lVert\mathbf{r}'(t)\rVert}{s'(t)} = 1$: chất điểm đi với **tốc độ đơn vị** ($1$ đơn vị dài mỗi giây). Chẳng hạn với đường xoắn ở Ví dụ 3, $s = \sqrt{2}\,t \implies t = \dfrac{s}{\sqrt{2}}$, nên $\mathbf{r}(s) = \left(\cos\tfrac{s}{\sqrt{2}}, \sin\tfrac{s}{\sqrt{2}}, \tfrac{s}{\sqrt{2}}\right)$. Tham số $s$ này là điều quan trọng để định nghĩa độ cong ở bài 09_06.
 
 ## 4. Thí nghiệm hình học và khám phá
 
