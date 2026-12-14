@@ -31,7 +31,7 @@ hoặc hàm mất mát của một mạng nơ-ron gồm hàng triệu phép toá
 
 Giải pháp của giải tích là chiến lược **"chia để trị"**:
 1. Ghi nhớ đạo hàm của một nhóm nhỏ các **thành phần cơ bản** ($x^n$, $\sin x$, $\cos x$, $e^x$).
-2. Xây dựng **bốn quy tắc ghép nối** (tổng, tích, thương, hàm hợp) để tự động suy ra đạo hàm của mọi hàm phức tạp tạo thành từ các viên gạch đó.
+2. Xây dựng **bốn quy tắc ghép nối** (tổng, tích, thương, hàm hợp) để tự động suy ra đạo hàm của mọi hàm phức tạp tạo thành từ các hàm cơ bản đó.
 
 Đó cũng chính là cách các thư viện vi phân tự động (như PyTorch hay JAX) vận hành.
 
@@ -278,7 +278,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Bốn quy tắc ghép nối:** $(fg)' = f'g + fg'$, $\left(\dfrac{f}{g}\right)' = \dfrac{f'g - fg'}{g^2}$, và quy tắc hàm hợp $(f\circ g)' = f'(g)\,g'$.
-- **Gốc rễ các viên gạch:** $(\sin x)' = \cos x$ và $(e^x)' = e^x$ đến trực tiếp từ các giới hạn cơ bản $\tfrac{\sin h}{h} \to 1$ và $\tfrac{e^h - 1}{h} \to 1$.
+- **Đạo hàm của các hàm cơ bản:** $(\sin x)' = \cos x$ và $(e^x)' = e^x$ đến trực tiếp từ các giới hạn cơ bản $\tfrac{\sin h}{h} \to 1$ và $\tfrac{e^h - 1}{h} \to 1$.
 - **Chiến lược bóc lớp:** Đạo hàm hàm phức tạp bằng cách tách từ lớp ngoài vào lớp trong, dùng bảng đạo hàm cho từng lớp rồi nhân lại.
 - **Ứng dụng học máy:** $\sigma' = \sigma(1 - \sigma)$; thuật toán lan truyền ngược chính là quy tắc hàm hợp áp dụng có hệ thống.
 </div>

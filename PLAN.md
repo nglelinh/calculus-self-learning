@@ -354,7 +354,7 @@ Lưu ý khi chuyển: trang `taylor_series.html` và `fourier_series_vs_transfor
 
 | Khoá | Liên kết |
 |---|---|
-| Tối ưu (`Optimization/convex-optimization-for-all.github.io`) | Chương 3 (cực trị một biến, Newton), 8 (Taylor bậc hai), 10–12 (gradient, Hessian, Lagrange) là nền cho toàn bộ khoá. Bài 12_03 là chuyển sang KKT. |
+| Tối ưu (`Optimization/convex-optimization-for-all.github.io`) | Chương 3 (cực trị một biến, Newton), 8 (Taylor bậc hai), 10–12 (gradient, Hessian, Lagrange) là nền cho toàn bộ khoá. Bài 12_03 là bước chuyển sang KKT. |
 | Phương trình vi phân (`differential-equation-self-learning`) | Chương 4–5 (tích phân, từng phần, suy rộng cho biến đổi Laplace), 7–8 (nghiệm chuỗi, Fourier), 10, 14, 15 (đạo hàm riêng, Green, Gauss cho các phương trình nhiệt, sóng, Laplace). Khoá này giả định học viên đã biết giải tích. |
 | Xác suất và thống kê (`probability-and-statistics-self-learning`) | Chương 4–6 (hàm mật độ, kỳ vọng), 7 (chuỗi hình học), 13 (phân phối đồng thời, chuẩn hoá Gauss). |
 | Đại số tuyến tính (`linear-algebra-self-learning`, đang lập kế hoạch) | Chương 9 (vectơ, định thức), 11 (Jacobian, Hessian), 12 (trị riêng, bình phương tối thiểu), 13 (Jacobian là định thức). Nên học song song từ chương 9. |

@@ -14,7 +14,7 @@ Thước thẳng chỉ đo được đoạn thẳng; đại số sơ cấp chỉ
 - **Giới hạn:** xây dựng cơ sở logic chặt chẽ ($\varepsilon\text{--}\delta$, cận trên đúng $\sup$) để bước qua ranh giới từ hữu hạn sang vô hạn.
 - **Đạo hàm:** phóng đại một đối tượng cong tại lân cận mỗi điểm để nắm bắt tốc độ biến thiên tức thời và xấp xỉ tuyến tính tốt nhất.
 - **Tích phân:** cộng dồn vô hạn thành phần vô cùng bé để khôi phục đại lượng toàn cục (diện tích, thể tích, công cơ học, xác suất).
-- **Chuỗi vô hạn:** phân tách và xấp xỉ những hàm số phức tạp bằng các viên gạch đơn giản với sai số kiểm soát được (đa thức Taylor, sóng điều hòa Fourier).
+- **Chuỗi vô hạn:** phân tách và xấp xỉ những hàm số phức tạp bằng các hàm đơn giản với sai số kiểm soát được (đa thức Taylor, sóng điều hòa Fourier).
 - **Giải tích nhiều biến và giải tích vector:** mở rộng đồng thời phép vi phân và tích phân lên không gian $\mathbb{R}^n$, mặt cong và trường vector (gradient, ma trận Jacobi, Hessian, thông lượng và độ xoáy).
 
 <div class="content-box insight-box textbook-block" markdown="1">

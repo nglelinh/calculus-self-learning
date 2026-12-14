@@ -44,7 +44,7 @@ Khi học đại số phổ thông, ta quen với phép **quy đồng mẫu số
 
 $$\frac{1}{P} + \frac{1}{M - P} = \frac{(M - P) + P}{P(M - P)} = \frac{M}{P(M - P)}.$$
 
-Để tính tích phân, ta đi theo **chiều ngược lại**: phân rã phân thức có mẫu bậc cao thành tổng các "viên gạch nguyên tử" (phân thức đơn giản) mà mỗi viên gạch chỉ chứa *một* nhân tử ở mẫu:
+Để tính tích phân, ta đi theo **chiều ngược lại**: phân rã phân thức có mẫu bậc cao thành tổng các phân thức đơn giản mà mỗi phân thức chỉ chứa *một* nhân tử ở mẫu:
 - Nếu mẫu là $(x-a)$, nguyên hàm ra $\ln\lvert x-a\rvert$.
 - Nếu mẫu là $(x-a)^k$ ($k \ge 2$), nguyên hàm ra lũy thừa $-\dfrac{1}{(k-1)(x-a)^{k-1}}$.
 - Nếu mẫu là tam thức bậc hai vô nghiệm $x^2 + px + q$, tách tử theo đạo hàm của mẫu sẽ ra $\ln(x^2+px+q)$ và $\arctan$.
