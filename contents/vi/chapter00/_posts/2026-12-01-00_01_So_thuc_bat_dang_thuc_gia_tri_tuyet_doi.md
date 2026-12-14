@@ -311,7 +311,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Khoảng cách trên trục số:** $\lvert x-a\rvert$ là khoảng cách giữa $x$ và $a$; $\lvert x-a\rvert<r\iff a-r<x<a+r$.
-- **Bất đẳng thức tam giác:** $\lvert a+b\rvert\le\lvert a\rvert+\lvert b\rvert$ (và $\lvert x-z\rvert\le\lvert x-y\rvert+\lvert y-z\rvert$) là công cụ ước lượng sai số phần chính của cả khóa học.
+- **Bất đẳng thức tam giác:** $\lvert a+b\rvert\le\lvert a\rvert+\lvert b\rvert$ (và $\lvert x-z\rvert\le\lvert x-y\rvert+\lvert y-z\rvert$) là công cụ ước lượng sai số chính của cả khóa học.
 - **Giải bất phương trình trị tuyệt đối:** chia trục số tại các điểm làm biểu thức trong trị tuyệt đối bằng $0$ để khử dấu trên từng khoảng.
 - **Tính đầy đủ của $\mathbb{R}$:** $\sup A$ là cận trên nhỏ nhất (không nhất thiết thuộc $A$), kiểm tra bằng tiêu chuẩn $\varepsilon$, bảo đảm mọi tập bị chặn trên khác rỗng đều có cận trên đúng.
 </div>

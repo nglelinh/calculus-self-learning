@@ -84,7 +84,7 @@ Mà tích phân của đa thức thì luôn tính được **chính xác** bằn
 
 $$\int_a^b f(x)\,dx \approx \int_a^b P_k(x)\,dx.$$
 
-Đây là tư tưởng phần chính của mọi quy tắc cầu phương cổ điển: **thay đối tượng phức tạp $f(x)$ bằng đa thức đơn giản $P_k(x)$ rồi lấy tích phân chính xác của $P_k(x)$**.
+Đây là tư tưởng chính của mọi quy tắc cầu phương cổ điển: **thay đối tượng phức tạp $f(x)$ bằng đa thức đơn giản $P_k(x)$ rồi lấy tích phân chính xác của $P_k(x)$**.
 
 | Phương pháp | Tư tưởng xấp xỉ trên mỗi mảnh | Bậc đa thức nội suy |
 |---|---|---|
