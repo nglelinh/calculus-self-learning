@@ -148,3 +148,7 @@ Moving the derivative inside: $\iiint_E\big(\rho_t+\operatorname{div}(\rho v)\bi
 - Gauss's law: the electric flux through every closed surface enclosing a charge is $q/\varepsilon_0$.
 - Conservation plus the divergence theorem gives the continuity and heat equations.
 </div>
+
+## Reference videos
+
+- [The Gauss divergence theorem: the bridge between surface integrals and volume integrals](https://www.facebook.com/reel/1447081510017006/){:target="_blank" rel="noopener"} — Facebook reel. A visual explanation of why the total flux of a vector field out of a closed surface equals the triple integral of the divergence over the solid inside: the sources inside add up to exactly what leaks out through the boundary.
