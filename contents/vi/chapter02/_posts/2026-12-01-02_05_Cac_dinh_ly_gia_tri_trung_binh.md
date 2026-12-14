@@ -134,7 +134,7 @@ Tính trực tiếp được $h(a) = f(b)g(a) - g(b)f(a) = h(b)$. Theo Rolle có
 
 **Điểm cần lưu ý:**
 - Hệ quả 1.1 (*"$f' = 0$ trên khoảng thì $f$ hằng"*) là lý do hai nguyên hàm bất kỳ của cùng một hàm trên một khoảng chỉ khác nhau một hằng số (Chương 4). Lưu ý từ khóa **"trên một khoảng"**: nếu miền xác định bị tách làm hai khoảng rời nhau (như $f(x) = \operatorname{sgn}(x)$ trên $\mathbb{R}\setminus\{0\}$), $f'$ vẫn bằng $0$ khắp nơi nhưng $f$ không hằng trên toàn miền!
-- Định lý Lagrange là trường hợp riêng của Định lý Cauchy khi $g(x) = x$. Còn Định lý Cauchy chính là điều quan trọng để chứng minh Quy tắc L'Hôpital ở bài sau.
+- Định lý Lagrange là trường hợp riêng của Định lý Cauchy khi $g(x) = x$. Còn Định lý Cauchy chính là công cụ để chứng minh Quy tắc L'Hôpital ở bài sau.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Tìm $c$ trong định lý Lagrange).** Với $f(x) = x^3$ trên $[0, 2]$: hệ số góc dây cung là $\dfrac{8 - 0}{2 - 0} = 4$. Giải $f'(c) = 3c^2 = 4$ được $c = \dfrac{2}{\sqrt{3}} \approx 1{,}1547 \in (0, 2)$.
