@@ -140,7 +140,7 @@ Cận dưới và cận dưới đúng $\inf A$ định nghĩa tương tự, đ�
 **Tiên đề về cận trên đúng (tính đầy đủ của $\mathbb{R}$).** Mọi tập con khác rỗng, bị chặn trên của $\mathbb{R}$ đều có cận trên đúng trong $\mathbb{R}$.
 </div>
 
-**Tại sao tiên đề này quan trọng đến vậy?** Tập số hữu tỉ $\mathbb{Q}$ *không* có tính chất này: tập $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace$ bị chặn trên bởi $2$, nhưng "cận trên sát nhất" của nó là $\sqrt2\notin\mathbb{Q}$ — tức trục số hữu tỉ bị "thủng lỗ" tại $\sqrt{2}$. Tính đầy đủ của $\mathbb{R}$ đảm bảo trục số thực không có lỗ thủng, và mọi định lý phần chính của Giải tích 1 (định lý giá trị trung gian, định lý Weierstrass, sự hội tụ của dãy đơn điệu bị chặn) đều đứng trên nền tảng này.
+**Tại sao tiên đề này quan trọng đến vậy?** Tập số hữu tỉ $\mathbb{Q}$ *không* có tính chất này: tập $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace$ bị chặn trên bởi $2$, nhưng "cận trên sát nhất" của nó là $\sqrt2\notin\mathbb{Q}$ — tức trục số hữu tỉ bị "thủng lỗ" tại $\sqrt{2}$. Tính đầy đủ của $\mathbb{R}$ đảm bảo trục số thực không có lỗ thủng, và mọi định lý chính của Giải tích 1 (định lý giá trị trung gian, định lý Weierstrass, sự hội tụ của dãy đơn điệu bị chặn) đều đứng trên nền tảng này.
 
 Làm thế nào chứng minh một số $s$ là $\sup A$ mà không phải kiểm tra vô hạn cận trên $M$ khác? Ý tưởng rất trực giác: nếu $s$ là cận trên *sát nhất*, thì chỉ cần lùi vào trong một khoảng $\varepsilon > 0$ nhỏ tùy ý (tới $s-\varepsilon$), lập tức phải chạm vào ít nhất một phần tử của $A$ (nếu không thì $s-\varepsilon$ đã là cận trên nhỏ hơn $s$ rồi!).
 
