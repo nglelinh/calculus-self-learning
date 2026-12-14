@@ -57,7 +57,7 @@ def silent():
     build_subs()
     vf = "scale=1080:1920:flags=lanczos,ass=" + os.path.join(MEDIA, "captions.ass")
     subprocess.run([FF, "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-vf", vf,
-                    "-c:v", "libx264", "-crf", "25", "-preset", "slow", "-pix_fmt", "yuv420p",
+                    "-c:v", "libx264", "-crf", "27", "-maxrate", "520k", "-bufsize", "1500k", "-preset", "slow", "-pix_fmt", "yuv420p",
                     "-movflags", "+faststart", "-an", OUT], check=True)
     subprocess.run(["cp", OUT, os.path.join(MEDIA, "silent.mp4")], check=True)
     print("wrote", OUT)
@@ -71,7 +71,10 @@ def voice():
     segs = [(s["wav"], s["audio_start"]) for s in TM["scenes"]]
     m4a = os.path.join(MEDIA, "vo.m4a")
     build_vo_track(segs, dur, m4a)
-    mux(silent_mp4, m4a, OUT)
+    tmp = OUT + ".tmp.mp4"
+    subprocess.run([FF, "-y", "-v", "error", "-i", silent_mp4, "-i", m4a, "-map", "0:v:0", "-map", "1:a:0",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, OUT)
     print("muxed", OUT, probe_duration(OUT))
 
 if __name__ == "__main__":
