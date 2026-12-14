@@ -4,24 +4,25 @@
    "id": "s1_hook",
    "start": 0.0,
    "len": 18.262,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s1_hook.wav",
-   "audio_start": 0.5,
-   "audio_len": 16.862,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Cái ly này đựng được bao nhiêu nước?",
      "t0": 0.5,
-     "t1": 4.863
+     "t1": 2.028,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s1_hook_0.wav"
     },
     {
      "text": "Thành ly cong, nên công thức hình trụ không dùng được.",
      "t0": 4.863,
-     "t1": 12.43
+     "t1": 7.498,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s1_hook_1.wav"
     },
     {
      "text": "Mình thử từng cách, cách nào hỏng thì sửa.",
      "t0": 12.43,
-     "t1": 17.362
+     "t1": 14.596,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s1_hook_2.wav"
     }
    ]
   },
@@ -29,29 +30,31 @@
    "id": "s2_cylinder",
    "start": 18.262,
    "len": 25.592,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s2_cylinder.wav",
-   "audio_start": 18.762,
-   "audio_len": 24.192,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Cách thứ nhất: úp một hình trụ bao ngoài ly.",
      "t0": 18.762,
-     "t1": 23.141
+     "t1": 20.963,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s2_cylinder_0.wav"
     },
     {
      "text": "Bán kính hai, cao bốn, thể tích là mười sáu pi, khoảng năm mươi.",
      "t0": 23.141,
-     "t1": 31.826
+     "t1": 26.177,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s2_cylinder_1.wav"
     },
     {
      "text": "Nhưng nhìn kìa, phần trống quanh đáy ly rất lớn.",
      "t0": 31.826,
-     "t1": 38.005
+     "t1": 34.105,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s2_cylinder_2.wav"
     },
     {
      "text": "Hình trụ chứa gấp đôi lượng nước thật. Quá thô.",
      "t0": 38.005,
-     "t1": 42.953
+     "t1": 40.366,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s2_cylinder_3.wav"
     }
    ]
   },
@@ -59,44 +62,49 @@
    "id": "s3_discs",
    "start": 43.853,
    "len": 38.872,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s3_discs.wav",
-   "audio_start": 44.353,
-   "audio_len": 37.472,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Cách thứ hai: cắt khối nước thành bốn lát nằm ngang.",
      "t0": 44.353,
-     "t1": 48.993
+     "t1": 46.795,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s3_discs_0.wav"
     },
     {
      "text": "Mỗi lát gần giống một cái đĩa, tức là một hình trụ thấp.",
      "t0": 48.993,
-     "t1": 54.051
+     "t1": 51.604,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s3_discs_1.wav"
     },
     {
      "text": "Cộng bốn đĩa được mười pi. Gần hơn nhiều, nhưng mép đĩa vẫn lồi ra ngoài thành ly.",
      "t0": 54.051,
-     "t1": 64.94
+     "t1": 58.191,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s3_discs_2.wav"
     },
     {
      "text": "Cắt mỏng hơn: tám đĩa, được chín pi.",
      "t0": 64.94,
-     "t1": 67.917
+     "t1": 66.889,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s3_discs_3.wav"
     },
     {
      "text": "Mười sáu đĩa, tám phẩy năm pi.",
      "t0": 67.917,
-     "t1": 71.081
+     "t1": 69.565,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s3_discs_4.wav"
     },
     {
      "text": "Sáu mươi tư đĩa, tám phẩy một hai năm pi. Phần thừa nhỏ dần.",
      "t0": 71.081,
-     "t1": 78.65
+     "t1": 74.238,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s3_discs_5.wav"
     },
     {
      "text": "Cắt mỏng mãi, tổng tiến về đúng tám pi.",
      "t0": 78.65,
-     "t1": 81.825
+     "t1": 80.816,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s3_discs_6.wav"
     }
    ]
   },
@@ -104,34 +112,37 @@
    "id": "s4_one_disc",
    "start": 82.725,
    "len": 30.802,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s4_one_disc.wav",
-   "audio_start": 83.225,
-   "audio_len": 29.402,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Phóng to một cái đĩa.",
      "t0": 83.225,
-     "t1": 85.947
+     "t1": 84.346,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s4_one_disc_0.wav"
     },
     {
      "text": "Bán kính là căn x, với x là độ cao của lát.",
      "t0": 85.947,
-     "t1": 90.306
+     "t1": 88.575,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s4_one_disc_1.wav"
     },
     {
      "text": "Bề dày là đê x, rất mỏng.",
      "t0": 90.306,
-     "t1": 95.865
+     "t1": 91.908,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s4_one_disc_2.wav"
     },
     {
      "text": "Thể tích đĩa bằng pi nhân bán kính bình phương, nhân đê x.",
      "t0": 95.865,
-     "t1": 102.271
+     "t1": 98.569,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s4_one_disc_3.wav"
     },
     {
      "text": "Cộng tất cả các đĩa từ đáy lên miệng ly, ta được tích phân từ không đến bốn của pi x đê x, bằng tám pi.",
      "t0": 102.271,
-     "t1": 112.627
+     "t1": 107.893,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s4_one_disc_4.wav"
     }
    ]
   },
@@ -139,44 +150,49 @@
    "id": "s5_washers",
    "start": 113.527,
    "len": 40.302,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s5_washers.wav",
-   "audio_start": 114.027,
-   "audio_len": 38.902,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Giờ đổi sang một vật rỗng ruột.",
      "t0": 114.027,
-     "t1": 115.946
+     "t1": 115.433,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s5_washers_0.wav"
     },
     {
      "text": "Lấy miền phẳng nằm giữa đường y bằng x và đường y bằng x bình phương.",
      "t0": 115.946,
-     "t1": 122.229
+     "t1": 119.423,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s5_washers_1.wav"
     },
     {
      "text": "Quay miền này quanh trục hoành, ta được một khối giống cái kèn, rỗng ở giữa.",
      "t0": 122.229,
-     "t1": 128.885
+     "t1": 125.75,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s5_washers_2.wav"
     },
     {
      "text": "Cắt một lát. Lát này không còn là đĩa đặc, mà là vòng đệm có lỗ.",
      "t0": 128.885,
-     "t1": 135.014
+     "t1": 132.476,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s5_washers_3.wav"
     },
     {
      "text": "Bán kính ngoài là x, bán kính trong là x bình phương.",
      "t0": 135.014,
-     "t1": 140.175
+     "t1": 137.799,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s5_washers_4.wav"
     },
     {
      "text": "Diện tích vòng đệm bằng pi nhân hiệu hai bình phương: R bình trừ r bình.",
      "t0": 140.175,
-     "t1": 147.461
+     "t1": 143.503,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s5_washers_5.wav"
     },
     {
      "text": "Cộng các vòng đệm từ không đến một, thể tích là hai pi trên mười lăm.",
      "t0": 147.461,
-     "t1": 152.929
+     "t1": 151.012,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s5_washers_6.wav"
     }
    ]
   },
@@ -184,54 +200,61 @@
    "id": "s6_shells",
    "start": 153.829,
    "len": 46.262,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s6_shells.wav",
-   "audio_start": 154.329,
-   "audio_len": 44.862,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Vẫn miền phẳng đó, nhưng giờ quay quanh trục tung.",
      "t0": 154.329,
-     "t1": 157.743
+     "t1": 156.55,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_0.wav"
     },
     {
      "text": "Muốn dùng vòng đệm thì phải viết lại mọi thứ theo y. Có cách khác.",
      "t0": 157.743,
-     "t1": 164.541
+     "t1": 160.953,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_1.wav"
     },
     {
      "text": "Lấy một dải đứng mỏng ở vị trí x.",
      "t0": 164.541,
-     "t1": 166.461
+     "t1": 166.215,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_2.wav"
     },
     {
      "text": "Quay dải này quanh trục, nó quét ra một vỏ trụ mỏng, như cái lon không nắp không đáy.",
      "t0": 166.461,
-     "t1": 174.632
+     "t1": 170.642,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_3.wav"
     },
     {
      "text": "Cắt dọc vỏ trụ rồi trải phẳng ra.",
      "t0": 174.632,
-     "t1": 176.549
+     "t1": 176.475,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_4.wav"
     },
     {
      "text": "Ta được một tấm gần như hình hộp: dài hai pi x, cao x trừ x bình phương, dày đê x.",
-     "t0": 176.549,
-     "t1": 184.742
+     "t0": 176.655,
+     "t1": 181.243,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_5.wav"
     },
     {
      "text": "Khối tròn xoay là nhiều vỏ trụ lồng vào nhau, như các lớp củ hành.",
      "t0": 184.742,
-     "t1": 190.879
+     "t1": 188.374,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_6.wav"
     },
     {
      "text": "Cộng hết các vỏ, thể tích là pi trên sáu.",
      "t0": 190.879,
-     "t1": 193.481
+     "t1": 193.176,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_7.wav"
     },
     {
      "text": "Tính lại bằng vòng đệm theo y cũng ra pi trên sáu. Hai cách khớp nhau.",
      "t0": 193.481,
-     "t1": 199.19
+     "t1": 197.162,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s6_shells_8.wav"
     }
    ]
   },
@@ -239,39 +262,43 @@
    "id": "s7_cavalieri",
    "start": 200.09,
    "len": 37.892,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s7_cavalieri.wav",
-   "audio_start": 200.59,
-   "audio_len": 36.492,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Không phải khối nào cũng là khối tròn xoay.",
      "t0": 200.59,
-     "t1": 202.563
+     "t1": 202.587,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s7_cavalieri_0.wav"
     },
     {
      "text": "Nhìn hai chồng xu này: một chồng thẳng, một chồng xô lệch.",
-     "t0": 202.563,
-     "t1": 210.533
+     "t0": 202.767,
+     "t1": 205.378,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s7_cavalieri_1.wav"
     },
     {
      "text": "Mỗi lát có cùng diện tích, nên hai chồng có cùng thể tích. Đây là nguyên lý Cavalieri.",
      "t0": 210.533,
-     "t1": 218.122
+     "t1": 215.232,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s7_cavalieri_2.wav"
     },
     {
      "text": "Áp dụng cho kim tự tháp đáy vuông: lát ở độ sâu x là một hình vuông.",
      "t0": 218.122,
-     "t1": 223.805
+     "t1": 221.701,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s7_cavalieri_3.wav"
     },
     {
      "text": "Diện tích lát là A của x. Cộng các lát mỏng, thể tích bằng tích phân của A x đê x.",
      "t0": 223.805,
-     "t1": 230.085
+     "t1": 228.43,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s7_cavalieri_4.wav"
     },
     {
      "text": "Với kim tự tháp cạnh đáy a, cao h, ta được một phần ba a bình phương h.",
      "t0": 230.085,
-     "t1": 237.082
+     "t1": 233.868,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s7_cavalieri_5.wav"
     }
    ]
   },
@@ -279,44 +306,49 @@
    "id": "s8_summary",
    "start": 237.982,
    "len": 40.612,
-   "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo/s8_summary.wav",
-   "audio_start": 238.482,
-   "audio_len": 39.212,
+   "atempo": 1.0,
    "sentences": [
     {
      "text": "Tóm lại, chỉ có một ý: cắt vật thành các mảnh mỏng mà ta tính được, rồi cộng lại.",
      "t0": 238.482,
-     "t1": 246.983
+     "t1": 242.633,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s8_summary_0.wav"
     },
     {
      "text": "Mảnh là đĩa: pi f bình phương đê x.",
      "t0": 246.983,
-     "t1": 251.669
+     "t1": 249.089,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s8_summary_1.wav"
     },
     {
      "text": "Mảnh là vòng đệm: pi nhân R bình trừ r bình, đê x.",
      "t0": 251.669,
-     "t1": 255.741
+     "t1": 254.478,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s8_summary_2.wav"
     },
     {
      "text": "Mảnh là vỏ trụ: hai pi x nhân chiều cao, đê x.",
      "t0": 255.741,
-     "t1": 260.818
+     "t1": 258.186,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s8_summary_3.wav"
     },
     {
      "text": "Mảnh là lát cắt bất kỳ: A x đê x.",
      "t0": 260.818,
-     "t1": 264.391
+     "t1": 263.192,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s8_summary_4.wav"
     },
     {
      "text": "Câu đố cho bạn: dùng đĩa, chứng minh quả cầu bán kính R có thể tích bốn phần ba pi R mũ ba.",
      "t0": 264.391,
-     "t1": 273.579
+     "t1": 269.624,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s8_summary_5.wav"
     },
     {
      "text": "Viết lời giải của bạn ở phần bình luận nhé.",
      "t0": 273.579,
-     "t1": 277.694
+     "t1": 275.6,
+     "wav": "/home/linh.nguyen@nccsoft.office/teaching/calculus-self-learning/manim/reels/blender_volume/media/vo3/s8_summary_6.wav"
     }
    ]
   }

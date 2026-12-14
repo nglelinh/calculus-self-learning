@@ -27,11 +27,13 @@ rig = CamRig(lens=38)
 CAM = rig.cam
 MF = FONT_MATH
 
+LABELS = []
 def lab(name, body, size, color, loc, f_in, f_out=None, font_path=MF):
-    ob = label(name, body, size, color, loc, font_path=font_path, extrude=0.0, face_cam=CAM)
-    pop_in(ob, f_in)
-    if f_out: pop_out(ob, f_out)
-    return ob
+    # Text is drawn as a 2D overlay in compose.py (always on top, crisp), so no 3D text
+    # object is created here; only the data needed for the overlay is recorded.
+    LABELS.append(dict(name=name, body=body, size=size, color=list(color), loc=list(loc),
+                       f_in=int(f_in), f_out=int(f_out) if f_out else None))
+    return None
 
 def group_show(obs, f_on, f_off):
     for o in obs: show_between(o, f_on, f_off)
@@ -428,6 +430,14 @@ rig.key(st(S, 5) + 10, target=(0, 0, 2.4), yaw=10, pitch=16, dist=13.0)
 rig.key(sc.frame_end, target=(0, 0, 3.0), yaw=60, pitch=18, dist=14.0)
 
 smooth_all()
+from bpy_extras.object_utils import world_to_camera_view
+for L in LABELS:
+    mid = L["f_in"] + 15
+    sc.frame_set(min(max(mid, 1), sc.frame_end))
+    co = world_to_camera_view(sc, CAM, Vector(L["loc"]))
+    L["sx"], L["sy"] = round(co.x, 4), round(1 - co.y, 4)
+json.dump(LABELS, open(os.path.join(HERE, "labels.json"), "w"), ensure_ascii=False, indent=1)
+print("LABELS", len(LABELS))
 os.makedirs(os.path.join(HERE, "media"), exist_ok=True)
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(HERE, "media", "volume_toon.blend"))
 print("FRAMES", sc.frame_end)

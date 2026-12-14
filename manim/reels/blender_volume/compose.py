@@ -77,6 +77,41 @@ def voice():
     os.replace(tmp, OUT)
     print("muxed", OUT, probe_duration(OUT))
 
+
+def voice_sentences(src_video, out_video):
+    """Mix the per-sentence clips (vo_timings.json) into one track and mux it onto src_video."""
+    os.environ["PATH"] = os.path.dirname(FF) + ":" + os.environ["PATH"]
+    dur = float(subprocess.run([os.path.join(os.path.dirname(FF), "ffprobe"), "-v", "error", "-show_entries", "format=duration",
+                                "-of", "csv=p=0", src_video], capture_output=True, text=True).stdout)
+    segs = [(se["wav"], se["t0"]) for sc in TM["scenes"] for se in sc["sentences"]]
+    inputs = ["-f", "lavfi", "-t", f"{dur:.3f}", "-i", "anullsrc=r=24000:cl=mono"]
+    fl, lab = [], ["[0:a]"]
+    for k, (w, t) in enumerate(segs, 1):
+        inputs += ["-i", w]; ms = int(round(t * 1000))
+        fl.append(f"[{k}:a]adelay={ms}|{ms}[a{k}]"); lab.append(f"[a{k}]")
+    fc = ";".join(fl) + f";{''.join(lab)}amix=inputs={len(lab)}:duration=first:normalize=0[aout]"
+    m4a = os.path.join(MEDIA, "vo.m4a")
+    subprocess.run([FF, "-y", "-v", "error", *inputs, "-filter_complex", fc, "-map", "[aout]", "-t", f"{dur:.3f}",
+                    "-c:a", "aac", "-b:a", "64k", m4a], check=True)
+    tmp = out_video + ".tmp.mp4"
+    subprocess.run([FF, "-y", "-v", "error", "-i", src_video, "-i", m4a, "-map", "0:v:0", "-map", "1:a:0",
+                    "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, out_video)
+    print("muxed", out_video, dur)
+
+def write_vtt():
+    vtt = ["WEBVTT", ""]; n = 0
+    for sc in TM["scenes"]:
+        for se in sc["sentences"]:
+            n += 1
+            vtt += [str(n), f"{ts_vtt(se['t0'])} --> {ts_vtt(se['t1'])}", se["text"], ""]
+    open(OUT.replace(".mp4", ".vtt"), "w").write("\n".join(vtt))
+
 if __name__ == "__main__":
-    {"silent": silent, "voice": voice, "subs": build_subs}[sys.argv[1]]()
+    cmd = sys.argv[1]
+    if cmd == "interim":   # new audio on the already encoded silent.mp4 (captions burned in earlier)
+        write_vtt(); voice_sentences(os.path.join(MEDIA, "silent.mp4"), OUT)
+    else:
+        {"silent": silent, "voice": voice, "subs": build_subs}[cmd]()
+
 
