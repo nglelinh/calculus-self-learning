@@ -1,0 +1,79 @@
+# Captions + final encode for the toon reel.
+#   python compose.py silent   -> public/videos/reels/calc-0601-volume-toon.mp4 (no audio) + .vtt
+#   python compose.py voice    -> same file with the Vietnamese voiceover muxed in
+import json, os, re, subprocess, sys, glob
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
+OUT = os.path.join(REPO, "public", "videos", "reels", "calc-0601-volume-toon.mp4")
+FF = os.path.expanduser("~/venvs/manim/bin/ffmpeg")
+TM = json.load(open(os.path.join(HERE, "vo_timings.json")))
+MEDIA = os.path.join(HERE, "media")
+
+def ts_ass(t):
+    h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
+    return f"{h}:{m:02d}:{s:05.2f}"
+def ts_vtt(t):
+    h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
+    return f"{h:02d}:{m:02d}:{s:06.3f}"
+
+def chunks(sentence, maxw=3):
+    # split at punctuation first, then into groups of <= maxw words
+    out = []
+    for part in re.split(r"(?<=[,.:?!])\s+", sentence.strip()):
+        w = part.split()
+        n = max(1, -(-len(w) // maxw))
+        size = -(-len(w) // n)
+        for i in range(0, len(w), size):
+            out.append(" ".join(w[i:i + size]))
+    return out
+
+def build_subs():
+    ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 2", "",
+           "[V4+ Styles]",
+           "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+           "Style: Cap,Lato Black,92,&H00FFFFFF,&H00FFFFFF,&H00100808,&H80000000,1,0,0,0,100,100,0,0,1,8,3,5,40,40,0,1",
+           "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    vtt = ["WEBVTT", ""]
+    n = 0
+    for scn in TM["scenes"]:
+        for se in scn["sentences"]:
+            t0, t1 = se["t0"], se["t1"] - 0.08
+            n += 1
+            vtt += [str(n), f"{ts_vtt(se['t0'])} --> {ts_vtt(se['t1'])}", se["text"], ""]
+            cs = chunks(se["text"])
+            L = [len(c) + 4 for c in cs]; tot = sum(L); acc = 0.0
+            for c, l in zip(cs, L):
+                a = t0 + (t1 - t0) * acc / tot; acc += l
+                b = t0 + (t1 - t0) * acc / tot
+                pop = r"{\an5\pos(540,1210)\fscx80\fscy80\t(0,90,\fscx106\fscy106)\t(90,160,\fscx100\fscy100)}"
+                ass.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Cap,,0,0,0,,{pop}{c}")
+    open(os.path.join(MEDIA, "captions.ass"), "w").write("\n".join(ass) + "\n")
+    open(OUT.replace(".mp4", ".vtt"), "w").write("\n".join(vtt))
+
+def silent():
+    parts = sorted(glob.glob(os.path.join(MEDIA, "parts", "p_*.mp4")))
+    lst = os.path.join(MEDIA, "parts.txt")
+    open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
+    build_subs()
+    vf = "scale=1080:1920:flags=lanczos,ass=" + os.path.join(MEDIA, "captions.ass")
+    subprocess.run([FF, "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-vf", vf,
+                    "-c:v", "libx264", "-crf", "25", "-preset", "slow", "-pix_fmt", "yuv420p",
+                    "-movflags", "+faststart", "-an", OUT], check=True)
+    subprocess.run(["cp", OUT, os.path.join(MEDIA, "silent.mp4")], check=True)
+    print("wrote", OUT)
+
+def voice():
+    sys.path.insert(0, os.path.expanduser("~/teaching/skills/course-manim-voice/scripts"))
+    os.environ["PATH"] = os.path.dirname(FF) + ":" + os.environ["PATH"]
+    from vo_gemini import build_vo_track, mux, probe_duration
+    silent_mp4 = os.path.join(MEDIA, "silent.mp4")
+    dur = probe_duration(silent_mp4)
+    segs = [(s["wav"], s["audio_start"]) for s in TM["scenes"]]
+    m4a = os.path.join(MEDIA, "vo.m4a")
+    build_vo_track(segs, dur, m4a)
+    mux(silent_mp4, m4a, OUT)
+    print("muxed", OUT, probe_duration(OUT))
+
+if __name__ == "__main__":
+    {"silent": silent, "voice": voice, "subs": build_subs}[sys.argv[1]]()
+

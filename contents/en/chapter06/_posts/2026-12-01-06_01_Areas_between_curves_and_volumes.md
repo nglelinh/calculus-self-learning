@@ -135,6 +135,8 @@ Double-check the second result using washers in $y$: for $y\in[0,1]$, the outer 
 
 {% include reel.html src="solids-of-revolution.mp4" caption="Solid of revolution of y = √x on [0, 4]: slicing into disks or rolling into shells both give 8π; the sphere volume 32π/3 by discs, why a cone is 1/3 of a cylinder, washers between y = √x and y = x/2, Pappus's theorem (area × distance travelled by the centroid), and a torus of volume 0.6π² by Pappus (silent video, about 3 minutes 3 seconds)." %}
 
+{% include reel.html src="calc-0601-volume-toon.mp4" caption="Volume by integration as a 3D cartoon: a cylinder estimate (twice the true volume), slicing the water into discs (4, 8, 16, 64 slices give 10π, 9π, 8.5π, 8.125π, approaching 8π), washers when the region between y = x and y = x² turns about the x-axis (2π/15), a cylindrical shell unrolled flat when it turns about the y-axis (π/6), Cavalieri's principle and the pyramid volume a²h/3 (Vietnamese narration, about 4 minutes 40 seconds)." %}
+
 ## 5. Pattern Exploration: How Fast Do Different Tanks Fill?
 
 <div class="textbook-example" markdown="1">

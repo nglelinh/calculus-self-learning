@@ -135,6 +135,8 @@ Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính
 
 {% include reel.html src="solids-of-revolution.mp4" caption="Vật thể tròn xoay của y = √x trên [0, 4]: cắt thành đĩa hay cuộn thành vỏ trụ đều ra 8π; thể tích quả cầu 32π/3 bằng đĩa, vì sao hình nón bằng 1/3 hình trụ, vòng đệm giữa y = √x và y = x/2, định lý Pappus (diện tích × quãng đường trọng tâm), và hình xuyến 0.6π² bằng Pappus (video không lời, khoảng 3 phút 3 giây)." %}
 
+{% include reel.html src="calc-0601-volume-toon.mp4" caption="Thể tích bằng tích phân, dạng hoạt hình 3D: ước lượng bằng một hình trụ (gấp đôi thể tích thật), cắt khối nước thành đĩa (4, 8, 16, 64 lát cho 10π, 9π, 8,5π, 8,125π, tiến về 8π), vòng đệm khi quay miền giữa y = x và y = x² quanh Ox (2π/15), vỏ trụ trải phẳng khi quay quanh Oy (π/6), nguyên lý Cavalieri và thể tích kim tự tháp a²h/3 (có lời đọc tiếng Việt, khoảng 4 phút 40 giây)." %}
+
 ## 5. Khám phá quy luật: Tốc độ đầy của các loại bồn chứa
 
 <div class="textbook-example" markdown="1">
