@@ -136,7 +136,7 @@ Lower bounds and the infimum $\inf A$ are defined analogously with the inequalit
 **Supremum axiom (completeness of $\mathbb{R}$).** Every nonempty subset of $\mathbb{R}$ that is bounded above has a supremum in $\mathbb{R}$.
 </div>
 
-**Why is this axiom so important?** The rational numbers $\mathbb{Q}$ *lack* this property: the set $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace $ is bounded above by $2$, but its "tightest upper bound" is $\sqrt2\notin\mathbb{Q}$—the rational number line has a "hole" at $\sqrt{2}$. The completeness of $\mathbb{R}$ guarantees that the real number line has no holes, and every main part theorem of Calculus I (the intermediate value theorem, Weierstrass's extreme value theorem, convergence of bounded monotone sequences) stands on this foundation.
+**Why is this axiom so important?** The rational numbers $\mathbb{Q}$ *lack* this property: the set $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace $ is bounded above by $2$, but its "tightest upper bound" is $\sqrt2\notin\mathbb{Q}$—the rational number line has a "hole" at $\sqrt{2}$. The completeness of $\mathbb{R}$ guarantees that the real number line has no holes, and every major theorem of Calculus I (the intermediate value theorem, Weierstrass's extreme value theorem, convergence of bounded monotone sequences) stands on this foundation.
 
 How do we prove that a number $s$ is $\sup A$ without checking infinitely many other upper bounds $M$? The idea is completely intuitive: if $s$ is the *tightest* upper bound, then stepping inward by any arbitrarily small distance $\varepsilon > 0$ (down to $s-\varepsilon$) must immediately hit at least one element of $A$ (otherwise $s-\varepsilon$ would already be a smaller upper bound than $s$!).
 
