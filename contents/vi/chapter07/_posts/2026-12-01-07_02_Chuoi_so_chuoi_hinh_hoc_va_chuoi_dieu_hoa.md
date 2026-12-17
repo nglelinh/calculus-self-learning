@@ -149,6 +149,8 @@ Chuỗi điều hoà phân kỳ cực kỳ chậm: $S_N\approx\ln N+0.5772$ (h�
 
 {% include reel.html src="harmonic-stacking.mp4" caption="Chồng khối nhô khỏi mép bàn: độ nhô bằng nửa tổng điều hoà, lớn mãi không có trần; so sánh với tích phân ∫ dx/x và hằng số Euler 0.5772, chuỗi 1/n² hội tụ về π²/6, chuỗi đan dấu về ln 2, bỏ mọi số có chữ số 9 thì hội tụ (≈ 22.92), và chỉ giữ 1/p nguyên tố thì vẫn phân kỳ như ln(ln n) (video không lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-0702-geometric-p-series.mp4" caption="Hình vuông vô hạn của chuỗi hình học và ranh giới p-chuỗi: chia đôi hình vuông đơn vị chứng minh ∑(1/2)ⁿ = 1, đối xứng 3 màu chứng minh ∑(1/4)ⁿ = 1/3, công thức tổng quát |r| < 1 so với |r| ≥ 1, và so sánh tích phân tại ngưỡng p = 1 (chuỗi điều hòa vượt ∫ dx/x = ln N → +∞ còn ∑ 1/n² chui gọn dưới 1/x² hội tụ về π²/6) (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Từ công thức chuỗi hình học $\sum_{n=0}^\infty ar^n = \dfrac{a}{1-r}$, hàng loạt bài toán thực tế về chiết khấu và quá trình giảm dần theo tỷ lệ được giải quyết gọn ghẽ.
