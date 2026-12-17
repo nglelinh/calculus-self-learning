@@ -154,6 +154,8 @@ Quy tắc ghi nhớ thực hành: ở vô cùng, hàm phải giảm **nhanh hơn
 
 {% include reel.html src="gabriel-horn.mp4" caption="Sừng Gabriel: thể tích hữu hạn bằng π nhưng diện tích mặt vô hạn, cùng lời giải nghịch lý lớp sơn; vì sao thể tích bằng π (lát đĩa π/x²), ranh giới p = 1 của họ 1/x^p, sừng béo hơn y = 1/√x có thể tích vô hạn, ln X lớn cực chậm (diện tích 100 cần X ≈ 8 triệu), và chuỗi điều hòa, họ hàng của ∫ dx/x (video không lời, khoảng 3 phút 12 giây)." %}
 
+{% include reel.html src="calc-0505-improper-p-test-limit.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Mẹo cắt cụt lấy giới hạn cho tích phân suy rộng loại 1 và loại 2, so sánh 1/x² vs 1/√x vs 1/x, và bảng đối xứng ranh giới vàng p = 1 trên [1, ∞) và (0, 1] (khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Tích phân suy rộng là ngôn ngữ tự nhiên để mô tả các quá trình kéo dài vô hạn trong không gian, thời gian hoặc miền giá trị ngẫu nhiên.

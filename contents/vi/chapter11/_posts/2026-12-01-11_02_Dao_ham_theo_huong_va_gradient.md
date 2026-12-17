@@ -83,6 +83,8 @@ Từ công thức tích vô hướng $D_uf = \nabla f \cdot u = \lVert\nabla f\r
 
 {% include reel.html src="gradient-ascent-mountain-3d.mp4" caption="Leo núi 3D theo gradient: đường mức là các lát cắt cùng độ cao; xoay mũi tên quanh một điểm để đo đạo hàm theo hướng (xuống dốc, đi ngang, lên dốc, dốc nhất); gradient vuông góc đường mức và D_u h = |∇h| · cos α; leo từng bước, đo lại ở mỗi điểm, tới đỉnh thì ∇h = 0; bẫy cực đại địa phương và điểm yên ngựa; lật núi thành thung lũng để chạy gradient descent với η nhỏ, vừa, lớn (video không lời, 3 phút 20 giây)." %}
 
+{% include reel.html src="calc-1102-dir-deriv-gradient-dot.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Góc nhìn tích vô hướng D_u f = ∇f · u = ‖∇f‖ cos θ trên f(x, y) = x² + 2y² tại P(1, 1), xoay u đồng bộ với sóng cos θ qua 3 mốc 0°, 90°, 180° và kiểm chứng chuẩn hóa hướng v = (3, 4) (khoảng 3 phút 4 giây)." %}
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Truyền nhiệt).** Nhiệt độ trên tấm kim loại là $T=100e^{-(x^2+2y^2)}$. Tại $(1,1)$: $\nabla T=100e^{-3}(-2x,-4y)=100e^{-3}(-2,-4)$. Để ấm lên nhanh nhất, cần đi theo hướng $u=(-1,-2)/\sqrt5$, với tốc độ tăng cực đại $100e^{-3}\sqrt{20}\approx 22.3$ độ/đơn vị dài.
 </div>

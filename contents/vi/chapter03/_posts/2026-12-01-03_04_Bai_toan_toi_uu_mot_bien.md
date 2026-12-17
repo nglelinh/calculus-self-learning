@@ -133,6 +133,8 @@ Hãy tự trả lời 3 câu hỏi khám phá sau:
 
 {% include reel.html src="optimal-can.mp4" caption="Lon nước tiết kiệm nhất: lon trụ thể tích 330 cm³, đổi bán kính; diện tích nhỏ nhất khi chiều cao bằng đường kính, lúc đó A′(r) = 0; A'' > 0 xác nhận cực tiểu, nắp đắt gấp đôi cho h = 4r, đổi thể tích mà h = 2r vẫn giữ, so với hộp lập phương và quả cầu, và đáy phẳng: lệch bán kính 10% chỉ tốn thêm khoảng 1% (video không lời, khoảng 3 phút 12 giây)." %}
 
+{% include reel.html src="calc-0304-optim-constraints-bounds.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Quy trình 4 bước giải bài toán tối ưu một biến qua bài toán hàng rào 120 m sát tường (max 1 800 m² tại x = 30 m, y = 60 m), kiểm tra A″ < 0 và cái bẫy điểm biên trên g(x) = x³ − 3x² + 2 đoạn [0, 4] (khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Từ nguyên lý cực tiểu hóa thời gian trong vật lý đến tối ưu hóa lợi nhuận và khớp dữ liệu trong học máy, cùng một bộ công cụ đạo hàm đều giải quyết trọn vẹn.

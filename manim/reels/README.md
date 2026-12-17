@@ -125,3 +125,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0401_riemann_left_right_mid.py` (`RiemannLeftRightMid`) | `~` | `calc-0401-riemann-left-right-mid.mp4` (vi, ~3:04, có lời) | 04_01 |
 | `calc_1003_partial_tangent_plane.py` (`PartialTangentPlane`) | `~` | `calc-1003-partial-tangent-plane.mp4` (vi, ~3:04, có lời) | 10_03 |
 | `calc_1301_fubini_volume_slices.py` (`FubiniVolumeSlices`) | `~` | `calc-1301-fubini-volume-slices.mp4` (vi, ~3:04, có lời) | 13_01 |
+| `calc_0304_optim_constraints_bounds.py` (`OptimConstraintsBounds`) | `~` | `calc-0304-optim-constraints-bounds.mp4` (vi, ~3:04, có lời) | 03_04 |
+| `calc_0505_improper_p_test_limit.py` (`ImproperPTestLimit`) | `~` | `calc-0505-improper-p-test-limit.mp4` (vi, ~3:04, có lời) | 05_05 |
+| `calc_1102_dir_deriv_gradient_dot.py` (`DirDerivGradientDot`) | `~` | `calc-1102-dir-deriv-gradient-dot.mp4` (vi, ~3:04, có lời) | 11_02 |
