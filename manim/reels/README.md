@@ -116,3 +116,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0403_ftc_area_rate.py` (`FtcAreaRate`) | `~` | `calc-0403-ftc-area-rate.mp4` (vi, ~3:04, có lời) | 04_03 |
 | `calc_1203_lagrange_parallel_gradients.py` (`LagrangeParallelGradients`) | `~` | `calc-1203-lagrange-parallel-gradients.mp4` (vi, ~3:04, có lời) | 12_03 |
 | `calc_1405_green_micro_to_macro.py` (`GreenMicroToMacro`) | `~` | `calc-1405-green-micro-to-macro.mp4` (vi, ~3:04, có lời) | 14_05 |
+| `calc_0205_mvt_rolle_cauchy.py` (`MvtRolleCauchy`) | `~` | `calc-0205-mvt-rolle-cauchy.mp4` (vi, ~3:04, có lời) | 02_05 |
+| `calc_0502_ibp_area_split.py` (`IbpAreaSplit`) | `~` | `calc-0502-ibp-area-split.mp4` (vi, ~3:04, có lời) | 05_02 |
+| `calc_1303_jacobian_local_scaling.py` (`JacobianLocalScaling`) | `~` | `calc-1303-jacobian-local-scaling.mp4` (vi, ~3:04, có lời) | 13_03 |
