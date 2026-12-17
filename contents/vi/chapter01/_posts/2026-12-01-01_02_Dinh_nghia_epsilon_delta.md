@@ -154,7 +154,7 @@ Hãy dùng công cụ tương tác và video dưới đây để quan sát cơ c
 
 {% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Tìm δ cho một ε" description="Thu nhỏ ε và xem δ lớn nhất có thể chọn." height="760px" %}
 
-{% include reel.html src="epsilon-delta-game.mp4" caption="Vì sao định nghĩa giới hạn lại dùng ε và δ? Trực giác từ sai số đầu ra đến dung sai đầu vào, vì sao ∀ε phải đứng trước ∃δ, phóng to trên lưới toạ độ thích ứng (×1 → ×4 → ×16), vai trò của điều kiện 0 < |x − a| và phản ví dụ hàm bước nhảy (3 phút 09 giây, có thuyết minh tiếng Việt)." %}
+{% include reel.html src="epsilon-delta-game.mp4" caption="Ý nghĩa thực sự của định nghĩa ε–δ: dù bóp nhỏ vùng sai số ε (vàng) quanh L đi bao nhiêu nữa, ta luôn tìm được một khoảng lân cận δ (đỏ) đủ gần điểm a để toàn bộ giá trị f(x) trong khoảng đó đều chui gọn vào vùng ε — minh họa trực quan trên lưới tọa độ chia mịn kèm hiệu ứng phóng to/thu nhỏ mượt mà (×1 → ×4 → ×16), vai trò của điều kiện 0 < |x − a| và phản ví dụ hàm bước nhảy (3 phút 32 giây, có thuyết minh tiếng Việt)." %}
 
 ## 6. Ứng dụng
 

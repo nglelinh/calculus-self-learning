@@ -1,65 +1,46 @@
 WEBVTT
 
-1
-00:00:00.917 --> 00:00:07.987
-Khi x tiến dần về 2, x² tiến tới 4. Nghe rất hiển nhiên, nhưng trong toán học, nói “tiến tới” hay “gần tuỳ ý” lại quá mơ hồ.
+00:00:00.917 --> 00:00:12.667
+Khi x tiến về 2, x² tiến về 4. Để làm toán chặt chẽ, ta không nói chung chung là “gần”, mà đo chính xác bằng hai khoảng sai số ε và δ.
 
-2
-00:00:08.625 --> 00:00:17.388
-Sai số 0,1 đã gọi là gần chưa, hay phải đến một phần triệu? Cauchy và Weierstrass biến chữ “gần” thành một trò chơi sai số cụ thể.
+00:00:13.292 --> 00:00:25.937
+Ý tưởng cốt lõi: trên trục tung, quanh 4, ta khoanh một vùng sai số ε màu vàng. Liệu có thể kéo x lại đủ gần 2 để mọi giá trị f(x) đều chui gọn vào vùng ε này?
 
-3
-00:00:18.000 --> 00:00:29.483
-Hãy nghĩ như kỹ sư chỉnh máy: khách hàng đặt trước sai số đầu ra cho phép, và bạn phải chỉnh dung sai đầu vào tương ứng — đó chính là gốc rễ của cặp ε–δ.
+00:00:26.583 --> 00:00:39.084
+Trên trục hoành quanh 2, ta chọn một khoảng δ màu đỏ. Nếu δ còn quá rộng, các tia chiếu cho thấy f(x) bị vọt ra ngoài vùng ε vàng — tức là chưa đủ gần.
 
-4
-00:00:30.208 --> 00:00:38.774
-Vì sao ε luôn đứng trước δ? Đầu ra quyết định đầu vào: người thách chốt trước sai số đầu ra ε — một dải ngang màu vàng quanh 4.
+00:00:39.708 --> 00:00:53.282
+Thu hẹp khoảng δ đỏ lại quanh 2 (δ ≈ 0,23): khi quét mọi điểm x trong khoảng đỏ, tất cả giá trị f(x) chiếu sang trục tung đều chui gọn vào vùng ε quanh 4.
 
-5
-00:00:39.417 --> 00:00:50.723
-Ta đáp lại bằng dung sai đầu vào δ — một dải dọc màu xanh quanh 2. δ quá rộng thì đồ thị tràn khỏi dải vàng (thua); thu hẹp δ để đoạn cong chui gọn vào trong (thắng).
+00:00:53.958 --> 00:01:03.916
+Một lần chưa đủ: bản chất của định nghĩa là dù bóp nhỏ sai số ε đi bao nhiêu nữa, ta vẫn luôn tìm được một khoảng δ đỏ đủ nhỏ đáp ứng được.
 
-6
-00:00:51.458 --> 00:01:03.872
-Nếu đảo ngược thứ tự, chốt cứng một δ cố định cho mọi ε: chỉ cần siết dải ngang ε nhỏ thêm, đồ thị lập tức xuyên thủng dải vàng — nên δ bắt buộc phải phụ thuộc vào ε.
+00:01:04.542 --> 00:01:19.329
+Bóp ε xuống 0,25 và phóng to ×4 trên lưới mịn: khoảng δ đỏ co lại còn 0,06. Quét toàn bộ lân cận đỏ quanh 2, mọi giá trị f(x) lại chui gọn vào vùng ε.
 
-7
-00:01:04.667 --> 00:01:12.072
-Phóng to mượt vào điểm (2, 4) trên lưới toạ độ. Với ε = 1, chọn δ ≈ 0,236 giữ toàn bộ đường cong nằm gọn trong dải.
+00:01:19.958 --> 00:01:34.794
+Bóp tiếp ε xuống 0,06 và phóng to ×16: trên lưới siêu mịn, đường cong x² gần như thẳng tắp, và khoảng δ đỏ ≈ 0,014 vẫn giữ toàn bộ f(x) chui trọn vào vùng ε.
 
-8
-00:01:12.708 --> 00:01:21.846
-Người thách siết ε xuống 0,25. Ống kính phóng to ×4, lưới toạ độ tự chia mịn thêm, và dải δ co lại còn 0,061 để tiếp tục thắng.
+00:01:35.458 --> 00:01:49.777
+Vì sao ε luôn đứng trước δ? Nếu giữ cứng một khoảng δ đỏ cố định rồi bóp nhỏ ε, các giá trị ở rìa lập tức lọt ra ngoài vùng vàng — nên δ bắt buộc phải chọn theo ε.
 
-9
-00:01:22.458 --> 00:01:33.056
-Siết tiếp ε xuống 0,06 và phóng to ×16: đường cong x² duỗi gần như thẳng tắp, và tỉ số ε / δ tiến sát về 4 — chính là độ dốc tiếp tuyến tại 2.
+00:01:50.458 --> 00:02:06.945
+Không cần phóng to mãi: vì |x² − 4| = |x − 2|·|x + 2| < 5|x − 2| khi |x − 2| < 1, nên chọn δ = min(1, ε/5) luôn đảm bảo mọi f(x) chui vào vùng ε dù ε nhỏ đến đâu.
 
-10
-00:01:33.792 --> 00:01:49.061
-Không cần phóng to mãi! Vì |x² − 4| = |x − 2|·|x + 2|, khi |x − 2| < 1 thì |x + 2| < 5, nên chọn δ = min(1, ε/5) sẽ thắng mọi vòng ngay lập tức.
+00:02:07.667 --> 00:02:22.307
+Lùi về toàn cảnh: nếu khoét lỗ tại x = 2 và đẩy riêng f(2) lên 6, điểm lẻ loi này nằm ngoài vùng ε dù mọi điểm xung quanh đều tiến sát về 4.
 
-11
-00:01:49.875 --> 00:02:01.834
-Lùi ống kính về toàn cảnh. Khoét lỗ tại x = 2 và đẩy riêng f(2) lên 6: nếu không loại bỏ x = 2, chấm đỏ lẻ loi này sẽ phá hỏng trò chơi dù xung quanh đẹp như mơ.
+00:02:22.917 --> 00:02:35.984
+Vì vậy định nghĩa thêm 0 < |x − a|: bỏ qua đúng điểm x = 2, chỉ xét các điểm khác 2 trong khoảng δ đỏ — mọi giá trị lân cận vẫn chui gọn vào vùng ε, nên giới hạn vẫn là 4.
 
-12
-00:02:02.458 --> 00:02:09.619
-Đó là lý do định nghĩa đòi hỏi 0 < |x − a|: khoét bỏ đúng đường x = a để giới hạn chỉ đo xu hướng lân cận.
+00:02:36.708 --> 00:02:48.233
+Khi nào hàm không có giới hạn? Xét hàm bước nhảy tại x = 2: nhánh trái tiến về 4, nhánh phải nhảy lên 5. Chỉ cần bóp vùng ε quanh 4 xuống 0,5.
 
-13
-00:02:10.417 --> 00:02:26.762
-Đổi sang hàm bước nhảy tại x = 2: nhánh trái tiến về 4, nhánh phải nhảy lên 5. Chốt một dải ε = 0,5: dù phóng to mãi và siết δ đến đâu, nhánh phải vẫn nằm ngoài dải vàng — không tồn tại giới hạn.
+00:02:48.875 --> 00:03:05.719
+Dù phóng to ×12 và bóp khoảng δ đỏ nhỏ sát về 2 đến đâu, các điểm bên phải trong khoảng đỏ vẫn cho f(x) ≥ 5, nằm ngoài hẳn vùng ε — nên giới hạn không tồn tại.
 
-14
-00:02:27.375 --> 00:02:39.452
-Phóng to ×12: khoảng nhảy 1 đơn vị trở nên khổng lồ so với dải ε. Đây chính là phủ định định nghĩa: chỉ cần tồn tại một ε mà mọi δ đều thất bại.
+00:03:06.458 --> 00:03:20.535
+Đọc trọn vẹn định nghĩa: ∀ε > 0, ∃δ > 0, ∀x: 0 < |x − a| < δ ⇒ |f(x) − L| < ε — dù bóp ε nhỏ đến đâu, luôn có khoảng δ đỏ để mọi f(x) lân cận chui gọn vào vùng ε.
 
-15
-00:02:40.292 --> 00:02:55.689
-Ghép tất cả lại: ∀ε > 0, ∃δ > 0, ∀x: 0 < |x − a| < δ ⇒ |f(x) − L| < ε. Mọi ký hiệu trong định nghĩa đều có lý do sống còn của nó.
-
-16
-00:02:56.417 --> 00:03:07.562
-Ba chìa khoá: ε đi trước để thử thách, δ đi sau để đáp trả, và 0 < |x − a| giữ điểm a đứng ngoài cuộc chơi. Nắm vững điều này, giải tích sẽ trở nên trong suốt.
+00:03:21.250 --> 00:03:31.418
+Linh hồn của giới hạn: bóp sai số ε nhỏ đến đâu, luôn có một lân cận δ đủ gần để toàn bộ giá trị hàm số chui trọn vào bên trong.

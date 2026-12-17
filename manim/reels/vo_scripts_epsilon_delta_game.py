@@ -1,89 +1,86 @@
-"""Lời dẫn tiếng Việt (audio-first) cho reel epsilon_delta_game.py (epsilon-delta-game.mp4).
+"""Lời dẫn tiếng Việt (audio-first, không dùng ẩn dụ trò chơi) cho reel epsilon_delta_game.py.
+
+Tư tưởng xuyên suốt:
+"Dù bóp nhỏ sai số ε quanh L đi bao nhiêu nữa, ta luôn tìm được một khoảng δ màu đỏ đủ gần a
+sao cho toàn bộ mọi giá trị f(x) trong lân cận đó đều chui gọn vào bên trong khoảng ε quanh L."
 
 Mỗi phần tử: (seg_id, tts_text, vtt_text)
-- tts_text: văn bản tối ưu phát âm tự nhiên cho VieNeu-TTS (giọng Hải Đăng, 48 kHz).
-- vtt_text: văn bản hiển thị chuẩn ký hiệu toán học cho phụ đề WebVTT.
 """
 
 SEGMENTS = [
     (
-        "act1_hook",
-        "Khi ích tiến dần về hai, ích bình tiến tới bốn. Nghe rất hiển nhiên, nhưng trong toán học, nói tiến tới hay gần tuỳ ý lại quá mơ hồ.",
-        "Khi x tiến dần về 2, x² tiến tới 4. Nghe rất hiển nhiên, nhưng trong toán học, nói “tiến tới” hay “gần tuỳ ý” lại quá mơ hồ.",
+        "s01_intro",
+        "Khi ích tiến dần về hai, ích bình tiến dần về bốn. Nghe rất trực quan, nhưng để làm toán chặt chẽ, ta không thể chỉ nói chung chung là tiến gần, mà phải đo chính xác mức độ gần đó bằng hai khoảng sai số ép-xi-lon và đen-ta.",
+        "Khi x tiến về 2, x² tiến về 4. Để làm toán chặt chẽ, ta không nói chung chung là “gần”, mà đo chính xác bằng hai khoảng sai số ε và δ.",
     ),
     (
-        "act1_why_error",
-        "Sai số không phẩy một đã gọi là gần chưa, hay phải đến một phần triệu? Để chấm dứt tranh cãi, Cauchy và Weierstrass biến chữ gần thành một trò chơi sai số cụ thể.",
-        "Sai số 0,1 đã gọi là gần chưa, hay phải đến một phần triệu? Cauchy và Weierstrass biến chữ “gần” thành một trò chơi sai số cụ thể.",
+        "s02_core_idea",
+        "Ý tưởng cốt lõi thực ra rất tự nhiên: trên trục tung, quanh giá trị bốn, ta khoanh một vùng sai số ép-xi-lon màu vàng. Câu hỏi đặt ra là: có thể kéo ích lại đủ gần hai hay không, để toàn bộ giá trị của hàm số đều chui gọn vào vùng ép-xi-lon này?",
+        "Ý tưởng cốt lõi: trên trục tung, quanh 4, ta khoanh một vùng sai số ε màu vàng. Liệu có thể kéo x lại đủ gần 2 để mọi giá trị f(x) đều chui gọn vào vùng ε này?",
     ),
     (
-        "act1_sensor",
-        "Hãy nghĩ như một kỹ sư chỉnh máy: khách hàng đặt trước sai số đầu ra cho phép, ví dụ không lệch quá một phần trăm, và bạn phải chỉnh độ chính xác đầu vào tương ứng. Đó chính là gốc rễ của cặp số ép-xi-lon và đen-ta.",
-        "Hãy nghĩ như kỹ sư chỉnh máy: khách hàng đặt trước sai số đầu ra cho phép, và bạn phải chỉnh dung sai đầu vào tương ứng — đó chính là gốc rễ của cặp ε–δ.",
+        "s03_delta_too_wide",
+        "Trên trục hoành quanh điểm hai, ta thử chọn một khoảng đen-ta màu đỏ. Nếu khoảng đen-ta đỏ này còn quá rộng, hãy quan sát tia chiếu từ các điểm ích gần hai đầu mút: giá trị ép của ích bị vọt ra ngoài vùng màu vàng. Nghĩa là khoảng đen-ta này chưa đủ gần.",
+        "Trên trục hoành quanh 2, ta chọn một khoảng δ màu đỏ. Nếu δ còn quá rộng, các tia chiếu cho thấy f(x) bị vọt ra ngoài vùng ε vàng — tức là chưa đủ gần.",
     ),
     (
-        "act2_eps_first",
-        "Vì sao ép-xi-lon luôn đứng trước đen-ta? Hãy nghĩ theo chiều đầu ra quyết định đầu vào: người thách chốt trước sai số đầu ra ép-xi-lon, tức một dải ngang màu vàng quanh bốn.",
-        "Vì sao ε luôn đứng trước δ? Đầu ra quyết định đầu vào: người thách chốt trước sai số đầu ra ε — một dải ngang màu vàng quanh 4.",
+        "s04_delta_fits",
+        "Giờ ta thu hẹp khoảng đen-ta đỏ lại gần điểm hai hơn, còn khoảng không phẩy hai ba. Hãy nhìn mọi điểm ích quét qua toàn bộ khoảng đỏ này: khi chiếu lên đồ thị rồi chiếu ngang sang trục tung, tất cả mọi giá trị ép của ích đều chui gọn vào bên trong vùng ép-xi-lon quanh bốn.",
+        "Thu hẹp khoảng δ đỏ lại quanh 2 (δ ≈ 0,23): khi quét mọi điểm x trong khoảng đỏ, tất cả giá trị f(x) chiếu sang trục tung đều chui gọn vào vùng ε quanh 4.",
     ),
     (
-        "act2_delta_reply",
-        "Ta đáp lại bằng dung sai đầu vào đen-ta: một dải dọc màu xanh quanh hai. Nếu đen-ta quá rộng, đoạn đồ thị sẽ tràn ra khỏi dải vàng, báo đỏ là thua. Thu hẹp đen-ta lại, toàn bộ đoạn cong chui gọn vào trong là thắng.",
-        "Ta đáp lại bằng dung sai đầu vào δ — một dải dọc màu xanh quanh 2. δ quá rộng thì đồ thị tràn khỏi dải vàng (thua); thu hẹp δ để đoạn cong chui gọn vào trong (thắng).",
+        "s05_squeeze_1",
+        "Nhưng một lần như vậy chưa đủ để gọi là giới hạn. Bản chất của định nghĩa nằm ở chỗ: dù ta bóp nhỏ sai số ép-xi-lon đi bao nhiêu nữa, ta vẫn luôn tìm được một khoảng đen-ta đỏ đủ nhỏ đáp ứng được điều đó.",
+        "Một lần chưa đủ: bản chất của định nghĩa là dù bóp nhỏ sai số ε đi bao nhiêu nữa, ta vẫn luôn tìm được một khoảng δ đỏ đủ nhỏ đáp ứng được.",
     ),
     (
-        "act2_order_matters",
-        "Điều gì xảy ra nếu ta đảo ngược thứ tự, chốt cứng một đen-ta cố định trước cho mọi ép-xi-lon? Chỉ cần người thách siết dải ngang ép-xi-lon nhỏ hơn nữa, đường cong lập tức xuyên thủng dải vàng. Nên đen-ta bắt buộc phải phụ thuộc vào ép-xi-lon.",
-        "Nếu đảo ngược thứ tự, chốt cứng một δ cố định cho mọi ε: chỉ cần siết dải ngang ε nhỏ thêm, đồ thị lập tức xuyên thủng dải vàng — nên δ bắt buộc phải phụ thuộc vào ε.",
+        "s06_zoom_4x",
+        "Hãy thử bóp ép-xi-lon xuống chỉ còn không phẩy hai lăm và phóng to bốn lần trên lưới toạ độ mịn. Khoảng đen-ta đỏ lập tức co nhỏ lại theo, chỉ còn không phẩy không sáu. Quét lại toàn bộ lân cận đỏ quanh hai, mọi giá trị ép của ích một lần nữa chui gọn vào vùng ép-xi-lon.",
+        "Bóp ε xuống 0,25 và phóng to ×4 trên lưới mịn: khoảng δ đỏ co lại còn 0,06. Quét toàn bộ lân cận đỏ quanh 2, mọi giá trị f(x) lại chui gọn vào vùng ε.",
     ),
     (
-        "act3_zoom1",
-        "Giờ hãy phóng to mượt vào điểm hai bốn trên lưới toạ độ. Với ép-xi-lon bằng một, đen-ta khoảng không phẩy hai ba sáu giữ toàn bộ đường cong nằm gọn trong dải.",
-        "Phóng to mượt vào điểm (2, 4) trên lưới toạ độ. Với ε = 1, chọn δ ≈ 0,236 giữ toàn bộ đường cong nằm gọn trong dải.",
+        "s07_zoom_16x",
+        "Ta tiếp tục bóp ép-xi-lon xuống cực nhỏ, chỉ còn không phẩy không sáu, và phóng to mười sáu lần. Trên lưới siêu mịn này, đường cong ích bình duỗi gần như thẳng tắp, và ta vẫn tìm được một khoảng đen-ta đỏ nhỏ khoảng không phẩy không mười bốn để mọi giá trị của hàm số chui trọn vào vòng ép-xi-lon.",
+        "Bóp tiếp ε xuống 0,06 và phóng to ×16: trên lưới siêu mịn, đường cong x² gần như thẳng tắp, và khoảng δ đỏ ≈ 0,014 vẫn giữ toàn bộ f(x) chui trọn vào vùng ε.",
     ),
     (
-        "act3_zoom2",
-        "Người thách siết ép-xi-lon xuống không phẩy hai lăm. Ống kính phóng to bốn lần, lưới toạ độ tự chia mịn thêm, và dải đen-ta co lại chỉ còn không phẩy không sáu mốt để tiếp tục thắng.",
-        "Người thách siết ε xuống 0,25. Ống kính phóng to ×4, lưới toạ độ tự chia mịn thêm, và dải δ co lại còn 0,061 để tiếp tục thắng.",
+        "s08_why_order",
+        "Từ đây ta hiểu ngay vì sao trong định nghĩa, ép-xi-lon luôn đứng trước còn đen-ta đứng sau. Nếu giữ cứng một khoảng đen-ta đỏ cố định rồi bóp nhỏ ép-xi-lon dần đi, các giá trị ở rìa khoảng đỏ sẽ lập tức lọt ra ngoài vùng vàng. Do đó, khoảng đen-ta đỏ bắt buộc phải chọn theo ép-xi-lon.",
+        "Vì sao ε luôn đứng trước δ? Nếu giữ cứng một khoảng δ đỏ cố định rồi bóp nhỏ ε, các giá trị ở rìa lập tức lọt ra ngoài vùng vàng — nên δ bắt buộc phải chọn theo ε.",
     ),
     (
-        "act3_zoom3",
-        "Siết tiếp ép-xi-lon xuống không phẩy không sáu và phóng to mười sáu lần. Bạn thấy không: đường cong ích bình duỗi gần như thẳng tắp, và tỉ số ép-xi-lon chia đen-ta tiến sát về bốn, chính là độ dốc tại hai.",
-        "Siết tiếp ε xuống 0,06 và phóng to ×16: đường cong x² duỗi gần như thẳng tắp, và tỉ số ε / δ tiến sát về 4 — chính là độ dốc tiếp tuyến tại 2.",
+        "s09_formula_guarantee",
+        "Và ta không cần phải phóng to mãi đến vô tận. Vì ích bình trừ bốn bằng ích trừ hai nhân ích cộng hai, chỉ cần giữ ích cách hai chưa tới một thì ích cộng hai nhỏ hơn năm. Vậy với mọi ép-xi-lon nhỏ đến đâu, chọn đen-ta bằng số nhỏ hơn giữa một và ép-xi-lon chia năm là luôn đảm bảo mọi giá trị rơi vào vùng ép-xi-lon.",
+        "Không cần phóng to mãi: vì |x² − 4| = |x − 2|·|x + 2| < 5|x − 2| khi |x − 2| < 1, nên chọn δ = min(1, ε/5) luôn đảm bảo mọi f(x) chui vào vùng ε dù ε nhỏ đến đâu.",
     ),
     (
-        "act3_formula_bridge",
-        "Chẳng lẽ ta phải phóng to mãi đến vô tận? Không cần! Vì ích bình trừ bốn bằng ích trừ hai nhân ích cộng hai. Chỉ cần ép ích nằm trong khoảng một đơn vị quanh hai thì ích cộng hai luôn nhỏ hơn năm. Vậy chọn đen-ta bằng số nhỏ hơn giữa một và ép-xi-lon chia năm là thắng mọi vòng ngay lập tức.",
-        "Không cần phóng to mãi! Vì |x² − 4| = |x − 2|·|x + 2|, khi |x − 2| < 1 thì |x + 2| < 5, nên chọn δ = min(1, ε/5) sẽ thắng mọi vòng ngay lập tức.",
+        "s10_punctured_hole",
+        "Lùi ống kính về toàn cảnh. Giờ giả sử ta khoét một lỗ tại đúng ích bằng hai và đẩy riêng giá trị ép của hai nhảy lên tận sáu. Nếu định nghĩa tính cả đúng điểm hai, chấm đỏ lẻ loi này sẽ nằm tít ngoài vùng ép-xi-lon, dù mọi điểm lân cận xung quanh đều tiến rất đẹp về bốn.",
+        "Lùi về toàn cảnh: nếu khoét lỗ tại x = 2 và đẩy riêng f(2) lên 6, điểm lẻ loi này nằm ngoài vùng ε dù mọi điểm xung quanh đều tiến sát về 4.",
     ),
     (
-        "act4_hole",
-        "Lùi ống kính về toàn cảnh. Giờ ta khoét một lỗ tại ích bằng hai và đẩy riêng giá trị ép tại hai nhảy vọt lên sáu. Nếu không loại bỏ điểm hai, đúng một chấm đỏ lẻ loi này sẽ phá hỏng toàn bộ trò chơi dù xung quanh đẹp như mơ.",
-        "Lùi ống kính về toàn cảnh. Khoét lỗ tại x = 2 và đẩy riêng f(2) lên 6: nếu không loại bỏ x = 2, chấm đỏ lẻ loi này sẽ phá hỏng trò chơi dù xung quanh đẹp như mơ.",
+        "s11_why_gt_zero",
+        "Chính vì vậy, định nghĩa thêm điều kiện khoảng cách từ ích tới a lớn hơn không. Ta bỏ qua đúng điểm ích bằng hai, chỉ kiểm tra toàn bộ các điểm khác hai trong khoảng đen-ta đỏ. Mọi giá trị lân cận vẫn chui gọn vào vùng ép-xi-lon, nên giới hạn vẫn bằng bốn.",
+        "Vì vậy định nghĩa thêm 0 < |x − a|: bỏ qua đúng điểm x = 2, chỉ xét các điểm khác 2 trong khoảng δ đỏ — mọi giá trị lân cận vẫn chui gọn vào vùng ε, nên giới hạn vẫn là 4.",
     ),
     (
-        "act4_why_gt0",
-        "Đó là lý do định nghĩa đòi hỏi khoảng cách từ ích tới hai lớn hơn không: ta khoét bỏ đúng đường ích bằng hai để giới hạn chỉ đo xu hướng lân cận.",
-        "Đó là lý do định nghĩa đòi hỏi 0 < |x − a|: khoét bỏ đúng đường x = a để giới hạn chỉ đo xu hướng lân cận.",
+        "s12_jump_fail",
+        "Ngược lại, khi nào một hàm số không có giới hạn? Hãy lùi về toàn cảnh và xét hàm bước nhảy tại ích bằng hai: nhánh trái tiến về bốn, nhưng nhánh phải nhảy lên năm. Chỉ cần bóp vùng ép-xi-lon quanh bốn xuống không phẩy năm.",
+        "Khi nào hàm không có giới hạn? Xét hàm bước nhảy tại x = 2: nhánh trái tiến về 4, nhánh phải nhảy lên 5. Chỉ cần bóp vùng ε quanh 4 xuống 0,5.",
     ),
     (
-        "act5_jump",
-        "Lùi lại toàn cảnh và đổi sang hàm bước nhảy tại ích bằng hai: nhánh trái tiến về bốn, nhưng nhánh phải nhảy vọt lên năm. Người thách chỉ cần chốt một dải ép-xi-lon bằng không phẩy năm. Dù ta phóng to mãi và thu hẹp đen-ta đến đâu, nhánh phải vẫn nằm ngoài dải vàng. Không đen-ta nào thắng, nên giới hạn không tồn tại.",
-        "Đổi sang hàm bước nhảy tại x = 2: nhánh trái tiến về 4, nhánh phải nhảy lên 5. Chốt một dải ε = 0,5: dù phóng to mãi và siết δ đến đâu, nhánh phải vẫn nằm ngoài dải vàng — không tồn tại giới hạn.",
+        "s13_jump_zoom",
+        "Bây giờ dù ta phóng to mười hai lần trên lưới mịn và bóp khoảng đen-ta đỏ nhỏ sát về hai đến mức nào, bên phải điểm hai trong khoảng đỏ vẫn luôn có những điểm mà giá trị ép của ích vọt lên tận năm, nằm ngoài hẳn vùng ép-xi-lon. Không có khoảng đen-ta đỏ nào giữ trọn được hàm số, nên giới hạn không tồn tại.",
+        "Dù phóng to ×12 và bóp khoảng δ đỏ nhỏ sát về 2 đến đâu, các điểm bên phải trong khoảng đỏ vẫn cho f(x) ≥ 5, nằm ngoài hẳn vùng ε — nên giới hạn không tồn tại.",
     ),
     (
-        "act5_zoom_fail",
-        "Nhìn kỹ trên lưới khi ta phóng to mười hai lần: khoảng nhảy một đơn vị trở nên khổng lồ, còn dải vàng ép-xi-lon thì đứng yên bên dưới. Đây chính là phép phủ định định nghĩa: chỉ cần chỉ ra một ép-xi-lon mà mọi đen-ta đều thất bại.",
-        "Phóng to ×12: khoảng nhảy 1 đơn vị trở nên khổng lồ so với dải ε. Đây chính là phủ định định nghĩa: chỉ cần tồn tại một ε mà mọi δ đều thất bại.",
+        "s14_read_formula",
+        "Bây giờ lùi về toàn cảnh và đọc lại toàn bộ công thức định nghĩa: với mọi sai số ép-xi-lon dương quanh L, ta luôn tìm được một khoảng đen-ta đỏ dương quanh a, sao cho với mọi ích nằm trong khoảng đỏ đó và khác a, toàn bộ giá trị ép của ích đều chui gọn vào trong vùng ép-xi-lon quanh L.",
+        "Đọc trọn vẹn định nghĩa: ∀ε > 0, ∃δ > 0, ∀x: 0 < |x − a| < δ ⇒ |f(x) − L| < ε — dù bóp ε nhỏ đến đâu, luôn có khoảng δ đỏ để mọi f(x) lân cận chui gọn vào vùng ε.",
     ),
     (
-        "act6_formula",
-        "Ghép tất cả lại, ta có trọn vẹn định nghĩa ép-xi-lon đen-ta: với mọi sai số đầu ra ép-xi-lon dương, luôn tìm được dung sai đầu vào đen-ta dương, sao cho mọi ích khác a trong dải đen-ta đều cho ép của ích rơi gọn trong dải ép-xi-lon. Mọi ký hiệu đều có lý do sống còn của nó.",
-        "Ghép tất cả lại: ∀ε > 0, ∃δ > 0, ∀x: 0 < |x − a| < δ ⇒ |f(x) − L| < ε. Mọi ký hiệu trong định nghĩa đều có lý do sống còn của nó.",
-    ),
-    (
-        "act6_outro",
-        "Hãy nhớ ba chìa khoá: ép-xi-lon luôn đi trước để thử thách, đen-ta đi sau để đáp trả, và điều kiện lớn hơn không giữ cho điểm a luôn đứng ngoài cuộc chơi. Nắm vững điều này, toàn bộ giải tích sẽ trở nên trong suốt.",
-        "Ba chìa khoá: ε đi trước để thử thách, δ đi sau để đáp trả, và 0 < |x − a| giữ điểm a đứng ngoài cuộc chơi. Nắm vững điều này, giải tích sẽ trở nên trong suốt.",
+        "s15_outro",
+        "Bỏ qua vẻ ngoài đầy ký hiệu, đó chính là toàn bộ linh hồn của giới hạn: bóp sai số ép-xi-lon nhỏ đến đâu, luôn có một lân cận đen-ta đủ gần để toàn bộ giá trị hàm số chui trọn vào bên trong.",
+        "Linh hồn của giới hạn: bóp sai số ε nhỏ đến đâu, luôn có một lân cận δ đủ gần để toàn bộ giá trị hàm số chui trọn vào bên trong.",
     ),
 ]
