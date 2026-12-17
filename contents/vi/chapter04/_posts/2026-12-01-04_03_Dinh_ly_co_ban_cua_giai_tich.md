@@ -149,6 +149,8 @@ Kết quả âm cho một hàm luôn dương: **vô lý!** Lý do: $\dfrac{1}{x^
 
 {% include reel.html src="fundamental-theorem.mp4" caption="Định lý cơ bản của giải tích: đồ thị vận tốc, diện tích tích luỹ được vẽ thành đồ thị quãng đường, độ dốc của đồ thị này bằng chiều cao đồ thị vận tốc; độ dời và quãng đường thật ∫|v|, tính ∫₀² x² dx bằng nguyên hàm thay cho tổng Riemann, hằng số C và giá trị trung bình của hàm (video không lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0403-ftc-area-rate.mp4" caption="Định lý cơ bản của giải tích: biến ranh giới phải x trượt dọc trục hoành để dựng hàm diện tích A(x), cắt dải hẹp rộng h và so sánh trực tiếp ΔA/h với f(x) khi h → 0 (suy ra A'(x) = f(x)), mối liên hệ vận tốc–quãng đường, dẫn ra công thức ∫ₐᵇ f(x) dx = F(b) − F(a) và kiểm chứng nhanh ∫₀² x² dx = 8/3 (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Định lý cơ bản biến bài toán "tìm tổng tích lũy" và bài toán "tìm tốc độ thay đổi" thành hai mặt của cùng một đồng xu:

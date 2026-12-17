@@ -113,3 +113,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0201_non_differentiable_zoom.py` (`NonDifferentiableZoom`) | `~` | `calc-0201-non-differentiable-zoom.mp4` (vi, ~3:04, có lời) | 02_01 |
 | `calc_0202_product_chain_geometry.py` (`ProductChainGeometry`) | `~` | `calc-0202-product-chain-geometry.mp4` (vi, ~3:04, có lời) | 02_02 |
 | `calc_0702_geometric_p_series.py` (`GeometricPSeries`) | `~` | `calc-0702-geometric-p-series.mp4` (vi, ~3:04, có lời) | 07_02 |
+| `calc_0403_ftc_area_rate.py` (`FtcAreaRate`) | `~` | `calc-0403-ftc-area-rate.mp4` (vi, ~3:04, có lời) | 04_03 |
+| `calc_1203_lagrange_parallel_gradients.py` (`LagrangeParallelGradients`) | `~` | `calc-1203-lagrange-parallel-gradients.mp4` (vi, ~3:04, có lời) | 12_03 |
+| `calc_1405_green_micro_to_macro.py` (`GreenMicroToMacro`) | `~` | `calc-1405-green-micro-to-macro.mp4` (vi, ~3:04, có lời) | 14_05 |

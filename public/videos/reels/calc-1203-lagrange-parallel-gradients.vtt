@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:12.417
+Nếu chỉ được đi theo một con đường mòn cố định, điểm cao nhất hiếm khi là đỉnh núi. Vậy ta nhận ra nó bằng cách nào?
+
+2
+00:00:17.583 --> 00:00:25.832
+Bài toán: cực đại hóa f(x, y) = x·y trên đường ràng buộc g(x, y) = x² + y² = 2 (đường tròn bán kính √2).
+
+3
+00:00:30.417 --> 00:00:39.976
+Mỗi giá trị c tạo thành một đường đồng mức hypebol x·y = c. Tăng c dần, các đường mức dịch chuyển ra xa gốc tọa độ.
+
+4
+00:00:44.542 --> 00:00:56.226
+Khi đường mức cắt xuyên qua đường tròn: đi dọc đường tròn về phía có thành phần ∇f dương, giá trị f vẫn tiếp tục tăng!
+
+5
+00:01:00.792 --> 00:01:13.038
+Tăng c đến khi đường mức vừa chạm tiếp xúc đường tròn: không thể tăng c thêm nữa mà vẫn còn nằm trên đường tròn!
+
+6
+00:01:17.625 --> 00:01:29.193
+Hai đường cong chung tiếp tuyến ⇒ hai pháp tuyến cùng phương: ∇f = λ·∇g tại điểm cực trị có điều kiện!
+
+7
+00:01:33.792 --> 00:01:43.202
+Nhân tử λ đo độ nhạy của giá trị tối ưu khi nới nhẹ ràng buộc g(x, y) = k (thường gọi là “giá bóng”).
+
+8
+00:01:48.292 --> 00:02:00.998
+Hệ Lagrange: y = 2λx, x = 2λy và x² + y² = 2 ⇒ 4 điểm ứng viên: (1, 1), (−1, −1), (1, −1), (−1, 1).
+
+9
+00:02:06.000 --> 00:02:18.722
+Tại (1, 1) và (−1, −1): cực đại f = +1 (λ = +1/2, cùng chiều). Tại (1, −1) và (−1, 1): cực tiểu f = −1 (λ = −1/2, ngược chiều).
+
+10
+00:02:23.292 --> 00:02:36.529
+Kiểm tra giá bóng: nới k từ 2 lên 2,2 (Δk = 0,2) ⇒ f_max tăng từ 1,0 lên 1,1 = λ·Δk = 0,5·0,2!
+
+11
+00:02:41.708 --> 00:02:53.074
+Nguyên lý vàng: Cực trị có điều kiện ⇔ đường mức tiếp xúc ràng buộc ⇔ ∇f = λ·∇g và g(x, y) = k.
