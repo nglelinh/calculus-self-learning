@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:13.484
+Cắt ổ bánh mì theo chiều dọc hay chiều ngang rồi cộng từng lát mỏng lại, thể tích chắc chắn như nhau — đó là định lý Fubini!
+
+2
+00:00:21.042 --> 00:00:32.163
+Xét khối dưới mặt z = x²·y trên hình chữ nhật R = [0, 2] × [0, 2]. Ta tính thể tích V = ∬_R x²y dA bằng 2 cách cắt lát.
+
+3
+00:00:39.125 --> 00:00:49.604
+Cách 1 (tính theo y trước): diện tích lát cắt tại x là A(x) = ∫₀² x²y dy = x² · [y²/2]₀² = 2x².
+
+4
+00:00:56.583 --> 00:01:04.326
+Gom các lát theo x: V = ∫₀² 2x² dx = 2 · (8/3) = 16/3 ≈ 5,333.
+
+5
+00:01:11.708 --> 00:01:22.131
+Cách 2 (tính theo x trước): diện tích lát cắt tại y là B(y) = ∫₀² x²y dx = y · (8/3) = (8/3)y.
+
+6
+00:01:29.125 --> 00:01:37.922
+Gom các lát theo y: V = ∫₀² (8/3)y dy = (8/3) · 2 = 16/3 ≈ 5,333 — khớp hoàn toàn với Cách 1!
+
+7
+00:01:45.375 --> 00:01:56.139
+Định lý Fubini: với f liên tục trên R = [a, b] × [c, d], ∫ₐᵇ(∫꜀ᵈ f dy)dx = ∫꜀ᵈ(∫ₐᵇ f dx)dy.
+
+8
+00:02:03.125 --> 00:02:10.942
+Mẹo tách biến: nếu f(x, y) = g(x)·h(y) trên hình chữ nhật, ∬ g(x)h(y) dA = (∫ₐᵇ g(x) dx) · (∫꜀ᵈ h(y) dy)!
+
+9
+00:02:17.917 --> 00:02:28.560
+Chọn đúng thứ tự biến tích phân khó thành dễ: luôn nhìn xem tích theo x trước hay y trước sẽ cho nguyên hàm đơn giản hơn!
+
+10
+00:02:36.042 --> 00:02:46.331
+Định lý Fubini: tích phân kép = hai tích phân một biến nối tiếp. Đổi thứ tự thoải mái để chọn hướng cắt dễ nhất!
