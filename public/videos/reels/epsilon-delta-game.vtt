@@ -1,174 +1,65 @@
 WEBVTT
 
 1
-00:00:01.200 --> 00:00:05.712
-Hai điểm chạy dọc đồ thị y bằng x bình, từ hai phía về x bằng hai.
+00:00:00.917 --> 00:00:07.987
+Khi x tiến dần về 2, x² tiến tới 4. Nghe rất hiển nhiên, nhưng trong toán học, nói “tiến tới” hay “gần tuỳ ý” lại quá mơ hồ.
 
 2
-00:00:05.712 --> 00:00:07.147
-Giá trị tiến tới bốn.
+00:00:08.625 --> 00:00:17.388
+Sai số 0,1 đã gọi là gần chưa, hay phải đến một phần triệu? Cauchy và Weierstrass biến chữ “gần” thành một trò chơi sai số cụ thể.
 
 3
-00:00:07.147 --> 00:00:09.950
-Nhưng tiến tới, nói cho chính xác, là gì?
+00:00:18.000 --> 00:00:29.483
+Hãy nghĩ như kỹ sư chỉnh máy: khách hàng đặt trước sai số đầu ra cho phép, và bạn phải chỉnh dung sai đầu vào tương ứng — đó chính là gốc rễ của cặp ε–δ.
 
 4
-00:00:10.100 --> 00:00:11.878
-Mình chơi một trò chơi.
+00:00:30.208 --> 00:00:38.774
+Vì sao ε luôn đứng trước δ? Đầu ra quyết định đầu vào: người thách chốt trước sai số đầu ra ε — một dải ngang màu vàng quanh 4.
 
 5
-00:00:11.878 --> 00:00:16.750
-Người thách chọn một sai số ép xi lon: một dải ngang quanh bốn.
+00:00:39.417 --> 00:00:50.723
+Ta đáp lại bằng dung sai đầu vào δ — một dải dọc màu xanh quanh 2. δ quá rộng thì đồ thị tràn khỏi dải vàng (thua); thu hẹp δ để đoạn cong chui gọn vào trong (thắng).
 
 6
-00:00:16.750 --> 00:00:20.461
-Mình đáp lại bằng đen ta: một dải dọc quanh hai.
+00:00:51.458 --> 00:01:03.872
+Nếu đảo ngược thứ tự, chốt cứng một δ cố định cho mọi ε: chỉ cần siết dải ngang ε nhỏ thêm, đồ thị lập tức xuyên thủng dải vàng — nên δ bắt buộc phải phụ thuộc vào ε.
 
 7
-00:00:20.461 --> 00:00:23.863
-Đen ta rộng quá thì có điểm rơi ra khỏi dải.
+00:01:04.667 --> 00:01:12.072
+Phóng to mượt vào điểm (2, 4) trên lưới toạ độ. Với ε = 1, chọn δ ≈ 0,236 giữ toàn bộ đường cong nằm gọn trong dải.
 
 8
-00:00:23.863 --> 00:00:24.250
-Thua.
+00:01:12.708 --> 00:01:21.846
+Người thách siết ε xuống 0,25. Ống kính phóng to ×4, lưới toạ độ tự chia mịn thêm, và dải δ co lại còn 0,061 để tiếp tục thắng.
 
 9
-00:00:24.400 --> 00:00:28.974
-Thu hẹp đen ta lại, đến khi cả đoạn cong nằm gọn trong dải.
+00:01:22.458 --> 00:01:33.056
+Siết tiếp ε xuống 0,06 và phóng to ×16: đường cong x² duỗi gần như thẳng tắp, và tỉ số ε / δ tiến sát về 4 — chính là độ dốc tiếp tuyến tại 2.
 
 10
-00:00:28.974 --> 00:00:34.323
-Với ép xi lon bằng một, đen ta khoảng không phẩy hai ba sáu là thắng.
+00:01:33.792 --> 00:01:49.061
+Không cần phóng to mãi! Vì |x² − 4| = |x − 2|·|x + 2|, khi |x − 2| < 1 thì |x + 2| < 5, nên chọn δ = min(1, ε/5) sẽ thắng mọi vòng ngay lập tức.
 
 11
-00:00:36.300 --> 00:00:39.332
-Người thách siết ép xi lon còn một nửa.
+00:01:49.875 --> 00:02:01.834
+Lùi ống kính về toàn cảnh. Khoét lỗ tại x = 2 và đẩy riêng f(2) lên 6: nếu không loại bỏ x = 2, chấm đỏ lẻ loi này sẽ phá hỏng trò chơi dù xung quanh đẹp như mơ.
 
 12
-00:00:39.332 --> 00:00:43.531
-Mình phóng to khung hình, rồi tìm đen ta mới, nhỏ hơn.
+00:02:02.458 --> 00:02:09.619
+Đó là lý do định nghĩa đòi hỏi 0 < |x − a|: khoét bỏ đúng đường x = a để giới hạn chỉ đo xu hướng lân cận.
 
 13
-00:00:49.700 --> 00:00:51.667
-Ép xi lon không phẩy hai.
+00:02:10.417 --> 00:02:26.762
+Đổi sang hàm bước nhảy tại x = 2: nhánh trái tiến về 4, nhánh phải nhảy lên 5. Chốt một dải ε = 0,5: dù phóng to mãi và siết δ đến đâu, nhánh phải vẫn nằm ngoài dải vàng — không tồn tại giới hạn.
 
 14
-00:00:51.667 --> 00:00:53.240
-Vẫn tìm được đen ta.
+00:02:27.375 --> 00:02:39.452
+Phóng to ×12: khoảng nhảy 1 đơn vị trở nên khổng lồ so với dải ε. Đây chính là phủ định định nghĩa: chỉ cần tồn tại một ε mà mọi δ đều thất bại.
 
 15
-00:00:53.240 --> 00:00:56.623
-Để ý cột cuối: tỉ số ép xi lon chia đen ta.
+00:02:40.292 --> 00:02:55.689
+Ghép tất cả lại: ∀ε > 0, ∃δ > 0, ∀x: 0 < |x − a| < δ ⇒ |f(x) − L| < ε. Mọi ký hiệu trong định nghĩa đều có lý do sống còn của nó.
 
 16
-00:01:03.100 --> 00:01:07.316
-Ép xi lon không phẩy không năm, phóng to hai mươi lần.
-
-17
-00:01:07.316 --> 00:01:08.331
-Ta vẫn thắng.
-
-18
-00:01:16.500 --> 00:01:21.896
-Phóng đủ gần thì đồ thị gần như một đường thẳng, nên đen ta xấp xỉ ép xi lon chia bốn.
-
-19
-00:01:21.896 --> 00:01:24.342
-Số bốn đó là độ dốc của x bình tại hai.
-
-20
-00:01:24.342 --> 00:01:26.350
-Chương sau ta gọi nó là đạo hàm.
-
-21
-00:01:26.500 --> 00:01:30.849
-Giờ đổi sang một hàm nhảy lên một đơn vị tại x bằng hai.
-
-22
-00:01:30.849 --> 00:01:37.916
-Với ép xi lon bằng không phẩy năm, đen ta nhỏ đến mấy thì nhánh bên phải vẫn nằm ngoài dải.
-
-23
-00:01:37.916 --> 00:01:42.731
-Không đen ta nào thắng, nên hàm này không có giới hạn tại hai.
-
-24
-00:01:51.800 --> 00:01:54.603
-Thử hàm x bình trừ bốn, chia x trừ hai.
-
-25
-00:01:54.603 --> 00:01:59.203
-Nó không xác định tại hai, nhưng ở mọi chỗ khác bằng x cộng hai.
-
-26
-00:01:59.203 --> 00:02:03.300
-Độ dốc bằng một, nên chọn đen ta bằng ép xi lon là thắng.
-
-27
-00:02:03.300 --> 00:02:06.750
-Giới hạn vẫn là bốn, dù f của hai không tồn tại.
-
-28
-00:02:06.900 --> 00:02:13.171
-Hàm bốn cộng hai nhân x trừ hai nhân sin của một chia x trừ hai dao động vô hạn lần gần hai.
-
-29
-00:02:13.171 --> 00:02:18.215
-Nhưng nó luôn bị kẹp: cách bốn không quá hai lần khoảng cách từ x tới hai.
-
-30
-00:02:18.215 --> 00:02:22.850
-Chọn đen ta bằng nửa ép xi lon là luôn thắng, nên giới hạn bằng bốn.
-
-31
-00:02:23.000 --> 00:02:31.118
-Còn hàm bốn cộng sin của một chia x trừ hai thì dao động giữa ba và năm mãi mãi, càng gần hai càng nhanh.
-
-32
-00:02:31.118 --> 00:02:38.540
-Với ép xi lon bằng không phẩy năm, đen ta nhỏ đến đâu cũng chứa chỗ f bằng năm và chỗ f bằng ba.
-
-33
-00:02:38.540 --> 00:02:40.550
-Không có giới hạn tại hai.
-
-34
-00:02:40.700 --> 00:02:43.047
-Thật ra không cần vẽ cũng thắng được, bằng một công thức dùng cho mọi ép-xi-lon.
-
-35
-00:02:43.047 --> 00:02:44.397
-x bình trừ bốn bằng x trừ hai nhân x cộng hai.
-
-36
-00:02:44.397 --> 00:02:46.010
-Nếu x cách hai chưa tới một thì x cộng hai nhỏ hơn năm.
-
-37
-00:02:46.010 --> 00:02:48.269
-Vậy chọn đen-ta bằng số nhỏ hơn giữa một và ép-xi-lon chia năm là luôn thắng.
-
-38
-00:02:48.269 --> 00:02:51.731
-Với ép-xi-lon bằng không phẩy không năm, đen-ta bằng không phẩy không một, nhỏ hơn mức tốt nhất một chút nhưng vẫn đủ.
-
-39
-00:02:51.731 --> 00:02:53.550
-Một công thức thắng mọi ép-xi-lon, đó chính là một chứng minh.
-
-40
-00:02:53.700 --> 00:03:00.600
-Tóm lại: giới hạn bằng L nghĩa là với mọi ép xi lon dương, luôn có đen ta dương, sao cho x cách a dưới đen ta thì f của x cách L dưới ép xi lon.
-
-41
-00:03:00.600 --> 00:03:04.050
-f tại a không cần tồn tại, còn dao động không tắt thì không có giới hạn.
-
-42
-00:03:04.200 --> 00:03:09.529
-Đố bạn: với f của x bằng ba x cộng một tại a bằng một, nên chọn đen ta theo ép xi lon thế nào?
-
-43
-00:03:09.529 --> 00:03:10.550
-Để lại đáp án nhé.
-
+00:02:56.417 --> 00:03:07.562
+Ba chìa khoá: ε đi trước để thử thách, δ đi sau để đáp trả, và 0 < |x − a| giữ điểm a đứng ngoài cuộc chơi. Nắm vững điều này, giải tích sẽ trở nên trong suốt.
