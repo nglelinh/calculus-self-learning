@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:12.912
+Máy tính bỏ túi chỉ biết cộng, trừ, nhân, chia — làm sao tính chính xác sin(0,5) hay e¹? Bí mật nằm ở đa thức Taylor!
+
+2
+00:00:16.875 --> 00:00:28.318
+Khớp sin x quanh x = 0: bậc 0 là y = 0 (cùng giá trị); bậc 1 là y = x (cùng giá trị & độ dốc tiếp tuyến).
+
+3
+00:00:31.708 --> 00:00:45.107
+Muốn khớp xa hơn, ta khớp thêm đạo hàm bậc n tại 0 và chia cho n! để hệ số mỗi bậc không làm hỏng bậc trước.
+
+4
+00:00:48.500 --> 00:01:01.823
+Chuỗi Maclaurin của sin x = x − x³/3! + x⁵/5! − x⁷/7! + … (chỉ còn các lũy thừa lẻ đan dấu!).
+
+5
+00:01:05.208 --> 00:01:17.720
+Tăng dần bậc P₁ → P₃ → P₅ → P₇ → P₉: vùng khớp giữa đa thức và đồ thị sin x ngày càng rộng xa!
+
+6
+00:01:21.542 --> 00:01:34.461
+Tính tay sin(0,5) ≈ 0,5 − 0,5³/6 + 0,5⁵/120 ≈ 0,47943 — khớp chính xác sin(0,5) = 0,47943 đến 5 chữ số!
+
+7
+00:01:37.833 --> 00:01:52.007
+cos x = 1 − x²/2! + x⁴/4! − …  |  eˣ = 1 + x + x²/2! + x³/3! + … (mọi đạo hàm đều bằng 1 tại 0!).
+
+8
+00:01:55.375 --> 00:02:07.645
+Cảnh báo: 1/(1 − x) = 1 + x + x² + … chỉ hội tụ khi |x| < 1! Ngoài khoảng này, đa thức phân kỳ.
+
+9
+00:02:11.042 --> 00:02:23.405
+Chuỗi sin x, cos x, eˣ hội tụ trên toàn bộ ℝ vì mẫu số n! luôn thắng áp đảo tử số xⁿ khi n đủ lớn!
+
+10
+00:02:27.292 --> 00:02:39.508
+Công thức Taylor quanh a: f(x) ≈ ∑ [f⁽ᵏ⁾(a) / k!] · (x − a)ᵏ. Khi a = 0 gọi là khai triển Maclaurin.
+
+11
+00:02:42.875 --> 00:02:54.756
+Taylor & Maclaurin: khớp dần các đạo hàm tại một điểm để biến hàm cong phức tạp thành đa thức dễ tính!
