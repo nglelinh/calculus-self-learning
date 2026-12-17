@@ -154,7 +154,7 @@ Hãy dùng công cụ tương tác và video dưới đây để quan sát cơ c
 
 {% include interactive-frame.html path="interactives/chapter01/epsilon-delta.html" title="Tìm δ cho một ε" description="Thu nhỏ ε và xem δ lớn nhất có thể chọn." height="760px" %}
 
-{% include reel.html src="epsilon-delta-game.mp4" caption="Trò chơi ε–δ với x² tại 2: mỗi vòng ε nhỏ hơn, δ co theo; hàm nhảy thì không δ nào thắng; hàm có lỗ thủng (x² − 4)/(x − 2) vẫn có giới hạn 4, dao động bị kẹp 4 + 2(x − 2) sin(1/(x − 2)) với δ = ε/2, dao động không tắt 4 + sin(1/(x − 2)) không có giới hạn, và chứng minh bằng chữ với δ = min(1, ε/5) (video không lời, khoảng 3 phút 11 giây)." %}
+{% include reel.html src="epsilon-delta-game.mp4" caption="Vì sao định nghĩa giới hạn lại dùng ε và δ? Trực giác từ sai số đầu ra đến dung sai đầu vào, vì sao ∀ε phải đứng trước ∃δ, phóng to trên lưới toạ độ thích ứng (×1 → ×4 → ×16), vai trò của điều kiện 0 < |x − a| và phản ví dụ hàm bước nhảy (3 phút 09 giây, có thuyết minh tiếng Việt)." %}
 
 ## 6. Ứng dụng
 
