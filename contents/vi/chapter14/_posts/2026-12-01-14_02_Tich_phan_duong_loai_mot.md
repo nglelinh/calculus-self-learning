@@ -41,6 +41,8 @@ Cộng tất cả các dải rèm và cho $\Delta t \to 0$, ta thu được toà
 
 {% include reel.html src="line-integral-curtain.mp4" caption="Tích phân đường loại một là diện tích bức rèm: một điểm chạy dọc C quét lên bức rèm cao f; cắt thành dải hẹp, phóng to để thấy ds = √(dx² + dy²), mượn tham số t với ds = ‖r′(t)‖ dt, trải phẳng rèm theo s rồi theo t, đổi tham số mà diện tích không đổi, kiểm tra đường tròn bán kính 2 (16π), và dây nửa vòng tròn có mật độ 1 + y: khối lượng π + 2, trọng tâm (video không lời, khoảng 4 phút 20 giây)." %}
 
+{% include reel.html src="calc-1402-line-integral-scalar-workflow.mp4" subtitle="calc-1402-line-integral-scalar-workflow.vtt" caption="Quy trình 3 bước tính tích phân đường loại một theo vi phân cung ds, 3 tham số hóa kinh điển, ví dụ nửa đường tròn và tính bất biến theo chiều đi (video có lời thuyết minh, khoảng 3 phút)." %}
+
 ## 3. Định nghĩa và Tính bất biến theo tham số hóa
 
 <div class="textbook-definition" markdown="1">

@@ -51,6 +51,8 @@ Câu trả lời là **khảo sát hàm số**: dùng giới hạn, $f'$ và $f'
 
 {% include reel.html src="calc-0303-curve-sketching-asymptotes.mp4" caption="Khảo sát hàm số, tiệm cận đứng, tiệm cận xiên và điểm uốn." %}
 
+{% include reel.html src="calc-0303-asymptotes-checklist.mp4" subtitle="calc-0303-asymptotes-checklist.vtt" caption="Quy trình chuẩn khảo sát hàm số, phân biệt tiệm cận đứng với lỗ hổng 0/0, tìm tiệm cận xiên bằng chia đa thức và 2 cái bẫy kinh điển (video có lời thuyết minh, khoảng 3 phút)." %}
+
 ## 3. Định nghĩa, Định lý và Quy trình chuẩn xác
 
 <div class="textbook-definition" markdown="1">

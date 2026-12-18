@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.160
+Đừng chấm điểm rời rạc để vẽ đồ thị — sót một tiệm cận là sai toàn bộ dáng đường cong.
+
+00:00:16.333 --> 00:00:26.173
+Bước 1: Tập xác định & đối xứng chẵn (trục Oy) hoặc lẻ (gốc O).
+
+00:00:33.750 --> 00:00:43.270
+Bước 2: Tiệm cận đứng khi mẫu = 0, tử ≠ 0; dạng 0/0 triệt tiêu được chỉ là lỗ hổng.
+
+00:00:50.833 --> 00:01:02.753
+Bước 3: Giới hạn hữu hạn → tiệm cận ngang; bậc tử = bậc mẫu + 1 → chia đa thức ra tiệm cận xiên.
+
+00:01:10.333 --> 00:01:21.533
+Bước 4: Ghép dấu f' và f'' → 4 dáng cung cơ bản (tăng/giảm × lồi/lõm).
+
+00:01:29.083 --> 00:01:40.123
+Ví dụ: f(x) = (x² + 1)/(x − 1) = x + 1 + 2/(x − 1) → TCĐ x = 1, TCX y = x + 1.
+
+00:01:47.708 --> 00:01:56.828
+f'(x) = 1 − 2/(x − 1)² = 0 tại x = 1 − √2 và x = 1 + √2.
+
+00:02:04.375 --> 00:02:17.335
+f''(x) = 4/(x − 1)³: lõm khi x < 1 (CĐ tại 1 − √2), lồi khi x > 1 (CT tại 1 + √2).
+
+00:02:24.917 --> 00:02:36.917
+2 bẫy kinh điển: hai tiệm cận ngang khác nhau ở ±∞, và đồ thị có thể cắt TCN/TCX!
+
+00:02:44.500 --> 00:02:55.380
+Khung chuẩn: Tập xác định → 3 loại tiệm cận → Bảng dấu f' & f'' → Phác họa đồ thị.

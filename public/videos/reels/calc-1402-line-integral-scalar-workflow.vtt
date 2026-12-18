@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.240
+Tính khối lượng sợi dây cong có mật độ thay đổi — đó là tích phân đường loại một.
+
+00:00:15.333 --> 00:00:27.413
+Ý nghĩa: khối lượng sợi dây cong hoặc diện tích bức rèm cao f(x, y) dựng trên C.
+
+00:00:33.875 --> 00:00:47.255
+Vi phân độ dài cung: ds = √(x'(t)² + y'(t)²) dt (3D thêm + z'(t)²).
+
+00:00:53.750 --> 00:01:07.190
+3 bước chuẩn: tham số hóa C → tính ‖r'(t)‖ dt → thay vào tích phân 1 biến theo t.
+
+00:01:13.667 --> 00:01:28.167
+3 tham số hóa kinh điển: đoạn thẳng, đồ thị y = g(x), và đường tròn (ds = R dt).
+
+00:01:34.667 --> 00:01:47.547
+Ví dụ: ∫_C (2 + x²y) ds trên nửa đường tròn trên x² + y² = 1 → x = cos t, y = sin t, ds = dt.
+
+00:01:54.042 --> 00:02:07.322
+∫₀^π (2 + cos²t sin t) dt = [2t − ⅓ cos³t]₀^π = 2π + 2/3.
+
+00:02:13.792 --> 00:02:25.952
+Đổi chiều cung C không đổi dấu: ∫_{−C} f ds = +∫_C f ds (khác tích phân đường loại hai!).
+
+00:02:32.417 --> 00:02:44.897
+Mẹo: đối xứng hàm lẻ cho ngay 0 • Bẫy: quên nhân tử ‖r'(t)‖ khi đổi sang dt.
+
+00:02:51.375 --> 00:03:00.575
+Tóm tắt: tham số hóa → ds = ‖r'(t)‖ dt → tích phân 1 biến (không đổi dấu theo chiều).
