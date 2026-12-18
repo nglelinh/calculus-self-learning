@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:13.693
+Dù màng xà phòng phồng thành vòm, chóp hay phẳng, thông lượng curl qua mặt màng luôn bằng đúng lưu thông dọc theo vòng dây biên!
+
+2
+00:00:18.667 --> 00:00:27.803
+Định lý Stokes mở rộng định lý Green lên không gian 3D: mặt cong S bất kỳ căng trên đường biên kín C.
+
+3
+00:00:32.167 --> 00:00:42.933
+Chia mặt cong S thành vô số mảnh vá gần phẳng, mỗi mảnh mang một vòng lưu thông nhỏ theo quy tắc bàn tay phải.
+
+4
+00:00:47.292 --> 00:00:59.491
+Mọi cạnh chung giữa hai mảnh kề nhau đều đi ngược chiều nên triệt tiêu về 0 — chỉ còn lại đường biên ngoài cùng C!
+
+5
+00:01:03.875 --> 00:01:15.007
+Lưu thông mỗi mảnh = (curl F · n) dS. Cộng lại chính là thông lượng của trường curl F xuyên qua mặt S.
+
+6
+00:01:19.375 --> 00:01:30.670
+Quy tắc bàn tay phải: ngón cái chỉ theo pháp tuyến n, bốn ngón còn lại chỉ chiều dương của đường biên C.
+
+7
+00:01:35.500 --> 00:01:46.832
+Định lý Stokes: ∮_C F · dr = ∬_S (curl F) · n dS — đúng với MỌI mặt S căng trên cùng biên C!
+
+8
+00:01:51.667 --> 00:02:01.608
+Hệ quả: thay mặt vòm phức tạp S₁ bằng chiếc đĩa phẳng S₂ có cùng biên C ⇒ ∬_S₁ curl F · dS = ∬_S₂ curl F · dS!
+
+9
+00:02:06.458 --> 00:02:20.557
+Ví dụ F = (−y, x, 0), biên là đường tròn bán kính R: curl F = (0, 0, 2) ⇒ ∬_đĩa 2 dA = 2πR² (dù mặt phồng thành bán cầu vẫn ra 2πR²!).
+
+10
+00:02:24.917 --> 00:02:37.513
+Trong điện từ học: Stokes biến các định luật tích phân Faraday và Ampère thành phương trình Maxwell dạng vi phân cục bộ.
+
+11
+00:02:42.375 --> 00:02:52.000
+Định lý Stokes: ∮_C F·dr = ∬_S (curl F)·dS. Luôn chọn mặt S đơn giản nhất cùng biên C để tính toán!

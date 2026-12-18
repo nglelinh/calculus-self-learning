@@ -119,3 +119,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0205_mvt_rolle_cauchy.py` (`MvtRolleCauchy`) | `~` | `calc-0205-mvt-rolle-cauchy.mp4` (vi, ~3:04, có lời) | 02_05 |
 | `calc_0502_ibp_area_split.py` (`IbpAreaSplit`) | `~` | `calc-0502-ibp-area-split.mp4` (vi, ~3:04, có lời) | 05_02 |
 | `calc_1303_jacobian_local_scaling.py` (`JacobianLocalScaling`) | `~` | `calc-1303-jacobian-local-scaling.mp4` (vi, ~3:04, có lời) | 13_03 |
+| `calc_1504_stokes_surface_curl.py` (`StokesSurfaceCurl`) | `~` | `calc-1504-stokes-surface-curl.mp4` (vi, ~3:04, có lời) | 15_04 |
+| `calc_1505_gauss_flux_div.py` (`GaussFluxDiv`) | `~` | `calc-1505-gauss-flux-div.mp4` (vi, ~3:04, có lời) | 15_05 |
+| `calc_0803_taylor_local_match.py` (`TaylorLocalMatch`) | `~` | `calc-0803-taylor-local-match.mp4` (vi, ~3:04, có lời) | 08_03 |

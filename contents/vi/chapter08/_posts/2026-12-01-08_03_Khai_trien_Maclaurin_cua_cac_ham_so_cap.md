@@ -158,6 +158,8 @@ $$e^x\sin x = \left(1 + x + \tfrac{x^2}{2} + \tfrac{x^3}{6}\right)\left(x - \tfr
 
 {% include reel.html src="euler-formula-series.mp4" caption="Công thức Euler bằng chuỗi: các số hạng của e^(ix) xếp thành đường gấp khúc trong mặt phẳng phức, phần thực cho cos, phần ảo cho sin, điểm cuối quay trên đường tròn đơn vị; nhân là cộng góc (ra công thức cộng lượng giác), xoắn ốc e^((a + i)t) và dao động tắt dần, căn bậc n của 1 và e^(iπ) + 1 = 0 (video không lời, khoảng 3 phút 3 giây)." %}
 
+{% include reel.html src="calc-0803-taylor-local-match.mp4" caption="Đa thức Taylor và Maclaurin: khớp dần các đạo hàm tại 0 để biến sin x thành chuỗi lũy thừa lẻ đan dấu, tăng bậc P₁ → P₃ → P₅ → P₇ → P₉ ôm sát sóng sin, tính tay sin(0,5) ≈ 0,47943 khớp 5 chữ số, chuỗi cos x và eˣ, cảnh báo bán kính hội tụ |x| < 1 của 1/(1 − x) và lý do n! thắng xⁿ trên toàn bộ ℝ (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Nhờ bảng $5$ khai triển cơ bản, ta có thể giải quyết nhanh các bài toán xấp xỉ trong vật lý hiện đại và giải thích cơ chế hoạt động của mạng nơ-ron.
