@@ -47,6 +47,8 @@ Hãy nhìn bức tranh hình học của cả ba trường hợp:
 
 {% include reel.html src="calc-0203-inverse-implicit-parametric.mp4" caption="Hàm ngược, hàm ẩn, hàm tham số và đạo hàm logarit." %}
 
+{% include reel.html src="calc-0203-implicit-parametric-deriv.mp4" caption="Đạo hàm hàm ẩn, hàm tham số, cái bẫy đạo hàm cấp 2 d²y/dx² và kỹ thuật đạo hàm logarit (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật qua ví dụ số
 
 <div class="textbook-example" markdown="1">

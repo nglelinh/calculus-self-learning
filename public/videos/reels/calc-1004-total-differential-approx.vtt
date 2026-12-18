@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.720
+Vi phân toàn phần dz = f_x dx + f_y dy: tính nhanh sai số đo đạc trong 1 dòng!
+
+00:00:20.000 --> 00:00:29.120
+Khả vi (2D) ⇔ phóng to mặt cong z = f(x, y) áp sát mặt phẳng tiếp xúc!
+
+00:00:37.750 --> 00:00:45.910
+Vi phân toàn phần:  dz = f_x(x₀, y₀)·dx + f_y(x₀, y₀)·dy  ≈  Δz.
+
+00:00:54.542 --> 00:01:04.302
+Xấp xỉ tuyến tính:  f(x₀ + Δx, y₀ + Δy) ≈ f(x₀, y₀) + f_x·Δx + f_y·Δy.
+
+00:01:12.958 --> 00:01:20.798
+V = π r² h  ⇒  dV = 2π r h · dr  +  π r² · dh.
+
+00:01:29.458 --> 00:01:39.298
+dV / V  =  2 · (dr / r)  +  (dh / h)   (bán kính ảnh hưởng GẤP ĐÔI!).
+
+00:01:47.958 --> 00:01:58.598
+dr/r = ±1%, dh/h = ±1%  ⇒  |dV/V| ≤ 2(1%) + 1% = 3%!
+
+00:02:07.250 --> 00:02:17.410
+BẪY: Tồn tại f_x và f_y  ≠  khả vi! (có thể gãy nếp theo hướng chéo!).
+
+00:02:26.042 --> 00:02:35.962
+Điều kiện đủ (C¹): f_x và f_y liên tục quanh (x₀, y₀)  ⇒  chắc chắn KHẢ VI ✓
+
+00:02:44.625 --> 00:02:54.305
+Ghi nhớ: C¹ ⇒ khả vi • dz = f_x dx + f_y dy • Xấp xỉ & sai số trong 1 dòng!

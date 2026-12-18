@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.640
+Hàm ẩn & tham số: đừng rút y(x) — đạo hàm trực tiếp gọn gấp 3 lần!
+
+00:00:20.458 --> 00:00:28.138
+Quy tắc vàng hàm ẩn: d/dx [g(y)] = g′(y) · y′   (luôn nhân thêm y′!).
+
+00:00:37.333 --> 00:00:46.453
+x² + y² = 25  ⇒  2x + 2y·y′ = 0  ⇒  y′ = −x / y  ✓
+
+00:00:55.667 --> 00:01:03.747
+BẪY số hạng tích: d/dx (x·y) = y + x·y′  (đừng quên quy tắc tích!).
+
+00:01:12.958 --> 00:01:23.598
+Hàm tham số: dy/dx = (dy/dt) / (dx/dt) = y′(t) / x′(t)   (x′(t) ≠ 0).
+
+00:01:32.792 --> 00:01:42.712
+x = t², y = t³ − 3t  ⇒  dy/dx = (3t² − 3) / (2t)  ⇒  t = 2: 9/4!
+
+00:01:51.917 --> 00:02:00.717
+BẪY CHẾT NGƯỜI:  d²y/dx²  ≠  y″(t) / x″(t) !!
+
+00:02:09.917 --> 00:02:18.637
+Công thức ĐÚNG: d²y/dx² = [ d/dt (dy/dx) ] / (dx/dt) !
+
+00:02:27.833 --> 00:02:36.713
+Mẹo mũ biến y = xˣ: ln y = x·ln x  ⇒  y′/y = ln x + 1  ⇒  y′ = xˣ(ln x + 1)!
+
+00:02:45.917 --> 00:02:53.757
+Ghi nhớ: Ẩn → nhân y′ • Tham số cấp 2 → chia thêm dx/dt • Mũ biến → lấy ln!

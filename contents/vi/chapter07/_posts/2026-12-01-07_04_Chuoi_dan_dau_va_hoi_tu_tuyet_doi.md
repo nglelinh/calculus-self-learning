@@ -50,6 +50,8 @@ Mỗi lần bước, bạn đảo chiều và **không bao giờ vượt ra kh�
 
 {% include reel.html src="calc-0704-alternating-absolute-series.mp4" caption="Tiêu chuẩn Leibniz cho chuỗi đan dấu thu hẹp, phân biệt hội tụ tuyệt đối và bán hội tụ, nghịch lý sắp xếp lại Riemann và ước lượng phần dư chuỗi đan dấu (video có lời, khoảng 3 phút 3 giây)." %}
 
+{% include reel.html src="calc-0704-alternating-leibniz-test.mp4" caption="Trực giác con lắc thu hẹp của tiêu chuẩn Leibniz, ước lượng sai số |R_N| ≤ b_{N+1} và 3 cái bẫy phổ biến khi xét chuỗi đan dấu (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật: Thí nghiệm số với chuỗi điều hoà đan dấu
 
 <div class="textbook-example" markdown="1">

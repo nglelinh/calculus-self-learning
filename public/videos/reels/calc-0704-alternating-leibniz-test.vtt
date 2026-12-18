@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.320
+1 + 1/2 + 1/3 + ... = +∞  nhưng  1 − 1/2 + 1/3 − 1/4 + ... = ln 2!
+
+00:00:19.125 --> 00:00:28.885
+Tiêu chuẩn Leibniz: bₙ > 0, (1) bₙ₊₁ ≤ bₙ (giảm), (2) lim bₙ = 0 ⇒ HỘI TỤ!
+
+00:00:37.083 --> 00:00:48.363
+Tổng riêng Sₙ dao động qua lại với biên độ giảm dần → hội tụ về giới hạn S!
+
+00:00:56.542 --> 00:01:05.982
+Chặn sai số siêu gọn:  |S − Sₙ|  ≤  bₙ₊₁  (số hạng bỏ lại đầu tiên!).
+
+00:01:14.167 --> 00:01:23.767
+Muốn |Rₙ| < 0.01 cho Σ (−1)ⁿ⁻¹/n:  1/(n+1) < 0.01  ⇒  n ≥ 99!
+
+00:01:31.958 --> 00:01:41.878
+Hội tụ tuyệt đối: Σ|aₙ| hội tụ  •  Bán hội tụ: Σaₙ hội tụ nhưng Σ|aₙ| phân kỳ.
+
+00:01:50.042 --> 00:02:00.202
+Σ (−1)ⁿ/n² : HỘI TỤ TUYỆT ĐỐI  •  Σ (−1)ⁿ/n : BÁN HỘI TỤ!
+
+00:02:08.375 --> 00:02:18.695
+BẪY: Leibniz không thỏa ≠ phân kỳ! Chỉ chắc phân kỳ khi lim bₙ ≠ 0!
+
+00:02:26.875 --> 00:02:36.395
+3 bước: (1) lim bₙ = 0? → (2) Xét Σ|aₙ| trước → (3) Dùng Leibniz chốt bán hội tụ.
+
+00:02:44.583 --> 00:02:54.743
+Ghi nhớ: Leibniz (giảm + lim 0) • Sai số ≤ bₙ₊₁ • Xét Σ|aₙ| trước!
