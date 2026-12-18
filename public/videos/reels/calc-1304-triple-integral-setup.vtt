@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.720
+Tích phân ba = (1) Bắn tia tìm sàn → trần  +  (2) Chiếu bóng thành tích phân kép!
+
+00:00:20.000 --> 00:00:31.040
+∭_E f dV = ∬_D [ ∫_{u₁(x,y)}^{u₂(x,y)} f(x, y, z) dz ] dA.
+
+00:00:39.708 --> 00:00:48.028
+Khối tứ diện E: x ≥ 0, y ≥ 0, z ≥ 0  và  x + y + z ≤ 1.
+
+00:00:56.708 --> 00:01:06.948
+Bước 1 (bắn tia theo z): sàn z = 0  →  trần z = 1 − x − y!
+
+00:01:15.625 --> 00:01:26.025
+Bước 2 (chiếu bóng z = 0): tam giác D với x ≥ 0, y ≥ 0, x + y ≤ 1!
+
+00:01:34.667 --> 00:01:44.507
+∫₀¹ ∫₀^{1−x} ∫₀^{1−x−y} f(x, y, z) dz dy dx   (từ ngoài vào trong!).
+
+00:01:53.167 --> 00:02:02.127
+Thể tích tứ diện: ∫₀¹ ∫₀^{1−x} (1 − x − y) dy dx = 1/6  ✓
+
+00:02:10.792 --> 00:02:18.952
+Kiểm tra nhanh cận: Ngoài (hằng số) → Giữa (1 biến) → Trong (2 biến)!
+
+00:02:27.625 --> 00:02:37.625
+Mẹo: nếu khối gọn theo x hoặc y (ví dụ y = x² + z²) → bắn tia theo trục đó trước!
+
+00:02:46.292 --> 00:02:54.292
+Ghi nhớ: Bắn tia (sàn → trần) → Chiếu bóng (2D) → Cận ngoài cùng là hằng số!

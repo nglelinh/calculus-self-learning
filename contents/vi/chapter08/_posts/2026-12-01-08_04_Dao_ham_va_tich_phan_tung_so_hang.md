@@ -50,6 +50,8 @@ Khi $N = \infty$, điều nguy hiểm có thể xảy ra nếu các tổng riên
 
 {% include reel.html src="calc-0804-termwise-diff-int.mp4" caption="Bảo toàn bán kính hội tụ khi lấy đạo hàm và tích phân từng số hạng, tạo chuỗi arctan x, tính tích phân e^(−x²), tính ngược tổng chuỗi số và công thức Machin tính pi (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0804-termwise-power-series.mp4" caption="Đạo hàm và tích phân từng số hạng chuỗi lũy thừa: bảo toàn bán kính R, quy luật đổi đầu mút ±R và sinh nhanh chuỗi ln(1+x), arctan(x) (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 3. Định nghĩa, Định lý chuẩn xác và Bản chất toán học
 
 <div class="textbook-theorem" markdown="1">
