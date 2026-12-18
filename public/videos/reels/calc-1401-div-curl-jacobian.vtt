@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.080
+Tỏa ra, hút vào hay xoay tròn? Xếp 4 đạo hàm riêng vào 1 ma trận 2×2 để đọc vị ngay mọi trường vectơ!
+
+00:00:17.625 --> 00:00:30.745
+Ma trận Jacobian:  M = [ Pₓ   Pᵧ ;  Qₓ   Qᵧ ]. Nó đo cách trường kéo giãn & xoay ô vuông nhỏ!
+
+00:00:36.708 --> 00:00:48.068
+div F = Pₓ + Qᵧ = tr(M) (đường chéo chính)   |   curl F = Qₓ − Pᵧ (chênh chéo phụ)!
+
+00:00:54.042 --> 00:01:05.962
+Trường nguồn F = (x, y):  M = [1  0 ; 0  1] ⇒ div = 1+1 = +2 (nở),  curl = 0−0 = 0 (không xoay).
+
+00:01:11.958 --> 00:01:25.158
+Trường xoáy F = (−y, x):  M = [0  −1 ; 1  0] ⇒ div = 0 (bảo toàn diện tích),  curl = 1−(−1) = +2 (xoáy mạnh!).
+
+00:01:31.125 --> 00:01:43.605
+Trường yên ngựa F = (x, −y):  M = [1  0 ; 0  −1] ⇒ div = 0 VÀ curl = 0 (chỉ kéo dãn, không nở không xoáy!).
+
+00:01:49.583 --> 00:02:01.743
+Xoắn ốc F = (x − y, x + y):  M = [1  −1 ; 1  1] ⇒ div = +2 (tỏa) VÀ curl = +2 (xoáy)!
+
+00:02:07.708 --> 00:02:19.148
+Trực giác sâu: M = ½(M + Mᵀ) [nở & biến dạng]  +  ½(M − Mᵀ) [quay thuần túy]!
+
+00:02:25.125 --> 00:02:33.845
+Dấu nhanh: div > 0 (nguồn), div < 0 (giếng)  •  curl > 0 (ngược kim đồng hồ), curl < 0 (cùng chiều).
+
+00:02:39.833 --> 00:02:50.953
+Tóm tắt: lập M = [Pₓ Pᵧ ; Qₓ Qᵧ] ⇒ div = tr(M) = Pₓ + Qᵧ,  curl = Qₓ − Pᵧ!
