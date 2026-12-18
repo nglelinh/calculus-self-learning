@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.600
+Đổi thứ tự cộng chuỗi vô hạn: tổng có thể biến thành MỌI SỐ L!
+
+00:00:18.583 --> 00:00:27.863
+Hội tụ tuyệt đối: Σ|a_n| < ∞  •  Bán hội tụ: Σ a_n hội tụ nhưng Σ|a_n| = ∞.
+
+00:00:36.208 --> 00:00:45.648
+Hội tụ tuyệt đối ⇒ đổi thứ tự bất kỳ, tổng KHÔNG BAO GIỜ đổi ✓
+
+00:00:54.000 --> 00:01:07.200
+Định lý Riemann (bán hội tụ): sắp xếp lại có thể hội tụ về BẤT KỲ số L ∈ ℝ!
+
+00:01:15.583 --> 00:01:24.943
+1 − ½ + ⅓ − ¼ + ... = ln 2   •   1 − ½ − ¼ + ⅓ − ⅙ − ⅛ + ... = ½ ln 2!
+
+00:01:33.292 --> 00:01:42.252
+Tích Cauchy:  c_n = Σ (k=0..n) a_k · b_(n−k)   (nhóm theo đường chéo!).
+
+00:01:50.625 --> 00:01:59.265
+Định lý Mertens: 1 chuỗi HT tuyệt đối + 1 chuỗi HT ⇒ Σ c_n = A · B ✓
+
+00:02:07.625 --> 00:02:18.425
+Bẫy: a_n = b_n = (−1)ⁿ / √(n+1) đều bán HT ⇒ |c_n| ≥ 1 ⇒ tích Cauchy PHÂN KỲ ✗
+
+00:02:26.792 --> 00:02:36.632
+Trong (|x| < R), chuỗi lũy thừa HT tuyệt đối ⇒ nhân tích Cauchy luôn ĐÚNG ✓
+
+00:02:45.000 --> 00:02:54.520
+Ghi nhớ: HT tuyệt đối = an toàn tuyệt đối • Bán HT = cẩn thận Riemann & Cauchy!

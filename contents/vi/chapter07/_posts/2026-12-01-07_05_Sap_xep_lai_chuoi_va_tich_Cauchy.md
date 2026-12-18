@@ -131,6 +131,8 @@ Các dao động quanh $1.5$ ngày càng nhỏ dần về $0$.
 
 {% include reel.html src="riemann-rearrangement.mp4" caption="Sắp xếp lại chuỗi điều hoà đan dấu: tổng riêng nhảy qua lại quanh mục tiêu L; đổi L thì cùng các số hạng hội tụ đến số khác; mẫu p dương, q âm cho ln 2 + ½ ln(p/q), tổng riêng leo lên vô cùng, vì sao phần dương và phần âm đều phân kỳ, và chuỗi hội tụ tuyệt đối 1 − 1/4 + 1/9 − … không đổi tổng (video không lời, khoảng 3 phút 30 giây)." %}
 
+{% include reel.html src="calc-0705-cauchy-product-rearrange.mp4" subtitle="calc-0705-cauchy-product-rearrange.vtt" caption="Nghịch lý sắp xếp lại chuỗi Riemann, ví dụ chuỗi đan dấu giảm nửa tổng và định lý Mertens cho tích Cauchy (video có lời thuyết minh, khoảng 3 phút)." %}
+
 <div class="textbook-proof" markdown="1">
 **Ý chứng minh Định lý 2 (Dirichlet).** Gọi $\sum_{n=1}^\infty a_n = S$ (hội tụ tuyệt đối) và $(a_{\sigma(n)})$ là một hoán vị bất kỳ. Cho $\varepsilon>0$, chọn $N$ đủ lớn sao cho phần đuôi $\sum_{n>N}\lvert a_n\rvert < \varepsilon$. Vì $\sigma$ là song ánh, sau một chỉ số $M$ đủ lớn, tổng riêng $\tilde{S}_M$ của chuỗi mới đã chứa trọn vẹn tất cả các số hạng $a_1, \dots, a_N$. Khi đó hiệu $\tilde{S}_M - S_N$ chỉ gồm các số hạng có chỉ số gốc $> N$, nên:
 
