@@ -85,6 +85,8 @@ Thử với $f=x^2+y^2$: $z_r=2x\cos\theta+2y\sin\theta=2r$, khớp với $z=r^2
 
 {% include reel.html src="chain-rule-jacobian.mp4" caption="Quy tắc chuỗi và ma trận Jacobi: điểm chạy trên đường tròn, ô lưới nhỏ qua hai phép biến đổi G rồi F, hệ số phóng diện tích nhân với nhau, kiểm tra bằng số, sơ đồ đường đi, nhân ma trận, toạ độ cực và tốc độ tăng trưởng (video không lời, khoảng 3 phút 12 giây)." %}
 
+{% include reel.html src="calc-1004-multivar-chain-rule.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Quy tắc dây chuyền nhiều biến qua sơ đồ cây phụ thuộc, nhân dọc theo nhánh và cộng mọi con đường cho cả 1 tham số t (dz/dt = ∇z · r′(t)) lẫn 2 tham số (u, v) (khoảng 3 phút 4 giây)." %}
+
 ## 4. Ma trận Jacobi: Quy tắc chuỗi ở dạng tổng quát
 
 Khi ánh xạ đi từ $\mathbb{R}^n$ vào $\mathbb{R}^m$, đạo hàm không còn là một số hay một vector, mà là một **ma trận** gom toàn bộ đạo hàm riêng cấp một:

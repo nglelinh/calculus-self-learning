@@ -48,6 +48,8 @@ Vì $H$ đối xứng (định lý Schwarz), $H$ có hai trục cong chính tr�
 
 {% include reel.html src="saddle-point-hessian.mp4" caption="Điểm yên ngựa và ma trận Hessian: z = x² − y² có mặt phẳng tiếp xúc nằm ngang nhưng cong lên theo x, cong xuống theo y; độ cong theo mọi hướng, ba loại điểm tới hạn, yên ngựa xy, kiểm tra D, ví dụ x³ − 3x + y² và viên bi lăn khỏi yên ngựa (video không lời, khoảng 3 phút 4 giây)." %}
 
+{% include reel.html src="calc-1201-hessian-extrema.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Tìm điểm dừng ∇f = (0, 0), tính biệt thức Hessian D = f_xx f_yy − (f_xy)², phân loại cực đại/cực tiểu/yên ngựa trên f(x, y) = x³ + y³ − 3xy tại (0, 0) và (1, 1) (khoảng 3 phút 4 giây)." %}
+
 {% include interactive-frame.html path="interactives/chapter12/hessian-classifier.html" title="Hessian và loại điểm tới hạn" description="Kéo điểm, xem Hessian, hai trị riêng và màu theo loại; nền xanh lá phủ kín nghĩa là hàm lồi." height="720px" %}
 
 ## 3. Điều kiện cần và Tiêu chuẩn đạo hàm cấp hai

@@ -72,6 +72,8 @@ Chia $[a, b]$ thành $n$ đoạn bằng nhau có độ dài $h = \dfrac{b-a}{n}$
 
 {% include reel.html src="calc-0405-numerical-integration.mp4" caption="Tích phân gần đúng bằng quy tắc hình thang, trung điểm và Simpson." %}
 
+{% include reel.html src="calc-0405-trapezoid-simpson.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): So sánh quy tắc Hình thang (h/2)[1,2,...,2,1], sai số O(1/n²) và quy tắc Simpson (h/3)[1,4,2,...,4,1] với n chẵn, sai số O(1/n⁴) chính xác tuyệt đối tới đa thức bậc 3 (khoảng 3 phút 4 giây)." %}
+
 ## 3. Bản chất toán học: Nội suy đa thức và sự đặc biệt của Simpson
 
 Tại sao hình chữ nhật, hình thang và parabol lại là nền tảng của tính tích phân gần đúng?
