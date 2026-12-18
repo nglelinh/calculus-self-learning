@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.200
+Tính thể tích tròn xoay: cắt lát ĐĨA (π r² dx) hay bóc VỎ TRỤ (2π r h dx)? Cả hai đều khớp nhau 100%!
+
+00:00:16.750 --> 00:00:28.350
+Phương pháp Đĩa / Vành khăn:  dV = π (R² − r²) · (độ dày)  — lát cắt VUÔNG GÓC trục quay.
+
+00:00:34.333 --> 00:00:45.053
+Phương pháp Vỏ trụ:  dV = 2π · r · h · (độ dày)  — dải cắt SONG SONG trục quay (trải phẳng thành hộp chữ nhật!).
+
+00:00:51.042 --> 00:00:58.642
+Cùng một khối: miền dưới y = x − x² (trên [0, 1]) đem quay quanh trục tung Oy!
+
+00:01:04.625 --> 00:01:16.785
+Cách 1 — Vỏ trụ:  V = 2π ∫₀¹ x(x − x²) dx = 2π [x³/3 − x⁴/4]₀¹ = 2π (1/12) = π/6!
+
+00:01:22.750 --> 00:01:32.830
+Cách 2 — Vành khăn: giải x − x² = y ⇒ x = ½(1 ± √(1 − 4y)),  y ∈ [0, 1/4].
+
+00:01:38.792 --> 00:01:48.712
+V = π ∫₀^{1/4} (R² − r²) dy = π ∫₀^{1/4} √(1 − 4y) dy = π [−(1/6)(1 − 4y)^{3/2}]₀^{1/4} = π/6 ✓!
+
+00:01:54.708 --> 00:02:04.548
+Mẹo chọn: quay quanh Ox (hàm y(x)) → ĐĨA  |  quay quanh Oy (hàm y(x)) → VỎ TRỤ (khỏi giải ngược!).
+
+00:02:10.542 --> 00:02:18.862
+Trục quay dịch x = c: bán kính vỏ trụ đổi thành r = |x − c|. Luôn giữ r ≥ 0!
+
+00:02:24.833 --> 00:02:34.353
+Đĩa: vuông góc (π r² dx)  •  Vỏ trụ: song song (2π r h dx) — chọn cách nào không phải giải ngược hàm!

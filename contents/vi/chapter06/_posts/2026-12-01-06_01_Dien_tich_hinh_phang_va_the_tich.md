@@ -137,6 +137,8 @@ Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính
 
 {% include reel.html src="calc-0601-volume-toon.mp4" caption="Thể tích bằng tích phân, dạng hoạt hình 3D: ước lượng bằng một hình trụ (gấp đôi thể tích thật), cắt khối nước thành đĩa (4, 8, 16, 64 lát cho 10π, 9π, 8,5π, 8,125π, tiến về 8π), vòng đệm khi quay miền giữa y = x và y = x² quanh Ox (2π/15), vỏ trụ trải phẳng khi quay quanh Oy (π/6), nguyên lý Cavalieri và thể tích kim tự tháp a²h/3 (có lời đọc tiếng Việt, khoảng 4 phút 40 giây)." %}
 
+{% include reel.html src="calc-0601-volume-disk-shell.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): So sánh trực quan phương pháp Đĩa/Vành khăn và Vỏ trụ trên cùng một khối tròn xoay y = x − x² quanh trục Oy, quy tắc chọn lát cắt nhanh và lưu ý khi dịch trục quay (khoảng 3 phút 4 giây)." %}
+
 ## 5. Khám phá quy luật: Tốc độ đầy của các loại bồn chứa
 
 <div class="textbook-example" markdown="1">

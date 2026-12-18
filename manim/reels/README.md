@@ -131,3 +131,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0104_equivalent_infinitesimals.py` (`EquivalentInfinitesimals`) | `~` | `calc-0104-equivalent-infinitesimals.mp4` (vi, ~3:04, có lời) | 01_04 |
 | `calc_0904_polar_cylindrical_spherical.py` (`PolarCylindricalSpherical`) | `~` | `calc-0904-polar-cylindrical-spherical.mp4` (vi, ~3:04, có lời) | 09_04 |
 | `calc_1401_div_curl_jacobian.py` (`DivCurlJacobian`) | `~` | `calc-1401-div-curl-jacobian.mp4` (vi, ~3:04, có lời) | 14_01 |
+| `calc_0301_lhopital_limits.py` (`LHopitalLimits`) | `~` | `calc-0301-lhopital-limits.mp4` (vi, ~3:04, có lời) | 02_06 |
+| `calc_0601_volume_disk_shell.py` (`VolumeDiskShell`) | `~` | `calc-0601-volume-disk-shell.mp4` (vi, ~3:04, có lời) | 06_01 |
+| `calc_0801_power_series_radius.py` (`PowerSeriesRadius`) | `~` | `calc-0801-power-series-radius.mp4` (vi, ~3:04, có lời) | 08_02 |

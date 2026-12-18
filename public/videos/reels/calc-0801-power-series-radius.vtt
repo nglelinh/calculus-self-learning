@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.920
+Chuỗi lũy thừa là đa thức dài vô tận: vùng nào hội tụ, vùng nào phân kỳ? Bí mật nằm ở bán kính hội tụ R!
+
+00:00:17.500 --> 00:00:27.020
+Dạng chuẩn:  ∑ aₙ (x − x₀)ⁿ.  Tâm x₀ luôn nằm chính giữa khoảng hội tụ đối xứng!
+
+00:00:33.000 --> 00:00:45.720
+3 kịch bản duy nhất:  R = 0 (chỉ tại x₀)  •  0 < R < ∞ (khoảng đối xứng)  •  R = ∞ (mọi x ∈ ℝ).
+
+00:00:51.708 --> 00:01:02.988
+Tìm R cực nhanh bằng tiêu chuẩn tỉ số:  R = lim |aₙ / aₙ₊₁|   (với L = lim |aₙ₊₁/aₙ|, R = 1/L).
+
+00:01:08.958 --> 00:01:20.478
+Ví dụ: ∑ xⁿ/n ⇒ R = lim (n+1)/n = 1. Chắc chắn hội tụ trên (−1, 1) và phân kỳ khi |x| > 1!
+
+00:01:26.458 --> 00:01:37.578
+Tại hai đầu mút |x − x₀| = R, tiêu chuẩn tỉ số BÓ TAY (L = 1). Bắt buộc thay từng biên vào kiểm tra riêng!
+
+00:01:43.542 --> 00:01:54.022
+Tại x = 1: ∑ 1/n (điều hòa) ⇒ PHÂN KỲ!   •   Tại x = −1: ∑ (−1)ⁿ/n (đan dấu) ⇒ HỘI TỤ!
+
+00:02:00.000 --> 00:02:08.640
+Miền hội tụ cuối cùng:  [−1, 1)  (nửa đóng nửa mở!). Quên kiểm tra biên là mất điểm ngay!
+
+00:02:14.625 --> 00:02:24.625
+Ví dụ R = ∞:  eˣ = ∑ xⁿ/n!  ⇒  R = lim (n+1) = ∞  (hội tụ tuyệt đối với mọi x ∈ ℝ!).
+
+00:02:30.583 --> 00:02:40.503
+Quy trình chuẩn: Tìm R bằng tỉ số → Vẽ (x₀−R, x₀+R) → Kiểm tra RIÊNG hai đầu mút để chốt [ ] hay ( )!
