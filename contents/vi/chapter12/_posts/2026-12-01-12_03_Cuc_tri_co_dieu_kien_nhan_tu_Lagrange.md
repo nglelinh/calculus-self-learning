@@ -44,6 +44,8 @@ Vì hai đường tiếp xúc nhau có chung đường tiếp tuyến, hai vecto
 
 {% include reel.html src="lagrange-tangent-contours.mp4" caption="Đường mức xy = c phồng dần cho tới khi vừa chạm elip x²/4 + y² = 1; tại điểm chạm ∇f song song ∇g; cực tiểu −1 với λ âm, ý nghĩa của λ khi nới ràng buộc (giá bóng), và bài toán hàng rào x + 2y = 2 (video không lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-1203-lagrange-parallel-gradients.mp4" caption="Nhân tử Lagrange và hai gradient cùng phương: đẩy các đường mức hypebol x·y = c đến khi vừa chạm tiếp xúc đường tròn x² + y² = 2, so sánh trực tiếp ∇f và ∇g tại điểm cắt xuyên với điểm tiếp xúc (1, 1) nơi ∇f = (1, 1) ∥ ∇g = (2, 2), 4 điểm ứng viên (±1, ±1) và kiểm chứng ý nghĩa giá bóng λ = 1/2 khi nới ràng buộc k từ 2 lên 2,2 (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 {% include interactive-frame.html path="interactives/chapter12/lagrange.html" title="Nhân tử Lagrange" description="Đi dọc ràng buộc; tại cực trị ∇f song song với ∇g." height="700px" %}
 
 ## 3. Định lý Lagrange và Chứng minh

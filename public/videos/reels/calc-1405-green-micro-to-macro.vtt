@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:11.025
+Làm sao tính lưu thông dọc theo đường biên ngoằn ngoèo? Định lý Green biến nó thành tổng các vòng xoáy tí hon bên trong miền!
+
+2
+00:00:16.000 --> 00:00:30.362
+Quanh một ô vuông nhỏ (ngược chiều kim đồng hồ), lưu thông ≈ (∂Q/∂x − ∂P/∂y) · ΔxΔy — tức độ xoáy vi mô nhân diện tích ô.
+
+3
+00:00:35.208 --> 00:00:44.633
+Đặt hai ô kề nhau: trên cạnh chung ở giữa, ô trái đi lên còn ô phải đi xuống — hai mũi tên ngược chiều nhau!
+
+4
+00:00:49.000 --> 00:00:58.746
+Hai tích phân trên cạnh chung ngược dấu nên triệt tiêu về 0! Chỉ còn lại lưu thông trên đường biên ngoài cùng.
+
+5
+00:01:03.583 --> 00:01:12.903
+Với lưới 2×2: cả 4 cạnh chung bên trong đều triệt tiêu từng cặp, chỉ còn lại vòng biên ngoài cùng ngược chiều kim đồng hồ.
+
+6
+00:01:17.708 --> 00:01:31.587
+Chia mịn 4×4 rồi 8×8: mọi cạnh bên trong đều tự hủy sạch sẽ, tổng xoáy vi mô = lưu thông vĩ mô ngoài biên!
+
+7
+00:01:36.417 --> 00:01:48.275
+Định lý Green: ∮_∂D (P dx + Q dy) = ∬_D (∂Q/∂x − ∂P/∂y) dA (đường biên định hướng ngược chiều kim đồng hồ).
+
+8
+00:01:53.125 --> 00:02:03.233
+Chọn P = −y/2, Q = x/2 ⇒ ∂Q/∂x − ∂P/∂y = 1/2 − (−1/2) = 1. Khi đó ∬_D 1 dA chính là diện tích của miền D!
+
+9
+00:02:07.625 --> 00:02:22.017
+Với elip x = a·cos t, y = b·sin t: ½∮(x dy − y dx) = ½∫₀²π ab(cos²t + sin²t) dt = πab!
+
+10
+00:02:26.875 --> 00:02:36.964
+Hệ quả: nếu ∂Q/∂x = ∂P/∂y trên miền không có lỗ (đơn liên), lưu thông quanh mọi vòng kín đều bằng 0!
+
+11
+00:02:41.833 --> 00:02:55.009
+Định lý Green: tổng xoáy vi mô bên trong = lưu thông vĩ mô ngoài biên. Bước đệm trực tiếp đến Stokes & Gauss!

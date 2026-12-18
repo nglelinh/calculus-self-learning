@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:11.386
+Đạo hàm đo độ dốc tiếp tuyến, tích phân đo diện tích dưới đường cong. Định lý cơ bản của giải tích khẳng định chúng là hai phép toán ngược nhau!
+
+2
+00:00:16.333 --> 00:00:29.634
+Cố định a và cho ranh giới phải x trượt dọc trục hoành. Diện tích quét được dưới đường cong tạo thành hàm diện tích A(x) = ∫ₐˣ f(t) dt.
+
+3
+00:00:34.000 --> 00:00:44.418
+Tại x, A(x) đang tăng nhanh bao nhiêu? Nhích x thêm một đoạn nhỏ h: phần diện tích tăng thêm ΔA là dải hẹp nằm giữa x và x + h.
+
+4
+00:00:48.792 --> 00:01:00.787
+Dải hẹp rộng h, cao xấp xỉ f(x), nên ΔA ≈ f(x)·h. Phần chóp cong phía trên chênh lệch rất nhỏ so với toàn bộ dải.
+
+5
+00:01:05.167 --> 00:01:17.883
+Chia cả hai vế cho h: ΔA/h ≈ f(x). Khi cho h → 0, chiều cao min và max trên [x, x+h] đều hội tụ về đúng f(x)!
+
+6
+00:01:22.250 --> 00:01:35.540
+Do đó A'(x) = f(x)! Đồ thị càng cao, diện tích tăng càng nhanh; khi f(x) < 0, diện tích có dấu giảm dần.
+
+7
+00:01:40.417 --> 00:01:49.714
+Ví dụ thực tế: diện tích dưới đường cong vận tốc v(t) chính là quãng đường s(t) mà xe đã đi được.
+
+8
+00:01:54.542 --> 00:02:08.457
+Nếu F' = f thì A(x) = F(x) + C. Vì A(a) = 0 nên C = −F(a), suy ra ∫ₐᵇ f(x) dx = F(b) − F(a).
+
+9
+00:02:13.292 --> 00:02:25.933
+Kiểm chứng với ∫₀² x² dx: nguyên hàm F(x) = x³/3. Tính ngay F(2) − F(0) = 8/3 − 0 = 8/3 ≈ 2,667!
+
+10
+00:02:30.792 --> 00:02:40.170
+Hai chiều ngược nhau: d/dx ∫ₐˣ f(t) dt = f(x) và ∫ₐᵇ F'(x) dx = F(b) − F(a).
+
+11
+00:02:44.542 --> 00:02:54.271
+Định lý cơ bản biến tổng vô hạn thành phép trừ gọn gàng tại hai đầu mút — trái tim kết nối vi phân và tích phân.
