@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.080
+Quy tắc dây chuyền nhiều biến: thay đổi của t truyền tới z qua NHIỀU con đường song song!
+
+00:00:17.625 --> 00:00:29.865
+Luật vàng sơ đồ cây:  NHÂN dọc từng nhánh  →  CỘNG tất cả các nhánh cùng kết thúc ở biến đó!
+
+00:00:35.833 --> 00:00:46.633
+dz/dt  =  (∂z/∂x)·(dx/dt)  +  (∂z/∂y)·(dy/dt)   (đạo hàm toàn phần theo t).
+
+00:00:52.625 --> 00:01:02.945
+Góc nhìn vectơ:  dz/dt  =  ∇z · r′(t)  =  (zₓ, zᵧ) · (x′(t), y′(t))!
+
+00:01:08.917 --> 00:01:18.997
+Ví dụ: z = x² y   với   x(t) = t²,  y(t) = sin t.  Tìm dz/dt!
+
+00:01:24.958 --> 00:01:36.718
+Nhánh x: (2xy)(2t) = 4t³ sin t  •  Nhánh y: (x²)(cos t) = t⁴ cos t ⇒ tổng: 4t³ sin t + t⁴ cos t!
+
+00:01:42.708 --> 00:01:53.348
+Kiểm chứng: z(t) = t⁴ sin t ⇒ dz/dt = 4t³ sin t + t⁴ cos t  (khớp 100%!).
+
+00:01:59.333 --> 00:02:10.133
+Nhiều biến trung gian x(u,v), y(u,v):  ∂z/∂u = (∂z/∂x)(∂x/∂u) + (∂z/∂y)(∂y/∂u).
+
+00:02:16.125 --> 00:02:25.485
+Ký hiệu chuẩn: d/dt (1 biến độc lập duy nhất)  •  ∂/∂u (đạo hàm riêng khi có nhiều biến độc lập).
+
+00:02:31.458 --> 00:02:40.658
+Sơ đồ cây: nhân theo nhánh, cộng các nhánh!  dz/dt = ∇z · r′(t)!

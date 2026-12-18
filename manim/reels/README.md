@@ -134,3 +134,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0301_lhopital_limits.py` (`LHopitalLimits`) | `~` | `calc-0301-lhopital-limits.mp4` (vi, ~3:04, có lời) | 02_06 |
 | `calc_0601_volume_disk_shell.py` (`VolumeDiskShell`) | `~` | `calc-0601-volume-disk-shell.mp4` (vi, ~3:04, có lời) | 06_01 |
 | `calc_0801_power_series_radius.py` (`PowerSeriesRadius`) | `~` | `calc-0801-power-series-radius.mp4` (vi, ~3:04, có lời) | 08_02 |
+| `calc_0405_trapezoid_simpson.py` (`TrapezoidSimpson`) | `~` | `calc-0405-trapezoid-simpson.mp4` (vi, ~3:04, có lời) | 04_05 |
+| `calc_1004_multivar_chain_rule.py` (`MultivarChainRule`) | `~` | `calc-1004-multivar-chain-rule.mp4` (vi, ~3:04, có lời) | 11_01 |
+| `calc_1201_hessian_extrema.py` (`HessianExtrema`) | `~` | `calc-1201-hessian-extrema.mp4` (vi, ~3:04, có lời) | 12_01 |
