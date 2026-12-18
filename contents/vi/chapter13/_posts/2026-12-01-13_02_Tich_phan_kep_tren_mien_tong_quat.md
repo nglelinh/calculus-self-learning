@@ -46,6 +46,8 @@ Miền thực tế hiếm khi là hình chữ nhật: chúng có thể là tam g
 
 {% include reel.html src="calc-1302-double-integral-general.mp4" caption="Quét miền loại I và loại II, vẽ hình miền D để đổi thứ tự lấy tích phân theo định lý Fubini giúp giải gọn tích phân e^(x²) trong hai dòng (video có lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-1302-swap-order-double.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Quy trình 3 bước đổi thứ tự tích phân kép để giải cứu ∫₀¹∫ₓ¹ e^(y²) dy dx thành (e − 1)/2, kèm mẹo nhận diện sin(y)/y, cos(x²) và √(1 + x³) (khoảng 3 phút 4 giây)." %}
+
 ## 3. Định nghĩa và Định lý Fubini cho miền tổng quát
 
 <div class="textbook-definition" markdown="1">

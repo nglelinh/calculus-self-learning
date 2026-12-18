@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.240
+Gặp chuỗi số dương lạ — chọn tiêu chuẩn nào? Bản đồ 5 giây chọn đúng vũ khí ngay!
+
+00:00:19.333 --> 00:00:27.813
+Bước 0 (bắt buộc): lim aₙ ≠ 0  ⇒  PHÂN KỲ ngay lập tức! (Lưu ý: lim aₙ = 0 chưa chắc hội tụ.)
+
+00:00:34.292 --> 00:00:41.892
+Thấy n! hoặc aⁿ  ⇒  Tiêu chuẩn TỈ SỐ: L = lim |aₙ₊₁ / aₙ|. L < 1 hội tụ • L > 1 phân kỳ!
+
+00:00:48.375 --> 00:00:56.215
+Ví dụ: Σ 3ⁿ / n!  ⇒  aₙ₊₁/aₙ = 3/(n+1) → 0 < 1  ⇒  HỘI TỤ cực nhanh!
+
+00:01:02.708 --> 00:01:12.148
+Toàn bộ đội mũ n  ⇒  Tiêu chuẩn CĂN: L = lim ⁿ√aₙ. L < 1 hội tụ • L > 1 phân kỳ!
+
+00:01:18.625 --> 00:01:28.625
+Phân thức đa thức / căn thức (L = 1)  ⇒  GIỚI HẠN SO SÁNH với chuỗi p: Σ 1/nᵖ!
+
+00:01:35.125 --> 00:01:46.085
+Σ (√n + 1)/(n² + 5)  ~  n^(1/2) / n² = 1/n^(3/2). Vì p = 3/2 > 1  ⇒  HỘI TỤ ✓
+
+00:01:52.583 --> 00:02:03.383
+Gặp ln n đặc biệt  ⇒  Tiêu chuẩn TÍCH PHÂN: ∫₂^∞ dx/(x ln x) = [ln(ln x)] → ∞ (PHÂN KỲ).
+
+00:02:09.875 --> 00:02:21.635
+BẪY L = 1: Cả Σ 1/n (phân kỳ) và Σ 1/n² (hội tụ) đều cho L = 1! Phải đổi tiêu chuẩn.
+
+00:02:28.125 --> 00:02:38.365
+Bản đồ 5 giây: lim≠0 → PK • n! → Tỉ số • (…)ⁿ → Căn • phân thức → so sánh 1/nᵖ!

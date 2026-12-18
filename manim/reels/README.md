@@ -137,3 +137,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0405_trapezoid_simpson.py` (`TrapezoidSimpson`) | `~` | `calc-0405-trapezoid-simpson.mp4` (vi, ~3:04, có lời) | 04_05 |
 | `calc_1004_multivar_chain_rule.py` (`MultivarChainRule`) | `~` | `calc-1004-multivar-chain-rule.mp4` (vi, ~3:04, có lời) | 11_01 |
 | `calc_1201_hessian_extrema.py` (`HessianExtrema`) | `~` | `calc-1201-hessian-extrema.mp4` (vi, ~3:04, có lời) | 12_01 |
+| `calc_0501_u_sub_deep.py` (`USubDeep`) | `~` | `calc-0501-u-sub-deep.mp4` (vi, ~3:04, có lời) | 05_01 |
+| `calc_0703_positive_series_strategy.py` (`PositiveSeriesStrategy`) | `~` | `calc-0703-positive-series-strategy.mp4` (vi, ~3:04, có lời) | 07_03 |
+| `calc_1302_swap_order_double.py` (`SwapOrderDouble`) | `~` | `calc-1302-swap-order-double.mp4` (vi, ~3:04, có lời) | 13_02 |
