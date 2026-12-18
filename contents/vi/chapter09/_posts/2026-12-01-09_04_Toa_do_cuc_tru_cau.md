@@ -160,6 +160,8 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau:
 
 {% include reel.html src="polar-grid-warp.mp4" caption="Tờ giấy kẻ ô (θ, r) cuộn thành lưới cực, ô diện tích r dr dθ, hoa hồng r = cos kθ và lưới cầu; diện tích hình tròn bằng cách bóc vành, đường tim với diện tích 3π/2, xoắn ốc Archimedes và lô-ga-rít, đổi phương trình sang toạ độ cực, và tích phân Gauss ∫ e^(−x²) dx = √π (video không lời, khoảng 3 phút 10 giây)." %}
 
+{% include reel.html src="calc-0904-polar-cylindrical-spherical.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Ý nghĩa hình học của hệ số Jacobian trong tọa độ cực (r dr dθ), trụ (r dr dθ dz) và cầu (ρ² sin φ dρ dφ dθ), ví dụ r = 2 cos θ và kiểm chứng thể tích hình cầu (4/3)πR³ (khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Hệ tọa độ cực, trụ và cầu là nền tảng cho định vị địa lý toàn cầu và điều khiển cảm biến kỹ thuật.

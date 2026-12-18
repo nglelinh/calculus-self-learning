@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.520
+Vì sao đổi sang cực phải nhân r, sang cầu phải nhân ρ² sin φ? Đó chính là độ dài thật của các cạnh cung!
+
+00:00:17.083 --> 00:00:29.003
+Tọa độ cực: cạnh hướng tâm = dr  |  cạnh cung tròn = r · dθ ⇒ ô diện tích dA = r dr dθ.
+
+00:00:34.792 --> 00:00:48.392
+Ví dụ: r = 2 cos θ trên [−π/2, π/2] ⇒ A = ½ ∫ (2 cos θ)² dθ = 2 ∫ cos²θ dθ = π (= π·1²!).
+
+00:00:54.375 --> 00:01:07.495
+Tọa độ trụ = cực + trục z:  dV = (r dr dθ) · dz = r dr dθ dz.
+
+00:01:13.458 --> 00:01:23.698
+Mẹo nhận diện tọa độ trụ: thấy hình trụ, nón, paraboloid hoặc x² + y² ⇒ chọn (r, θ, z)!
+
+00:01:29.667 --> 00:01:41.347
+Tọa độ cầu (ρ, φ, θ): khoảng cách ρ từ gốc, góc cực φ từ +Oz (0 đến π), góc vòng θ (0 đến 2π).
+
+00:01:47.333 --> 00:02:00.053
+3 cạnh hộp cầu:  dρ  ×  (ρ dφ)  ×  (ρ sin φ dθ)  ⇒  dV = ρ² sin φ dρ dφ dθ!
+
+00:02:06.042 --> 00:02:18.842
+Kiểm chứng: V = (∫₀ᴿ ρ² dρ)(∫₀ᵖⁱ sin φ dφ)(∫₀²ᵖⁱ dθ) = (R³/3) · 2 · 2π = (4/3)πR³!
+
+00:02:24.833 --> 00:02:36.753
+Chọn nhanh:  x²+y² (2D) → Cực  |  x²+y² (3D) → Trụ  |  x²+y²+z² → Cầu!
+
+00:02:42.750 --> 00:02:55.390
+Nhớ bằng hình học:  Cực: r dr dθ  •  Trụ: r dr dθ dz  •  Cầu: ρ² sin φ dρ dφ dθ!

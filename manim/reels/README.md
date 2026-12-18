@@ -128,3 +128,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0304_optim_constraints_bounds.py` (`OptimConstraintsBounds`) | `~` | `calc-0304-optim-constraints-bounds.mp4` (vi, ~3:04, có lời) | 03_04 |
 | `calc_0505_improper_p_test_limit.py` (`ImproperPTestLimit`) | `~` | `calc-0505-improper-p-test-limit.mp4` (vi, ~3:04, có lời) | 05_05 |
 | `calc_1102_dir_deriv_gradient_dot.py` (`DirDerivGradientDot`) | `~` | `calc-1102-dir-deriv-gradient-dot.mp4` (vi, ~3:04, có lời) | 11_02 |
+| `calc_0104_equivalent_infinitesimals.py` (`EquivalentInfinitesimals`) | `~` | `calc-0104-equivalent-infinitesimals.mp4` (vi, ~3:04, có lời) | 01_04 |
+| `calc_0904_polar_cylindrical_spherical.py` (`PolarCylindricalSpherical`) | `~` | `calc-0904-polar-cylindrical-spherical.mp4` (vi, ~3:04, có lời) | 09_04 |
+| `calc_1401_div_curl_jacobian.py` (`DivCurlJacobian`) | `~` | `calc-1401-div-curl-jacobian.mp4` (vi, ~3:04, có lời) | 14_01 |

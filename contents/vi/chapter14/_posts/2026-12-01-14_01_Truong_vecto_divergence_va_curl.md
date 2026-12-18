@@ -48,6 +48,8 @@ Xét một ô vuông nhỏ cạnh $h$ tâm $(a, b)$ trong mặt phẳng với tr
 
 {% include reel.html src="curl-circulation-square.mp4" caption="Cho một chấm sáng đi một vòng quanh hình vuông nhỏ và cộng phần của F theo hướng đi trên từng cạnh; thu nhỏ ô thì tỉ số lưu thông / diện tích tiến tới $\operatorname{curl}F=\partial Q/\partial x-\partial P/\partial y$ (có lời thuyết minh, khoảng 3 phút 05 giây)." %}
 
+{% include reel.html src="calc-1401-div-curl-jacobian.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Đọc vị trường vectơ qua ma trận đạo hàm M (2×2): div F = tr(M), curl F = Q_x − P_y, phân tích trực quan trường nguồn, xoáy, yên ngựa, xoắn ốc và tách đối xứng / phản đối xứng (khoảng 3 phút 4 giây)." %}
+
 ## 3. Định nghĩa chính thức và Tính toán
 
 <div class="textbook-definition" markdown="1">

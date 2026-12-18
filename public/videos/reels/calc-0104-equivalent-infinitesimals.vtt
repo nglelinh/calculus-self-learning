@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.030
+Khi x → 0: sin x ~ x và tan x ~ x. Vậy lim (tan x − sin x)/x³ có bằng 0 không? KHÔNG — đáp số là 1/2!
+
+00:00:18.583 --> 00:00:29.623
+f(x) ~ g(x) khi x → 0  ⇔  lim_{x→0} f(x) / g(x) = 1. Rất sát 0, hai đồ thị dính chặt vào nhau!
+
+00:00:35.417 --> 00:00:47.817
+5 cặp vàng khi x → 0: sin x ~ x  •  tan x ~ x  •  eˣ − 1 ~ x  •  ln(1+x) ~ x  •  1 − cos x ~ x²/2.
+
+00:00:53.792 --> 00:01:05.232
+An toàn trong TÍCH / THƯƠNG: lim (sin 3x) / (tan 2x) = lim (3x) / (2x) = 3/2!
+
+00:01:11.208 --> 00:01:23.128
+Cảnh báo trong TỔNG / HIỆU: nếu số hạng đầu triệt tiêu nhau (x − x = 0), sai số bậc cao sẽ trở thành nhân vật chính!
+
+00:01:29.125 --> 00:01:39.445
+Cách làm SAI: thay thô tan x ~ x và sin x ~ x ⇒ (x − x) / x³ = 0 (MẤT HẾT phần bậc 3!).
+
+00:01:45.417 --> 00:01:57.737
+Cách làm ĐÚNG (giữ tới bậc 3): tan x ≈ x + x³/3  và  sin x ≈ x − x³/6 ⇒ hiệu ≈ (1/3 + 1/6)x³ = x³/2!
+
+00:02:03.708 --> 00:02:15.228
+Chia cho x³: lim (tan x − sin x)/x³ = lim (x³/2)/x³ = 1/2! Kiểm chứng: sin x(1 − cos x)/(x³ cos x) → 1 · (1/2) / 1 = 1/2.
+
+00:02:21.208 --> 00:02:32.408
+Quy tắc vàng: (1) Biến hiệu thành tích nếu được, hoặc (2) Khai triển cao thêm cho tới khi khác 0!
+
+00:02:38.375 --> 00:02:49.095
+Ghi nhớ: tương đương an toàn trong × và ÷; trong + và − có triệt tiêu phải giữ thêm bậc cao!
