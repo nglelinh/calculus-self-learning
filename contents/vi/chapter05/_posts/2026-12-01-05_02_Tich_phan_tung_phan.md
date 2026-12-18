@@ -51,6 +51,8 @@ Giả sử $u(x)$ và $v(x)$ cùng tăng từ điểm $A\bigl(u(a), v(a)\bigr)$ 
 
 {% include reel.html src="integration-by-parts-picture.mp4" caption="Tích phân từng phần bằng hình: trong mặt phẳng (u, v), diện tích ∫u dv cộng ∫v du bằng hiệu hai hình chữ nhật uv; ví dụ ∫x cos x, ∫x²eˣ (dùng hai lần), vòng lặp ∫eˣ sin x, chọn u theo LIATE và ∫ln x (video không lời, khoảng 3 phút 6 giây)." %}
 
+{% include reel.html src="calc-0502-ibp-area-split.mp4" caption="Tích phân từng phần: từ quy tắc tích d(uv) = u dv + v du đến bức tranh chia đôi hình chữ L trên mặt phẳng (u, v) (∫u dv + ∫v du = u₂v₂ − u₁v₁), ví dụ ∫x·cos x dx kèm đối chiếu cách chọn ngược sai lầm, mẹo ∫ln x dx đặt dv = 1·dx và thứ tự ưu tiên chọn u theo LIATE (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật chọn $u$ và $dv$
 
 <div class="textbook-example" markdown="1">

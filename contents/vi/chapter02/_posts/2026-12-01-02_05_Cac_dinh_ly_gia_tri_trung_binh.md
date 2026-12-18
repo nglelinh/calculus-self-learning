@@ -44,6 +44,8 @@ Hãy quan sát chuỗi logic hình học đi từ đỉnh đồi đến dây cun
 
 {% include reel.html src="mean-value-theorem.mp4" caption="Định lý giá trị trung bình: xe đi 120 km hết 2 giờ, có lúc đồng hồ chỉ đúng 60 km/h, nơi tiếp tuyến song song với cát tuyến; với x² điểm c nằm chính giữa, |x| có góc nhọn nên định lý hỏng, ước lượng |sin b − sin a| ≤ |b − a| và tính nhẩm √101 (video không lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-0205-mvt-rolle-cauchy.mp4" caption="Định lý giá trị trung bình từ Rolle đến Lagrange: trực giác xe đi 120 km hết 2 giờ, định lý Rolle f(a) = f(b) suy ra tiếp tuyến ngang tại đỉnh, trượt dây cung song song chạm tiếp xúc đường cong, mẹo chứng minh bằng hàm h(x), kiểm chứng f(x) = x² trên [0, 2] có c = 1, phản ví dụ |x| gãy góc, cùng hệ quả |sin b − sin a| ≤ |b − a| và f' = 0 ⇒ hàm hằng (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật qua ví dụ kiểm chứng
 
 <div class="textbook-example" markdown="1">

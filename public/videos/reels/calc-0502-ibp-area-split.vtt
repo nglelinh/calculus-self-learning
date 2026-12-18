@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:12.875
+Khi phép đổi biến bó tay với ∫x·cos x dx hay ∫ln x dx, tích phân từng phần chính là bức tranh cắt hình chữ nhật cực kỳ đẹp mắt!
+
+2
+00:00:17.833 --> 00:00:29.389
+Từ quy tắc tích d(u·v) = u dv + v du, lấy tích phân hai vế ta được: ∫u dv = u·v − ∫v du.
+
+3
+00:00:34.167 --> 00:00:44.732
+Trên mặt phẳng (u, v), một đường cong từ (u₁, v₁) đến (u₂, v₂) chia hình chữ L thành hai vùng diện tích bổ khuyết cho nhau.
+
+4
+00:00:49.125 --> 00:01:01.003
+Vùng xanh (bên trái): tổng dải ngang ∫u dv. Vùng vàng (bên dưới): tổng dải dọc ∫v du.
+
+5
+00:01:05.375 --> 00:01:18.604
+∫u dv + ∫v du = u₂v₂ − u₁v₁ ⇒ muốn tìm ∫u dv khó, chỉ cần lấy hiệu hai hình chữ nhật trừ đi ∫v du dễ!
+
+6
+00:01:23.500 --> 00:01:33.633
+Ví dụ ∫x·cos x dx: chọn u = x (⇒ du = dx), dv = cos x dx (⇒ v = sin x).
+
+7
+00:01:38.000 --> 00:01:47.370
+Thay vào: ∫x·cos x dx = x·sin x − ∫sin x dx = x·sin x + cos x + C!
+
+8
+00:01:51.750 --> 00:02:01.679
+Chọn ngược lại (u = cos x, dv = x dx): v = x²/2 làm bậc của x tăng vọt, tích phân mới càng phức tạp hơn!
+
+9
+00:02:06.042 --> 00:02:19.161
+Mẹo hay với ∫ln x dx: đặt u = ln x (du = dx/x), dv = 1·dx (v = x) ⇒ ∫ln x dx = x·ln x − ∫1 dx = x·ln x − x + C!
+
+10
+00:02:23.958 --> 00:02:36.244
+Quy tắc chọn u ưu tiên (LIATE): Logarit → Lượng giác ngược (Inverse trig) → Đa thức (Algebraic) → Lượng giác (Trig) → Mũ (Exp).
+
+11
+00:02:41.125 --> 00:02:52.701
+Tích phân từng phần: ∫u dv = uv − ∫v du — chuyển diện tích khó sang vùng bù trừ dễ nhờ chọn u hợp lý!

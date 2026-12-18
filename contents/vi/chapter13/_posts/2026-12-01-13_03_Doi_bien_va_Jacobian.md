@@ -44,6 +44,8 @@ $$\Delta A \approx \lvert\det(T_u, T_v)\rvert\,du\,dv = \left\lvert\det\begin{pm
 
 {% include reel.html src="jacobian-area-scaling.mp4" caption="Định thức Jacobi là hệ số phóng diện tích: từ phép biến đổi tuyến tính, phép cong, đến tích phân Gauss bằng toạ độ cực; lưới cực với dA = r dr dθ, ví dụ ∬(x² + y²) dA và nửa cầu, định thức âm làm lật hướng, và phép đổi biến u = x + y, v = y − x (video không lời, khoảng 3 phút 1 giây)." %}
 
+{% include reel.html src="calc-1303-jacobian-local-scaling.mp4" caption="Đổi biến và định thức Jacobi: biến hình ô vuông đơn vị thành hình bình hành có diện tích |det(A)|, ô lưới cong duỗi thẳng cục bộ, dẫn ra J = r trong tọa độ cực và so sánh trực tiếp ô lưới r = 3 lớn gấp 3× ô r = 1, cùng ví dụ đổi biến tuyến tính u = x + y, v = y − x (|J| = 1/2) (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 {% include interactive-frame.html path="interactives/chapter13/change-of-variables.html" title="Lưới đổi biến và hệ số |J|" description="Toạ độ cực, phép tuyến tính, (u² − v², 2uv): so diện tích ô ảnh với |J|·ΔuΔv." height="720px" %}
 
 ## 3. Định lý đổi biến và Chứng minh ý chính

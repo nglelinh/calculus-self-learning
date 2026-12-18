@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:13.220
+Đi 120 km hết 2 giờ ⇒ tốc độ trung bình 60 km/h. Có chắc chắn một lúc kim đồng hồ chỉ đúng 60 km/h? Định lý giá trị trung bình khẳng định: chắc chắn có!
+
+2
+00:00:17.792 --> 00:00:27.816
+Trường hợp đặc biệt — Định lý Rolle: hàm f liên tục trên [a, b], khả vi trên (a, b) và f(a) = f(b).
+
+3
+00:00:31.792 --> 00:00:45.006
+Khi đường cong không hằng, nó đạt đỉnh hoặc đáy tại c ∈ (a, b): tại đó tiếp tuyến nằm ngang, tức f'(c) = 0!
+
+4
+00:00:49.458 --> 00:01:00.462
+Nối A(a, f(a)) và B(b, f(b)) bằng dây cung có hệ số góc [f(b) − f(a)] / (b − a) — chính là tốc độ trung bình.
+
+5
+00:01:04.458 --> 00:01:16.589
+Trượt dây cung song song đến khi vừa chạm tiếp xúc đồ thị tại c ∈ (a, b): tại đó f'(c) = [f(b) − f(a)] / (b − a).
+
+6
+00:01:21.042 --> 00:01:34.167
+Mẹo chứng minh: xét h(x) = f(x) − [f(a) + k(x − a)]. Vì h(a) = h(b) = 0, định lý Rolle cho h'(c) = 0 ⇒ f'(c) = k!
+
+7
+00:01:38.583 --> 00:01:51.103
+Ví dụ f(x) = x² trên [0, 2]: độ dốc dây cung là (4 − 0)/(2 − 0) = 2. Giải f'(c) = 2c = 2 ⇒ c = 1 (chính giữa đoạn!).
+
+8
+00:01:55.500 --> 00:02:07.751
+Phản ví dụ: f(x) = |x| trên [−1, 1] liên tục và f(−1) = f(1) = 1, nhưng gãy góc tại x = 0 nên không có c nào để f'(c) = 0!
+
+9
+00:02:12.208 --> 00:02:25.575
+Hệ quả ước lượng: với f(x) = sin x, |f'(c)| = |cos c| ≤ 1 ⇒ |sin b − sin a| ≤ |b − a| với mọi số thực a, b!
+
+10
+00:02:29.542 --> 00:02:39.531
+Hệ quả vàng: f'(x) = 0 trên khoảng (a, b) ⇒ f(x) = C (hàm hằng). Đây là nền tảng để tìm mọi nguyên hàm!
+
+11
+00:02:44.000 --> 00:02:55.746
+Định lý giá trị trung bình: liên tục trên [a, b], khả vi trên (a, b) ⇒ ∃c ∈ (a, b) với f'(c) = [f(b) − f(a)] / (b − a).
