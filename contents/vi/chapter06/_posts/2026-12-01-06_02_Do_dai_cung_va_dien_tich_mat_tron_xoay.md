@@ -160,6 +160,8 @@ Nghịch lý thú vị: một chiếc sừng chứa được đúng $\pi$ lít s
 
 {% include reel.html src="arc-length-polyline.mp4" caption="Độ dài cung bằng đường gấp khúc: bánh xe lăn vẽ cycloid, đường gấp khúc 4, 16, 64 đoạn dần khít đường cong, tam giác vuông nhỏ cho Δs = √(Δx² + Δy²); cái bẫy bậc thang (độ dài luôn 2, không về √2), y = x² trên [0, 1] với L ≈ 1,4789, đa giác nội tiếp của Archimedes tiến về 2π, độ dài cycloid bằng diện tích dưới đường tốc độ, và đường Koch dài vô hạn (video không lời, khoảng 3 phút 9 giây)." %}
 
+{% include reel.html src="calc-0602-arclength-surface-area.mp4" caption="Vi phân độ dài cung ds trong 3 dạng biểu diễn, tại sao diện tích mặt tròn xoay bắt buộc dùng S = ∫ 2πr ds thay vì dx và ví dụ tính diện tích mặt y = √x (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 ### Nhóm A – Vật lý và Kỹ thuật

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.200
+Hồi quy tuyến tính = tối thiểu hóa hàm 2 biến L(a, b) bằng ∇L = 0!
+
+00:00:18.458 --> 00:00:29.818
+Hàm mất mát:  L(a, b) = Σ ( yᵢ − (a xᵢ + b) )²   (tổng bình phương phần dư).
+
+00:00:38.458 --> 00:00:47.578
+Tại sao bình phương? (1) Trơn, khả vi dễ giải ∇L = 0 • (2) Phạt mạnh sai số lớn!
+
+00:00:56.250 --> 00:01:05.130
+Điều kiện cực tiểu:  ∂L/∂b = 0   và   ∂L/∂a = 0  (hệ tuyến tính 2 ẩn!).
+
+00:01:13.792 --> 00:01:23.232
+Từ ∂L/∂b = 0  ⇒  ȳ = a·x̄ + b  (đường hồi quy LUÔN đi qua tâm khối (x̄, ȳ)!).
+
+00:01:31.875 --> 00:01:41.235
+a = Σ (xᵢ − x̄)(yᵢ − ȳ) / Σ (xᵢ − x̄)²   =   Cov(x, y) / Var(x)!
+
+00:01:49.875 --> 00:02:01.875
+3 điểm (1,2), (2,3), (3,5): x̄ = 2, ȳ = 10/3  ⇒  a = 3/2,  b = 1/3!
+
+00:02:10.542 --> 00:02:19.982
+Tổng quát nhiều biến (Normal Equation):  Aᵀ A · θ  =  Aᵀ y!
+
+00:02:28.625 --> 00:02:37.025
+L(a, b) là hàm LỒI ⇒ nghiệm ∇L = 0 chắc chắn là CỰC TIỂU TOÀN CỤC!
+
+00:02:45.667 --> 00:02:54.227
+Ghi nhớ: min Σ(yᵢ−ŷᵢ)² → đi qua (x̄, ȳ) • a = Cov/Var • AᵀAθ = Aᵀy!
