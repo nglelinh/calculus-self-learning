@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.120
+Tổng công của trường lực F dọc theo đường cong có hướng C là tích phân đường loại hai.
+
+00:00:16.458 --> 00:00:29.178
+Hai dạng tương đương: ∫_C F·dr  =  ∫_C (P dx + Q dy).
+
+00:00:35.917 --> 00:00:46.077
+Loại 1 (ds): ∫_{−C} = +∫_C  •  Loại 2 (dr): ∫_{−C} = −∫_C (đổi dấu!).
+
+00:00:52.792 --> 00:01:05.112
+3 bước chuẩn: r(t) đúng chiều → tính r'(t) → ∫ₐᵇ F(r(t)) · r'(t) dt.
+
+00:01:11.833 --> 00:01:23.353
+T·ds = (r'/‖r'‖)·(‖r'‖ dt) = r'(t) dt — không còn căn bậc hai!
+
+00:01:30.083 --> 00:01:44.563
+Ví dụ: F = (−y, x) trên đường tròn đơn vị → r(t) = (cos t, sin t), r'(t) = (−sin t, cos t).
+
+00:01:51.292 --> 00:02:02.572
+F(r(t))·r'(t) = sin²t + cos²t = 1 ⇒ W = ∫₀^{2π} 1 dt = 2π > 0!
+
+00:02:09.292 --> 00:02:20.972
+Nếu ∂P/∂y = ∂Q/∂x (miền đơn liên): ∫_C F·dr = f(B) − f(A) (và bằng 0 trên vòng kín!).
+
+00:02:27.708 --> 00:02:39.388
+2 bẫy lớn: tham số hóa ngược chiều mũi tên C • sai dấu khi tách P dx + Q dy.
+
+00:02:46.125 --> 00:02:56.125
+Tóm tắt: kiểm tra bảo toàn → r(t) đúng chiều → ∫ F(r(t))·r'(t) dt (đổi chiều đổi dấu).

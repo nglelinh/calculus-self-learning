@@ -53,6 +53,8 @@ Về mặt hình học, tích phân xác định $\int_a^b f(x)\,dx$ mang ba tr�
 
 {% include reel.html src="calc-0402-definite-integral-properties.mp4" caption="Tích phân xác định, diện tích có dấu, hàm khả tích và đối xứng chẵn lẻ." %}
 
+{% include reel.html src="calc-0402-signed-area-properties.mp4" subtitle="calc-0402-signed-area-properties.vtt" caption="Diện tích có dấu, 3 quy tắc đổi cận, đối xứng chẵn/lẻ, tính chất tuần hoàn, tính chất vua và 2 sai lầm kinh điển của tích phân xác định (video có lời thuyết minh, khoảng 3 phút 17 giây)." %}
+
 ## 3. Khám phá quy luật: Khi nào tổng Riemann hội tụ?
 
 Hãy so sánh ba hàm số sau trên đoạn $[0, 1]$ khi $\lVert P\rVert \to 0$:

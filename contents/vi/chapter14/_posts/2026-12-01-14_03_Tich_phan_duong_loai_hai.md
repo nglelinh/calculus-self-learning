@@ -52,6 +52,8 @@ Trong mặt phẳng, với $F=(P,Q)$, $r=(x(t),y(t))$, ta viết $\int_C P\,dx+Q
 
 {% include reel.html src="calc-1403-line-integral-vector.mp4" caption="Hiểu tích phân đường loại hai như công cơ học của trường vector F dọc theo đường cong định hướng C và sự đổi dấu khi đảo chiều đi (video có lời, khoảng 3 phút 8 giây)." %}
 
+{% include reel.html src="calc-1403-line-integral-vector-work.mp4" subtitle="calc-1403-line-integral-vector-work.vtt" caption="Quy trình 3 bước tính tích phân đường loại hai, so sánh với loại một, ví dụ trường xoáy (−y, x), mẹo kiểm tra trường bảo toàn và 2 bẫy hay mất điểm (video có lời thuyết minh, khoảng 3 phút 3 giây)." %}
+
 ## 3. Tính chất định hướng và Chứng minh
 
 <div class="textbook-theorem" markdown="1">
