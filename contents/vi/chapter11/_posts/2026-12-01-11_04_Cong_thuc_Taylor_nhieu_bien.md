@@ -54,6 +54,8 @@ $$h^\top Hh = f_{xx}h_1^2 + 2f_{xy}h_1h_2 + f_{yy}h_2^2.$$
 
 {% include reel.html src="calc-1104-multivar-taylor.mp4" caption="Khai triển Taylor bậc hai với ma trận Hessian phân biệt đáy cực tiểu, đỉnh cực đại và điểm yên ngựa tại nơi gradient bằng không, cùng ứng dụng phương pháp Newton nhiều biến (video có lời, khoảng 3 phút 8 giây)." %}
 
+{% include reel.html src="calc-1104-taylor-2d-quad.mp4" caption="Khai triển Taylor bậc hai cho hàm hai biến, dạng toàn phương ½ hᵀ H h, ví dụ e^x cos y tại (0, 0) và ý nghĩa phân loại cực trị qua Hessian (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 3. Định lý Taylor bậc hai và Chứng minh
 
 Với $H=\begin{pmatrix}f_{xx}&f_{xy}\\f_{xy}&f_{yy}\end{pmatrix}$ (đối xứng nhờ định lý Schwarz, bài 10_05):

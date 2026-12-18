@@ -50,6 +50,8 @@ Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng �
 
 {% include reel.html src="calc-0504-trig-irrational-integrals.mp4" caption="Tích phân lượng giác, phép thế tam giác vuông, Weierstrass và RMS." %}
 
+{% include reel.html src="calc-0504-trig-sub-strategy.mp4" caption="Chiến lược chọn phép thế lượng giác cho √(a² − x²), √(a² + x²), √(x² − a²), trả biến bằng tam giác vuông và mẹo tích sin^m x cos^n x (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật qua bảng nhận dạng
 
 <div class="textbook-example" markdown="1">
