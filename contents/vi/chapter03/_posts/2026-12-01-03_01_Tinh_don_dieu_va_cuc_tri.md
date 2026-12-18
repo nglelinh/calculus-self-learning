@@ -170,6 +170,8 @@ Hãy tự trả lời 3 câu hỏi sau từ bảng trên:
 
 {% include reel.html src="monotone-extrema-probe.mp4" caption="Tiếp tuyến tô màu theo dấu độ dốc: f′ > 0 hàm tăng, f′ < 0 hàm giảm; điểm tới hạn, kiểm tra đổi dấu, x³ và |x|, đoạn đóng [−2, 3] và quả bóng ném lên (video không lời, 3 phút 4 giây)." %}
 
+{% include reel.html src="calc-0301-critical-points-tests.mp4" caption="Đào sâu điểm tới hạn và kiểm tra cực trị: phân biệt f′ = 0 không phải cực trị (x³) với điểm không khả vi là cực trị (|x|), tiêu chuẩn đạo hàm cấp 2, trường hợp f″ = 0 và bẫy nối khoảng đơn điệu qua tiệm cận đứng (video có lời, 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Các khái niệm đơn điệu và cực trị xuất hiện trực tiếp trong ba lĩnh vực nền tảng: tìm đỉnh sinh lý/vật lý, tối ưu kinh tế và chứng minh bất đẳng thức giải tích.

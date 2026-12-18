@@ -140,3 +140,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0501_u_sub_deep.py` (`USubDeep`) | `~` | `calc-0501-u-sub-deep.mp4` (vi, ~3:04, có lời) | 05_01 |
 | `calc_0703_positive_series_strategy.py` (`PositiveSeriesStrategy`) | `~` | `calc-0703-positive-series-strategy.mp4` (vi, ~3:04, có lời) | 07_03 |
 | `calc_1302_swap_order_double.py` (`SwapOrderDouble`) | `~` | `calc-1302-swap-order-double.mp4` (vi, ~3:04, có lời) | 13_02 |
+| `calc_0301_critical_points_tests.py` (`CriticalPointsTests`) | `~` | `calc-0301-critical-points-tests.mp4` (vi, ~3:04, có lời) | 03_01 |
+| `calc_0503_heaviside_cover_up.py` (`HeavisideCoverUp`) | `~` | `calc-0503-heaviside-cover-up.mp4` (vi, ~3:04, có lời) | 05_03 |
+| `calc_1202_closed_domain_boundary.py` (`ClosedDomainBoundary`) | `~` | `calc-1202-closed-domain-boundary.mp4` (vi, ~3:04, có lời) | 12_02 |
