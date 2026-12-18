@@ -52,6 +52,8 @@ Trước khi viết công thức, hãy hình dung bản chất của hai quy t�
 
 {% include reel.html src="why-sin-prime-is-cos.mp4" caption="Vì sao đạo hàm của sin là cos: vận tốc của điểm chuyển động tròn đều, phần dọc của vận tốc là cos t; vì sao sin t / t → 1 (và vì sao phải dùng radian), gia tốc cho (sin t)'' = −sin t, dịch pha π/2 với 4 lần đạo hàm quay về sin, và điểm chạy nhanh gấp đôi cho (sin 2t)' = 2 cos 2t (video không lời, khoảng 3 phút 11 giây)." %}
 
+{% include reel.html src="calc-0202-product-chain-geometry.mp4" caption="Hình học của Quy tắc tích và Quy tắc chuỗi: hình chữ nhật u(x)·v(x) nở thêm hai dải v·Δu, u·Δv cùng góc nhỏ Δu·Δv biến mất khi chia Δx → 0 (kiểm chứng với x²·x³ tại x = 2 ra 80 thay vì 48), và cỗ máy phóng đại 2 tầng trên 3 trục số song song cho quy tắc chuỗi (×2 rồi ×3 bằng ×6) (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật qua ví dụ số
 
 <div class="textbook-example" markdown="1">

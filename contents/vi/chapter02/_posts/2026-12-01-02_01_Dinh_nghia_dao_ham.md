@@ -112,6 +112,10 @@ Khi $h \to 0$, thừa số đầu tiến tới $f'(a)$ (hữu hạn) và thừa 
 
 Chiều ngược lại **sai**: một hàm liên tục có thể không khả vi tại điểm có "góc nhọn", điểm uốn đứng (tiếp tuyến thẳng đứng), hoặc dao động quá nhanh.
 
+### Video ngắn: Phóng to vô hạn — Khi nào hàm liên tục nhưng không khả vi?
+
+{% include reel.html src="calc-0201-non-differentiable-zoom.mp4" caption="Phóng to liên tục đến ×100 trên lưới mịn: hàm khả vi y = x² duỗi phẳng thành tiếp tuyến y = 2x − 1, còn bốn trường hợp liên tục nhưng không khả vi — điểm gãy góc y = |x|, điểm nhọn y = |x|^(2/3), tiếp tuyến thẳng đứng y = x^(1/3), và dao động vô hạn x·sin(1/x) — đều không duỗi thành một đường thẳng nghiêng duy nhất (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Tính đạo hàm bằng định nghĩa).** Tính đạo hàm của $f(x) = x^2$ tại điểm $x$ bất kỳ.
 

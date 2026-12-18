@@ -110,3 +110,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_1502_surface_integral_scalar.py` (`SurfaceIntegralScalar`) | `~` | `calc-1502-surface-integral-scalar.mp4` (vi, ~3:03, có lời) | 15_02 |
 | `calc_1503_surface_flux.py` (`SurfaceFlux`) | `~` | `calc-1503-surface-flux.mp4` (vi, ~3:11, có lời) | 15_03 |
 | `calc_1506_unified_stokes_summary.py` (`UnifiedStokesSummary`) | `~` | `calc-1506-unified-stokes-summary.mp4` (vi, ~3:03, có lời) | 15_06 |
+| `calc_0201_non_differentiable_zoom.py` (`NonDifferentiableZoom`) | `~` | `calc-0201-non-differentiable-zoom.mp4` (vi, ~3:04, có lời) | 02_01 |
+| `calc_0202_product_chain_geometry.py` (`ProductChainGeometry`) | `~` | `calc-0202-product-chain-geometry.mp4` (vi, ~3:04, có lời) | 02_02 |
+| `calc_0702_geometric_p_series.py` (`GeometricPSeries`) | `~` | `calc-0702-geometric-p-series.mp4` (vi, ~3:04, có lời) | 07_02 |

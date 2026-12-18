@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.697
+Làm sao cộng vô hạn số dương lại mà tổng vẫn hữu hạn? Một hình vuông đơn vị và một đường cong sẽ trả lời ngay bằng mắt thường.
+
+2
+00:00:14.375 --> 00:00:26.977
+Hình vuông diện tích 1: tô 1/2, rồi 1/4, 1/8, 1/16, 1/32… mỗi bước lấp đúng một nửa phần diện tích còn lại.
+
+3
+00:00:30.042 --> 00:00:40.485
+Phần trống còn lại (1/2)ⁿ → 0. Toàn bộ mảnh ghép lấp kín hình vuông đơn vị nên ∑ (1/2)ⁿ = 1.
+
+4
+00:00:44.083 --> 00:00:57.721
+Với r = 1/4: chia hình vuông thành 4 phần bằng nhau, tô 3 màu (vàng, xanh, tím) cho 3 góc, và lặp lại vô hạn ở góc trên phải.
+
+5
+00:01:00.792 --> 00:01:13.749
+Ở mọi cấp chia, ba màu vàng, xanh, tím luôn có diện tích bằng nhau và lấp kín hình vuông. Vậy phần màu vàng chiếm đúng 1/3!
+
+6
+00:01:17.333 --> 00:01:30.903
+Với |r| < 1, phần dư rⁿ → 0 nên ∑ a·rⁿ = a / (1 − r). Khi |r| ≥ 1, số hạng không tiến về 0 nên chuỗi phân kỳ.
+
+7
+00:01:34.500 --> 00:01:45.965
+Số hạng tiến về 0 chưa chắc hội tụ! Với p-chuỗi ∑ 1/nᵖ, chỉ cần thay đổi số mũ p quanh ngưỡng p = 1, số phận chuỗi đảo ngược hoàn toàn.
+
+8
+00:01:49.042 --> 00:01:59.493
+Khi p = 1 (chuỗi điều hòa ∑ 1/n): dựng các cột chữ nhật rộng 1, cao 1/n nằm trùm lên trên đường cong y = 1/x.
+
+9
+00:02:02.583 --> 00:02:15.171
+Tổng các cột luôn lớn hơn ∫₁ᴺ (1/x) dx = ln(N) → +∞. Chuỗi điều hòa tăng rất chậm nhưng vẫn phân kỳ ra vô cực.
+
+10
+00:02:18.250 --> 00:02:30.045
+Khi p = 2 (∑ 1/n²): từ cột thứ hai trở đi, các cột rộng 1, cao 1/n² chui gọn hoàn toàn xuống dưới đường cong y = 1/x².
+
+11
+00:02:33.125 --> 00:02:46.109
+Vì ∫₁^∞ (1/x²) dx = 1, toàn bộ tổng bị chặn dưới 1 + 1 = 2 và hội tụ chính xác về π²/6 ≈ 1,6449 (bài toán Basel).
+
+12
+00:02:49.792 --> 00:03:00.701
+Ranh giới sắc bén của p-chuỗi: hội tụ khi và chỉ khi p > 1, phân kỳ khi p ≤ 1.
