@@ -49,6 +49,8 @@ Với chuỗi số dương ($a_n \ge 0$), dãy tổng riêng $S_N = a_1 + \dots 
 
 {% include reel.html src="calc-0703-positive-series-tests.mp4" caption="Tiêu chuẩn tích phân và chuỗi p, tiêu chuẩn so sánh trực tiếp và giới hạn, tiêu chuẩn tỷ số d'Alembert và căn Cauchy cùng sơ đồ chọn tiêu chuẩn nhanh (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0703-positive-series-strategy.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Bản đồ 5 giây chọn tiêu chuẩn hội tụ chuỗi số dương: lim a_n ≠ 0, Tỉ số cho n!, Căn cho (…)ⁿ, Giới hạn so sánh với chuỗi p, Tích phân cho ln n và cảnh báo L = 1 (khoảng 3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật: Thí nghiệm số với ba chuỗi tiêu biểu
 
 <div class="textbook-example" markdown="1">

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.840
+∫₀¹ 2x · e^(x²) dx: đặt u = x² mà quên đổi cận là sai ngay! Chỉ cần nắm đúng 3 mảnh ghép.
+
+00:00:18.958 --> 00:00:29.118
+Đủ 3 mảnh khi đặt u = g(x):  (1) hàm → f(u)  •  (2) g′(x)dx → du  •  (3) cận [a, b] → [g(a), g(b)].
+
+00:00:35.583 --> 00:00:42.943
+Ví dụ 1: I = ∫₀¹ 2x · e^(x²) dx. Chọn phần lõi u = x² ⇒ du = 2x dx!
+
+00:00:49.417 --> 00:01:01.577
+Đổi cận: x = 0 → u = 0; x = 1 → u = 1 ⇒ I = ∫₀¹ eᵘ du = e¹ − e⁰ = e − 1 ✓
+
+00:01:08.042 --> 00:01:18.202
+BẪY 1: Giữ cận cũ! Với u = x² + 1: x ∈ [1, 2] PHẢI đổi thành u ∈ [2, 5]!
+
+00:01:24.667 --> 00:01:35.867
+BẪY 2: Đổi thứ tự cận! u = 1 − x: ∫₀² thành ∫₁⁻¹ (không phải ∫⁻¹₁, trừ khi thêm dấu −).
+
+00:01:42.333 --> 00:01:51.773
+Đoạn đối xứng [−a, a]: nếu f(−x) = −f(x) (hàm lẻ) ⇒ ∫₋ₐᵃ f(x) dx = 0 ngay lập tức!
+
+00:01:58.250 --> 00:02:07.290
+Ví dụ 2: ∫₋π^π x³ cos x dx = 0 (lẻ × chẵn = hàm lẻ trên đoạn đối xứng [−π, π])!
+
+00:02:13.750 --> 00:02:21.430
+Nếu f(−x) = f(x) (hàm chẵn) ⇒ ∫₋ₐᵃ f(x) dx = 2 ∫₀ᵃ f(x) dx (gọn hơn một nửa!).
+
+00:02:27.917 --> 00:02:37.437
+Ghi nhớ: đổi đủ (hàm, du, cận đúng thứ tự) và luôn kiểm tra chẵn/lẻ trên [−a, a]!

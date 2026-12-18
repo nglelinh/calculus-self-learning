@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.400
+∫₀¹ ∫ₓ¹ e^(y²) dy dx: e^(y²) không có nguyên hàm! Bí mật: xoay lát cắt 90° sang dx dy!
+
+00:00:17.500 --> 00:00:25.740
+Thứ tự cũ (dy dx):  x ∈ [0, 1],  y ∈ [x, 1]  ⇒  KẸT CỨNG trước ∫ e^(y²) dy!
+
+00:00:32.208 --> 00:00:43.408
+Vẽ miền D trước: tam giác { (x, y) : 0 ≤ x ≤ 1,  x ≤ y ≤ 1 } phía trên đường y = x!
+
+00:00:49.875 --> 00:00:59.795
+Đọc lại theo lát ngang (dx dy):  y ∈ [0, 1],  x ∈ [0, y]!
+
+00:01:06.292 --> 00:01:15.732
+Tích phân trong: ∫₀ʸ e^(y²) dx = e^(y²) · x |₀ʸ = y · e^(y²)  (chữ y xuất hiện!)
+
+00:01:22.208 --> 00:01:32.208
+Tích phân ngoài: ∫₀¹ y · e^(y²) dy = ½ [e^(y²)]₀¹ = (e − 1) / 2  ✓
+
+00:01:38.667 --> 00:01:47.067
+3 bước chuẩn: (1) Đọc bất đẳng thức → (2) Vẽ miền D ghi biên → (3) Quét vuông góc!
+
+00:01:53.542 --> 00:02:03.062
+Lưu ý: nếu biên bị gãy khúc khi quét ngang, chỉ cần tách miền D = D₁ ∪ D₂.
+
+00:02:09.542 --> 00:02:18.822
+Các “khách quen” của chiêu đổi thứ tự: sin(y)/y  •  cos(x²)  •  √(1 + x³)!
+
+00:02:25.292 --> 00:02:34.972
+Bị tắc ở tích phân trong? Vẽ miền D và xoay lát cắt 90° — mở khóa ngay trong 2 dòng!
