@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.960
+f_xy có luôn bằng f_yx? Khám phá định lý Schwarz, Peano & toán tử Laplace!
+
+00:00:20.083 --> 00:00:33.923
+Ma trận Hessian H = [[f_xx, f_xy], [f_yx, f_yy]] — mô tả độ cong mặt 2 biến.
+
+00:00:40.417 --> 00:00:52.737
+Định lý Schwarz: nếu f_xy, f_yx liên tục gần (a,b) ⇒ f_xy(a,b) = f_yx(a,b)!
+
+00:00:59.208 --> 00:01:10.408
+Trực giác: f_xy và f_yx đều đo độ xoắn Δ = [f(++) − f(+−) − f(−+) + f(−−)] / h²!
+
+00:01:16.875 --> 00:01:28.555
+Phản ví dụ Peano: f(x,y) = xy(x²−y²)/(x²+y²), f(0,0) = 0.
+
+00:01:35.042 --> 00:01:47.442
+Tại (0,0): f_xy(0,0) = −1 ≠ +1 = f_yx(0,0) — vì mất tính liên tục tại gốc!
+
+00:01:53.917 --> 00:02:06.077
+Toán tử Laplace: Δf = f_xx + f_yy = tr(H) — so sánh điểm với trung bình lân cận!
+
+00:02:12.542 --> 00:02:24.062
+3 PDE cổ điển: Laplace (Δu = 0) • Nhiệt (u_t = α Δu) • Sóng (u_tt = c² Δu).
+
+00:02:30.542 --> 00:02:42.542
+Xử lý ảnh: Laplace rời rạc = trên + dưới + trái + phải − 4·giữa (tách biên!).
+
+00:02:49.042 --> 00:03:00.722
+Hessian • Schwarz (f_xy = f_yx) • Peano (−1 ≠ +1) • Laplace (PDE & tách biên).

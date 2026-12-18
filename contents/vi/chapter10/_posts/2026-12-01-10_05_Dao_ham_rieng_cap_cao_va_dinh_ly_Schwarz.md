@@ -57,6 +57,8 @@ Vì $\Delta(h)$ là **cùng một đại lượng** trên hình vuông đó, n�
 
 {% include reel.html src="calc-1005-higher-partials-schwarz.mp4" caption="Ma trận Hessian và 4 đạo hàm riêng cấp 2, trực giác sai phân kép đối xứng, định lý Schwarz f_xy = f_yx cùng phản ví dụ Peano và các phương trình PDE cổ điển của vật lý (video có lời, khoảng 3 phút 8 giây)." %}
 
+{% include reel.html src="calc-1005-schwarz-laplacian-pde.mp4" caption="Chuyên sâu: Ma trận Hessian, trực giác sai phân kép của định lý Schwarz, phản ví dụ Peano trái dấu tại gốc, ba PDE cổ điển và mặt nạ Laplace rời rạc tách biên ảnh (video có lời, khoảng 3 phút 7 giây)." %}
+
 ## 3. Định lý Schwarz, Chứng minh và Phản ví dụ
 
 <div class="textbook-theorem" markdown="1">
