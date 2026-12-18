@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:13.420
+Đứng trên sườn núi 3D, mỗi hướng bước có một độ dốc khác nhau! Hai lát cắt vuông góc sẽ dựng nên toàn bộ mặt phẳng tiếp xúc.
+
+2
+00:00:18.792 --> 00:00:30.693
+Khóa chặt y = y₀ (lát cắt song song trục x): độ dốc đường cong giao tuyến chính là đạo hàm riêng ∂f/∂x (hay fₓ).
+
+3
+00:00:35.458 --> 00:00:44.206
+Khóa chặt x = x₀ (lát cắt song song trục y): độ dốc đường cong giao tuyến chính là đạo hàm riêng ∂f/∂y (hay fᵧ).
+
+4
+00:00:49.000 --> 00:00:56.692
+Quy tắc tính: tính fₓ thì giữ y như hằng số; tính fᵧ thì giữ x như hằng số.
+
+5
+00:01:01.458 --> 00:01:12.653
+Ví dụ z = x² + y² tại (1, 2): z = 5, fₓ = 2x = 2, fᵧ = 2y = 4.
+
+6
+00:01:17.417 --> 00:01:28.702
+Tại (1, 2, 5): hai tiếp tuyến theo hướng x (dốc 2) và hướng y (dốc 4) xác định duy nhất một mặt phẳng tiếp xúc!
+
+7
+00:01:34.000 --> 00:01:44.116
+Mặt phẳng tiếp xúc: z = z₀ + fₓ(x₀, y₀)·(x − x₀) + fᵧ(x₀, y₀)·(y − y₀).
+
+8
+00:01:48.875 --> 00:01:59.944
+Thay số: z = 5 + 2(x − 1) + 4(y − 2). Gần điểm (1, 2), mặt phẳng này xấp xỉ cực sát mặt cong!
+
+9
+00:02:04.708 --> 00:02:18.355
+Xấp xỉ tại (1,1; 1,9): z ≈ 5 + 2(0,1) + 4(−0,1) = 4,80 (thật: 4,82 — sai số chỉ 0,02!).
+
+10
+00:02:23.125 --> 00:02:35.666
+Cảnh báo: chỉ có fₓ, fᵧ chưa chắc hàm khả vi! Nếu fₓ và fᵧ liên tục quanh (x₀, y₀), mặt phẳng tiếp xúc chắc chắn khớp mượt.
+
+11
+00:02:40.958 --> 00:02:51.144
+Đạo hàm riêng = độ dốc hai lát cắt vuông góc ⇒ ghép lại dựng nên mặt phẳng tiếp xúc & xấp xỉ tuyến tính!

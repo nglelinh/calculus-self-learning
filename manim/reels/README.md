@@ -122,3 +122,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_1504_stokes_surface_curl.py` (`StokesSurfaceCurl`) | `~` | `calc-1504-stokes-surface-curl.mp4` (vi, ~3:04, có lời) | 15_04 |
 | `calc_1505_gauss_flux_div.py` (`GaussFluxDiv`) | `~` | `calc-1505-gauss-flux-div.mp4` (vi, ~3:04, có lời) | 15_05 |
 | `calc_0803_taylor_local_match.py` (`TaylorLocalMatch`) | `~` | `calc-0803-taylor-local-match.mp4` (vi, ~3:04, có lời) | 08_03 |
+| `calc_0401_riemann_left_right_mid.py` (`RiemannLeftRightMid`) | `~` | `calc-0401-riemann-left-right-mid.mp4` (vi, ~3:04, có lời) | 04_01 |
+| `calc_1003_partial_tangent_plane.py` (`PartialTangentPlane`) | `~` | `calc-1003-partial-tangent-plane.mp4` (vi, ~3:04, có lời) | 10_03 |
+| `calc_1301_fubini_volume_slices.py` (`FubiniVolumeSlices`) | `~` | `calc-1301-fubini-volume-slices.mp4` (vi, ~3:04, có lời) | 13_01 |

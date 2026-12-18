@@ -89,6 +89,8 @@ Khi $f$ **khả vi** (bài 10_04), mặt phẳng này thực sự là xấp xỉ
 
 {% include reel.html src="partial-derivatives-slices.mp4" caption="Đạo hàm riêng là độ dốc của hai lát cắt: cố định y thì được fₓ, cố định x thì được fᵧ; hai tiếp tuyến dựng nên mặt phẳng tiếp xúc, cát tuyến quay về tiếp tuyến, xấp xỉ tuyến tính, ví dụ eˣ sin y và độ dốc theo mọi hướng (video không lời, khoảng 3 phút 12 giây)." %}
 
+{% include reel.html src="calc-1003-partial-tangent-plane.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Hai lát cắt vuông góc giữ cố định một biến trên mặt paraboloid z = x² + y², dựng hai tiếp tuyến xác định mặt phẳng tiếp xúc tại (1, 2) và so sánh xấp xỉ tuyến tính với giá trị thật tại (1,1; 1,9) (khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 **Kinh tế: sản phẩm cận biên.** Với hàm Cobb–Douglas $Q=K^{0.3}L^{0.7}$: $Q_L=0.7\tfrac QL$ là sản phẩm cận biên của lao động, $Q_K=0.3\tfrac QK$ là sản phẩm cận biên của vốn. Tại $K=8$, $L=27$ ($Q\approx18.74$): $Q_L\approx0.486$, $Q_K\approx0.703$. Thêm một đơn vị vốn làm tăng sản lượng nhiều hơn thêm một đơn vị lao động; doanh nghiệp đối chiếu các chỉ số này với chi phí vốn và tiền lương để tối ưu đầu tư.

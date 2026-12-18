@@ -42,6 +42,8 @@ Cả hai cách đều đang đo thể tích của **cùng một khối vật th�
 
 {% include reel.html src="fubini-slicing.mp4" caption="Định lý Fubini bằng lát cắt: thể tích dưới z = x²y được xấp xỉ bằng các cột rồi cắt thành lát theo x hoặc theo y, cả hai cho cùng kết quả 4; ví dụ sin(x + y), giá trị trung bình, chọn thứ tự, miền tam giác, xác suất, nguyên lý Cavalieri và một phản ví dụ (video không lời, khoảng 3 phút 1 giây)." %}
 
+{% include reel.html src="calc-1301-fubini-volume-slices.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Cắt lát thể tích dưới z = x²y theo hai thứ tự dy dx và dx dy cho cùng kết quả 16/3, định lý Fubini trên hình chữ nhật và mẹo tách biến nhanh khi f(x, y) = g(x)h(y) (khoảng 3 phút 4 giây)." %}
+
 ## 3. Định nghĩa và Định lý Fubini
 
 <div class="textbook-definition" markdown="1">

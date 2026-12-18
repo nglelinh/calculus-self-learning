@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:12.735
+Làm sao đo chính xác diện tích dưới đường cong uốn lượn y = x²? Ý tưởng của Riemann: cắt nhỏ thành thật nhiều hình chữ nhật hẹp!
+
+2
+00:00:17.708 --> 00:00:29.038
+Xét f(x) = x² trên [0, 2]: chia thành n đoạn con đều nhau, mỗi đoạn rộng Δx = 2/n.
+
+3
+00:00:33.417 --> 00:00:46.162
+Với hàm tăng y = x²: tổng trái Lₙ nằm dưới đường cong (ước lượng thiếu), còn tổng phải Rₙ nhô lên trên (ước lượng thừa).
+
+4
+00:00:50.542 --> 00:01:00.612
+Với n = 4 (Δx = 0,5): L₄ = 1,75  |  R₄ = 3,75. Chênh lệch R₄ − L₄ = 2,00 (vẫn còn khá thô).
+
+5
+00:01:05.000 --> 00:01:16.910
+Mẹo xếp gạch: dồn mọi ô sai số sang cột phải ⇒ Rₙ − Lₙ = [f(b) − f(a)] · Δx = 4 · (2/n) = 8/n!
+
+6
+00:01:21.292 --> 00:01:35.044
+Tăng dần n: n = 8 ⇒ lệch 1,00  •  n = 16 ⇒ lệch 0,50  •  n = 100 ⇒ lệch 0,08! Hai tổng kẹp chặt diện tích thật.
+
+7
+00:01:39.417 --> 00:01:52.163
+Tổng điểm giữa M₄ = 2,625: phần thừa và phần thiếu ở hai nửa tự bù trừ nhau nên sát đáp số thật 2,667 ngay từ n = 4!
+
+8
+00:01:56.542 --> 00:02:07.697
+Khi n → ∞ (Δx → 0): Lₙ, Mₙ và Rₙ đều hội tụ về cùng một giới hạn: ∫₀² x² dx = 8/3 ≈ 2,667!
+
+9
+00:02:12.542 --> 00:02:20.746
+Lưu ý: khi f(x) < 0 (dưới trục hoành), tích phân tính diện tích có dấu — cộng phần dương và trừ phần âm.
+
+10
+00:02:25.125 --> 00:02:36.697
+Định nghĩa: ∫ₐᵇ f(x) dx = lim_{n→∞} ∑ f(xₖ*) · Δx. Ký hiệu ∫ (chữ S kéo dài) mang nghĩa “tổng” (Sum).
+
+11
+00:02:41.583 --> 00:02:52.015
+Tổng Riemann: chia nhỏ → cộng cột → cho n → ∞. Bản chất gốc rễ của mọi tích phân xác định!

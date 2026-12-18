@@ -163,6 +163,8 @@ Xe tăng tốc suốt $50$ giây (giả sử $v(t)$ tăng), nên theo Định l�
 
 {% include reel.html src="riemann-sums.mp4" caption="Tổng Riemann trái, phải, giữa của x² trên [0, 2] với n từ 4 tới 2048, hội tụ về 8/3; quy tắc hình thang và Simpson (hai sai số triệt tiêu), tính đúng giới hạn 8/3 bằng tổng bình phương, diện tích có dấu với f(x) = x² − 1, và điểm lấy mẫu bất kỳ vẫn bị kẹp giữa tổng trái và tổng phải (video không lời, khoảng 3 phút 8 giây)." %}
 
+{% include reel.html src="calc-0401-riemann-left-right-mid.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): So sánh tổng Riemann trái, phải và điểm giữa trên x² đoạn [0, 2], hiệu lồng nhau Rₙ − Lₙ = 8/n, làm mịn n → ∞ hội tụ về 8/3 và ý nghĩa diện tích có dấu của tích phân xác định (khoảng 3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Mọi bài toán thực tế có dạng *"tích lũy một tốc độ biến thiên trên một khoảng"* đều dẫn về tổng Riemann. Ta chia thành hai nhóm quen thuộc:
