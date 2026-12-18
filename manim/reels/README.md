@@ -143,3 +143,6 @@ ranh giới lấy từ log một bản nháp: `python3 chunk_bounds.py nhap.log 
 | `calc_0301_critical_points_tests.py` (`CriticalPointsTests`) | `~` | `calc-0301-critical-points-tests.mp4` (vi, ~3:04, có lời) | 03_01 |
 | `calc_0503_heaviside_cover_up.py` (`HeavisideCoverUp`) | `~` | `calc-0503-heaviside-cover-up.mp4` (vi, ~3:04, có lời) | 05_03 |
 | `calc_1202_closed_domain_boundary.py` (`ClosedDomainBoundary`) | `~` | `calc-1202-closed-domain-boundary.mp4` (vi, ~3:04, có lời) | 12_02 |
+| `calc_0106_ivt_bisection.py` (`IVTBisection`) | `~` | `calc-0106-ivt-bisection.mp4` (vi, ~3:04, có lời) | 01_06 |
+| `calc_0801_taylor_remainder.py` (`TaylorRemainder`) | `~` | `calc-0801-taylor-remainder.mp4` (vi, ~3:04, có lời) | 08_01 |
+| `calc_1404_potential_function.py` (`PotentialFunction`) | `~` | `calc-1404-potential-function.mp4` (vi, ~3:04, có lời) | 14_04 |

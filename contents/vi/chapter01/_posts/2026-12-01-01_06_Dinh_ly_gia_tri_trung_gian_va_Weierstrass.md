@@ -43,6 +43,8 @@ Cả hai câu hỏi về "sự tồn tại" này được giải quyết trọn 
 
 {% include reel.html src="calc-0106-ivt-weierstrass.mp4" caption="Qua sông không nhảy cóc (IVT), thuật toán chia đôi, ba phản ví dụ của Weierstrass và định lý Cantor về liên tục đều." %}
 
+{% include reel.html src="calc-0106-ivt-bisection.mp4" caption="Đào sâu định lý giá trị trung gian (IVT) và thuật toán chia đôi: trực giác đường cong không nhảy cóc, phản ví dụ 1/x gián đoạn trên [−1, 1], giải x³ + x − 1 = 0 từng bước và chặn sai số (b − a)/2ⁿ (video có lời, 3 phút 4 giây)." %}
+
 ## 3. Định lý giá trị trung gian và bản chất của tính đầy đủ
 
 <div class="textbook-theorem" markdown="1">

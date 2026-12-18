@@ -68,6 +68,8 @@ nhờ định lý cơ bản và tính liên tục của $P$. Vậy $f_x=P$; tư�
 
 {% include reel.html src="calc-1404-conservative-fields.mp4" caption="Định lý cơ bản cho tích phân đường, tính không phụ thuộc đường đi của trường bảo toàn F = ∇f, phép thử Curl và bẫy lỗ hổng tôpô (video có lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-1404-potential-function.mp4" caption="Đào sâu trường bảo toàn và cách dựng hàm thế φ(x, y): phép thử chéo ∂Q/∂x = ∂P/∂y trên miền đơn liên, quy trình 3 bước nhớ + h(y), tính tích phân đường bằng φ(B) − φ(A) và bẫy lỗ hổng tại gốc tọa độ (video có lời, 3 phút 4 giây)." %}
+
 ## 3. Phép thử Curl và Bẫy "lỗ hổng" trên miền
 
 Nhờ định lý Schwarz ($f_{xy}=f_{yx}$), điều kiện **cần** để $F=(P,Q)$ bảo toàn là $P_y = Q_x$ (hay $\operatorname{curl}F=0$ trong $\mathbb{R}^3$). Nhưng điều kiện này **chỉ đủ khi miền $D$ không có lỗ** (đơn liên — bài 14_05 sẽ chứng minh bằng định lý Green).
