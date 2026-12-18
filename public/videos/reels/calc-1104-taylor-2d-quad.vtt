@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.360
+Taylor 2 biến: Bậc 1 = mặt phẳng nghiêng • Bậc 2 = bát / vòm / yên ngựa (Hessian)!
+
+00:00:19.042 --> 00:00:27.602
+1 biến: f(a + h) ≈ f(a) + f′(a)·h + ½ f″(a)·h².
+
+00:00:36.667 --> 00:00:46.427
+Bậc 1 (2D): f(a + h) ≈ f(a) + ∇f(a)ᵀ h  (mặt phẳng tiếp xúc).
+
+00:00:55.500 --> 00:01:03.820
+Bậc 2 (2D):  + ½ · hᵀ H(a) h   (dạng toàn phương của Hessian!).
+
+00:01:12.875 --> 00:01:22.795
+hᵀHh = f_xx·Δx² + 2 f_xy·ΔxΔy + f_yy·Δy²  (NHỚ hệ số 2 ở chéo!).
+
+00:01:31.875 --> 00:01:40.275
+Nhờ định lý Schwarz: f_xy = f_yx  ⇒  f_xy·ΔxΔy + f_yx·ΔyΔx = 2 f_xy·ΔxΔy!
+
+00:01:49.333 --> 00:01:59.413
+f(x, y) = eˣ cos y tại (0, 0):  f(x, y) ≈ 1 + x + ½(x² − y²)!
+
+00:02:08.500 --> 00:02:17.300
+Bậc 2 có dạng x² − y²  ⇒  lên theo x, xuống theo y  ⇒  YÊN NGỰA!
+
+00:02:26.375 --> 00:02:36.375
+Tại ∇f = 0: f(a+h) − f(a) ≈ ½ hᵀHh ⇒ dấu của Hessian quyết định cực trị!
+
+00:02:45.458 --> 00:02:53.858
+Ghi nhớ: f(a + h) ≈ f(a) + ∇fᵀh + ½ hᵀHh (đừng quên hệ số 2 ở f_xy!).

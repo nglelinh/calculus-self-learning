@@ -159,6 +159,8 @@ Hãy tự trả lời 3 câu hỏi khám phá sau:
 
 {% include reel.html src="convexity-chord-jensen.mp4" caption="Dây cung nằm trên đồ thị là hàm lồi: dấu của f″, điểm uốn của x³ − 3x² + 2, x⁴ không có điểm uốn, tiếp tuyến dưới đồ thị, Jensen và AM–GM, người ngại rủi ro và hàm mất mát lồi (video không lời, 3 phút 16 giây)." %}
 
+{% include reel.html src="calc-0302-convexity-inflection.mp4" caption="Tính lồi, lõm, dấu đạo hàm cấp hai f″, cái bẫy f″(0) = 0 của x⁴ không phải điểm uốn và quy trình 3 bước xét điểm uốn (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 6. Ứng dụng
 
 Từ định nghĩa dây cung và bất đẳng thức Jensen, tính lồi – lõm trở thành ngôn ngữ chung của kinh tế học hành vi và học máy hiện đại.
