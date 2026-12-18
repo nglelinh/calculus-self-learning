@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.680
+Điện áp AC có trung bình = 0 nhưng RMS = 220 V! Bí mật của bình phương trung bình.
+
+00:00:17.167 --> 00:00:28.687
+f_avg = (1/(b−a)) ∫ₐᵇ f(x) dx — san phẳng đồ thị thành hình chữ nhật cùng diện tích.
+
+00:00:35.542 --> 00:00:48.182
+Định lý GTTB tích phân: ∃ c ∈ [a, b] sao cho f(c) = f_avg.
+
+00:00:55.042 --> 00:01:05.842
+Với u(t) = U₀ sin(ωt): trung bình cả chu kỳ = 0 (nửa dương khử nửa âm).
+
+00:01:12.708 --> 00:01:23.588
+Công suất P = u²/R ≥ 0 — phải bình phương trước khi tính trung bình!
+
+00:01:30.458 --> 00:01:41.498
+f_RMS = √[ (1/(b−a)) ∫ₐᵇ f(x)² dx ] — Bình phương → Trung bình → Khai căn.
+
+00:01:48.375 --> 00:02:01.775
+Trung bình của sin²(ωt) = ½ ⇒ U_RMS = U₀ / √2 ≈ 0.707 U₀!
+
+00:02:08.625 --> 00:02:19.745
+U_RMS = 220 V ⇒ Điện áp đỉnh U₀ = 220√2 ≈ 311 V!
+
+00:02:26.625 --> 00:02:38.545
+Luôn đúng: |f_avg| ≤ f_RMS (dấu = chỉ khi hàm f không đổi trên [a, b]).
+
+00:02:45.417 --> 00:02:56.057
+Tóm tắt: f_avg (diện tích) • f_RMS (năng lượng) • |f_avg| ≤ f_RMS • sin: U₀/√2.

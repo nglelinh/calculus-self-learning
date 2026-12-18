@@ -47,6 +47,8 @@ Hãy xét hai câu hỏi quen thuộc nhưng ẩn chứa hai khái niệm trung 
 
 {% include reel.html src="calc-0604-average-rms-value.mp4" caption="San phẳng diện tích dưới đường cong để tìm giá trị trung bình, định lý giá trị trung bình tích phân và giá trị hiệu dụng RMS của dòng điện xoay chiều 220 V (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0604-avg-rms-comparison.mp4" subtitle="calc-0604-avg-rms-comparison.vtt" caption="So sánh giá trị trung bình f_avg và giá trị hiệu dụng RMS, giải mã điện áp đỉnh 311 V từ ổ cắm 220 V và bất đẳng thức |f_avg| ≤ f_RMS (video có lời thuyết minh, khoảng 3 phút 3 giây)." %}
+
 ## 3. Định nghĩa và Định lý chuẩn xác
 
 <div class="textbook-definition" markdown="1">
