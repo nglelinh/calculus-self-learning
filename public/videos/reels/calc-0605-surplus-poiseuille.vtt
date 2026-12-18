@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.360
+Mạch máu hẹp 10% làm lưu lượng máu tụt ~35% — bí mật của định luật bậc 4!
+
+00:00:18.458 --> 00:00:31.348
+Thặng dư tiêu dùng: CS = ∫₀^{Q*} [ D(q) − P* ] dq.
+
+00:00:37.833 --> 00:00:50.953
+Thặng dư sản xuất: PS = ∫₀^{Q*} [ P* − S(q) ] dq • Cân bằng: D(Q*) = S(Q*).
+
+00:00:57.417 --> 00:01:11.417
+Giá trị hiện tại dòng tiền liên tục: PV = ∫₀ᵀ f(t) e^{−rt} dt.
+
+00:01:17.917 --> 00:01:28.637
+Hồ sơ parabol: v(r) = (ΔP / 4ηL) (R² − r²) — cực đại ở tâm, = 0 sát thành.
+
+00:01:35.125 --> 00:01:45.365
+Lưu lượng: Q = ∫₀ᴿ v(r) · (2πr dr) = (πΔP / 2ηL) ∫₀ᴿ (R²r − r³) dr.
+
+00:01:51.833 --> 00:02:02.233
+Định luật Poiseuille: Q = (π ΔP R⁴) / (8 η L) — tỷ lệ với R⁴!
+
+00:02:08.708 --> 00:02:23.048
+R giảm 10% (0.9⁴ ≈ 0.656) ⇒ Q tụt 34.4%! • R giảm ½ ⇒ Q giảm 16 lần!
+
+00:02:29.542 --> 00:02:39.382
+Pha loãng thuốc nhuộm: F = M / ∫₀ᵀ c(t) dt (lưu lượng máu qua tim).
+
+00:02:45.875 --> 00:02:56.755
+Cùng 1 tư duy: CS/PS (giá×lượng) • PV (chiết khấu e^{−rt}) • Poiseuille (R⁴).
