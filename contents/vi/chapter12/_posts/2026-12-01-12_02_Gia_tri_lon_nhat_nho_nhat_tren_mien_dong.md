@@ -51,6 +51,8 @@ Nếu bạn chỉ giải $\nabla T = (2x - 1, 4y) = 0$, bạn tìm được đú
 
 {% include reel.html src="calc-1202-extrema-closed-domain.mp4" caption="Định lý Weierstrass trên miền đóng bị chặn và quy trình 3 bước vàng quét điểm dừng bên trong, đường biên và các đỉnh góc để tìm cực trị toàn cục (video có lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-1202-closed-domain-boundary.mp4" caption="Đào sâu bài toán Max & Min trên miền đóng bị chặn: quét đủ 3 vùng (điểm dừng bên trong, từng cạnh biên, đỉnh góc) với ví dụ hình chữ nhật D = [0, 3] × [0, 2] và lý do không cần Hessian để chốt cực trị toàn cục (video có lời, 3 phút 4 giây)." %}
+
 ## 3. Quy trình 3 bước và Thí nghiệm minh họa
 
 1. **Bước 1 (Bên trong miền):** Giải $\nabla f = 0$ để tìm các điểm tới hạn nằm hẳn bên trong $D$ (cùng các điểm không khả vi nếu có).

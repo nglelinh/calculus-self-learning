@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.840
+Max/Min trên miền đóng bị chặn: đừng chỉ giải ∇f = 0 — rất hay nằm trên BIÊN hoặc ĐỈNH GÓC!
+
+00:00:16.958 --> 00:00:27.518
+Định lý Weierstrass: hàm liên tục trên miền đóng, bị chặn ⇒ LUÔN có cả Max và Min toàn cục!
+
+00:00:34.000 --> 00:00:43.600
+Quét đủ 3 vùng:  (1) Bên trong (∇f = 0)  •  (2) Từng cạnh biên  •  (3) Các đỉnh góc!
+
+00:00:50.083 --> 00:00:58.003
+Ví dụ: f(x, y) = x² − 2xy + 2y  trên hình chữ nhật  D = [0, 3] × [0, 2].
+
+00:01:04.500 --> 00:01:16.100
+Vùng 1 (bên trong): fₓ = 2x − 2y = 0, f_y = −2x + 2 = 0 ⇒ P(1, 1) nằm trong D: f(1, 1) = 1.
+
+00:01:22.583 --> 00:01:35.703
+Cạnh y=0: f = x² ∈ [0, 9]  •  Cạnh x=3: f = 9 − 4y ∈ [1, 9] (giảm từ (3,0) đến (3,2)).
+
+00:01:42.167 --> 00:01:53.127
+Cạnh y=2: f = (x − 2)² ⇒ điểm biên (2, 2) cho f = 0!  •  Cạnh x=0: f = 2y ∈ [0, 4].
+
+00:01:59.625 --> 00:02:12.745
+So sánh hết: Max = 9 tại (3, 0)  •  Min = 0 tại (0, 0) và (2, 2)!
+
+00:02:19.208 --> 00:02:29.368
+Mẹo siêu nhanh: KHÔNG cần kiểm tra Hessian! Chỉ cần tính f tại tất cả ứng viên rồi so sánh!
+
+00:02:35.833 --> 00:02:43.993
+Ghi nhớ: (1) ∇f = 0 bên trong → (2) Từng cạnh biên → (3) Đỉnh góc → So sánh thẳng f!

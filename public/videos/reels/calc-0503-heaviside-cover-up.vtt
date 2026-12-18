@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.480
+(5x − 3) / [(x − 1)(x + 3)] = A/(x − 1) + B/(x + 3). Đọc ngay A và B trong 5 giây!
+
+00:00:17.583 --> 00:00:26.383
+Bước 0: kiểm tra bậc! Nếu deg(tử) ≥ deg(mẫu) ⇒ PHẢI chia đa thức trước!
+
+00:00:32.875 --> 00:00:43.915
+Mẹo che tay: muốn tìm hệ số trên (x − r), che (x − r) ở mẫu rồi thay x = r vào phần còn lại!
+
+00:00:50.375 --> 00:01:00.295
+Tìm A (x = 1): che (x − 1)  ⇒  A = (5·1 − 3) / (1 + 3) = 2 / 4 = 1/2 ✓
+
+00:01:06.792 --> 00:01:16.632
+Tìm B (x = −3): che (x + 3)  ⇒  B = (5·(−3) − 3) / (−3 − 1) = (−18)/(−4) = 9/2 ✓
+
+00:01:23.125 --> 00:01:31.845
+Tích phân: ∫ [(½)/(x−1) + (9/2)/(x+3)] dx = ½ ln|x−1| + (9/2) ln|x+3| + C!
+
+00:01:38.333 --> 00:01:47.773
+Nghiệm bội (x − 1)²: phải tách thành A/(x − 1) + B/(x − 1)²! Che tay tìm ngay B!
+
+00:01:54.250 --> 00:02:03.690
+Bậc hai vô nghiệm (x² + 1): tử là Ax + B ⇒ cho ra ½ ln(x² + 1) và arctan x!
+
+00:02:10.167 --> 00:02:19.847
+Kiểm chứng nhanh tại x = 0:  vế trái = (−3)/(−3) = 1  •  vế phải = −1/2 + 3/2 = 1 ✓
+
+00:02:26.333 --> 00:02:34.733
+Ghi nhớ: chia trước nếu cần • che tay nghiệm đơn • đủ dạng cho bội & bậc hai vô nghiệm!

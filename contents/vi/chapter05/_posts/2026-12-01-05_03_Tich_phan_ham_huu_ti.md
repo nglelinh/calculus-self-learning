@@ -56,6 +56,8 @@ Nói cách khác, thay vì vật lộn với một đa thức mẫu bậc cao, t
 
 {% include reel.html src="calc-0503-partial-fractions.mp4" caption="Phân tích phân thức hữu tỷ, mẹo che tay Heaviside và đường cong Logistic." %}
 
+{% include reel.html src="calc-0503-heaviside-cover-up.mp4" caption="Đào sâu mẹo che tay Heaviside: bước chia đa thức khi deg(tử) ≥ deg(mẫu), tìm nhanh hệ số nghiệm đơn trong vài giây, lưu ý nghiệm bội / tam thức vô nghiệm và cách kiểm chứng bằng thay giá trị x (video có lời, 3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật phân tích hệ số
 
 <div class="textbook-example" markdown="1">
