@@ -67,6 +67,8 @@ Khi $a = 0$, ta gọi là **đa thức Maclaurin**. Hiệu $R_n(x) = f(x) - T_n(
 
 {% include reel.html src="calc-0801-taylor-formula-remainder.mp4" caption="Đa thức Taylor bám sát sin x qua các bậc, ý nghĩa hệ số chia k giai thừa, chặn sai số phần dư Lagrange và ứng dụng phần dư Peano tính giới hạn 0/0 (video có lời, khoảng 3 phút 1 giây)." %}
 
+{% include reel.html src="calc-0801-taylor-remainder.mp4" caption="Đào sâu phần dư Lagrange của công thức Taylor: ý nghĩa điểm trung gian ξ, mẹo chặn trên đạo hàm bằng M, ví dụ ước lượng sin(0.1) và e với tốc độ hội tụ của (n + 1)! (video có lời, 3 phút 4 giây)." %}
+
 ## 3. Bản chất toán học: Tại sao hệ số có $k!$ và phần dư dạng Lagrange
 
 Tại sao hệ số bắt buộc phải là $\dfrac{f^{(k)}(a)}{k!}$? Nếu viết một đa thức bất kỳ quanh tâm $a$ dưới dạng $P(x) = \sum_{j=0}^n c_j (x-a)^j$, khi lấy đạo hàm cấp $k$ rồi thay $x = a$:

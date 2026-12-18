@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.200
+f(a) < 0 và f(b) > 0 chưa chắc có nghiệm nếu thiếu tính LIÊN TỤC!
+
+00:00:20.250 --> 00:00:31.370
+IVT: f liên tục trên [a, b], f(a)·f(b) < 0  ⇒  ∃ c ∈ (a, b): f(c) = 0.
+
+00:00:39.792 --> 00:00:49.792
+Đi liền mạch từ dưới lên trên trục hoành ⇒ bắt buộc phải cắt y = 0!
+
+00:00:58.208 --> 00:01:07.168
+Phản ví dụ: f(x) = 1/x trên [−1, 1] đổi dấu nhưng gián đoạn tại 0 ⇒ VÔ NGHIỆM!
+
+00:01:15.583 --> 00:01:24.863
+Chia đôi: lấy m = (a + b)/2, kiểm tra dấu f(m) để giữ nửa đoạn vẫn đổi dấu.
+
+00:01:33.292 --> 00:01:43.052
+f(x) = x³ + x − 1: f(0) = −1, f(1) = +1, f(0.5) = −0.375 ⇒ giữ [0.5, 1]!
+
+00:01:51.500 --> 00:02:00.860
+Bước 2: f(0.75) ≈ +0.172 > 0  ⇒  nhốt nghiệm trong [0.5, 0.75]!
+
+00:02:09.292 --> 00:02:18.492
+Sai số sau n bước: |c − mₙ| ≤ (b − a) / 2ⁿ  (10 bước ⇒ co lại > 1000×).
+
+00:02:26.917 --> 00:02:36.837
+3 bước: (1) Đoạn đóng [a, b]  →  (2) Liên tục  →  (3) f(a)·f(b) < 0.
+
+00:02:45.250 --> 00:02:54.370
+Ghi nhớ: Liên tục bảo đảm có nghiệm • Chia đôi bắt gọn nghiệm tới mọi độ chính xác!
