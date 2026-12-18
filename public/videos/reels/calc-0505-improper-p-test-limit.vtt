@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:11.143
+Dải diện tích kéo dài vô hạn có thể hữu hạn không? Có — nếu đường cong hạ xuống đủ nhanh! Khám phá ranh giới vàng p = 1.
+
+2
+00:00:16.708 --> 00:00:28.134
+Mẹo cắt cụt: ∫₁^∞ f(x) dx = lim_{R→∞} ∫₁^R f(x) dx. Giới hạn hữu hạn ⇒ hội tụ!
+
+3
+00:00:34.125 --> 00:00:44.730
+∫₁^R (1/x²) dx = 1 − 1/R → 1 khi R → ∞ ⇒ hội tụ về đúng 1!
+
+4
+00:00:50.500 --> 00:01:01.114
+∫₁^R (1/√x) dx = 2√R − 2 → +∞ khi R → ∞ ⇒ phân kỳ dù đường cong vẫn tiến về 0!
+
+5
+00:01:07.083 --> 00:01:18.077
+Ranh giới p = 1: ∫₁^R (1/x) dx = ln(R) → +∞ (tăng cực chậm nhưng không bao giờ dừng ⇒ phân kỳ).
+
+6
+00:01:24.042 --> 00:01:35.079
+Suy rộng loại 1 (đầu ∞): ∫₁^∞ (1/xᵖ) dx hội tụ ⇔ p > 1 (giá trị = 1/(p−1)); phân kỳ ⇔ p ≤ 1.
+
+7
+00:01:41.042 --> 00:01:52.285
+Suy rộng loại 2 (tiệm cận đứng tại x = 0): ∫₀¹ f(x) dx = lim_{ε→0⁺} ∫_ε¹ f(x) dx.
+
+8
+00:01:58.083 --> 00:02:09.329
+Trên (0, 1], vai trò đảo ngược: ∫₀¹ (1/√x) dx = 2 (hội tụ), còn ∫₀¹ (1/x²) dx = +∞ (phân kỳ)!
+
+9
+00:02:15.292 --> 00:02:26.695
+Bảng đối xứng:  [1, ∞) cần p > 1  |  (0, 1] cần p < 1  |  p = 1 phân kỳ ở cả hai phía!
+
+10
+00:02:32.667 --> 00:02:42.267
+Tích phân suy rộng: cắt cụt → lấy giới hạn. Ghi nhớ la bàn p = 1: ở ∞ cần p > 1, gần 0 cần p < 1!

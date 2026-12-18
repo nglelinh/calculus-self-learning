@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.841
+Có vô số hướng đi trên mặt cong: làm sao tính nhanh độ dốc theo mọi hướng? Chỉ cần một tích vô hướng với gradient!
+
+2
+00:00:16.417 --> 00:00:28.691
+Luôn dùng vector đơn vị u (‖u‖ = 1). Nếu có vector hướng v bất kỳ: chuẩn hóa u = v / ‖v‖.
+
+3
+00:00:34.667 --> 00:00:43.974
+D_u f = ∇f · u = ‖∇f‖ · cos θ   (với θ là góc giữa ∇f và hướng đi u).
+
+4
+00:00:49.958 --> 00:01:02.949
+Ví dụ: f(x, y) = x² + 2y² tại P(1, 1): ∇f = (2x, 4y) = (2, 4), độ dài ‖∇f‖ = √20 ≈ 4,47.
+
+5
+00:01:08.917 --> 00:01:19.075
+Xoay u một vòng tròn quanh P(1, 1): độ dốc D_u f chạy đúng theo sóng hình cô-sin từ −4,47 đến +4,47!
+
+6
+00:01:24.542 --> 00:01:32.988
+θ = 0° (cùng chiều ∇f): cos θ = 1 ⇒ tăng nhanh nhất, D_u f = +√20 ≈ +4,47.
+
+7
+00:01:38.958 --> 00:01:47.465
+θ = 90° (vuông góc ∇f): cos θ = 0 ⇒ D_u f = 0 (đi dọc đường mức, không đổi độ cao).
+
+8
+00:01:53.458 --> 00:02:03.969
+θ = 180° (ngược chiều ∇f): cos θ = −1 ⇒ giảm nhanh nhất, D_u f = −√20 ≈ −4,47 (hướng Gradient Descent).
+
+9
+00:02:09.958 --> 00:02:21.063
+Ví dụ hướng v = (3, 4), ‖v‖ = 5 ⇒ u = (0,6; 0,8) ⇒ D_u f = 2(0,6) + 4(0,8) = 4,40 (rất gần 4,47!).
+
+10
+00:02:27.042 --> 00:02:36.746
+Ghi nhớ: u = v/‖v‖ → D_u f = ∇f · u = ‖∇f‖ cos θ. Ba mốc vàng: 0° (cực đại), 90° (đường mức), 180° (cực tiểu).
