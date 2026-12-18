@@ -45,6 +45,8 @@ Trong giải tích một biến, hàm khả vi là hàm mà khi phóng to đồ 
 
 {% include reel.html src="calc-1004-differentiability-total-diff.mp4" caption="Phân biệt tồn tại đạo hàm riêng và tính khả vi, phóng to tại điểm khả vi để thấy mặt phẳng tiếp xúc, điều kiện đủ C¹ và ứng dụng vi phân toàn phần tính lan truyền sai số (video có lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-1004-total-differential-approx.mp4" caption="Vi phân toàn phần dz = f_x dx + f_y dy, tính sai số tương đối dV/V và phản ví dụ kinh điển có đạo hàm riêng nhưng không khả vi (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 3. Định nghĩa và các định lý chính
 
 <div class="textbook-definition" markdown="1">
