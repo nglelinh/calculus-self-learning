@@ -59,6 +59,8 @@ Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$
 
 {% include reel.html src="calc-0206-lhopital-indeterminate.mp4" caption="Quy tắc L'Hôpital, thang tốc độ tăng trưởng và các dạng vô định." %}
 
+{% include reel.html src="calc-0301-lhopital-limits.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Quy tắc L'Hôpital cho dạng 0/0 và ∞/∞, so sánh tốc độ ln x với x khi x → ∞, cách biến đổi các dạng vô định khác và hai cái bẫy phổ biến nhất cần tránh (khoảng 3 phút 4 giây)." %}
+
 ## 3. Khám phá quy luật qua bảng số liệu
 
 <div class="textbook-example" markdown="1">

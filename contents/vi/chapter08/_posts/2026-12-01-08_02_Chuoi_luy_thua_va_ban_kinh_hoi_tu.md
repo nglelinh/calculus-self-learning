@@ -65,6 +65,8 @@ Ví dụ quen thuộc nhất là chuỗi hình học $\sum_{n=0}^\infty x^n = \f
 
 {% include reel.html src="calc-0802-power-series-radius.mp4" caption="Cuộc đua giữa hệ số và lũy thừa trên khoảng hội tụ, lý giải cực phức khiến 1/(1+x²) có bán kính bằng 1, công thức tìm R và kiểm tra hai đầu mút (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0801-power-series-radius.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): 3 kịch bản bán kính hội tụ R (0, hữu hạn, ∞), công thức tỉ số, lý do tiêu chuẩn tỉ số bất lực tại hai đầu mút và quy trình kiểm tra biên để chốt miền hội tụ [−1, 1) (khoảng 3 phút 4 giây)." %}
+
 ## 3. Bản chất toán học: Bổ đề Abel và bán kính hội tụ
 
 Tính chất đặc biệt của chuỗi lũy thừa là: chỉ cần chuỗi hội tụ tại *một điểm* $x_0 \ne 0$, nó lập tức bị ép phải hội tụ tuyệt đối trên *toàn bộ* khoảng mở $(- \lvert x_0\rvert, \lvert x_0\rvert)$ gần tâm hơn.
