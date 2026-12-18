@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.680
+Diện tích mặt tròn xoay: PHẢI dùng 2πr · ds — KHÔNG dùng 2πr · dx!
+
+00:00:19.000 --> 00:00:27.000
+Định lý Pythagoras vi phân:  ds = √(dx² + dy²).
+
+00:00:35.708 --> 00:00:47.388
+ds = √(1 + (y′)²) dx    •    Tham số: ds = √(x′(t)² + y′(t)²) dt.
+
+00:00:56.083 --> 00:01:03.203
+Độ dài cung:  L = ∫_a^b √(1 + [f′(x)]²) dx.
+
+00:01:11.917 --> 00:01:20.797
+Xoay quanh Ox: mỗi dải băng nón cụt có diện tích  dS = 2π · y · ds!
+
+00:01:29.500 --> 00:01:40.140
+BẪY hình nón: ĐÚNG = π r l (dùng ds)  •  SAI = π r h (dùng nhầm dx)!
+
+00:01:48.833 --> 00:01:59.233
+Công thức thống nhất: S = ∫ 2π r ds  (quanh Ox: r = y • quanh Oy: r = x).
+
+00:02:07.958 --> 00:02:17.318
+y = √x quay quanh Ox: y·√(1 + 1/(4x)) = √(x + 1/4)  (triệt tiêu sạch √x!).
+
+00:02:26.042 --> 00:02:35.162
+Mẹo giải: đưa r vào trong căn hoặc gom 1 + (y′)² thành hằng đẳng thức bình phương!
+
+00:02:43.875 --> 00:02:54.195
+Ghi nhớ: L = ∫ ds  •  S = ∫ 2π r ds  •  ds = √(1 + y′²) dx!

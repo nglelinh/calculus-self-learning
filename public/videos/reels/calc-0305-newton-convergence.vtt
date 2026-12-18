@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.760
+Phương pháp Newton: nhân đôi số chữ số đúng mỗi bước — 3 bước ra √2 cực sát!
+
+00:00:19.917 --> 00:00:29.357
+Ý tưởng: vẽ tiếp tuyến tại (xₙ, f(xₙ)) → lấy giao điểm trục hoành làm xₙ₊₁!
+
+00:00:38.917 --> 00:00:46.757
+Công thức Newton:  xₙ₊₁ = xₙ − f(xₙ) / f′(xₙ)   (điều kiện f′(xₙ) ≠ 0).
+
+00:00:56.292 --> 00:01:05.332
+Giải x² − 2 = 0:  xₙ₊₁ = xₙ − (xₙ² − 2)/(2xₙ) = ½ (xₙ + 2/xₙ)!
+
+00:01:14.875 --> 00:01:24.075
+x₀ = 1 → x₁ = 1.5 → x₂ = 1.4167 → x₃ = 1.414215  (√2 ≈ 1.41421356)!
+
+00:01:33.625 --> 00:01:41.625
+Hội tụ bậc 2: |eₙ₊₁| ≈ C · |eₙ|²  (10⁻² → 10⁻⁴ → 10⁻⁸ chỉ trong 2 bước!).
+
+00:01:51.167 --> 00:01:59.807
+BẪY 1: f′(xₙ) = 0 ⇒ tiếp tuyến nằm ngang, KHÔNG cắt trục hoành (chia cho 0!).
+
+00:02:09.375 --> 00:02:17.935
+BẪY 2 & 3: chọn x₀ xa nghiệm ⇒ dao động vòng lặp (cycle) hoặc phân kỳ ra ∞!
+
+00:02:27.500 --> 00:02:35.740
+Mẹo thực chiến: Chia đôi trước (an toàn) → Newton sau (tăng tốc bậc 2)!
+
+00:02:45.292 --> 00:02:53.372
+Ghi nhớ: xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ) • Hội tụ bậc 2 • Tránh f′ = 0 & x₀ quá xa!

@@ -150,6 +150,8 @@ Hãy trả lời 2 câu hỏi sau:
 
 {% include reel.html src="newton-method.mp4" caption="Phương pháp Newton tìm √2 từ x₀ = 3: số chữ số đúng gần như gấp đôi mỗi bước, so với chia đôi; cách người Babylon tính √2 bằng trung bình hai cạnh hình chữ nhật, giải cos x = x đúng 7 chữ số thập phân sau ba bước, khi Newton kẹt vòng 0 → 1 → 0 với x³ − 2x + 2, và nghiệm kép f(x) = x² làm nó chậm như chia đôi (video không lời, khoảng 3 phút 11 giây)." %}
 
+{% include reel.html src="calc-0305-newton-convergence.mp4" caption="Tốc độ hội tụ bậc hai của phương pháp Newton-Raphson, 3 bước tính √2, 3 cái bẫy thường gặp (f′ = 0, chu kỳ, nghiệm bội) và chiến lược kết hợp Chia đôi + Newton (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## Tốc độ liên quan
 
 Nếu các đại lượng $x(t), y(t)$ liên hệ bởi một phương trình $F(x, y) = 0$ đúng với mọi $t$, đạo hàm hai vế theo $t$ (quy tắc chuỗi, đạo hàm hàm ẩn ở bài 02_03) cho hệ thức trực tiếp giữa $\dfrac{dx}{dt}$ và $\dfrac{dy}{dt}$.
