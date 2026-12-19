@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.720
+Đường cong trơn tru vẫn gãy thành mũi nhọn khi r'(t) = 0 — bí mật tham số!
+
+00:00:18.833 --> 00:00:30.193
+Hàm vectơ r(t) = (x(t), y(t), z(t)) — mô tả quỹ đạo hạt theo thời gian t.
+
+00:00:37.708 --> 00:00:48.028
+Vectơ tiếp tuyến r'(t) = (x'(t), y'(t), z'(t)) • Độ dốc: dy/dx = y'(t)/x'(t).
+
+00:00:55.542 --> 00:01:06.182
+Điểm mũi nhọn (cusp): xảy ra khi r'(t₀) = 0 (hạt dừng lại rồi quay ngược!).
+
+00:01:13.667 --> 00:01:24.067
+Cycloid: điểm trên vành bánh xe chạm đất có r'(t) = 0 ⇒ tạo mũi nhọn!
+
+00:01:31.583 --> 00:01:42.943
+Độ dài cung: L = ∫_a^b |r'(t)| dt = ∫_a^b √(x'² + y'² + z'²) dt.
+
+00:01:50.458 --> 00:02:00.378
+Hàm độ dài cung: s(t) = ∫_a^t |r'(u)| du — đo bằng thước dây dọc đường!
+
+00:02:07.875 --> 00:02:19.475
+Tham số tự nhiên s: |r'(s)| ≡ 1 ⇒ r'(s) ⊥ r''(s) tại mọi điểm!
+
+00:02:26.958 --> 00:02:38.798
+Ứng dụng đồ họa/game: arc-length parameterization giúp chuyển động đều tốc độ!
+
+00:02:46.292 --> 00:02:55.412
+r'(t) (tiếp tuyến) • r'=0 (mũi nhọn) • L = ∫|r'|dt • |r'(s)| ≡ 1.

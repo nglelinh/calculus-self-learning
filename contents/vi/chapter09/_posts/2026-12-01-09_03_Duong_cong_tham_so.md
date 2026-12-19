@@ -69,6 +69,8 @@ $$\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{y'(t)}{x'(t)}.$$
 
 {% include reel.html src="calc-0903-parametric-curves.mp4" caption="Quỹ đạo tham số tự cắt, vectơ tiếp tuyến và điểm gãy mũi nhọn khi r'(t) = 0, công thức độ dài cung và tham số hóa theo độ dài cung cho tốc độ đơn vị (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0903-arclength-tangent-cusp.mp4" caption="Chuyên sâu: Hàm vectơ r(t), vectơ tiếp tuyến và độ dốc dy/dx = y'/x', bẫy điểm mũi nhọn r'(t₀) = 0 trên đường cycloid, công thức độ dài cung và tham số tốc độ đơn vị s (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Bản chất toán học: Độ dài cung và Tham số hóa theo độ dài cung
 
 Làm sao đo chiều dài một sợi dây cong $\mathbf{r}(t)$ khi $t$ chạy từ $a$ đến $b$? Ý tưởng vẫn là "chia nhỏ rồi lấy tổng" của tích phân xác định.
