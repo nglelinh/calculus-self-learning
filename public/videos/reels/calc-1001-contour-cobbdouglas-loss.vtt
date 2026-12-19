@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.680
+Đọc bản đồ 2D để thấy ngọn núi, thung lũng & yên ngựa 3D — sức mạnh của đường đồng mức!
+
+00:00:16.958 --> 00:00:28.158
+Miền xác định trên ℝ²: trong ln > 0 • trong căn ≥ 0 • mẫu số ≠ 0.
+
+00:00:34.792 --> 00:00:46.152
+Đường đồng mức: C_c = { (x, y) : f(x, y) = c } — tập các điểm cùng độ cao c.
+
+00:00:52.792 --> 00:01:04.312
+Sát nhau = dốc đứng • Thưa nhau = thoai thoải • Vòng kín = đỉnh hoặc đáy.
+
+00:01:10.958 --> 00:01:21.758
+Yên ngựa z = x² − y²: đường mức là hypebol; tại c = 0 tách thành y = ±x!
+
+00:01:28.417 --> 00:01:40.897
+Hàm 3 biến: mặt đồng mức f(x, y, z) = c (mặt đẳng nhiệt, đẳng thế!).
+
+00:01:47.542 --> 00:02:00.982
+Cobb–Douglas: Q = A · L^α · K^β — đường đồng mức là đường đẳng lượng!
+
+00:02:07.625 --> 00:02:19.865
+Quy mô: α+β = 1 (không đổi) • α+β > 1 (tăng) • α+β < 1 (giảm).
+
+00:02:26.500 --> 00:02:38.500
+Hàm mất mát AI: đường mức elip dẹt làm gradient descent dao động zic-zắc!
+
+00:02:45.125 --> 00:02:56.245
+Miền ℝ² • Bản đồ đường mức • Đẳng lượng Cobb–Douglas • Hàm mất mát AI.

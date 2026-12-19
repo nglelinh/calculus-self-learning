@@ -89,6 +89,8 @@ $$\frac{\lvert ax_P+by_P-(c+1)\rvert}{\sqrt{a^2+b^2}} = \frac{\lvert c-(c+1)\rve
 
 {% include reel.html src="surface-and-level-curves.mp4" caption="Mặt z = f(x, y) bị mặt phẳng ngang cắt, đường mức in xuống bản đồ; camera nâng lên nhìn từ trên xuống, rồi yên ngựa; mặt nón với các vòng tròn cách đều (độ dốc không đổi), mặt phẳng nghiêng với đường mức là các đường thẳng song song, mặt khay trứng nhiều đỉnh, hõm và yên ngựa, và hướng lên dốc nhất luôn vuông góc với đường mức (video không lời, khoảng 3 phút 6 giây)." %}
 
+{% include reel.html src="calc-1001-contour-cobbdouglas-loss.mp4" caption="Chuyên sâu: Miền xác định trên ℝ², đọc độ dốc và yên ngựa chữ X trên bản đồ đường đồng mức, hàm sản xuất Cobb–Douglas đẳng lượng và bề mặt hàm mất mát AI (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 7. Ứng dụng
 
 **Kinh tế: hàm sản xuất Cobb–Douglas.** Sản lượng $Q(K,L)=AK^\alpha L^{1-\alpha}$ với vốn $K$, lao động $L$, $0<\alpha<1$. Các đường đồng mức $Q=c$ gọi là **đường đồng lượng**: mọi tổ hợp vốn và lao động nằm trên cùng một đường cho cùng sản lượng. Với $A=1$, $\alpha=0.3$: $Q(8,27)\approx18.74$, và $Q(16,54)\approx37.49$ (gấp đôi đầu vào thì sản lượng gấp đôi — lợi suất không đổi theo quy mô, vì $Q(tK,tL)=t^\alpha t^{1-\alpha}Q=tQ$).
