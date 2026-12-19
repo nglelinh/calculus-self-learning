@@ -5,7 +5,7 @@ chapter: home
 order: 2
 ---
 
-# Tổng quan 16 chương theo bốn giai đoạn nhận thức
+## Tổng quan 16 chương
 
 Toàn bộ khóa học gồm **86 bài giảng** (mỗi bài có đầy đủ hai bản tiếng Việt và tiếng Anh), tổ chức thành bốn giai đoạn phản ánh đúng sự phát triển của tư duy giải tích: từ đại lượng và giới hạn một biến đến cấu trúc toàn cục trong không gian nhiều chiều.
 
@@ -42,7 +42,7 @@ Phân tích tính đơn điệu, cực trị, tính lồi/lõm, điểm uốn v�
 Khởi đầu từ tổng Riemann và khái niệm tích phân xác định, chương này đi tới bước ngoặt lớn nhất của Giải tích một biến — **Định lý cơ bản của giải tích** (công thức Newton–Leibniz) — đồng thời giới thiệu tính tích phân bằng phương pháp số (hình thang, Simpson).
 
 ### [Chương 05: Kỹ thuật tích phân và tích phân suy rộng]({{ site.baseurl }}/contents/vi/chapter05/) (6 bài)
-*Câu hỏi trung tâm: Làm sao tính tích phân khi hàm phức tạp hoặc khi miền tích lũy vươn ra vô cực?*
+*Câu hỏi trung tâm: Làm sao tính tích phân khi hàm phức tạp hoặc khi miền lấy tích phân vươn ra vô cực?*
 Trang bị đầy đủ phép đổi biến, tích phân từng phần, tách phân thức hữu tỷ, phép thế lượng giác/vô tỷ; mở rộng sang tích phân suy rộng, đồng thời khảo sát hai công cụ đặc biệt của xác suất và vật lý: **tích phân Gauss** $\int_{-\infty}^{\infty} e^{-x^2}\,dx$ và **hàm Gamma**.
 
 ### [Chương 06: Ứng dụng của tích phân]({{ site.baseurl }}/contents/vi/chapter06/) (5 bài)

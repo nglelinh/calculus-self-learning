@@ -15,7 +15,7 @@
   {% endunless %}
 {% endif %}
 <div class="reel-video">
-  <video controls playsinline preload="metadata" src="{{ reel_src }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %}>
+  <video controls playsinline preload="none" src="{{ reel_src }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %}>
     {% if has_vi_vtt %}<track kind="subtitles" srclang="vi" label="Tiếng Việt" src="{{ vtt_src }}">{% endif %}
   </video>
   {% if include.caption %}<p class="reel-caption">{{ include.caption }}</p>{% endif %}
