@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.560
+Quy tắc giới hạn, nguyên lý kẹp & tiệm cận — bộ công cụ thực chiến!
+
+00:00:17.125 --> 00:00:27.445
+Tách tổng/hiệu/tích/thương khi CẢ HAI giới hạn hữu hạn (mẫu ≠ 0!).
+
+00:00:35.417 --> 00:00:45.897
+7 dạng vô định: 0/0 • ∞/∞ • 0·∞ • ∞−∞ • 1^∞ • 0⁰ • ∞⁰.
+
+00:00:53.875 --> 00:01:02.355
+Khử 0/0: phân tích nhân tử hoặc nhân lượng liên hợp!
+
+00:01:10.292 --> 00:01:21.092
+Nguyên lý kẹp: g(x) ≤ f(x) ≤ h(x) và lim g = lim h = L ⇒ lim f = L!
+
+00:01:29.042 --> 00:01:40.162
+−x² ≤ x² sin(1/x) ≤ x² ⇒ lim_{x→0} x² sin(1/x) = 0!
+
+00:01:48.125 --> 00:01:57.565
+Giới hạn vàng: lim_{x→0} (sin x) / x = 1  (khi x tính bằng radian!).
+
+00:02:05.542 --> 00:02:16.502
+Giới hạn tại ∞: so sánh bậc tử và bậc mẫu (nhỏ→0, bằng→hệ số đầu).
+
+00:02:24.458 --> 00:02:35.578
+3 loại tiệm cận: Đứng (x = a) • Ngang (y = L) • Xiên (y = mx + b).
+
+00:02:43.542 --> 00:02:54.982
+Quy tắc (mẫu ≠ 0) • 7 vô định • Nguyên lý kẹp • Tiệm cận đứng/ngang/xiên.

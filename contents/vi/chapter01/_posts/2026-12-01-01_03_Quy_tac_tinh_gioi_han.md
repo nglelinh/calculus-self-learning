@@ -49,6 +49,8 @@ Ta cần một bộ "quy tắc đại số" để tách biểu thức lớn thà
 
 {% include reel.html src="calc-0103-limit-laws-squeeze.mp4" caption="Khử dạng 0/0, định lý kẹp cho x² sin(1/x), tiệm cận ngang của người nhảy dù và bẫy √(x²) = |x| khi x → −∞." %}
 
+{% include reel.html src="calc-0103-limit-laws-squeeze-asymptotes.mp4" caption="Chuyên sâu: Quy tắc tính giới hạn, khử dạng 0/0, nguyên lý kẹp và tiệm cận tại vô cực (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Các quy tắc cơ bản và Định lý kẹp
 
 <div class="textbook-theorem" markdown="1">
