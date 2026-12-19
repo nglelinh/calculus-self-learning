@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.160
+Tích vô hướng, tích có hướng & tích hỗn tạp — bộ ba hình học 3D vạn năng!
+
+00:00:19.708 --> 00:00:30.348
+Tích vô hướng: u · v = |u||v| cos θ — bằng 0 khi hai vectơ vuông góc!
+
+00:00:37.250 --> 00:00:48.530
+Hình chiếu: proj_u(v) = [(u·v)/|u|²] u • Công cơ học: W = F · d.
+
+00:00:55.458 --> 00:01:06.818
+Tích có hướng u × v: vuông góc cả u, v theo quy tắc bàn tay phải!
+
+00:01:13.750 --> 00:01:24.630
+Phản giao hoán: v × u = −(u × v) • |u × v| = diện tích hình bình hành!
+
+00:01:31.542 --> 00:01:42.102
+Mômen lực: τ = r × F — kéo vuông góc (θ = 90°) đạt lực vặn cực đại!
+
+00:01:49.000 --> 00:02:02.200
+Tích hỗn tạp: |(u × v) · w| = |det([u, v, w])| = thể tích hình hộp!
+
+00:02:09.125 --> 00:02:19.685
+Đồng phẳng ⇔ (u × v) · w = 0 (khối hộp bị ép dẹt, thể tích = 0!).
+
+00:02:26.583 --> 00:02:38.903
+Góc/vuông góc → u·v • Pháp tuyến/diện tích → u×v • Thể tích → (u×v)·w.
+
+00:02:45.833 --> 00:02:55.993
+u·v (số, góc) • u×v (vectơ, diện tích) • (u×v)·w (số, thể tích).

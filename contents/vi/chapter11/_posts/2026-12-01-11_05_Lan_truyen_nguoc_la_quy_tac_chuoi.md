@@ -46,6 +46,8 @@ Mọi biểu thức phức tạp đều có thể tách thành chuỗi các phé
 
 {% include reel.html src="calc-1105-backprop-chain-rule.mp4" caption="Đồ thị tính toán lượt xuôi và lượt ngược truyền gradient qua quy tắc chuỗi giúp tính đạo hàm hàng triệu trọng số mạng nơ-ron chỉ trong một lượt, kèm ví dụ tính tay và gradcheck (video có lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-1105-backprop-gradcheck-deep.mp4" caption="Chuyên sâu: Ba cổng gradient (+, ×, max), quy tắc cộng nhánh đa biến, đạo hàm nơ-ron sigmoid dùng lại đầu ra cache và kiểm tra gradient số bằng sai phân trung tâm float64 (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Định lý chính và Chứng minh
 
 <div class="textbook-theorem" markdown="1">

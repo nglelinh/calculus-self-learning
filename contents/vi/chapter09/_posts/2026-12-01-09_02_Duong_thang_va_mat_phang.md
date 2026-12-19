@@ -66,6 +66,8 @@ Thay tọa độ $A(1,0,0)$ để tìm $d = 6(1) + 3(0) + 2(0) = 6$, ta được
 
 {% include reel.html src="calc-0902-lines-planes-3d.mp4" caption="Phương trình tham số đường thẳng qua vectơ chỉ phương, mặt phẳng qua vectơ pháp tuyến, góc và giao tuyến hai mặt phẳng, công thức khoảng cách điểm-mặt và ray-tracing 3D (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0902-lines-planes-distances.mp4" caption="Chuyên sâu: Phương trình pháp tuyến mặt phẳng, góc giữa hai mặt phẳng và đường-mặt, khoảng cách hai đường thẳng chéo nhau qua pháp tuyến chung và giao điểm tia-mặt trong ray-tracing 3D (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Bản chất toán học: Giao điểm, góc và khoảng cách
 
 Từ phương trình tham số của đường thẳng và phương trình pháp tuyến của mặt phẳng, các bài toán hình học không gian đều quy về những phép tính tích vô hướng và tích có hướng đơn giản.
