@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.720
+Khoảng cách giữa 2 đường chéo nhau trong 3D — gọn nhẹ nhờ vectơ pháp tuyến!
+
+00:00:18.583 --> 00:00:30.903
+Đường thẳng tham số: r(t) = r₀ + t · v (r₀: điểm đi qua, v: chỉ phương).
+
+00:00:38.167 --> 00:00:48.727
+Mặt phẳng: n · (r − r₀) = 0 ⇔ Ax + By + Cz + D = 0, pháp tuyến n = (A,B,C).
+
+00:00:55.958 --> 00:01:07.158
+Giao tuyến 2 mặt phẳng: vectơ chỉ phương v = n₁ × n₂!
+
+00:01:14.417 --> 00:01:24.337
+Góc giữa 2 mặt phẳng: cos φ = |n₁ · n₂| / (|n₁| |n₂|).
+
+00:01:31.583 --> 00:01:45.063
+Khoảng cách điểm–mặt: d = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²).
+
+00:01:52.292 --> 00:02:02.532
+2 đường chéo nhau: vectơ pháp tuyến chung duy nhất là n = v₁ × v₂!
+
+00:02:09.792 --> 00:02:20.272
+Khoảng cách 2 đường chéo nhau: d = |(P₂−P₁) · (v₁×v₂)| / |v₁×v₂|.
+
+00:02:27.542 --> 00:02:38.902
+Ray-tracing 3D: thay r(t) vào mặt phẳng ⇒ t = [n·(P₀−r₀)] / (n·v) (cần t > 0!).
+
+00:02:46.167 --> 00:02:55.687
+Đường (v) • Mặt (n) • Giao tuyến (n₁×n₂) • Khoảng cách (phép chiếu!).

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.280
+Tính đạo hàm hàng tỷ tham số chỉ trong 1 lượt chạy ngược — phép màu quy tắc chuỗi!
+
+00:00:18.625 --> 00:00:30.305
+Đồ thị tính toán: bẻ hàm lớn thành các nút cộng, nhân, exp, σ đơn giản.
+
+00:00:37.000 --> 00:00:48.200
+Quy tắc chuỗi tại mỗi nút: ∂L/∂x = (∂L/∂z) · (∂z/∂x) (nhận về × cục bộ).
+
+00:00:54.917 --> 00:01:06.117
+Quy tắc nhánh: x rẽ k nhánh khi xuôi ⇒ cộng k gradient khi chạy ngược!
+
+00:01:12.833 --> 00:01:24.993
+3 cổng vàng: (+) giữ nguyên • (×) đổi chỗ • (max) gửi hết về nhánh lớn hơn!
+
+00:01:31.708 --> 00:01:44.268
+Chi phí: sai phân/xuôi O(N) lượt • ngược (backprop) chỉ đúng O(1) lượt!
+
+00:01:50.958 --> 00:02:03.758
+Nơ-ron logistic: σ'(z) = σ(z)(1 − σ(z)) — dùng lại trực tiếp giá trị lượt xuôi!
+
+00:02:10.458 --> 00:02:22.298
+Cảnh báo: σ'(z) ≤ 0.25! Qua 10 lớp, 0.25¹⁰ ≈ 10⁻⁶ ⇒ tắt ngúm gradient!
+
+00:02:29.000 --> 00:02:40.360
+Gradcheck: so khớp backprop với (f(w+h) − f(w−h))/(2h), sai lệch < 10⁻⁷ ✓.
+
+00:02:47.083 --> 00:02:56.203
+Đồ thị tính toán • 3 cổng (+, ×, max) • O(1) lượt ngược • Gradcheck!
