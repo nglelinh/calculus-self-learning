@@ -101,9 +101,9 @@ Nhờ đảo thứ tự, biến $y$ thừa số xuất hiện tự nhiên để 
   $$\begin{aligned}
   \frac{1}{2}\int_{-2}^{4}\left[(y+1)^2 - \left(\frac{1}{2}y^2 - 3\right)^2\right]dy
   &= \frac{1}{2}\int_{-2}^{4}\left(-\frac{1}{4}y^4 + 4y^2 + 2y - 8\right)dy \\
-  &= \frac{1}{2}\left[-\frac{y^5}{20} + \frac{4y^3}{3} + y^2 - 8y\right]_{-2}^{4} = \frac{1}{2}\cdot\frac{360}{5} = 36.
+  &= \frac{1}{2}\left[-\frac{y^5}{20} + \frac{4y^3}{3} + y^2 - 8y\right]_{-2}^{4} = \frac{1}{2}\cdot\frac{36}{5} = \frac{18}{5}.
   \end{aligned}$$
-  *(Mẹo kiểm tra nhanh: thử đặt $f = 1$ để tính diện tích $D$, ta được $\int_{-2}^4 (y + 4 - \tfrac{1}{2}y^2)\,dy = 18$. Vì trung bình hoành độ của $D$ nằm quanh $x \approx 2$, tích phân $\iint_D x\,dA = 36 = 2 \cdot 18$ hoàn toàn hợp lý!)*
+  *(Mẹo kiểm tra nhanh: thử đặt $f = 1$ để tính diện tích $D$, ta được $\int_{-2}^4 (y + 4 - \tfrac{1}{2}y^2)\,dy = 18$. Vì phần parabol nhô sang trái tới $x = -3$, trung bình hoành độ $\bar{x} = \frac{18/5}{18} = 0{,}2$ nằm gọn trong $[-3, 5]$ — hoàn toàn hợp lý!)*
 
 **Ví dụ 5 (Đảo thứ tự tích phân có chứa hàm $e^{x^2}$).** Tính $J = \int_0^1 \int_{2y}^{2} e^{x^2}\,dx\,dy$.
 
