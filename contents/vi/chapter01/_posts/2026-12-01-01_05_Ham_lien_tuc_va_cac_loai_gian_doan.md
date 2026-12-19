@@ -64,6 +64,8 @@ So với định nghĩa giới hạn (bài 01_02), chỉ khác ở hai chỗ: $L
 
 {% include reel.html src="calc-0105-continuity-discontinuities.mp4" caption="Biểu giá điện bậc thang, đẩy dấu lim vào hàm liên tục, phân biệt gián đoạn khử được, loại một và loại hai." %}
 
+{% include reel.html src="calc-0105-discontinuity-types.mp4" caption="Phân loại nhanh 3 kiểu gián đoạn (bỏ được, bước nhảy, vô cực), cách vá lỗ hổng và bài toán tìm tham số k để hàm chia nhánh liên tục (video chuyên sâu có lời, ~3 phút 4 giây)." %}
+
 ## 3. Tính chất bảo toàn liên tục và bản chất "đưa giới hạn vào trong hàm"
 
 <div class="textbook-theorem" markdown="1">

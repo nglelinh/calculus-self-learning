@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.480
+3 kiểu gián đoạn: Lỗ hổng (vá được!)  •  Bước nhảy  •  Vô cực!
+
+00:00:20.250 --> 00:00:29.370
+Liên tục tại a ⇔ (1) f(a) xác định, (2) lim f(x) tồn tại, (3) lim f(x) = f(a).
+
+00:00:38.500 --> 00:00:47.380
+Loại 1 — Bỏ được (lỗ hổng): lim(x→a) f(x) = L hữu hạn, nhưng f(a) ≠ L hoặc thiếu!
+
+00:00:56.500 --> 00:01:05.460
+Vá lỗ hổng: đặt f(0) = lim (sin x / x) = 1 ⇒ hàm liên tục hoàn toàn ✓
+
+00:01:14.583 --> 00:01:23.463
+Loại 2 — Bước nhảy: lim⁻ f(x) ≠ lim⁺ f(x) (cả hai hữu hạn, không vá được!).
+
+00:01:32.583 --> 00:01:41.143
+Loại 3 — Vô cực: lim⁻ hoặc lim⁺ = ±∞  (tiệm cận đứng, ví dụ 1/x tại 0).
+
+00:01:50.292 --> 00:01:58.772
+Tìm k để liên tục tại x = 2:  x < 2: x² + k  •  x ≥ 2: 3x − 1.
+
+00:02:07.917 --> 00:02:15.597
+lim⁻ = 2² + k = 4 + k  •  lim⁺ = f(2) = 5  ⇒  4 + k = 5  ⇒  k = 1 ✓
+
+00:02:24.750 --> 00:02:35.630
+Hàm sơ cấp luôn liên tục trên miền xác định ⇒ chỉ soi điểm ranh giới & mẫu = 0!
+
+00:02:44.750 --> 00:02:53.790
+Ghi nhớ: lim⁻ = lim⁺ = f(a) • Lỗ hổng (vá được) • Nhảy & Vô cực (không vá được)!
