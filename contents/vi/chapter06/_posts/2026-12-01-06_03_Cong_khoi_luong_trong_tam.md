@@ -45,6 +45,8 @@ Ta không thể lấy một con số $F$ hay $d$ duy nhất để nhân với nh
 
 {% include reel.html src="calc-0603-work-mass-centroid.mp4" caption="Công cơ học biến thiên, bơm nước, khối lượng không đồng chất và định lý Pappus." %}
 
+{% include reel.html src="calc-0603-work-centroid-pappus.mp4" subtitle="calc-0603-work-centroid-pappus.vtt" caption="Tư duy cắt lát vi phân cho công bơm nước, khối lượng thanh không đồng chất, trọng tâm bản phẳng và Định lý Pappus cho hình xuyến (video có lời thuyết minh, khoảng 3 phút)." %}
+
 ## 3. Định nghĩa và Định lý chuẩn xác
 
 <div class="textbook-definition" markdown="1">

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.360
+Khi lực hay quãng đường thay đổi, W = F·d bất lực — bí quyết giải tích là cắt lát vi phân.
+
+00:00:16.458 --> 00:00:27.178
+Mỗi lát nước mỏng ở độ cao y có quãng đường nâng h(y) khác nhau.
+
+00:00:33.667 --> 00:00:44.547
+3 bước tính công bơm nước: chọn trục y → dF = ρg·A(y)dy → W = ∫ h(y) dF.
+
+00:00:51.042 --> 00:01:03.762
+Bể trụ bán kính R, cao H: W = ∫₀ᴴ ρgπR²(H − y) dy = ½ ρgπR²H².
+
+00:01:10.250 --> 00:01:19.850
+Công bơm cạn đúng bằng nâng toàn bộ khối nước lên độ cao trọng tâm H/2!
+
+00:01:26.333 --> 00:01:39.333
+Thanh 1D: M = ∫ ρ(x) dx và trọng tâm x̄ = (∫ x·ρ(x) dx) / M.
+
+00:01:45.792 --> 00:02:00.112
+Bản phẳng đồng chất: x̄ = (1/A)∫ x f(x) dx, ȳ = (1/A)∫ ½[f(x)]² dx.
+
+00:02:06.583 --> 00:02:18.503
+Trọng tâm luôn nằm trên trục đối xứng — nửa đĩa tròn trên Ox có ngay x̄ = 0!
+
+00:02:25.000 --> 00:02:38.750
+Định lý Pappus: V = A · (2πd) → Hình xuyến có V = (πr²)(2πR) = 2π²Rr².
+
+00:02:45.208 --> 00:02:57.208
+Chung một nguyên lý: cắt lát vi phân → nhân khoảng cách → cộng dồn bằng tích phân.
