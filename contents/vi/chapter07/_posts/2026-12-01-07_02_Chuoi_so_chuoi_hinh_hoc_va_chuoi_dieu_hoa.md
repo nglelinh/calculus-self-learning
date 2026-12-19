@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Chuỗi số, chuỗi hình học và chuỗi điều hoà"
+title: "Chuỗi số, chuỗi hình học và chuỗi điều hòa"
 chapter: '07'
 order: 2
 lang: vi

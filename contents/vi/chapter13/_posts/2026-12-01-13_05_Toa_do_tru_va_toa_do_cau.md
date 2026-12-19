@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Toạ độ trụ và toạ độ cầu"
+title: "Tọa độ trụ và tọa độ cầu"
 chapter: '13'
 order: 5
 lang: vi

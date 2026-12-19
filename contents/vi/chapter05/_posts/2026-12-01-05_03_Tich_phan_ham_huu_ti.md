@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Tích phân hàm hữu tỉ"
+title: "Tích phân hàm hữu tỷ"
 chapter: '05'
 order: 3
 lang: vi

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Toạ độ cực, trụ, cầu"
+title: "Tọa độ cực, trụ, cầu"
 chapter: '09'
 order: 4
 lang: vi
