@@ -108,10 +108,6 @@ Walking toward $x = a$ from both sides does not always converge to a single fini
 3. **Endless oscillation:** $f(x)=\sin\dfrac{\pi}{x}$. At $x=\tfrac{1}{n}$ the value is $\sin(n\pi)=0$; at $x=\tfrac{2}{4n+1}$ the value is $\sin\left(\tfrac{(4n+1)\pi}{2}\right)=1$. Both sequences of inputs tend to $0$, yet the function values keep bouncing between $0$ and $1$ forever.
 </div>
 
-<div class="content-box warning-box textbook-block" markdown="1">
-**Caution: tables can mislead.** For $f(x)=\sin\tfrac{\pi}{x}$, testing only $x=0.1,\ 0.01,\ 0.001$ gives $0$ every single time, making it dangerously easy to guess that the limit is $0$. A table of values is only an intuitive hint; reliable conclusions must come from algebraic manipulation or the definition.
-</div>
-
 ## 4. Numerical experiments and exploration
 
 <div class="textbook-example" markdown="1">
@@ -136,7 +132,7 @@ Try answering these $3$ exploration questions yourself:
 </details>
 </div>
 
-A table is not a proof; lesson 01_04 rigorously proves $\lim_{x\to0}\dfrac{\sin x}{x} = 1$ using the squeeze theorem. Use the interactive tool below to test your intuition across a variety of functions:
+Lesson 01_04 rigorously proves $\lim_{x\to0}\dfrac{\sin x}{x} = 1$ using the squeeze theorem. Use the interactive tool below to test your intuition across a variety of functions:
 
 {% include interactive-frame.html path="interactives/chapter01/limit-table-en.html" title="A table of values approaching a" description="Pick a function and watch f(x) as x approaches a from both sides." height="640px" %}
 
@@ -148,11 +144,9 @@ Every problem that measures an instantaneous rate of change reduces to the limit
 ### Group B – Scientific computing: Floating-point cancellation
 We know (lesson 01_04) that $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Yet in 64-bit floating-point arithmetic on a computer, evaluating the original formula directly at $x = 10^{-8}$ returns $0$ instead of $0.5$! The reason is that $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ exceeds the roughly $10^{-16}$ precision of 64-bit numbers, so the machine rounds $\cos(10^{-8})$ to exactly $1$, making the numerator $1 - \cos x = 0$.
 
-The natural fix is to rewrite the expression algebraically before computing: using $1-\cos x=2\sin^2\tfrac{x}{2}$ yields the accurate result $0.5$. A computer-generated table is trustworthy only when the formula avoids subtracting two nearly equal numbers.
+The natural fix is to rewrite the expression algebraically before computing: using $1-\cos x=2\sin^2\tfrac{x}{2}$ yields the accurate result $0.5$.
 
 ## 6. Exercises and extensions
-
-The exercises are organized into **5 levels of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
 
 **Tier 1 – Computational.**
 

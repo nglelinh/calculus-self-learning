@@ -88,8 +88,6 @@ Giới hạn bằng $2$. Lý do hình học: với mọi $x \ne 1$, $\dfrac{x^2-
 
 {% include reel.html src="calc-0101-limit-intuition.mp4" caption="Thoát bẫy 0/0 khi tính vận tốc tức thời, lỗ thủng trên đồ thị, ba kiểu không tồn tại giới hạn và bẫy radian/dấu phẩy động." %}
 
-{% include reel.html src="calc-0101-limit-table-traps.mp4" caption="Chuyên sâu: Bẫy bảng số, làm tròn dấu phẩy động, lỗ thủng khả khử và tiệm cận đứng (video có lời, khoảng 3 phút 3 giây)." %}
-
 ## 3. Bản chất toán học: Tại sao được phép "rút gọn rồi thay số"?
 
 Ở Ví dụ 1, ta đã rút gọn thừa số $(x-1)$ ở tử và mẫu rồi thay $x = 1$ vào $x + 1$. Tại sao thao tác đó lại hợp lệ về mặt toán học khi hàm ban đầu thậm chí không xác định tại $x = 1$?
@@ -104,7 +102,7 @@ Câu trả lời nằm ở định lý sau:
 
 ### Ba trường hợp khiến giới hạn không tồn tại
 
-Không phải lúc nào việc đi bộ từ hai phía về $x = a$ cũng hội tụ về một độ cao hữu hạn. Có đúng ba tình huống phổ biến làm $\lim_{x\to a} f(x)$ không tồn tại:
+Không phải lúc nào việc dịch chuyển từ hai phía về $x = a$ cũng hội tụ về một độ cao hữu hạn. Có đúng ba tình huống phổ biến làm $\lim_{x\to a} f(x)$ không tồn tại:
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2.** Ba hàm sau không có giới hạn tại $0$:
@@ -112,10 +110,6 @@ Không phải lúc nào việc đi bộ từ hai phía về $x = a$ cũng hội 
 1. **Hai phía tiến về hai mức khác nhau (bước nhảy):** $f(x)=\dfrac{\lvert x\rvert}{x}$ bằng $1$ khi $x>0$, bằng $-1$ khi $x<0$. Hai phía tiến tới hai số khác nhau nên không có giới hạn chung.
 2. **Tăng hoặc giảm không bị chặn:** $f(x)=\dfrac{1}{x^2}$ lớn vô hạn khi $x\to0$ ($x=0{,}01$ cho $10\,000$). Ta viết $\lim_{x\to0}\tfrac{1}{x^2}=+\infty$, nhưng đó là cách ký hiệu "tăng vượt mọi ngưỡng", không phải một giới hạn hữu hạn.
 3. **Dao động vô hạn không chịu dừng:** $f(x)=\sin\dfrac{\pi}{x}$. Tại $x=\tfrac{1}{n}$ hàm bằng $\sin(n\pi)=0$; tại $x=\tfrac{2}{4n+1}$ hàm bằng $\sin\left(\tfrac{(4n+1)\pi}{2}\right)=1$. Cả hai dãy điểm đều tiến tới $0$, nhưng giá trị hàm cứ nhảy qua lại giữa $0$ và $1$ mãi mãi.
-</div>
-
-<div class="content-box warning-box textbook-block" markdown="1">
-**Lưu ý: bảng số có thể đánh lừa.** Với $f(x)=\sin\tfrac{\pi}{x}$, nếu chỉ thử $x=0{,}1;\ 0{,}01;\ 0{,}001$ thì mọi giá trị đều bằng $0$, và ta rất dễ đoán sai rằng giới hạn bằng $0$. Bảng số chỉ là công cụ gợi ý trực giác; kết luận chắc chắn phải dựa vào biến đổi đại số hoặc định nghĩa.
 </div>
 
 ## 4. Thí nghiệm số và khám phá
@@ -142,7 +136,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 </details>
 </div>
 
-Bảng số không phải chứng minh; bài 01_04 sẽ chứng minh chặt chẽ $\lim_{x\to0}\dfrac{\sin x}{x} = 1$ bằng định lý kẹp. Hãy dùng công cụ tương tác dưới đây để tự kiểm chứng trực giác với nhiều dạng hàm khác nhau:
+Bài 01_04 sẽ chứng minh chặt chẽ $\lim_{x\to0}\dfrac{\sin x}{x} = 1$ bằng định lý kẹp. Hãy dùng công cụ tương tác dưới đây để tự kiểm chứng trực giác với nhiều dạng hàm khác nhau:
 
 {% include interactive-frame.html path="interactives/chapter01/limit-table.html" title="Bảng giá trị tiến tới a" description="Chọn hàm, xem giá trị f(x) khi x tiến tới a từ hai phía." height="640px" %}
 
@@ -154,7 +148,7 @@ Mọi bài toán đo tốc độ tức thời đều quy về giới hạn của
 ### Nhóm B – Tính toán khoa học: Lỗi triệt tiêu dấu phẩy động
 Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng với số thực dấu phẩy động 64 bit trên máy tính, nếu thay trực tiếp $x = 10^{-8}$ vào công thức gốc, máy sẽ trả về $0$ thay vì $0{,}5$! Lý do là $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ vượt quá độ chính xác khoảng $10^{-16}$ của 64 bit, nên máy làm tròn $\cos(10^{-8})$ thành đúng $1$, khiến tử số $1 - \cos x = 0$.
 
-Cách khắc phục tự nhiên là biến đổi đại số trước khi tính: dùng $1-\cos x=2\sin^2\tfrac{x}{2}$ thì máy tính cho kết quả chính xác $0{,}5$. Bảng số trên máy tính chỉ đáng tin khi công thức tránh được việc trừ hai số gần bằng nhau.
+Cách khắc phục tự nhiên là biến đổi đại số trước khi tính: dùng $1-\cos x=2\sin^2\tfrac{x}{2}$ thì máy tính cho kết quả chính xác $0{,}5$.
 
 ## 6. Bài tập và mở rộng
 
