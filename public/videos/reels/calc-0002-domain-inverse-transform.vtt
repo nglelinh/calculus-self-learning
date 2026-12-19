@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.160
+Giải mã mẹo biến đổi đồ thị, hàm hợp & hàm ngược trong 3 phút!
+
+00:00:18.500 --> 00:00:29.540
+3 rào chắn miền xác định: mẫu ≠ 0 • √(g ≥ 0) • ln(h > 0).
+
+00:00:37.292 --> 00:00:47.132
+Kiểm tra đường thẳng đứng: mỗi x có đúng một giá trị y duy nhất.
+
+00:00:54.875 --> 00:01:05.755
+Hàm hợp: (f ∘ g)(x) = f(g(x)) — nói chung f ∘ g ≠ g ∘ f!
+
+00:01:13.500 --> 00:01:23.180
+Kiểm tra đường ngang: cắt ≤ 1 điểm ⇔ hàm đơn ánh ⇔ có hàm ngược f⁻¹!
+
+00:01:30.917 --> 00:01:41.317
+Đồ thị f⁻¹ đối xứng với đồ thị f qua đường thẳng y = x.
+
+00:01:49.042 --> 00:02:00.482
+Dịch ngang: f(x − c) dịch PHẢI c • f(x + c) dịch TRÁI c (ngược dấu!).
+
+00:02:08.208 --> 00:02:19.328
+Dịch dọc: a·f(x) + d — kéo giãn theo |a|, nâng lên d, âm thì lật qua Ox!
+
+00:02:27.042 --> 00:02:37.282
+y = a·f(bx + c) + d: dịch ngang → co giãn ngang (1/|b|) → dọc (a, +d).
+
+00:02:45.000 --> 00:02:55.160
+Miền XĐ (mẫu/căn/ln) • Đứng (hàm) / Ngang (ngược) • Trong ngược, ngoài thuận!
