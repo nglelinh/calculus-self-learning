@@ -46,6 +46,8 @@ Do đó, phép lấy nguyên hàm không trả về một đường cong đơn l
 
 {% include reel.html src="calc-0404-antiderivative-family.mp4" caption="Nguyên hàm, họ đường cong song song, miền rời rạc và bài toán giá trị đầu." %}
 
+{% include reel.html src="calc-0404-antiderivative-ivp.mp4" subtitle="calc-0404-antiderivative-ivp.vtt" caption="Ý nghĩa hình học của +C, bẫy miền rời rạc với 1/x, 5 công thức nguyên hàm lõi, 3 bước giải bài toán giá trị đầu (IVP) và mẹo đạo hàm ngược (video có lời thuyết minh, khoảng 3 phút 3 giây)." %}
+
 ## 3. Khám phá quy luật: Hằng số $C$ và cái bẫy miền không liên thông
 
 Xét hai tình huống đối chiếu sau:

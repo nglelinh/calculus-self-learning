@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.280
+Một bộ khung tích phân bội giải trọn cả Cơ học (M, G, I) lẫn Xác suất (P, E)!
+
+00:00:17.000 --> 00:00:29.320
+Khối lượng: M = ∬_D ρ(x, y) dA  (3D: M = ∭_E ρ(x, y, z) dV).
+
+00:00:36.417 --> 00:00:47.697
+Trọng tâm: x̄ = (1/M) ∬_D x·ρ dA  •  ȳ = (1/M) ∬_D y·ρ dA.
+
+00:00:54.792 --> 00:01:08.272
+Mô men quán tính = ∬ (r²) · ρ dA: I_x (y²), I_y (x²), I_z = I_x + I_y (x² + y²).
+
+00:01:15.375 --> 00:01:26.975
+Đĩa tròn đồng chất: I_z = ∬ r² ρ r dr dθ = ½ M R².
+
+00:01:34.083 --> 00:01:45.523
+Mật độ đồng thời: p(x, y) ≥ 0 và ∬_{ℝ²} p(x, y) dx dy = 1 (giống M = 1!).
+
+00:01:52.625 --> 00:02:04.305
+Xác suất: P((X, Y) ∈ D) = ∬_D p(x, y) dx dy.
+
+00:02:11.417 --> 00:02:22.137
+Mật độ biên p_X(x) = ∫ p(x, y) dy • Kỳ vọng (E[X], E[Y]) = Trọng tâm!
+
+00:02:29.250 --> 00:02:38.770
+Phương sai Var(X) = ∬ (x − E[X])² p(x, y) dx dy = Mô men quán tính!
+
+00:02:45.875 --> 00:02:55.795
+Bảng quy đổi vàng: ρ ↔ p • M=1 ↔ tổng XS=1 • Trọng tâm ↔ E • Quán tính ↔ Var.

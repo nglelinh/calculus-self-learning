@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.720
+Vì sao nguyên hàm luôn phải cộng +C? Bí mật nằm ở họ đường cong song song!
+
+00:00:17.875 --> 00:00:27.795
+Định nghĩa: F'(x) = f(x) trên khoảng I ⇒ ∫ f(x) dx = F(x) + C.
+
+00:00:34.333 --> 00:00:46.973
+F' = G' trên khoảng liên thông ⇒ F(x) − G(x) = C (họ đường cong song song).
+
+00:00:53.500 --> 00:01:05.660
+Bẫy miền rời rạc: ∫ (1/x) dx = ln|x| + C₁ (x > 0) và ln|x| + C₂ (x < 0).
+
+00:01:12.208 --> 00:01:23.488
+5 công thức lõi: x^{n+1}/(n+1), ln|x|, eˣ, −cos x, sin x (+ C).
+
+00:01:30.042 --> 00:01:41.482
+Tuyến tính: ∫(αf + βg) = α∫f + β∫g • KHÔNG tách tích ∫f·g ≠ (∫f)(∫g).
+
+00:01:48.042 --> 00:02:00.442
+Bài toán giá trị đầu (IVP): tìm F(x) + C → thay (x₀, y₀) tìm C → kết luận hàm duy nhất.
+
+00:02:07.000 --> 00:02:20.360
+Rơi tự do: a = −g ⇒ v(t) = −gt + v₀ ⇒ y(t) = −½gt² + v₀t + h₀.
+
+00:02:26.917 --> 00:02:39.477
+Tự kiểm tra 100%: đạo hàm kết quả F'(x) phải khớp từng dấu với f(x)!
+
+00:02:46.000 --> 00:02:56.400
+Tóm tắt: +C trên từng khoảng • ln|x| • giải C bằng IVP • đạo hàm ngược kiểm tra.

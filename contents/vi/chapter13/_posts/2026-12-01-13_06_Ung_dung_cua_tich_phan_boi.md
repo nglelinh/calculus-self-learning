@@ -58,6 +58,8 @@ $$\bar y=\frac{1}{\pi R^2/2}\int_0^\pi\int_0^R r\sin\theta\cdot r\,dr\,d\theta=\
 
 {% include reel.html src="calc-1306-multiple-integral-apps.mp4" caption="Tính khối lượng, tọa độ trọng tâm, mômen quán tính trong cơ học và kỳ vọng của hàm mật độ đồng thời trong xác suất bằng tích phân bội (video có lời, khoảng 3 phút 5 giây)." %}
 
+{% include reel.html src="calc-1306-multiple-integral-prob-phys.mp4" subtitle="calc-1306-multiple-integral-prob-phys.vtt" caption="Bảng quy đổi vàng giữa Cơ học (khối lượng, trọng tâm, mô men quán tính) và Xác suất (mật độ đồng thời, kỳ vọng, phương sai) bằng tích phân bội (video có lời thuyết minh, khoảng 3 phút 3 giây)." %}
+
 ## 3. Ứng dụng Xác suất: Mật độ đồng thời và Kỳ vọng
 
 Nếu cặp biến ngẫu nhiên $(X,Y)$ có hàm mật độ đồng thời $p(x,y)\ge 0$ ($\iint_{\mathbb{R}^2} p\,dA=1$) thì $P((X,Y)\in D)=\iint_D p\,dA$ và kỳ vọng $E[g(X,Y)]=\iint_{\mathbb{R}^2} g(x,y)p(x,y)\,dA$.
