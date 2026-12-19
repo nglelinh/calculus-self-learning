@@ -150,7 +150,7 @@ class LimitLawsSqueezeAsymptotes(Scene):
                 ("Nhân x² ≥ 0 vào cả 3 vế:", 24, CYAN),
                 ("   −x²  ≤  x² sin(1/x)  ≤  +x²", 27, EMERALD),
                 ("Khi x → 0: cả −x² và +x² → 0 ⇒ lim = 0 ✓", 24, AMBER),
-            ], "Tuyệt đối không được tách lim x² · lim sin(1/x)!", "Vì lim sin(1/x) không tồn tại nên quy tắc tích sai!", EMERALD),
+            ], "Tuyệt đối không được tách lim x² · lim sin(1/x)!", "Vì lim sin(1/x) không tồn tại nên quy tắc tích không áp dụng!", EMERALD),
             ("s07_classic_sinc", "Giới hạn vàng lượng giác", "Nền móng tính đạo hàm (sin x)' = cos x", [
                 ("Với x tính bằng RADIAN:", 25, WHITE),
                 ("    cos x  ≤  (sin x) / x  ≤  1", 28, CYAN),
@@ -168,7 +168,7 @@ class LimitLawsSqueezeAsymptotes(Scene):
                 ("• Tiệm cận ngang y = L: lim_{x→±∞} f = L.", 24, CYAN),
                 ("• Tiệm cận xiên y = mx + b:", 24, EMERALD),
                 ("  khi bậc tử = bậc mẫu + 1 (chia đa thức!).", 23, AMBER),
-            ], "Đồ thị có thể cắt tiệm cận ngang/xiên!", "Nhưng KHÔNG bao giờ cắt tiệm cận đứng (nếu không xác định).", AMBER),
+            ], "Đồ thị có thể cắt tiệm cận ngang/xiên!", "Phân thức tối giản không xác định tại tiệm cận đứng.", AMBER),
             ("s10_summary", "Tổng kết quy tắc giới hạn", "4 vũ khí hoàn chỉnh", [
                 ("• Tách tổng/tích/thương khi hữu hạn (mẫu ≠ 0).", 23, CYAN),
                 ("• Khử 0/0 bằng phân tích nhân tử / liên hợp.", 23, EMERALD),

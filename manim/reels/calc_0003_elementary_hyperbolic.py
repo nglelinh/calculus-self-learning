@@ -120,9 +120,9 @@ class ElementaryHyperbolic(Scene):
             ("• Đa thức P(x) = aₙxⁿ + … + a₀:", 25, CYAN),
             ("  Xác định, liên tục và khả vi trên toàn ℝ!", 24, WHITE),
             ("• Phân thức R(x) = P(x) / Q(x):", 25, EMERALD),
-            ("  Có tiệm cận đứng (Q = 0) & tiệm cận ngang.", 23, AMBER),
+            ("  Phân thức tối giản: Q=0 ⇒ TC đứng; deg P≤deg Q ⇒ TC ngang.", 21, AMBER),
         ], max_w=7.0, buff=0.38).move_to(card)
-        pill = self.make_pill("Mọi hàm giải tích được xấp xỉ bằng đa thức!", "Chính là ý tưởng cốt lõi của chuỗi Taylor.", CYAN)
+        pill = self.make_pill("Hàm giải tích được xấp xỉ cục bộ bằng đa thức!", "Trên khoảng hội tụ quanh điểm khai triển (chuỗi Taylor).", CYAN)
         self.play(FadeIn(hdr), FadeIn(card), FadeIn(body), FadeIn(pill), run_time=1.6)
         self.end_seg()
 
@@ -156,7 +156,7 @@ class ElementaryHyperbolic(Scene):
                 ("• cosh x  =  ( eˣ + e⁻ˣ ) / 2   (hàm CHẴN)", 26, EMERALD),
                 ("• tanh x  =  sinh x / cosh x ∈ (−1, 1)", 25, AMBER),
                 ("• Ứng dụng: dây cáp treo (catenary) & AI tanh!", 23, WHITE),
-            ], "Mọi hàm f tách thành phần chẵn + lẻ!", "eˣ = cosh x + sinh x (chẵn + lẻ).", EMERALD),
+            ], "Trên miền đối xứng: f = (f(x)+f(−x))/2 + (f(x)−f(−x))/2!", "Ví dụ trên ℝ: eˣ = cosh x + sinh x (chẵn + lẻ).", EMERALD),
             ("s08_hyperbolic_id", "So sánh: Tròn vs Hypebol", "Khác nhau đúng 1 dấu trừ!", [
                 ("• Lượng giác (đường tròn x² + y² = 1):", 24, CYAN),
                 ("  cos²x + sin²x = 1   •   (cos x)' = −sin x", 24, WHITE),
