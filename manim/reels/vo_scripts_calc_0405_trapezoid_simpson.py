@@ -38,12 +38,12 @@ SEGMENTS = [
     (
         "s07_simpson_ex",
         "Áp dụng ngay cho ích bình từ không đến hai với vẫn đúng ba điểm cũ: một phần ba nhân không cộng bốn nhân một cộng bốn, bằng đúng tám phần ba — sai số bằng không tuyệt đối! Vì bản thân đường cong đã là parabol!",
-        "Cùng 3 điểm trên ∫₀² x² dx:  S₂ = (1/3)[0 + 4(1) + 4] = 8/3 ≈ 2,667  (CHÍNH XÁC 100%, sai số = 0!).",
+        "Cùng 3 điểm trên ∫₀² x² dx:  S₂ = (1/3)[0 + 4(1) + 4] = 8/3 ≈ 2,667  (đúng tuyệt đối, sai số = 0!).",
     ),
     (
         "s08_simpson_bonus",
         "Điều kỳ diệu hơn nữa: do sự triệt tiêu đối xứng của các số hạng lẻ, quy tắc Simpson không chỉ chính xác cho đa thức bậc hai mà còn chính xác tuyệt đối cho cả đa thức bậc ba! Sai số của nó co siêu nhanh theo một chia en-nờ mũ bốn!",
-        "Phép màu đối xứng: Simpson đúng 100% tới cả đa thức BẬC 3! Sai số cỡ O(1/n⁴)!",
+        "Phép màu đối xứng: Simpson đúng tuyệt đối tới cả đa thức bậc 3! Sai số cỡ O(1/n⁴)!",
     ),
     (
         "s09_power_compare",

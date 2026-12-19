@@ -155,7 +155,7 @@ class LimitTableTraps(Scene):
                 ("Xét hàm   f(x) = 1 / x²   khi x → 0:", 26, WHITE),
                 ("• x = ±0.1   ⇒  f(x) = 100", 24, CYAN),
                 ("• x = ±0.01  ⇒  f(x) = 10,000", 24, AMBER),
-                ("• Viết  lim_{x→0} (1/x²) = +∞  (phân kỳ!)", 25, ROSE),
+                ("• Viết  lim_{x→0} (1/x²) = +∞  (không hữu hạn!)", 24, ROSE),
             ], "Ký hiệu +∞ chỉ mô tả xu hướng tăng vô hạn!", "Định nghĩa chặt chẽ đòi hỏi L phải là một SỐ THỰC hữu hạn.", AMBER),
             ("s08_three_failures", "3 kiểu giới hạn không tồn tại", "Nhận diện ngay trên đồ thị", [
                 ("1) Bước nhảy (Jump):  trái ≠ phải (vd: sgn x).", 24, CYAN),

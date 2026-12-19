@@ -201,7 +201,7 @@ class TripleIntegralSetup(Scene):
             ("• Theo x từ 0 → 1:    [ −(1 − x)³ / 6 ]₀¹ = 1/6", 25, EMERALD),
             ("Hình học: V = ⅓ · (½·1·1) · 1 = 1/6 ✓", 24, WHITE),
         ], max_w=6.8, buff=0.40).move_to(card)
-        p7 = self.make_pill("Chính xác 100%!", "Tự thử f = 1 là mẹo kiểm tra cận siêu nhanh.", EMERALD)
+        p7 = self.make_pill("Khớp đúng thể tích!", "Tự thử f = 1 là mẹo kiểm tra cận siêu nhanh.", EMERALD)
         self.play(ReplacementTransform(hdr6, hdr7), ReplacementTransform(b6, b7), ReplacementTransform(p6, p7), run_time=1.5)
         self.end_seg()
 

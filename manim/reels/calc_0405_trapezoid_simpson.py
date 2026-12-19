@@ -220,7 +220,7 @@ class TrapezoidSimpson(Scene):
 
         # ---- s08_simpson_bonus ----
         self.start_seg("s08_simpson_bonus")
-        hdr7 = self.make_header("Phép màu đối xứng", "Chính xác 100% tới tận đa thức bậc 3!")
+        hdr7 = self.make_header("Phép màu đối xứng", "Đúng tuyệt đối với mọi đa thức bậc ≤ 3!")
         bon = left_block([
             ("•  Xây dựng bằng parabol bậc 2", 28, CYAN),
             ("•  Số hạng bậc 3 tự triệt tiêu do đối xứng!", 27, AMBER),

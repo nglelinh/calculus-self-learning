@@ -229,7 +229,7 @@ class HeavisideCoverUp(Scene):
         b8 = VGroup(
             Text("Vế trái (x = 0):  (−3) / [(−1)(3)]  =  1", font=FONT, font_size=26, color=CYAN),
             Text("Vế phải (x = 0):  (½)/(−1) + (9/2)/3  =  1", font=FONT, font_size=26, color=EMERALD),
-            Text("1  =  1   ⇒   CHÍNH XÁC 100%  ✓", font=FONT, font_size=29, color=AMBER),
+            Text("1  =  1   ⇒   KHỚP ĐÚNG TUYỆT ĐỐI  ✓", font=FONT, font_size=27, color=AMBER),
         ).arrange(DOWN, buff=0.44).move_to(card)
         for m in b8:
             fitw(m, 6.9)
