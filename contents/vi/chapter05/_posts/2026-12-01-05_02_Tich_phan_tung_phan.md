@@ -72,7 +72,7 @@ Hãy trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích khám phá</summary>
 
 1. Đạo hàm của $x$ là $1$ (bậc giảm từ $1$ xuống $0$), còn nguyên hàm của $e^x$ vẫn là $e^x$. Chọn ngược lại sẽ lấy nguyên hàm của $x$ thành $\frac{x^2}{2}$, làm bậc đa thức tăng lên.
-2. Đạo hàm của $\ln x$ là $\frac{1}{x}$ và của $\arctan x$ là $\frac{1}{1+x^2}$ — đều là **hàm đại số** (phân thức hữu tỉ)! Khi ghép với $v = x$, $\int v\,du$ trở thành tích phân hữu tỉ sơ cấp.
+2. Đạo hàm của $\ln x$ là $\frac{1}{x}$ và của $\arctan x$ là $\frac{1}{1+x^2}$ — đều là **hàm đại số** (phân thức hữu tỷ)! Khi ghép với $v = x$, $\int v\,du$ trở thành tích phân hữu tỷ sơ cấp.
 3. Quy tắc nhớ nhanh **LIATE** (ưu tiên chọn $u$ từ trái sang phải): **L**ogarit ($\ln x$) $\to$ **I**nverse trig (lượng giác ngược: $\arctan x, \arcsin x$) $\to$ **A**lgebraic (đa thức $x^n$) $\to$ **T**rigonometric ($\sin x, \cos x$) $\to$ **E**xponential ($e^x$).
 
 </details>

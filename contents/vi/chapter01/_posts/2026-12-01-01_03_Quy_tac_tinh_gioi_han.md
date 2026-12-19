@@ -72,7 +72,7 @@ Quy tắc tích và thương chứng minh tương tự, dùng thêm hằng đẳ
 
 **Bản chất cần chú ý ("Tại sao lại thế?"):** Định lý 1 đòi hỏi *cả hai* giới hạn $\lim f(x)$ và $\lim g(x)$ đều phải tồn tại hữu hạn trước khi tách. Nếu quên điều kiện này, ta dễ mắc sai lầm: chẳng hạn với $f(x) = \frac{1}{x}$ và $g(x) = x$, $\lim_{x\to 0}\big(f(x)g(x)\big) = 1$, nhưng không thể tách thành $(\lim_{x\to 0}\frac{1}{x})(\lim_{x\to 0} x)$ vì $\lim_{x\to 0}\frac{1}{x}$ không tồn tại hữu hạn!
 
-Hệ quả trực tiếp: với đa thức $p$, $\lim_{x\to a}p(x)=p(a)$; với hàm hữu tỉ $\tfrac{p}{q}$ và $q(a)\ne0$, giới hạn bằng $\tfrac{p(a)}{q(a)}$. Tức là ta có thể thay số trực tiếp; chỉ khi thay số ra dạng $\tfrac{0}{0}$ mới cần biến đổi đại số trước.
+Hệ quả trực tiếp: với đa thức $p$, $\lim_{x\to a}p(x)=p(a)$; với hàm hữu tỷ $\tfrac{p}{q}$ và $q(a)\ne0$, giới hạn bằng $\tfrac{p(a)}{q(a)}$. Tức là ta có thể thay số trực tiếp; chỉ khi thay số ra dạng $\tfrac{0}{0}$ mới cần biến đổi đại số trước.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Tính $\lim_{x\to2}\dfrac{x^3-8}{x^2-4}$.
@@ -115,7 +115,7 @@ Không dùng được quy tắc tích, vì $\sin\tfrac{1}{x}$ dao động và kh
 
 $\lim_{x\to+\infty}f(x)=L$ nghĩa là: với mọi $\varepsilon>0$ có $N$ để $x>N\Rightarrow\lvert f(x)-L\rvert<\varepsilon$. Khi đó đường $y=L$ là **tiệm cận ngang** (tương tự khi $x\to -\infty$). Nếu $f(x)\to\pm\infty$ khi $x\to a^+$ hoặc $x\to a^-$ thì đường $x=a$ là **tiệm cận đứng**.
 
-Kỹ thuật với hàm hữu tỉ: chia tử và mẫu cho lũy thừa cao nhất của mẫu, dùng $\tfrac{1}{x^k}\to0$.
+Kỹ thuật với hàm hữu tỷ: chia tử và mẫu cho lũy thừa cao nhất của mẫu, dùng $\tfrac{1}{x^k}\to0$.
 
 **Lưu ý quan trọng khi $x \to -\infty$:** Vì $\sqrt{x^2} = \lvert x\rvert$, nên khi $x > 0$ ta có $\sqrt{x^2} = x$, còn khi $x < 0$ ($x \to -\infty$) ta có $\sqrt{x^2} = -x$! Đây là nguồn sai dấu phổ biến nhất khi tìm tiệm cận ngang có chứa căn thức.
 
@@ -133,7 +133,7 @@ $$\sqrt{x^2+x}-x=\frac{x}{\sqrt{x^2+x}+x}=\frac{1}{\sqrt{1+1/x}+1}\to\frac{1}{2}
 ## 5. Khám phá quy luật qua bảng số liệu
 
 <div class="textbook-example" markdown="1">
-**Thí nghiệm 1 (Cuộc đua giữa các bậc lũy thừa khi $x \to \infty$).** So sánh giá trị của ba hàm hữu tỉ sau khi $x$ tăng lớn dần:
+**Thí nghiệm 1 (Cuộc đua giữa các bậc lũy thừa khi $x \to \infty$).** So sánh giá trị của ba hàm hữu tỷ sau khi $x$ tăng lớn dần:
 
 | $x$ | $A(x) = \dfrac{3x^2 - x}{2x^2 + 5}$ | $B(x) = \dfrac{x^3 - x}{2x^2 + 5}$ | $C(x) = \dfrac{5x + 1}{2x^2 + 5}$ |
 |---|---|---|---|
@@ -149,8 +149,8 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Nếu $\deg P < \deg Q$ (như $C(x)$): giới hạn bằng $0$. Nếu $\deg P = \deg Q$ (như $A(x)$): giới hạn bằng tỉ số hai hệ số bậc cao nhất ($3/2$). Nếu $\deg P > \deg Q$ (như $B(x)$): hàm tiến ra $\pm\infty$.
-2. Với hàm hữu tỉ $A(x)$, cả $x \to +\infty$ và $x \to -\infty$ đều cho $3/2$. Với $\dfrac{\sqrt{9x^4+1}}{2x^2+5}$, chia cho $x^2 > 0$ vẫn cho $3/2$. Nhưng với $\dfrac{\sqrt{9x^2+1}}{2x+5}$ khi $x \to -\infty$: tử số có $\sqrt{x^2} = -x > 0$, nên chia cả tử và mẫu cho $x < 0$ cho $\dfrac{-\sqrt{9+1/x^2}}{2+5/x} \to -\dfrac{3}{2}$!
+1. Nếu $\deg P < \deg Q$ (như $C(x)$): giới hạn bằng $0$. Nếu $\deg P = \deg Q$ (như $A(x)$): giới hạn bằng tỷ số hai hệ số bậc cao nhất ($3/2$). Nếu $\deg P > \deg Q$ (như $B(x)$): hàm tiến ra $\pm\infty$.
+2. Với hàm hữu tỷ $A(x)$, cả $x \to +\infty$ và $x \to -\infty$ đều cho $3/2$. Với $\dfrac{\sqrt{9x^4+1}}{2x^2+5}$, chia cho $x^2 > 0$ vẫn cho $3/2$. Nhưng với $\dfrac{\sqrt{9x^2+1}}{2x+5}$ khi $x \to -\infty$: tử số có $\sqrt{x^2} = -x > 0$, nên chia cả tử và mẫu cho $x < 0$ cho $\dfrac{-\sqrt{9+1/x^2}}{2+5/x} \to -\dfrac{3}{2}$!
 3. **Không!** Tiệm cận ngang chỉ mô tả hành vi khi $x \to \pm\infty$; ở vùng hữu hạn, đồ thị hoàn toàn có thể cắt tiệm cận ngang (thậm chí vô số lần, như $y = \dfrac{\sin x}{x}$ cắt trục hoành $y = 0$ tại mọi $x = k\pi$).
 
 </details>
@@ -163,7 +163,7 @@ Quay lại bài toán nhảy dù ở mục 1: vì $e^{-kt/m}\to0$ khi $t\to\inft
 
 $$\lim_{t\to\infty}v(t)=\frac{mg}{k}\left(1 - 0\right)=\frac{70\cdot9{,}8}{14}=49\text{ m/s}$$
 
-(khoảng $176\text{ km/h}$). Đường $v=49$ là **tiệm cận ngang** của đồ thị vận tốc: lực cản không khí cân bằng dần với trọng lực nên vận tốc bão hoà chứ không tăng mãi.
+(khoảng $176\text{ km/h}$). Đường $v=49$ là **tiệm cận ngang** của đồ thị vận tốc: lực cản không khí cân bằng dần với trọng lực nên vận tốc bão hòa chứ không tăng mãi.
 
 ### Nhóm B – Kinh tế: Chi phí trung bình dài hạn
 Một xưởng sản xuất có chi phí cố định $5000$ (nghìn đồng) và chi phí biến đổi $20$ nghìn đồng mỗi sản phẩm. Chi phí trung bình trên mỗi sản phẩm khi sản xuất $q$ đơn vị là:

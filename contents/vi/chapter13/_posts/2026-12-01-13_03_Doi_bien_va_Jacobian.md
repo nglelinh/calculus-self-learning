@@ -42,11 +42,11 @@ Do đó, ảnh của ô vuông $du\,dv$ xấp xỉ một **hình bình hành** c
 
 $$\Delta A \approx \lvert\det(T_u, T_v)\rvert\,du\,dv = \left\lvert\det\begin{pmatrix}x_u & x_v \\ y_u & y_v\end{pmatrix}\right\rvert du\,dv = \lvert J\rvert\,du\,dv.$$
 
-{% include reel.html src="jacobian-area-scaling.mp4" caption="Định thức Jacobi là hệ số phóng diện tích: từ phép biến đổi tuyến tính, phép cong, đến tích phân Gauss bằng toạ độ cực; lưới cực với dA = r dr dθ, ví dụ ∬(x² + y²) dA và nửa cầu, định thức âm làm lật hướng, và phép đổi biến u = x + y, v = y − x (video không lời, khoảng 3 phút 1 giây)." %}
+{% include reel.html src="jacobian-area-scaling.mp4" caption="Định thức Jacobi là hệ số phóng diện tích: từ phép biến đổi tuyến tính, phép cong, đến tích phân Gauss bằng tọa độ cực; lưới cực với dA = r dr dθ, ví dụ ∬(x² + y²) dA và nửa cầu, định thức âm làm lật hướng, và phép đổi biến u = x + y, v = y − x (video không lời, khoảng 3 phút 1 giây)." %}
 
 {% include reel.html src="calc-1303-jacobian-local-scaling.mp4" caption="Đổi biến và định thức Jacobi: biến hình ô vuông đơn vị thành hình bình hành có diện tích |det(A)|, ô lưới cong duỗi thẳng cục bộ, dẫn ra J = r trong tọa độ cực và so sánh trực tiếp ô lưới r = 3 lớn gấp 3× ô r = 1, cùng ví dụ đổi biến tuyến tính u = x + y, v = y − x (|J| = 1/2) (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
 
-{% include interactive-frame.html path="interactives/chapter13/change-of-variables.html" title="Lưới đổi biến và hệ số |J|" description="Toạ độ cực, phép tuyến tính, (u² − v², 2uv): so diện tích ô ảnh với |J|·ΔuΔv." height="720px" %}
+{% include interactive-frame.html path="interactives/chapter13/change-of-variables.html" title="Lưới đổi biến và hệ số |J|" description="Tọa độ cực, phép tuyến tính, (u² − v², 2uv): so diện tích ô ảnh với |J|·ΔuΔv." height="720px" %}
 
 ## 3. Định lý đổi biến và Chứng minh ý chính
 
@@ -119,14 +119,14 @@ $$J=\det\begin{pmatrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{pmatrix}=-\tfra
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Tính $\iint_D e^{(x-y)/(x+y)}\,dA$ với $D$ là tam giác $x,y\ge 0$, $x+y\le 1$.
-6. Vì sao trong công thức đổi biến tích phân kép ta dùng $\lvert J\rvert$ (có trị tuyệt đối), trong khi ở tích phân một biến ta viết $dx=g\'(u)\,du$ (có dấu)?
+6. Vì sao trong công thức đổi biến tích phân kép ta dùng $\lvert J\rvert$ (có trị tuyệt đối), trong khi ở tích phân một biến ta viết $dx=g'(u)\,du$ (có dấu)?
 {: start="5"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
 5. Đặt $u=x-y, v=x+y$, $\lvert J\rvert=\tfrac12$, miền $0\le v\le 1$, $-v\le u\le v$: kết quả $\tfrac{e-e^{-1}}{4}\approx 0.588$.
-6. Ở một biến, dấu âm của $g\'$ tự động triệt tiêu bởi việc đảo ngược hai cận $\int_b^a = -\int_a^b$. Tích phân kép lấy trên miền không định hướng, ta đo diện tích thực (luôn dương) nên phải lấy $\lvert J\rvert$.
+6. Ở một biến, dấu âm của $g'$ tự động triệt tiêu bởi việc đảo ngược hai cận $\int_b^a = -\int_a^b$. Tích phân kép lấy trên miền không định hướng, ta đo diện tích thực (luôn dương) nên phải lấy $\lvert J\rvert$.
 {: start="5"}
 
 </details>

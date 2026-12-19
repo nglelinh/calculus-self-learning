@@ -29,7 +29,7 @@ $$K(v) = mc^2\left(\frac{1}{\sqrt{1 - v^2/c^2}} - 1\right),$$
 
 trong đó $c$ là tốc độ ánh sáng. Trong đời sống hàng ngày ($v \ll c$), cơ học cổ điển của Newton dùng công thức $K_{\text{Newton}} = \tfrac{1}{2}mv^2$.
 
-Để kiểm tra xem lý thuyết mới của Einstein có thu về công thức của Newton khi $v$ nhỏ hay không, ta cần tính tỉ số $\lim_{v\to 0}\dfrac{K(v)}{\frac{1}{2}mv^2}$. Đặt $u = \dfrac{v^2}{c^2} \to 0$, giới hạn cần tính trở thành:
+Để kiểm tra xem lý thuyết mới của Einstein có thu về công thức của Newton khi $v$ nhỏ hay không, ta cần tính tỷ số $\lim_{v\to 0}\dfrac{K(v)}{\frac{1}{2}mv^2}$. Đặt $u = \dfrac{v^2}{c^2} \to 0$, giới hạn cần tính trở thành:
 
 $$\lim_{u\to 0}\frac{(1 - u)^{-1/2} - 1}{u/2}.$$
 
@@ -46,11 +46,11 @@ Giả sử $f(a) = g(a) = 0$ và cả hai hàm đều khả vi tại $a$ với $
 
 $$f(x) \approx f'(a)(x - a), \qquad g(x) \approx g'(a)(x - a).$$
 
-Khi lấy tỉ số hai hàm gần $a$, thừa số chung $(x - a)$ tự triệt tiêu:
+Khi lấy tỷ số hai hàm gần $a$, thừa số chung $(x - a)$ tự triệt tiêu:
 
 $$\frac{f(x)}{g(x)} \approx \frac{f'(a)(x - a)}{g'(a)(x - a)} = \frac{f'(a)}{g'(a)}.$$
 
-Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$) nhanh hơn thực chất được quyết định bởi **tỉ số tốc độ biến thiên** $f'(x) / g'(x)$!
+Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$) nhanh hơn thực chất được quyết định bởi **tỷ số tốc độ biến thiên** $f'(x) / g'(x)$!
 
 {% include interactive-frame.html path="interactives/chapter02/lhopital-limit.html" title="f/g và f′/g′ gần a" description="Phóng to quanh a: f và g gần như hai đường thẳng." height="700px" %}
 
@@ -152,7 +152,7 @@ Vậy khi $x \to \infty$, ta có thang bậc tốc độ tăng: $\ln x \ll x^a \
 
 ### Nhóm A – Vật lý: Giới hạn cổ điển của thuyết tương đối
 
-Quay lại bài toán mở đầu với $u = \dfrac{v^2}{c^2} \to 0$. Tỉ số giữa động năng tương đối tính và động năng Newton là:
+Quay lại bài toán mở đầu với $u = \dfrac{v^2}{c^2} \to 0$. Tỷ số giữa động năng tương đối tính và động năng Newton là:
 
 $$\lim_{u\to 0}\frac{K}{\tfrac{1}{2}mv^2} = \lim_{u\to 0}\frac{(1 - u)^{-1/2} - 1}{u/2}.$$
 
@@ -267,7 +267,7 @@ Tuyển chọn $10$ bài tập Phép tính Vi phân từ Demidovich (Chương 2,
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Bản chất L'Hôpital:** Ở dạng $\tfrac{0}{0}$ hoặc $\tfrac{\infty}{\infty}$, tỉ số $\dfrac{f}{g}$ gần $a$ được quyết định bởi tỉ số tốc độ biến thiên $\dfrac{f'}{g'}$ (chứng minh qua định lý Cauchy).
+- **Bản chất L'Hôpital:** Ở dạng $\tfrac{0}{0}$ hoặc $\tfrac{\infty}{\infty}$, tỷ số $\dfrac{f}{g}$ gần $a$ được quyết định bởi tỷ số tốc độ biến thiên $\dfrac{f'}{g'}$ (chứng minh qua định lý Cauchy).
 - **Quy đổi các dạng khác:** $0\cdot\infty \to$ thương; $\infty - \infty \to$ quy đồng/liên hợp; $1^\infty, 0^0, \infty^0 \to e^{g\ln f}$.
 - **Thang bậc tốc độ tăng ($x \to \infty$):** $\ln x \ll x^a \ll e^x$ ($a > 0$).
 - **Ba nguyên tắc an toàn:** Luôn kiểm tra dạng vô định trước mỗi lần đạo hàm; nhớ rằng L'Hôpital chỉ là điều kiện đủ; không dùng để chứng minh các giới hạn cơ bản tạo nên bảng đạo hàm.

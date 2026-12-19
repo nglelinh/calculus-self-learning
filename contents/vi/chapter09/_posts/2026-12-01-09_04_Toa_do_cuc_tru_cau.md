@@ -14,10 +14,10 @@ excerpt: "Toạ độ cực và đường cong cực (đường tròn, cardioid,
 
 **Mục tiêu.** Sau bài này bạn có thể:
 
-- chuyển đổi chính xác giữa toạ độ Descartes và toạ độ cực (kể cả chọn góc phần tư);
+- chuyển đổi chính xác giữa tọa độ Descartes và tọa độ cực (kể cả chọn góc phần tư);
 - vẽ phác các đường cong cực quen thuộc (đường tròn, cardioid, hoa hồng, xoắn ốc);
 - chứng minh và tính diện tích miền giới hạn bởi đường cong cực bằng $\tfrac12\int r^2\,d\theta$;
-- chuyển đổi giữa toạ độ Descartes, trụ và cầu, nhận dạng mặt cơ bản trong mỗi hệ và tính khoảng cách trên mặt cầu Trái Đất.
+- chuyển đổi giữa tọa độ Descartes, trụ và cầu, nhận dạng mặt cơ bản trong mỗi hệ và tính khoảng cách trên mặt cầu Trái Đất.
 
 </div>
 
@@ -32,17 +32,17 @@ Nếu ép cả ba bài toán vào hệ lưới vuông Descartes $(x, y, z)$, cá
 ![Đường cong cực cardioid r = 1 + cos theta]({{ site.baseurl }}/img/chapter09/09_04_polar_cyl_sph.svg)
 *Đường cong hình tim (cardioid) $r = 1 + \cos\theta$ biểu diễn tự nhiên trong hệ tọa độ cực $(r, \theta)$.*
 
-Thay vì đi sang phải $x$ bước rồi đi lên $y$ bước, **toạ độ cực** xác định vị trí điểm $P$ bằng **khoảng cách** $r$ từ gốc cực $O$ và **góc quay** $\theta$ tính từ tia $Ox$ dương (ngược chiều kim đồng hồ).
+Thay vì đi sang phải $x$ bước rồi đi lên $y$ bước, **tọa độ cực** xác định vị trí điểm $P$ bằng **khoảng cách** $r$ từ gốc cực $O$ và **góc quay** $\theta$ tính từ tia $Ox$ dương (ngược chiều kim đồng hồ).
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Toạ độ cực).** Điểm $P$ có toạ độ cực $(r, \theta)$ liên hệ với toạ độ Descartes $(x, y)$ qua:
+**Định nghĩa 1 (Tọa độ cực).** Điểm $P$ có tọa độ cực $(r, \theta)$ liên hệ với tọa độ Descartes $(x, y)$ qua:
 
 $$x = r\cos\theta, \quad y = r\sin\theta; \qquad r^2 = x^2 + y^2, \quad \tan\theta = \frac{y}{x}\ (x \ne 0).$$
 </div>
 
 **Lưu ý quan trọng khi đổi từ $(x,y)$ sang $(r,\theta)$:**
 - Công thức $\theta = \arctan(y/x)$ chỉ trả về góc trong $(-\tfrac{\pi}{2}, \tfrac{\pi}{2})$ (góc phần tư I và IV), nên bạn **phải kiểm tra dấu của $x, y$** để chọn góc phần tư (trong lập trình, hàm `atan2(y, x)` tự động làm việc này).
-- Khác với Descartes, toạ độ cực **không duy nhất**: cùng một điểm có thể viết là $(r, \theta)$, $(r, \theta + 2\pi k)$, hoặc $(-r, \theta + \pi)$ (nếu cho phép $r < 0$: quay tới tia $\theta + \pi$ rồi lùi ngược lại $r$ đơn vị).
+- Khác với Descartes, tọa độ cực **không duy nhất**: cùng một điểm có thể viết là $(r, \theta)$, $(r, \theta + 2\pi k)$, hoặc $(-r, \theta + \pi)$ (nếu cho phép $r < 0$: quay tới tia $\theta + \pi$ rồi lùi ngược lại $r$ đơn vị).
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.**
@@ -56,14 +56,14 @@ $$x = r\cos\theta, \quad y = r\sin\theta; \qquad r^2 = x^2 + y^2, \quad \tan\the
 - $r = \cos(k\theta)$: **đường hoa hồng**, có $k$ cánh nếu $k$ lẻ và $2k$ cánh nếu $k$ chẵn.
 - $r = e^{a\theta}$: **xoắn ốc logarit** (hình dạng vỏ ốc anh vũ, cánh tay thiên hà xoắn).
 
-## 3. Bản chất toán học: Diện tích và độ dài cung trong toạ độ cực
+## 3. Bản chất toán học: Diện tích và độ dài cung trong tọa độ cực
 
 Tại sao diện tích miền giới hạn bởi đường cong cực $r = f(\theta)$ trên $[\alpha, \beta]$ lại là $\dfrac{1}{2}\int_\alpha^\beta r^2\,d\theta$, chứ không phải $\int_\alpha^\beta r\,d\theta$?
 
 Bởi khi chia $[a, b]$ trong tọa độ Descartes, mỗi mảnh con là một **hình chữ nhật** rộng $\Delta x$, cao $y$. Còn trong tọa độ cực, khi chia góc $[\alpha, \beta]$ thành các góc nhỏ $\Delta\theta_i$, mỗi mảnh con không phải hình chữ nhật mà là một **hình quạt tròn** bán kính $r = f(\theta_i^*)$! Một hình quạt góc $\Delta\theta$ chiếm tỷ lệ $\dfrac{\Delta\theta}{2\pi}$ của cả hình tròn diện tích $\pi r^2$, nên diện tích của nó là $\dfrac{\Delta\theta}{2\pi}\cdot \pi r^2 = \dfrac{1}{2}r^2\Delta\theta$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1 (Diện tích trong toạ độ cực).** Nếu $f(\theta) \ge 0$ liên tục trên $[\alpha, \beta]$ với $0 < \beta - \alpha \le 2\pi$, thì diện tích miền giới hạn bởi $r = f(\theta)$ và hai tia $\theta = \alpha$, $\theta = \beta$ là
+**Định lý 1 (Diện tích trong tọa độ cực).** Nếu $f(\theta) \ge 0$ liên tục trên $[\alpha, \beta]$ với $0 < \beta - \alpha \le 2\pi$, thì diện tích miền giới hạn bởi $r = f(\theta)$ và hai tia $\theta = \alpha$, $\theta = \beta$ là
 
 $$A = \frac{1}{2}\int_\alpha^\beta f(\theta)^2\,d\theta.$$
 </div>
@@ -104,25 +104,25 @@ $$L = \int_\alpha^\beta \sqrt{r^2 + \left(\frac{dr}{d\theta}\right)^2}\,d\theta.
 
 Chẳng hạn, chu vi đường cardioid $r = 1 + \cos\theta$ bằng $8$.
 
-## 4. Mở rộng lên 3D: Toạ độ trụ và Toạ độ cầu
+## 4. Mở rộng lên 3D: Tọa độ trụ và Tọa độ cầu
 
 Khi lên không gian ba chiều, ta có hai cách tự nhiên để mở rộng tọa độ cực tùy vào đối xứng của bài toán: giữ thẳng trục $Oz$ (đối xứng trụ) hoặc thay bằng thêm một góc nghiêng nữa (đối xứng cầu).
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 2 (Toạ độ trụ và Toạ độ cầu).**
-- **Toạ độ trụ $(r, \theta, z)$:** dùng toạ độ cực $(r, \theta)$ cho hình chiếu $(x, y)$ xuống mặt phẳng $Oxy$, và giữ nguyên độ cao $z$:
+**Định nghĩa 2 (Tọa độ trụ và Tọa độ cầu).**
+- **Tọa độ trụ $(r, \theta, z)$:** dùng tọa độ cực $(r, \theta)$ cho hình chiếu $(x, y)$ xuống mặt phẳng $Oxy$, và giữ nguyên độ cao $z$:
   $$x = r\cos\theta, \quad y = r\sin\theta, \quad z = z.$$
   Mặt $r = a$ là **mặt trụ** tròn xoay quanh $Oz$; mặt $\theta = \alpha$ là nửa mặt phẳng đứng; mặt $z = c$ là mặt phẳng ngang.
-- **Toạ độ cầu $(\rho, \varphi, \theta)$:** với $\rho \ge 0$ là khoảng cách đến gốc $O$, $\varphi \in [0, \pi]$ là **góc cực** tính từ trục $Oz$ dương xuống, và $\theta \in [0, 2\pi)$ là góc phương vị như trong toạ độ cực:
+- **Tọa độ cầu $(\rho, \varphi, \theta)$:** với $\rho \ge 0$ là khoảng cách đến gốc $O$, $\varphi \in [0, \pi]$ là **góc cực** tính từ trục $Oz$ dương xuống, và $\theta \in [0, 2\pi)$ là góc phương vị như trong tọa độ cực:
   $$x = \rho\sin\varphi\cos\theta, \quad y = \rho\sin\varphi\sin\theta, \quad z = \rho\cos\varphi.$$
   (Chú ý $\rho^2 = x^2 + y^2 + z^2$ và bán kính hình chiếu trên $Oxy$ là $r = \rho\sin\varphi$.) Mặt $\rho = a$ là **mặt cầu**; $\varphi = \alpha$ là **mặt nón**; $\theta = \alpha$ là nửa mặt phẳng.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 5.** Đổi điểm $M(1, 1, \sqrt{2})$ sang toạ độ trụ và cầu:
-- **Toạ độ trụ:** $r = \sqrt{1^2+1^2} = \sqrt{2}$, $\theta = \tfrac{\pi}{4}$, $z = \sqrt{2} \implies (\sqrt{2}, \tfrac{\pi}{4}, \sqrt{2})$.
-- **Toạ độ cầu:** $\rho = \sqrt{1+1+2} = 2$, $\cos\varphi = \tfrac{z}{\rho} = \tfrac{\sqrt{2}}{2} \implies \varphi = \tfrac{\pi}{4}$, $\theta = \tfrac{\pi}{4} \implies (2, \tfrac{\pi}{4}, \tfrac{\pi}{4})$.
-- Mặt nón $z = \sqrt{x^2+y^2}$ trong toạ độ trụ là $z = r$, còn trong toạ độ cầu là $\rho\cos\varphi = \rho\sin\varphi \iff \varphi = \tfrac{\pi}{4}$.
+**Ví dụ 5.** Đổi điểm $M(1, 1, \sqrt{2})$ sang tọa độ trụ và cầu:
+- **Tọa độ trụ:** $r = \sqrt{1^2+1^2} = \sqrt{2}$, $\theta = \tfrac{\pi}{4}$, $z = \sqrt{2} \implies (\sqrt{2}, \tfrac{\pi}{4}, \sqrt{2})$.
+- **Tọa độ cầu:** $\rho = \sqrt{1+1+2} = 2$, $\cos\varphi = \tfrac{z}{\rho} = \tfrac{\sqrt{2}}{2} \implies \varphi = \tfrac{\pi}{4}$, $\theta = \tfrac{\pi}{4} \implies (2, \tfrac{\pi}{4}, \tfrac{\pi}{4})$.
+- Mặt nón $z = \sqrt{x^2+y^2}$ trong tọa độ trụ là $z = r$, còn trong tọa độ cầu là $\rho\cos\varphi = \rho\sin\varphi \iff \varphi = \tfrac{\pi}{4}$.
 </div>
 
 ## 5. Thí nghiệm hình học và khám phá
@@ -158,7 +158,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau:
 
 ## Video ngắn
 
-{% include reel.html src="polar-grid-warp.mp4" caption="Tờ giấy kẻ ô (θ, r) cuộn thành lưới cực, ô diện tích r dr dθ, hoa hồng r = cos kθ và lưới cầu; diện tích hình tròn bằng cách bóc vành, đường tim với diện tích 3π/2, xoắn ốc Archimedes và lô-ga-rít, đổi phương trình sang toạ độ cực, và tích phân Gauss ∫ e^(−x²) dx = √π (video không lời, khoảng 3 phút 10 giây)." %}
+{% include reel.html src="polar-grid-warp.mp4" caption="Tờ giấy kẻ ô (θ, r) cuộn thành lưới cực, ô diện tích r dr dθ, hoa hồng r = cos kθ và lưới cầu; diện tích hình tròn bằng cách bóc vành, đường tim với diện tích 3π/2, xoắn ốc Archimedes và lô-ga-rít, đổi phương trình sang tọa độ cực, và tích phân Gauss ∫ e^(−x²) dx = √π (video không lời, khoảng 3 phút 10 giây)." %}
 
 {% include reel.html src="calc-0904-polar-cylindrical-spherical.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Ý nghĩa hình học của hệ số Jacobian trong tọa độ cực (r dr dθ), trụ (r dr dθ dz) và cầu (ρ² sin φ dρ dφ dθ), ví dụ r = 2 cos θ và kiểm chứng thể tích hình cầu (4/3)πR³ (khoảng 3 phút 4 giây)." %}
 
@@ -174,7 +174,7 @@ Hệ tọa độ cực, trụ và cầu là nền tảng cho định vị địa
 ### Nhóm B – Kỹ thuật Radar và Robot
 
 - **Radar và LiDAR:** Các cảm biến quét môi trường đo trực tiếp khoảng cách $r$ và góc quét $\theta$ (hoặc $(\rho, \varphi, \theta)$ trong LiDAR 3D) của vật cản. Dữ liệu thô thu được chính là tọa độ cực/cầu trước khi chuyển sang tọa độ Descartes $(x, y, z)$ để dựng bản đồ.
-- **Vùng với tới của robot:** Cánh tay robot hai khớp có độ dài $L_1, L_2$ (bài 09_03) quét được miền hình vành khăn quanh gốc, mô tả cực kỳ gọn trong toạ độ cực: $\lvert L_1 - L_2\rvert \le r \le L_1 + L_2$.
+- **Vùng với tới của robot:** Cánh tay robot hai khớp có độ dài $L_1, L_2$ (bài 09_03) quét được miền hình vành khăn quanh gốc, mô tả cực kỳ gọn trong tọa độ cực: $\lvert L_1 - L_2\rvert \le r \le L_1 + L_2$.
 
 ## 7. Bài tập và mở rộng
 
@@ -182,8 +182,8 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 1 – Tính toán (Computational).**
 
-1. Đổi sang toạ độ cực: $(0,-3)$, $(-2,-2)$.
-2. Đổi phương trình $r=4\sin\theta$ sang toạ độ Descartes và nhận dạng đường cong.
+1. Đổi sang tọa độ cực: $(0,-3)$, $(-2,-2)$.
+2. Đổi phương trình $r=4\sin\theta$ sang tọa độ Descartes và nhận dạng đường cong.
 
 <details markdown="1">
 <summary>Đáp án Tầng 1</summary>
@@ -196,7 +196,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 **Tầng 2 – Hiểu bản chất (Conceptual).**
 
 3. Tính diện tích miền bên trong $r=2\sin\theta$.
-4. Viết phương trình mặt cầu $x^2+y^2+z^2=2z$ trong toạ độ cầu.
+4. Viết phương trình mặt cầu $x^2+y^2+z^2=2z$ trong tọa độ cầu.
 {: start="3"}
 
 <details markdown="1">
@@ -225,15 +225,15 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy lựa chọn)* Trong $\mathbb{R}^3$, một vật thể có phương trình $x^2 + y^2 + z^2 = 9$ và một vật thể khác có phương trình $z = 4 - (x^2 + y^2)$. Vật nào nên chọn **toạ độ cầu**, vật nào nên chọn **toạ độ trụ**? Vì sao?
+7. *(Tư duy lựa chọn)* Trong $\mathbb{R}^3$, một vật thể có phương trình $x^2 + y^2 + z^2 = 9$ và một vật thể khác có phương trình $z = 4 - (x^2 + y^2)$. Vật nào nên chọn **tọa độ cầu**, vật nào nên chọn **tọa độ trụ**? Vì sao?
 8. *(Tư duy phản biện)* Để tìm giao điểm của hai đường cong cực $r = 1 + \cos\theta$ và $r = 1 - \cos\theta$, một bạn giải phương trình $1 + \cos\theta = 1 - \cos\theta \implies \cos\theta = 0 \implies \theta = \tfrac{\pi}{2}, \tfrac{3\pi}{2}$ và kết luận chỉ có $2$ giao điểm $(1, \tfrac{\pi}{2})$ và $(1, \tfrac{3\pi}{2})$. Bạn đó đã bỏ sót điểm nào, và tại sao?
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Mặt cầu $x^2+y^2+z^2=9$ đối xứng quanh gốc $O$ nên trong toạ độ cầu chỉ là $\rho = 3$ (rất gọn). Mặt paraboloid $z = 4 - (x^2+y^2)$ đối xứng quanh trục $Oz$ nên trong toạ độ trụ chỉ là $z = 4 - r^2$ (trong toạ độ cầu sẽ dính $\cos\varphi, \sin^2\varphi$ rất rối).
-8. Đã bỏ sót **gốc cực $O(0,0)$**! Đường thứ nhất đi qua gốc khi $\theta = \pi$ ($r=0$), còn đường thứ hai đi qua gốc khi $\theta = 0$ ($r=0$). Vì toạ độ cực của gốc không duy nhất (ứng với các góc $\theta$ khác nhau), giải đại số $f_1(\theta) = f_2(\theta)$ có thể bỏ sót gốc hoặc giao điểm dạng $(-r, \theta + \pi)$—luôn cần kiểm tra riêng gốc và vẽ phác hình!
+7. Mặt cầu $x^2+y^2+z^2=9$ đối xứng quanh gốc $O$ nên trong tọa độ cầu chỉ là $\rho = 3$ (rất gọn). Mặt paraboloid $z = 4 - (x^2+y^2)$ đối xứng quanh trục $Oz$ nên trong tọa độ trụ chỉ là $z = 4 - r^2$ (trong tọa độ cầu sẽ dính $\cos\varphi, \sin^2\varphi$ rất rối).
+8. Đã bỏ sót **gốc cực $O(0,0)$**! Đường thứ nhất đi qua gốc khi $\theta = \pi$ ($r=0$), còn đường thứ hai đi qua gốc khi $\theta = 0$ ($r=0$). Vì tọa độ cực của gốc không duy nhất (ứng với các góc $\theta$ khác nhau), giải đại số $f_1(\theta) = f_2(\theta)$ có thể bỏ sót gốc hoặc giao điểm dạng $(-r, \theta + \pi)$—luôn cần kiểm tra riêng gốc và vẽ phác hình!
 {: start="7"}
 
 </details>
@@ -277,8 +277,8 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Toạ độ cực $(r, \theta)$:** $x = r\cos\theta, y = r\sin\theta$; chú ý chọn $\theta$ đúng góc phần tư và kiểm tra riêng gốc $r = 0$ khi tìm giao điểm.
+- **Tọa độ cực $(r, \theta)$:** $x = r\cos\theta, y = r\sin\theta$; chú ý chọn $\theta$ đúng góc phần tư và kiểm tra riêng gốc $r = 0$ khi tìm giao điểm.
 - **Diện tích & độ dài cung cực:** $A = \frac{1}{2}\int_\alpha^\beta r^2\,d\theta$ (cộng diện tích các hình quạt tròn); $L = \int_\alpha^\beta \sqrt{r^2 + (r')^2}\,d\theta$.
-- **Toạ độ trụ & cầu:** Trụ $(r, \theta, z)$ hợp với đối xứng quanh trục $Oz$; Cầu $(\rho, \varphi, \theta)$ với $x=\rho\sin\varphi\cos\theta, y=\rho\sin\varphi\sin\theta, z=\rho\cos\varphi$ hợp với đối xứng quanh gốc $O$.
+- **Tọa độ trụ & cầu:** Trụ $(r, \theta, z)$ hợp với đối xứng quanh trục $Oz$; Cầu $(\rho, \varphi, \theta)$ với $x=\rho\sin\varphi\cos\theta, y=\rho\sin\varphi\sin\theta, z=\rho\cos\varphi$ hợp với đối xứng quanh gốc $O$.
 - **Ứng dụng:** khoảng cách đường tròn lớn trên Trái Đất, dữ liệu radar/LiDAR, vùng với tới của robot.
 </div>

@@ -22,7 +22,7 @@ excerpt: "The change-of-variables formula for double integrals, the absolute Jac
 
 ## Why this lesson
 
-In one variable, the substitution $x=g(u)$ gives $dx=g\'(u)\,du$. In two variables, a small cell $du\,dv$ is stretched by the change of variables into a parallelogram, and the area scaling factor is $\lvert\det J\rvert$. For round regions, polar coordinates turn hard problems into easy ones; for slanted regions, linear changes of variables do the same.
+In one variable, the substitution $x=g(u)$ gives $dx=g'(u)\,du$. In two variables, a small cell $du\,dv$ is stretched by the change of variables into a parallelogram, and the area scaling factor is $\lvert\det J\rvert$. For round regions, polar coordinates turn hard problems into easy ones; for slanted regions, linear changes of variables do the same.
 
 ## The change-of-variables formula
 
@@ -109,7 +109,7 @@ $$J=\det\begin{pmatrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{pmatrix}=-\tfra
 **Advanced.**
 
 5. Compute $\iint_De^{(x-y)/(x+y)}\,dA$, where $D$ is the triangle $x,y\ge0$, $x+y\le1$.
-6. Why does the formula have $\lvert J\rvert$ rather than $J$, while in one variable we write $dx=g\'(u)\,du$ with a sign?
+6. Why does the formula have $\lvert J\rvert$ rather than $J$, while in one variable we write $dx=g'(u)\,du$ with a sign?
 {: start="5"}
 
 <details markdown="1">

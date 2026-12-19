@@ -114,7 +114,7 @@ Tổng độ dài đường gấp khúc là $\sum_{i=1}^n \sqrt{1 + f'(\xi_i)^2}
 
 **Hai điểm cần lưu ý:**
 1. **Ý nghĩa vật lý của công thức tham số:** Vector vận tốc tại thời điểm $t$ là $\bigl(x'(t), y'(t)\bigr)$, nên $\sqrt{x'(t)^2 + y'(t)^2}$ chính là **tốc độ tức thời** $v(t)$. Do đó $L = \int_\alpha^\beta v(t)\,dt$: *độ dài cung chính là quãng đường đi được khi tích phân tốc độ theo thời gian*.
-2. **Tại sao diện tích mặt tròn xoay không dùng $2\pi f(x)\,dx$?** Nếu thay $ds$ bằng $dx$, ta đang xấp xỉ dải mặt cong bằng một hình trụ nằm ngang thay vì hình nón cụt nghiêng. Dù $dx \to 0$, tỉ số $\dfrac{ds}{dx} = \sqrt{1 + f'(x)^2}$ không tiến về $1$ (trừ khi $f'(x)=0$). Bỏ mất nhân tử $\sqrt{1+f'(x)^2}$ sẽ làm sai lệch diện tích hoàn toàn — ví dụ với hình nón tạo bởi $y = x$ trên $[0, 1]$, thiếu $\sqrt{2}$ sẽ làm diện tích mặt xung quanh bị hụt mất gần $30\%$!
+2. **Tại sao diện tích mặt tròn xoay không dùng $2\pi f(x)\,dx$?** Nếu thay $ds$ bằng $dx$, ta đang xấp xỉ dải mặt cong bằng một hình trụ nằm ngang thay vì hình nón cụt nghiêng. Dù $dx \to 0$, tỷ số $\dfrac{ds}{dx} = \sqrt{1 + f'(x)^2}$ không tiến về $1$ (trừ khi $f'(x)=0$). Bỏ mất nhân tử $\sqrt{1+f'(x)^2}$ sẽ làm sai lệch diện tích hoàn toàn — ví dụ với hình nón tạo bởi $y = x$ trên $[0, 1]$, thiếu $\sqrt{2}$ sẽ làm diện tích mặt xung quanh bị hụt mất gần $30\%$!
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Tính độ dài của $y=x^{3/2}$, $0\le x\le 4$. Ta có $f'(x)=\tfrac{3}{2}x^{1/2}$, nên:

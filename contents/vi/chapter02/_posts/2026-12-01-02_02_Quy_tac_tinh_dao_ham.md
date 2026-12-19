@@ -27,7 +27,7 @@ excerpt: "Quy tắc tổng, tích, thương và hàm hợp; đạo hàm của x^
 
 $$f(x) = e^{-x^2/2}\sin(3x),$$
 
-hoặc hàm mất mát của một mạng nơ-ron gồm hàng triệu phép toán lồng nhau. Nếu mỗi lần đều lập tỉ số sai phân và khử $h$, việc tính toán sẽ bất khả thi.
+hoặc hàm mất mát của một mạng nơ-ron gồm hàng triệu phép toán lồng nhau. Nếu mỗi lần đều lập tỷ số sai phân và khử $h$, việc tính toán sẽ bất khả thi.
 
 Giải pháp của giải tích là chiến lược **"chia để trị"**:
 1. Ghi nhớ đạo hàm của một nhóm nhỏ các **thành phần cơ bản** ($x^n$, $\sin x$, $\cos x$, $e^x$).
@@ -124,7 +124,7 @@ Bảng tổng hợp đạo hàm các hàm sơ cấp thường dùng (các hàm n
 
 $$\frac{f(x+h)g(x+h) - f(x)g(x)}{h} = f(x+h)\frac{g(x+h) - g(x)}{h} + g(x)\frac{f(x+h) - f(x)}{h}.$$
 
-Khi $h \to 0$: do $f$ khả vi tại $x$ nên liên tục tại $x$ (Định lý 1 bài 02_01), suy ra $f(x+h) \to f(x)$; hai tỉ số sai phân tiến tới $g'(x)$ và $f'(x)$. Vậy giới hạn là $f(x)g'(x) + g(x)f'(x)$.
+Khi $h \to 0$: do $f$ khả vi tại $x$ nên liên tục tại $x$ (Định lý 1 bài 02_01), suy ra $f(x+h) \to f(x)$; hai tỷ số sai phân tiến tới $g'(x)$ và $f'(x)$. Vậy giới hạn là $f(x)g'(x) + g(x)f'(x)$.
 </div>
 
 <div class="textbook-proof" markdown="1">

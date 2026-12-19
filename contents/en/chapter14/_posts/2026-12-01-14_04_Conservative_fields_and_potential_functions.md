@@ -38,7 +38,7 @@ $$\int_C\nabla f\cdot dr=f(B)-f(A).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** By the chain rule, $\tfrac{d}{dt}f(r(t))=\nabla f(r(t))\cdot r\'(t)$. So $\int_a^b\nabla f(r(t))\cdot r\'(t)\,dt=f(r(b))-f(r(a))$ by the fundamental theorem of calculus. For a piecewise smooth path, add the pieces; the intermediate values cancel.
+**Proof.** By the chain rule, $\tfrac{d}{dt}f(r(t))=\nabla f(r(t))\cdot r'(t)$. So $\int_a^b\nabla f(r(t))\cdot r'(t)\,dt=f(r(b))-f(r(a))$ by the fundamental theorem of calculus. For a piecewise smooth path, add the pieces; the intermediate values cancel.
 </div>
 
 <div class="textbook-definition" markdown="1">
@@ -68,11 +68,11 @@ by the fundamental theorem of calculus and continuity of $P$. So $f_x=P$; with a
 If $F=(P,Q)=\nabla f$ with $f$ having continuous second partial derivatives, then by Schwarz's theorem $P_y=f_{xy}=f_{yx}=Q_x$. In space the condition is $\operatorname{curl}F=0$ (lesson 14_01). The condition is **necessary**, but it is **sufficient only on regions without holes** (simply connected); lesson 14_05 proves this with Green's theorem.
 
 <div class="textbook-example" markdown="1">
-**Example 1.** $F=(2xy+1,\ x^2+3y^2)$. $P_y=2x=Q_x$. Integrating $P$ in $x$: $f=x^2y+x+g(y)$; comparing $f_y=x^2+g\'(y)$ with $Q$: $g\'=3y^2$, $g=y^3$. So $f=x^2y+x+y^3$, and every integral from $(0,0)$ to $(1,2)$ equals $f(1,2)-f(0,0)=2+1+8=11$.
+**Example 1.** $F=(2xy+1,\ x^2+3y^2)$. $P_y=2x=Q_x$. Integrating $P$ in $x$: $f=x^2y+x+g(y)$; comparing $f_y=x^2+g'(y)$ with $Q$: $g'=3y^2$, $g=y^3$. So $f=x^2y+x+y^3$, and every integral from $(0,0)$ to $(1,2)$ equals $f(1,2)-f(0,0)=2+1+8=11$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 2 (A counterexample).** $F=\Big(\dfrac{-y}{x^2+y^2},\dfrac{x}{x^2+y^2}\Big)$ on the plane without the origin. A direct computation gives $Q_x=P_y=\dfrac{y^2-x^2}{(x^2+y^2)^2}$. But on the unit circle $F=(-\sin t,\cos t)$ and $F\cdot r\'=1$, so $\oint F\cdot dr=2\pi\ne0$: $F$ is not conservative. Locally $F=\nabla\theta$ (the polar angle), but $\theta$ grows by $2\pi$ on each turn around the origin, so it is not single-valued on the whole region. The hole at the origin is to blame.
+**Example 2 (A counterexample).** $F=\Big(\dfrac{-y}{x^2+y^2},\dfrac{x}{x^2+y^2}\Big)$ on the plane without the origin. A direct computation gives $Q_x=P_y=\dfrac{y^2-x^2}{(x^2+y^2)^2}$. But on the unit circle $F=(-\sin t,\cos t)$ and $F\cdot r'=1$, so $\oint F\cdot dr=2\pi\ne0$: $F$ is not conservative. Locally $F=\nabla\theta$ (the polar angle), but $\theta$ grows by $2\pi$ on each turn around the origin, so it is not single-valued on the whole region. The hole at the origin is to blame.
 </div>
 
 <div class="textbook-example" markdown="1">

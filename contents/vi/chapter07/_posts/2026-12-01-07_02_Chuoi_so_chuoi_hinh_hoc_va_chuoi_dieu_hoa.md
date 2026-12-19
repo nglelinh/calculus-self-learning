@@ -17,7 +17,7 @@ excerpt: "Tổng riêng và sự hội tụ của chuỗi, tổng của chuỗi 
 - định nghĩa tổng của chuỗi vô hạn thông qua giới hạn của dãy tổng riêng;
 - nhận diện và tính tổng chính xác của chuỗi hình học và chuỗi lồng nhau (telescoping);
 - vận dụng điều kiện cần $a_n\to 0$ để phát hiện nhanh chuỗi phân kỳ, đồng thời hiểu vì sao chiều ngược lại sai;
-- chứng minh chuỗi điều hoà phân kỳ (lập luận nhóm của Oresme) và ước lượng tổng riêng $S_N \approx \ln N$;
+- chứng minh chuỗi điều hòa phân kỳ (lập luận nhóm của Oresme) và ước lượng tổng riêng $S_N \approx \ln N$;
 - tính giá trị hiện tại của niên kim, tổng phần thưởng chiết khấu trong học tăng cường và quãng đường quả bóng nảy.
 
 </div>
@@ -42,7 +42,7 @@ Cả ba bài toán đều yêu cầu ta cộng **vô hạn** số hạng. Trực
 
    $$\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \dots = 1.$$
 
-2. **Chồng gạch nhô khỏi mép bàn (Chuỗi điều hoà):** Nếu xếp các viên gạch giống hệt nhau có chiều dài $1$ sao cho viên trên cùng nhô ra $\tfrac{1}{2}$, viên thứ hai nhô thêm $\tfrac{1}{4}$, viên thứ ba $\tfrac{1}{6}$, ..., viên thứ $n$ nhô thêm $\tfrac{1}{2n}$, thì tổng độ nhô ra khỏi mép bàn là $\tfrac{1}{2}\left(1 + \tfrac{1}{2} + \tfrac{1}{3} + \dots + \tfrac{1}{n}\right)$. Điều đáng kinh ngạc là độ nhô này **không có giới hạn**: bạn có thể cho chồng gạch vươn xa bao nhiêu tùy ý nếu có đủ gạch!
+2. **Chồng gạch nhô khỏi mép bàn (Chuỗi điều hòa):** Nếu xếp các viên gạch giống hệt nhau có chiều dài $1$ sao cho viên trên cùng nhô ra $\tfrac{1}{2}$, viên thứ hai nhô thêm $\tfrac{1}{4}$, viên thứ ba $\tfrac{1}{6}$, ..., viên thứ $n$ nhô thêm $\tfrac{1}{2n}$, thì tổng độ nhô ra khỏi mép bàn là $\tfrac{1}{2}\left(1 + \tfrac{1}{2} + \tfrac{1}{3} + \dots + \tfrac{1}{n}\right)$. Điều đáng kinh ngạc là độ nhô này **không có giới hạn**: bạn có thể cho chồng gạch vươn xa bao nhiêu tùy ý nếu có đủ gạch!
 {: start="2"}
 
 Sự khác biệt nằm ở cách cộng dồn các tổng hữu hạn: ta không bao giờ "cộng vô hạn số cùng lúc", mà quan sát **dãy các tổng riêng** $S_1, S_2, S_3, \dots$ khi cộng thêm từng số hạng một.
@@ -52,7 +52,7 @@ Sự khác biệt nằm ở cách cộng dồn các tổng hữu hạn: ta khôn
 <div class="textbook-example" markdown="1">
 **Thí nghiệm 1.** Ta so sánh tổng riêng $S_N = \sum_{n=1}^N a_n$ của hai chuỗi có số hạng đều tiến về $0$:
 - Chuỗi A (hình học): $a_n = \left(\dfrac{1}{2}\right)^n$
-- Chuỗi B (điều hoà): $a_n = \dfrac{1}{n}$
+- Chuỗi B (điều hòa): $a_n = \dfrac{1}{n}$
 
 | Số hạng cộng $N$ | $1$ | $5$ | $10$ | $100$ | $1000$ | $10^6$ |
 |---|---|---|---|---|---|---|
@@ -102,7 +102,7 @@ Khi gặp một chuỗi bất kỳ, phép thử đầu tiên và rẻ tiền nh�
 Tuy nhiên, ranh giới phân kỳ nổi tiếng nhất cho thấy $a_n \to 0$ là chưa đủ:
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 3 (Chuỗi điều hoà phân kỳ).** $\displaystyle\sum_{n=1}^\infty\frac{1}{n}=\infty$, mặc dù $\dfrac{1}{n}\to 0$.
+**Định lý 3 (Chuỗi điều hòa phân kỳ).** $\displaystyle\sum_{n=1}^\infty\frac{1}{n}=\infty$, mặc dù $\dfrac{1}{n}\to 0$.
 </div>
 
 ## 5. Chứng minh và bản chất toán học: Tại sao lại thế?
@@ -122,7 +122,7 @@ Khi $\lvert r\rvert < 1$, ta có $r^{N+1}\to 0$ nên $S_N\to\dfrac{a}{1-r}$. Khi
 **Tại sao $a_n \to 0$ vẫn có thể phân kỳ?** Định lý 2 chỉ nói rằng $a_n$ phải nhỏ dần về $0$ để tổng riêng ngừng nhảy vọt từng bước lớn. Nhưng nếu các bước nhảy nhỏ đi *quá chậm*, việc cộng dồn vô hạn bước nhỏ vẫn có thể đẩy tổng vượt mọi giới hạn! Chứng minh kinh điển của Nicole Oresme cho thấy rõ điều này bằng cách gom nhóm:
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh Định lý 3 (Oresme, thế kỷ 14).** Gom các số hạng của chuỗi điều hoà thành từng nhóm có độ dài $1, 1, 2, 4, 8, \dots$ (lũy thừa của $2$):
+**Chứng minh Định lý 3 (Oresme, thế kỷ 14).** Gom các số hạng của chuỗi điều hòa thành từng nhóm có độ dài $1, 1, 2, 4, 8, \dots$ (lũy thừa của $2$):
 
 $$1+\frac{1}{2}+\left(\frac{1}{3}+\frac{1}{4}\right)+\left(\frac{1}{5}+\frac{1}{6}+\frac{1}{7}+\frac{1}{8}\right)+\dots \ge 1+\frac{1}{2}+\frac{2}{4}+\frac{4}{8}+\dots$$
 
@@ -133,7 +133,7 @@ $$S_{2^k} \ge 1 + \frac{k}{2} \to \infty.$$
 Dãy tổng riêng $(S_N)$ tăng và không bị chặn trên, nên $S_N \to \infty$.
 </div>
 
-Chuỗi điều hoà phân kỳ cực kỳ chậm: $S_N\approx\ln N+0.5772$ (hằng số Euler–Mascheroni; bài 07_03 giải thích nguồn gốc số $\ln N$). Một triệu số hạng đầu chỉ cho $S_{10^6}\approx 14.39$.
+Chuỗi điều hòa phân kỳ cực kỳ chậm: $S_N\approx\ln N+0.5772$ (hằng số Euler–Mascheroni; bài 07_03 giải thích nguồn gốc số $\ln N$). Một triệu số hạng đầu chỉ cho $S_{10^6}\approx 14.39$.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Chuỗi hình học & chuỗi lồng nhau).**
@@ -147,7 +147,7 @@ Chuỗi điều hoà phân kỳ cực kỳ chậm: $S_N\approx\ln N+0.5772$ (h�
 
 ## Video ngắn
 
-{% include reel.html src="harmonic-stacking.mp4" caption="Chồng khối nhô khỏi mép bàn: độ nhô bằng nửa tổng điều hoà, lớn mãi không có trần; so sánh với tích phân ∫ dx/x và hằng số Euler 0.5772, chuỗi 1/n² hội tụ về π²/6, chuỗi đan dấu về ln 2, bỏ mọi số có chữ số 9 thì hội tụ (≈ 22.92), và chỉ giữ 1/p nguyên tố thì vẫn phân kỳ như ln(ln n) (video không lời, khoảng 3 phút 5 giây)." %}
+{% include reel.html src="harmonic-stacking.mp4" caption="Chồng khối nhô khỏi mép bàn: độ nhô bằng nửa tổng điều hòa, lớn mãi không có trần; so sánh với tích phân ∫ dx/x và hằng số Euler 0.5772, chuỗi 1/n² hội tụ về π²/6, chuỗi đan dấu về ln 2, bỏ mọi số có chữ số 9 thì hội tụ (≈ 22.92), và chỉ giữ 1/p nguyên tố thì vẫn phân kỳ như ln(ln n) (video không lời, khoảng 3 phút 5 giây)." %}
 
 {% include reel.html src="calc-0702-geometric-p-series.mp4" caption="Hình vuông vô hạn của chuỗi hình học và ranh giới p-chuỗi: chia đôi hình vuông đơn vị chứng minh ∑(1/2)ⁿ = 1, đối xứng 3 màu chứng minh ∑(1/4)ⁿ = 1/3, công thức tổng quát |r| < 1 so với |r| ≥ 1, và so sánh tích phân tại ngưỡng p = 1 (chuỗi điều hòa vượt ∫ dx/x = ln N → +∞ còn ∑ 1/n² chui gọn dưới 1/x² hội tụ về π²/6) (có lời đọc tiếng Việt, khoảng 3 phút 4 giây)." %}
 
@@ -222,14 +222,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy tốc độ)* Một sinh viên viết: "Vì $\lim_{n\to\infty}\dfrac{1}{\sqrt{n}} = 0$ nên chuỗi $\sum_{n=1}^\infty \dfrac{1}{\sqrt{n}}$ hội tụ". Hãy chỉ ra lỗi sai logic trong lập luận này và chứng minh chuỗi đó thực sự phân kỳ (gợi ý: so sánh với chuỗi điều hoà).
+7. *(Tư duy tốc độ)* Một sinh viên viết: "Vì $\lim_{n\to\infty}\dfrac{1}{\sqrt{n}} = 0$ nên chuỗi $\sum_{n=1}^\infty \dfrac{1}{\sqrt{n}}$ hội tụ". Hãy chỉ ra lỗi sai logic trong lập luận này và chứng minh chuỗi đó thực sự phân kỳ (gợi ý: so sánh với chuỗi điều hòa).
 8. *(Tư duy phản biện)* Xét chuỗi $\sum_{n=1}^\infty \dfrac{1}{1000n}$. Vì nhân tử $1/1000$ rất nhỏ, liệu tổng riêng của nó có bị chặn không? Nếu muốn tổng riêng vượt quá $10$, cần khoảng bao nhiêu số hạng (ước lượng theo $S_N \approx \ln N$)?
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Lỗi sai: nhầm lẫn giữa điều kiện *cần* ($a_n \to 0$) và điều kiện *đủ*. Hơn nữa $\dfrac{1}{\sqrt{n}} \ge \dfrac{1}{n}$ với mọi $n \ge 1$, nên tổng riêng của $\sum \dfrac{1}{\sqrt{n}}$ lớn hơn tổng riêng chuỗi điều hoà và tiến ra $\infty$.
+7. Lỗi sai: nhầm lẫn giữa điều kiện *cần* ($a_n \to 0$) và điều kiện *đủ*. Hơn nữa $\dfrac{1}{\sqrt{n}} \ge \dfrac{1}{n}$ với mọi $n \ge 1$, nên tổng riêng của $\sum \dfrac{1}{\sqrt{n}}$ lớn hơn tổng riêng chuỗi điều hòa và tiến ra $\infty$.
 8. Không bị chặn! Nhân một hằng số khác $0$ ($\tfrac{1}{1000}$) không làm đổi tính phân kỳ. Muốn $\tfrac{1}{1000} H_N > 10 \iff H_N > 10000 \iff \ln N \approx 10000$, cần khoảng $N \approx e^{10000}$ số hạng — con số lớn hơn số nguyên tử trong vũ trụ quan sát được, nhưng về mặt toán học chuỗi vẫn phân kỳ ra $\infty$!
 {: start="7"}
 
@@ -237,7 +237,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Tìm hiểu **chuỗi Kempner**: nếu lấy chuỗi điều hoà $\sum \tfrac{1}{n}$ nhưng **bỏ đi mọi số hạng có chứa chữ số $9$** ở mẫu số (như $\tfrac{1}{9}, \tfrac{1}{19}, \tfrac{1}{90}, \dots$), chuỗi còn lại bất ngờ **hội tụ** về khoảng $22.92$! Hãy thử giải thích vì sao chỉ cần bỏ đi một chữ số lại đủ làm thay đổi hoàn toàn tính hội tụ (gợi ý: đếm số các số có $k$ chữ số không chứa chữ số $9$: có $8 \cdot 9^{k-1}$ số, và mỗi số nghịch đảo đều $\le 10^{-(k-1)}$).
+9. *(Đọc thêm)* Tìm hiểu **chuỗi Kempner**: nếu lấy chuỗi điều hòa $\sum \tfrac{1}{n}$ nhưng **bỏ đi mọi số hạng có chứa chữ số $9$** ở mẫu số (như $\tfrac{1}{9}, \tfrac{1}{19}, \tfrac{1}{90}, \dots$), chuỗi còn lại bất ngờ **hội tụ** về khoảng $22.92$! Hãy thử giải thích vì sao chỉ cần bỏ đi một chữ số lại đủ làm thay đổi hoàn toàn tính hội tụ (gợi ý: đếm số các số có $k$ chữ số không chứa chữ số $9$: có $8 \cdot 9^{k-1}$ số, và mỗi số nghịch đảo đều $\le 10^{-(k-1)}$).
 {: start="9"}
 
 **Bài tập bổ sung (phong cách Demidovich).**
@@ -247,7 +247,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 12. Xét sự hội tụ của $\displaystyle\sum_{n=1}^\infty \frac{\sqrt{n+1}-\sqrt{n}}{\sqrt{n}}$ và $\displaystyle\sum_{n=1}^\infty \left(\sqrt{n+1}-\sqrt{n}\right)$.
 13. Một quả bóng được thả từ độ cao $10\text{ m}$; mỗi lần chạm đất nảy lên bằng $\dfrac{3}{4}$ độ cao trước đó. Tính tổng quãng đường bóng đi được đến khi dừng hẳn.
 14. (Định lý Olivier) Chứng minh rằng nếu $\sum a_n$ hội tụ với $a_n\ge 0$ đơn điệu giảm thì $\displaystyle\lim_{n\to\infty} n a_n = 0$.
-15. Chứng minh chuỗi điều hoà tổng quát $\displaystyle\sum_{n=1}^\infty \frac{1}{an+b}$ ($a>0$, $b\ge 0$) phân kỳ bằng cách so sánh với $\sum \dfrac{1}{n}$.
+15. Chứng minh chuỗi điều hòa tổng quát $\displaystyle\sum_{n=1}^\infty \frac{1}{an+b}$ ($a>0$, $b\ge 0$) phân kỳ bằng cách so sánh với $\sum \dfrac{1}{n}$.
 {: start="10"}
 
 <details markdown="1">
@@ -258,7 +258,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 12. (a) $\dfrac{\sqrt{n+1}-\sqrt{n}}{\sqrt{n}}=\dfrac{1}{\sqrt{n}(\sqrt{n+1}+\sqrt{n})} \ge \dfrac{1}{2(n+1)}$, phân kỳ. (b) Tổng riêng $S_N=\sqrt{N+1}-1\to\infty$, phân kỳ dù số hạng tổng quát tiến về $0$.
 13. $S = 10 + 2\cdot 10\sum_{k=1}^\infty \left(\dfrac{3}{4}\right)^k = 10 + 20\cdot 3 = 70\text{ m}$.
 14. Vì $\sum a_n$ hội tụ nên $S_{2n}-S_n = a_{n+1}+\dots+a_{2n}\to 0$. Do $(a_k)$ giảm, $S_{2n}-S_n \ge n a_{2n}\ge 0$, suy ra $2n a_{2n}\to 0$ (và tương tự $(2n+1)a_{2n+1}\to 0$).
-15. Với mọi $n\ge 1$, $\dfrac{1}{an+b}\ge \dfrac{1}{(a+b)n}$, nên chuỗi phân kỳ theo so sánh với chuỗi điều hoà.
+15. Với mọi $n\ge 1$, $\dfrac{1}{an+b}\ge \dfrac{1}{(a+b)n}$, nên chuỗi phân kỳ theo so sánh với chuỗi điều hòa.
 {: start="10"}
 
 </details>
@@ -268,6 +268,6 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Bản chất của chuỗi:** $\sum a_n$ là giới hạn của dãy tổng riêng $S_N = a_1 + \dots + a_N$, không phải phép cộng vô hạn số cùng lúc.
 - **Hai chuỗi tính được trực tiếp:** Chuỗi hình học $\sum_{n\ge 0}ar^n=\tfrac{a}{1-r}$ khi $\lvert r\rvert<1$ (phân kỳ khi $\lvert r\rvert\ge 1$); chuỗi lồng nhau viết $a_n=b_n-b_{n+1}$ để $S_N=b_1-b_{N+1}$.
-- **Bẫy tư duy cần tránh:** $a_n \to 0$ chỉ là điều kiện *cần* (nếu $a_n\not\to 0$ thì phân kỳ ngay), không phải điều kiện *đủ*: chuỗi điều hoà $\sum \tfrac{1}{n}$ phân kỳ với $S_N \approx \ln N$.
+- **Bẫy tư duy cần tránh:** $a_n \to 0$ chỉ là điều kiện *cần* (nếu $a_n\not\to 0$ thì phân kỳ ngay), không phải điều kiện *đủ*: chuỗi điều hòa $\sum \tfrac{1}{n}$ phân kỳ với $S_N \approx \ln N$.
 - **Ứng dụng:** Niên kim/trợ cấp vĩnh viễn, chiết khấu phần thưởng trong học tăng cường, chia để trị và bài toán quả bóng nảy đều quy về chuỗi hình học.
 </div>

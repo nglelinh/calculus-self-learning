@@ -140,7 +140,7 @@ Quy tắc ghi nhớ thực hành: ở vô cùng, hàm phải giảm **nhanh hơn
 
 - $\int_1^\infty e^{-x^2}\,dx$ **hội tụ**: với $x\ge 1$, $e^{-x^2}\le e^{-x}$ và $\int_1^\infty e^{-x}\,dx$ hội tụ.
 - $\int_1^\infty\dfrac{1+\sin^2 x}{x}\,dx$ **phân kỳ**: vì $1+\sin^2 x \ge 1$ nên hàm $\ge\dfrac{1}{x}$.
-- $\int_1^\infty\dfrac{dx}{\sqrt{x^3+1}}$ **hội tụ**: so sánh giới hạn với $x^{-3/2}$ ($p=\tfrac{3}{2}>1$), tỉ số $\frac{x^{3/2}}{\sqrt{x^3+1}} \to 1 \in (0, \infty)$.
+- $\int_1^\infty\dfrac{dx}{\sqrt{x^3+1}}$ **hội tụ**: so sánh giới hạn với $x^{-3/2}$ ($p=\tfrac{3}{2}>1$), tỷ số $\frac{x^{3/2}}{\sqrt{x^3+1}} \to 1 \in (0, \infty)$.
 - $\int_1^\infty\dfrac{\sin x}{x^2}\,dx$ **hội tụ tuyệt đối**: $\left\lvert\dfrac{\sin x}{x^2}\right\rvert\le\dfrac{1}{x^2}$, mà $\int_1^\infty \frac{dx}{x^2}$ hội tụ.
 </div>
 

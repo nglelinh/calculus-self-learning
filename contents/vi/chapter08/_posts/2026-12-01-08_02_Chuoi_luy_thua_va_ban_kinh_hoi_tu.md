@@ -16,7 +16,7 @@ excerpt: "Chuỗi lũy thừa, bổ đề Abel, bán kính và khoảng hội t�
 
 - nhận dạng chuỗi lũy thừa tâm $a$ và hiểu nó như một "đa thức bậc vô hạn";
 - phát biểu và chứng minh cấu trúc khoảng hội tụ qua bổ đề Abel;
-- tìm bán kính hội tụ $R$ bằng tiêu chuẩn tỉ số, tiêu chuẩn căn hoặc xét trực tiếp các số hạng;
+- tìm bán kính hội tụ $R$ bằng tiêu chuẩn tỷ số, tiêu chuẩn căn hoặc xét trực tiếp các số hạng;
 - xét riêng hai đầu mút $x = a \pm R$ để kết luận chính xác miền hội tụ và giải thích vai trò của điểm kỳ dị phức.
 
 </div>
@@ -65,7 +65,7 @@ Ví dụ quen thuộc nhất là chuỗi hình học $\sum_{n=0}^\infty x^n = \f
 
 {% include reel.html src="calc-0802-power-series-radius.mp4" caption="Cuộc đua giữa hệ số và lũy thừa trên khoảng hội tụ, lý giải cực phức khiến 1/(1+x²) có bán kính bằng 1, công thức tìm R và kiểm tra hai đầu mút (video có lời, khoảng 3 phút 2 giây)." %}
 
-{% include reel.html src="calc-0801-power-series-radius.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): 3 kịch bản bán kính hội tụ R (0, hữu hạn, ∞), công thức tỉ số, lý do tiêu chuẩn tỉ số bất lực tại hai đầu mút và quy trình kiểm tra biên để chốt miền hội tụ [−1, 1) (khoảng 3 phút 4 giây)." %}
+{% include reel.html src="calc-0801-power-series-radius.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): 3 kịch bản bán kính hội tụ R (0, hữu hạn, ∞), công thức tỷ số, lý do tiêu chuẩn tỷ số bất lực tại hai đầu mút và quy trình kiểm tra biên để chốt miền hội tụ [−1, 1) (khoảng 3 phút 4 giây)." %}
 
 ## 3. Bản chất toán học: Bổ đề Abel và bán kính hội tụ
 
@@ -95,11 +95,11 @@ Từ bổ đề Abel (dịch tâm về $a$), đặt $R = \sup \{ \lvert x-a\rver
 Tại hai đầu mút $x = a - R$ và $x = a + R$, chuỗi có thể hội tụ hoặc phân kỳ và phải xét riêng.
 </div>
 
-**Điểm cần lưu ý:** Vì sao tại hai đầu mút $\lvert x - a\rvert = R$ lại không có quy tắc chung? Bởi vì tại biên, tỉ số lũy thừa $q = \frac{\lvert x-a\rvert}{R} = 1$ không còn co chuỗi lại theo cấp số nhân nữa! Sự sống còn của chuỗi tại $x = a \pm R$ hoàn toàn phụ thuộc vào tốc độ giảm chậm của $c_n$ (như $\frac{1}{n}$ hay $\frac{1}{n^2}$) và dấu đan xen, nên ta phải dùng các tiêu chuẩn chuỗi số ở Chương 7 để kiểm tra từng đầu mút.
+**Điểm cần lưu ý:** Vì sao tại hai đầu mút $\lvert x - a\rvert = R$ lại không có quy tắc chung? Bởi vì tại biên, tỷ số lũy thừa $q = \frac{\lvert x-a\rvert}{R} = 1$ không còn co chuỗi lại theo cấp số nhân nữa! Sự sống còn của chuỗi tại $x = a \pm R$ hoàn toàn phụ thuộc vào tốc độ giảm chậm của $c_n$ (như $\frac{1}{n}$ hay $\frac{1}{n^2}$) và dấu đan xen, nên ta phải dùng các tiêu chuẩn chuỗi số ở Chương 7 để kiểm tra từng đầu mút.
 
 ## 4. Cách tìm bán kính hội tụ và miền hội tụ
 
-Áp dụng tiêu chuẩn tỉ số hoặc tiêu chuẩn căn (bài 07_03) cho chuỗi trị tuyệt đối $\sum \lvert c_n (x-a)^n\rvert$, ta có công thức trực tiếp:
+Áp dụng tiêu chuẩn tỷ số hoặc tiêu chuẩn căn (bài 07_03) cho chuỗi trị tuyệt đối $\sum \lvert c_n (x-a)^n\rvert$, ta có công thức trực tiếp:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 2 (Công thức tìm $R$).** Nếu tồn tại giới hạn
@@ -112,7 +112,7 @@ thì bán kính hội tụ là $R = \dfrac{1}{L}$ (với quy ước $R = \infty$
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Bốn dáng điệu của miền hội tụ).**
 - $\sum \dfrac{x^n}{n!}$: $\left\lvert\dfrac{c_{n+1}}{c_n}\right\rvert = \dfrac{1}{n+1} \to 0 \implies R = \infty$, hội tụ trên toàn bộ $\mathbb{R}$.
-- $\sum n!\,x^n$: tỉ số $n+1 \to \infty \implies R = 0$, chỉ hội tụ tại tâm $x = 0$.
+- $\sum n!\,x^n$: tỷ số $n+1 \to \infty \implies R = 0$, chỉ hội tụ tại tâm $x = 0$.
 - $\sum \dfrac{x^n}{n}$: $R = 1$. Tại $x = 1$: chuỗi điều hòa $\sum \tfrac{1}{n}$ phân kỳ. Tại $x = -1$: chuỗi đan dấu $\sum \tfrac{(-1)^n}{n}$ hội tụ (Leibniz). Miền hội tụ là $[-1, 1)$.
 - $\sum \dfrac{x^n}{n^2}$: $R = 1$, hội tụ tuyệt đối tại cả $x = \pm 1$. Miền hội tụ là $[-1, 1]$.
 </div>
@@ -120,7 +120,7 @@ thì bán kính hội tụ là $R = \dfrac{1}{L}$ (với quy ước $R = \infty$
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Tâm $a \ne 0$).** Tìm miền hội tụ của $\displaystyle\sum_{n=1}^\infty \frac{(x-2)^n}{n\,3^n}$.
 
-Tỉ số $\left\lvert\dfrac{c_{n+1}}{c_n}\right\rvert = \dfrac{n}{3(n+1)} \to \dfrac{1}{3}$, nên $R = 3$. Khoảng hội tụ mở là $(2-3, 2+3) = (-1, 5)$.
+Tỷ số $\left\lvert\dfrac{c_{n+1}}{c_n}\right\rvert = \dfrac{n}{3(n+1)} \to \dfrac{1}{3}$, nên $R = 3$. Khoảng hội tụ mở là $(2-3, 2+3) = (-1, 5)$.
 - Tại $x = 5$: chuỗi thành $\sum \tfrac{1}{n}$, phân kỳ.
 - Tại $x = -1$: chuỗi thành $\sum \tfrac{(-1)^n}{n}$, hội tụ.
 
@@ -130,7 +130,7 @@ Vậy miền hội tụ là $[-1, 5)$.
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Chuỗi khuyết số hạng).** Tìm miền hội tụ của $\displaystyle\sum_{n=0}^\infty \frac{x^{2n}}{4^n}$.
 
-Các hệ số bậc lẻ đều bằng $0$ nên không lập tỉ số $\frac{c_{n+1}}{c_n}$ trực tiếp được. Ta áp dụng tiêu chuẩn tỉ số (hoặc nhận dạng chuỗi hình học) cho *chính các số hạng*: $\dfrac{x^2}{4} < 1 \iff \lvert x\rvert < 2$, nên $R = 2$. Tại $x = \pm 2$, số hạng bằng $1 \not\to 0$ nên phân kỳ. Miền hội tụ là $(-2, 2)$.
+Các hệ số bậc lẻ đều bằng $0$ nên không lập tỷ số $\frac{c_{n+1}}{c_n}$ trực tiếp được. Ta áp dụng tiêu chuẩn tỷ số (hoặc nhận dạng chuỗi hình học) cho *chính các số hạng*: $\dfrac{x^2}{4} < 1 \iff \lvert x\rvert < 2$, nên $R = 2$. Tại $x = \pm 2$, số hạng bằng $1 \not\to 0$ nên phân kỳ. Miền hội tụ là $(-2, 2)$.
 </div>
 
 ## 5. Thí nghiệm số và khám phá
@@ -208,7 +208,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Đáp án Tầng 2</summary>
 
-3. Tỉ số $\tfrac{(2n+2)(2n+1)}{(n+1)^2} \to 4$, $R = \tfrac{1}{4}$. Tỉ số $\left(1 + \tfrac{1}{n}\right)^n \to e$, $R = \tfrac{1}{e}$.
+3. Tỷ số $\tfrac{(2n+2)(2n+1)}{(n+1)^2} \to 4$, $R = \tfrac{1}{4}$. Tỷ số $\left(1 + \tfrac{1}{n}\right)^n \to e$, $R = \tfrac{1}{e}$.
 4. $\sum c_n (x^2)^n$ hội tụ khi $x^2 < R$ và phân kỳ khi $x^2 > R$.
 {: start="3"}
 
@@ -231,7 +231,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy lựa chọn)* Khi nào công thức tỉ số $\lim \lvert c_{n+1}/c_n\rvert$ bị vô hiệu hóa và ta cần chuyển sang công thức căn $\limsup \sqrt[n]{\lvert c_n\rvert}$ hoặc xét trực tiếp số hạng?
+7. *(Tư duy lựa chọn)* Khi nào công thức tỷ số $\lim \lvert c_{n+1}/c_n\rvert$ bị vô hiệu hóa và ta cần chuyển sang công thức căn $\limsup \sqrt[n]{\lvert c_n\rvert}$ hoặc xét trực tiếp số hạng?
 8. *(Tư duy phản biện)* Một bạn nói: *"Nếu chuỗi $\sum a_n (x-2)^n$ phân kỳ tại $x = 5$, thì nó chắc chắn cũng phân kỳ tại $x = -1$ (vì cùng cách tâm $2$ một khoảng $3$)."* Lập luận này đúng hay sai? Giải thích.
 {: start="7"}
 

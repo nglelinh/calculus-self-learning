@@ -138,7 +138,7 @@ Khi $f$ **khả vi** (bài 10_04), mặt phẳng này thực sự là xấp xỉ
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. Quy tắc dây chuyền: $u_t=-cF\'(x-ct)$, $u_{tt}=c^2F\'\'$, $u_{xx}=F\'\'$.
+5. Quy tắc dây chuyền: $u_t=-cF'(x-ct)$, $u_{tt}=c^2F''$, $u_{xx}=F''$.
 6. $f(h,0)=0$ với mọi $h$, nên $\tfrac{f(h,0)-f(0,0)}h=0$. Đạo hàm riêng chỉ nhìn dọc hai trục, bỏ qua hành vi dọc các hướng khác.
 {: start="5"}
 

@@ -155,7 +155,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Sai số giảm khoảng $100$ đến $300$ lần mỗi bước: tỉ số hai chặn liên tiếp là $\dfrac{0.5^2}{(n+2)(n+3)}$, vừa có $0.25$ vừa có tích hai số nguyên tăng dần ở mẫu.
+1. Sai số giảm khoảng $100$ đến $300$ lần mỗi bước: tỷ số hai chặn liên tiếp là $\dfrac{0.5^2}{(n+2)(n+3)}$, vừa có $0.25$ vừa có tích hai số nguyên tăng dần ở mẫu.
 2. Tại $x = 2.0$, $x^n$ tăng theo cấp số nhân trước khi $(n+1)!$ thắng thế, nên ở $n = 7$ sai số vẫn còn $1.36\times 10^{-3}$ (gấp gần $300{,}000$ lần so với tại $x = 0.5$).
 3. Vì tại $x = 0.5$, $\cos c$ gần với $\cos 0 = 1$ (sai khác dưới $13\%$), nên chặn $\lvert \sin^{(n+2)}(c)\rvert \le 1$ rất sát với giá trị thực.
 4. Không nên dùng trực tiếp $T_n(100)$ vì $100^n / n!$ ban đầu phình to khổng lồ trước khi giảm (gây tràn số và triệt tiêu thảm họa ở bài 08_06). Thay vào đó, ta dùng tính tuần hoàn đưa $100$ về khoảng nhỏ $[-\pi/4, \pi/4]$ trước rồi mới dùng đa thức Taylor!
@@ -231,7 +231,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Chứng minh $\cos x \ge 1 - \tfrac{x^2}{2}$ với mọi $x$.
-6. Chứng minh $e$ là số vô tỉ. Gợi ý: giả sử $e = \tfrac{p}{q}$, nhân $e = T_q(1) + R_q(1)$ với $q!$.
+6. Chứng minh $e$ là số vô tỷ. Gợi ý: giả sử $e = \tfrac{p}{q}$, nhân $e = T_q(1) + R_q(1)$ với $q!$.
 {: start="5"}
 
 <details markdown="1">

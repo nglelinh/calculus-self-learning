@@ -43,10 +43,10 @@ $$\Delta W_i \approx F(r(t_i)) \cdot \Delta r_i = F(r(t_i)) \cdot r'(t_i)\,\Delt
 
 $$\int_C F\cdot dr = \int_a^b F(r(t))\cdot r'(t)\,dt.$$
 
-Trong mặt phẳng, với $F=(P,Q)$, $r=(x(t),y(t))$, ta viết $\int_C P\,dx+Q\,dy = \int_a^b\big(P\,x\'(t)+Q\,y\'(t)\big)dt$.
+Trong mặt phẳng, với $F=(P,Q)$, $r=(x(t),y(t))$, ta viết $\int_C P\,dx+Q\,dy = \int_a^b\big(P\,x'(t)+Q\,y'(t)\big)dt$.
 </div>
 
-**Liên hệ với tích phân loại một:** Đặt $T=r\'/\lVert r\'\rVert$ là vector tiếp tuyến đơn vị, khi đó $F\cdot r\'\,dt=(F\cdot T)\lVert r\'\rVert\,dt = (F\cdot T)\,ds$, nên $\int_C F\cdot dr = \int_C (F\cdot T)\,ds$.
+**Liên hệ với tích phân loại một:** Đặt $T=r'/\lVert r'\rVert$ là vector tiếp tuyến đơn vị, khi đó $F\cdot r'\,dt=(F\cdot T)\lVert r'\rVert\,dt = (F\cdot T)\,ds$, nên $\int_C F\cdot dr = \int_C (F\cdot T)\,ds$.
 
 ### Video ngắn: Tích phân đường loại hai
 
@@ -61,11 +61,11 @@ Trong mặt phẳng, với $F=(P,Q)$, $r=(x(t),y(t))$, ta viết $\int_C P\,dx+Q
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Tham số hóa $-C$ bằng $\tilde r(u)=r(a+b-u)$, $u\in[a,b]$, nên $\tilde r\'(u)=-r\'(a+b-u)$. Đổi biến $t=a+b-u$:
+**Chứng minh.** Tham số hóa $-C$ bằng $\tilde r(u)=r(a+b-u)$, $u\in[a,b]$, nên $\tilde r'(u)=-r'(a+b-u)$. Đổi biến $t=a+b-u$:
 
 $$\int_a^b F(\tilde r(u))\cdot\tilde r'(u)\,du = -\int_a^b F(r(a+b-u))\cdot r'(a+b-u)\,du = -\int_a^b F(r(t))\cdot r'(t)\,dt.$$
 
-Nếu đổi tham số cùng chiều $t=\varphi(u)$ ($\varphi\'>0$), phép đổi biến tương tự bài 14_02 (không có dấu trị tuyệt đối) cho cùng giá trị.
+Nếu đổi tham số cùng chiều $t=\varphi(u)$ ($\varphi'>0$), phép đổi biến tương tự bài 14_02 (không có dấu trị tuyệt đối) cho cùng giá trị.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter14/line-integral-work.html" title="Công dọc đường đi" description="Uốn đường đi giữa A và B; so trường bảo toàn với không bảo toàn." height="720px" %}
@@ -73,19 +73,19 @@ Nếu đổi tham số cùng chiều $t=\varphi(u)$ ($\varphi\'>0$), phép đổ
 ## 4. Khám phá: Khi nào đường đi khác nhau cho công khác nhau?
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1 (Lưu thông trên vòng kín).** Trường xoáy $F=(-y,x)$ dọc đường tròn đơn vị ngược chiều kim đồng hồ $r=(\cos t,\sin t)$: $F\cdot r\'=\sin^2 t+\cos^2 t=1 \implies \oint_C F\cdot dr=2\pi \ne 0$. Lực luôn đẩy xuôi theo chiều chuyển động nên công quanh vòng kín dương.
+**Ví dụ 1 (Lưu thông trên vòng kín).** Trường xoáy $F=(-y,x)$ dọc đường tròn đơn vị ngược chiều kim đồng hồ $r=(\cos t,\sin t)$: $F\cdot r'=\sin^2 t+\cos^2 t=1 \implies \oint_C F\cdot dr=2\pi \ne 0$. Lực luôn đẩy xuôi theo chiều chuyển động nên công quanh vòng kín dương.
 </div>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Phụ thuộc đường đi).** Tính công của $F=(x^2,xy)$ từ $(0,0)$ tới $(1,1)$ theo hai con đường:
 - *Đoạn thẳng* $r=(t,t)$: $\int_0^1(t^2+t^2)\,dt=\tfrac23$.
-- *Parabol* $r=(t,t^2)$, $r\'=(1,2t)$: $\int_0^1(t^2+t\cdot t^2\cdot 2t)\,dt=\tfrac13+\tfrac25=\tfrac{11}{15}$.
+- *Parabol* $r=(t,t^2)$, $r'=(1,2t)$: $\int_0^1(t^2+t\cdot t^2\cdot 2t)\,dt=\tfrac13+\tfrac25=\tfrac{11}{15}$.
 
 Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne \tfrac{11}{15}$)!
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Trọng lực – không phụ thuộc đường đi).** $F=(0,0,-mg)$. Với **mọi** đường $r(t)$ nối điểm độ cao $h_1$ tới $h_2$: $F\cdot r\'=-mg\,z\'(t)$, nên công là $-mg(h_2-h_1)$, chỉ phụ thuộc độ cao đầu cuối! (Bài 14_04 sẽ giải thích trọn vẹn điều kiện phân biệt hai loại trường này.)
+**Ví dụ 3 (Trọng lực – không phụ thuộc đường đi).** $F=(0,0,-mg)$. Với **mọi** đường $r(t)$ nối điểm độ cao $h_1$ tới $h_2$: $F\cdot r'=-mg\,z'(t)$, nên công là $-mg(h_2-h_1)$, chỉ phụ thuộc độ cao đầu cuối! (Bài 14_04 sẽ giải thích trọn vẹn điều kiện phân biệt hai loại trường này.)
 </div>
 
 ## 5. Ứng dụng
@@ -105,7 +105,7 @@ Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne 
 <summary>Đáp án Tầng 1</summary>
 
 1. $r=(t,2t)$: $\int_0^1(2t+2t)\,dt=2$.
-2. $F\cdot r\'=-\cos t\sin t+\sin t\cos t=0 \implies 0$ (lực hướng tâm luôn vuông góc với chuyển động tròn).
+2. $F\cdot r'=-\cos t\sin t+\sin t\cos t=0 \implies 0$ (lực hướng tâm luôn vuông góc với chuyển động tròn).
 
 </details>
 
@@ -133,7 +133,7 @@ Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. $F\cdot r\'=-k\,r\cdot r\'=-\tfrac k2\tfrac{d}{dt}\lVert r\rVert^2$; lấy tích phân từ $a$ đến $b$.
+5. $F\cdot r'=-k\,r\cdot r'=-\tfrac k2\tfrac{d}{dt}\lVert r\rVert^2$; lấy tích phân từ $a$ đến $b$.
 6. $\lvert F\cdot T\rvert\le\lVert F\rVert\le M \implies \lvert\int_C(F\cdot T)\,ds\rvert\le\int_C M\,ds=ML$.
 {: start="5"}
 
@@ -181,7 +181,7 @@ Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne 
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Tích phân loại hai:** $\int_C F\cdot dr=\int_a^b F(r(t))\cdot r\'(t)\,dt=\int_C P\,dx+Q\,dy=\int_C(F\cdot T)\,ds$.
+- **Tích phân loại hai:** $\int_C F\cdot dr=\int_a^b F(r(t))\cdot r'(t)\,dt=\int_C P\,dx+Q\,dy=\int_C(F\cdot T)\,ds$.
 - **Định hướng:** đổi chiều đường đi thì đổi dấu; đổi tham số cùng chiều thì giữ nguyên giá trị.
 - Nói chung công phụ thuộc đường đi; các trường như trọng lực, lực đàn hồi là ngoại lệ (trường bảo toàn).
 </div>

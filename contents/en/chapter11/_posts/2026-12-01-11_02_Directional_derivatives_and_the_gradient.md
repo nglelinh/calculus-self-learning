@@ -43,7 +43,7 @@ The **gradient** of $f$ is the vector of partial derivatives: $\nabla f=(f_x,f_y
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** Let $g(h)=f(a+hu)=f(a_1+hu_1,a_2+hu_2)$. By definition $D_uf(a)=g\'(0)$. By the chain rule (lesson 11_01), $g\'(0)=f_x(a)u_1+f_y(a)u_2=\nabla f(a)\cdot u$.
+**Proof.** Let $g(h)=f(a+hu)=f(a_1+hu_1,a_2+hu_2)$. By definition $D_uf(a)=g'(0)$. By the chain rule (lesson 11_01), $g'(0)=f_x(a)u_1+f_y(a)u_2=\nabla f(a)\cdot u$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -62,7 +62,7 @@ The **gradient** of $f$ is the vector of partial derivatives: $\nabla f=(f_x,f_y
 <div class="textbook-proof" markdown="1">
 **Proof.** (1) Let $\theta$ be the angle between $\nabla f$ and $u$. Since $\lVert u\rVert=1$, $D_uf=\nabla f\cdot u=\lVert\nabla f\rVert\cos\theta$, largest at $\theta=0$ and smallest at $\theta=\pi$.
 
-(2) Take a differentiable curve $r(t)$ lying on the level set $f=c$ with $r(0)=a$. Then $f(r(t))=c$ for all $t$; differentiating with the chain rule gives $\nabla f(r(t))\cdot r\'(t)=0$. At $t=0$, $\nabla f(a)$ is perpendicular to the tangent vector $r\'(0)$. This holds for every such curve, so $\nabla f(a)$ is perpendicular to the level set.
+(2) Take a differentiable curve $r(t)$ lying on the level set $f=c$ with $r(0)=a$. Then $f(r(t))=c$ for all $t$; differentiating with the chain rule gives $\nabla f(r(t))\cdot r'(t)=0$. At $t=0$, $\nabla f(a)$ is perpendicular to the tangent vector $r'(0)$. This holds for every such curve, so $\nabla f(a)$ is perpendicular to the level set.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter11/gradient-directional-en.html" title="Directional derivative and gradient" description="Drag the point and turn u; D_u f peaks in the gradient direction." height="700px" %}

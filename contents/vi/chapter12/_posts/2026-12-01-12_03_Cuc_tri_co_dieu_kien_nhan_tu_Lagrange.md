@@ -57,7 +57,7 @@ $$\nabla f(a)=\lambda\nabla g(a).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh (hai biến).** Vì $\nabla g(a)\ne 0$, theo định lý hàm ẩn (bài 11_03), gần $a$ tập $g=c$ là đồ thị của một hàm khả vi, nên có thể tham số hóa bởi đường cong khả vi $r(t)$ với $r(0)=a$ và $r\'(0)\ne 0$. Hàm một biến $t\mapsto f(r(t))$ đạt cực trị địa phương tại $t=0$, nên theo quy tắc chuỗi: $\nabla f(a)\cdot r\'(0)=0$. Mặt khác, $g(r(t))=c$ với mọi $t$ cho $\nabla g(a)\cdot r\'(0)=0$. Trong mặt phẳng $\mathbb{R}^2$, hai vector cùng vuông góc với vector khác không $r\'(0)$ thì song song; do $\nabla g(a)\ne 0$, tồn tại $\lambda$ để $\nabla f(a)=\lambda\nabla g(a)$.
+**Chứng minh (hai biến).** Vì $\nabla g(a)\ne 0$, theo định lý hàm ẩn (bài 11_03), gần $a$ tập $g=c$ là đồ thị của một hàm khả vi, nên có thể tham số hóa bởi đường cong khả vi $r(t)$ với $r(0)=a$ và $r'(0)\ne 0$. Hàm một biến $t\mapsto f(r(t))$ đạt cực trị địa phương tại $t=0$, nên theo quy tắc chuỗi: $\nabla f(a)\cdot r'(0)=0$. Mặt khác, $g(r(t))=c$ với mọi $t$ cho $\nabla g(a)\cdot r'(0)=0$. Trong mặt phẳng $\mathbb{R}^2$, hai vector cùng vuông góc với vector khác không $r'(0)$ thì song song; do $\nabla g(a)\ne 0$, tồn tại $\lambda$ để $\nabla f(a)=\lambda\nabla g(a)$.
 
 Trong không gian ba biến, lập luận tương tự cho mọi đường cong nằm trên mặt $g=c$ qua $a$: $\nabla f(a)$ vuông góc với mặt phẳng tiếp xúc, nên song song với pháp tuyến $\nabla g(a)$.
 </div>

@@ -125,7 +125,7 @@ For $f=e^x\sin y$ at $\left(0,\tfrac\pi2\right)$: $f=1$, $f_x=1$, $f_y=0$, so $z
 <details markdown="1">
 <summary>Hints</summary>
 
-5. Chain rule: $u_t=-cF\'(x-ct)$, $u_{tt}=c^2F\'\'$, $u_{xx}=F\'\'$.
+5. Chain rule: $u_t=-cF'(x-ct)$, $u_{tt}=c^2F''$, $u_{xx}=F''$.
 6. $f(h,0)=0$ for every $h$, so $\tfrac{f(h,0)-f(0,0)}h=0$. Partial derivatives only look along the two axes and do not see the behaviour in other directions.
 {: start="5"}
 

@@ -55,9 +55,9 @@ Vì $\Delta(h)$ là **cùng một đại lượng** trên hình vuông đó, n�
 
 ### Video ngắn: Đạo hàm riêng cấp cao và định lý Schwarz
 
-{% include reel.html src="calc-1005-higher-partials-schwarz.mp4" caption="Ma trận Hessian và 4 đạo hàm riêng cấp 2, trực giác sai phân kép đối xứng, định lý Schwarz f_xy = f_yx cùng phản ví dụ Peano và các phương trình PDE cổ điển của vật lý (video có lời, khoảng 3 phút 8 giây)." %}
+{% include reel.html src="calc-1005-higher-partials-schwarz.mp4" caption="ma trận Hessian và 4 đạo hàm riêng cấp 2, trực giác sai phân kép đối xứng, định lý Schwarz f_xy = f_yx cùng phản ví dụ Peano và các phương trình PDE cổ điển của vật lý (video có lời, khoảng 3 phút 8 giây)." %}
 
-{% include reel.html src="calc-1005-schwarz-laplacian-pde.mp4" caption="Chuyên sâu: Ma trận Hessian, trực giác sai phân kép của định lý Schwarz, phản ví dụ Peano trái dấu tại gốc, ba PDE cổ điển và mặt nạ Laplace rời rạc tách biên ảnh (video có lời, khoảng 3 phút 7 giây)." %}
+{% include reel.html src="calc-1005-schwarz-laplacian-pde.mp4" caption="Chuyên sâu: ma trận Hessian, trực giác sai phân kép của định lý Schwarz, phản ví dụ Peano trái dấu tại gốc, ba PDE cổ điển và mặt nạ Laplace rời rạc tách biên ảnh (video có lời, khoảng 3 phút 7 giây)." %}
 
 ## 3. Định lý Schwarz, Chứng minh và Phản ví dụ
 
@@ -68,7 +68,7 @@ Vì $\Delta(h)$ là **cùng một đại lượng** trên hình vuông đó, n�
 <div class="textbook-proof" markdown="1">
 **Chứng minh.** Xét $\Delta(h)=f(a+h,b+h)-f(a+h,b)-f(a,b+h)+f(a,b)$ với $h\ne 0$ nhỏ:
 
-- *Cách 1:* Đặt $\varphi(x)=f(x,b+h)-f(x,b)$, thì $\Delta=\varphi(a+h)-\varphi(a)$. Theo định lý Lagrange, có $\theta_1\in(0,1)$ sao cho $\Delta=h\varphi\'(a+\theta_1h)=h\big[f_x(a+\theta_1h,b+h)-f_x(a+\theta_1h,b)\big]$. Dùng Lagrange lần nữa cho biến $y$ được $\Delta=h^2f_{xy}(a+\theta_1h,b+\theta_2h)$.
+- *Cách 1:* Đặt $\varphi(x)=f(x,b+h)-f(x,b)$, thì $\Delta=\varphi(a+h)-\varphi(a)$. Theo định lý Lagrange, có $\theta_1\in(0,1)$ sao cho $\Delta=h\varphi'(a+\theta_1h)=h\big[f_x(a+\theta_1h,b+h)-f_x(a+\theta_1h,b)\big]$. Dùng Lagrange lần nữa cho biến $y$ được $\Delta=h^2f_{xy}(a+\theta_1h,b+\theta_2h)$.
 - *Cách 2:* Đặt $\psi(y)=f(a+h,y)-f(a,y)$ và lập luận tương tự theo biến $y$ rồi biến $x$ cho $\Delta=h^2f_{yx}(a+\theta_3h,b+\theta_4h)$.
 
 Suy ra $f_{xy}(a+\theta_1h,b+\theta_2h)=f_{yx}(a+\theta_3h,b+\theta_4h)$. Cho $h\to 0$, nhờ tính liên tục tại $(a,b)$, ta được $f_{xy}(a,b)=f_{yx}(a,b)$.
@@ -200,5 +200,5 @@ Tuyển chọn $10$ bài tập Hàm nhiều biến & Đạo hàm riêng từ Dem
 - Đạo hàm cấp hai: $f_{xx}$, $f_{yy}$ và hai đạo hàm hỗn hợp $f_{xy}$, $f_{yx}$.
 - Định lý Schwarz: nếu $f_{xy}, f_{yx}$ liên tục tại $(a,b)$ thì $f_{xy}=f_{yx}$; nếu mất liên tục có thể khác nhau.
 - Các phương trình Laplace, nhiệt, sóng đều dùng đạo hàm riêng cấp hai để mô tả cân bằng và lan truyền.
-- Ma trận Hessian đối xứng mô tả độ cong trong tối ưu hóa; toán tử Laplace rời rạc phát hiện cạnh trong ảnh.
+- ma trận Hessian đối xứng mô tả độ cong trong tối ưu hóa; toán tử Laplace rời rạc phát hiện cạnh trong ảnh.
 </div>

@@ -137,7 +137,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Vì $\sin(-x) = -\sin x$ nên $\dfrac{\sin(-x)}{-x} = \dfrac{\sin x}{x}$: đây là hàm chẵn, hai phía đối xứng cho giá trị giống hệt nhau.
 2. Sai lệch lần lượt là $1{,}666\cdot 10^{-3} \to 1{,}667\cdot 10^{-5} \to 1{,}667\cdot 10^{-7}$: khi $x$ giảm $10$ lần, sai lệch giảm khoảng $100$ lần (tức tỷ lệ với $x^2$, sau này sẽ thấy $1 - \frac{\sin x}{x} \approx \frac{x^2}{6}$).
-3. Ở chế độ độ, $\sin(x^\circ) = \sin\left(\frac{\pi x}{180}\right)$, nên tỉ số sẽ tiến tới $\frac{\pi}{180} \approx 0{,}017453$ chứ không phải $1$. Trong giải tích, các hàm lượng giác luôn dùng đơn vị radian.
+3. Ở chế độ độ, $\sin(x^\circ) = \sin\left(\frac{\pi x}{180}\right)$, nên tỷ số sẽ tiến tới $\frac{\pi}{180} \approx 0{,}017453$ chứ không phải $1$. Trong giải tích, các hàm lượng giác luôn dùng đơn vị radian.
 
 </details>
 </div>
@@ -149,7 +149,7 @@ Bảng số không phải chứng minh; bài 01_04 sẽ chứng minh chặt ch�
 ## 5. Ứng dụng
 
 ### Nhóm A – Vật lý: Vận tốc tức thời và tốc độ biến thiên
-Mọi bài toán đo tốc độ tức thời đều quy về giới hạn của tỉ số sai phân $\dfrac{s(t+h)-s(t)}{h}$ khi $h \to 0$. Như ở mục mở đầu, với $s(t) = 4{,}9t^2$, phép rút gọn $h \ne 0$ cho vận tốc tức thời tại $t = 2$ đúng bằng $19{,}6\text{ m/s}$ — mở đường trực tiếp cho khái niệm đạo hàm ở Chương 2.
+Mọi bài toán đo tốc độ tức thời đều quy về giới hạn của tỷ số sai phân $\dfrac{s(t+h)-s(t)}{h}$ khi $h \to 0$. Như ở mục mở đầu, với $s(t) = 4{,}9t^2$, phép rút gọn $h \ne 0$ cho vận tốc tức thời tại $t = 2$ đúng bằng $19{,}6\text{ m/s}$ — mở đường trực tiếp cho khái niệm đạo hàm ở Chương 2.
 
 ### Nhóm B – Tính toán khoa học: Lỗi triệt tiêu dấu phẩy động
 Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng với số thực dấu phẩy động 64 bit trên máy tính, nếu thay trực tiếp $x = 10^{-8}$ vào công thức gốc, máy sẽ trả về $0$ thay vì $0{,}5$! Lý do là $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ vượt quá độ chính xác khoảng $10^{-16}$ của 64 bit, nên máy làm tròn $\cos(10^{-8})$ thành đúng $1$, khiến tử số $1 - \cos x = 0$.
@@ -220,13 +220,13 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Khám phá)* Cho hàm Dirichlet thu gọn $f(x) = x$ nếu $x$ là số hữu tỉ và $f(x) = 0$ nếu $x$ là số vô tỉ. Hãy dự đoán $\lim_{x\to 0} f(x)$ và $\lim_{x\to 1} f(x)$ dựa trên trực giác lân cận (nhớ rằng mọi khoảng mở bất kỳ đều chứa cả số hữu tỉ lẫn số vô tỉ).
+9. *(Khám phá)* Cho hàm Dirichlet thu gọn $f(x) = x$ nếu $x$ là số hữu tỷ và $f(x) = 0$ nếu $x$ là số vô tỷ. Hãy dự đoán $\lim_{x\to 0} f(x)$ và $\lim_{x\to 1} f(x)$ dựa trên trực giác lân cận (nhớ rằng mọi khoảng mở bất kỳ đều chứa cả số hữu tỷ lẫn số vô tỷ).
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Tại $x = 0$: cả hai nhánh hữu tỉ ($x$) và vô tỉ ($0$) đều ép sát về $0$, nên $\lim_{x\to 0} f(x) = 0$. Tại $x = 1$: các điểm hữu tỉ gần $1$ cho giá trị gần $1$, trong khi các điểm vô tỉ gần $1$ luôn cho giá trị $0$, nên $\lim_{x\to 1} f(x)$ không tồn tại!
+9. Tại $x = 0$: cả hai nhánh hữu tỷ ($x$) và vô tỷ ($0$) đều ép sát về $0$, nên $\lim_{x\to 0} f(x) = 0$. Tại $x = 1$: các điểm hữu tỷ gần $1$ cho giá trị gần $1$, trong khi các điểm vô tỷ gần $1$ luôn cho giá trị $0$, nên $\lim_{x\to 1} f(x)$ không tồn tại!
 {: start="9"}
 
 </details>

@@ -26,7 +26,7 @@ excerpt: "Hai phần của định lý cơ bản: đạo hàm của hàm diện 
 
 Ở bài 04_01, để tính chính xác $\int_0^1 x^2\,dx = \dfrac{1}{3}$, ta phải biết công thức $\sum_{i=1}^n i^2$ rồi lấy giới hạn. Nếu gặp một tích phân đơn giản khác như $\int_0^\pi \sin x\,dx$ hay $\int_0^1 \dfrac{dx}{1+x^2}$, việc lập tổng Riemann và tính giới hạn trực tiếp sẽ vô cùng vất vả, thậm chí bất khả thi bằng tay.
 
-Hãy nhìn sang một manh mối từ vật lý: nếu $v(t)$ là vận tốc và $s(t)$ là vị trí của vật chuyển động thẳng, ta biết $s\'(t) = v(t)$. Khi đó, tổng quãng đường tích lũy trên $[a, b]$ vừa là diện tích dưới đồ thị $\int_a^b v(t)\,dt$, vừa đơn giản bằng hiệu vị trí $s(b) - s(a)$.
+Hãy nhìn sang một manh mối từ vật lý: nếu $v(t)$ là vận tốc và $s(t)$ là vị trí của vật chuyển động thẳng, ta biết $s'(t) = v(t)$. Khi đó, tổng quãng đường tích lũy trên $[a, b]$ vừa là diện tích dưới đồ thị $\int_a^b v(t)\,dt$, vừa đơn giản bằng hiệu vị trí $s(b) - s(a)$.
 
 **Câu hỏi lớn:** Hai khái niệm tưởng như hoàn toàn xa lạ—*độ dốc tiếp tuyến* (đạo hàm) và *diện tích dưới đường cong* (tích phân)—có phải thực chất là **hai phép toán ngược nhau** cho mọi hàm liên tục?
 
@@ -43,7 +43,7 @@ Hình dung $x$ đang trượt sang phải. Khi $x$ nhích thêm một đoạn nh
 
 $$F(x+h) - F(x) \approx f(x) \cdot h \implies \frac{F(x+h) - F(x)}{h} \approx f(x).$$
 
-Khi $h \to 0$, xấp xỉ trở thành đẳng thức chính xác: **$F\'(x) = f(x)$**! Nói cách khác, tốc độ phình to của diện tích tích lũy tại điểm $x$ đúng bằng chiều cao của đồ thị tại điểm đó.
+Khi $h \to 0$, xấp xỉ trở thành đẳng thức chính xác: **$F'(x) = f(x)$**! Nói cách khác, tốc độ phình to của diện tích tích lũy tại điểm $x$ đúng bằng chiều cao của đồ thị tại điểm đó.
 
 ## 3. Khám phá quy luật: Thí nghiệm với hàm diện tích và câu hỏi gợi mở
 
@@ -56,15 +56,15 @@ Xét hàm $f(t) = 2t$ trên $[0, x]$ ($x \ge 0$). Diện tích dưới đường
 | Nếu đổi cận dưới: $F_1(x) = \int_1^x 2t\,dt$ | $-1$ | $0$ | $3$ | $8$ | $x^2 - 1$ |
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
-1. Đạo hàm $F\'(x)$ của hàm diện tích $F(x) = x^2$ liên hệ thế nào với hàm $f(x) = 2x$?
-2. Khi đổi cận dưới từ $0$ sang $1$, $F_1(x)$ khác $F(x)$ ở điểm nào, và đạo hàm $F_1\'(x)$ có thay đổi không?
-3. Nếu ta có sẵn một hàm $G(x) = x^2 + 100$ (cũng có $G\'(x) = 2x$), thì hiệu $G(3) - G(1)$ bằng bao nhiêu và so với $F_1(3) = \int_1^3 2t\,dt$ thì sao?
+1. Đạo hàm $F'(x)$ của hàm diện tích $F(x) = x^2$ liên hệ thế nào với hàm $f(x) = 2x$?
+2. Khi đổi cận dưới từ $0$ sang $1$, $F_1(x)$ khác $F(x)$ ở điểm nào, và đạo hàm $F_1'(x)$ có thay đổi không?
+3. Nếu ta có sẵn một hàm $G(x) = x^2 + 100$ (cũng có $G'(x) = 2x$), thì hiệu $G(3) - G(1)$ bằng bao nhiêu và so với $F_1(3) = \int_1^3 2t\,dt$ thì sao?
 
 <details markdown="1">
 <summary>Gợi ý phân tích khám phá</summary>
 
-1. $F\'(x) = (x^2)\' = 2x = f(x)$: đạo hàm của hàm diện tích trả lại đúng hàm gốc dưới dấu tích phân.
-2. $F_1(x) = x^2 - 1$ chỉ sai khác $F(x)$ một **hằng số** ($-1$). Vì đạo hàm của hằng số bằng $0$ nên $F_1\'(x) = 2x = f(x)$ không đổi.
+1. $F'(x) = (x^2)' = 2x = f(x)$: đạo hàm của hàm diện tích trả lại đúng hàm gốc dưới dấu tích phân.
+2. $F_1(x) = x^2 - 1$ chỉ sai khác $F(x)$ một **hằng số** ($-1$). Vì đạo hàm của hằng số bằng $0$ nên $F_1'(x) = 2x = f(x)$ không đổi.
 3. $G(3) - G(1) = (9 + 100) - (1 + 100) = 8$, bằng đúng $\int_1^3 2t\,dt = F_1(3)$. Hằng số $+100$ tự động bị triệt tiêu khi lấy hiệu $G(b) - G(a)$!
 
 </details>
@@ -81,7 +81,7 @@ $$F'(x)=f(x).$$
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 2 (Định lý cơ bản, phần 2: công thức Newton–Leibniz).** Nếu $f$ liên tục trên $[a,b]$ và $G$ là một nguyên hàm của $f$, tức $G\'=f$ trên $[a,b]$, thì
+**Định lý 2 (Định lý cơ bản, phần 2: công thức Newton–Leibniz).** Nếu $f$ liên tục trên $[a,b]$ và $G$ là một nguyên hàm của $f$, tức $G'=f$ trên $[a,b]$, thì
 
 $$\int_a^bf(x)\,dx=G(b)-G(a)=\Big[G(x)\Big]_a^b .$$
 
@@ -89,7 +89,7 @@ $$\int_a^bf(x)\,dx=G(b)-G(a)=\Big[G(x)\Big]_a^b .$$
 
 ## 5. Chứng minh và bản chất toán học: Tại sao lại thế?
 
-### Tại sao $F\'(x) = f(x)$?
+### Tại sao $F'(x) = f(x)$?
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh Định lý 1.** Xét $h>0$ (trường hợp $h<0$ tương tự). Theo tính cộng khoảng,
@@ -106,7 +106,7 @@ Khi $h\to0^+$, do $f$ liên tục tại $x$, cả $m_h$ và $M_h$ đều dần v
 ### Tại sao tổng vô hạn dải hẹp lại rút gọn thành phép trừ $G(b) - G(a)$?
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh Định lý 2.** Theo Định lý 1, $F(x)=\int_a^xf(t)\,dt$ cũng thoả $F\'=f$. Vậy $(F-G)\'=F\'-G\'=0$ trên $[a,b]$, nên $F-G$ là hằng số $C$ (hệ quả của định lý giá trị trung bình Lagrange, bài 02_05).
+**Chứng minh Định lý 2.** Theo Định lý 1, $F(x)=\int_a^xf(t)\,dt$ cũng thoả $F'=f$. Vậy $(F-G)'=F'-G'=0$ trên $[a,b]$, nên $F-G$ là hằng số $C$ (hệ quả của định lý giá trị trung bình Lagrange, bài 02_05).
 
 Thay $x=a$: $C=F(a)-G(a)=0-G(a)=-G(a)$.
 
@@ -127,9 +127,9 @@ Thay $x=b$: $\int_a^bf(x)\,dx=F(b)=G(b)+C=G(b)-G(a)$.
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Cận là hàm của $x$ — Quy tắc Leibniz).** Tính $\dfrac{d}{dx}\displaystyle\int_0^{x^2}\sin(t^2)\,dt$.
 
-Đặt $F(u)=\int_0^u\sin(t^2)\,dt$, khi đó biểu thức cần tính là $F(x^2)$. Dù $\sin(t^2)$ không có nguyên hàm sơ cấp, ta vẫn biết $F\'(u) = \sin(u^2)$ theo Định lý 1. Áp dụng quy tắc chuỗi:
+Đặt $F(u)=\int_0^u\sin(t^2)\,dt$, khi đó biểu thức cần tính là $F(x^2)$. Dù $\sin(t^2)$ không có nguyên hàm sơ cấp, ta vẫn biết $F'(u) = \sin(u^2)$ theo Định lý 1. Áp dụng quy tắc chuỗi:
 
-$$\dfrac{d}{dx}F(x^2)=F\'(x^2)\cdot2x=2x\sin(x^4).$$
+$$\dfrac{d}{dx}F(x^2)=F'(x^2)\cdot2x=2x\sin(x^4).$$
 
 Tổng quát, với $f$ liên tục và $u,v$ khả vi:
 
@@ -159,13 +159,13 @@ Kết quả âm cho một hàm luôn dương: **vô lý!** Lý do: $\dfrac{1}{x^
 
 - **Vật lý (Rơi tự do):** Vận tốc rơi tự do $v(t)=9.8t$ (m/s). Quãng đường rơi trong $3$ giây đầu:
   $$\int_0^39.8t\,dt=\Big[4.9t^2\Big]_0^3=44.1\text{ m}.$$
-- **Kinh tế (Chi phí biên):** Với chi phí biên $C\'(q)=50-0.2q$, chi phí tăng thêm khi sản xuất từ $0$ lên $100$ sản phẩm là:
+- **Kinh tế (Chi phí biên):** Với chi phí biên $C'(q)=50-0.2q$, chi phí tăng thêm khi sản xuất từ $0$ lên $100$ sản phẩm là:
   $$C(100)-C(0)=\int_0^{100}(50-0.2q)\,dq=\Big[50q-0.1q^2\Big]_0^{100}=4000\text{ nghìn đồng},$$
   khớp chính xác với kết quả tổng giữa ở bài 04_01.
 
 ### Nhóm B – Học máy & Xác suất (Hàm phân phối tích lũy)
 
-Nếu biến ngẫu nhiên liên tục $X$ có hàm mật độ $p(t)$, thì **hàm phân phối tích lũy (CDF)** $F(x)=P(X\le x)=\int_{-\infty}^xp(t)\,dt$ có đạo hàm $F\'(x)=p(x)$ (theo Định lý 1).
+Nếu biến ngẫu nhiên liên tục $X$ có hàm mật độ $p(t)$, thì **hàm phân phối tích lũy (CDF)** $F(x)=P(X\le x)=\int_{-\infty}^xp(t)\,dt$ có đạo hàm $F'(x)=p(x)$ (theo Định lý 1).
 
 Ví dụ: phân phối mũ (mô hình thời gian chờ) có $p(t)=\lambda e^{-\lambda t}$ với $t\ge0$, nên xác suất sự kiện xảy ra trong khoảng $[0, x]$ là:
 
@@ -212,7 +212,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. Đây là thương sai phân của $F(x)=\int_0^x\cos(t^2)\,dt$ tại $0$, nên giới hạn là $F\'(0)=\cos0=1$.
+5. Đây là thương sai phân của $F(x)=\int_0^x\cos(t^2)\,dt$ tại $0$, nên giới hạn là $F'(0)=\cos0=1$.
 6. Dạng $0/0$; dùng quy tắc L'Hôpital và Định lý 1: $\displaystyle\lim_{x\to 0}\frac{\sin(x^2)}{3x^2}=\frac13$.
 {: start="5"}
 
@@ -228,7 +228,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. **Không hợp lệ.** Hàm $f(x) = \dfrac{1}{x}$ không bị chặn và không liên tục tại $x = 0 \in [-2, 2]$, nên tích phân Riemann không tồn tại và Định lý 2 không áp dụng được. (Đây là tích phân suy rộng phân kỳ, không bằng $0$.)
-8. Vì $e^{-t^2}$ liên tục trên $\mathbb{R}$, Định lý 1 đảm bảo tích phân $F(x) = \int_0^x e^{-t^2}\,dt$ tồn tại và có $F\'(x) = e^{-x^2}$ tại mọi $x$. Tức là nguyên hàm **luôn tồn tại** về mặt giải tích, chỉ là ta không viết được nó bằng tổ hợp hữu hạn các hàm sơ cấp (bài 04_04).
+8. Vì $e^{-t^2}$ liên tục trên $\mathbb{R}$, Định lý 1 đảm bảo tích phân $F(x) = \int_0^x e^{-t^2}\,dt$ tồn tại và có $F'(x) = e^{-x^2}$ tại mọi $x$. Tức là nguyên hàm **luôn tồn tại** về mặt giải tích, chỉ là ta không viết được nó bằng tổ hợp hữu hạn các hàm sơ cấp (bài 04_04).
 {: start="7"}
 
 </details>
@@ -241,7 +241,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Theo Định lý 1, $F(x) = \int_a^x f(t)\,dt$ liên tục trên $[a, b]$ và khả vi trên $(a, b)$ với $F\'(x) = f(x)$. Áp dụng định lý Lagrange cho $F$ trên $[a, b]$: tồn tại $c \in (a, b)$ sao cho $F(b) - F(a) = F\'(c)(b - a)$, tức là $\int_a^b f(t)\,dt = f(c)(b - a)$.
+9. Theo Định lý 1, $F(x) = \int_a^x f(t)\,dt$ liên tục trên $[a, b]$ và khả vi trên $(a, b)$ với $F'(x) = f(x)$. Áp dụng định lý Lagrange cho $F$ trên $[a, b]$: tồn tại $c \in (a, b)$ sao cho $F(b) - F(a) = F'(c)(b - a)$, tức là $\int_a^b f(t)\,dt = f(c)(b - a)$.
 {: start="9"}
 
 </details>
@@ -273,7 +273,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Phần 1 (Tồn tại nguyên hàm):** Với $f$ liên tục, $\dfrac{d}{dx}\int_a^x f(t)\,dt = f(x)$. Tích phân với cận trên thay đổi chính là một nguyên hàm của $f$.
-- **Phần 2 (Newton–Leibniz):** Nếu $f$ liên tục trên $[a, b]$ và $G\' = f$, thì $\int_a^b f(x)\,dx = G(b) - G(a)$: biến bài toán tính giới hạn tổng thành một phép trừ tại hai đầu biên.
-- **Đạo hàm tích phân có cận biến thiên:** $\dfrac{d}{dx}\int_{u(x)}^{v(x)}f(t)\,dt = f\bigl(v(x)\bigr)v\'(x) - f\bigl(u(x)\bigr)u\'(x)$.
+- **Phần 2 (Newton–Leibniz):** Nếu $f$ liên tục trên $[a, b]$ và $G' = f$, thì $\int_a^b f(x)\,dx = G(b) - G(a)$: biến bài toán tính giới hạn tổng thành một phép trừ tại hai đầu biên.
+- **Đạo hàm tích phân có cận biến thiên:** $\dfrac{d}{dx}\int_{u(x)}^{v(x)}f(t)\,dt = f\bigl(v(x)\bigr)v'(x) - f\bigl(u(x)\bigr)u'(x)$.
 - **Điều kiện an toàn:** Newton–Leibniz đòi hỏi $f$ phải liên tục trên toàn đoạn $[a, b]$; bỏ qua điểm gián đoạn vô cực sẽ cho kết quả sai hoàn toàn.
 </div>

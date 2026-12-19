@@ -37,7 +37,7 @@ $$\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof (sketch).** When the two gradients are not parallel, the implicit function theorem for systems (lesson 11_03) shows that near $a$ the constraint set is a differentiable curve $r(t)$, $r(0)=a$, with tangent vector $T=r\'(0)\ne0$. As in lesson 12_03, $\nabla f(a)\cdot T=0$, and from $g(r(t))=c_1$, $h(r(t))=c_2$: $\nabla g(a)\cdot T=\nabla h(a)\cdot T=0$. The vectors perpendicular to $T$ in $\mathbb R^3$ form a plane; $\nabla g(a)$ and $\nabla h(a)$ are independent, so they span that plane, and $\nabla f(a)$ lies in it.
+**Proof (sketch).** When the two gradients are not parallel, the implicit function theorem for systems (lesson 11_03) shows that near $a$ the constraint set is a differentiable curve $r(t)$, $r(0)=a$, with tangent vector $T=r'(0)\ne0$. As in lesson 12_03, $\nabla f(a)\cdot T=0$, and from $g(r(t))=c_1$, $h(r(t))=c_2$: $\nabla g(a)\cdot T=\nabla h(a)\cdot T=0$. The vectors perpendicular to $T$ in $\mathbb R^3$ form a plane; $\nabla g(a)$ and $\nabla h(a)$ are independent, so they span that plane, and $\nabla f(a)$ lies in it.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -56,15 +56,15 @@ $$M'(c)=\lambda(c).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** By the chain rule, $M\'(c)=\nabla f(x^*)\cdot\dfrac{dx^*}{dc}=\lambda\,\nabla g(x^*)\cdot\dfrac{dx^*}{dc}$. On the other hand $g(x^*(c))=c$ for all $c$; differentiating gives $\nabla g(x^*)\cdot\dfrac{dx^*}{dc}=1$. So $M\'(c)=\lambda$.
+**Proof.** By the chain rule, $M'(c)=\nabla f(x^*)\cdot\dfrac{dx^*}{dc}=\lambda\,\nabla g(x^*)\cdot\dfrac{dx^*}{dc}$. On the other hand $g(x^*(c))=c$ for all $c$; differentiating gives $\nabla g(x^*)\cdot\dfrac{dx^*}{dc}=1$. So $M'(c)=\lambda$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 2 (Shadow price).** In example 3 of lesson 12_03, $U=\sqrt{xy}$ with budget $2x+3y=B$. The solution $x=B/4$, $y=B/6$ gives $M(B)=B/\sqrt{24}$ and $M\'(B)=1/\sqrt{24}\approx0.204$, exactly the $\lambda$ found there. One extra unit of money raises the maximum utility by about $0.204$: the **marginal utility of income**.
+**Example 2 (Shadow price).** In example 3 of lesson 12_03, $U=\sqrt{xy}$ with budget $2x+3y=B$. The solution $x=B/4$, $y=B/6$ gives $M(B)=B/\sqrt{24}$ and $M'(B)=1/\sqrt{24}\approx0.204$, exactly the $\lambda$ found there. One extra unit of money raises the maximum utility by about $0.204$: the **marginal utility of income**.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 3.** Maximise $xy$ subject to $x+y=c$: $y=\lambda$, $x=\lambda$, so $x=y=c/2$ and $\lambda=c/2$. The optimal value $M(c)=c^2/4$ has $M\'(c)=c/2=\lambda$.
+**Example 3.** Maximise $xy$ subject to $x+y=c$: $y=\lambda$, $x=\lambda$, so $x=y=c/2$ and $\lambda=c/2$. The optimal value $M(c)=c^2/4$ has $M'(c)=c/2=\lambda$.
 </div>
 
 ## Applications
@@ -80,13 +80,13 @@ $$M'(c)=\lambda(c).$$
 **Basic.**
 
 1. Find the minimum of $x^2+y^2+z^2$ subject to $x+y=2$ and $y+z=2$.
-2. Minimise $x^2+y^2$ subject to $x+y=c$. Check that $M\'(c)=\lambda$.
+2. Minimise $x^2+y^2$ subject to $x+y=c$. Check that $M'(c)=\lambda$.
 
 <details markdown="1">
 <summary>Answers</summary>
 
 1. $2x=\lambda$, $2y=\lambda+\mu$, $2z=\mu$ give $y=x+z$; solving, $x=z=2/3$, $y=4/3$, value $8/3$.
-2. $x=y=c/2$, $\lambda=c$, $M=c^2/2$, $M\'=c=\lambda$.
+2. $x=y=c/2$, $\lambda=c$, $M=c^2/2$, $M'=c=\lambda$.
 
 </details>
 

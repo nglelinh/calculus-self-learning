@@ -68,7 +68,7 @@ và cả hai chuỗi mới đều có **cùng bán kính hội tụ $R$**.
 
 $$\lvert n c_n (x-a)^{n-1}\rvert \le \frac{M}{r} n q^{n-1}.$$
 
-Chuỗi $\sum n q^{n-1}$ hội tụ theo tiêu chuẩn tỉ số, nên chuỗi đạo hàm hội tụ tại $x$. Ngược lại, $\lvert c_n(x-a)^n\rvert \le \lvert x-a\rvert \cdot \lvert n c_n(x-a)^{n-1}\rvert$ với $n \ge 1$, nên chuỗi đạo hàm không thể hội tụ ở nơi chuỗi gốc phân kỳ. Lập luận tương tự cho chuỗi tích phân, suy ra bán kính hội tụ vẫn là $R$.
+Chuỗi $\sum n q^{n-1}$ hội tụ theo tiêu chuẩn tỷ số, nên chuỗi đạo hàm hội tụ tại $x$. Ngược lại, $\lvert c_n(x-a)^n\rvert \le \lvert x-a\rvert \cdot \lvert n c_n(x-a)^{n-1}\rvert$ với $n \ge 1$, nên chuỗi đạo hàm không thể hội tụ ở nơi chuỗi gốc phân kỳ. Lập luận tương tự cho chuỗi tích phân, suy ra bán kính hội tụ vẫn là $R$.
 
 *2. Hợp lệ của việc đổi chỗ giới hạn và tổng:* Chuỗi lũy thừa hội tụ đều trên mọi đoạn đóng $[a-r, a+r] \subset (a-R, a+R)$ (bài 08_05), cho phép tích phân từng số hạng. Phần đạo hàm suy ra bằng cách áp dụng định lý cơ bản của giải tích cho chuỗi đạo hàm.
 </div>

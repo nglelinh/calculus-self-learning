@@ -144,7 +144,7 @@ The surface $\rho=a$ is a sphere; $\varphi=\alpha$ is a cone; $\theta=\alpha$ is
 <summary>Hints</summary>
 
 5. One petal on $[0,\tfrac\pi3]$: $\tfrac12\int_0^{\pi/3}\sin^23\theta\,d\theta=\tfrac\pi{12}$; three petals: $\tfrac\pi4$.
-6. $r^2+r\'^2=(1+\cos\theta)^2+\sin^2\theta=2+2\cos\theta=4\cos^2\tfrac\theta2$; $\int_0^{2\pi}2\left\lvert\cos\tfrac\theta2\right\rvert d\theta=8$.
+6. $r^2+r'^2=(1+\cos\theta)^2+\sin^2\theta=2+2\cos\theta=4\cos^2\tfrac\theta2$; $\int_0^{2\pi}2\left\lvert\cos\tfrac\theta2\right\rvert d\theta=8$.
 {: start="5"}
 
 </details>

@@ -23,7 +23,7 @@ excerpt: "Taylor polynomials of degree n, the Lagrange and Peano forms of the re
 
 ## Why this lesson
 
-The linear approximation $f(x)\approx f(a)+f\'(a)(x-a)$ (lesson 02_04) matches the value and the slope at $a$. To do better we also match the curvature, then higher derivatives. The result is a polynomial, something a computer evaluates with additions and multiplications. The key question is: **how wrong is it?** Taylor's formula answers that.
+The linear approximation $f(x)\approx f(a)+f'(a)(x-a)$ (lesson 02_04) matches the value and the slope at $a$. To do better we also match the curvature, then higher derivatives. The result is a polynomial, something a computer evaluates with additions and multiplications. The key question is: **how wrong is it?** Taylor's formula answers that.
 
 ## Taylor polynomials
 
@@ -58,14 +58,14 @@ $$f(x)=T_n(x)+\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}.$$
 
 $$\varphi(t)=f(x)-\sum_{k=0}^n\frac{f^{(k)}(t)}{k!}(x-t)^k,\qquad \psi(t)=(x-t)^{n+1}.$$
 
-Then $\varphi(x)=0$, $\varphi(a)=R_n(x)$, $\psi(x)=0$, $\psi(a)=(x-a)^{n+1}$. When we differentiate $\varphi$ the terms cancel in pairs (a telescoping sum), leaving $\varphi\'(t)=-\dfrac{f^{(n+1)}(t)}{n!}(x-t)^n$. Also $\psi\'(t)=-(n+1)(x-t)^n$. By Cauchy's mean value theorem (lesson 02_05) there is $c$ between $a$ and $x$ with
+Then $\varphi(x)=0$, $\varphi(a)=R_n(x)$, $\psi(x)=0$, $\psi(a)=(x-a)^{n+1}$. When we differentiate $\varphi$ the terms cancel in pairs (a telescoping sum), leaving $\varphi'(t)=-\dfrac{f^{(n+1)}(t)}{n!}(x-t)^n$. Also $\psi'(t)=-(n+1)(x-t)^n$. By Cauchy's mean value theorem (lesson 02_05) there is $c$ between $a$ and $x$ with
 
 $$\frac{\varphi(a)-\varphi(x)}{\psi(a)-\psi(x)}=\frac{\varphi'(c)}{\psi'(c)}=\frac{f^{(n+1)}(c)}{(n+1)!},$$
 
 that is, $R_n(x)=\dfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$.
 </div>
 
-For $n=0$ this is the mean value theorem $f(x)-f(a)=f\'(c)(x-a)$. The practical consequence: if $\vert f^{(n+1)}\vert \le M$ between $a$ and $x$, then
+For $n=0$ this is the mean value theorem $f(x)-f(a)=f'(c)(x-a)$. The practical consequence: if $\vert f^{(n+1)}\vert \le M$ between $a$ and $x$, then
 
 $$|R_n(x)|\le\frac{M}{(n+1)!}|x-a|^{n+1}.$$
 
@@ -78,7 +78,7 @@ $$|R_n(x)|\le\frac{M}{(n+1)!}|x-a|^{n+1}.$$
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 4 (Computing $\sqrt{1.1}$).** For $f(x)=\sqrt{1+x}$: $f\'(0)=\tfrac12$, $f\'\'(0)=-\tfrac14$, so $T_2(x)=1+\tfrac x2-\tfrac{x^2}8$ and $\sqrt{1.1}\approx1.04875$. We have $f\'\'\'(c)=\tfrac38(1+c)^{-5/2}\le\tfrac38$ for $c>0$, so $\vert R_2(0.1)\vert \le\tfrac{3/8}{6}(0.1)^3=6.25\times10^{-5}$. The true value is $1.0488088$, an error of $5.9\times10^{-5}$.
+**Example 4 (Computing $\sqrt{1.1}$).** For $f(x)=\sqrt{1+x}$: $f'(0)=\tfrac12$, $f''(0)=-\tfrac14$, so $T_2(x)=1+\tfrac x2-\tfrac{x^2}8$ and $\sqrt{1.1}\approx1.04875$. We have $f'''(c)=\tfrac38(1+c)^{-5/2}\le\tfrac38$ for $c>0$, so $\vert R_2(0.1)\vert \le\tfrac{3/8}{6}(0.1)^3=6.25\times10^{-5}$. The true value is $1.0488088$, an error of $5.9\times10^{-5}$.
 </div>
 
 ## The Peano remainder and limits
@@ -95,9 +95,9 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 
 ## Applications
 
-**Physics: the small pendulum.** The pendulum equation $\theta\'\'=-\tfrac gL\sin\theta$ has no elementary solution. For small angles, $\sin\theta\approx\theta$ gives simple harmonic motion with period $2\pi\sqrt{L/g}$. The error is $\vert \sin\theta-\theta\vert \le\tfrac{\theta^3}6$: at $\theta=0.2$ rad (about $11.5^\circ$) the relative error is below $0.7\%$.
+**Physics: the small pendulum.** The pendulum equation $\theta''=-\tfrac gL\sin\theta$ has no elementary solution. For small angles, $\sin\theta\approx\theta$ gives simple harmonic motion with period $2\pi\sqrt{L/g}$. The error is $\vert \sin\theta-\theta\vert \le\tfrac{\theta^3}6$: at $\theta=0.2$ rad (about $11.5^\circ$) the relative error is below $0.7\%$.
 
-**Machine learning: the quadratic approximation and Newton's method.** Near a point $w$, a loss satisfies $L(w+h)\approx L(w)+L\'(w)h+\tfrac12L\'\'(w)h^2$. Minimising this quadratic in $h$ gives $h=-\tfrac{L\'(w)}{L\'\'(w)}$: the Newton step (lesson 03_05). Gradient descent uses the first-order approximation and therefore needs a learning rate; Newton also uses the curvature.
+**Machine learning: the quadratic approximation and Newton's method.** Near a point $w$, a loss satisfies $L(w+h)\approx L(w)+L'(w)h+\tfrac12L''(w)h^2$. Minimising this quadratic in $h$ gives $h=-\tfrac{L'(w)}{L''(w)}$: the Newton step (lesson 03_05). Gradient descent uses the first-order approximation and therefore needs a learning rate; Newton also uses the curvature.
 
 ## Exercises
 
@@ -138,7 +138,7 @@ $$\lim_{x\to0}\frac{\sin x-x}{x^3}=\lim_{x\to0}\frac{-\tfrac{x^3}6+o(x^3)}{x^3}=
 <details markdown="1">
 <summary>Hints</summary>
 
-5. Let $g(x)=\cos x-1+\tfrac{x^2}2$. Then $g(0)=0$, $g\'(x)=x-\sin x\ge0$ for $x\ge0$, and $g$ is even.
+5. Let $g(x)=\cos x-1+\tfrac{x^2}2$. Then $g(0)=0$, $g'(x)=x-\sin x\ge0$ for $x\ge0$, and $g$ is even.
 6. $q!\,e$ and $q!\,T_q(1)$ are integers, so $q!\,R_q(1)=q!\tfrac{e^c}{(q+1)!}=\tfrac{e^c}{q+1}$ is an integer. But $0<\tfrac{e^c}{q+1}<\tfrac3{q+1}<1$ for $q\ge2$ (and $e$ is not an integer). Contradiction.
 {: start="5"}
 

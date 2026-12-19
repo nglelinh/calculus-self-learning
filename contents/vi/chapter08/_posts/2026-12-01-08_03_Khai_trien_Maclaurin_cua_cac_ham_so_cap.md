@@ -65,7 +65,7 @@ Hàm này cực kỳ phẳng tại $x = 0$: mọi đạo hàm tại $0$ đều b
 
 $$\lvert R_n(x)\rvert \le \frac{M \lvert x-a\rvert^{n+1}}{(n+1)!}.$$
 
-Với mọi số thực $r = \lvert x-a\rvert$, chuỗi $\sum \frac{r^n}{n!}$ hội tụ (tiêu chuẩn tỉ số, bài 07_03), nên số hạng tổng quát $\frac{r^{n+1}}{(n+1)!} \to 0$ khi $n \to \infty$. Do đó $R_n(x) \to 0$, tức chuỗi Taylor hội tụ về $f(x)$.
+Với mọi số thực $r = \lvert x-a\rvert$, chuỗi $\sum \frac{r^n}{n!}$ hội tụ (tiêu chuẩn tỷ số, bài 07_03), nên số hạng tổng quát $\frac{r^{n+1}}{(n+1)!} \to 0$ khi $n \to \infty$. Do đó $R_n(x) \to 0$, tức chuỗi Taylor hội tụ về $f(x)$.
 </div>
 
 Áp dụng định lý này (và phép tích phân chuỗi ở bài 08_04), ta thu được **5 khai triển Maclaurin chuẩn mực**:
@@ -90,7 +90,7 @@ với hệ số nhị thức tổng quát $\binom{\alpha}{n} = \dfrac{\alpha(\al
 - Với $e^x$: trên mọi đoạn $[-r, r]$, mọi đạo hàm đều là $e^t \le e^r$, bị chặn đều nên Định lý 1 cho hội tụ về $e^x$ trên toàn $\mathbb{R}$.
 - Với $\sin x$ và $\cos x$: mọi đạo hàm đều là $\pm\sin t$ hoặc $\pm\cos t$, luôn bị chặn bởi $M = 1$ trên toàn $\mathbb{R}$.
 - Với $\ln(1+x)$: đạo hàm $f^{(n)}(0) = (-1)^{n+1}(n-1)!$ cho các hệ số; chứng minh hội tụ về đúng $\ln(1+x)$ trên $(-1, 1]$ dễ nhất là tích phân chuỗi hình học (bài 08_04).
-- Với $(1+x)^\alpha$: $f^{(n)}(0) = \alpha(\alpha-1)\cdots(\alpha-n+1)$; tỉ số $\frac{\alpha-n}{n+1} \to -1$ nên $R = 1$ (khi $\alpha \notin \mathbb{N}$). Khi $\alpha \in \mathbb{N}$, chuỗi dừng lại ở bậc $\alpha$ và trở thành nhị thức Newton quen thuộc.
+- Với $(1+x)^\alpha$: $f^{(n)}(0) = \alpha(\alpha-1)\cdots(\alpha-n+1)$; tỷ số $\frac{\alpha-n}{n+1} \to -1$ nên $R = 1$ (khi $\alpha \notin \mathbb{N}$). Khi $\alpha \in \mathbb{N}$, chuỗi dừng lại ở bậc $\alpha$ và trở thành nhị thức Newton quen thuộc.
 
 {% include interactive-frame.html path="interactives/chapter08/taylor-polynomial.html" title="Đa thức Maclaurin của các hàm sơ cấp" description="Để a = 0, tăng bậc n và so sánh sin x, eˣ với ln(1 + x), arctan x." height="720px" %}
 

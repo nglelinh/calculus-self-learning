@@ -31,10 +31,10 @@ Newton's law $\mathbf F=m\mathbf a$ is a vector equation. To understand why a ca
 *Acceleration splits into tangential along $\mathbf{T}$ (speed change) and normal along $\mathbf{N}$ (bending, $a_N = \kappa v^2$).*
 
 <div class="textbook-definition" markdown="1">
-**Definition.** For a position $\mathbf r(t)$: the **velocity** is $\mathbf v=\mathbf r\'(t)$, the **speed** is $\lVert\mathbf v\rVert=\tfrac{ds}{dt}$, the **acceleration** is $\mathbf a=\mathbf r\'\'(t)$. When $\mathbf v\ne\mathbf 0$: the **unit tangent vector** is $\mathbf T=\tfrac{\mathbf v}{\lVert\mathbf v\rVert}$; the **unit normal vector** is $\mathbf N=\tfrac{\mathbf T\'}{\lVert\mathbf T\'\rVert}$ (when $\mathbf T\'\ne\mathbf 0$).
+**Definition.** For a position $\mathbf r(t)$: the **velocity** is $\mathbf v=\mathbf r'(t)$, the **speed** is $\lVert\mathbf v\rVert=\tfrac{ds}{dt}$, the **acceleration** is $\mathbf a=\mathbf r''(t)$. When $\mathbf v\ne\mathbf 0$: the **unit tangent vector** is $\mathbf T=\tfrac{\mathbf v}{\lVert\mathbf v\rVert}$; the **unit normal vector** is $\mathbf N=\tfrac{\mathbf T'}{\lVert\mathbf T'\rVert}$ (when $\mathbf T'\ne\mathbf 0$).
 </div>
 
-Since $\lVert\mathbf T\rVert=1$, $\mathbf T\'\perp\mathbf T$ (exercise 6 of lesson 09_03): $\mathbf N$ points to the side the curve is bending toward.
+Since $\lVert\mathbf T\rVert=1$, $\mathbf T'\perp\mathbf T$ (exercise 6 of lesson 09_03): $\mathbf N$ points to the side the curve is bending toward.
 
 ## Curvature
 
@@ -51,15 +51,15 @@ Hence $a_T=\dfrac{d\lVert\mathbf v\rVert}{dt}=\dfrac{\mathbf v\cdot\mathbf a}{\l
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** Write $\mathbf v=\lVert\mathbf v\rVert\mathbf T$ and differentiate: $\mathbf a=\tfrac{d\lVert\mathbf v\rVert}{dt}\mathbf T+\lVert\mathbf v\rVert\mathbf T\'$. By the chain rule $\mathbf T\'=\tfrac{d\mathbf T}{ds}\tfrac{ds}{dt}$, and $\tfrac{d\mathbf T}{ds}=\kappa\mathbf N$ (same direction as $\mathbf T\'$, length $\kappa$). So $\mathbf T\'=\kappa\lVert\mathbf v\rVert\mathbf N$, which gives the first formula.
+**Proof.** Write $\mathbf v=\lVert\mathbf v\rVert\mathbf T$ and differentiate: $\mathbf a=\tfrac{d\lVert\mathbf v\rVert}{dt}\mathbf T+\lVert\mathbf v\rVert\mathbf T'$. By the chain rule $\mathbf T'=\tfrac{d\mathbf T}{ds}\tfrac{ds}{dt}$, and $\tfrac{d\mathbf T}{ds}=\kappa\mathbf N$ (same direction as $\mathbf T'$, length $\kappa$). So $\mathbf T'=\kappa\lVert\mathbf v\rVert\mathbf N$, which gives the first formula.
 
 Take the cross product with $\mathbf v=\lVert\mathbf v\rVert\mathbf T$: $\mathbf v\times\mathbf a=\kappa\lVert\mathbf v\rVert^3\,\mathbf T\times\mathbf N$ (since $\mathbf T\times\mathbf T=\mathbf 0$). As $\mathbf T\perp\mathbf N$ are unit vectors, $\lVert\mathbf T\times\mathbf N\rVert=1$. Hence $\kappa=\tfrac{\lVert\mathbf v\times\mathbf a\rVert}{\lVert\mathbf v\rVert^3}$. The formula for $a_T$ follows from $\mathbf v\cdot\mathbf a=\lVert\mathbf v\rVert a_T$.
 </div>
 
-For a plane graph $y=f(x)$ (parametrised as $(t,f(t),0)$), the formula gives $\kappa=\dfrac{\vert f\'\'(x)\vert }{\left(1+f\'(x)^2\right)^{3/2}}$.
+For a plane graph $y=f(x)$ (parametrised as $(t,f(t),0)$), the formula gives $\kappa=\dfrac{\vert f''(x)\vert }{\left(1+f'(x)^2\right)^{3/2}}$.
 
 <div class="textbook-example" markdown="1">
-**Example 1.** A circle of radius $R$, $\mathbf r=(R\cos t,R\sin t,0)$: $\lVert\mathbf r\'\rVert=R$, $\lVert\mathbf r\'\times\mathbf r\'\'\rVert=R^2$, so $\kappa=\tfrac1R$: small circles bend a lot. The helix $(\cos t,\sin t,t)$: $\mathbf r\'\times\mathbf r\'\'=(\sin t,-\cos t,1)$ of length $\sqrt2$, so $\kappa=\tfrac{\sqrt2}{2\sqrt2}=\tfrac12$.
+**Example 1.** A circle of radius $R$, $\mathbf r=(R\cos t,R\sin t,0)$: $\lVert\mathbf r'\rVert=R$, $\lVert\mathbf r'\times\mathbf r''\rVert=R^2$, so $\kappa=\tfrac1R$: small circles bend a lot. The helix $(\cos t,\sin t,t)$: $\mathbf r'\times\mathbf r''=(\sin t,-\cos t,1)$ of length $\sqrt2$, so $\kappa=\tfrac{\sqrt2}{2\sqrt2}=\tfrac12$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -95,7 +95,7 @@ It lands at $t=\tfrac{2v_0\sin\alpha}g$, with range $\tfrac{v_0^2\sin2\alpha}g$,
 <summary>Answers</summary>
 
 1. $\mathbf v=(1,2,3)$, speed $\sqrt{14}$, $\mathbf a=(0,2,6)$.
-2. At $\tfrac\pi2$: $f\'=0$, $\vert f\'\'\vert =1$, $\kappa=1$. At 0: $f\'\'=0$, $\kappa=0$ (an inflection point).
+2. At $\tfrac\pi2$: $f'=0$, $\vert f''\vert =1$, $\kappa=1$. At 0: $f''=0$, $\kappa=0$ (an inflection point).
 
 </details>
 
@@ -163,8 +163,8 @@ Ten 3D Geometry, Curves, and Space Motion problems from Demidovich (Ch. 3, Sec. 
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\mathbf v=\mathbf r\'$, $\mathbf a=\mathbf r\'\'$, $\mathbf T=\tfrac{\mathbf v}{\lVert\mathbf v\rVert}$, $\mathbf N=\tfrac{\mathbf T\'}{\lVert\mathbf T\'\rVert}$.
-- Curvature $\kappa=\tfrac{\lVert\mathbf r\'\times\mathbf r\'\'\rVert}{\lVert\mathbf r\'\rVert^3}$; a circle of radius $R$ has $\kappa=\tfrac1R$.
+- $\mathbf v=\mathbf r'$, $\mathbf a=\mathbf r''$, $\mathbf T=\tfrac{\mathbf v}{\lVert\mathbf v\rVert}$, $\mathbf N=\tfrac{\mathbf T'}{\lVert\mathbf T'\rVert}$.
+- Curvature $\kappa=\tfrac{\lVert\mathbf r'\times\mathbf r''\rVert}{\lVert\mathbf r'\rVert^3}$; a circle of radius $R$ has $\kappa=\tfrac1R$.
 - $\mathbf a=a_T\mathbf T+a_N\mathbf N$ with $a_T=\tfrac{\mathbf v\cdot\mathbf a}{\lVert\mathbf v\rVert}$, $a_N=\kappa\lVert\mathbf v\rVert^2$.
 - Applications: projectiles, satellites $v=\sqrt{GM/r}$, the design of bends.
 </div>

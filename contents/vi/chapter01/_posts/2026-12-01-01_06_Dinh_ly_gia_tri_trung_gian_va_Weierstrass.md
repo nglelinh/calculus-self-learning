@@ -61,7 +61,7 @@ Vậy $f(c)=y$.
 </div>
 
 **Bản chất toán học ("Tại sao phải dùng $\sup S$?"):**
-Chứng minh trên dựa vào **tiên đề đầy đủ của số thực $\mathbb{R}$**: mọi tập khác rỗng bị chặn trên đều có cận trên đúng $\sup S$. Nếu ta chỉ làm việc trên tập số hữu tỉ $\mathbb{Q}$, định lý này sẽ **sụp đổ**! Chẳng hạn hàm $f(x) = x^2 - 2$ liên tục trên $\mathbb{Q}$, có $f(1) = -1 < 0$ và $f(2) = 2 > 0$, nhưng không có bất kỳ số hữu tỉ $c \in \mathbb{Q}$ nào thoả mãn $f(c) = 0$ (vì $\sqrt{2} \notin \mathbb{Q}$). Tính đầy đủ của $\mathbb{R}$ chính là thứ "lấp kín" mọi kẽ hở trên trục số để đường cong liên tục không thể lọt qua.
+Chứng minh trên dựa vào **tiên đề đầy đủ của số thực $\mathbb{R}$**: mọi tập khác rỗng bị chặn trên đều có cận trên đúng $\sup S$. Nếu ta chỉ làm việc trên tập số hữu tỷ $\mathbb{Q}$, định lý này sẽ **sụp đổ**! Chẳng hạn hàm $f(x) = x^2 - 2$ liên tục trên $\mathbb{Q}$, có $f(1) = -1 < 0$ và $f(2) = 2 > 0$, nhưng không có bất kỳ số hữu tỷ $c \in \mathbb{Q}$ nào thoả mãn $f(c) = 0$ (vì $\sqrt{2} \notin \mathbb{Q}$). Tính đầy đủ của $\mathbb{R}$ chính là thứ "lấp kín" mọi kẽ hở trên trục số để đường cong liên tục không thể lọt qua.
 
 <div class="textbook-theorem" markdown="1">
 **Hệ quả 1 (Bolzano).** Nếu $f$ liên tục trên $[a,b]$ và $f(a)f(b)<0$ thì phương trình $f(x)=0$ có nghiệm trong $(a,b)$.

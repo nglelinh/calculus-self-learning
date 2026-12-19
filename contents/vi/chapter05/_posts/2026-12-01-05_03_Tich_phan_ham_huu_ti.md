@@ -15,7 +15,7 @@ excerpt: "Chia đa thức, phân tích phân thức thành các phân thức đ�
 **Mục tiêu.** Sau bài này bạn có thể:
 
 - giải thích được bản chất của phân tích phân thức đơn giản như phép "quy đồng mẫu số đọc ngược";
-- đưa phân thức hữu tỉ về dạng thực sự (bậc tử nhỏ hơn bậc mẫu) bằng phép chia đa thức;
+- đưa phân thức hữu tỷ về dạng thực sự (bậc tử nhỏ hơn bậc mẫu) bằng phép chia đa thức;
 - phân tích phân thức thành tổng các phân thức đơn giản (nghiệm đơn, nghiệm bội, bậc hai vô nghiệm) và tìm hệ số nhanh;
 - tích phân mọi phân thức đơn giản và giải phương trình logistic.
 
@@ -33,7 +33,7 @@ $$\int \frac{M\,dP}{P(M-P)} = \int k\,dt.$$
 
 Đổi biến $u = P(M-P)$ không khử được tử số vì $du = (M - 2P)\,dP$, còn tích phân từng phần chỉ làm phân thức phức tạp thêm. Làm sao tính được nguyên hàm của phân thức có mẫu là tích $P(M-P)$?
 
-Tình huống này gặp rất thường xuyên trong phương trình vi phân, biến đổi Laplace của mạch điện, và cả sau khi đổi biến lượng giác/vô tỉ (bài 05_04). Điểm đặc biệt là **mọi hàm hữu tỉ $\dfrac{P(x)}{Q(x)}$ đều có nguyên hàm sơ cấp** nhờ một quy trình đại số cố định.
+Tình huống này gặp rất thường xuyên trong phương trình vi phân, biến đổi Laplace của mạch điện, và cả sau khi đổi biến lượng giác/vô tỷ (bài 05_04). Điểm đặc biệt là **mọi hàm hữu tỷ $\dfrac{P(x)}{Q(x)}$ đều có nguyên hàm sơ cấp** nhờ một quy trình đại số cố định.
 
 ## 2. Trực giác đại số: Quy đồng mẫu số đọc ngược
 
@@ -87,7 +87,7 @@ Hãy trả lời $3$ câu hỏi khám phá sau:
 ## 4. Định nghĩa và Định lý chuẩn xác
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Phân thức thực sự và phép chia đa thức).** Phân thức hữu tỉ $\dfrac{P(x)}{Q(x)}$ gọi là **thực sự** nếu $\deg P < \deg Q$. Nếu $\deg P \ge \deg Q$, ta luôn chia được đa thức:
+**Định nghĩa 1 (Phân thức thực sự và phép chia đa thức).** Phân thức hữu tỷ $\dfrac{P(x)}{Q(x)}$ gọi là **thực sự** nếu $\deg P < \deg Q$. Nếu $\deg P \ge \deg Q$, ta luôn chia được đa thức:
 
 $$\frac{P(x)}{Q(x)} = S(x) + \frac{R(x)}{Q(x)}, \qquad \text{với } \deg R < \deg Q.$$
 
@@ -110,7 +110,7 @@ Khi đó $\dfrac{R(x)}{Q(x)}$ bằng tổng tất cả các số hạng trên v�
 **Tại sao phân tích luôn tồn tại duy nhất và luôn tích phân được?**
 Về mặt đại số tuyến tính, không gian các đa thức $R(x)$ có bậc nhỏ hơn $n = \deg Q$ là một không gian vector $n$ chiều. Các tử số sau khi quy đồng của $n$ phân thức đơn giản tạo thành $n$ đa thức độc lập tuyến tính (do tính nguyên tố cùng nhau giữa các nhân tử khác nhau của $Q$), nên chúng lập thành một **cơ sở** cho không gian $n$ chiều đó. Vì vậy, mọi $R(x)$ bậc $< n$ đều biểu diễn được một cách **duy nhất**!
 
-Về mặt giải tích, quy trình $4$ bước sau đảm bảo tích phân được mọi hàm hữu tỉ:
+Về mặt giải tích, quy trình $4$ bước sau đảm bảo tích phân được mọi hàm hữu tỷ:
 1. Nếu $\deg P\ge\deg Q$, chia đa thức: $\dfrac{P}{Q}=S(x)+\dfrac{R(x)}{Q(x)}$ với $\deg R<\deg Q$.
 2. Phân tích mẫu $Q(x)$ thành tích các nhân tử bậc nhất và bậc hai vô nghiệm trên $\mathbb{R}$.
 3. Viết $\dfrac{R}{Q}$ thành tổng các phân thức đơn giản (Định lý 1), quy đồng và tìm hệ số (bằng cách thay nghiệm của mẫu — *phương pháp che tay Heaviside* — rồi đồng nhất hệ số các lũy thừa của $x$).
@@ -175,7 +175,7 @@ Trong **học máy**, khi đặt $M=1$, $A=1$, $k=1$, nghiệm trên chính là 
 
 ### Nhóm B – Kỹ thuật và Điều khiển
 
-**Biến đổi Laplace ngược.** Trong phân tích mạch điện RLC và hệ thống điều khiển tự động, đáp ứng của hệ trong miền tần số $s$ thường là một phân thức hữu tỉ, ví dụ $Y(s)=\dfrac{1}{(s+1)(s+2)}$. Phân tích phân thức cho:
+**Biến đổi Laplace ngược.** Trong phân tích mạch điện RLC và hệ thống điều khiển tự động, đáp ứng của hệ trong miền tần số $s$ thường là một phân thức hữu tỷ, ví dụ $Y(s)=\dfrac{1}{(s+1)(s+2)}$. Phân tích phân thức cho:
 
 $$Y(s) = \frac{1}{s+1}-\frac{1}{s+2}.$$
 

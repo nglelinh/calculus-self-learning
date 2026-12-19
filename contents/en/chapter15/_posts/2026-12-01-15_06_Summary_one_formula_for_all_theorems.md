@@ -63,13 +63,13 @@ Ten Surface Integrals, Stokes' Theorem, and Divergence Theorem problems from Dem
 
 | Theorem | Region $\Omega$ | Boundary $\partial\Omega$ | Formula |
 |---|---|---|---|
-| Newton–Leibniz (lesson 04_03) | interval $[a,b]$ | two points $a$, $b$ | $\int_a^bf\'\,dx=f(b)-f(a)$ |
+| Newton–Leibniz (lesson 04_03) | interval $[a,b]$ | two points $a$, $b$ | $\int_a^bf'\,dx=f(b)-f(a)$ |
 | Line integral of a gradient (lesson 14_04) | curve $C$ | two endpoints $A$, $B$ | $\int_C\nabla f\cdot dr=f(B)-f(A)$ |
 | Green (lesson 14_05) | plane region $D$ | closed curve | $\oint P\,dx+Q\,dy=\iint(Q_x-P_y)\,dA$ |
 | Stokes (lesson 15_04) | surface $S$ | closed curve | $\oint F\cdot dr=\iint\operatorname{curl}F\cdot n\,dS$ |
 | Gauss (lesson 15_05) | solid $E$ | closed surface | $\iint F\cdot n\,dS=\iiint\operatorname{div}F\,dV$ |
 
-In each row, the left side is an integral over the (oriented) boundary and the right side is an integral of a "derivative" ($f\'$, $\nabla$, curl, div) over the region. Every proof has the same idea: cut the region into small cells, apply the fundamental theorem of calculus on each cell, and the shared faces cancel.
+In each row, the left side is an integral over the (oriented) boundary and the right side is an integral of a "derivative" ($f'$, $\nabla$, curl, div) over the region. Every proof has the same idea: cut the region into small cells, apply the fundamental theorem of calculus on each cell, and the shared faces cancel.
 
 ## Differential forms and the general formula
 

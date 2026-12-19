@@ -107,7 +107,7 @@ $$\frac{f(b) - f(a)}{g(b) - g(a)} = \frac{f'(c)}{g'(c)}.$$
 Chuỗi bốn định lý tạo thành một bậc thang suy diễn chặt chẽ: **Weierstrass (01_06) + Fermat $\implies$ Rolle $\implies$ Lagrange & Cauchy**.
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh Định lý 1 (Fermat).** Giả sử $f$ đạt cực đại địa phương tại $c$: $f(c+h) \le f(c)$ với $\lvert h\rvert$ đủ nhỏ. Với $h > 0$, $\dfrac{f(c+h) - f(c)}{h} \le 0$, nên $f'(c) = f'_+(c) \le 0$. Với $h < 0$, tỉ số sai phân $\ge 0$, nên $f'(c) = f'_-(c) \ge 0$. Kết hợp lại được $f'(c) = 0$. Trường hợp cực tiểu làm tương tự.
+**Chứng minh Định lý 1 (Fermat).** Giả sử $f$ đạt cực đại địa phương tại $c$: $f(c+h) \le f(c)$ với $\lvert h\rvert$ đủ nhỏ. Với $h > 0$, $\dfrac{f(c+h) - f(c)}{h} \le 0$, nên $f'(c) = f'_+(c) \le 0$. Với $h < 0$, tỷ số sai phân $\ge 0$, nên $f'(c) = f'_-(c) \ge 0$. Kết hợp lại được $f'(c) = 0$. Trường hợp cực tiểu làm tương tự.
 </div>
 
 <div class="textbook-proof" markdown="1">
@@ -225,7 +225,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. **Không mâu thuẫn:** $f(x) = \dfrac{1}{x}$ không liên tục (và không xác định) tại $x = 0 \in [-1, 1]$, nên vi phạm giả thiết của Định lý Lagrange.
-8. Vì Lagrange cho $f$ và cho $g$ nói chung tạo ra **hai điểm khác nhau** $c_1 \ne c_2$, nên $\dfrac{f'(c_1)}{g'(c_2)}$ không phải là tỉ số tại *cùng một điểm* $c$ như Định lý Cauchy đảm bảo. (Ví dụ trên $[0, 1]$ với $f(x) = x^2$, $g(x) = x^3$, $c_1 = \tfrac{1}{2}$ và $c_2 = \tfrac{1}{\sqrt{3}}$.)
+8. Vì Lagrange cho $f$ và cho $g$ nói chung tạo ra **hai điểm khác nhau** $c_1 \ne c_2$, nên $\dfrac{f'(c_1)}{g'(c_2)}$ không phải là tỷ số tại *cùng một điểm* $c$ như Định lý Cauchy đảm bảo. (Ví dụ trên $[0, 1]$ với $f(x) = x^2$, $g(x) = x^3$, $c_1 = \tfrac{1}{2}$ và $c_2 = \tfrac{1}{\sqrt{3}}$.)
 {: start="7"}
 
 </details>

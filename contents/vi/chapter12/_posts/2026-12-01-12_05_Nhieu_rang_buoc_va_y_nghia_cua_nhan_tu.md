@@ -15,7 +15,7 @@ excerpt: "Điều kiện Lagrange với hai ràng buộc, chứng minh định l
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
 - giải thích điều kiện Lagrange $\nabla f=\lambda\nabla g+\mu\nabla h$ khi có hai ràng buộc;
-- phát biểu và chứng minh **định lý bao** $M\'(c)=\lambda(c)$ giải thích bản chất của nhân tử $\lambda$;
+- phát biểu và chứng minh **định lý bao** $M'(c)=\lambda(c)$ giải thích bản chất của nhân tử $\lambda$;
 - diễn giải $\lambda$ là **giá bóng** trong kinh tế và **lực liên kết** trong cơ học;
 - nhận biết sự chuyển tiếp từ ràng buộc đẳng thức sang bất đẳng thức (điều kiện KKT).
 
@@ -43,7 +43,7 @@ $$\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh (phác thảo).** Khi $\nabla g(a), \nabla h(a)$ không cùng phương, định lý hàm ẩn cho hệ (bài 11_03) bảo đảm gần $a$ tập ràng buộc là đường cong khả vi $r(t)$, $r(0)=a$, $T=r\'(0)\ne 0$. Như bài 12_03, $\nabla f(a)\cdot T=0$ và $\nabla g(a)\cdot T=\nabla h(a)\cdot T=0$. Trong $\mathbb R^3$, không gian trực giao với $T$ có số chiều $2$, được sinh bởi hai vector độc lập $\nabla g(a)$ và $\nabla h(a)$, suy ra $\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a)$.
+**Chứng minh (phác thảo).** Khi $\nabla g(a), \nabla h(a)$ không cùng phương, định lý hàm ẩn cho hệ (bài 11_03) bảo đảm gần $a$ tập ràng buộc là đường cong khả vi $r(t)$, $r(0)=a$, $T=r'(0)\ne 0$. Như bài 12_03, $\nabla f(a)\cdot T=0$ và $\nabla g(a)\cdot T=\nabla h(a)\cdot T=0$. Trong $\mathbb R^3$, không gian trực giao với $T$ có số chiều $2$, được sinh bởi hai vector độc lập $\nabla g(a)$ và $\nabla h(a)$, suy ra $\nabla f(a)=\lambda\nabla g(a)+\mu\nabla h(a)$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -70,15 +70,15 @@ $$M'(c)=\lambda(c).$$
 
 $$M'(c)=\nabla f(x^*(c))\cdot\frac{dx^*}{dc}=\lambda(c)\,\nabla g(x^*(c))\cdot\frac{dx^*}{dc}.$$
 
-Mặt khác, $g(x^*(c))=c$ đúng với mọi $c$; lấy đạo hàm hai vế theo $c$ cho $\nabla g(x^*(c))\cdot\dfrac{dx^*}{dc}=1$. Vậy $M\'(c)=\lambda(c)$.
+Mặt khác, $g(x^*(c))=c$ đúng với mọi $c$; lấy đạo hàm hai vế theo $c$ cho $\nabla g(x^*(c))\cdot\dfrac{dx^*}{dc}=1$. Vậy $M'(c)=\lambda(c)$.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Kiểm chứng trực tiếp Định lý bao).** Trong Ví dụ 3 bài 12_03, tối đa $U=\sqrt{xy}$ với ngân sách $2x+3y=B$. Giải ra $x=B/4, y=B/6$, nên giá trị tối ưu là $M(B)=B/\sqrt{24}$. Đạo hàm cho $M\'(B)=1/\sqrt{24}\approx 0.204$ — **trùng khớp tuyệt đối** với $\lambda \approx 0.204$ đã tìm được!
+**Ví dụ 2 (Kiểm chứng trực tiếp Định lý bao).** Trong Ví dụ 3 bài 12_03, tối đa $U=\sqrt{xy}$ với ngân sách $2x+3y=B$. Giải ra $x=B/4, y=B/6$, nên giá trị tối ưu là $M(B)=B/\sqrt{24}$. Đạo hàm cho $M'(B)=1/\sqrt{24}\approx 0.204$ — **trùng khớp tuyệt đối** với $\lambda \approx 0.204$ đã tìm được!
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3.** Tối đa $xy$ với $x+y=c$: $y=\lambda, x=\lambda \implies x=y=c/2$, $\lambda=c/2$. Giá trị tối ưu $M(c)=c^2/4$ có $M\'(c)=c/2=\lambda$.
+**Ví dụ 3.** Tối đa $xy$ với $x+y=c$: $y=\lambda, x=\lambda \implies x=y=c/2$, $\lambda=c/2$. Giá trị tối ưu $M(c)=c^2/4$ có $M'(c)=c/2=\lambda$.
 </div>
 
 ## 4. Ứng dụng: Kinh tế, Cơ học và Tối ưu KKT
@@ -98,13 +98,13 @@ Mặt khác, $g(x^*(c))=c$ đúng với mọi $c$; lấy đạo hàm hai vế th
 **Tầng 1 – Tính toán (Computational).**
 
 1. Tìm giá trị nhỏ nhất của $x^2+y^2+z^2$ với hai ràng buộc $x+y=2$, $y+z=2$.
-2. Tối thiểu $x^2+y^2$ với $x+y=c$. Kiểm tra trực tiếp $M\'(c)=\lambda$.
+2. Tối thiểu $x^2+y^2$ với $x+y=c$. Kiểm tra trực tiếp $M'(c)=\lambda$.
 
 <details markdown="1">
 <summary>Đáp án Tầng 1</summary>
 
 1. $2x=\lambda$, $2y=\lambda+\mu$, $2z=\mu \implies y=x+z$; giải được $x=z=2/3, y=4/3$, GTNN $8/3$.
-2. $x=y=c/2, \lambda=c, M(c)=c^2/2, M\'(c)=c=\lambda$.
+2. $x=y=c/2, \lambda=c, M(c)=c^2/2, M'(c)=c=\lambda$.
 
 </details>
 
@@ -146,7 +146,7 @@ Mặt khác, $g(x^*(c))=c$ đúng với mọi $c$; lấy đạo hàm hai vế th
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Khi tối thiểu hóa $f$ với $g \le c$, nới rộng $c$ chỉ có thể làm giá trị nhỏ nhất $M(c)$ **giảm hoặc giữ nguyên** ($M\'(c) \le 0$), nên trong $\nabla f = \lambda \nabla g$ ta có $\lambda \le 0$ (tức $\nabla f = -\mu \nabla g$ với $\mu \ge 0$).
+7. Khi tối thiểu hóa $f$ với $g \le c$, nới rộng $c$ chỉ có thể làm giá trị nhỏ nhất $M(c)$ **giảm hoặc giữ nguyên** ($M'(c) \le 0$), nên trong $\nabla f = \lambda \nabla g$ ta có $\lambda \le 0$ (tức $\nabla f = -\mu \nabla g$ với $\mu \ge 0$).
 {: start="7"}
 
 </details>
@@ -212,6 +212,6 @@ Tuyển chọn $10$ bài tập Cực trị tự do và Cực trị có điều k
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Hai ràng buộc:** $\nabla f=\lambda\nabla g+\mu\nabla h$ khi $\nabla g, \nabla h$ không cùng phương.
-- **Định lý bao:** $M\'(c)=\lambda(c)$ — nhân tử Lagrange đo tốc độ thay đổi của giá trị tối ưu khi nới ràng buộc.
+- **Định lý bao:** $M'(c)=\lambda(c)$ — nhân tử Lagrange đo tốc độ thay đổi của giá trị tối ưu khi nới ràng buộc.
 - **Ý nghĩa thực tế:** giá bóng (kinh tế), phản lực liên kết (cơ học), và điều kiện KKT cho ràng buộc bất đẳng thức.
 </div>

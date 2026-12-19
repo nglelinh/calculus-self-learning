@@ -34,7 +34,7 @@ Từ Chương 4 đến Chương 15, ta đã gặp năm định lý lớn: Newton
 
 | Định lý | Miền $\Omega$ | Biên $\partial\Omega$ | Công thức |
 |---|---|---|---|
-| Newton–Leibniz (bài 04_03) | đoạn $[a,b]$ | hai điểm $a$, $b$ | $\int_a^b f\'\,dx=f(b)-f(a)$ |
+| Newton–Leibniz (bài 04_03) | đoạn $[a,b]$ | hai điểm $a$, $b$ | $\int_a^b f'\,dx=f(b)-f(a)$ |
 | Tích phân đường của gradient (bài 14_04) | đường cong $C$ | hai đầu $A$, $B$ | $\int_C\nabla f\cdot dr=f(B)-f(A)$ |
 | Green (bài 14_05) | miền phẳng $D$ | đường cong kín | $\oint P\,dx+Q\,dy=\iint(Q_x-P_y)\,dA$ |
 | Stokes (bài 15_04) | mặt $S$ | đường cong kín | $\oint F\cdot dr=\iint\operatorname{curl}F\cdot n\,dS$ |

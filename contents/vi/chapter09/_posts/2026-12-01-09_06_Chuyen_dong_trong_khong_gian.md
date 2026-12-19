@@ -238,12 +238,12 @@ Tuyển chọn $10$ bài tập Hình học giải tích không gian và Đườn
 
 1. Cho $\vec{a} = (1, -2, 2)$ và $\vec{b} = (2, 1, -2)$. Tính $\vec{a}\cdot\vec{b}$ và $\vec{a}\times\vec{b}$.
 2. Viết phương trình mặt phẳng qua $M(1, 2, 3)$ và vuông góc với $\vec{n} = (2, -1, 4)$.
-3. Tìm khoảng cách từ gốc toạ độ $O$ tới mặt phẳng $2x - 2y + z - 9 = 0$.
+3. Tìm khoảng cách từ gốc tọa độ $O$ tới mặt phẳng $2x - 2y + z - 9 = 0$.
 4. Tìm vector tiếp tuyến đơn vị $\vec{T}(t)$ của đường xoắn ốc $\vec{r}(t) = (a\cos t, a\sin t, bt)$.
 5. Tính độ dài một vòng của đường xoắn ốc $\vec{r}(t) = (3\cos t, 3\sin t, 4t)$ ($0 \le t \le 2\pi$).
 6. Tính độ cong $\kappa$ của đường tròn bán kính $R$: $\vec{r}(t) = (R\cos t, R\sin t, 0)$.
 7. Tính độ cong của parabol $y = x^2$ tại đỉnh $(0, 0)$.
-8. Chuyển phương trình mặt trụ $x^2 + y^2 = 4$ sang toạ độ trụ $(r, \theta, z)$ và mặt cầu $x^2 + y^2 + z^2 = 9$ sang toạ độ cầu $(\rho, \varphi, \theta)$.
+8. Chuyển phương trình mặt trụ $x^2 + y^2 = 4$ sang tọa độ trụ $(r, \theta, z)$ và mặt cầu $x^2 + y^2 + z^2 = 9$ sang tọa độ cầu $(\rho, \varphi, \theta)$.
 9. Nhận dạng mặt bậc hai $x^2 + 4y^2 - z^2 = 1$.
 10. Cho vật chuyển động với $\vec{r}(t) = (\cos 2t, \sin 2t, 3t)$. Tìm gia tốc $\vec{a}(t)$ và kiểm tra $\vec{v}\cdot\vec{a}$.
 

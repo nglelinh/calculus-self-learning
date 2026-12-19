@@ -17,20 +17,20 @@ excerpt: "Tiêu chuẩn Leibniz với chứng minh và ước lượng sai số;
 - giải thích trực giác "con lắc thu hẹp" của chuỗi đan dấu trên trục số;
 - phát biểu, chứng minh tiêu chuẩn Leibniz và ước lượng ngay sai số cắt cụt $\lvert S - S_N\rvert \le b_{N+1}$;
 - phân biệt rạch ròi hai cơ chế hội tụ: **hội tụ tuyệt đối** và **bán hội tụ** (hội tụ có điều kiện);
-- chứng minh hội tụ tuyệt đối kéo theo hội tụ và áp dụng tiêu chuẩn tỉ số/căn cho chuỗi có dấu bất kỳ.
+- chứng minh hội tụ tuyệt đối kéo theo hội tụ và áp dụng tiêu chuẩn tỷ số/căn cho chuỗi có dấu bất kỳ.
 
 </div>
 
 ## 1. Bài toán mở đầu: Phép bù trừ dấu có cứu được chuỗi phân kỳ?
 
-Ở bài 07_02, ta đã biết chuỗi điều hoà $1+\tfrac{1}{2}+\tfrac{1}{3}+\cdots$ phân kỳ ra vô cùng. Nhưng hãy tưởng tượng một bài toán vật lý thực tế: trên một đường thẳng dài vô tận có một hàng ion dương và âm xếp xen kẽ cách đều nhau khoảng $d$. Thế năng tĩnh điện tác dụng lên một ion gốc tỷ lệ với tổng:
+Ở bài 07_02, ta đã biết chuỗi điều hòa $1+\tfrac{1}{2}+\tfrac{1}{3}+\cdots$ phân kỳ ra vô cùng. Nhưng hãy tưởng tượng một bài toán vật lý thực tế: trên một đường thẳng dài vô tận có một hàng ion dương và âm xếp xen kẽ cách đều nhau khoảng $d$. Thế năng tĩnh điện tác dụng lên một ion gốc tỷ lệ với tổng:
 
 $$1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \cdots$$
 
 Các số hạng không còn cùng dấu dương nữa, mà **đan dấu** cộng rồi trừ liên tiếp. Nhiều khai triển hàm số quan trọng trong giải tích và tính toán số (như $e^{-1}$, $\sin x$, $\arctan x$) cũng có dạng đan dấu như vậy.
 
 Hai câu hỏi chính đặt ra:
-1. Liệu sự bù trừ giữa số hạng dương và âm có đủ giúp chuỗi điều hoà đan dấu hội tụ về một giá trị hữu hạn không?
+1. Liệu sự bù trừ giữa số hạng dương và âm có đủ giúp chuỗi điều hòa đan dấu hội tụ về một giá trị hữu hạn không?
 2. Nếu một chuỗi chỉ hội tụ nhờ "cân bằng cộng–trừ" chứ không hội tụ khi lấy trị tuyệt đối, nó khác gì với chuỗi hội tụ tuyệt đối?
 
 ## 2. Trực giác hình học: Con lắc thu hẹp trên trục số
@@ -52,10 +52,10 @@ Mỗi lần bước, bạn đảo chiều và **không bao giờ vượt ra kh�
 
 {% include reel.html src="calc-0704-alternating-leibniz-test.mp4" caption="Trực giác con lắc thu hẹp của tiêu chuẩn Leibniz, ước lượng sai số |R_N| ≤ b_{N+1} và 3 cái bẫy phổ biến khi xét chuỗi đan dấu (video chuyên sâu có lời, ~3 phút 4 giây)." %}
 
-## 3. Khám phá quy luật: Thí nghiệm số với chuỗi điều hoà đan dấu
+## 3. Khám phá quy luật: Thí nghiệm số với chuỗi điều hòa đan dấu
 
 <div class="textbook-example" markdown="1">
-**Thí nghiệm 1.** Xét chuỗi điều hoà đan dấu $S = 1 - \dfrac{1}{2} + \dfrac{1}{3} - \dfrac{1}{4} + \cdots$ (biết trước tổng đúng là $S = \ln 2 \approx 0.693147$). Quan sát các tổng riêng $S_N$:
+**Thí nghiệm 1.** Xét chuỗi điều hòa đan dấu $S = 1 - \dfrac{1}{2} + \dfrac{1}{3} - \dfrac{1}{4} + \cdots$ (biết trước tổng đúng là $S = \ln 2 \approx 0.693147$). Quan sát các tổng riêng $S_N$:
 
 | $N$ | $1$ | $2$ | $3$ | $4$ | $5$ | $10$ | $100$ |
 |---|---|---|---|---|---|---|---|
@@ -129,7 +129,7 @@ Là hiệu của hai chuỗi hội tụ, $\sum a_n$ chắc chắn hội tụ!
 </div>
 
 **Điểm cần lưu ý ("Hai thế giới hội tụ"):**
-- **Hội tụ tuyệt đối** là sự hội tụ *bền vững*: độ lớn $\lvert a_n\rvert$ tự nó đã co đủ nhanh để tổng hữu hạn, bất chấp dấu của các số hạng có đổi loạn xạ thế nào. Nhờ thế, tiêu chuẩn tỉ số và căn (bài 07_03) áp dụng cho $\lvert a_n\rvert$ cho phép kết luận thẳng chuỗi hội tụ tuyệt đối khi $\rho < 1$ (và phân kỳ khi $\rho > 1$ vì $a_n \not\to 0$).
+- **Hội tụ tuyệt đối** là sự hội tụ *bền vững*: độ lớn $\lvert a_n\rvert$ tự nó đã co đủ nhanh để tổng hữu hạn, bất chấp dấu của các số hạng có đổi loạn xạ thế nào. Nhờ thế, tiêu chuẩn tỷ số và căn (bài 07_03) áp dụng cho $\lvert a_n\rvert$ cho phép kết luận thẳng chuỗi hội tụ tuyệt đối khi $\rho < 1$ (và phân kỳ khi $\rho > 1$ vì $a_n \not\to 0$).
 - **Bán hội tụ** là sự hội tụ *mong manh*: phần dương cộng riêng ra $+\infty$, phần âm cộng riêng ra $-\infty$ (ta sẽ thấy rõ điều này ở bài 07_05), nhưng nhờ thứ tự đan xen mà hai nửa vô hạn triệt tiêu nhau tạo ra một giới hạn hữu hạn! Chính vì thế, chỉ cần thay đổi thứ tự cộng ở chuỗi bán hội tụ, tổng có thể biến đổi thành bất kỳ số nào (Định lý Riemann, bài 07_05).
 
 <div class="textbook-example" markdown="1">
@@ -141,14 +141,14 @@ Theo Định lý 1, sai số không vượt quá số hạng kế tiếp $\tfrac
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Cần bao nhiêu số hạng?).** Để tính $\sum_{n\ge 1}\dfrac{(-1)^{n+1}}{n^4}$ với sai số dưới $10^{-4}$, ta chỉ cần giải $\tfrac{1}{(N+1)^4}<10^{-4}$, tức $N+1>10$, nghĩa là chỉ cần $N=10$ số hạng. Ngược lại, với chuỗi điều hoà đan dấu $1-\tfrac{1}{2}+\tfrac{1}{3}-\cdots$, cần tới $N\ge 10^4$ số hạng để đảm bảo cùng độ chính xác theo chặn Leibniz!
+**Ví dụ 2 (Cần bao nhiêu số hạng?).** Để tính $\sum_{n\ge 1}\dfrac{(-1)^{n+1}}{n^4}$ với sai số dưới $10^{-4}$, ta chỉ cần giải $\tfrac{1}{(N+1)^4}<10^{-4}$, tức $N+1>10$, nghĩa là chỉ cần $N=10$ số hạng. Ngược lại, với chuỗi điều hòa đan dấu $1-\tfrac{1}{2}+\tfrac{1}{3}-\cdots$, cần tới $N\ge 10^4$ số hạng để đảm bảo cùng độ chính xác theo chặn Leibniz!
 </div>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Phân loại hội tụ tuyệt đối và bán hội tụ).**
 
 - $\sum\dfrac{(-1)^n}{n^2}$ **hội tụ tuyệt đối** (vì $\sum \tfrac{1}{n^2}$ hội tụ, $p=2>1$).
-- $\sum\dfrac{(-1)^{n+1}}{n}$ **bán hội tụ**: hội tụ theo Leibniz (tổng bằng $\ln 2$), nhưng chuỗi trị tuyệt đối là chuỗi điều hoà phân kỳ.
+- $\sum\dfrac{(-1)^{n+1}}{n}$ **bán hội tụ**: hội tụ theo Leibniz (tổng bằng $\ln 2$), nhưng chuỗi trị tuyệt đối là chuỗi điều hòa phân kỳ.
 - $\sum\dfrac{\sin n}{n^2}$ (dấu thay đổi không đều đặn): $\left\lvert\dfrac{\sin n}{n^2}\right\rvert\le\dfrac{1}{n^2}$, nên **hội tụ tuyệt đối** (và do đó hội tụ).
 - **Tổng quát họ $p$ đan dấu:** $\sum\dfrac{(-1)^n}{n^p}$ hội tụ tuyệt đối khi $p>1$, bán hội tụ khi $0<p\le 1$, và phân kỳ khi $p\le 0$ (số hạng không dần về $0$).
 </div>
@@ -198,7 +198,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Đáp án Tầng 2</summary>
 
 3. $\tfrac{1}{\ln n}$ dương, giảm về $0$: hội tụ theo Leibniz. Nhưng $\tfrac{1}{\ln n}>\tfrac{1}{n}$ với mọi $n\ge 2$ nên chuỗi trị tuyệt đối phân kỳ.
-4. Tỉ số $\left\lvert \dfrac{x^{n+1}/(n+1)}{x^n/n}\right\rvert \to \lvert x\rvert$: hội tụ tuyệt đối khi $\lvert x\rvert < 1$, phân kỳ khi $\lvert x\rvert > 1$. Tại $x=1$ là chuỗi điều hoà nên phân kỳ; tại $x=-1$ là chuỗi điều hoà đan dấu nên bán hội tụ.
+4. Tỷ số $\left\lvert \dfrac{x^{n+1}/(n+1)}{x^n/n}\right\rvert \to \lvert x\rvert$: hội tụ tuyệt đối khi $\lvert x\rvert < 1$, phân kỳ khi $\lvert x\rvert > 1$. Tại $x=1$ là chuỗi điều hòa nên phân kỳ; tại $x=-1$ là chuỗi điều hòa đan dấu nên bán hội tụ.
 {: start="3"}
 
 </details>
@@ -212,7 +212,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. Mỗi cặp hai số hạng liên tiếp gộp lại bằng $\dfrac{1}{\sqrt{n}-1}-\dfrac{1}{\sqrt{n}+1}=\dfrac{2}{n-1}$, nên tổng các cặp phân kỳ như chuỗi điều hoà, dù chuỗi đan dấu và $b_n\to 0$ (nhưng $b_n$ không đơn điệu giảm).
+5. Mỗi cặp hai số hạng liên tiếp gộp lại bằng $\dfrac{1}{\sqrt{n}-1}-\dfrac{1}{\sqrt{n}+1}=\dfrac{2}{n-1}$, nên tổng các cặp phân kỳ như chuỗi điều hòa, dù chuỗi đan dấu và $b_n\to 0$ (nhưng $b_n$ không đơn điệu giảm).
 6. Vì $\sum\lvert a_n\rvert$ hội tụ nên $\lvert a_n\rvert\to 0$, suy ra $\lvert a_n\rvert<1$ khi $n$ đủ lớn, do đó $a_n^2\le\lvert a_n\rvert$, kéo theo $\sum a_n^2$ hội tụ theo so sánh. Chiều ngược lại **sai**: lấy $a_n=\tfrac{1}{n}$ (hoặc $\tfrac{(-1)^n}{n}$ vẫn đúng, còn $a_n=\tfrac{1}{n}$ có $\sum a_n^2$ hội tụ nhưng $\sum a_n$ phân kỳ).
 {: start="5"}
 
@@ -270,6 +270,6 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Tiêu chuẩn Leibniz:** Nếu $b_n>0$ đơn điệu giảm về $0$ thì chuỗi đan dấu $\sum(-1)^{n+1}b_n$ hội tụ về $S$, tổng bị kẹp giữa hai tổng riêng liên tiếp, nên sai số $\lvert S-S_N\rvert \le b_{N+1}$ (và cùng dấu với số hạng đầu tiên bị bỏ đi).
-- **Hội tụ tuyệt đối ($\sum\lvert a_n\rvert<\infty$):** Kéo theo hội tụ thường, bền vững với mọi phép đổi dấu hay sắp xếp lại; kiểm tra được bằng tiêu chuẩn tỉ số hoặc căn trên $\lvert a_n\rvert$.
+- **Hội tụ tuyệt đối ($\sum\lvert a_n\rvert<\infty$):** Kéo theo hội tụ thường, bền vững với mọi phép đổi dấu hay sắp xếp lại; kiểm tra được bằng tiêu chuẩn tỷ số hoặc căn trên $\lvert a_n\rvert$.
 - **Bán hội tụ ($\sum a_n$ hội tụ nhưng $\sum\lvert a_n\rvert=\infty$):** Ví dụ kinh điển $\sum\tfrac{(-1)^{n+1}}{n}=\ln 2$; thường hội tụ chậm và nhạy cảm với thứ tự cộng.
 </div>

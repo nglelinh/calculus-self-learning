@@ -58,7 +58,7 @@ The two mixed partials agreeing is no accident.
 
 $$\Delta(h)=f(a+h,b+h)-f(a+h,b)-f(a,b+h)+f(a,b).$$
 
-*First way.* Let $\varphi(x)=f(x,b+h)-f(x,b)$, so $\Delta=\varphi(a+h)-\varphi(a)$. By the mean value theorem, $\Delta=h\varphi\'(a+\theta_1h)=h\big[f_x(a+\theta_1h,b+h)-f_x(a+\theta_1h,b)\big]$. Applying the mean value theorem again to $y\mapsto f_x(a+\theta_1h,y)$: $\Delta=h^2f_{xy}(a+\theta_1h,b+\theta_2h)$.
+*First way.* Let $\varphi(x)=f(x,b+h)-f(x,b)$, so $\Delta=\varphi(a+h)-\varphi(a)$. By the mean value theorem, $\Delta=h\varphi'(a+\theta_1h)=h\big[f_x(a+\theta_1h,b+h)-f_x(a+\theta_1h,b)\big]$. Applying the mean value theorem again to $y\mapsto f_x(a+\theta_1h,y)$: $\Delta=h^2f_{xy}(a+\theta_1h,b+\theta_2h)$.
 
 *Second way.* Let $\psi(y)=f(a+h,y)-f(a,y)$, so $\Delta=\psi(b+h)-\psi(b)$, and the same argument gives $\Delta=h^2f_{yx}(a+\theta_3h,b+\theta_4h)$.
 

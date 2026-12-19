@@ -45,7 +45,7 @@ with $\varepsilon\to0$ as $(\Delta x,\Delta y)\to(0,0)$ (set $\varepsilon(0,0)=0
 
 $$\frac{\Delta z}{\Delta t}=f_x\frac{\Delta x}{\Delta t}+f_y\frac{\Delta y}{\Delta t}\pm\varepsilon\sqrt{\Big(\frac{\Delta x}{\Delta t}\Big)^2+\Big(\frac{\Delta y}{\Delta t}\Big)^2}.$$
 
-As $\Delta t\to0$: $x$ and $y$ are continuous, so $(\Delta x,\Delta y)\to0$ and $\varepsilon\to0$, while the square root tends to the finite value $\sqrt{x\'^2+y\'^2}$. The last term tends to 0, which gives the formula.
+As $\Delta t\to0$: $x$ and $y$ are continuous, so $(\Delta x,\Delta y)\to0$ and $\varepsilon\to0$, while the square root tends to the finite value $\sqrt{x'^2+y'^2}$. The last term tends to 0, which gives the formula.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -53,7 +53,7 @@ As $\Delta t\to0$: $x$ and $y$ are continuous, so $(\Delta x,\Delta y)\to0$ and 
 
 $$\frac{dz}{dt}=2xy\cdot(-\sin t)+x^2\cos t=-2\cos t\sin^2t+\cos^3t.$$
 
-Direct check: $z=\cos^2t\sin t$, $z\'=-2\cos t\sin^2t+\cos^3t$. They agree.
+Direct check: $z=\cos^2t\sin t$, $z'=-2\cos t\sin^2t+\cos^3t$. They agree.
 </div>
 
 ## Several parameters
@@ -140,7 +140,7 @@ If capital grows 5% a year, labour 1% a year and $A$ is constant, output grows a
 <summary>Answers</summary>
 
 3. $\begin{pmatrix}1&1\\\\y&x\end{pmatrix}$, Jacobian $x-y$.
-4. With $s=x-ct$: $u_t=f\'(s)\cdot(-c)$, $u_x=f\'(s)$, so $u_t+cu_x=0$.
+4. With $s=x-ct$: $u_t=f'(s)\cdot(-c)$, $u_x=f'(s)$, so $u_t+cu_x=0$.
 {: start="3"}
 
 </details>
@@ -186,7 +186,7 @@ If capital grows 5% a year, labour 1% a year and $A$ is constant, output grows a
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\dfrac{dz}{dt}=f_xx\'+f_yy\'$; the proof uses the differentiability of $f$.
+- $\dfrac{dz}{dt}=f_xx'+f_yy'$; the proof uses the differentiability of $f$.
 - Several parameters: hold the others fixed and use the same formula.
 - The Jacobian matrix collects all partial derivatives; the chain rule is $J_{F\circ G}=J_F\,J_G$.
 - Polar coordinates have Jacobian $r$; Cobb–Douglas gives the growth-accounting formula.

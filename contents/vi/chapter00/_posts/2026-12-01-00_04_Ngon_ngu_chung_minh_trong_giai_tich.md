@@ -99,7 +99,7 @@ Chứng minh phản đảo: nếu $n$ lẻ thì $n^2$ lẻ. Viết $n=2k+1$, ta 
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 2.** $\sqrt2$ là số vô tỉ.
+**Định lý 2.** $\sqrt2$ là số vô tỷ.
 </div>
 
 <div class="textbook-proof" markdown="1">
@@ -184,7 +184,7 @@ Tư duy lượng từ, phản chứng và ước lượng $\varepsilon$–$\delt
 ### Nhóm A – Học máy và kiểm chứng thuật toán
 
 - **Một phản ví dụ đủ bác bỏ câu "với mọi":** Giả sử có nhận định *"thuật toán gradient descent làm hàm mất mát giảm với mọi tốc độ học $\eta>0$"* (dạng $\forall\eta>0$). Để bác bỏ, theo Quy tắc phủ định ta chỉ cần chỉ ra **một** giá trị $\eta$ làm thuật toán phân kỳ.
-  Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f\'(x_k)=x_k-2\eta x_k=(1-2\eta)x_k$. Với $\eta=1{,}5$, hệ số là $-2$: từ $x_0=1$ ta được dãy $1, -2, 4, -8,\dots$ và $f(x_k)=4^k$ tăng mãi ra vô cực. Câu đúng phải thu hẹp điều kiện lượng từ: với $0<\eta<1$ thì $\lvert1-2\eta\rvert<1$ và $x_k\to0$.
+  Lấy $f(x)=x^2$. Bước lặp $x_{k+1}=x_k-\eta f'(x_k)=x_k-2\eta x_k=(1-2\eta)x_k$. Với $\eta=1{,}5$, hệ số là $-2$: từ $x_0=1$ ta được dãy $1, -2, 4, -8,\dots$ và $f(x_k)=4^k$ tăng mãi ra vô cực. Câu đúng phải thu hẹp điều kiện lượng từ: với $0<\eta<1$ thì $\lvert1-2\eta\rvert<1$ và $x_k\to0$.
 
 ### Nhóm B – Kỹ thuật hệ thống và đặc tả dung sai
 
@@ -224,7 +224,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Chứng minh $\sqrt3$ là số vô tỉ.
+5. Chứng minh $\sqrt3$ là số vô tỷ.
 6. Chứng minh: $\forall\varepsilon>0\ \exists\delta>0:\ \lvert x-1\rvert<\delta\Rightarrow\lvert x^2-1\rvert<\varepsilon$.
 {: start="5"}
 
@@ -239,14 +239,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy lựa chọn)* Khi nào nên dùng chứng minh **phản đảo** ($\neg Q \Rightarrow \neg P$) và khi nào nên dùng chứng minh **phản chứng** (giả sử $P \wedge \neg Q$ rồi tìm mâu thuẫn)? Hãy so sánh qua hai ví dụ: "nếu $n^2$ chẵn thì $n$ chẵn" và "$\sqrt{2}$ là số vô tỉ".
+7. *(Tư duy lựa chọn)* Khi nào nên dùng chứng minh **phản đảo** ($\neg Q \Rightarrow \neg P$) và khi nào nên dùng chứng minh **phản chứng** (giả sử $P \wedge \neg Q$ rồi tìm mâu thuẫn)? Hãy so sánh qua hai ví dụ: "nếu $n^2$ chẵn thì $n$ chẵn" và "$\sqrt{2}$ là số vô tỷ".
 8. *(Tư duy phản biện)* Trong bài toán 6 ($\lvert x-1\rvert < \delta \Rightarrow \lvert x^2 - 1\rvert < \varepsilon$), một bạn làm nháp: "$\lvert x^2 - 1\rvert = \lvert x-1\rvert\lvert x+1\rvert < \varepsilon \implies \lvert x-1\rvert < \dfrac{\varepsilon}{\lvert x+1\rvert}$", rồi kết luận: "Chọn $\delta = \dfrac{\varepsilon}{\lvert x+1\rvert}$." Cách chọn $\delta$ này sai ở đâu?
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Dùng **phản đảo** khi mệnh đề cần chứng minh có dạng $P \Rightarrow Q$ rõ ràng và giả thiết phủ định $\neg Q$ cho công thức đại số trực tiếp để suy ra $\neg P$ (như $n$ lẻ $\implies n^2$ lẻ). Dùng **phản chứng** khi kết luận không ở dạng kéo theo tự nhiên (như $\sqrt{2}$ vô tỉ) hoặc cần huy động thêm một mâu thuẫn bất kỳ từ hệ quả của việc giả sử điều ngược lại.
+7. Dùng **phản đảo** khi mệnh đề cần chứng minh có dạng $P \Rightarrow Q$ rõ ràng và giả thiết phủ định $\neg Q$ cho công thức đại số trực tiếp để suy ra $\neg P$ (như $n$ lẻ $\implies n^2$ lẻ). Dùng **phản chứng** khi kết luận không ở dạng kéo theo tự nhiên (như $\sqrt{2}$ vô tỷ) hoặc cần huy động thêm một mâu thuẫn bất kỳ từ hệ quả của việc giả sử điều ngược lại.
 8. Sai vì lượng từ là $\forall\varepsilon>0\ \exists\delta>0\ \forall x$, tức $\delta$ chỉ được phép phụ thuộc vào $\varepsilon$ (và tâm $a=1$), **không được phụ thuộc vào biến $x$**! Ta phải chặn trên $\lvert x+1\rvert$ bằng một hằng số (như $3$ khi khống chế thêm $\lvert x-1\rvert < 1$).
 {: start="7"}
 

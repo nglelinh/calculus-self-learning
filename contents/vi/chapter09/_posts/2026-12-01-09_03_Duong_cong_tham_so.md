@@ -17,7 +17,7 @@ excerpt: "Hàm vector và đường cong tham số trong mặt phẳng và khôn
 - mô tả đường cong phẳng và đường cong không gian bằng hàm vector $\mathbf{r}(t)$ và vẽ phác các đường quen thuộc;
 - tính vector tiếp tuyến $\mathbf{r}'(t)$, viết phương trình tiếp tuyến, tính độ dốc $\dfrac{dy}{dx}$ và nhận diện điểm không trơn;
 - chứng minh và tính độ dài cung $\int_a^b\lVert\mathbf{r}'(t)\rVert\,dt$;
-- tham số hoá lại một đường cong theo độ dài cung để chuẩn hoá tốc độ về $1$.
+- tham số hóa lại một đường cong theo độ dài cung để chuẩn hóa tốc độ về $1$.
 
 </div>
 
@@ -37,7 +37,7 @@ Giải pháp tự nhiên nhất là tách từng tọa độ thành hàm theo m�
 
 Hãy hình dung một chất điểm chuyển động trong không gian; tại thời điểm $t$, vị trí của nó là đầu mút của vector vị trí $\mathbf{r}(t) = (x(t), y(t), z(t))$. Khi $t$ thay đổi trên một khoảng $I$, đầu mút ấy vạch ra một **đường cong tham số**.
 
-Để tìm hướng chuyển động tức thời tại $t$, ta xét dây cung $\mathbf{r}(t+h) - \mathbf{r}(t)$ nối vị trí lúc $t$ với vị trí lúc $t+h$. Chia cho khoảng thời gian $h$ được vận tốc trung bình; khi $h \to 0$, dây cung xoay dần về tiếp tuyến của đường cong và tỉ số tiến tới **vector tiếp tuyến** $\mathbf{r}'(t)$.
+Để tìm hướng chuyển động tức thời tại $t$, ta xét dây cung $\mathbf{r}(t+h) - \mathbf{r}(t)$ nối vị trí lúc $t$ với vị trí lúc $t+h$. Chia cho khoảng thời gian $h$ được vận tốc trung bình; khi $h \to 0$, dây cung xoay dần về tiếp tuyến của đường cong và tỷ số tiến tới **vector tiếp tuyến** $\mathbf{r}'(t)$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Hàm vector và đường cong trơn).** Một **hàm vector** là ánh xạ $\mathbf{r}(t) = (x(t), y(t), z(t))$ với $t \in I$. Tập các điểm $\mathbf{r}(t)$ là một **đường cong tham số**. Giới hạn, tính liên tục và đạo hàm được tính theo từng tọa độ:
@@ -107,7 +107,7 @@ $$\lVert\mathbf{r}'(t)\rVert = \sqrt{(1-\cos t)^2 + \sin^2 t} = \sqrt{2 - 2\cos 
 Một vòm cycloid ($0 \le t \le 2\pi$, nơi $\sin\tfrac{t}{2} \ge 0$) có độ dài $\int_0^{2\pi} 2\sin\tfrac{t}{2}\,dt = \Bigl[-4\cos\tfrac{t}{2}\Bigr]_0^{2\pi} = 8$—gấp đúng $4$ lần đường kính bánh xe!
 </div>
 
-**Tham số hoá theo độ dài cung (chuẩn hoá tốc độ):** Một đường cong hình học có thể được vẽ với nhiều tốc độ khác nhau tùy cách chọn tham số $t$. Để tách riêng **hình dạng hình học** khỏi *tốc độ chạy*, ta đặt hàm độ dài cung tính từ $a$:
+**Tham số hóa theo độ dài cung (chuẩn hóa tốc độ):** Một đường cong hình học có thể được vẽ với nhiều tốc độ khác nhau tùy cách chọn tham số $t$. Để tách riêng **hình dạng hình học** khỏi *tốc độ chạy*, ta đặt hàm độ dài cung tính từ $a$:
 
 $$s(t) = \int_a^t \lVert\mathbf{r}'(u)\rVert\,du.$$
 
@@ -116,9 +116,9 @@ Vì $s'(t) = \lVert\mathbf{r}'(t)\rVert > 0$ (khi đường cong trơn), hàm $s
 ## 4. Thí nghiệm hình học và khám phá
 
 <div class="textbook-example" markdown="1">
-**Thí nghiệm 1 (Cùng một đường cong, ba cách tham số hoá).** Xét nửa trên đường tròn đơn vị $x^2 + y^2 = 1$ ($y \ge 0$) đi từ $(1,0)$ đến $(-1,0)$ được mô tả theo ba cách khác nhau:
+**Thí nghiệm 1 (Cùng một đường cong, ba cách tham số hóa).** Xét nửa trên đường tròn đơn vị $x^2 + y^2 = 1$ ($y \ge 0$) đi từ $(1,0)$ đến $(-1,0)$ được mô tả theo ba cách khác nhau:
 
-| Tham số hoá | Khoảng tham số | Vận tốc $\mathbf{r}'(t)$ | Tốc độ $\lVert\mathbf{r}'(t)\rVert$ | Độ dài $\int \lVert\mathbf{r}'(t)\rVert\,dt$ |
+| Tham số hóa | Khoảng tham số | Vận tốc $\mathbf{r}'(t)$ | Tốc độ $\lVert\mathbf{r}'(t)\rVert$ | Độ dài $\int \lVert\mathbf{r}'(t)\rVert\,dt$ |
 |---|---|---|---|---|
 | $\mathbf{r}_1(t) = (\cos t, \sin t)$ | $t \in [0, \pi]$ | $(-\sin t, \cos t)$ | $1$ | $\pi$ |
 | $\mathbf{r}_2(t) = (\cos 2t, \sin 2t)$ | $t \in [0, \tfrac{\pi}{2}]$ | $(-2\sin 2t, 2\cos 2t)$ | $2$ | $\pi$ |
@@ -126,7 +126,7 @@ Vì $s'(t) = \lVert\mathbf{r}'(t)\rVert > 0$ (khi đường cong trơn), hàm $s
 
 Hãy tự trả lời $4$ câu hỏi khám phá sau:
 1. Tại sao cả ba tích phân đều cho cùng kết quả $\pi$, dù các biểu thức tốc độ hoàn toàn khác nhau?
-2. Trong ba cách trên, cách nào chính là **tham số hoá theo độ dài cung**?
+2. Trong ba cách trên, cách nào chính là **tham số hóa theo độ dài cung**?
 3. Ở $\mathbf{r}_3(t)$, điều gì xảy ra tại $t = 0$? Nửa đường tròn tại $(1,0)$ không hề bị nhọn, vậy vì sao $\mathbf{r}_3'(0) = \mathbf{0}$?
 4. Nếu ta kéo dài khoảng tham số của $\mathbf{r}_1(t)$ thành $[0, 3\pi]$, công thức $\int_0^{3\pi}\lVert\mathbf{r}_1'(t)\rVert\,dt$ cho kết quả bao nhiêu, và nó có còn là độ dài nửa đường tròn không?
 
@@ -209,7 +209,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
 7. *(Tư duy phản biện)* Một học sinh tính độ dài đường tròn $\mathbf{r}(t) = (\cos 2t, \sin 2t)$ trên $[0, 2\pi]$ bằng $\int_0^{2\pi}\lVert\mathbf{r}'(t)\rVert\,dt = \int_0^{2\pi} 2\,dt = 4\pi$, rồi kết luận chu vi đường tròn đơn vị bằng $4\pi$. Sai lầm nằm ở đâu?
-8. *(Tư duy lựa chọn)* Khi cần vẽ đường cong trên màn hình máy tính bằng cách chia đều tham số $t_k = k/N$ rồi nối các điểm $\mathbf{r}(t_k)$ bằng đoạn thẳng, tại sao tham số hoá theo độ dài cung $\mathbf{r}(s)$ lại cho chất lượng hình ảnh đều đẹp hơn nhiều so với tham số hoá tùy ý?
+8. *(Tư duy lựa chọn)* Khi cần vẽ đường cong trên màn hình máy tính bằng cách chia đều tham số $t_k = k/N$ rồi nối các điểm $\mathbf{r}(t_k)$ bằng đoạn thẳng, tại sao tham số hóa theo độ dài cung $\mathbf{r}(s)$ lại cho chất lượng hình ảnh đều đẹp hơn nhiều so với tham số hóa tùy ý?
 {: start="7"}
 
 <details markdown="1">

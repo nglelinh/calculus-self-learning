@@ -33,7 +33,7 @@ The antiderivative of $e^{-x^2}$ (the normal curve of statistics) or of $\tfrac{
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** Suppose $f(x)=\sum_{n=0}^\infty c_n(x-a)^n$ has radius of convergence $R>0$. Then on $(a-R,a+R)$:
 
-1. $f$ is differentiable and $f\'(x)=\sum_{n=1}^\infty nc_n(x-a)^{n-1}$;
+1. $f$ is differentiable and $f'(x)=\sum_{n=1}^\infty nc_n(x-a)^{n-1}$;
 2. $\displaystyle\int_a^xf(t)\,dt=\sum_{n=0}^\infty\frac{c_n}{n+1}(x-a)^{n+1}$;
 
 and both new series have radius of convergence $R$.
@@ -126,14 +126,14 @@ Put $x=-\tfrac12$ into $\ln(1+x)$ and change sign: $\sum_{n\ge1}\dfrac1{n2^n}=-\
 **Advanced.**
 
 5. Find the function $f$ with expansion $\sum_{n\ge0}\dfrac{x^{2n+1}}{2n+1}$ on $(-1,1)$.
-6. Show that $y=\sum\tfrac{x^n}{n!}$ satisfies $y\'=y$, $y(0)=1$, and deduce $y=e^x$.
+6. Show that $y=\sum\tfrac{x^n}{n!}$ satisfies $y'=y$, $y(0)=1$, and deduce $y=e^x$.
 {: start="5"}
 
 <details markdown="1">
 <summary>Hints</summary>
 
 5. Differentiating gives $\sum x^{2n}=\tfrac1{1-x^2}$, so $f(x)=\tfrac12\ln\tfrac{1+x}{1-x}=\operatorname{artanh}x$.
-6. Term-by-term differentiation gives the same series back. Let $g=ye^{-x}$: $g\'=0$, $g(0)=1$.
+6. Term-by-term differentiation gives the same series back. Let $g=ye^{-x}$: $g'=0$, $g(0)=1$.
 {: start="5"}
 
 </details>

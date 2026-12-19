@@ -35,7 +35,7 @@ This problem requires **working backward from the derivative to the original fun
 ![Family of antiderivatives F(x) = x^2 + C]({{ site.baseurl }}/img/chapter04/04_04_antiderivative_family.svg)
 *Antiderivatives $x^2 + C$ differ by a vertical shift and share the exact same slope at every $x$.*
 
-Knowing the derivative $F\'(x) = f(x)$ means that at every abscissa $x$, we know the **tangent slope** of the graph $y = F(x)$.
+Knowing the derivative $F'(x) = f(x)$ means that at every abscissa $x$, we know the **tangent slope** of the graph $y = F(x)$.
 
 Imagine sketching one curve $y = F(x)$ that matches all those slopes. If we shift this entire curve vertically up or down by any amount $C$ to obtain $y = F(x) + C$, the tangent slope at every $x$ **does not change at all**.
 
@@ -58,7 +58,7 @@ Answer these $3$ discovery questions:
 <details markdown="1">
 <summary>Hints for analyzing the discovery questions</summary>
 
-1. Simply differentiate $F(x)$: if $F\'(x) = f(x)$ on the interval under consideration, the formula is correct.
+1. Simply differentiate $F(x)$: if $F'(x) = f(x)$ on the interval under consideration, the formula is correct.
 2. Because the derivative of any constant is $0$, $F(x) + C$ is an antiderivative of $f(x)$ for every $C \in \mathbb{R}$.
 3. Because the domain $\mathbb{R}\setminus\{0\}$ is **split into two pieces** at $x = 0$—it is not a single connected interval! Lagrange's mean value theorem cannot bridge across the break at $x = 0$, so each branch can take its own independent vertical shift.
 
@@ -67,7 +67,7 @@ Answer these $3$ discovery questions:
 ## 4. Formal Definitions and Theorems
 
 <div class="textbook-definition" markdown="1">
-**Definition 1 (Antiderivative, indefinite integral).** $F$ is an antiderivative of $f$ on an interval $I$ if $F\'(x)=f(x)$ for every $x\in I$. The set of all antiderivatives of $f$ on $I$ is written
+**Definition 1 (Antiderivative, indefinite integral).** $F$ is an antiderivative of $f$ on an interval $I$ if $F'(x)=f(x)$ for every $x\in I$. The set of all antiderivatives of $f$ on $I$ is written
 
 $$\int f(x)\,dx=F(x)+C,$$
 
@@ -79,7 +79,7 @@ and is called the indefinite integral of $f$; $C$ is an arbitrary constant.
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**$I$ must be an interval.** On $\mathbb R\setminus\lbrace0\rbrace$, the function $F(x)=\ln\lvert x\rvert$ for $x>0$ and $F(x)=\ln\lvert x\rvert+5$ for $x<0$ still satisfies $F\'=1/x$, yet it is not of the form $\ln\lvert x\rvert+C$ with a single common constant. When we write $\int\frac{dx}x=\ln\lvert x\rvert+C$, we mean separately on $(0,\infty)$ or on $(-\infty,0)$.
+**$I$ must be an interval.** On $\mathbb R\setminus\lbrace0\rbrace$, the function $F(x)=\ln\lvert x\rvert$ for $x>0$ and $F(x)=\ln\lvert x\rvert+5$ for $x<0$ still satisfies $F'=1/x$, yet it is not of the form $\ln\lvert x\rvert+C$ with a single common constant. When we write $\int\frac{dx}x=\ln\lvert x\rvert+C$, we mean separately on $(0,\infty)$ or on $(-\infty,0)$.
 </div>
 
 ### Table of basic antiderivatives
@@ -109,15 +109,15 @@ Every row below can be checked directly by differentiating the right-hand side.
 ## 5. Proofs and Mathematical Essence: Why Does It Work?
 
 <div class="textbook-proof" markdown="1">
-**Proof of Theorem 1.** Put $H = G - F$. On the interval $I$, $H\' = G\' - F\' = f - f = 0$. For any two points $x_1 < x_2$ in $I$, Lagrange's mean value theorem (lesson 02_05) gives:
+**Proof of Theorem 1.** Put $H = G - F$. On the interval $I$, $H' = G' - F' = f - f = 0$. For any two points $x_1 < x_2$ in $I$, Lagrange's mean value theorem (lesson 02_05) gives:
 
-$$H(x_2) - H(x_1) = H\'(c)(x_2 - x_1) = 0 \cdot (x_2 - x_1) = 0.$$
+$$H(x_2) - H(x_1) = H'(c)(x_2 - x_1) = 0 \cdot (x_2 - x_1) = 0.$$
 
 Thus $H(x_2) = H(x_1)$ for all $x_1, x_2 \in I$, meaning $G - F$ is constant on $I$.
 
 **Proof of Theorem 2.** Linearity follows directly from linearity of differentiation. Rule (2) is verified by the chain rule:
 
-$$\bigl(\tfrac1aF(ax+b)\bigr)\'=\tfrac1aF\'(ax+b)\cdot a=f(ax+b).$$
+$$\bigl(\tfrac1aF(ax+b)\bigr)'=\tfrac1aF'(ax+b)\cdot a=f(ax+b).$$
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -134,7 +134,7 @@ $$\bigl(\tfrac1aF(ax+b)\bigr)\'=\tfrac1aF\'(ax+b)\cdot a=f(ax+b).$$
 Knowing the derivative and one value of the function determines a unique function from the family: the constant $C$ is chosen to match the condition.
 
 <div class="textbook-example" markdown="1">
-**Example 2.** Find $f$ with $f\'(x)=6x-2$ and $f(1)=4$.
+**Example 2.** Find $f$ with $f'(x)=6x-2$ and $f(1)=4$.
 
 Antidifferentiating gives $f(x)=3x^2-2x+C$. From $f(1)=3-2+C=4$ we get $C=3$. Hence $f(x)=3x^2-2x+3$.
 </div>
@@ -162,8 +162,8 @@ As in Example 3: acceleration $\to$ velocity $\to$ position—each step is an an
 
 ### Group B – Economics & Machine Learning
 
-- **Economics (From marginal revenue to the demand curve):** A product's marginal revenue is $R\'(q)=100-0.4q$ (thousand VND), with $R(0)=0$. Antidifferentiating gives total revenue $R(q)=100q-0.2q^2$, from which the corresponding unit price is $p=\dfrac{R(q)}{q}=100-0.2q$: integrating marginal revenue recovers the demand curve.
-- **Machine learning (Softplus as an antiderivative of the Sigmoid):** The sigmoid function $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ is important in binary classification. Since $\bigl(\ln(1+e^x)\bigr)\'=\dfrac{e^x}{1+e^x}$, we have:
+- **Economics (From marginal revenue to the demand curve):** A product's marginal revenue is $R'(q)=100-0.4q$ (thousand VND), with $R(0)=0$. Antidifferentiating gives total revenue $R(q)=100q-0.2q^2$, from which the corresponding unit price is $p=\dfrac{R(q)}{q}=100-0.2q$: integrating marginal revenue recovers the demand curve.
+- **Machine learning (Softplus as an antiderivative of the Sigmoid):** The sigmoid function $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ is important in binary classification. Since $\bigl(\ln(1+e^x)\bigr)'=\dfrac{e^x}{1+e^x}$, we have:
 
   $$\int\sigma(x)\,dx=\ln(1+e^x)+C .$$
 
@@ -203,14 +203,14 @@ The exercises are organized across **5 tiers of mathematical proficiency**: Comp
 
 **Tier 3 – Analytical.**
 
-5. Find $f$ given $f\'\'(x)=12x$, $f\'(0)=-2$, and $f(0)=1$.
-6. Find $F$ defined on $\mathbb R\setminus\lbrace0\rbrace$ with $F\'(x)=\dfrac1x$, $F(1)=0$, and $F(-1)=5$. Why does this not contradict Theorem 1?
+5. Find $f$ given $f''(x)=12x$, $f'(0)=-2$, and $f(0)=1$.
+6. Find $F$ defined on $\mathbb R\setminus\lbrace0\rbrace$ with $F'(x)=\dfrac1x$, $F(1)=0$, and $F(-1)=5$. Why does this not contradict Theorem 1?
 {: start="5"}
 
 <details markdown="1">
 <summary>Tier 3 Hints</summary>
 
-5. $f\'(x)=6x^2-2$, $f(x)=2x^3-2x+1$.
+5. $f'(x)=6x^2-2$, $f(x)=2x^3-2x+1$.
 6. $F(x)=\ln x$ for $x>0$ and $F(x)=\ln(-x)+5$ for $x<0$. Theorem 1 applies only on a single interval; this domain consists of two disjoint intervals, each with its own constant.
 {: start="5"}
 
@@ -225,7 +225,7 @@ The exercises are organized across **5 tiers of mathematical proficiency**: Comp
 <details markdown="1">
 <summary>Tier 4 Hints</summary>
 
-7. On $(-\infty, 0)$, $x < 0$ so $\ln x$ is undefined! Writing $\ln\lvert x\rvert + C$, for $x < 0$ we have $\lvert x\rvert = -x$, and $(\ln(-x))\' = \dfrac{-1}{-x} = \dfrac{1}{x}$.
+7. On $(-\infty, 0)$, $x < 0$ so $\ln x$ is undefined! Writing $\ln\lvert x\rvert + C$, for $x < 0$ we have $\lvert x\rvert = -x$, and $(\ln(-x))' = \dfrac{-1}{-x} = \dfrac{1}{x}$.
 8. **All three are right!** The derivatives of all three functions equal $\sin x\cos x$. They differ only by constants: $\dfrac{1}{2}\sin^2 x - \left(-\dfrac{1}{2}\cos^2 x\right) = \dfrac{1}{2}$, and $-\dfrac{1}{4}\cos 2x = \dfrac{1}{2}\sin^2 x - \dfrac{1}{4}$.
 {: start="7"}
 
@@ -239,7 +239,7 @@ The exercises are organized across **5 tiers of mathematical proficiency**: Comp
 <details markdown="1">
 <summary>Tier 5 Hints</summary>
 
-9. Liouville's theorem (1835) states that if $f(x)e^{g(x)}$ has an elementary antiderivative (with $f, g$ rational functions and $g$ non-constant), then there exists a rational function $R(x)$ such that $R\'(x) + R(x)g\'(x) = f(x)$. For $e^{-x^2}$, the equation $R\'(x) - 2xR(x) = 1$ has no rational solution (comparing degrees or poles at infinity leads to a contradiction).
+9. Liouville's theorem (1835) states that if $f(x)e^{g(x)}$ has an elementary antiderivative (with $f, g$ rational functions and $g$ non-constant), then there exists a rational function $R(x)$ such that $R'(x) + R(x)g'(x) = f(x)$. For $e^{-x^2}$, the equation $R'(x) - 2xR(x) = 1$ has no rational solution (comparing degrees or poles at infinity leads to a contradiction).
 {: start="9"}
 
 </details>
@@ -270,7 +270,7 @@ The exercises are organized across **5 tiers of mathematical proficiency**: Comp
 ## 8. Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Geometric essence:** $F$ is an antiderivative of $f$ on an interval $I$ if $F\' = f$; the family $F(x) + C$ is a family of curves parallel along the vertical axis.
+- **Geometric essence:** $F$ is an antiderivative of $f$ on an interval $I$ if $F' = f$; the family $F(x) + C$ is a family of curves parallel along the vertical axis.
 - **Role of "on an interval":** Any two antiderivatives on *the same interval* differ by a constant $C$. If the domain is disconnected (like $\mathbb{R}\setminus\{0\}$), each branch has its own constant.
 - **Foundational tools:** Master the basic antiderivative table, linearity, the rule $\int f(ax+b)\,dx = \frac{1}{a}F(ax+b)+C$, and always verify by differentiating.
 - **Initial value problems & elementary limits:** Use initial conditions to determine $C$; remember that many continuous functions (like $e^{-x^2}$) have antiderivatives that cannot be expressed in elementary form.

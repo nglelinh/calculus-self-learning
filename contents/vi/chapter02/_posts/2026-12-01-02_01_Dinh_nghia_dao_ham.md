@@ -44,7 +44,7 @@ Câu trả lời cho cả ba bài toán đều dẫn về một khái niệm tru
 
 Để tìm độ dốc của đồ thị $y = f(x)$ tại điểm $P(a, f(a))$, ta không thể dùng một điểm duy nhất, nên ta mượn thêm một điểm lân cận $Q(a+h, f(a+h))$ với $h \ne 0$.
 
-1. Đường thẳng đi qua hai điểm $P$ và $Q$ là một **cát tuyến**. Hệ số góc của nó chính là **tỉ số sai phân**:
+1. Đường thẳng đi qua hai điểm $P$ và $Q$ là một **cát tuyến**. Hệ số góc của nó chính là **tỷ số sai phân**:
    $$m_{\text{cát}} = \frac{f(a+h) - f(a)}{h}.$$
 2. Bây giờ hãy cho $Q$ trượt dọc theo đường cong tiến sát về $P$, tức là cho $h \to 0$.
 3. Nếu cát tuyến quay dần và ổn định quanh một vị trí giới hạn duy nhất, đường thẳng giới hạn đó chính là **tiếp tuyến** của đồ thị tại $P$.
@@ -85,7 +85,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 $$f'(a) = \lim_{h\to 0}\frac{f(a+h) - f(a)}{h}$$
 
-tồn tại (hữu hạn) thì ta nói $f$ *khả vi* tại $a$ và gọi $f'(a)$ là *đạo hàm* của $f$ tại $a$. Tỉ số $\dfrac{f(a+h) - f(a)}{h}$ gọi là *tỉ số sai phân*. Nếu giới hạn chỉ lấy khi $h \to 0^+$ (hoặc $h \to 0^-$) thì ta có *đạo hàm phải* $f'_+(a)$ (hoặc *đạo hàm trái* $f'_-(a)$).
+tồn tại (hữu hạn) thì ta nói $f$ *khả vi* tại $a$ và gọi $f'(a)$ là *đạo hàm* của $f$ tại $a$. Tỷ số $\dfrac{f(a+h) - f(a)}{h}$ gọi là *tỷ số sai phân*. Nếu giới hạn chỉ lấy khi $h \to 0^+$ (hoặc $h \to 0^-$) thì ta có *đạo hàm phải* $f'_+(a)$ (hoặc *đạo hàm trái* $f'_-(a)$).
 </div>
 
 Viết $x = a + h$ ta được dạng tương đương $f'(a) = \lim_{x\to a}\dfrac{f(x) - f(a)}{x - a}$. Các ký hiệu khác thường gặp là $\dfrac{df}{dx}(a)$ hoặc $\dfrac{dy}{dx}\Big\vert_{x=a}$.
@@ -108,7 +108,7 @@ $$f(a+h) - f(a) = \frac{f(a+h) - f(a)}{h}\cdot h.$$
 Khi $h \to 0$, thừa số đầu tiến tới $f'(a)$ (hữu hạn) và thừa số sau tiến tới $0$. Theo quy tắc giới hạn của tích, $f(a+h) - f(a) \to f'(a)\cdot 0 = 0$, tức $\lim_{h\to 0}f(a+h) = f(a)$.
 </div>
 
-**Tại sao khả vi lại mạnh hơn liên tục?** Liên tục chỉ đòi hỏi đồ thị không bị đứt gãy ($\Delta y \to 0$ khi $h \to 0$). Khả vi đòi hỏi nhiều hơn: $\Delta y$ phải tiến về $0$ *nhanh ít nhất bằng bậc một theo $h$*, sao cho tỉ số $\Delta y / h$ ổn định về một hằng số. Nhìn bằng hình học, đồ thị khả vi không chỉ liền nét mà còn **trơn** — khi phóng đại cực lớn quanh $a$, đường cong duỗi thẳng thành một đường thẳng duy nhất.
+**Tại sao khả vi lại mạnh hơn liên tục?** Liên tục chỉ đòi hỏi đồ thị không bị đứt gãy ($\Delta y \to 0$ khi $h \to 0$). Khả vi đòi hỏi nhiều hơn: $\Delta y$ phải tiến về $0$ *nhanh ít nhất bằng bậc một theo $h$*, sao cho tỷ số $\Delta y / h$ ổn định về một hằng số. Nhìn bằng hình học, đồ thị khả vi không chỉ liền nét mà còn **trơn** — khi phóng đại cực lớn quanh $a$, đường cong duỗi thẳng thành một đường thẳng duy nhất.
 
 Chiều ngược lại **sai**: một hàm liên tục có thể không khả vi tại điểm có "góc nhọn", điểm uốn đứng (tiếp tuyến thẳng đứng), hoặc dao động quá nhanh.
 
@@ -136,7 +136,7 @@ Cả ba kết quả $x^2$, $x^{-1}$, $x^{1/2}$ đều khớp với công thức 
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Liên tục nhưng không khả vi).** Xét $f(x) = \lvert x\rvert$ tại $x = 0$. Hàm liên tục tại $0$, nhưng tỉ số sai phân $\dfrac{\lvert h\rvert}{h}$ bằng $1$ khi $h > 0$ và $-1$ khi $h < 0$. Do đó $f'_+(0) = 1 \ne f'_-(0) = -1$. Đồ thị có một góc nhọn tại gốc tọa độ, không có tiếp tuyến duy nhất.
+**Ví dụ 3 (Liên tục nhưng không khả vi).** Xét $f(x) = \lvert x\rvert$ tại $x = 0$. Hàm liên tục tại $0$, nhưng tỷ số sai phân $\dfrac{\lvert h\rvert}{h}$ bằng $1$ khi $h > 0$ và $-1$ khi $h < 0$. Do đó $f'_+(0) = 1 \ne f'_-(0) = -1$. Đồ thị có một góc nhọn tại gốc tọa độ, không có tiếp tuyến duy nhất.
 </div>
 
 ## 6. Ứng dụng
@@ -211,7 +211,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Tại $x = 0$, $y = \lvert x\rvert$ có hai tiếp tuyến một phía với hệ số góc $-1$ và $+1$ (góc nhọn). Ngược lại, với $y = \sqrt[3]{x}$, tỉ số sai phân $\dfrac{h^{1/3}}{h} = h^{-2/3} \to +\infty$ từ cả hai phía: đồ thị có **tiếp tuyến thẳng đứng** (hệ số góc vô hạn) chứ không phải góc nhọn.
+7. Tại $x = 0$, $y = \lvert x\rvert$ có hai tiếp tuyến một phía với hệ số góc $-1$ và $+1$ (góc nhọn). Ngược lại, với $y = \sqrt[3]{x}$, tỷ số sai phân $\dfrac{h^{1/3}}{h} = h^{-2/3} \to +\infty$ từ cả hai phía: đồ thị có **tiếp tuyến thẳng đứng** (hệ số góc vô hạn) chứ không phải góc nhọn.
 8. Về toán học, sai số cắt cụt của sai phân trung tâm là $O(h^2)$ thay vì $O(h)$. Nhưng trên máy tính, nếu $h$ quá nhỏ (cỡ $10^{-16}$), hiệu $f(a+h) - f(a-h)$ bị **triệt tiêu chữ số có nghĩa (catastrophic cancellation)** do sai số làm tròn dấu phẩy động, làm kết quả sai lệch nặng. Thực tế thường chọn $h \approx 10^{-5}$.
 {: start="7"}
 
@@ -260,7 +260,7 @@ $$\tan\theta = \left\lvert\frac{2 - 1}{1 + 2\cdot 1}\right\rvert = \frac{1}{3} \
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Bản chất đạo hàm:** $f'(a) = \lim_{h\to 0}\dfrac{f(a+h)-f(a)}{h}$ là giới hạn của tỉ số sai phân — vừa là hệ số góc tiếp tuyến, vừa là tốc độ biến thiên tức thời.
+- **Bản chất đạo hàm:** $f'(a) = \lim_{h\to 0}\dfrac{f(a+h)-f(a)}{h}$ là giới hạn của tỷ số sai phân — vừa là hệ số góc tiếp tuyến, vừa là tốc độ biến thiên tức thời.
 - **Tiếp tuyến tại $(a, f(a))$:** $y = f(a) + f'(a)(x - a)$.
 - **Liên hệ khả vi – liên tục:** Khả vi tại $a \implies$ liên tục tại $a$; chiều ngược lại sai (ví dụ $\lvert x\rvert$ tại $0$ có góc nhọn, $\sqrt[3]{x}$ tại $0$ có tiếp tuyến đứng).
 - **Tính toán thực tế:** Sai phân trung tâm $\dfrac{f(a+h)-f(a-h)}{2h}$ chính xác hơn hẳn sai phân tiến nhờ triệt tiêu sai số bậc nhất.

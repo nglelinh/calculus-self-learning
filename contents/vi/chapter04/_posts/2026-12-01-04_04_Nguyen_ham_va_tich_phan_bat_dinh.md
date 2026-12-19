@@ -35,7 +35,7 @@ Bài toán này đòi hỏi phải **đi ngược từ đạo hàm về hàm g�
 ![Họ nguyên hàm F(x) = x^2 + C]({{ site.baseurl }}/img/chapter04/04_04_antiderivative_family.svg)
 *Các nguyên hàm $x^2 + C$ chỉ khác nhau một hằng số dịch chuyển theo phương thẳng đứng và có cùng hệ số góc tiếp tuyến tại mọi $x$.*
 
-Biết đạo hàm $F\'(x) = f(x)$ có nghĩa là tại mỗi hoành độ $x$, ta biết **độ dốc tiếp tuyến** của đồ thị $y = F(x)$.
+Biết đạo hàm $F'(x) = f(x)$ có nghĩa là tại mỗi hoành độ $x$, ta biết **độ dốc tiếp tuyến** của đồ thị $y = F(x)$.
 
 Hãy tưởng tượng ta vẽ được một đường cong $y = F(x)$ khớp với mọi độ dốc đó. Nếu ta dịch chuyển toàn bộ đường cong này lên hoặc xuống theo phương thẳng đứng một đoạn $C$ bất kỳ để được $y = F(x) + C$, thì độ dốc tiếp tuyến tại mọi điểm $x$ **không hề thay đổi**.
 
@@ -65,7 +65,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích khám phá</summary>
 
-1. Chỉ cần lấy đạo hàm của $F(x)$: nếu $F\'(x) = f(x)$ trên khoảng đang xét thì công thức đúng.
+1. Chỉ cần lấy đạo hàm của $F(x)$: nếu $F'(x) = f(x)$ trên khoảng đang xét thì công thức đúng.
 2. Vì đạo hàm của mọi hằng số bằng $0$, nên $F(x) + C$ luôn là nguyên hàm của $f(x)$ với mọi $C \in \mathbb{R}$.
 3. Vì miền $\mathbb{R}\setminus\{0\}$ bị **đứt đôi** tại $x = 0$, không phải là một khoảng liên thông! Định lý Lagrange không bắc cầu qua được điểm đứt $x = 0$, nên mỗi nhánh có thể tự chọn một hằng số dịch chuyển riêng.
 
@@ -74,7 +74,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 ## 4. Định nghĩa và Định lý chuẩn xác
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa 1 (Nguyên hàm, tích phân bất định).** Hàm $F$ là một nguyên hàm của $f$ trên khoảng $I$ nếu $F\'(x)=f(x)$ với mọi $x\in I$. Tập tất cả nguyên hàm của $f$ trên $I$ ký hiệu là
+**Định nghĩa 1 (Nguyên hàm, tích phân bất định).** Hàm $F$ là một nguyên hàm của $f$ trên khoảng $I$ nếu $F'(x)=f(x)$ với mọi $x\in I$. Tập tất cả nguyên hàm của $f$ trên $I$ ký hiệu là
 
 $$\int f(x)\,dx=F(x)+C,$$
 
@@ -86,7 +86,7 @@ gọi là tích phân bất định của $f$; $C$ là hằng số tuỳ ý.
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**Cần $I$ là một khoảng.** Trên $\mathbb R\setminus\lbrace0\rbrace$, hàm $F(x)=\ln\lvert x\rvert$ với $x>0$ và $F(x)=\ln\lvert x\rvert+5$ với $x<0$ vẫn có $F\'=1/x$, nhưng không có dạng $\ln\lvert x\rvert+C$ với một hằng số chung. Khi viết $\int\frac{dx}x=\ln\lvert x\rvert+C$, ta hiểu là trên từng khoảng $(0,\infty)$ hoặc $(-\infty,0)$.
+**Cần $I$ là một khoảng.** Trên $\mathbb R\setminus\lbrace0\rbrace$, hàm $F(x)=\ln\lvert x\rvert$ với $x>0$ và $F(x)=\ln\lvert x\rvert+5$ với $x<0$ vẫn có $F'=1/x$, nhưng không có dạng $\ln\lvert x\rvert+C$ với một hằng số chung. Khi viết $\int\frac{dx}x=\ln\lvert x\rvert+C$, ta hiểu là trên từng khoảng $(0,\infty)$ hoặc $(-\infty,0)$.
 </div>
 
 ### Bảng nguyên hàm cơ bản
@@ -116,15 +116,15 @@ Mỗi dòng dưới đây đều kiểm tra trực tiếp được bằng cách 
 ## 5. Chứng minh và bản chất toán học: Tại sao lại thế?
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh Định lý 1.** Đặt $H = G - F$. Trên khoảng $I$, ta có $H\' = G\' - F\' = f - f = 0$. Với hai điểm bất kỳ $x_1 < x_2$ trong khoảng $I$, định lý giá trị trung bình Lagrange (bài 02_05) cho:
+**Chứng minh Định lý 1.** Đặt $H = G - F$. Trên khoảng $I$, ta có $H' = G' - F' = f - f = 0$. Với hai điểm bất kỳ $x_1 < x_2$ trong khoảng $I$, định lý giá trị trung bình Lagrange (bài 02_05) cho:
 
-$$H(x_2) - H(x_1) = H\'(c)(x_2 - x_1) = 0 \cdot (x_2 - x_1) = 0.$$
+$$H(x_2) - H(x_1) = H'(c)(x_2 - x_1) = 0 \cdot (x_2 - x_1) = 0.$$
 
 Vậy $H(x_2) = H(x_1)$ với mọi $x_1, x_2 \in I$, tức $G - F$ là hằng số trên $I$.
 
 **Chứng minh Định lý 2.** Quy tắc tuyến tính suy ra trực tiếp từ tính tuyến tính của đạo hàm. Quy tắc (2) kiểm tra bằng quy tắc chuỗi:
 
-$$\bigl(\tfrac1aF(ax+b)\bigr)\'=\tfrac1aF\'(ax+b)\cdot a=f(ax+b).$$
+$$\bigl(\tfrac1aF(ax+b)\bigr)'=\tfrac1aF'(ax+b)\cdot a=f(ax+b).$$
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -141,7 +141,7 @@ $$\bigl(\tfrac1aF(ax+b)\bigr)\'=\tfrac1aF\'(ax+b)\cdot a=f(ax+b).$$
 Biết đạo hàm và một giá trị của hàm thì xác định được duy nhất một hàm trong họ: hằng số $C$ được chọn để khớp điều kiện.
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2.** Tìm $f$ với $f\'(x)=6x-2$ và $f(1)=4$.
+**Ví dụ 2.** Tìm $f$ với $f'(x)=6x-2$ và $f(1)=4$.
 
 Lấy nguyên hàm: $f(x)=3x^2-2x+C$. Từ $f(1)=3-2+C=4$ được $C=3$. Vậy $f(x)=3x^2-2x+3$.
 </div>
@@ -169,8 +169,8 @@ Như ở Ví dụ 3: từ gia tốc $\to$ vận tốc $\to$ vị trí, mỗi bư
 
 ### Nhóm B – Kinh tế & Học máy
 
-- **Kinh tế (Từ doanh thu biên đến hàm cầu):** Doanh thu biên của một sản phẩm là $R\'(q)=100-0.4q$ (nghìn đồng), với $R(0)=0$. Lấy nguyên hàm được doanh thu $R(q)=100q-0.2q^2$, từ đó suy ra giá bán tương ứng $p=\dfrac{R(q)}{q}=100-0.2q$: tích phân doanh thu biên cho lại đúng hàm cầu.
-- **Học máy (Softplus là nguyên hàm của Sigmoid):** Hàm sigmoid $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ đóng vai trò quan trọng trong phân loại nhị phân. Vì $\bigl(\ln(1+e^x)\bigr)\'=\dfrac{e^x}{1+e^x}$, ta có:
+- **Kinh tế (Từ doanh thu biên đến hàm cầu):** Doanh thu biên của một sản phẩm là $R'(q)=100-0.4q$ (nghìn đồng), với $R(0)=0$. Lấy nguyên hàm được doanh thu $R(q)=100q-0.2q^2$, từ đó suy ra giá bán tương ứng $p=\dfrac{R(q)}{q}=100-0.2q$: tích phân doanh thu biên cho lại đúng hàm cầu.
+- **Học máy (Softplus là nguyên hàm của Sigmoid):** Hàm sigmoid $\sigma(x)=\dfrac{1}{1+e^{-x}}=\dfrac{e^x}{1+e^x}$ đóng vai trò quan trọng trong phân loại nhị phân. Vì $\bigl(\ln(1+e^x)\bigr)'=\dfrac{e^x}{1+e^x}$, ta có:
 
   $$\int\sigma(x)\,dx=\ln(1+e^x)+C .$$
 
@@ -210,14 +210,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Tìm $f$ biết $f\'\'(x)=12x$, $f\'(0)=-2$, $f(0)=1$.
-6. Tìm $F$ xác định trên $\mathbb R\setminus\lbrace0\rbrace$ với $F\'(x)=\dfrac1x$, $F(1)=0$ và $F(-1)=5$. Vì sao điều này không mâu thuẫn với Định lý 1?
+5. Tìm $f$ biết $f''(x)=12x$, $f'(0)=-2$, $f(0)=1$.
+6. Tìm $F$ xác định trên $\mathbb R\setminus\lbrace0\rbrace$ với $F'(x)=\dfrac1x$, $F(1)=0$ và $F(-1)=5$. Vì sao điều này không mâu thuẫn với Định lý 1?
 {: start="5"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. $f\'(x)=6x^2-2$, $f(x)=2x^3-2x+1$.
+5. $f'(x)=6x^2-2$, $f(x)=2x^3-2x+1$.
 6. $F(x)=\ln x$ với $x>0$ và $F(x)=\ln(-x)+5$ với $x<0$. Định lý 1 chỉ áp dụng trên một khoảng; miền này gồm hai khoảng rời nhau, mỗi khoảng có hằng số riêng.
 {: start="5"}
 
@@ -232,7 +232,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Trên $(-\infty, 0)$, $x < 0$ nên $\ln x$ không xác định! Khi viết $\ln\lvert x\rvert + C$, với $x < 0$ ta có $\lvert x\rvert = -x$, và $(\ln(-x))\' = \dfrac{-1}{-x} = \dfrac{1}{x}$.
+7. Trên $(-\infty, 0)$, $x < 0$ nên $\ln x$ không xác định! Khi viết $\ln\lvert x\rvert + C$, với $x < 0$ ta có $\lvert x\rvert = -x$, và $(\ln(-x))' = \dfrac{-1}{-x} = \dfrac{1}{x}$.
 8. **Cả ba bạn đều đúng!** Vì đạo hàm của cả ba hàm đều bằng $\sin x\cos x$. Chúng chỉ sai khác nhau một hằng số: $\dfrac{1}{2}\sin^2 x - \left(-\dfrac{1}{2}\cos^2 x\right) = \dfrac{1}{2}$, và $-\dfrac{1}{4}\cos 2x = \dfrac{1}{2}\sin^2 x - \dfrac{1}{4}$.
 {: start="7"}
 
@@ -246,7 +246,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Định lý Liouville (1835) phát biểu rằng nếu $f(x)e^{g(x)}$ có nguyên hàm sơ cấp (với $f, g$ là hàm hữu tỉ, $g$ khác hằng) thì tồn tại hàm hữu tỉ $R(x)$ sao cho $R\'(x) + R(x)g\'(x) = f(x)$. Với $e^{-x^2}$, phương trình $R\'(x) - 2xR(x) = 1$ vô nghiệm trong tập hàm hữu tỉ (so sánh bậc hoặc cực điểm ở vô cùng sẽ dẫn đến mâu thuẫn).
+9. Định lý Liouville (1835) phát biểu rằng nếu $f(x)e^{g(x)}$ có nguyên hàm sơ cấp (với $f, g$ là hàm hữu tỷ, $g$ khác hằng) thì tồn tại hàm hữu tỷ $R(x)$ sao cho $R'(x) + R(x)g'(x) = f(x)$. Với $e^{-x^2}$, phương trình $R'(x) - 2xR(x) = 1$ vô nghiệm trong tập hàm hữu tỷ (so sánh bậc hoặc cực điểm ở vô cùng sẽ dẫn đến mâu thuẫn).
 {: start="9"}
 
 </details>
@@ -277,7 +277,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 ## 8. Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Bản chất hình học:** $F$ là nguyên hàm của $f$ trên khoảng $I$ nếu $F\' = f$; họ nguyên hàm $F(x) + C$ là một họ đường cong song song theo phương $Oy$.
+- **Bản chất hình học:** $F$ là nguyên hàm của $f$ trên khoảng $I$ nếu $F' = f$; họ nguyên hàm $F(x) + C$ là một họ đường cong song song theo phương $Oy$.
 - **Vai trò của "một khoảng":** Mọi nguyên hàm trên *cùng một khoảng* chỉ sai khác một hằng số $C$. Nếu miền bị ngắt quãng (như $\mathbb{R}\setminus\{0\}$), mỗi nhánh có hằng số riêng.
 - **Công cụ nền tảng:** Nắm vững bảng nguyên hàm cơ bản, quy tắc tuyến tính, quy tắc $\int f(ax+b)\,dx = \frac{1}{a}F(ax+b)+C$, và luôn kiểm tra ngược lại bằng cách lấy đạo hàm.
 - **Bài toán giá trị ban đầu & giới hạn sơ cấp:** Dùng điều kiện ban đầu để xác định $C$; ghi nhớ rằng nhiều hàm liên tục (như $e^{-x^2}$) có nguyên hàm nhưng không biểu diễn được bằng hàm sơ cấp.

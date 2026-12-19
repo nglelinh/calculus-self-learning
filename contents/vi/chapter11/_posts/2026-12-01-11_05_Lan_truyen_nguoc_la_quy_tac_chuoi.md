@@ -80,7 +80,7 @@ Nhận xét trực giác: nút cộng `$+$` chia đều gradient ra các nhánh;
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Nơ-ron logistic + cross-entropy).** $z=wx+b$, $a=\sigma(z)=\dfrac1{1+e^{-z}}$, $L=-[y\ln a+(1-y)\ln(1-a)]$. Vì $\sigma\'=\sigma(1-\sigma)$:
+**Ví dụ 2 (Nơ-ron logistic + cross-entropy).** $z=wx+b$, $a=\sigma(z)=\dfrac1{1+e^{-z}}$, $L=-[y\ln a+(1-y)\ln(1-a)]$. Vì $\sigma'=\sigma(1-\sigma)$:
 
 $$\bar z=\Big(-\frac ya+\frac{1-y}{1-a}\Big)a(1-a)=a-y,\qquad\bar w=(a-y)x,\qquad\bar b=a-y.$$
 
@@ -120,14 +120,14 @@ có sai số $O(\varepsilon^2)$. Với Ví dụ 3, chọn $\varepsilon=10^{-6}$ 
 
 **Tầng 2 – Hiểu bản chất (Conceptual).**
 
-3. Chứng minh $\sigma\'(z)=\sigma(z)(1-\sigma(z))$.
-4. Tính $f\'(3)$ cho $f=x\cdot x+x$ bằng đồ thị tính toán, trong đó nút $x$ có ba cạnh đi ra.
+3. Chứng minh $\sigma'(z)=\sigma(z)(1-\sigma(z))$.
+4. Tính $f'(3)$ cho $f=x\cdot x+x$ bằng đồ thị tính toán, trong đó nút $x$ có ba cạnh đi ra.
 {: start="3"}
 
 <details markdown="1">
 <summary>Đáp án Tầng 2</summary>
 
-3. $\sigma\'=\dfrac{e^{-z}}{(1+e^{-z})^2}=\sigma\cdot\dfrac{e^{-z}}{1+e^{-z}}=\sigma(1-\sigma)$.
+3. $\sigma'=\dfrac{e^{-z}}{(1+e^{-z})^2}=\sigma\cdot\dfrac{e^{-z}}{1+e^{-z}}=\sigma(1-\sigma)$.
 4. Ba nhánh đóng góp $x+x+1$, tổng $2x+1=7$, khớp với đạo hàm $x^2+x$.
 {: start="3"}
 
@@ -177,7 +177,7 @@ Tuyển chọn $10$ bài tập Quy tắc chuỗi, Gradient, Hàm ẩn và Taylor
 5. Tìm hướng tăng nhanh nhất của $f(x, y) = \ln(x^2 + y^2)$ tại $(1, 1)$.
 6. Tính $y'(x)$ từ phương trình hàm ẩn $x e^y + y e^x - 1 = 0$.
 7. Tính $\dfrac{\partial z}{\partial x}$ và $\dfrac{\partial z}{\partial y}$ từ phương trình $x^2 + y^2 + z^2 = 3xyz$.
-8. Tính ma trận Jacobi của phép biến đổi toạ độ cực $x = r\cos\varphi$, $y = r\sin\varphi$.
+8. Tính ma trận Jacobi của phép biến đổi tọa độ cực $x = r\cos\varphi$, $y = r\sin\varphi$.
 9. Khai triển Taylor bậc $2$ của $f(x, y) = e^x \cos y$ quanh $(0, 0)$.
 10. Chứng minh hàm $z = f(x - at)$ thỏa phương trình truyền sóng một chiều $\dfrac{\partial z}{\partial t} + a\dfrac{\partial z}{\partial x} = 0$.
 

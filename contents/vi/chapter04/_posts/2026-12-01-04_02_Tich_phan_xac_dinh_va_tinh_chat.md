@@ -74,7 +74,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích khám phá</summary>
 
 1. Một điểm gián đoạn chỉ nằm trong tối đa $2$ đoạn con của phân hoạch. Độ dài các đoạn con này không vượt quá $\lVert P\rVert$, nên sai lệch trong tổng Riemann tối đa cỡ $2M\lVert P\rVert \to 0$.
-2. Trong *mọi* đoạn con nhỏ tùy ý $[x_{i-1}, x_i]$, luôn tồn tại cả số hữu tỉ lẫn số vô tỉ. Vì thế dù chia mịn đến đâu, người chọn $\xi_i$ hữu tỉ luôn ra $1$, còn người chọn $\xi_i$ vô tỉ luôn ra $0$: hai tổng không bao giờ tiến lại gần nhau.
+2. Trong *mọi* đoạn con nhỏ tùy ý $[x_{i-1}, x_i]$, luôn tồn tại cả số hữu tỷ lẫn số vô tỷ. Vì thế dù chia mịn đến đâu, người chọn $\xi_i$ hữu tỷ luôn ra $1$, còn người chọn $\xi_i$ vô tỷ luôn ra $0$: hai tổng không bao giờ tiến lại gần nhau.
 3. Tách thành $\int_{-2}^2 x^3\,dx + \int_{-2}^2 5\,dx$. Hàm $x^3$ lẻ trên $[-2, 2]$ nên phần âm và dương triệt tiêu thành $0$; phần còn lại là hình chữ nhật rộng $4$, cao $5$, diện tích bằng $20$.
 
 </details>
@@ -103,7 +103,7 @@ Hàm khả tích thì bị chặn.
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**Hàm bị chặn nhưng không khả tích.** Hàm Dirichlet $D(x)=1$ nếu $x$ hữu tỉ, $D(x)=0$ nếu $x$ vô tỉ. Trên $[0,1]$, mọi đoạn con đều chứa cả số hữu tỉ lẫn vô tỉ. Chọn mọi $\xi_i$ hữu tỉ thì tổng Riemann bằng $1$; chọn mọi $\xi_i$ vô tỉ thì bằng $0$. Không có giới hạn chung, nên $D$ không khả tích Riemann.
+**Hàm bị chặn nhưng không khả tích.** Hàm Dirichlet $D(x)=1$ nếu $x$ hữu tỷ, $D(x)=0$ nếu $x$ vô tỷ. Trên $[0,1]$, mọi đoạn con đều chứa cả số hữu tỷ lẫn vô tỷ. Chọn mọi $\xi_i$ hữu tỷ thì tổng Riemann bằng $1$; chọn mọi $\xi_i$ vô tỷ thì bằng $0$. Không có giới hạn chung, nên $D$ không khả tích Riemann.
 </div>
 
 <div class="textbook-theorem" markdown="1">
@@ -251,7 +251,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Tích phân Lebesgue gom các điểm $x$ có cùng mức giá trị $f(x)$ lại rồi nhân với "độ đo" (measure) của tập điểm đó. Với hàm Dirichlet trên $[0,1]$, tập các số hữu tỉ $\mathbb{Q}\cap[0,1]$ là tập đếm được nên có độ đo Lebesgue bằng $0$, còn tập số vô tỉ có độ đo bằng $1$. Do đó $\int_{[0,1]} D\,d\mu = 1\cdot 0 + 0\cdot 1 = 0$.
+9. Tích phân Lebesgue gom các điểm $x$ có cùng mức giá trị $f(x)$ lại rồi nhân với "độ đo" (measure) của tập điểm đó. Với hàm Dirichlet trên $[0,1]$, tập các số hữu tỷ $\mathbb{Q}\cap[0,1]$ là tập đếm được nên có độ đo Lebesgue bằng $0$, còn tập số vô tỷ có độ đo bằng $1$. Do đó $\int_{[0,1]} D\,d\mu = 1\cdot 0 + 0\cdot 1 = 0$.
 {: start="9"}
 
 </details>

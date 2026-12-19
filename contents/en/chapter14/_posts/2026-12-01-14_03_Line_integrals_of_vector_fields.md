@@ -35,40 +35,40 @@ In school physics, work is force times distance. When the force varies with posi
 
 $$\int_CF\cdot dr=\int_a^bF(r(t))\cdot r'(t)\,dt.$$
 
-In the plane, with $F=(P,Q)$ and $r=(x(t),y(t))$, we write $\int_CP\,dx+Q\,dy=\int_a^b\big(P\,x\'(t)+Q\,y\'(t)\big)dt$.
+In the plane, with $F=(P,Q)$ and $r=(x(t),y(t))$, we write $\int_CP\,dx+Q\,dy=\int_a^b\big(P\,x'(t)+Q\,y'(t)\big)dt$.
 </div>
 
-With the unit tangent $T=r\'/\lVert r\'\rVert$, $F\cdot r\'\,dt=(F\cdot T)\lVert r\'\rVert\,dt$, so $\int_CF\cdot dr=\int_C(F\cdot T)\,ds$: the arc-length integral of the tangential component of the force.
+With the unit tangent $T=r'/\lVert r'\rVert$, $F\cdot r'\,dt=(F\cdot T)\lVert r'\rVert\,dt$, so $\int_CF\cdot dr=\int_C(F\cdot T)\,ds$: the arc-length integral of the tangential component of the force.
 
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** Let $-C$ be $C$ traversed in the opposite direction. Then $\int_{-C}F\cdot dr=-\int_CF\cdot dr$. A reparametrisation preserving the direction does not change the value.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** Parametrise $-C$ by $\tilde r(u)=r(a+b-u)$, $u\in[a,b]$, so $\tilde r\'(u)=-r\'(a+b-u)$. Substituting $t=a+b-u$:
+**Proof.** Parametrise $-C$ by $\tilde r(u)=r(a+b-u)$, $u\in[a,b]$, so $\tilde r'(u)=-r'(a+b-u)$. Substituting $t=a+b-u$:
 
 $$\int_a^bF(\tilde r(u))\cdot\tilde r'(u)\,du=-\int_a^bF(r(a+b-u))\cdot r'(a+b-u)\,du=-\int_a^bF(r(t))\cdot r'(t)\,dt.$$
 
-For a reparametrisation $t=\varphi(u)$ with $\varphi\'>0$, the substitution of lesson 14_02 without the absolute value gives the same value.
+For a reparametrisation $t=\varphi(u)$ with $\varphi'>0$, the substitution of lesson 14_02 without the absolute value gives the same value.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter14/line-integral-work-en.html" title="Work along a path" description="Bend the path from A to B; compare conservative and non-conservative fields." height="720px" %}
 
 <div class="textbook-example" markdown="1">
-**Example 1 (Circulation).** $F=(-y,x)$ along the unit circle counter-clockwise, $r=(\cos t,\sin t)$: $F\cdot r\'=\sin^2t+\cos^2t=1$, so $\oint_CF\cdot dr=2\pi$. The force always points along the motion, so the work around the closed loop is positive.
+**Example 1 (Circulation).** $F=(-y,x)$ along the unit circle counter-clockwise, $r=(\cos t,\sin t)$: $F\cdot r'=\sin^2t+\cos^2t=1$, so $\oint_CF\cdot dr=2\pi$. The force always points along the motion, so the work around the closed loop is positive.
 </div>
 
 <div class="textbook-example" markdown="1">
 **Example 2 (Path dependence).** $F=(x^2,xy)$ from $(0,0)$ to $(1,1)$.
 
 - The segment $r=(t,t)$: $\int_0^1(t^2+t^2)\,dt=\tfrac23$.
-- The parabola $r=(t,t^2)$, $r\'=(1,2t)$: $\int_0^1(t^2+t\cdot t^2\cdot2t)\,dt=\tfrac13+\tfrac25=\tfrac{11}{15}$.
+- The parabola $r=(t,t^2)$, $r'=(1,2t)$: $\int_0^1(t^2+t\cdot t^2\cdot2t)\,dt=\tfrac13+\tfrac25=\tfrac{11}{15}$.
 
 Two paths with the same endpoints give different work. Lesson 14_04 tells us when this cannot happen.
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 3 (Gravity).** $F=(0,0,-mg)$. For any path $r(t)$ from height $h_1$ to $h_2$: $F\cdot r\'=-mg\,z\'(t)$, so the work is $-mg(h_2-h_1)$, depending only on the end heights. Descending along a helix or falling straight down gives the same work.
+**Example 3 (Gravity).** $F=(0,0,-mg)$. For any path $r(t)$ from height $h_1$ to $h_2$: $F\cdot r'=-mg\,z'(t)$, so the work is $-mg(h_2-h_1)$, depending only on the end heights. Descending along a helix or falling straight down gives the same work.
 </div>
 
 ## Applications
@@ -88,7 +88,7 @@ Two paths with the same endpoints give different work. Lesson 14_04 tells us whe
 <summary>Answers</summary>
 
 1. $r=(t,2t)$: $\int_0^1(2t+2t)\,dt=2$.
-2. $F\cdot r\'=-\cos t\sin t+\sin t\cos t=0$, so the integral is 0. A radial force is perpendicular to the motion.
+2. $F\cdot r'=-\cos t\sin t+\sin t\cos t=0$, so the integral is 0. A radial force is perpendicular to the motion.
 
 </details>
 
@@ -116,7 +116,7 @@ Two paths with the same endpoints give different work. Lesson 14_04 tells us whe
 <details markdown="1">
 <summary>Hints</summary>
 
-5. $F\cdot r\'=-k\,r\cdot r\'=-\tfrac k2\tfrac{d}{dt}\lVert r\rVert^2$; integrate.
+5. $F\cdot r'=-k\,r\cdot r'=-\tfrac k2\tfrac{d}{dt}\lVert r\rVert^2$; integrate.
 6. $\lvert F\cdot T\rvert\le\lVert F\rVert\le M$, so $\lvert\int(F\cdot T)\,ds\rvert\le\int M\,ds=ML$.
 {: start="5"}
 
@@ -146,7 +146,7 @@ Two paths with the same endpoints give different work. Lesson 14_04 tells us whe
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- $\int_CF\cdot dr=\int_a^bF(r(t))\cdot r\'(t)\,dt=\int_CP\,dx+Q\,dy=\int_C(F\cdot T)\,ds$.
+- $\int_CF\cdot dr=\int_a^bF(r(t))\cdot r'(t)\,dt=\int_CP\,dx+Q\,dy=\int_C(F\cdot T)\,ds$.
 - Reversing the direction changes the sign; a direction-preserving reparametrisation does not.
 - In general the integral depends on the path; gravity and spring forces are exceptions.
 - The circulation $\oint v\cdot dr$ measures how a flow swirls along a loop.
