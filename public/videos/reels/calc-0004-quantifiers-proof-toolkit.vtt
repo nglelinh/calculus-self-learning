@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.840
+4 công cụ chứng minh trong giải tích: ∀/∃, phản đảo, phản chứng & quy nạp!
+
+00:00:18.125 --> 00:00:29.245
+THỨ TỰ LÀ TẤT CẢ: ∀x ∃y P(x, y)  ≠  ∃y ∀x P(x, y)!
+
+00:00:36.917 --> 00:00:46.917
+Quy tắc phủ định: ¬(∀ε > 0, ∃δ > 0, P)  ⇔  ∃ε > 0, ∀δ > 0, ¬P!
+
+00:00:54.583 --> 00:01:05.463
+Chứng minh trực tiếp (P ⇒ Q): nháp ngược tìm δ, trình bày xuôi từ δ!
+
+00:01:13.125 --> 00:01:23.685
+Phản đảo: (P ⇒ Q)  ⇔  (¬Q ⇒ ¬P)  (tương đương logic tuyệt đối!).
+
+00:01:31.333 --> 00:01:41.573
+Phản chứng: giả sử ¬P ⇒ gặp mâu thuẫn ⇒ kết luận P đúng!
+
+00:01:49.250 --> 00:02:00.690
+√2 ∉ ℚ: giả sử √2 = p/q tối giản ⇒ 2 | p và 2 | q (mâu thuẫn!).
+
+00:02:08.375 --> 00:02:19.415
+Quy nạp: (1) Cơ sở P(1) đúng • (2) P(k) ⇒ P(k+1) • Kết luận ∀n ∈ ℕ P(n)!
+
+00:02:27.083 --> 00:02:36.683
+Bác bỏ ∀x P(x): chỉ cần 1 PHẢN VÍ DỤ duy nhất (vd: f(x) = |x| tại 0)!
+
+00:02:44.333 --> 00:02:55.213
+∀/∃ & phủ định • Trực tiếp • Phản đảo • Phản chứng • Quy nạp • Phản ví dụ.

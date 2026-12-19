@@ -88,6 +88,8 @@ Giới hạn bằng $2$. Lý do hình học: với mọi $x \ne 1$, $\dfrac{x^2-
 
 {% include reel.html src="calc-0101-limit-intuition.mp4" caption="Thoát bẫy 0/0 khi tính vận tốc tức thời, lỗ thủng trên đồ thị, ba kiểu không tồn tại giới hạn và bẫy radian/dấu phẩy động." %}
 
+{% include reel.html src="calc-0101-limit-table-traps.mp4" caption="Chuyên sâu: Bẫy bảng số, làm tròn dấu phẩy động, lỗ thủng khả khử và tiệm cận đứng (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Bản chất toán học: Tại sao được phép "rút gọn rồi thay số"?
 
 Ở Ví dụ 1, ta đã rút gọn thừa số $(x-1)$ ở tử và mẫu rồi thay $x = 1$ vào $x + 1$. Tại sao thao tác đó lại hợp lệ về mặt toán học khi hàm ban đầu thậm chí không xác định tại $x = 1$?
