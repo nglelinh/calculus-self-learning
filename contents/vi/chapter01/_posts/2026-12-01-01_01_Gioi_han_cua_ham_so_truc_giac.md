@@ -102,7 +102,7 @@ Câu trả lời nằm ở định lý sau:
 
 **Giải thích bản chất:** Định nghĩa giới hạn chỉ quan tâm tới các điểm $x \ne a$ nằm trong một lân cận quanh $a$. Trên tập $x \ne a$, hai hàm $f(x) = \dfrac{x^2-1}{x-1}$ và $g(x) = x + 1$ cho *cùng một giá trị tại mọi điểm*. Vì vậy, nếu $g(x)$ tiến tới $2$ khi $x \to 1$, thì $f(x)$ bắt buộc cũng phải tiến tới $2$. Bài 01_02 sẽ chứng minh chặt chẽ điều này bằng ngôn ngữ $\varepsilon$–$\delta$.
 
-### Ba kịch bản khiến giới hạn không tồn tại
+### Ba trường hợp khiến giới hạn không tồn tại
 
 Không phải lúc nào việc đi bộ từ hai phía về $x = a$ cũng hội tụ về một độ cao hữu hạn. Có đúng ba tình huống phổ biến làm $\lim_{x\to a} f(x)$ không tồn tại:
 
@@ -157,8 +157,6 @@ Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng 
 Cách khắc phục tự nhiên là biến đổi đại số trước khi tính: dùng $1-\cos x=2\sin^2\tfrac{x}{2}$ thì máy tính cho kết quả chính xác $0{,}5$. Bảng số trên máy tính chỉ đáng tin khi công thức tránh được việc trừ hai số gần bằng nhau.
 
 ## 6. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng.
 
 **Tầng 1 – Tính toán (Computational).**
 

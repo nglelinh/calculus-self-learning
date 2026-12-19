@@ -65,7 +65,7 @@ Ví dụ quen thuộc nhất là chuỗi hình học $\sum_{n=0}^\infty x^n = \f
 
 {% include reel.html src="calc-0802-power-series-radius.mp4" caption="Cuộc đua giữa hệ số và lũy thừa trên khoảng hội tụ, lý giải cực phức khiến 1/(1+x²) có bán kính bằng 1, công thức tìm R và kiểm tra hai đầu mút (video có lời, khoảng 3 phút 2 giây)." %}
 
-{% include reel.html src="calc-0801-power-series-radius.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): 3 kịch bản bán kính hội tụ R (0, hữu hạn, ∞), công thức tỷ số, lý do tiêu chuẩn tỷ số bất lực tại hai đầu mút và quy trình kiểm tra biên để chốt miền hội tụ [−1, 1) (khoảng 3 phút 4 giây)." %}
+{% include reel.html src="calc-0801-power-series-radius.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): 3 trường hợp bán kính hội tụ R (0, hữu hạn, ∞), công thức tỷ số, lý do tiêu chuẩn tỷ số bất lực tại hai đầu mút và quy trình kiểm tra biên để chốt miền hội tụ [−1, 1) (khoảng 3 phút 4 giây)." %}
 
 ## 3. Bản chất toán học: Bổ đề Abel và bán kính hội tụ
 
@@ -183,8 +183,6 @@ $$G(s) = \sum_{n=0}^\infty p_n s^n.$$
 Vì $\sum_{n=0}^\infty p_n = 1$ (hội tụ tại $s = 1$), bổ đề Abel đảm bảo $G(s)$ có bán kính hội tụ $R \ge 1$ và luôn hội tụ tuyệt đối ít nhất trên $[-1, 1]$. Ví dụ, với phân phối hình học $p_n = (1-p)p^n$ ($0 < p < 1$), ta có $G(s) = \dfrac{1-p}{1-ps}$ với bán kính hội tụ $R = \dfrac{1}{p} > 1$, cho phép lấy đạo hàm tại $s = 1$ để tính ngay kỳ vọng và phương sai.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá, kèm phần bài tập bổ sung theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

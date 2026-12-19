@@ -107,7 +107,7 @@ Kết luận: lon tiết kiệm nhôm nhất có **chiều cao bằng đường 
 <div class="textbook-example" markdown="1">
 **Thí nghiệm khám phá (Độ nhạy quanh điểm tối ưu).** Kiểm tra mức tăng diện tích nhôm khi bán kính $r$ lệch khỏi giá trị tối ưu $r^* \approx 3{,}745\text{ cm}$ của lon $330\text{ ml}$:
 
-| Kịch bản | Bán kính $r$ (cm) | Độ lệch $\frac{r - r^*}{r^*}$ | Diện tích $S(r)$ ($\text{cm}^2$) | Mức tăng $\frac{S(r) - S_{\min}}{S_{\min}}$ |
+| Trường hợp | Bán kính $r$ (cm) | Độ lệch $\frac{r - r^*}{r^*}$ | Diện tích $S(r)$ ($\text{cm}^2$) | Mức tăng $\frac{S(r) - S_{\min}}{S_{\min}}$ |
 |---|---|---|---|---|
 | Tối ưu lý thuyết | $3{,}745$ | $0\%$ | $264{,}4$ | $0\%$ |
 | Lệch $-10\%$ | $3{,}371$ | $-10\%$ | $267{,}2$ | $+1{,}06\%$ |
@@ -168,8 +168,6 @@ $$w = \frac{\sum x_i y_i}{\sum x_i^2} = \frac{1\cdot 2 + 2\cdot 3 + 3\cdot 7}{1^
 Vì $L''(w) = 2\sum x_i^2 > 0$, $L$ là hàm lồi ngặt nên đây là min toàn cục duy nhất. Hồi quy tuyến tính nhiều biến (chương 12) làm đúng công việc này bằng gradient.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng, tiếp nối bởi mức tổng hợp Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
