@@ -89,7 +89,7 @@ Tương tự khi $x \to -\infty$.
 </div>
 
 **Điểm cần lưu ý:**
-- **Hai phía $\pm\infty$ có thể có hai tiệm cận khác nhau:** Với hàm phân thức hữu tỉ, tiệm cận xiên ở $+\infty$ và $-\infty$ là một. Nhưng với hàm chứa căn như $f(x) = \sqrt{x^2 + 2x}$, khi $x \to +\infty$ ta có $\sqrt{x^2} = x$ cho tiệm cận $y = x + 1$, còn khi $x \to -\infty$ thì $\sqrt{x^2} = -x$ lại cho tiệm cận $y = -x - 1$!
+- **Hai phía $\pm\infty$ có thể có hai tiệm cận khác nhau:** Với hàm phân thức hữu tỷ, tiệm cận xiên ở $+\infty$ và $-\infty$ là một. Nhưng với hàm chứa căn như $f(x) = \sqrt{x^2 + 2x}$, khi $x \to +\infty$ ta có $\sqrt{x^2} = x$ cho tiệm cận $y = x + 1$, còn khi $x \to -\infty$ thì $\sqrt{x^2} = -x$ lại cho tiệm cận $y = -x - 1$!
 - **Cực đại địa phương có thể nhỏ hơn cực tiểu địa phương:** Ở các hàm có tiệm cận đứng chia đồ thị thành hai nhánh rời nhau (như $\frac{x^2}{x-1}$), đỉnh của nhánh trái có thể nằm thấp hơn hẳn đáy của nhánh phải.
 - **Đồ thị *có thể* cắt tiệm cận ngang hoặc xiên:** Tiệm cận chỉ mô tả hành vi khi $x \to \pm\infty$, không cấm đồ thị cắt qua nó ở vùng hữu hạn (ví dụ $y = \frac{\sin x}{x}$ cắt tiệm cận ngang $y = 0$ vô số lần!).
 
@@ -229,14 +229,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy lựa chọn)* Khi tìm tiệm cận xiên của hàm phân thức hữu tỉ bậc tử lớn hơn bậc mẫu đúng $1$ (như $\frac{x^3}{x^2-1}$), cách nào nhanh hơn: dùng công thức giới hạn $a, b$ của Định lý 1 hay dùng phép chia đa thức? Khi nào *bắt buộc* phải dùng công thức giới hạn?
+7. *(Tư duy lựa chọn)* Khi tìm tiệm cận xiên của hàm phân thức hữu tỷ bậc tử lớn hơn bậc mẫu đúng $1$ (như $\frac{x^3}{x^2-1}$), cách nào nhanh hơn: dùng công thức giới hạn $a, b$ của Định lý 1 hay dùng phép chia đa thức? Khi nào *bắt buộc* phải dùng công thức giới hạn?
 8. *(Tư duy phản biện)* Có ý kiến cho rằng: *"Đồ thị hàm số có thể tiệm cận với đường tiệm cận của nó ở vô cực, nhưng không bao giờ được phép cắt đường tiệm cận."* Phát biểu này đúng với loại tiệm cận nào và sai với loại tiệm cận nào? Hãy nêu ví dụ minh họa.
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Với phân thức hữu tỉ, **chia đa thức** nhanh hơn hẳn vì đọc ra ngay $ax + b$ và cả phần dư cho biết đồ thị nằm trên hay dưới tiệm cận. Với các hàm vô tỉ hoặc siêu việt (như $\sqrt{x^2+2x}$, $x + e^{-x}$, $x\arctan x$), không chia đa thức được nên **bắt buộc** dùng hai giới hạn của Định lý 1.
+7. Với phân thức hữu tỷ, **chia đa thức** nhanh hơn hẳn vì đọc ra ngay $ax + b$ và cả phần dư cho biết đồ thị nằm trên hay dưới tiệm cận. Với các hàm vô tỷ hoặc siêu việt (như $\sqrt{x^2+2x}$, $x + e^{-x}$, $x\arctan x$), không chia đa thức được nên **bắt buộc** dùng hai giới hạn của Định lý 1.
 8. Với **tiệm cận đứng** $x = x_0$, nếu $x_0$ không thuộc miền xác định (hàm phân thức, logarit) thì đồ thị không cắt. Nhưng với **tiệm cận ngang hoặc xiên**, đồ thị hoàn toàn có thể cắt tiệm cận tại hữu hạn điểm — thậm chí vô số điểm, như $y = \dfrac{\sin x}{x}$ cắt tiệm cận ngang $y = 0$ tại $x = k\pi$ ($k \in \mathbb{Z}\setminus\{0\}$), hoặc $y = x + \dfrac{x}{x^2+1}$ cắt tiệm cận xiên $y = x$ tại $(0, 0)$.
 {: start="7"}
 

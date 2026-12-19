@@ -15,7 +15,7 @@ excerpt: "The implicit function theorem for F(x,y)=0 with proof, the formula y'=
 **Learning objectives.** After this lesson you can:
 
 - state and prove the implicit function theorem for an equation $F(x,y)=0$;
-- compute $y\'$, $z_x$, $z_y$ of an implicit function without solving the equation;
+- compute $y'$, $z_x$, $z_y$ of an implicit function without solving the equation;
 - recognise the nonzero-Jacobian condition for systems.
 
 </div>
@@ -48,14 +48,14 @@ $$0=F(x+h,g(x+h))-F(x,g(x))=F_x(P)\,h+F_y(P)\,k$$
 for some point $P$ on the segment joining the two points. So $k/h=-F_x(P)/F_y(P)$. As $h\to0$, $k\to0$ (because $g$ is continuous), $P\to(x,g(x))$, and continuity of $F_x$, $F_y$ gives the formula.
 </div>
 
-To remember the formula: differentiate $F(x,y(x))=0$ in $x$ with the chain rule, $F_x+F_yy\'=0$.
+To remember the formula: differentiate $F(x,y(x))=0$ in $x$ with the chain rule, $F_x+F_yy'=0$.
 
 <div class="textbook-example" markdown="1">
-**Example 1.** The circle $x^2+y^2=25$ at $(3,4)$: $y\'=-\tfrac{2x}{2y}=-\tfrac34$. At $(5,0)$, $F_y=0$: the theorem does not apply, and indeed near $(5,0)$ the circle is not the graph of a function $y(x)$ (the tangent is vertical).
+**Example 1.** The circle $x^2+y^2=25$ at $(3,4)$: $y'=-\tfrac{2x}{2y}=-\tfrac34$. At $(5,0)$, $F_y=0$: the theorem does not apply, and indeed near $(5,0)$ the circle is not the graph of a function $y(x)$ (the tangent is vertical).
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 2 (Folium of Descartes).** $x^3+y^3=6xy$ at $(3,3)$: $F_x=3x^2-6y=9$, $F_y=3y^2-6x=9$, so $y\'=-1$.
+**Example 2 (Folium of Descartes).** $x^3+y^3=6xy$ at $(3,3)$: $F_x=3x^2-6y=9$, $F_y=3y^2-6x=9$, so $y'=-1$.
 </div>
 
 ## Three variables and systems
@@ -88,28 +88,28 @@ not $1$ as "cancelling fractions" would suggest.
 
 **Basic.**
 
-1. Find $y\'$ at $(1,2)$ for $x^2+xy+y^2=7$.
-2. Find $y\'$ at $(0,1)$ for $e^y+xy=e$.
+1. Find $y'$ at $(1,2)$ for $x^2+xy+y^2=7$.
+2. Find $y'$ at $(0,1)$ for $e^y+xy=e$.
 
 <details markdown="1">
 <summary>Answers</summary>
 
-1. $F_x=2x+y=4$, $F_y=x+2y=5$, $y\'=-4/5$.
-2. $F_x=y=1$, $F_y=e^y+x=e$, $y\'=-1/e$.
+1. $F_x=2x+y=4$, $F_y=x+2y=5$, $y'=-4/5$.
+2. $F_x=y=1$, $F_y=e^y+x=e$, $y'=-1/e$.
 
 </details>
 
 **Intermediate.**
 
 3. $z$ is defined by $xyz+z^3=2$ near $(1,1,1)$. Find $z_x$ and $z_y$ there.
-4. For $x^2+y^2=25$, show that $y\'\'=-25/y^3$.
+4. For $x^2+y^2=25$, show that $y''=-25/y^3$.
 {: start="3"}
 
 <details markdown="1">
 <summary>Answers</summary>
 
 3. $F_x=yz=1$, $F_y=xz=1$, $F_z=xy+3z^2=4$, so $z_x=z_y=-1/4$.
-4. $y\'=-x/y$; $y\'\'=-\dfrac{y-xy\'}{y^2}=-\dfrac{y^2+x^2}{y^3}=-\dfrac{25}{y^3}$.
+4. $y'=-x/y$; $y''=-\dfrac{y-xy'}{y^2}=-\dfrac{y^2+x^2}{y^3}=-\dfrac{25}{y^3}$.
 {: start="3"}
 
 </details>
@@ -155,7 +155,7 @@ not $1$ as "cancelling fractions" would suggest.
 ## Summary
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- If $F(a,b)=0$ and $F_y(a,b)\ne0$, then nearby there is a unique $y=g(x)$ and $g\'=-F_x/F_y$.
+- If $F(a,b)=0$ and $F_y(a,b)\ne0$, then nearby there is a unique $y=g(x)$ and $g'=-F_x/F_y$.
 - Three variables: $z_x=-F_x/F_z$, $z_y=-F_y/F_z$.
 - Systems: the Jacobian with respect to the unknowns must be nonzero.
 - Applications: the marginal rate of substitution and the cyclic relation $-1$ in thermodynamics.

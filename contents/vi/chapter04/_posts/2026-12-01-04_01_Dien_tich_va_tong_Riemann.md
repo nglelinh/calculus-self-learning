@@ -177,7 +177,7 @@ Như ở Ví dụ 3, quãng đường là "diện tích" dưới đồ thị v�
 
 ### Nhóm B – Kinh tế & Học máy
 
-- **Kinh tế (Tổng chi phí từ chi phí biên):** Chi phí biên của một xưởng là $C\'(q)=50-0.2q$ (nghìn đồng/sản phẩm) với $0\le q\le100$. Chi phí tăng thêm khi sản xuất từ $0$ đến $100$ sản phẩm xấp xỉ bằng tổng giữa với $n=4$, $\Delta q=25$: các điểm giữa $12.5,\ 37.5,\ 62.5,\ 87.5$ cho
+- **Kinh tế (Tổng chi phí từ chi phí biên):** Chi phí biên của một xưởng là $C'(q)=50-0.2q$ (nghìn đồng/sản phẩm) với $0\le q\le100$. Chi phí tăng thêm khi sản xuất từ $0$ đến $100$ sản phẩm xấp xỉ bằng tổng giữa với $n=4$, $\Delta q=25$: các điểm giữa $12.5,\ 37.5,\ 62.5,\ 87.5$ cho
 
   $$M_4=25\,(47.5+42.5+37.5+32.5)=4000\ \text{nghìn đồng}.$$
 

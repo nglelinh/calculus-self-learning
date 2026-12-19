@@ -60,7 +60,7 @@ với $\varepsilon\to 0$ khi $(\Delta x,\Delta y)\to(0,0)$ (quy ước $\varepsi
 
 $$\frac{\Delta z}{\Delta t}=f_x\frac{\Delta x}{\Delta t}+f_y\frac{\Delta y}{\Delta t}\pm\varepsilon\sqrt{\Big(\frac{\Delta x}{\Delta t}\Big)^2+\Big(\frac{\Delta y}{\Delta t}\Big)^2}.$$
 
-Khi $\Delta t\to 0$: do $x, y$ liên tục nên $(\Delta x,\Delta y)\to(0,0)$ và $\varepsilon\to 0$, trong khi căn thức tiến tới $\sqrt{x\'(t)^2+y\'(t)^2}$ hữu hạn. Số hạng cuối triệt tiêu về $0$, cho ta công thức cần chứng minh.
+Khi $\Delta t\to 0$: do $x, y$ liên tục nên $(\Delta x,\Delta y)\to(0,0)$ và $\varepsilon\to 0$, trong khi căn thức tiến tới $\sqrt{x'(t)^2+y'(t)^2}$ hữu hạn. Số hạng cuối triệt tiêu về $0$, cho ta công thức cần chứng minh.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -68,7 +68,7 @@ Khi $\Delta t\to 0$: do $x, y$ liên tục nên $(\Delta x,\Delta y)\to(0,0)$ v�
 
 $$\frac{dz}{dt}=2xy\cdot(-\sin t)+x^2\cos t=-2\cos t\sin^2t+\cos^3t.$$
 
-Kiểm tra trực tiếp bằng cách thế vào: $z=\cos^2t\sin t \implies z\'=-2\cos t\sin^2t+\cos^3t$. Hai cách khớp hoàn toàn.
+Kiểm tra trực tiếp bằng cách thế vào: $z=\cos^2t\sin t \implies z'=-2\cos t\sin^2t+\cos^3t$. Hai cách khớp hoàn toàn.
 </div>
 
 Nếu có **nhiều tham số** $x=x(s,t)$, $y=y(s,t)$, ta chỉ cần cố định từng tham số một và áp dụng Định lý 1:
@@ -83,7 +83,7 @@ $$z_r=f_x\cos\theta+f_y\sin\theta,\qquad z_\theta=-f_x\,r\sin\theta+f_y\,r\cos\t
 Thử với $f=x^2+y^2$: $z_r=2x\cos\theta+2y\sin\theta=2r$, khớp với $z=r^2$.
 </div>
 
-{% include reel.html src="chain-rule-jacobian.mp4" caption="Quy tắc chuỗi và ma trận Jacobi: điểm chạy trên đường tròn, ô lưới nhỏ qua hai phép biến đổi G rồi F, hệ số phóng diện tích nhân với nhau, kiểm tra bằng số, sơ đồ đường đi, nhân ma trận, toạ độ cực và tốc độ tăng trưởng (video không lời, khoảng 3 phút 12 giây)." %}
+{% include reel.html src="chain-rule-jacobian.mp4" caption="Quy tắc chuỗi và ma trận Jacobi: điểm chạy trên đường tròn, ô lưới nhỏ qua hai phép biến đổi G rồi F, hệ số phóng diện tích nhân với nhau, kiểm tra bằng số, sơ đồ đường đi, nhân ma trận, tọa độ cực và tốc độ tăng trưởng (video không lời, khoảng 3 phút 12 giây)." %}
 
 {% include reel.html src="calc-1004-multivar-chain-rule.mp4" caption="Bổ sung đào sâu (có lời thuyết minh): Quy tắc dây chuyền nhiều biến qua sơ đồ cây phụ thuộc, nhân dọc theo nhánh và cộng mọi con đường cho cả 1 tham số t (dz/dt = ∇z · r′(t)) lẫn 2 tham số (u, v) (khoảng 3 phút 4 giây)." %}
 
@@ -156,7 +156,7 @@ Nếu vốn tăng $5\%/\text{năm}$, lao động tăng $1\%/\text{năm}$ và $A$
 <summary>Đáp án Tầng 2</summary>
 
 3. $\begin{pmatrix}1&1\\y&x\end{pmatrix}$, Jacobian $x-y$.
-4. Đặt $s=x-ct$: $u_t=f\'(s)\cdot(-c)$, $u_x=f\'(s) \implies u_t+cu_x=0$. Đây là sóng giữ nguyên hình dạng $f$ dịch chuyển sang phải với vận tốc $c$.
+4. Đặt $s=x-ct$: $u_t=f'(s)\cdot(-c)$, $u_x=f'(s) \implies u_t+cu_x=0$. Đây là sóng giữ nguyên hình dạng $f$ dịch chuyển sang phải với vận tốc $c$.
 {: start="3"}
 
 </details>
@@ -220,7 +220,7 @@ Nếu vốn tăng $5\%/\text{năm}$, lao động tăng $1\%/\text{năm}$ và $A$
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Quy tắc chuỗi:** $\dfrac{dz}{dt}=f_xx\'+f_yy\'$; chứng minh trực tiếp từ định nghĩa khả vi.
+- **Quy tắc chuỗi:** $\dfrac{dz}{dt}=f_xx'+f_yy'$; chứng minh trực tiếp từ định nghĩa khả vi.
 - **Nhiều biến trung gian:** cộng tích các đạo hàm dọc theo mọi nhánh nối từ biến gốc đến đầu ra.
 - **Ma trận Jacobi:** xấp xỉ tuyến tính tốt nhất của $F:\mathbb{R}^n\to\mathbb{R}^m$; quy tắc chuỗi là phép nhân ma trận $J_{F\circ G}=J_F\,J_G$.
 - **Tọa độ cực:** Jacobian bằng $r$; ứng dụng vào hạch toán tăng trưởng kinh tế.

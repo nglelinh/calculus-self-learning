@@ -175,7 +175,7 @@ As in Example 3, distance is the "area" under the velocity–time graph. By the 
 
 ### Group B – Economics & Machine Learning
 
-- **Economics (Total cost from marginal cost):** A workshop's marginal cost is $C\'(q)=50-0.2q$ (thousand VND per item) for $0\le q\le100$. The additional cost of producing from $0$ to $100$ items is approximated by the midpoint sum with $n=4$, $\Delta q=25$: midpoints $12.5,\ 37.5,\ 62.5,\ 87.5$ give
+- **Economics (Total cost from marginal cost):** A workshop's marginal cost is $C'(q)=50-0.2q$ (thousand VND per item) for $0\le q\le100$. The additional cost of producing from $0$ to $100$ items is approximated by the midpoint sum with $n=4$, $\Delta q=25$: midpoints $12.5,\ 37.5,\ 62.5,\ 87.5$ give
 
   $$M_4=25\,(47.5+42.5+37.5+32.5)=4000\ \text{thousand VND}.$$
 

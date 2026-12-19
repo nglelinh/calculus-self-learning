@@ -53,7 +53,7 @@ Each edge is used once in the backward pass, so the backward pass costs the same
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 2 (A logistic neuron).** $z=wx+b$, $a=\sigma(z)=\dfrac1{1+e^{-z}}$, $L=-[y\ln a+(1-y)\ln(1-a)]$. Since $\sigma\'=\sigma(1-\sigma)$,
+**Example 2 (A logistic neuron).** $z=wx+b$, $a=\sigma(z)=\dfrac1{1+e^{-z}}$, $L=-[y\ln a+(1-y)\ln(1-a)]$. Since $\sigma'=\sigma(1-\sigma)$,
 
 $$\bar z=\Big(-\frac ya+\frac{1-y}{1-a}\Big)a(1-a)=a-y,\qquad\bar w=(a-y)x,\qquad\bar b=a-y.$$
 
@@ -91,14 +91,14 @@ When writing a backward pass yourself, compare it with the central difference $\
 
 **Intermediate.**
 
-3. Prove that $\sigma\'(z)=\sigma(z)(1-\sigma(z))$.
-4. Compute $f\'(3)$ for $f=x\cdot x+x$ with a computational graph in which the node $x$ has three outgoing edges.
+3. Prove that $\sigma'(z)=\sigma(z)(1-\sigma(z))$.
+4. Compute $f'(3)$ for $f=x\cdot x+x$ with a computational graph in which the node $x$ has three outgoing edges.
 {: start="3"}
 
 <details markdown="1">
 <summary>Answers</summary>
 
-3. $\sigma\'=\dfrac{e^{-z}}{(1+e^{-z})^2}=\sigma\cdot\dfrac{e^{-z}}{1+e^{-z}}=\sigma(1-\sigma)$.
+3. $\sigma'=\dfrac{e^{-z}}{(1+e^{-z})^2}=\sigma\cdot\dfrac{e^{-z}}{1+e^{-z}}=\sigma(1-\sigma)$.
 4. The three branches contribute $x+x+1$, total $2x+1=7$, as theorem 1 predicts.
 {: start="3"}
 

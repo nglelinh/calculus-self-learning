@@ -23,7 +23,7 @@ excerpt: "Fermat's theorem in several variables, the second-derivative test with
 
 ## Why this lesson
 
-In one variable, extrema occur where $f\'=0$, and the sign of $f\'\'$ tells a valley from a peak. Two variables add a third possibility: a **saddle point**, curving up in one direction and down in another. In deep learning, most critical points of a loss function are saddle points rather than minima.
+In one variable, extrema occur where $f'=0$, and the sign of $f''$ tells a valley from a peak. Two variables add a third possibility: a **saddle point**, curving up in one direction and down in another. In deep learning, most critical points of a loss function are saddle points rather than minima.
 
 ## The necessary condition
 
@@ -35,7 +35,7 @@ In one variable, extrema occur where $f\'=0$, and the sign of $f\'\'$ tells a va
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof.** The one-variable function $g(t)=f(a+te_1)$ has a local extremum at $t=0$, so $g\'(0)=f_x(a)=0$ (Fermat's theorem in one variable). Similarly $f_y(a)=0$.
+**Proof.** The one-variable function $g(t)=f(a+te_1)$ has a local extremum at $t=0$, so $g'(0)=f_x(a)=0$ (Fermat's theorem in one variable). Similarly $f_y(a)=0$.
 </div>
 
 A point with $\nabla f=0$ is a **critical point** (or stationary point). The condition is only necessary: $f=xy$ has $\nabla f(0,0)=0$ but the origin is not an extremum.

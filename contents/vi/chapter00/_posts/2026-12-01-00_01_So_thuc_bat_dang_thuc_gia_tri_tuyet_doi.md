@@ -42,7 +42,7 @@ Trả lời ba câu hỏi này chính là nắm được ba phần chính của 
 ![Khoảng cách trị tuyệt đối x - a nhỏ hơn delta và cận trên đúng sup S]({{ site.baseurl }}/img/chapter00/00_01_abs_inequality_sup.svg)
 *Khoảng cách $\lvert x - a\rvert < \delta$ trên trục số (trên) và minh họa $\inf S = 1$, $\sup S = 3 \notin S$ cho $S = [1, 3)$ (dưới).*
 
-Tập số thực $\mathbb{R}$ gồm các số hữu tỉ ($\tfrac{1}{2}$, $-3$, $0{,}75$) và vô tỉ ($\sqrt{2}$, $\pi$, $e$), được hình dung như toàn bộ các điểm lấp đầy một đường thẳng liên tục (trục số). Trên $\mathbb{R}$ có hai quy tắc thứ tự cơ bản:
+Tập số thực $\mathbb{R}$ gồm các số hữu tỷ ($\tfrac{1}{2}$, $-3$, $0{,}75$) và vô tỷ ($\sqrt{2}$, $\pi$, $e$), được hình dung như toàn bộ các điểm lấp đầy một đường thẳng liên tục (trục số). Trên $\mathbb{R}$ có hai quy tắc thứ tự cơ bản:
 - nếu $a<b$ thì $a+c<b+c$ với mọi $c\in\mathbb{R}$ (tịnh tiến trục số giữ nguyên thứ tự);
 - nếu $a<b$ và $c>0$ thì $ac<bc$; nếu $c<0$ thì $ac>bc$ (nhân số âm làm lật ngược trục số nên đổi chiều bất đẳng thức).
 
@@ -142,7 +142,7 @@ Cận dưới và cận dưới đúng $\inf A$ định nghĩa tương tự, đ�
 **Tiên đề về cận trên đúng (tính đầy đủ của $\mathbb{R}$).** Mọi tập con khác rỗng, bị chặn trên của $\mathbb{R}$ đều có cận trên đúng trong $\mathbb{R}$.
 </div>
 
-**Tại sao tiên đề này quan trọng đến vậy?** Tập số hữu tỉ $\mathbb{Q}$ *không* có tính chất này: tập $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace$ bị chặn trên bởi $2$, nhưng "cận trên sát nhất" của nó là $\sqrt2\notin\mathbb{Q}$ — tức trục số hữu tỉ bị "thủng lỗ" tại $\sqrt{2}$. Tính đầy đủ của $\mathbb{R}$ đảm bảo trục số thực không có lỗ thủng, và mọi định lý chính của Giải tích 1 (định lý giá trị trung gian, định lý Weierstrass, sự hội tụ của dãy đơn điệu bị chặn) đều đứng trên nền tảng này.
+**Tại sao tiên đề này quan trọng đến vậy?** Tập số hữu tỷ $\mathbb{Q}$ *không* có tính chất này: tập $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace$ bị chặn trên bởi $2$, nhưng "cận trên sát nhất" của nó là $\sqrt2\notin\mathbb{Q}$ — tức trục số hữu tỷ bị "thủng lỗ" tại $\sqrt{2}$. Tính đầy đủ của $\mathbb{R}$ đảm bảo trục số thực không có lỗ thủng, và mọi định lý chính của Giải tích 1 (định lý giá trị trung gian, định lý Weierstrass, sự hội tụ của dãy đơn điệu bị chặn) đều đứng trên nền tảng này.
 
 Làm thế nào chứng minh một số $s$ là $\sup A$ mà không phải kiểm tra vô hạn cận trên $M$ khác? Ý tưởng rất trực giác: nếu $s$ là cận trên *sát nhất*, thì chỉ cần lùi vào trong một khoảng $\varepsilon > 0$ nhỏ tùy ý (tới $s-\varepsilon$), lập tức phải chạm vào ít nhất một phần tử của $A$ (nếu không thì $s-\varepsilon$ đã là cận trên nhỏ hơn $s$ rồi!).
 

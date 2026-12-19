@@ -66,7 +66,7 @@ $$\iint_D(1+2y)\,dA=\pi+0=\pi.$$
 </div>
 
 <div class="textbook-example" markdown="1">
-**Example 3 (A curve instead of a surface).** $\iint_S\operatorname{curl}F\cdot n\,dS$ with $F=(xz,yz,xy)$, where $S$ is the part of the sphere $x^2+y^2+z^2=4$ inside the cylinder $x^2+y^2=1$ and above the $xy$-plane, oriented outward. Its boundary is the circle $x^2+y^2=1$ at $z=\sqrt3$: $r=(\cos t,\sin t,\sqrt3)$. $F\cdot r\'=-\sqrt3\cos t\sin t+\sqrt3\sin t\cos t=0$, so the answer is 0.
+**Example 3 (A curve instead of a surface).** $\iint_S\operatorname{curl}F\cdot n\,dS$ with $F=(xz,yz,xy)$, where $S$ is the part of the sphere $x^2+y^2+z^2=4$ inside the cylinder $x^2+y^2=1$ and above the $xy$-plane, oriented outward. Its boundary is the circle $x^2+y^2=1$ at $z=\sqrt3$: $r=(\cos t,\sin t,\sqrt3)$. $F\cdot r'=-\sqrt3\cos t\sin t+\sqrt3\sin t\cos t=0$, so the answer is 0.
 </div>
 
 **Consequences.** If $S_1$, $S_2$ have the same boundary $C$ (with the same orientation), then $\iint_{S_1}\operatorname{curl}F\cdot n=\iint_{S_2}\operatorname{curl}F\cdot n$. On a closed surface (no boundary), the flux of a curl is 0. And if $\operatorname{curl}F=0$ on all of $\mathbb R^3$, then $\oint_CF\cdot dr=0$ for every closed curve (span a surface over $C$), so $F$ is conservative (lesson 14_04).

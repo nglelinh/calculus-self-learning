@@ -45,7 +45,7 @@ $$f(a+h)=f(a)+\nabla f(a)\cdot h+\tfrac12h^\top H(a)h+R(h),\qquad\frac{R(h)}{\lV
 
 $$g'(t)=\nabla f(a+th)\cdot h,\qquad g''(t)=h^\top H(a+th)\,h.$$
 
-(Differentiate $g\'(t)=f_xh_1+f_yh_2$ once more and combine $f_{xy}=f_{yx}$.) The one-variable Taylor formula with the Lagrange remainder (lesson 08_01) gives $g(1)=g(0)+g\'(0)+\tfrac12g\'\'(\theta)$ for some $\theta\in(0,1)$. Hence
+(Differentiate $g'(t)=f_xh_1+f_yh_2$ once more and combine $f_{xy}=f_{yx}$.) The one-variable Taylor formula with the Lagrange remainder (lesson 08_01) gives $g(1)=g(0)+g'(0)+\tfrac12g''(\theta)$ for some $\theta\in(0,1)$. Hence
 
 $$R(h)=\tfrac12h^\top\big(H(a+\theta h)-H(a)\big)h,\qquad\lvert R(h)\rvert\le\tfrac12\lVert H(a+\theta h)-H(a)\rVert\,\lVert h\rVert^2,$$
 

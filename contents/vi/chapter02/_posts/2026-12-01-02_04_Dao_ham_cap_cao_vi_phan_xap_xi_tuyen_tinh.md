@@ -53,7 +53,7 @@ Câu hỏi đặt ra là: **có quy tắc nào cho ta biết ngay độ nhạy c
 <div class="textbook-example" markdown="1">
 **Thí nghiệm 1.** Xét hàm $f(x) = \sqrt{x}$ quanh $a = 4$, với $f(4) = 2$ và $f'(4) = \dfrac{1}{4} = 0{,}25$. Ta dùng xấp xỉ tuyến tính $L(4+h) = 2 + 0{,}25h$ để ước lượng $\sqrt{4+h}$ khi thu nhỏ $h$:
 
-| $h$ | Giá trị đúng $\sqrt{4+h}$ | Xấp xỉ $L(4+h) = 2 + 0{,}25h$ | Sai số $\lvert \Delta y - dy\rvert$ | Tỉ số $\dfrac{\text{Sai số}}{h^2}$ |
+| $h$ | Giá trị đúng $\sqrt{4+h}$ | Xấp xỉ $L(4+h) = 2 + 0{,}25h$ | Sai số $\lvert \Delta y - dy\rvert$ | Tỷ số $\dfrac{\text{Sai số}}{h^2}$ |
 |---|---|---|---|---|
 | $1$ | $2{,}236068$ | $2{,}250000$ | $0{,}013932$ | $0{,}0139$ |
 | $0{,}1$ | $2{,}024846$ | $2{,}025000$ | $0{,}000154$ | $0{,}0154$ |

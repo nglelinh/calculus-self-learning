@@ -187,7 +187,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Tìm điểm trên mặt phẳng $6x+3y+2z=6$ gần gốc toạ độ nhất.
+5. Tìm điểm trên mặt phẳng $6x+3y+2z=6$ gần gốc tọa độ nhất.
 6. Chứng minh rằng bốn điểm $A,B,C,D$ đồng phẳng khi và chỉ khi $\overrightarrow{AD}\cdot(\overrightarrow{AB}\times\overrightarrow{AC})=0$, và kiểm tra cho $(1,0,0)$, $(0,2,0)$, $(0,0,3)$, $\left(\tfrac13,\tfrac23,1\right)$.
 {: start="5"}
 
@@ -223,7 +223,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Các hệ số $\alpha, \beta, \gamma$ chính là tỉ số diện tích các tam giác con $\frac{S_{PBC}}{S_{ABC}}$, $\frac{S_{APC}}{S_{ABC}}$, $\frac{S_{ABP}}{S_{ABC}}$, có thể tính trực tiếp bằng tích có hướng! Phương pháp **Möller–Trumbore** nổi tiếng trong đồ họa tính trực tiếp $(t, \beta, \gamma)$ chỉ bằng tích vô hướng và tích có hướng mà không cần dựng phương trình mặt phẳng riêng.
+9. Các hệ số $\alpha, \beta, \gamma$ chính là tỷ số diện tích các tam giác con $\frac{S_{PBC}}{S_{ABC}}$, $\frac{S_{APC}}{S_{ABC}}$, $\frac{S_{ABP}}{S_{ABC}}$, có thể tính trực tiếp bằng tích có hướng! Phương pháp **Möller–Trumbore** nổi tiếng trong đồ họa tính trực tiếp $(t, \beta, \gamma)$ chỉ bằng tích vô hướng và tích có hướng mà không cần dựng phương trình mặt phẳng riêng.
 {: start="9"}
 
 </details>

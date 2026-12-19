@@ -59,7 +59,7 @@ Vì $H$ đối xứng (định lý Schwarz), $H$ có hai trục cong chính tr�
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Hàm một biến $g(t)=f(a+te_1)$ đạt cực trị địa phương tại $t=0$ nên $g\'(0)=f_x(a)=0$ (định lý Fermat một biến). Tương tự $f_y(a)=0$.
+**Chứng minh.** Hàm một biến $g(t)=f(a+te_1)$ đạt cực trị địa phương tại $t=0$ nên $g'(0)=f_x(a)=0$ (định lý Fermat một biến). Tương tự $f_y(a)=0$.
 </div>
 
 Điểm có $\nabla f(a)=0$ gọi là **điểm tới hạn** (điểm dừng). Để phân loại mà không cần tính trực tiếp trị riêng, ta dùng định thức $D = \det H = \lambda_1\lambda_2$:
@@ -88,7 +88,7 @@ $$Q=Ap^2+2Bpq+Cq^2=A\Big(p+\frac BAq\Big)^2+\frac DAq^2.$$
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Phân loại điểm tới hạn của $f=x^3-3x+y^2$.
-$\nabla f=(3x^2-3, 2y)=0 \implies (1,0)$ và $(-1,0)$. Ma trận Hessian $H=\operatorname{diag}(6x,2)$:
+$\nabla f=(3x^2-3, 2y)=0 \implies (1,0)$ và $(-1,0)$. ma trận Hessian $H=\operatorname{diag}(6x,2)$:
 - Tại $(1,0)$: $D=12>0$, $f_{xx}=6>0 \implies$ cực tiểu địa phương, $f=-2$.
 - Tại $(-1,0)$: $D=-12<0 \implies$ điểm yên ngựa.
 </div>

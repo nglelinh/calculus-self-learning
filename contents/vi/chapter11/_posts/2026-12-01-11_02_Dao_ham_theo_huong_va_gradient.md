@@ -50,7 +50,7 @@ $$D_uf(a)=\lim_{h\to 0}\frac{f(a+hu)-f(a)}{h}.$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Đặt $g(h)=f(a+hu)=f(a_1+hu_1,a_2+hu_2)$. Theo định nghĩa, $D_uf(a)=g\'(0)$. Áp dụng quy tắc chuỗi (bài 11_01), $g\'(0)=f_x(a)u_1+f_y(a)u_2=\nabla f(a)\cdot u$.
+**Chứng minh.** Đặt $g(h)=f(a+hu)=f(a_1+hu_1,a_2+hu_2)$. Theo định nghĩa, $D_uf(a)=g'(0)$. Áp dụng quy tắc chuỗi (bài 11_01), $g'(0)=f_x(a)u_1+f_y(a)u_2=\nabla f(a)\cdot u$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -74,7 +74,7 @@ Từ công thức tích vô hướng $D_uf = \nabla f \cdot u = \lVert\nabla f\r
 <div class="textbook-proof" markdown="1">
 **Chứng minh.** (1) Vì $\lVert u\rVert=1$, $D_uf=\lVert\nabla f\rVert\cos\theta$ đạt cực đại khi $\cos\theta=1$ ($\theta=0$, cùng hướng $\nabla f$) và cực tiểu khi $\cos\theta=-1$ ($\theta=\pi$, ngược hướng $\nabla f$).
 
-(2) Xét đường cong khả vi $r(t)$ bất kỳ nằm hoàn toàn trên đường đồng mức $f=c$ và đi qua $r(0)=a$. Khi đó $f(r(t))=c$ với mọi $t$. Lấy đạo hàm hai vế theo $t$ bằng quy tắc chuỗi: $\nabla f(r(t))\cdot r\'(t)=0$. Tại $t=0$, $\nabla f(a)\cdot r\'(0)=0$, tức $\nabla f(a)$ vuông góc với vector tiếp tuyến của mọi đường cong nằm trên mức đi qua $a$.
+(2) Xét đường cong khả vi $r(t)$ bất kỳ nằm hoàn toàn trên đường đồng mức $f=c$ và đi qua $r(0)=a$. Khi đó $f(r(t))=c$ với mọi $t$. Lấy đạo hàm hai vế theo $t$ bằng quy tắc chuỗi: $\nabla f(r(t))\cdot r'(t)=0$. Tại $t=0$, $\nabla f(a)\cdot r'(0)=0$, tức $\nabla f(a)$ vuông góc với vector tiếp tuyến của mọi đường cong nằm trên mức đi qua $a$.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter11/gradient-directional.html" title="Đạo hàm theo hướng và gradient" description="Kéo điểm và xoay hướng u; D_u f lớn nhất theo hướng gradient." height="700px" %}

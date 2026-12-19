@@ -71,7 +71,7 @@ $$f(a+h)=f(a)+\nabla f(a)\cdot h+\tfrac12h^\top H(a)h+R(h),\qquad\frac{R(h)}{\lV
 
 $$g'(t)=\nabla f(a+th)\cdot h,\qquad g''(t)=h^\top H(a+th)\,h.$$
 
-Theo công thức Taylor một biến với phần dư Lagrange (bài 08_01), tồn tại $\theta\in(0,1)$ sao cho $g(1)=g(0)+g\'(0)+\tfrac12g\'\'(\theta)$. Do đó
+Theo công thức Taylor một biến với phần dư Lagrange (bài 08_01), tồn tại $\theta\in(0,1)$ sao cho $g(1)=g(0)+g'(0)+\tfrac12g''(\theta)$. Do đó
 
 $$R(h)=\tfrac12h^\top\big(H(a+\theta h)-H(a)\big)h,\qquad\lvert R(h)\rvert\le\tfrac12\lVert H(a+\theta h)-H(a)\rVert\,\lVert h\rVert^2.$$
 
@@ -173,7 +173,7 @@ Quay lại hàm mất mát dẹt $L=(w_1-1)^2+10w_2^2$ từ $(0,1)$ ở bài 11_
 
 9. Viết khai triển Taylor bậc $2$ của $f(x, y) = e^x \cos y$ quanh $(0, 0)$ kèm phần dư Peano.
 10. Khai triển đa thức $f(x, y) = x^2 + xy + y^2 - 2x - 4y + 3$ theo lũy thừa của $(x - 1)$ và $(y - 1)$.
-11. Tìm và phân loại các điểm dừng của $f(x, y) = x^3 + y^3 - 3xy$ bằng ma trận Hesse.
+11. Tìm và phân loại các điểm dừng của $f(x, y) = x^3 + y^3 - 3xy$ bằng ma trận Hessian.
 12. Tìm và phân loại các điểm dừng của $f(x, y) = x^4 + y^4 - 2x^2 + 4xy - 2y^2$ (chú ý xét trực tiếp điểm suy biến).
 13. Viết khai triển Taylor bậc $2$ của $f(x, y) = \ln(1 + x + 2y)$ quanh $(0, 0)$ và dùng nó tính gần đúng $f(-0.01, 0.02)$.
 14. Chứng minh rằng nếu $f(x, y)$ khả vi cấp hai đạt cực tiểu địa phương tại $\mathbf{a}$, thì $\nabla f(\mathbf{a}) = \mathbf{0}$ và $\mathbf{h}^T H_f(\mathbf{a})\mathbf{h} \ge 0$ với mọi $\mathbf{h} \in \mathbb{R}^2$.

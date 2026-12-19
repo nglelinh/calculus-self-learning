@@ -14,9 +14,9 @@ excerpt: "Định nghĩa chính xác của giới hạn, cách chọn δ theo ε
 
 **Mục tiêu học tập.** Sau bài này, người học có thể:
 
-- giải thích được *vì sao* trực giác "gần tuỳ ý" cần được hình thức hoá thành trò chơi sai số $\varepsilon$–$\delta$;
+- giải thích được *vì sao* trực giác "gần tuỳ ý" cần được hình thức hóa thành trò chơi sai số $\varepsilon$–$\delta$;
 - phát biểu định nghĩa $\varepsilon$–$\delta$ của $\lim_{x\to a}f(x)=L$ và diễn giải bằng hình ảnh dải ngang, dải dọc;
-- chứng minh giới hạn của hàm bậc nhất, bậc hai và hàm hữu tỉ đơn giản bằng cách chọn $\delta$ theo $\varepsilon$;
+- chứng minh giới hạn của hàm bậc nhất, bậc hai và hàm hữu tỷ đơn giản bằng cách chọn $\delta$ theo $\varepsilon$;
 - chứng minh giới hạn (nếu có) là duy nhất bằng bất đẳng thức tam giác;
 - chứng minh một giới hạn không tồn tại bằng phủ định định nghĩa $\varepsilon$–$\delta$.
 
@@ -83,7 +83,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Nếu $\varepsilon = 14$ mà chọn $\delta = 2$, thì tại $x = 4{,}9$ ($0 < \lvert x - 3\rvert < 2$), ta có $\lvert 4{,}9^2 - 9\rvert = 15{,}01 > 14$ — thất bại! Phép $\min(1, \dots)$ ép $\lvert x - 3\rvert < 1$ trước để khống chế $2 < x < 4$, nhờ đó $\lvert x + 3\rvert < 7$ luôn đúng.
 2. Số $7$ là chặn trên của $\lvert x + 3\rvert$ khi $\lvert x - 3\rvert < 1$. Nếu giả sử trước $\lvert x - 3\rvert < 0{,}5$, thì $2{,}5 < x < 3{,}5 \implies \lvert x + 3\rvert < 6{,}5$, nên có thể chọn $\delta = \min\left(0{,}5,\, \dfrac{\varepsilon}{6{,}5}\right)$ — hoàn toàn hợp lệ!
-3. Có! Trong trò chơi $\varepsilon$–$\delta$, nếu một $\delta$ đã thắng thì mọi $\delta\' \in (0, \delta)$ (dải dọc hẹp hơn) đều thắng. Ta không cần tìm $\delta$ lớn nhất, chỉ cần tìm **một** $\delta > 0$ đủ nhỏ.
+3. Có! Trong trò chơi $\varepsilon$–$\delta$, nếu một $\delta$ đã thắng thì mọi $\delta' \in (0, \delta)$ (dải dọc hẹp hơn) đều thắng. Ta không cần tìm $\delta$ lớn nhất, chỉ cần tìm **một** $\delta > 0$ đủ nhỏ.
 
 </details>
 </div>
@@ -161,7 +161,7 @@ Hãy dùng công cụ tương tác và video dưới đây để quan sát cơ c
 ## 6. Ứng dụng
 
 ### Nhóm A – Kỹ thuật đo lường và hiệu chuẩn cảm biến
-Bài toán cảm biến PT100 ở mục mở đầu chính là một bước kiểm chứng $\lim_{T\to25}R(T)=R(25)$ với $\varepsilon=0{,}1$. Vì $R(T)$ là hàm bậc nhất với độ nhạy (hệ số góc) $0{,}385\,\Omega/^\circ\text{C}$, mọi yêu cầu sai số $\varepsilon$ của mạch đo đều quy đổi ngay thành dung sai điều khiển nhiệt độ $\delta=\varepsilon/0{,}385$. Trong thiết kế phần cứng, tỉ số $\varepsilon/\delta$ chính là hệ số khuếch đại sai số của cảm biến.
+Bài toán cảm biến PT100 ở mục mở đầu chính là một bước kiểm chứng $\lim_{T\to25}R(T)=R(25)$ với $\varepsilon=0{,}1$. Vì $R(T)$ là hàm bậc nhất với độ nhạy (hệ số góc) $0{,}385\,\Omega/^\circ\text{C}$, mọi yêu cầu sai số $\varepsilon$ của mạch đo đều quy đổi ngay thành dung sai điều khiển nhiệt độ $\delta=\varepsilon/0{,}385$. Trong thiết kế phần cứng, tỷ số $\varepsilon/\delta$ chính là hệ số khuếch đại sai số của cảm biến.
 
 ### Nhóm B – Học máy: Độ nhạy Lipschitz và độ bền mô hình
 Một mô hình $f$ có tính chất $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$ (với hằng số Lipschitz $K > 0$) thì với mọi ngưỡng sai số đầu ra $\varepsilon$ ta luôn chọn được $\delta=\varepsilon/K$. Nghiên cứu về độ bền của mạng nơ-ron trước nhiễu đối kháng (adversarial robustness) dùng đúng ý tưởng này: nếu giữ hằng số Lipschitz $K$ của mạng đủ nhỏ, nhiễu nhỏ ($\delta$) ở ảnh đầu vào không thể làm xác suất dự đoán đầu ra nhảy vọt quá $\varepsilon$.
@@ -230,13 +230,13 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Khám phá)* Tổng quát hoá Ví dụ 1: nếu $f$ thoả mãn điều kiện Lipschitz $\lvert f(x) - f(a)\rvert \le K\lvert x - a\rvert$ với mọi $x$ gần $a$ (trong đó $K > 0$ là hằng số), hãy chứng minh $\lim_{x\to a} f(x) = f(a)$ chỉ trong một dòng chọn $\delta$. Ngược lại, hàm $f(x) = \sqrt{x}$ tại $a = 0$ (xét phía phải $x \ge 0$) có thoả điều kiện Lipschitz không, và $\delta$ theo $\varepsilon$ là gì?
+9. *(Khám phá)* Tổng quát hóa Ví dụ 1: nếu $f$ thoả mãn điều kiện Lipschitz $\lvert f(x) - f(a)\rvert \le K\lvert x - a\rvert$ với mọi $x$ gần $a$ (trong đó $K > 0$ là hằng số), hãy chứng minh $\lim_{x\to a} f(x) = f(a)$ chỉ trong một dòng chọn $\delta$. Ngược lại, hàm $f(x) = \sqrt{x}$ tại $a = 0$ (xét phía phải $x \ge 0$) có thoả điều kiện Lipschitz không, và $\delta$ theo $\varepsilon$ là gì?
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Với mọi $\varepsilon > 0$, chọn $\delta = \varepsilon/K$: khi $\lvert x - a\rvert < \delta$ thì $\lvert f(x) - f(a)\rvert \le K\lvert x - a\rvert < K\delta = \varepsilon$. Với $f(x) = \sqrt{x}$ tại $0^+$: tỉ số $\frac{\sqrt{x}-0}{x-0} = \frac{1}{\sqrt{x}} \to +\infty$, nên **không** có hằng số Lipschitz $K$ hữu hạn; tuy nhiên vẫn có giới hạn phải bằng $0$ bằng cách chọn $\delta = \varepsilon^2$.
+9. Với mọi $\varepsilon > 0$, chọn $\delta = \varepsilon/K$: khi $\lvert x - a\rvert < \delta$ thì $\lvert f(x) - f(a)\rvert \le K\lvert x - a\rvert < K\delta = \varepsilon$. Với $f(x) = \sqrt{x}$ tại $0^+$: tỷ số $\frac{\sqrt{x}-0}{x-0} = \frac{1}{\sqrt{x}} \to +\infty$, nên **không** có hằng số Lipschitz $K$ hữu hạn; tuy nhiên vẫn có giới hạn phải bằng $0$ bằng cách chọn $\delta = \varepsilon^2$.
 {: start="9"}
 
 </details>

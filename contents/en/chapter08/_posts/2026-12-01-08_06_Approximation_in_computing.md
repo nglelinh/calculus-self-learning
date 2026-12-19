@@ -54,10 +54,10 @@ A `double` (IEEE 754) has the form $\pm1.b_1b_2\dots b_{52}\times2^e$. The gap b
 
 The numerical derivative $D(h)=\tfrac{f(x+h)-f(x)}h$ has two errors.
 
-- **Truncation:** by Taylor, $D(h)-f\'(x)=\tfrac h2f\'\'(c)$, which shrinks as $h$ shrinks.
+- **Truncation:** by Taylor, $D(h)-f'(x)=\tfrac h2f''(c)$, which shrinks as $h$ shrinks.
 - **Rounding:** $f(x+h)$ and $f(x)$ are each off by about $\varepsilon\vert f(x)\vert $; dividing by $h$ gives an error of about $\tfrac{2\varepsilon\vert f(x)\vert }h$, which grows as $h$ shrinks.
 
-The total $E(h)\approx\tfrac h2\vert f\'\'\vert +\tfrac{2\varepsilon\vert f\vert }h$ is smallest at $h=2\sqrt{\varepsilon\vert f\vert /\vert f\'\'\vert }$, of order $\sqrt\varepsilon\approx10^{-8}$.
+The total $E(h)\approx\tfrac h2\vert f''\vert +\tfrac{2\varepsilon\vert f\vert }h$ is smallest at $h=2\sqrt{\varepsilon\vert f\vert /\vert f''\vert }$, of order $\sqrt\varepsilon\approx10^{-8}$.
 
 <div class="textbook-example" markdown="1">
 **Example 3.** For $f=e^x$ at $x=1$, the error of $D(h)$ against $e$:
@@ -105,7 +105,7 @@ Subtracting two nearly equal numbers wipes out the leading correct digits and le
 
 **Intermediate.**
 
-3. For the central difference $\tfrac{f(x+h)-f(x-h)}{2h}$ the truncation error is $\tfrac{h^2}6f\'\'\'(c)$. Of what order is the optimal $h$?
+3. For the central difference $\tfrac{f(x+h)-f(x-h)}{2h}$ the truncation error is $\tfrac{h^2}6f'''(c)$. Of what order is the optimal $h$?
 4. To compute $\sin x$ for $\vert x\vert \le\tfrac\pi4$ to $10^{-16}$ with a Taylor polynomial, what degree is needed?
 {: start="3"}
 

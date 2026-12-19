@@ -138,7 +138,7 @@ tức là $\lvert a_n-L\rvert<\varepsilon$. Vậy $a_n \to L$.
 </div>
 
 **Điểm cần lưu ý ("Tại sao lại thế?"):**
-1. **Vai trò của tiên đề đầy đủ $\mathbb{R}$:** Nếu ta chỉ sống trong tập số hữu tỉ $\mathbb{Q}$, dãy xấp xỉ $\sqrt{2}$ ở mục 1 vẫn tăng/giảm và bị chặn, nhưng lại *không* có giới hạn trong $\mathbb{Q}$! Định lý 2 đúng chính xác là nhờ tập số thực $\mathbb{R}$ "không có lỗ hổng".
+1. **Vai trò của tiên đề đầy đủ $\mathbb{R}$:** Nếu ta chỉ sống trong tập số hữu tỷ $\mathbb{Q}$, dãy xấp xỉ $\sqrt{2}$ ở mục 1 vẫn tăng/giảm và bị chặn, nhưng lại *không* có giới hạn trong $\mathbb{Q}$! Định lý 2 đúng chính xác là nhờ tập số thực $\mathbb{R}$ "không có lỗ hổng".
 2. **Chiến lược cho dãy truy hồi $a_{n+1} = g(a_n)$:** Nếu $g$ liên tục và ta biết $a_n \to L$, thì lấy giới hạn hai vế ta được $L = g(L)$ (giới hạn là **điểm bất động** của $g$). Định lý 2 cho ta phép chứng minh $L$ *tồn tại* mà không cần đoán trước $L$.
 
 <div class="textbook-example" markdown="1">
@@ -234,7 +234,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 7. Từ chậm nhất đến nhanh nhất: $\dfrac{1}{\ln n} \gg \dfrac{1}{n} \gg \dfrac{n}{2^n} \gg \dfrac{1}{n!}$ (logarit tăng chậm nhất, rồi đến đa thức, hàm mũ, và giai thừa tăng nhanh nhất nên nghịch đảo giảm nhanh nhất).
 8. Cả hai đều **sai**:
    - (a) $a_n = (-1)^n$ bị chặn trong $[-1, 1]$ nhưng phân kỳ.
-   - (b) $a_n = \sqrt{n}$ có $a_{n+1}-a_n = \dfrac{1}{\sqrt{n+1}+\sqrt{n}} \to 0$, nhưng $a_n \to \infty$ (phản ví dụ kinh điển khác là $a_n = \ln n$ hoặc tổng điều hoà $H_n$).
+   - (b) $a_n = \sqrt{n}$ có $a_{n+1}-a_n = \dfrac{1}{\sqrt{n+1}+\sqrt{n}} \to 0$, nhưng $a_n \to \infty$ (phản ví dụ kinh điển khác là $a_n = \ln n$ hoặc tổng điều hòa $H_n$).
 {: start="7"}
 
 </details>

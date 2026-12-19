@@ -61,7 +61,7 @@ Hãy nhìn bức tranh hình học của cả ba trường hợp:
 | $\dfrac{\Delta x}{\Delta y}$ quanh $y=2$ | $0{,}2695$ | $0{,}2519$ | — | $0{,}2481$ | $0{,}2320$ |
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
-1. Tại $x = 1$, $f'(1) = 3(1)^2 + 1 = 4$. Tỉ số $\dfrac{\Delta x}{\Delta y}$ tiến về giá trị nào khi $y \to 2$?
+1. Tại $x = 1$, $f'(1) = 3(1)^2 + 1 = 4$. Tỷ số $\dfrac{\Delta x}{\Delta y}$ tiến về giá trị nào khi $y \to 2$?
 2. Ta có cần tìm công thức tường minh của $f^{-1}(y)$ để tính $(f^{-1})'(2)$ không?
 3. Nếu tại điểm nào đó $f'(x_0) = 0$ (ví dụ $g(x) = x^3$ tại $x_0 = 0$), điều gì xảy ra với $(g^{-1})'(0)$?
 

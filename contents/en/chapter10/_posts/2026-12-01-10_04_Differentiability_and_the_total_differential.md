@@ -38,7 +38,7 @@ $$f(a+h,b+k)=f(a,b)+Ah+Bk+\varepsilon(h,k)\sqrt{h^2+k^2},\qquad\varepsilon(h,k)\
 The linear expression $df=A\,dx+B\,dy$ (with $dx=h$, $dy=k$) is the **total differential**.
 </div>
 
-In other words, the error of the linear approximation is much smaller than the distance $\sqrt{h^2+k^2}$, just like $f(a+h)=f(a)+f\'(a)h+o(h)$ in one variable (lesson 02_04).
+In other words, the error of the linear approximation is much smaller than the distance $\sqrt{h^2+k^2}$, just like $f(a+h)=f(a)+f'(a)h+o(h)$ in one variable (lesson 02_04).
 
 <div class="textbook-theorem" markdown="1">
 **Theorem 1.** If $f$ is differentiable at $(a,b)$, then $f$ is continuous there, the partial derivatives exist, and $A=f_x(a,b)$, $B=f_y(a,b)$.

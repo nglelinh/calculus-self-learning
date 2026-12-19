@@ -15,7 +15,7 @@ excerpt: "Tích phân theo độ dài cung dọc một đường cong, chứng m
 **Mục tiêu bài học.** Sau bài này bạn có thể:
 
 - hình dung tích phân đường loại một là diện tích "bức rèm" dựng dọc đường cong $C$;
-- tính $\int_C f\,ds$ bằng tham số hóa $r(t)$ với phần tử độ dài $ds=\lVert r\'(t)\rVert\,dt$;
+- tính $\int_C f\,ds$ bằng tham số hóa $r(t)$ với phần tử độ dài $ds=\lVert r'(t)\rVert\,dt$;
 - chứng minh giá trị tích phân **không phụ thuộc cách tham số hóa hay chiều đi**;
 - tính độ dài, khối lượng và trọng tâm của một sợi dây cong có mật độ thay đổi.
 
@@ -46,7 +46,7 @@ Cộng tất cả các dải rèm và cho $\Delta t \to 0$, ta thu được toà
 ## 3. Định nghĩa và Tính bất biến theo tham số hóa
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa.** Cho đường cong trơn $C$ tham số hóa bởi $r:[a,b]\to\mathbb R^n$ ($r\'(t)\ne 0$) và hàm $f$ liên tục trên $C$. **Tích phân đường loại một** (theo độ dài cung $ds$) là
+**Định nghĩa.** Cho đường cong trơn $C$ tham số hóa bởi $r:[a,b]\to\mathbb R^n$ ($r'(t)\ne 0$) và hàm $f$ liên tục trên $C$. **Tích phân đường loại một** (theo độ dài cung $ds$) là
 
 $$\int_C f\,ds = \int_a^b f(r(t))\,\lVert r'(t)\rVert\,dt.$$
 </div>
@@ -54,14 +54,14 @@ $$\int_C f\,ds = \int_a^b f(r(t))\,\lVert r'(t)\rVert\,dt.$$
 Khi $f \equiv 1$, $\int_C 1\,ds$ cho chính xác **độ dài** của đường cong $C$ (bài 06_02 và 09_03).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý 1 (Độc lập với tham số hóa và chiều đi).** Nếu đổi tham số $t=\varphi(u)$ với $\varphi:[\alpha,\beta]\to[a,b]$ khả vi liên tục, song ánh, $\varphi\'\ne 0$, và đặt $\tilde r(u)=r(\varphi(u))$, thì công thức tích phân cho **cùng một giá trị** (kể cả khi $\varphi\' < 0$, tức đi ngược chiều).
+**Định lý 1 (Độc lập với tham số hóa và chiều đi).** Nếu đổi tham số $t=\varphi(u)$ với $\varphi:[\alpha,\beta]\to[a,b]$ khả vi liên tục, song ánh, $\varphi'\ne 0$, và đặt $\tilde r(u)=r(\varphi(u))$, thì công thức tích phân cho **cùng một giá trị** (kể cả khi $\varphi' < 0$, tức đi ngược chiều).
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Theo quy tắc chuỗi, $\tilde r\'(u)=r\'(\varphi(u))\varphi\'(u) \implies \lVert\tilde r\'(u)\rVert=\lVert r\'(\varphi(u))\rVert\,\lvert\varphi\'(u)\rvert$.
-- Nếu $\varphi\'>0$, phép thế $t=\varphi(u)$ cho ngay:
+**Chứng minh.** Theo quy tắc chuỗi, $\tilde r'(u)=r'(\varphi(u))\varphi'(u) \implies \lVert\tilde r'(u)\rVert=\lVert r'(\varphi(u))\rVert\,\lvert\varphi'(u)\rvert$.
+- Nếu $\varphi'>0$, phép thế $t=\varphi(u)$ cho ngay:
   $$\int_\alpha^\beta f(\tilde r(u))\lVert\tilde r'(u)\rVert\,du=\int_\alpha^\beta f(r(\varphi(u)))\lVert r'(\varphi(u))\rVert\varphi'(u)\,du=\int_a^b f(r(t))\lVert r'(t)\rVert\,dt.$$
-- Nếu $\varphi\'<0$, thì $\varphi(\alpha)=b, \varphi(\beta)=a$; dấu trừ của $\lvert\varphi\'\rvert = -\varphi\'$ tự động triệt tiêu với dấu trừ khi đảo ngược hai cận từ $\int_b^a$ thành $\int_a^b$.
+- Nếu $\varphi'<0$, thì $\varphi(\alpha)=b, \varphi(\beta)=a$; dấu trừ của $\lvert\varphi'\rvert = -\varphi'$ tự động triệt tiêu với dấu trừ khi đảo ngược hai cận từ $\int_b^a$ thành $\int_a^b$.
 </div>
 
 Vì vậy, khối lượng hay diện tích bức rèm chỉ phụ thuộc vào hình dáng đường cong $C$, hoàn toàn không phụ thuộc bạn đi nhanh hay chậm, đi xuôi hay đi ngược!
@@ -69,17 +69,17 @@ Vì vậy, khối lượng hay diện tích bức rèm chỉ phụ thuộc vào 
 ## 4. Tính toán và Ứng dụng: Dây kim loại
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1.** Tính $\int_C(x^2+y^2)\,ds$ với $C$ là đường tròn bán kính $2$. Trên $C$, $x^2+y^2 = 4$ không đổi, còn độ dài đường tròn là $4\pi \implies 4\cdot 4\pi = 16\pi$. (Tham số hóa $r=(2\cos t,2\sin t)$, $\lVert r\'\rVert=2$: $\int_0^{2\pi} 4\cdot 2\,dt=16\pi$.)
+**Ví dụ 1.** Tính $\int_C(x^2+y^2)\,ds$ với $C$ là đường tròn bán kính $2$. Trên $C$, $x^2+y^2 = 4$ không đổi, còn độ dài đường tròn là $4\pi \implies 4\cdot 4\pi = 16\pi$. (Tham số hóa $r=(2\cos t,2\sin t)$, $\lVert r'\rVert=2$: $\int_0^{2\pi} 4\cdot 2\,dt=16\pi$.)
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2.** $\int_C x\,ds$ với $C$ là parabol $y=x^2$, $0\le x\le 1$. Đặt $r=(t,t^2)$, $\lVert r\'\rVert=\sqrt{1+4t^2}$:
+**Ví dụ 2.** $\int_C x\,ds$ với $C$ là parabol $y=x^2$, $0\le x\le 1$. Đặt $r=(t,t^2)$, $\lVert r'\rVert=\sqrt{1+4t^2}$:
 
 $$\int_0^1 t\sqrt{1+4t^2}\,dt=\frac1{12}\big(5^{3/2}-1\big)\approx 0.848.$$
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Đường xoắn ốc $3\text{D}$).** $r=(\cos t,\sin t,t)$, $0\le t\le 2\pi$: $\lVert r\'\rVert=\sqrt{\sin^2 t + \cos^2 t + 1}=\sqrt 2$. Độ dài $2\sqrt 2\pi$, và $\int_C z\,ds=\sqrt 2\int_0^{2\pi} t\,dt=2\sqrt 2\pi^2\approx 27.9$.
+**Ví dụ 3 (Đường xoắn ốc $3\text{D}$).** $r=(\cos t,\sin t,t)$, $0\le t\le 2\pi$: $\lVert r'\rVert=\sqrt{\sin^2 t + \cos^2 t + 1}=\sqrt 2$. Độ dài $2\sqrt 2\pi$, và $\int_C z\,ds=\sqrt 2\int_0^{2\pi} t\,dt=2\sqrt 2\pi^2\approx 27.9$.
 </div>
 
 **Ứng dụng: Khối lượng và trọng tâm dây kim loại.** Dây có mật độ tuyến tính $\rho$ có khối lượng $m=\int_C\rho\,ds$ và trọng tâm $\bar x=\tfrac1m\int_C x\rho\,ds$ (tương tự cho $\bar y, \bar z$). Với dây nửa đường tròn đồng chất bán kính $R$, $r=(R\cos\theta, R\sin\theta)$ ($0\le\theta\le\pi$): $m=\pi R\rho$, và
@@ -98,8 +98,8 @@ So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx 0.424R$
 <details markdown="1">
 <summary>Đáp án Tầng 1</summary>
 
-1. $r=(t,t)$, $\lVert r\'\rVert=\sqrt 2$: $\int_0^1 2t\sqrt 2\,dt=\sqrt 2$.
-2. $r=(2t,t)$, $\lVert r\'\rVert=\sqrt 5$: $\int_0^1 2t^2\sqrt 5\,dt=\tfrac{2\sqrt 5}{3}$.
+1. $r=(t,t)$, $\lVert r'\rVert=\sqrt 2$: $\int_0^1 2t\sqrt 2\,dt=\sqrt 2$.
+2. $r=(2t,t)$, $\lVert r'\rVert=\sqrt 5$: $\int_0^1 2t^2\sqrt 5\,dt=\tfrac{2\sqrt 5}{3}$.
 
 </details>
 
@@ -113,21 +113,21 @@ So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx 0.424R$
 <summary>Đáp án Tầng 2</summary>
 
 3. $\int_0^{\pi/2}\cos\theta\sin\theta\,d\theta=\tfrac12$.
-4. $\lVert r\'\rVert=2t\sqrt{1+t^2}$; $\int_0^1 2t\sqrt{1+t^2}\,dt=\tfrac23(2\sqrt 2-1)\approx 1.219$.
+4. $\lVert r'\rVert=2t\sqrt{1+t^2}$; $\int_0^1 2t\sqrt{1+t^2}\,dt=\tfrac23(2\sqrt 2-1)\approx 1.219$.
 {: start="3"}
 
 </details>
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Chứng minh: nếu $C$ được tham số hóa theo **độ dài cung** ($\lVert r\'(s)\rVert=1$) thì $\int_C f\,ds=\int_0^L f(r(s))\,ds$. Vì sao đây là tham số hóa "tự nhiên" nhất về mặt hình học?
+5. Chứng minh: nếu $C$ được tham số hóa theo **độ dài cung** ($\lVert r'(s)\rVert=1$) thì $\int_C f\,ds=\int_0^L f(r(s))\,ds$. Vì sao đây là tham số hóa "tự nhiên" nhất về mặt hình học?
 6. Tìm trọng tâm của dây xoắn ốc đồng chất ở Ví dụ 3.
 {: start="5"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. Thay $\lVert r\'\rVert=1$ vào định nghĩa. Tham số $s$ chính là quãng đường thực tế dọc theo dây, không phụ thuộc tốc độ di chuyển.
+5. Thay $\lVert r'\rVert=1$ vào định nghĩa. Tham số $s$ chính là quãng đường thực tế dọc theo dây, không phụ thuộc tốc độ di chuyển.
 6. $\bar x=\bar y=0$ (do $\int_0^{2\pi}\cos t=\int_0^{2\pi}\sin t=0$); $\bar z=\tfrac{2\sqrt 2\pi^2}{2\sqrt 2\pi}=\pi$.
 {: start="5"}
 
@@ -175,7 +175,7 @@ So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx 0.424R$
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Công thức:** $\int_C f\,ds=\int_a^b f(r(t))\lVert r\'(t)\rVert\,dt$ (diện tích bức rèm cao $f$ trên $C$).
+- **Công thức:** $\int_C f\,ds=\int_a^b f(r(t))\lVert r'(t)\rVert\,dt$ (diện tích bức rèm cao $f$ trên $C$).
 - **Tính bất biến:** hoàn toàn không phụ thuộc tham số hóa và chiều đi trên $C$.
 - **Ứng dụng:** $f=1 \implies$ độ dài; $f=\rho \implies$ khối lượng dây; $x\rho \implies$ trọng tâm.
 </div>

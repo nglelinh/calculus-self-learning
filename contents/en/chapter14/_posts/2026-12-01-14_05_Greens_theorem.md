@@ -68,7 +68,7 @@ Choose $P$, $Q$ with $Q_x-P_y=1$, for example $P=-\tfrac y2$, $Q=\tfrac x2$:
 $$\text{Area of }D=\frac12\oint_Cx\,dy-y\,dx.$$
 
 <div class="textbook-example" markdown="1">
-**Example 3.** The ellipse $x=a\cos t$, $y=b\sin t$: $x\,y\'-y\,x\'=ab\cos^2t+ab\sin^2t=ab$, so the area is $\tfrac12\int_0^{2\pi}ab\,dt=\pi ab$, matching lesson 13_03.
+**Example 3.** The ellipse $x=a\cos t$, $y=b\sin t$: $x\,y'-y\,x'=ab\cos^2t+ab\sin^2t=ab$, so the area is $\tfrac12\int_0^{2\pi}ab\,dt=\pi ab$, matching lesson 13_03.
 </div>
 
 **The shoelace formula.** For a polygon with vertices $(x_1,y_1),\dots,(x_n,y_n)$ in positive order, applying the formula above edge by edge gives
@@ -128,8 +128,8 @@ A mechanical planimeter has a small wheel that rolls as the user traces the boun
 <details markdown="1">
 <summary>Hints</summary>
 
-5. With $T=(x\',y\')/\lVert r\'\rVert$, the outward normal is $n=(y\',-x\')/\lVert r\'\rVert$. Then $F\cdot n\,ds=P\,dy-Q\,dx$; apply Green to the pair $(-Q,P)$: $\iint(P_x+Q_y)\,dA$.
-6. On the edge $r=(x_i,y_i)+t(\Delta x,\Delta y)$: $x\,y\'-y\,x\'=x_i\Delta y-y_i\Delta x=x_iy_{i+1}-x_{i+1}y_i$, constant in $t$.
+5. With $T=(x',y')/\lVert r'\rVert$, the outward normal is $n=(y',-x')/\lVert r'\rVert$. Then $F\cdot n\,ds=P\,dy-Q\,dx$; apply Green to the pair $(-Q,P)$: $\iint(P_x+Q_y)\,dA$.
+6. On the edge $r=(x_i,y_i)+t(\Delta x,\Delta y)$: $x\,y'-y\,x'=x_i\Delta y-y_i\Delta x=x_iy_{i+1}-x_{i+1}y_i$, constant in $t$.
 {: start="5"}
 
 </details>

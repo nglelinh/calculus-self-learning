@@ -108,7 +108,7 @@ $$\frac{\lvert ax_P+by_P-(c+1)\rvert}{\sqrt{a^2+b^2}} = \frac{\lvert c-(c+1)\rve
 <summary>Đáp án Tầng 1</summary>
 
 1. Nửa mặt phẳng $y<x$; hình tròn mở $x^2+y^2<1$.
-2. Các parabol $y=x^2+c$; các hyperbol $xy=c$ (với $c=0$ là hai trục toạ độ).
+2. Các parabol $y=x^2+c$; các hyperbol $xy=c$ (với $c=0$ là hai trục tọa độ).
 
 </details>
 

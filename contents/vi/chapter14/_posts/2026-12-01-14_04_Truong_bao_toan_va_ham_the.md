@@ -39,7 +39,7 @@ $$\int_C \nabla f\cdot dr = f(B) - f(A).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh.** Theo quy tắc chuỗi, $\tfrac{d}{dt}f(r(t))=\nabla f(r(t))\cdot r\'(t)$. Áp dụng định lý cơ bản của giải tích một biến trên $[a,b]$ cho $\int_a^b \tfrac{d}{dt}f(r(t))\,dt = f(r(b))-f(r(a)) = f(B)-f(A)$. Với đường gấp khúc nhiều đoạn, cộng các đoạn lại thì giá trị tại các điểm nối trung gian tự triệt tiêu.
+**Chứng minh.** Theo quy tắc chuỗi, $\tfrac{d}{dt}f(r(t))=\nabla f(r(t))\cdot r'(t)$. Áp dụng định lý cơ bản của giải tích một biến trên $[a,b]$ cho $\int_a^b \tfrac{d}{dt}f(r(t))\,dt = f(r(b))-f(r(a)) = f(B)-f(A)$. Với đường gấp khúc nhiều đoạn, cộng các đoạn lại thì giá trị tại các điểm nối trung gian tự triệt tiêu.
 </div>
 
 <div class="textbook-definition" markdown="1">
@@ -78,14 +78,14 @@ Nhờ định lý Schwarz ($f_{xy}=f_{yx}$), điều kiện **cần** để $F=(
 **Ví dụ 1 (Tìm hàm thế).** Xét $F=(2xy+1,\ x^2+3y^2)$ trên $\mathbb{R}^2$ (không có lỗ).
 - Kiểm tra: $P_y=2x=Q_x$ (thỏa mãn).
 - Tích phân $P$ theo $x$: $f(x,y) = x^2y+x+g(y)$.
-- Đạo hàm theo $y$ rồi đối chiếu $Q$: $f_y = x^2+g\'(y) = x^2+3y^2 \implies g\'(y)=3y^2 \implies g(y)=y^3$.
+- Đạo hàm theo $y$ rồi đối chiếu $Q$: $f_y = x^2+g'(y) = x^2+3y^2 \implies g'(y)=3y^2 \implies g(y)=y^3$.
 Vậy $f=x^2y+x+y^3$, và công từ $(0,0)$ tới $(1,2)$ là $f(1,2)-f(0,0)=2+1+8=11$.
 </div>
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Phản ví dụ trên mặt phẳng bỏ gốc).** Xét $F=\Big(\dfrac{-y}{x^2+y^2},\dfrac{x}{x^2+y^2}\Big)$ trên $\mathbb{R}^2\setminus\lbrace(0,0)\rbrace$.
 - Tính trực tiếp: $Q_x=P_y=\dfrac{y^2-x^2}{(x^2+y^2)^2}$ mọi nơi khác gốc!
-- Nhưng dọc đường tròn đơn vị $r=(\cos t,\sin t)$: $F=(-\sin t,\cos t)$ và $F\cdot r\'=1 \implies \oint F\cdot dr = 2\pi \ne 0$!
+- Nhưng dọc đường tròn đơn vị $r=(\cos t,\sin t)$: $F=(-\sin t,\cos t)$ và $F\cdot r'=1 \implies \oint F\cdot dr = 2\pi \ne 0$!
 *Tại sao?* Về địa phương $F = \nabla \theta$ (góc cực), nhưng mỗi khi đi một vòng quanh cái "lỗ" ở gốc $(0,0)$, góc $\theta$ lại tăng thêm $2\pi$ nên $\theta$ không thể là một hàm đơn trị trên cả miền bỏ gốc!
 </div>
 

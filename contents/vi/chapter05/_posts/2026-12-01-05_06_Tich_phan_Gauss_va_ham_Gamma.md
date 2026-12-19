@@ -17,7 +17,7 @@ excerpt: "Hàm Gamma mở rộng giai thừa, công thức Γ(s+1) = sΓ(s), tí
 - giải thích được trực giác liên kết giữa hàm Gamma (mở rộng giai thừa) và tích phân Gauss (đối xứng tròn trong mặt phẳng);
 - định nghĩa hàm Gamma và chứng minh nó hội tụ với mọi $s>0$;
 - chứng minh $\Gamma(s+1)=s\Gamma(s)$ và suy ra $\Gamma(n)=(n-1)!$;
-- dùng tích phân Gauss $\int_{-\infty}^\infty e^{-x^2}\,dx=\sqrt{\pi}$ (chứng minh ở chương 13) để tính $\Gamma(\tfrac{1}{2})$ và chuẩn hoá phân phối chuẩn;
+- dùng tích phân Gauss $\int_{-\infty}^\infty e^{-x^2}\,dx=\sqrt{\pi}$ (chứng minh ở chương 13) để tính $\Gamma(\tfrac{1}{2})$ và chuẩn hóa phân phối chuẩn;
 - đưa các tích phân dạng $\int_0^\infty x^n e^{-ax}\,dx$, $\int_0^\infty x^n e^{-x^2}\,dx$ về hàm Gamma.
 
 </div>
@@ -65,14 +65,14 @@ Cả hai câu hỏi này dẫn đến hai tích phân suy rộng quan trọng nh
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
 1. Tại sao ở $s = 1$ và $s = 2$, $\Gamma(1) = \Gamma(2) = 1$, rồi sau đó $\Gamma(s)$ mới tăng nhanh? (Nghĩa là $\Gamma(s)$ có cực tiểu ở đâu đó giữa $1$ và $2$!)
-2. Ở bảng bên phải, $\int_0^\infty x e^{-x^2}\,dx = \frac{1}{2}$ và $\int_0^\infty x^3 e^{-x^2}\,dx = \frac{1}{2}$ tính được bằng phương pháp sơ cấp nào (không cần $\sqrt{\pi}$)? Tại sao với $n$ lẻ thì ra số hữu tỉ, còn với $n$ chẵn lại luôn dính $\sqrt{\pi}$?
+2. Ở bảng bên phải, $\int_0^\infty x e^{-x^2}\,dx = \frac{1}{2}$ và $\int_0^\infty x^3 e^{-x^2}\,dx = \frac{1}{2}$ tính được bằng phương pháp sơ cấp nào (không cần $\sqrt{\pi}$)? Tại sao với $n$ lẻ thì ra số hữu tỷ, còn với $n$ chẵn lại luôn dính $\sqrt{\pi}$?
 3. Từ $\Gamma(\frac{1}{2}) = \sqrt{\pi}$ và quy luật $\Gamma(s+1) = s\Gamma(s)$, hãy dự đoán giá trị của $\Gamma(\frac{7}{2})$.
 
 <details markdown="1">
 <summary>Gợi ý phân tích khám phá</summary>
 
 1. Theo định lý Rolle (bài 02_05), vì $\Gamma(1) = \Gamma(2) = 1$ và $\Gamma$ khả vi, tồn tại cực tiểu địa phương trên $(1, 2)$ (thực tế tại $s \approx 1.4616$, $\Gamma_{\min} \approx 0.8856$).
-2. Với $n$ lẻ ($n=1, 3, 5$), đặt $t = x^2$ ($dt = 2x\,dx$) biến $x^{2k+1}e^{-x^2}\,dx$ thành $\frac{1}{2}t^k e^{-t}\,dt$, cho $\frac{1}{2}k!$ (số hữu tỉ)! Với $n$ chẵn, đặt $t = x^2$ cho $\frac{1}{2}\Gamma(k+\frac{1}{2})$, luôn chứa thừa số $\Gamma(\frac{1}{2}) = \sqrt{\pi}$.
+2. Với $n$ lẻ ($n=1, 3, 5$), đặt $t = x^2$ ($dt = 2x\,dx$) biến $x^{2k+1}e^{-x^2}\,dx$ thành $\frac{1}{2}t^k e^{-t}\,dt$, cho $\frac{1}{2}k!$ (số hữu tỷ)! Với $n$ chẵn, đặt $t = x^2$ cho $\frac{1}{2}\Gamma(k+\frac{1}{2})$, luôn chứa thừa số $\Gamma(\frac{1}{2}) = \sqrt{\pi}$.
 3. $\Gamma(\frac{7}{2}) = \frac{5}{2}\Gamma(\frac{5}{2}) = \frac{5}{2}\cdot\frac{3}{4}\sqrt{\pi} = \frac{15}{8}\sqrt{\pi}$.
 
 </details>
@@ -152,7 +152,7 @@ Tổng quát với mọi $n > -1$: $\displaystyle\int_0^\infty x^n e^{-x^2}\,dx=
 <div class="content-box insight-box textbook-block" markdown="1">
 **Công thức Stirling.** Với $n$ lớn, giai thừa tăng rất nhanh và có xấp xỉ tiệm cận nổi tiếng:
 $$n! = \Gamma(n+1) \approx \sqrt{2\pi n}\left(\frac{n}{e}\right)^n.$$
-Chẳng hạn với $n=10$: công thức cho $3\,598\,696$ so với giá trị đúng $10!=3\,628\,800$ (sai số chỉ $0.83\%$ và tỉ số tiến về $1$ khi $n\to\infty$). Công thức này cũng chứng minh được từ tích phân Gamma và tích phân Gauss (bằng phương pháp Laplace).
+Chẳng hạn với $n=10$: công thức cho $3\,598\,696$ so với giá trị đúng $10!=3\,628\,800$ (sai số chỉ $0.83\%$ và tỷ số tiến về $1$ khi $n\to\infty$). Công thức này cũng chứng minh được từ tích phân Gamma và tích phân Gauss (bằng phương pháp Laplace).
 </div>
 
 ## 6. Ứng dụng
@@ -163,7 +163,7 @@ Hàm Gamma và tích phân Gauss là hai phần chính tính toán của xác su
 
 - **Phân phối chuẩn (Gaussian Distribution):** Thực hiện đổi biến $x=\mu+\sigma\sqrt{2}\,u$ ($dx = \sigma\sqrt{2}\,du$) trong Định lý 3:
   $$\int_{-\infty}^\infty e^{-(x-\mu)^2/(2\sigma^2)}\,dx=\sigma\sqrt{2\pi} .$$
-  Nhờ đó hàm mật độ $p(x)=\dfrac{1}{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ có tổng xác suất đúng bằng $1$. Hằng số chuẩn hoá $\sigma\sqrt{2\pi}$ xuất hiện trực tiếp trong hàm mất mát log-likelihood của hồi quy tuyến tính, mô hình hỗn hợp Gauss (GMM), và mạng sinh VAE.
+  Nhờ đó hàm mật độ $p(x)=\dfrac{1}{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ có tổng xác suất đúng bằng $1$. Hằng số chuẩn hóa $\sigma\sqrt{2\pi}$ xuất hiện trực tiếp trong hàm mất mát log-likelihood của hồi quy tuyến tính, mô hình hỗn hợp Gauss (GMM), và mạng sinh VAE.
 - **Phân phối Gamma và phân phối $\chi^2$:** Thời gian chờ đến sự kiện thứ $k$ trong một quá trình Poisson có mật độ $p(x)=\dfrac{x^{k-1}e^{-x/\theta}}{\Gamma(k)\,\theta^k}$ ($x>0$). Ví dụ 1 đảm bảo $\int_0^\infty p(x)\,dx=1$ và kỳ vọng bằng $k\theta$ (bài tập 6). Đặc biệt, phân phối khi bình phương ($\chi^2_\nu$) với $\nu$ bậc tự do là trường hợp riêng $\theta=2$, $k=\tfrac{\nu}{2}$ — nên khi $\nu$ lẻ ta bắt buộc phải tính $\Gamma$ tại nửa số nguyên!
 
 ### Nhóm B – Vật lý thống kê
@@ -288,5 +288,5 @@ Tuyển chọn $10$ bài tập Kỹ thuật Tính tích phân từ Demidovich (C
 - **Hàm Gamma:** $\Gamma(s)=\int_0^\infty x^{s-1}e^{-x}\,dx$ hội tụ với mọi $s>0$, thỏa tính chất truy hồi $\Gamma(s+1)=s\Gamma(s)$ và mở rộng giai thừa $\Gamma(n)=(n-1)!$.
 - **Tích phân Gauss:** $\int_{-\infty}^\infty e^{-x^2}\,dx=\sqrt{\pi}$ (chứng minh ở chương 13 bằng tọa độ cực), kéo theo giá trị mốc $\Gamma(\tfrac{1}{2})=\sqrt{\pi}$.
 - **Công thức quy đổi nhanh:** $\int_0^\infty x^n e^{-ax}\,dx=\dfrac{n!}{a^{n+1}}$ và $\int_0^\infty x^n e^{-x^2}\,dx=\tfrac{1}{2}\Gamma\left(\tfrac{n+1}{2}\right)$.
-- **Ứng dụng:** Hằng số chuẩn hoá $\sigma\sqrt{2\pi}$ của phân phối chuẩn, $\Gamma(k)\theta^k$ của phân phối Gamma/$\chi^2$, và phân bố vận tốc Maxwell.
+- **Ứng dụng:** Hằng số chuẩn hóa $\sigma\sqrt{2\pi}$ của phân phối chuẩn, $\Gamma(k)\theta^k$ của phân phối Gamma/$\chi^2$, và phân bố vận tốc Maxwell.
 </div>

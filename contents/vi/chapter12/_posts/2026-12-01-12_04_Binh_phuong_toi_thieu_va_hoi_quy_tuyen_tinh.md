@@ -76,7 +76,7 @@ Vì $\lVert Ah\rVert^2 > 0$ với mọi $h\ne 0$, $\beta^*$ là cực tiểu to�
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Qua gốc tọa độ).** Mô hình $y=ax$ (như định luật Hooke $F=kx$): $E(a)=\sum(y_i-ax_i)^2$, $E\'(a)=0 \implies a=\dfrac{\sum x_iy_i}{\sum x_i^2}$.
+**Ví dụ 2 (Qua gốc tọa độ).** Mô hình $y=ax$ (như định luật Hooke $F=kx$): $E(a)=\sum(y_i-ax_i)^2$, $E'(a)=0 \implies a=\dfrac{\sum x_iy_i}{\sum x_i^2}$.
 </div>
 
 <div class="textbook-example" markdown="1">

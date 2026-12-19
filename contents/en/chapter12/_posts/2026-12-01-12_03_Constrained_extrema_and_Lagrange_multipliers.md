@@ -37,7 +37,7 @@ $$\nabla f(a)=\lambda\nabla g(a).$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Proof (two variables).** Since $\nabla g(a)\ne0$, by the implicit function theorem (lesson 11_03) the set $g=c$ near $a$ is the graph of a differentiable function ($y=\varphi(x)$ or $x=\psi(y)$), so it can be parametrised by a differentiable curve $r(t)$ with $r(0)=a$ and $r\'(0)\ne0$. The function $t\mapsto f(r(t))$ has an extremum at $t=0$, so $\nabla f(a)\cdot r\'(0)=0$. Also $g(r(t))=c$ gives $\nabla g(a)\cdot r\'(0)=0$. In the plane, two vectors perpendicular to the same nonzero vector $r\'(0)$ are parallel; since $\nabla g(a)\ne0$, there is $\lambda$ with $\nabla f(a)=\lambda\nabla g(a)$.
+**Proof (two variables).** Since $\nabla g(a)\ne0$, by the implicit function theorem (lesson 11_03) the set $g=c$ near $a$ is the graph of a differentiable function ($y=\varphi(x)$ or $x=\psi(y)$), so it can be parametrised by a differentiable curve $r(t)$ with $r(0)=a$ and $r'(0)\ne0$. The function $t\mapsto f(r(t))$ has an extremum at $t=0$, so $\nabla f(a)\cdot r'(0)=0$. Also $g(r(t))=c$ gives $\nabla g(a)\cdot r'(0)=0$. In the plane, two vectors perpendicular to the same nonzero vector $r'(0)$ are parallel; since $\nabla g(a)\ne0$, there is $\lambda$ with $\nabla f(a)=\lambda\nabla g(a)$.
 
 In three variables the same argument for every curve on the surface $g=c$ through $a$ shows that $\nabla f(a)$ is perpendicular to the tangent plane, hence parallel to the normal $\nabla g(a)$.
 </div>

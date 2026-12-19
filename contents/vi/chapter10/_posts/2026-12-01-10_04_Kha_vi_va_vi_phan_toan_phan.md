@@ -157,7 +157,7 @@ Chọn $\Delta w_i=-\eta L_{w_i}$ thu được $\Delta L\approx-\eta\left(L_{w_1
 <summary>Gợi ý Tầng 3</summary>
 
 5. $f(a+h,b+k)-f(a,b)-2ah-2bk=h^2+k^2$, và $\tfrac{h^2+k^2}{\sqrt{h^2+k^2}}=\sqrt{h^2+k^2}\to 0$.
-6. Liên tục: $\lvert f\rvert\le\lvert y\rvert\to 0$. $f_x(0,0)=f_y(0,0)=0$ (trên hai trục $f=0$). Dọc $y=x$: $f=\tfrac x2$, nhưng xấp xỉ tuyến tính là $0$, tỉ số với $\sqrt2\lvert x\rvert$ là $\tfrac1{2\sqrt2}\not\to 0$.
+6. Liên tục: $\lvert f\rvert\le\lvert y\rvert\to 0$. $f_x(0,0)=f_y(0,0)=0$ (trên hai trục $f=0$). Dọc $y=x$: $f=\tfrac x2$, nhưng xấp xỉ tuyến tính là $0$, tỷ số với $\sqrt2\lvert x\rvert$ là $\tfrac1{2\sqrt2}\not\to 0$.
 {: start="5"}
 
 </details>

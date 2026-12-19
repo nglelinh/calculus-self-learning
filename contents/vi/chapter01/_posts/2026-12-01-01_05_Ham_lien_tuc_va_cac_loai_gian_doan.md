@@ -208,15 +208,15 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Chứng minh hàm Dirichlet $D(x)=1$ khi $x$ hữu tỉ, $0$ khi $x$ vô tỉ, gián đoạn tại mọi điểm.
+5. Chứng minh hàm Dirichlet $D(x)=1$ khi $x$ hữu tỷ, $0$ khi $x$ vô tỷ, gián đoạn tại mọi điểm.
 6. Chứng minh $g(x)=x\,D(x)$ chỉ liên tục tại đúng một điểm.
 {: start="5"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. Mọi khoảng đều chứa cả số hữu tỉ và vô tỉ. Chọn $\varepsilon=\tfrac{1}{2}$: mọi $\delta$ đều có $x$ trong $(a-\delta,a+\delta)$ với $\lvert D(x)-D(a)\rvert=1$.
-6. Tại $0$: $\lvert g(x)\rvert\le\lvert x\rvert$, chọn $\delta=\varepsilon$. Tại $a\ne0$: các điểm hữu tỉ gần $a$ cho giá trị gần $a$, các điểm vô tỉ cho $0$, nên không có giới hạn.
+5. Mọi khoảng đều chứa cả số hữu tỷ và vô tỷ. Chọn $\varepsilon=\tfrac{1}{2}$: mọi $\delta$ đều có $x$ trong $(a-\delta,a+\delta)$ với $\lvert D(x)-D(a)\rvert=1$.
+6. Tại $0$: $\lvert g(x)\rvert\le\lvert x\rvert$, chọn $\delta=\varepsilon$. Tại $a\ne0$: các điểm hữu tỷ gần $a$ cho giá trị gần $a$, các điểm vô tỷ cho $0$, nên không có giới hạn.
 {: start="5"}
 
 </details>
@@ -238,13 +238,13 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Hàm Thomae — "hạt mưa")* Xét hàm số $T(x) = 0$ nếu $x$ vô tỉ, và $T(p/q) = \dfrac{1}{q}$ nếu $x = p/q$ là phân số tối giản ($q > 0$, riêng $T(0) = 1$). Hãy khám phá xem $T(x)$ liên tục tại những điểm nào và gián đoạn tại những điểm nào trên $(0, 1)$!
+9. *(Hàm Thomae — "hạt mưa")* Xét hàm số $T(x) = 0$ nếu $x$ vô tỷ, và $T(p/q) = \dfrac{1}{q}$ nếu $x = p/q$ là phân số tối giản ($q > 0$, riêng $T(0) = 1$). Hãy khám phá xem $T(x)$ liên tục tại những điểm nào và gián đoạn tại những điểm nào trên $(0, 1)$!
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Kết quả gây kinh ngạc: $T(x)$ **gián đoạn tại mọi số hữu tỉ** (vì quanh $p/q$ luôn có số vô tỉ cho giá trị $0$), nhưng lại **liên tục tại mọi số vô tỉ**! Lý do: với mọi $\varepsilon > 0$, chỉ có *hữu hạn* phân số tối giản có mẫu $q \le 1/\varepsilon$ trong $(0, 1)$. Quanh một số vô tỉ $a$, ta luôn chọn được $\delta > 0$ đủ nhỏ sao cho khoảng $(a-\delta, a+\delta)$ tránh hết các phân số có mẫu nhỏ đó; mọi điểm còn lại đều có $T(x) < \varepsilon$.
+9. Kết quả gây kinh ngạc: $T(x)$ **gián đoạn tại mọi số hữu tỷ** (vì quanh $p/q$ luôn có số vô tỷ cho giá trị $0$), nhưng lại **liên tục tại mọi số vô tỷ**! Lý do: với mọi $\varepsilon > 0$, chỉ có *hữu hạn* phân số tối giản có mẫu $q \le 1/\varepsilon$ trong $(0, 1)$. Quanh một số vô tỷ $a$, ta luôn chọn được $\delta > 0$ đủ nhỏ sao cho khoảng $(a-\delta, a+\delta)$ tránh hết các phân số có mẫu nhỏ đó; mọi điểm còn lại đều có $T(x) < \varepsilon$.
 {: start="9"}
 
 </details>

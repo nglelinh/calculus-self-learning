@@ -27,7 +27,7 @@ Hãy xét hai bài toán kinh điển mà bảng nguyên hàm cơ bản chưa gi
 1. **Hình học:** Diện tích một phần tư hình tròn đơn vị là $A = \displaystyle\int_0^1 \sqrt{1-x^2}\,dx$. Biểu thức dưới dấu căn $1-x^2$ không có đạo hàm $-2x$ ở ngoài, nên phép đổi biến xuôi $u = 1-x^2$ không dùng được.
 2. **Kỹ thuật điện:** Điện áp xoay chiều có dạng $v(t) = V_0\sin(\omega t)$. Để tính giá trị hiệu dụng (RMS), ta phải tính trung bình của bình phương điện áp trên một chu kỳ: $\displaystyle\frac{1}{2\pi}\int_0^{2\pi} \sin^2 t\,dt$.
 
-**Câu hỏi:** Làm sao phá vỡ dấu căn $\sqrt{a^2 \pm x^2}$ và hạ bậc các lũy thừa lượng giác để đưa chúng về các phép đổi biến (bài 05_01) hoặc hàm hữu tỉ (bài 05_03) đã biết?
+**Câu hỏi:** Làm sao phá vỡ dấu căn $\sqrt{a^2 \pm x^2}$ và hạ bậc các lũy thừa lượng giác để đưa chúng về các phép đổi biến (bài 05_01) hoặc hàm hữu tỷ (bài 05_03) đã biết?
 
 ## 2. Trực giác hình học: Tam giác vuông và đường tròn đơn vị
 
@@ -36,14 +36,14 @@ Hãy xét hai bài toán kinh điển mà bảng nguyên hàm cơ bản chưa gi
 
 Thay vì học thuộc lòng một bảng công thức rời rạc, hãy dùng hai hình ảnh hình học đơn giản:
 
-**1. Tam giác vuông Pythagoras cho hàm vô tỉ:**
+**1. Tam giác vuông Pythagoras cho hàm vô tỷ:**
 Định lý Pythagoras $c^2 = a^2 + b^2$ chính là "cỗ máy khử căn":
 - Gặp $\sqrt{a^2 - x^2}$: hãy hình dung một tam giác vuông có **cạnh huyền $a$** và **cạnh đối $x$** (với góc nhọn $t$). Cạnh kề tự động là $\sqrt{a^2-x^2} = a\cos t$, và phép thế chính là $x = a\sin t$.
 - Gặp $\sqrt{a^2 + x^2}$: hãy đặt hai **cạnh góc vuông là $a$ và $x$**. Cạnh huyền là $\sqrt{a^2+x^2}$, nên $x = a\tan t$ và $\sqrt{a^2+x^2} = \dfrac{a}{\cos t}$.
 - Gặp $\sqrt{x^2 - a^2}$: hãy đặt **cạnh huyền là $x$** và **cạnh kề là $a$**, nên $x = \dfrac{a}{\cos t}$ và cạnh đối là $a\tan t$.
 
 **2. Chiếu đường tròn đơn vị cho phép thế $t = \tan\frac{x}{2}$:**
-Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng đi qua điểm cực tây $(-1, 0)$ với hệ số góc $t = \tan\frac{x}{2}$. Đường thẳng này cắt đường tròn tại điểm $P(\cos x, \sin x)$. Nhờ đồng nhất thức hình học này, mọi tọa độ $(\cos x, \sin x)$ trên đường tròn đều biến thành **phân thức hữu tỉ** theo độ dốc $t$!
+Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng đi qua điểm cực tây $(-1, 0)$ với hệ số góc $t = \tan\frac{x}{2}$. Đường thẳng này cắt đường tròn tại điểm $P(\cos x, \sin x)$. Nhờ đồng nhất thức hình học này, mọi tọa độ $(\cos x, \sin x)$ trên đường tròn đều biến thành **phân thức hữu tỷ** theo độ dốc $t$!
 
 
 ### Video ngắn: Tích phân lượng giác và phép thế tam giác
@@ -63,12 +63,12 @@ Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng �
 | $\int \sin^{2k}x \cos^{2m}x\,dx$ | Hạ bậc tuyến tính hóa | $\sin^2 x = \tfrac{1-\cos 2x}{2}$, $\cos^2 x = \tfrac{1+\cos 2x}{2}$ |
 | $\int \sin mx \cos nx\,dx$ | Tách tích thành tổng hai dao động | $\sin mx\cos nx = \tfrac{1}{2}\bigl(\sin(m+n)x+\sin(m-n)x\bigr)$ |
 | Chứa $\sqrt{a^2-x^2}$, $\sqrt{a^2+x^2}$, $\sqrt{x^2-a^2}$ | Khử căn bằng tam giác vuông | $x = a\sin t$, $x = a\tan t$, $x = \dfrac{a}{\cos t}$ |
-| Hữu tỉ của $\sin x, \cos x$ | Biểu diễn điểm trên đường tròn qua độ dốc | $t = \tan\dfrac{x}{2}$ |
+| Hữu tỷ của $\sin x, \cos x$ | Biểu diễn điểm trên đường tròn qua độ dốc | $t = \tan\dfrac{x}{2}$ |
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
 1. Vì sao khi có ít nhất một lũy thừa **lẻ** (ví dụ $\sin^3 x \cos^4 x$), ta chỉ cần tách một thừa số lẻ và đổi biến ngay, không cần hạ bậc?
 2. Khi đặt $x = a\sin t$ để tính $\sqrt{a^2-x^2} = \sqrt{a^2\cos^2 t}$, tại sao phải giới hạn $t \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$? Nếu lấy $t \in [0, \pi]$ thì có chuyện gì xảy ra?
-3. Phép thế $t = \tan\frac{x}{2}$ đưa được *mọi* hàm hữu tỉ của $\sin x, \cos x$ về hàm hữu tỉ của $t$. Vậy tại sao ta không dùng nó cho mọi bài lượng giác?
+3. Phép thế $t = \tan\frac{x}{2}$ đưa được *mọi* hàm hữu tỷ của $\sin x, \cos x$ về hàm hữu tỷ của $t$. Vậy tại sao ta không dùng nó cho mọi bài lượng giác?
 
 <details markdown="1">
 <summary>Gợi ý phân tích khám phá</summary>
@@ -163,7 +163,7 @@ $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac{2}{\sqrt{3}}\cdot\frac{\pi}{2}=\f
 
 ## 6. Ứng dụng
 
-Từ phân tích phổ âm thanh đến tính điện trường của dây dẫn, các tích phân lượng giác và vô tỉ xuất hiện dày đặc trong khoa học và kỹ thuật.
+Từ phân tích phổ âm thanh đến tính điện trường của dây dẫn, các tích phân lượng giác và vô tỷ xuất hiện dày đặc trong khoa học và kỹ thuật.
 
 ### Nhóm A – Xử lý tín hiệu, Học máy và Kỹ thuật điện
 
@@ -250,7 +250,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 5</summary>
 
 9. Đặt $x = a\sinh u \implies dx = a\cosh u\,du$ và $\sqrt{x^2+a^2} = a\cosh u$. Tích phân thành $\int du = u + C = \operatorname{arsinh}(x/a) + C = \ln\left(\frac{x+\sqrt{x^2+a^2}}{a}\right) + C$, trùng với Ví dụ 3!
-10. Diện tích elip chỉ tích phân $y = \frac{b}{a}\sqrt{a^2-x^2}$ (khử được thành $\cos^2 t$). Còn chu vi elip tích phân $\sqrt{1 + (y')^2} = \sqrt{\frac{a^2 - (1-b^2/a^2)x^2}{a^2-x^2}}$, sau khi đặt $x = a\sin t$ vẫn còn thừa $\sqrt{1 - e^2\sin^2 t}$ (với tâm sai $e$), là một hàm vô tỉ bậc $4$ theo $\sin t$ không thể biểu diễn bằng hàm sơ cấp.
+10. Diện tích elip chỉ tích phân $y = \frac{b}{a}\sqrt{a^2-x^2}$ (khử được thành $\cos^2 t$). Còn chu vi elip tích phân $\sqrt{1 + (y')^2} = \sqrt{\frac{a^2 - (1-b^2/a^2)x^2}{a^2-x^2}}$, sau khi đặt $x = a\sin t$ vẫn còn thừa $\sqrt{1 - e^2\sin^2 t}$ (với tâm sai $e$), là một hàm vô tỷ bậc $4$ theo $\sin t$ không thể biểu diễn bằng hàm sơ cấp.
 {: start="9"}
 
 </details>
@@ -272,7 +272,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 8. Thế $t=\tan\frac{x}{2}$ đưa về $\int\dfrac{2\,dt}{t^2+2t+3} = \sqrt{2}\arctan\dfrac{\tan(x/2)+1}{\sqrt{2}}+C$.
 9. Thế $x=\tan\theta$: $\int\cos\theta\,d\theta = \sin\theta + C = \dfrac{x}{\sqrt{1+x^2}} + C$.
 10. $\dfrac{x}{2}\sqrt{a^2-x^2} + \dfrac{a^2}{2}\arcsin\dfrac{x}{a} + C$; diện tích nửa hình tròn trên $[-a,a]$ là $\dfrac{\pi a^2}{2}$, cả hình tròn là $\pi a^2$.
-11. Đặt $t=x+\sqrt{x^2+x+1}$, suy ra $x=\dfrac{t^2-1}{2t+1}$, $dx=\dfrac{2(t^2+t+1)}{(2t+1)^2}\,dt$. Phân tích hữu tỉ cho $2\ln\lvert t\rvert - \dfrac{3}{2}\ln\lvert 2t+1\rvert + \dfrac{3}{2(2t+1)} + C$.
+11. Đặt $t=x+\sqrt{x^2+x+1}$, suy ra $x=\dfrac{t^2-1}{2t+1}$, $dx=\dfrac{2(t^2+t+1)}{(2t+1)^2}\,dt$. Phân tích hữu tỷ cho $2\ln\lvert t\rvert - \dfrac{3}{2}\ln\lvert 2t+1\rvert + \dfrac{3}{2(2t+1)} + C$.
 12. (a) Đổi biến $u=\dfrac{\pi}{2}-x$ cho $\dfrac{\pi}{4}$. (b) $\ln\big(x+2+\sqrt{x^2+4x+5}\big)+C$.
 {: start="7"}
 
@@ -280,7 +280,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 ## Góc bài tập Demidovich: Phép thế Euler cho $\sqrt{ax^2 + bx + c}$
 
-Khi hàm dưới dấu tích phân chứa $\sqrt{ax^2 + bx + c}$ không thể khử ngay bằng lượng giác, Demidovich (Chương 4, §9) dùng **phép thế Euler thứ nhất** (khi $a > 0$): đặt $\sqrt{ax^2 + bx + c} = \pm \sqrt{a}\,x + t$, biến đổi tích phân về dạng **hữu tỉ** theo $t$.
+Khi hàm dưới dấu tích phân chứa $\sqrt{ax^2 + bx + c}$ không thể khử ngay bằng lượng giác, Demidovich (Chương 4, §9) dùng **phép thế Euler thứ nhất** (khi $a > 0$): đặt $\sqrt{ax^2 + bx + c} = \pm \sqrt{a}\,x + t$, biến đổi tích phân về dạng **hữu tỷ** theo $t$.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ Demidovich.** Tính $I = \int \dfrac{dx}{\sqrt{x^2 + 1}}$.
@@ -294,5 +294,5 @@ $$I = \int \frac{dt}{t} = \ln\lvert t\rvert + C = \ln\left(x + \sqrt{x^2 + 1}\ri
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Lũy thừa $\sin, \cos$:** Lũy thừa lẻ $\to$ tách một thừa số rồi đổi biến; cả hai lũy thừa chẵn $\to$ hạ bậc. Tích khác tần số $\to$ biến tích thành tổng; hệ $\sin nx, \cos nx$ trực giao trên $[0, 2\pi]$.
 - **Phép thế lượng giác (từ tam giác vuông Pythagoras):** $\sqrt{a^2-x^2} \to x=a\sin t$; $\sqrt{a^2+x^2} \to x=a\tan t$; $\sqrt{x^2-a^2} \to x=a/\cos t$ (luôn kiểm tra miền góc để bỏ trị tuyệt đối đúng dấu).
-- **Phép thế Weierstrass:** $t=\tan\frac{x}{2}$ biến mọi hàm hữu tỉ của $\sin x,\cos x$ thành hàm hữu tỉ của $t$, nhưng chỉ đúng trên $(-\pi,\pi)$—phải tách cận nếu miền tích phân đi qua điểm gián đoạn $\pm\pi$.
+- **Phép thế Weierstrass:** $t=\tan\frac{x}{2}$ biến mọi hàm hữu tỷ của $\sin x,\cos x$ thành hàm hữu tỷ của $t$, nhưng chỉ đúng trên $(-\pi,\pi)$—phải tách cận nếu miền tích phân đi qua điểm gián đoạn $\pm\pi$.
 </div>
