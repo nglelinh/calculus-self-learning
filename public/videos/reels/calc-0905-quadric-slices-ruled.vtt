@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.360
+Tháp làm mát cong vút nhưng dựng 100% từ thép thẳng — bí mật mặt bậc hai!
+
+00:00:19.500 --> 00:00:31.980
+Bí quyết nhận diện: cắt mặt bởi z = c, x = c, y = c để xem đường cong 2D!
+
+00:00:39.500 --> 00:00:50.540
+Bước 1: bù bình phương gom (x−x₀)², (y−y₀)², (z−z₀)² rồi đếm dấu!
+
+00:00:58.083 --> 00:01:08.003
+Ellipsoid: x²/a² + y²/b² + z²/c² = 1 (3 dấu +, mọi lát cắt là elip!).
+
+00:01:15.542 --> 00:01:28.342
+z = x²+y² (chảo parabol) • z = x²−y² (yên ngựa hyperbolic)!
+
+00:01:35.875 --> 00:01:45.475
+Hyperboloid 1 tầng: x²/a² + y²/b² − z²/c² = 1 (1 dấu −, liền một khối!).
+
+00:01:53.000 --> 00:02:01.400
+Hyperboloid 2 tầng: x²/a² + y²/b² − z²/c² = −1 (2 dấu −, tách 2 mảnh!).
+
+00:02:08.917 --> 00:02:18.677
+Mặt nón: x²/a² + y²/b² − z²/c² = 0 (ranh giới giữa 1 tầng & 2 tầng!).
+
+00:02:26.208 --> 00:02:38.128
+Mặt kẻ kép: 1 tầng = 2 họ đường thẳng đan chéo ⇒ siêu bền & dễ thi công!
+
+00:02:45.667 --> 00:02:55.347
+0 dấu −: Ellipsoid • 1 dấu −: 1 tầng • 2 dấu −: 2 tầng • = 0: Nón.

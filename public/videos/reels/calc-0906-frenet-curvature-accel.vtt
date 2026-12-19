@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.200
+Tốc độ tăng 2 lần ⇒ lực văng ngang tăng 4 lần (a_N = κ v²)!
+
+00:00:18.833 --> 00:00:30.673
+v(t) = r'(t) • Tốc độ: |v(t)| • Gia tốc: a(t) = r''(t).
+
+00:00:37.667 --> 00:00:48.547
+Khung Frenet trượt theo xe: T = r'/|r'| (trước) • N = T'/|T'| (tâm cua!).
+
+00:00:55.542 --> 00:01:06.902
+Độ cong: κ = |dT/ds| = |T'|/|r'| • Đường tròn bán kính R: κ = 1/R!
+
+00:01:13.875 --> 00:01:25.795
+Công thức 3D siêu gọn: κ(t) = |r'(t) × r''(t)| / |r'(t)|³!
+
+00:01:32.792 --> 00:01:45.912
+Tách gia tốc: a = a_T · T + a_N · N   (a_T = v',  a_N = κ v²).
+
+00:01:52.917 --> 00:02:02.037
+Thành phần theo trục B luôn bằng 0: gia tốc chỉ nằm trong mặt phẳng (T, N)!
+
+00:02:09.042 --> 00:02:19.682
+Xoắn ốc 3D: κ = a / (a² + b²) (hằng số!). Khi b tăng ⇒ κ giảm dần.
+
+00:02:26.667 --> 00:02:37.147
+Thiết kế đường cao tốc: v gấp 2 ⇒ lực ngang κ v² gấp 4!
+
+00:02:44.125 --> 00:02:55.965
+T ⊥ N • κ = 1/R = |r'×r''|/|r'|³ • a = v' T + κv² N.
