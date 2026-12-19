@@ -17,8 +17,7 @@ excerpt: "Estimating limits with tables and graphs; a limit describes the values
 - explain *why* the concept of a limit is needed when analyzing instantaneous rates of change and $0/0$ indeterminate points;
 - estimate $\lim_{x\to a}f(x)$ using a table of values taken from both sides of $a$ and from a graph;
 - explain why the limit at $a$ does not depend on the value $f(a)$, even when $f(a)$ is undefined;
-- recognize three situations where a limit fails to exist: differing one-sided behaviors, unbounded growth, and oscillation;
-- identify when a computer-generated table of values can mislead you due to rapid oscillation or floating-point cancellation.
+- recognize three situations where a limit fails to exist: differing one-sided behaviors, unbounded growth, and oscillation.
 
 </div>
 
@@ -138,13 +137,11 @@ Lesson 01_04 rigorously proves $\lim_{x\to0}\dfrac{\sin x}{x} = 1$ using the squ
 
 ## 5. Applications
 
-### Group A – Physics: Instantaneous velocity and rates of change
+### Physics: Instantaneous velocity and rates of change
 Every problem that measures an instantaneous rate of change reduces to the limit of a difference quotient $\dfrac{s(t+h)-s(t)}{h}$ as $h \to 0$. As seen in the opening problem with $s(t) = 4.9t^2$, canceling $h \ne 0$ gives an instantaneous velocity at $t = 2$ of exactly $19.6\text{ m/s}$—laying the direct foundation for the derivative in Chapter 2.
 
-### Group B – Scientific computing: Floating-point cancellation
-We know (lesson 01_04) that $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Yet in 64-bit floating-point arithmetic on a computer, evaluating the original formula directly at $x = 10^{-8}$ returns $0$ instead of $0.5$! The reason is that $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ exceeds the roughly $10^{-16}$ precision of 64-bit numbers, so the machine rounds $\cos(10^{-8})$ to exactly $1$, making the numerator $1 - \cos x = 0$.
-
-The natural fix is to rewrite the expression algebraically before computing: using $1-\cos x=2\sin^2\tfrac{x}{2}$ yields the accurate result $0.5$.
+### Geometry: Slope of a tangent line
+On the graph of $y = f(x)$, the secant line joining a fixed point $P(a, f(a))$ to a nearby point $Q(a+h, f(a+h))$ ($h \ne 0$) has slope $\dfrac{f(a+h) - f(a)}{h}$. As $h \to 0$, $Q$ slides along the curve toward $P$, and the limit of the secant slope (when it exists) defines the slope of the tangent line at $P$.
 
 ## 6. Exercises and extensions
 
@@ -179,29 +176,29 @@ The natural fix is to rewrite the expression algebraically before computing: usi
 **Tier 3 – Analytical.**
 
 5. Show that $\lim_{x\to0}\cos\dfrac{1}{x}$ does not exist by choosing two sequences $x_n\to0$ that yield different values.
-6. A table with $x=10^{-1},\dots,10^{-6}$ shows $\dfrac{1-\cos x}{x^2}$ near $0.5$. Why does a computer return $0$ at $x=10^{-9}$? Propose a numerically stable formula.
+6. Let $f(x) = \dfrac{x^2 - 4}{\lvert x - 2\rvert}$ for $x \ne 2$. Simplify $f(x)$ separately on $x > 2$ and $x < 2$, and determine whether $\lim_{x\to 2} f(x)$ exists.
 {: start="5"}
 
 <details markdown="1">
 <summary>Tier 3 Hints</summary>
 
 5. $x_n=\tfrac{1}{2n\pi}$ gives $\cos=1$; $x_n=\tfrac{1}{(2n+1)\pi}$ gives $\cos=-1$.
-6. $\cos(10^{-9})=1-5\cdot10^{-19}$, which lies below the roughly $10^{-16}$ precision of 64-bit numbers and rounds to $1$. Use $\dfrac{2\sin^2(x/2)}{x^2}$.
+6. For $x > 2$, $f(x) = x + 2 \to 4$; for $x < 2$, $f(x) = -(x + 2) \to -4$. Because the two sides approach different values, $\lim_{x\to 2} f(x)$ does not exist.
 {: start="5"}
 
 </details>
 
 **Tier 4 – Comparative.**
 
-7. *(Critical thinking)* A student evaluates $f(x) = \sin(1000\pi x)$ on a calculator at $x = 0.1,\ 0.01,\ 0.001$, sees $0$ every time, and concludes that $\lim_{x\to 0} \sin(1000\pi x) = 0$. Is the conclusion right or wrong? What is dangerous about the student's reasoning?
-8. *(Comparing two concepts)* Compare the difference between "$\lim_{x\to a} f(x)$ does not exist because the two sides differ" and "$\lim_{x\to a} f(x) = +\infty$." Can $+\infty$ be treated as a real number that $f(x)$ approaches?
+7. Compare the behavior near $x = 0$ of $f(x) = \sin\dfrac{1}{x}$ and $g(x) = x\sin\dfrac{1}{x}$. Why does the factor $x$ ensure that $g(x)$ has a limit at $0$?
+8. Compare the difference between "$\lim_{x\to a} f(x)$ does not exist because the two sides differ" and "$\lim_{x\to a} f(x) = +\infty$." Can $+\infty$ be treated as a real number that $f(x)$ approaches?
 {: start="7"}
 
 <details markdown="1">
 <summary>Tier 4 Hints</summary>
 
-7. The conclusion $\lim_{x\to 0}\sin(1000\pi x) = 0$ happens to be **correct** (since $\lvert\sin(1000\pi x)\rvert \le \lvert 1000\pi x\rvert \to 0$), but **the reasoning from the table is invalid**! The sample points $0.1,\ 0.01,\ 0.001$ accidentally land on multiples of $\pi$, missing all values between wave peaks (for instance, at $x = 0.0005$ the function equals $1$!). For $\sin(\pi/x)$, the exact same sampling method leads to a completely false conclusion.
-8. When the two sides differ (as in $\lvert x\rvert/x$), the function values remain bounded but jump at $a$; by contrast, $\lim_{x\to a} f(x) = +\infty$ describes a function growing past every given positive real number. The symbol $+\infty$ is **not** a real number; it is simply convenient notation for a specific way a finite limit fails to exist due to unbounded growth.
+7. The function $\sin(1/x)$ oscillates without damping between $-1$ and $1$ as $x \to 0$, so it has no limit. By contrast, since $\lvert\sin(1/x)\rvert \le 1$, we have $\lvert x\sin(1/x)\rvert \le \lvert x\rvert \to 0$ as $x \to 0$; the factor $x$ damps the oscillation amplitude to $0$, giving $\lim_{x\to 0} g(x) = 0$.
+8. When the two sides differ (as in $\lvert x\rvert/x$), the function values remain bounded but jump at $a$; by contrast, $\lim_{x\to a} f(x) = +\infty$ describes a function growing past every given positive real number. The symbol $+\infty$ is **not** a real number; it is notation for a specific case in which no finite limit exists due to unbounded growth.
 {: start="7"}
 
 </details>
@@ -221,24 +218,24 @@ The natural fix is to rewrite the expression algebraically before computing: usi
 
 **Synthesis (Demidovich style).**
 
-7. Evaluate $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
-8. Evaluate $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - 1}{x}$ by rationalizing the cube root.
-9. Let $f(x) = \dfrac{\lvert x - 3\rvert}{x - 3}$. Find the one-sided limits as $x \to 3^+$ and $x \to 3^-$, and conclude whether $\lim_{x\to 3} f(x)$ exists.
-10. Let $f(x) = \sin\dfrac{\pi}{x}$. Find two sequences $x_n \to 0$ and $y_n \to 0$ such that $f(x_n) \to 0$ while $f(y_n) \to 1$, proving that $\lim_{x\to 0}\sin\dfrac{\pi}{x}$ does not exist.
-11. For $n \in \mathbb{N}^*$, evaluate $\lim_{x\to 1}\dfrac{x^n - 1}{x - 1}$ by factoring the numerator.
-12. In numerical computing, why does $g(x) = \sqrt{x^2 + 1} - x$ suffer from catastrophic cancellation at $x = 10^9$? Rewrite $g(x)$ in a stable form and estimate $g(10^9)$.
-{: start="7"}
+10. Evaluate $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
+11. Evaluate $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - 1}{x}$ by rationalizing the cube root.
+12. Let $f(x) = \dfrac{\lvert x - 3\rvert}{x - 3}$. Find the one-sided limits as $x \to 3^+$ and $x \to 3^-$, and conclude whether $\lim_{x\to 3} f(x)$ exists.
+13. Let $f(x) = \sin\dfrac{\pi}{x}$. Find two sequences $x_n \to 0$ and $y_n \to 0$ such that $f(x_n) \to 0$ while $f(y_n) \to 1$, proving that $\lim_{x\to 0}\sin\dfrac{\pi}{x}$ does not exist.
+14. For $n \in \mathbb{N}^*$, evaluate $\lim_{x\to 1}\dfrac{x^n - 1}{x - 1}$ by factoring the numerator.
+15. Evaluate $\lim_{x\to 0}\dfrac{\sqrt{1 + x} - \sqrt{1 - x}}{x}$ by multiplying by the conjugate.
+{: start="10"}
 
 <details markdown="1">
 <summary>Answers & Hints</summary>
 
-7. Cancel $(x - 2)$: $\lim_{x\to 2}\dfrac{x^2 + 2x + 4}{x + 2} = \dfrac{12}{4} = 3$.
-8. Use $a - b = \dfrac{a^3 - b^3}{a^2 + ab + b^2}$: $\dfrac{1}{\sqrt[3]{(1+x)^2} + \sqrt[3]{1+x} + 1} \to \dfrac{1}{3}$.
-9. As $x \to 3^+$, $f(x) = 1 \to 1$; as $x \to 3^-$, $f(x) = -1 \to -1$. The one-sided limits differ, so $\lim_{x\to 3} f(x)$ does not exist.
-10. Take $x_n = \dfrac{1}{n} \to 0$ giving $\sin(n\pi) = 0$, and $y_n = \dfrac{2}{4n + 1} \to 0$ giving $\sin\left(2n\pi + \tfrac{\pi}{2}\right) = 1$.
-11. Factor $x^n - 1 = (x - 1)(x^{n-1} + x^{n-2} + \dots + 1)$, cancel $(x-1)$, and let $x \to 1$ to obtain $n$.
-12. At $x = 10^9$, $\sqrt{x^2 + 1}$ rounds to $x$ in 64-bit floating point, losing significant digits. Multiply by the conjugate: $g(x) = \dfrac{1}{\sqrt{x^2 + 1} + x}$, giving $g(10^9) \approx 5\cdot 10^{-10}$.
-{: start="7"}
+10. Cancel $(x - 2)$: $\lim_{x\to 2}\dfrac{x^2 + 2x + 4}{x + 2} = \dfrac{12}{4} = 3$.
+11. Use $a - b = \dfrac{a^3 - b^3}{a^2 + ab + b^2}$: $\dfrac{1}{\sqrt[3]{(1+x)^2} + \sqrt[3]{1+x} + 1} \to \dfrac{1}{3}$.
+12. As $x \to 3^+$, $f(x) = 1 \to 1$; as $x \to 3^-$, $f(x) = -1 \to -1$. The one-sided limits differ, so $\lim_{x\to 3} f(x)$ does not exist.
+13. Take $x_n = \dfrac{1}{n} \to 0$ giving $\sin(n\pi) = 0$, and $y_n = \dfrac{2}{4n + 1} \to 0$ giving $\sin\left(2n\pi + \tfrac{\pi}{2}\right) = 1$.
+14. Factor $x^n - 1 = (x - 1)(x^{n-1} + x^{n-2} + \dots + 1)$, cancel $(x-1)$, and let $x \to 1$ to obtain $n$.
+15. Multiply numerator and denominator by $\sqrt{1 + x} + \sqrt{1 - x}$: $\dfrac{2x}{x(\sqrt{1 + x} + \sqrt{1 - x})} = \dfrac{2}{\sqrt{1 + x} + \sqrt{1 - x}} \to 1$.
+{: start="10"}
 
 </details>
 
@@ -248,5 +245,4 @@ The natural fix is to rewrite the expression algebraically before computing: usi
 - **Intuitive meaning:** $\lim_{x\to a}f(x)=L$ means $f(x)$ approaches $L$ as $x$ approaches $a$ from both sides ($x\ne a$); the value $f(a)$ has no effect on the limit.
 - **Basis for simplification:** Two functions that agree for all $x \ne a$ near $a$ share the same limit at $a$ (Theorem 1), justifying simplifying $0/0$ forms before substituting.
 - **Three cases of non-existence:** the two sides approach different numbers, the function grows or decays without bound ($\pm\infty$), or it oscillates endlessly ($\sin(\pi/x)$).
-- **Practical vigilance:** Tables only suggest a trend; they can mislead when sample points hit oscillation nodes or when floating-point cancellation occurs upon subtracting nearly equal numbers.
 </div>

@@ -17,8 +17,7 @@ excerpt: "Ước lượng giới hạn bằng bảng số và đồ thị; giớ
 - giải thích được *vì sao* cần khái niệm giới hạn khi phân tích tốc độ biến thiên tức thời và các điểm bất định $0/0$;
 - ước lượng $\lim_{x\to a}f(x)$ bằng bảng giá trị lấy từ cả hai phía của $a$ và bằng đồ thị;
 - giải thích vì sao giới hạn tại $a$ không phụ thuộc giá trị $f(a)$, thậm chí khi $f(a)$ không xác định;
-- nhận ra ba tình huống giới hạn không tồn tại: hai phía khác nhau, tiến ra vô cực, dao động;
-- nhận biết khi nào bảng số trên máy tính đánh lừa người học do dao động nhanh hoặc lỗi triệt tiêu dấu phẩy động.
+- nhận ra ba tình huống giới hạn không tồn tại: hai phía khác nhau, tiến ra vô cực, dao động.
 
 </div>
 
@@ -86,7 +85,7 @@ Giới hạn bằng $2$. Lý do hình học: với mọi $x \ne 1$, $\dfrac{x^2-
 
 ### Video ngắn: Giới hạn hàm số: trực giác lỗ thủng và vận tốc tức thời
 
-{% include reel.html src="calc-0101-limit-intuition.mp4" caption="Thoát bẫy 0/0 khi tính vận tốc tức thời, lỗ thủng trên đồ thị, ba kiểu không tồn tại giới hạn và bẫy radian/dấu phẩy động." %}
+{% include reel.html src="calc-0101-limit-intuition.mp4" caption="Vận tốc tức thời và dạng vô định 0/0, lỗ thủng trên đồ thị và ba trường hợp không tồn tại giới hạn." %}
 
 ## 3. Bản chất toán học: Tại sao được phép "rút gọn rồi thay số"?
 
@@ -142,13 +141,11 @@ Bài 01_04 sẽ chứng minh chặt chẽ $\lim_{x\to0}\dfrac{\sin x}{x} = 1$ b�
 
 ## 5. Ứng dụng
 
-### Nhóm A – Vật lý: Vận tốc tức thời và tốc độ biến thiên
+### Vật lý: Vận tốc tức thời và tốc độ biến thiên
 Mọi bài toán đo tốc độ tức thời đều quy về giới hạn của tỷ số sai phân $\dfrac{s(t+h)-s(t)}{h}$ khi $h \to 0$. Như ở mục mở đầu, với $s(t) = 4{,}9t^2$, phép rút gọn $h \ne 0$ cho vận tốc tức thời tại $t = 2$ đúng bằng $19{,}6\text{ m/s}$ — mở đường trực tiếp cho khái niệm đạo hàm ở Chương 2.
 
-### Nhóm B – Tính toán khoa học: Lỗi triệt tiêu dấu phẩy động
-Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng với số thực dấu phẩy động 64 bit trên máy tính, nếu thay trực tiếp $x = 10^{-8}$ vào công thức gốc, máy sẽ trả về $0$ thay vì $0{,}5$. Lý do là $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ vượt quá độ chính xác khoảng $10^{-16}$ của 64 bit, nên máy làm tròn $\cos(10^{-8})$ thành đúng $1$, khiến tử số $1 - \cos x = 0$.
-
-Để khắc phục, ta biến đổi đại số trước khi tính: dùng $1-\cos x=2\sin^2\tfrac{x}{2}$ thì máy tính cho kết quả chính xác $0{,}5$.
+### Hình học: Hệ số góc của tiếp tuyến
+Trên đồ thị hàm số $y = f(x)$, đường cát tuyến nối điểm cố định $P(a, f(a))$ với điểm lân cận $Q(a+h, f(a+h))$ ($h \ne 0$) có hệ số góc $\dfrac{f(a+h) - f(a)}{h}$. Khi $h \to 0$, điểm $Q$ trượt dọc theo đồ thị về $P$ và giới hạn của hệ số góc cát tuyến (nếu tồn tại) xác định hệ số góc của đường tiếp tuyến tại $P$.
 
 ## 6. Bài tập và mở rộng
 
@@ -183,29 +180,29 @@ Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
 5. Chứng tỏ $\lim_{x\to0}\cos\dfrac{1}{x}$ không tồn tại bằng cách chọn hai dãy $x_n\to0$ cho hai giá trị khác nhau.
-6. Bảng số với $x=10^{-1},\dots,10^{-6}$ cho $\dfrac{1-\cos x}{x^2}$ gần $0{,}5$. Vì sao với $x=10^{-9}$ máy tính lại cho $0$? Đề xuất cách tính ổn định.
+6. Cho $f(x) = \dfrac{x^2 - 4}{\lvert x - 2\rvert}$ với $x \ne 2$. Rút gọn biểu thức của $f(x)$ trên hai miền $x > 2$ và $x < 2$, từ đó kết luận về sự tồn tại của $\lim_{x\to 2} f(x)$.
 {: start="5"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
 5. $x_n=\tfrac{1}{2n\pi}$ cho $\cos=1$; $x_n=\tfrac{1}{(2n+1)\pi}$ cho $\cos=-1$.
-6. $\cos(10^{-9})=1-5\cdot10^{-19}$, nhỏ hơn độ chính xác khoảng $10^{-16}$ của số 64 bit, nên bị làm tròn thành $1$. Dùng $\dfrac{2\sin^2(x/2)}{x^2}$.
+6. Với $x > 2$, $f(x) = x + 2 \to 4$; với $x < 2$, $f(x) = -(x + 2) \to -4$. Hai phía tiến về hai giá trị khác nhau nên $\lim_{x\to 2} f(x)$ không tồn tại.
 {: start="5"}
 
 </details>
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy phản biện)* Một bạn học sinh bấm máy tính hàm $f(x) = \sin(1000\pi x)$ tại các điểm $x = 0{,}1;\ 0{,}01;\ 0{,}001$ đều thấy kết quả bằng $0$, rồi kết luận $\lim_{x\to 0} \sin(1000\pi x) = 0$. Kết luận này đúng hay sai? Cách lập luận của bạn ấy có chỗ nào nguy hiểm?
-8. *(So sánh hai khái niệm)* So sánh sự khác nhau giữa "$\lim_{x\to a} f(x)$ không tồn tại vì hai phía khác nhau" và "$\lim_{x\to a} f(x) = +\infty$". Có thể nói $+\infty$ là một số thực mà $f(x)$ tiến tới không?
+7. So sánh dáng điệu quanh $x = 0$ của hai hàm $f(x) = \sin\dfrac{1}{x}$ và $g(x) = x\sin\dfrac{1}{x}$. Vì sao thừa số $x$ giúp $g(x)$ có giới hạn tại $0$?
+8. So sánh sự khác nhau giữa "$\lim_{x\to a} f(x)$ không tồn tại vì hai phía khác nhau" và "$\lim_{x\to a} f(x) = +\infty$". Có thể coi $+\infty$ là một số thực mà $f(x)$ tiến tới không?
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Kết luận $\lim_{x\to 0}\sin(1000\pi x) = 0$ tình cờ **đúng** (vì $\lvert\sin(1000\pi x)\rvert \le \lvert 1000\pi x\rvert \to 0$), nhưng **lập luận từ bảng số là sai**. Các điểm $0{,}1;\ 0{,}01;\ 0{,}001$ vô tình rơi đúng vào bội của $\pi$ nên không kiểm tra được giá trị giữa các đỉnh sóng (ví dụ tại $x = 0{,}0005$ hàm bằng $1$). Với $\sin(\pi/x)$ thì chính cách thử này dẫn đến kết luận sai hoàn toàn.
-8. Hai phía khác nhau (như $\lvert x\rvert/x$) thì giá trị hàm bị chặn nhưng nhảy bậc tại $a$; còn $\lim_{x\to a} f(x) = +\infty$ mô tả hàm tăng vượt mọi số thực dương cho trước. $+\infty$ **không** phải là một số thực; đây chỉ là ký hiệu tiện lợi cho kiểu không tồn tại giới hạn hữu hạn do tăng vô hạn.
+7. Hàm $\sin(1/x)$ dao động không tắt dần giữa $-1$ và $1$ khi $x \to 0$ nên không có giới hạn. Ngược lại, vì $\lvert\sin(1/x)\rvert \le 1$ nên $\lvert x\sin(1/x)\rvert \le \lvert x\rvert \to 0$ khi $x \to 0$; thừa số $x$ ép biên độ dao động về $0$, do đó $\lim_{x\to 0} g(x) = 0$.
+8. Hai phía khác nhau (như $\lvert x\rvert/x$) thì giá trị hàm bị chặn nhưng nhảy bậc tại $a$; còn $\lim_{x\to a} f(x) = +\infty$ mô tả hàm tăng vượt mọi số thực dương cho trước. $+\infty$ **không** phải là một số thực; đây chỉ là ký hiệu cho trường hợp không tồn tại giới hạn hữu hạn do hàm tăng không bị chặn.
 {: start="7"}
 
 </details>
@@ -225,24 +222,24 @@ Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng 
 
 **Mức tổng hợp (phong cách Demidovich).**
 
-7. Tính $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
-8. Tính $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - 1}{x}$ bằng cách nhân lượng liên hợp bậc ba.
-9. Xét $f(x) = \dfrac{\lvert x - 3\rvert}{x - 3}$. Tính các giới hạn một phía khi $x \to 3^+$ và $x \to 3^-$, từ đó kết luận về $\lim_{x\to 3} f(x)$.
-10. Cho $f(x) = \sin\dfrac{\pi}{x}$. Tìm hai dãy $x_n \to 0$ và $y_n \to 0$ sao cho $f(x_n) \to 0$ còn $f(y_n) \to 1$, suy ra $\lim_{x\to 0}\sin\dfrac{\pi}{x}$ không tồn tại.
-11. Với $n \in \mathbb{N}^*$, tính $\lim_{x\to 1}\dfrac{x^n - 1}{x - 1}$ bằng phép phân tích đa thức.
-12. Trong tính toán số, tại sao $g(x) = \sqrt{x^2 + 1} - x$ dễ mất chữ số có nghĩa khi $x = 10^9$? Viết lại $g(x)$ ở dạng ổn định và ước lượng $g(10^9)$.
-{: start="7"}
+10. Tính $\lim_{x\to 2}\dfrac{x^3 - 8}{x^2 - 4}$.
+11. Tính $\lim_{x\to 0}\dfrac{\sqrt[3]{1 + x} - 1}{x}$ bằng cách nhân lượng liên hợp bậc ba.
+12. Xét $f(x) = \dfrac{\lvert x - 3\rvert}{x - 3}$. Tính các giới hạn một phía khi $x \to 3^+$ và $x \to 3^-$, từ đó kết luận về $\lim_{x\to 3} f(x)$.
+13. Cho $f(x) = \sin\dfrac{\pi}{x}$. Tìm hai dãy $x_n \to 0$ và $y_n \to 0$ sao cho $f(x_n) \to 0$ còn $f(y_n) \to 1$, suy ra $\lim_{x\to 0}\sin\dfrac{\pi}{x}$ không tồn tại.
+14. Với $n \in \mathbb{N}^*$, tính $\lim_{x\to 1}\dfrac{x^n - 1}{x - 1}$ bằng phép phân tích đa thức.
+15. Tính $\lim_{x\to 0}\dfrac{\sqrt{1 + x} - \sqrt{1 - x}}{x}$ bằng phép nhân lượng liên hợp.
+{: start="10"}
 
 <details markdown="1">
 <summary>Đáp án & Gợi ý</summary>
 
-7. Rút gọn $(x - 2)$: $\lim_{x\to 2}\dfrac{x^2 + 2x + 4}{x + 2} = \dfrac{12}{4} = 3$.
-8. Dùng $a - b = \dfrac{a^3 - b^3}{a^2 + ab + b^2}$: $\dfrac{1}{\sqrt[3]{(1+x)^2} + \sqrt[3]{1+x} + 1} \to \dfrac{1}{3}$.
-9. Khi $x \to 3^+$ thì $f(x) = 1 \to 1$; khi $x \to 3^-$ thì $f(x) = -1 \to -1$. Hai giới hạn một phía khác nhau nên $\lim_{x\to 3} f(x)$ không tồn tại.
-10. Chọn $x_n = \dfrac{1}{n} \to 0$ cho $\sin(n\pi) = 0$; chọn $y_n = \dfrac{2}{4n + 1} \to 0$ cho $\sin\left(2n\pi + \tfrac{\pi}{2}\right) = 1$.
-11. Phân tích $x^n - 1 = (x - 1)(x^{n-1} + x^{n-2} + \dots + 1)$, rút gọn $(x-1)$ và cho $x \to 1$ được $n$.
-12. Khi $x = 10^9$, $\sqrt{x^2 + 1}$ gần như bằng $x$ trong dấu phẩy động 64 bit nên phép trừ triệt tiêu chữ số có nghĩa. Nhân liên hợp: $g(x) = \dfrac{1}{\sqrt{x^2 + 1} + x}$, cho $g(10^9) \approx 5\cdot 10^{-10}$.
-{: start="7"}
+10. Rút gọn $(x - 2)$: $\lim_{x\to 2}\dfrac{x^2 + 2x + 4}{x + 2} = \dfrac{12}{4} = 3$.
+11. Dùng $a - b = \dfrac{a^3 - b^3}{a^2 + ab + b^2}$: $\dfrac{1}{\sqrt[3]{(1+x)^2} + \sqrt[3]{1+x} + 1} \to \dfrac{1}{3}$.
+12. Khi $x \to 3^+$ thì $f(x) = 1 \to 1$; khi $x \to 3^-$ thì $f(x) = -1 \to -1$. Hai giới hạn một phía khác nhau nên $\lim_{x\to 3} f(x)$ không tồn tại.
+13. Chọn $x_n = \dfrac{1}{n} \to 0$ cho $\sin(n\pi) = 0$; chọn $y_n = \dfrac{2}{4n + 1} \to 0$ cho $\sin\left(2n\pi + \tfrac{\pi}{2}\right) = 1$.
+14. Phân tích $x^n - 1 = (x - 1)(x^{n-1} + x^{n-2} + \dots + 1)$, rút gọn $(x-1)$ và cho $x \to 1$ được $n$.
+15. Nhân tử và mẫu với $\sqrt{1 + x} + \sqrt{1 - x}$: $\dfrac{2x}{x(\sqrt{1 + x} + \sqrt{1 - x})} = \dfrac{2}{\sqrt{1 + x} + \sqrt{1 - x}} \to 1$.
+{: start="10"}
 
 </details>
 
@@ -252,5 +249,4 @@ Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng 
 - **Ý nghĩa trực giác:** $\lim_{x\to a}f(x)=L$ nghĩa là $f(x)$ tiến sát $L$ khi $x$ tiến sát $a$ từ cả hai phía ($x\ne a$); giá trị $f(a)$ không ảnh hưởng đến giới hạn.
 - **Cơ sở rút gọn:** Hai hàm bằng nhau tại mọi $x \ne a$ gần $a$ có cùng giới hạn tại $a$ (Định lý 1), cho phép rút gọn dạng $0/0$ rồi thay số.
 - **Ba trường hợp không tồn tại:** hai phía tiến về hai số khác nhau, hàm tăng/giảm vô hạn ($\pm\infty$), hoặc dao động không ngừng ($\sin(\pi/x)$).
-- **Cảnh giác thực hành:** Bảng số chỉ gợi ý xu hướng; nó có thể sai do bước lấy mẫu trùng chu kỳ dao động hoặc lỗi triệt tiêu dấu phẩy động khi trừ hai số gần nhau.
 </div>
