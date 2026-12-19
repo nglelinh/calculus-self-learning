@@ -47,6 +47,8 @@ Cả hai câu hỏi này dẫn đến hai tích phân suy rộng quan trọng nh
 
 {% include reel.html src="calc-0506-gaussian-gamma-integrals.mp4" caption="Tích phân Gauss, mẹo tọa độ cực, Hàm Gamma và cầu nối √π." %}
 
+{% include reel.html src="calc-0506-gauss-gamma-tricks.mp4" subtitle="calc-0506-gauss-gamma-tricks.vtt" caption="Mẹo bình phương sang tọa độ cực cho tích phân Gauss, thủ thuật Feynman đạo hàm theo tham số, hàm Gamma và cầu nối Γ(½) = √π (video có lời thuyết minh, khoảng 3 phút 3 giây)." %}
+
 ## 3. Khám phá quy luật qua bảng giá trị
 
 <div class="textbook-example" markdown="1">
