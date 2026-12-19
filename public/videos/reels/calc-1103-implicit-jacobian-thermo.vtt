@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.360
+Không tách được y(x) vẫn tính được y'! Bí mật của hàm ẩn & dấu trừ nhiệt động.
+
+00:00:19.000 --> 00:00:29.800
+Đạo hàm hàm ẩn: F_x + F_y · y' = 0 ⇒ y' = −F_x / F_y (khi F_y ≠ 0).
+
+00:00:36.792 --> 00:00:47.992
+Khi F_y = 0: tiếp tuyến đứng, định lý hàm ẩn đổ vỡ (như x = ±1 trên đường tròn).
+
+00:00:55.000 --> 00:01:06.840
+Hàm ẩn 3 biến F(x,y,z) = 0: ∂z/∂x = −F_x / F_z và ∂z/∂y = −F_y / F_z.
+
+00:01:13.833 --> 00:01:25.833
+Kinh tế: MRS = −dy/dx = MU_x / MU_y — sẵn sàng đổi bao nhiêu y để lấy 1 x!
+
+00:01:32.833 --> 00:01:44.433
+Hệ thức vòng nhiệt động: (∂P/∂V)_T · (∂V/∂T)_P · (∂T/∂P)_V = −1!
+
+00:01:51.458 --> 00:02:02.898
+Chứng minh 1 dòng: (−F_V/F_P) · (−F_T/F_V) · (−F_P/F_T) = (−1)³ = −1!
+
+00:02:09.917 --> 00:02:21.197
+Hệ hàm ẩn: cần định thức Jacobian det(∂(F,G)/∂(u,v)) ≠ 0 để tồn tại nghiệm trơn!
+
+00:02:28.208 --> 00:02:39.168
+Mẹo: nếu sợ quên dấu trừ, cứ lấy vi phân dF = F_x dx + F_y dy = 0!
+
+00:02:46.167 --> 00:02:55.927
+y' = −F_x/F_y • MRS = MU_x/MU_y • Hệ thức vòng = −1 • det(J) ≠ 0.

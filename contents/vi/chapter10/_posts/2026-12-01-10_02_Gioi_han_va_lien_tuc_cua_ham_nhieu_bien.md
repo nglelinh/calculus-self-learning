@@ -62,6 +62,8 @@ Vì sao parabol $y = x^2$ lại phát hiện được sự bất thường này?
 
 {% include reel.html src="calc-1002-multivar-limits-cont.mp4" caption="Vô số đường tiến về gốc tọa độ trên ℝ², bác bỏ giới hạn bằng đường thẳng y = kx, cạm bẫy đường cong y = x² và cách chứng minh tồn tại giới hạn bằng tọa độ cực r → 0 (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-1002-polar-squeeze-limits.mp4" caption="Chuyên sâu: Định nghĩa ε–δ trên ℝ², phá bẫy đường thẳng bằng parabol x = y² và chứng minh giới hạn bằng tọa độ cực kết hợp nguyên lý kẹp đều theo θ (video có lời, khoảng 3 phút 4 giây)." %}
+
 ## 3. Định nghĩa và định lý nền tảng
 
 <div class="textbook-definition" markdown="1">

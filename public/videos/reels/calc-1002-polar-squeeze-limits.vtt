@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.480
+Tiến về 0 theo MỌI đường thẳng vẫn không có giới hạn — bẫy kinh điển của ℝ²!
+
+00:00:17.583 --> 00:00:30.703
+Trên ℝ¹ chỉ có 2 hướng (trái/phải); trên ℝ² có VÔ SỐ đường tiến về (0, 0)!
+
+00:00:37.167 --> 00:00:49.327
+ε–δ trên ℝ²: 0 < √((x−a)²+(y−b)²) < δ ⇒ |f(x,y) − L| < ε.
+
+00:00:55.792 --> 00:01:08.752
+f = xy/(x²+y²): dọc y = kx cho k/(1+k²) phụ thuộc k ⇒ KHÔNG tồn tại!
+
+00:01:15.250 --> 00:01:25.730
+Bẫy: f = xy²/(x²+y⁴) — dọc mọi đường thẳng y = kx đều tiến về 0!
+
+00:01:32.208 --> 00:01:44.928
+Dọc parabol x = y²: f = y⁴/(2y⁴) = 1/2 ≠ 0 ⇒ giới hạn KHÔNG tồn tại!
+
+00:01:51.417 --> 00:02:03.737
+Tọa độ cực: x = r cos θ, y = r sin θ — mọi đường đều gói gọn trong r → 0!
+
+00:02:10.208 --> 00:02:22.128
+Nguyên lý kẹp: |f(r,θ) − L| ≤ g(r) → 0 (ĐỘC LẬP với θ!) ⇒ lim = L ✓.
+
+00:02:28.625 --> 00:02:41.985
+Ví dụ: |x³/(x²+y²)| = r|cos³θ| ≤ r → 0 ⇒ giới hạn = 0 (bất chấp mọi góc θ!).
+
+00:02:48.458 --> 00:02:57.818
+Bác bỏ: thử y = kx & x = y² • Chứng minh: tọa độ cực + chặn g(r) độc lập θ!
