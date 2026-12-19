@@ -50,6 +50,8 @@ Tương tự tích phân đường loại một, giá trị của $\iint_S f\,dS
 
 {% include reel.html src="calc-1502-surface-integral-scalar.mp4" caption="Trực quan hóa tích phân mặt vô hướng trên dS, mẹo đối xứng trên mặt cầu đơn vị, trọng tâm và mômen quán tính vỏ bán cầu cùng bài toán nhiệt độ trung bình hành tinh." %}
 
+{% include reel.html src="calc-1502-surface-scalar-shell.mp4" caption="Chuyên sâu: Tích phân mặt loại một bất biến với định hướng, mẹo đối xứng, khối lượng, trọng tâm, mômen quán tính vỏ cầu rỗng (2/3 MR²) và nhiệt độ trung bình mặt cầu (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Khám phá sức mạnh của Đối xứng và Tính toán
 
 <div class="textbook-example" markdown="1">

@@ -61,6 +61,8 @@ $$\iint_S F\cdot dS = \iint_D \big(-P g_x - Q g_y + R\big)\,dA.$$
 
 {% include reel.html src="calc-1503-surface-flux.mp4" caption="Trực quan hóa thông lượng qua mặt định hướng, dải Möbius không định hướng được, định lý chiếu bóng mái vòm, định luật Gauss cho điện tích điểm và truyền nhiệt Fourier." %}
 
+{% include reel.html src="calc-1503-flux-mobius-gauss.mp4" caption="Chuyên sâu: Định hướng mặt và thông lượng trường vectơ, phép khử căn bậc hai trong r_u × r_v, nghịch lý dải Möbius một phía và định luật Gauss q/ε₀ (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Tính toán Thông lượng qua các mặt điển hình
 
 <div class="textbook-example" markdown="1">

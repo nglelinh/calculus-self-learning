@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.840
+Thông lượng qua bề mặt & nghịch lý dải Möbius không có hai mặt!
+
+00:00:18.250 --> 00:00:28.170
+Định hướng mặt: chọn trường pháp tuyến đơn vị n liên tục (mặt kín → hướng ra ngoài).
+
+00:00:35.958 --> 00:00:46.278
+Thông lượng: Φ = ∬_S F · n dS = ∬_S F · dS.
+
+00:00:54.042 --> 00:01:05.242
+Phép khử kỳ diệu: ∬_S F · n dS = ± ∬_D F(r(u, v)) · (r_u × r_v) du dv.
+
+00:01:13.042 --> 00:01:23.282
+Đồ thị z = g(x, y) hướng lên: Φ = ∬_D (−P g_x − Q g_y + R) dx dy.
+
+00:01:31.083 --> 00:01:41.563
+Đảo chiều pháp tuyến n → −n ⇒ thông lượng đổi dấu: Φ → −Φ!
+
+00:01:49.333 --> 00:02:00.693
+Dải Möbius: mặt KHÔNG định hướng được ⇒ không thể định nghĩa thông lượng!
+
+00:02:08.458 --> 00:02:18.858
+Định luật Gauss: Φ_E = ∯_S E · dS = q / ε₀  (không phụ thuộc bán kính R!).
+
+00:02:26.625 --> 00:02:36.305
+Mọi mặt kín bao quanh q đều cho đúng thông lượng q / ε₀!
+
+00:02:44.083 --> 00:02:55.123
+Φ = ∬ F·(r_u×r_v)dudv • Đổi hướng → −Φ • Möbius (1 phía) • Gauss: q/ε₀.
