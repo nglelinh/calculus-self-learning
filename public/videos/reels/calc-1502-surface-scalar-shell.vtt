@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.800
+Tích phân mặt loại một: cộng dồn khối lượng, nhiệt độ trên mọi bề mặt cong 3D!
+
+00:00:16.667 --> 00:00:28.347
+Tích phân mặt loại một: ∬_S f(x, y, z) dS = ∬_D f(r(u, v)) |r_u × r_v| du dv.
+
+00:00:35.583 --> 00:00:45.263
+Không phụ thuộc hướng pháp tuyến hay cách tham số hóa bề mặt!
+
+00:00:52.500 --> 00:01:03.060
+Mẹo đối xứng: mặt S đối xứng + hàm f lẻ ⇒ tích phân = 0 ngay lập tức!
+
+00:01:10.292 --> 00:01:22.052
+Khối lượng vỏ mỏng: M = ∬_S ρ(x, y, z) dS.
+
+00:01:29.292 --> 00:01:40.172
+Trọng tâm vỏ: z̄ = (1/M) ∬_S z · ρ dS  (đối xứng trục ⇒ x̄ = ȳ = 0).
+
+00:01:47.417 --> 00:01:59.257
+Mômen quán tính vỏ cầu rỗng: I_z = ∬_S (x² + y²) ρ dS = (2/3) M R².
+
+00:02:06.500 --> 00:02:18.500
+Giá trị TB trên mặt S: f_TB = (1 / S(S)) ∬_S f dS.
+
+00:02:25.708 --> 00:02:37.228
+Vỏ cầu (2/3 M R²) > Quả cầu đặc (2/5 M R²) — khối lượng nằm xa trục quay hơn!
+
+00:02:44.458 --> 00:02:55.738
+∬_S f dS • Không cần định hướng • Săn đối xứng • M, trọng tâm, I_z, f_TB.

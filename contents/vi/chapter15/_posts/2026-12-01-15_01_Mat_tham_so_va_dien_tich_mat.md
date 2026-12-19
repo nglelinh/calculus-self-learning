@@ -50,6 +50,8 @@ và bản thân vector $r_u \times r_v$ vuông góc với cả hai tiếp tuyế
 
 {% include reel.html src="calc-1501-parametric-surfaces-area.mp4" caption="Trực quan hóa mặt tham số r(u, v), hình bình hành tiếp xúc r_u × r_v, mặt cầu, mặt xuyến, paraboloid và định lý Archimedes về diện tích đới cầu." %}
 
+{% include reel.html src="calc-1501-param-surfaces-archimedes.mp4" caption="Chuyên sâu: Mặt tham số r(u,v) và phần tử diện tích |r_u × r_v| du dv, mặt cầu, mặt xuyến, paraboloid và định lý đới cầu Archimedes (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Định nghĩa và Công thức Diện tích mặt
 
 <div class="textbook-definition" markdown="1">

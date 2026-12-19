@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.240
+Định lý đới cầu Archimedes: hai lát cầu cùng chiều cao luôn có cùng diện tích vỏ!
+
+00:00:18.042 --> 00:00:28.522
+Mặt tham số: r(u, v) = (x(u, v), y(u, v), z(u, v)) với (u, v) ∈ D ⊂ ℝ².
+
+00:00:35.667 --> 00:00:47.587
+Phần tử diện tích mặt: dS = |r_u × r_v| du dv (diện tích hình bình hành tiếp xúc).
+
+00:00:54.750 --> 00:01:05.150
+Đồ thị z = f(x, y): dS = √(1 + f_x² + f_y²) dx dy.
+
+00:01:12.333 --> 00:01:22.253
+Mặt cầu bán kính R: |r_φ × r_θ| = R² sin φ  (φ ∈ [0, π], θ ∈ [0, 2π]).
+
+00:01:29.417 --> 00:01:40.457
+Archimedes: dS_cầu = R² sin φ dφ dθ = R d(−R cos φ) dθ = R dz dθ = dS_trụ!
+
+00:01:47.625 --> 00:01:59.945
+Mặt xuyến (torus): dS = r(R + r cos v) du dv ⇒ S = 4π² R r.
+
+00:02:07.125 --> 00:02:18.565
+Paraboloid z = x² + y² (r ≤ a): S = (π/6)[(1 + 4a²)^(3/2) − 1].
+
+00:02:25.750 --> 00:02:37.670
+Bẫy thường gặp: bỏ quên |r_u × r_v| sẽ tính sai diện tích vùng mặt dốc đứng!
+
+00:02:44.833 --> 00:02:55.793
+S = ∬_D |r_u × r_v| du dv • Cầu: R² sin φ • Xuyến: 4π² R r • Đới cầu: 2π R h.
