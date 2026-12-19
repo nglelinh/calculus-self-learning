@@ -46,6 +46,8 @@ Câu hỏi đặt ra là: **có quy tắc nào cho ta biết ngay độ nhạy c
 
 {% include reel.html src="calc-0204-higher-deriv-linear-approx.mp4" caption="Đạo hàm cấp cao, quy tắc Leibniz, vi phân và xấp xỉ tuyến tính." %}
 
+{% include reel.html src="calc-0204-leibniz-linear-approx.mp4" subtitle="calc-0204-leibniz-linear-approx.vtt" caption="Đạo hàm cấp cao theo quy tắc Leibniz, ước lượng nhanh bằng vi phân toàn phần và đánh giá sai số xấp xỉ tuyến tính (video có lời thuyết minh, khoảng 3 phút)." %}
+
 ## 3. Khám phá quy luật qua bảng số liệu
 
 <div class="textbook-example" markdown="1">

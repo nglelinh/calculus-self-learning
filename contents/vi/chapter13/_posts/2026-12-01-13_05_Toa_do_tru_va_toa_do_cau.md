@@ -51,6 +51,8 @@ Nhưng nếu tính $I_z$ trên quả cầu $x^2+y^2+z^2 \le R^2$ bằng tọa đ
 
 {% include reel.html src="calc-1305-cylindrical-spherical.mp4" caption="Trực giác hình học của nhân tử Jacobian r trong tọa độ trụ và ρ² sin φ trong tọa độ cầu khi biến đổi phần tử thể tích cong dV (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-1305-cyl-sph-decision.mp4" subtitle="calc-1305-cyl-sph-decision.vtt" caption="Quy tắc nhận diện nhanh 5 giây giữa tọa độ trụ và tọa độ cầu, nhân tử Jacobian và ví dụ cây kem nón–cầu (video có lời thuyết minh, khoảng 3 phút)." %}
+
 ## 3. Định lý Jacobian tọa độ cầu và Chứng minh
 
 <div class="textbook-theorem" markdown="1">
