@@ -23,7 +23,7 @@ excerpt: "Định nghĩa ε-δ của giới hạn hàm hai biến; chứng minh 
 
 ## 1. Bài toán mở đầu: Điều gì xảy ra tại gốc tọa độ?
 
-Xét hàm số hai biến có vẻ rất hiền lành:
+Xét hàm số hai biến:
 
 $$f(x, y) = \frac{xy}{x^2 + y^2}, \qquad (x, y) \ne (0, 0).$$
 
@@ -31,7 +31,7 @@ Trên hai trục tọa độ ($x = 0$ hoặc $y = 0$, trừ gốc), hàm luôn b
 
 **Câu hỏi:** Liệu ta có thể kết luận $\lim_{(x,y)\to(0,0)} f(x,y) = 0$? Điều gì xảy ra nếu robot đi tiến về gốc theo đường chéo $y = x$, hoặc theo một đường xoắn ốc?
 
-Ở hàm một biến $x \to a$, chỉ có **hai cửa** để đi vào điểm $a$ (từ trái và từ phải). Trên mặt phẳng $\mathbb{R}^2$, có **vô số đường** tiến về $(a, b)$: đường thẳng mọi hướng, parabol, xoắn ốc… Giới hạn chỉ tồn tại khi *mọi* cách tiến đến đều hội tụ về cùng một số.
+Ở hàm một biến $x \to a$, chỉ có **hai hướng** tiếp cận điểm $a$ (từ bên trái và từ bên phải). Trên mặt phẳng $\mathbb{R}^2$, có **vô số đường** tiến về $(a, b)$: đường thẳng mọi hướng, parabol, xoắn ốc… Giới hạn chỉ tồn tại khi *mọi* cách tiến đến đều hội tụ về cùng một số.
 
 ## 2. Khám phá bằng thí nghiệm: Khi nào các đường tiến bất đồng?
 
@@ -46,7 +46,7 @@ $$f(x, mx) = \frac{x \cdot mx}{x^2 + m^2x^2} = \frac{m}{1 + m^2} \quad (x \ne 0)
 |---|---|---|---|---|
 | Giá trị của $f$ | $0$ | $\dfrac{1}{2}$ | $-\dfrac{1}{2}$ | $\dfrac{2}{5}$ |
 
-Mỗi hướng tiến vào gốc lại thấy một "độ cao" khác nhau! Điều đáng ngạc nhiên hơn: ngay cả khi **mọi đường thẳng** đều cho cùng một giá trị, giới hạn vẫn có thể không tồn tại.
+Mỗi hướng tiến về gốc cho một giá trị giới hạn khác nhau. Hơn nữa, ngay cả khi **mọi đường thẳng** đều cho cùng một giá trị, giới hạn vẫn có thể không tồn tại.
 
 <div class="textbook-example" markdown="1">
 **Thí nghiệm 1 (Mọi đường thẳng chưa đủ).** Xét $g(x,y)=\dfrac{x^2y}{x^4+y^2}$ tại gốc $(0,0)$.

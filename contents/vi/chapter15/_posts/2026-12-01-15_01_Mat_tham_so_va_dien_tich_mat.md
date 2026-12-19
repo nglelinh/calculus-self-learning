@@ -44,7 +44,7 @@ Do đó, mảnh mặt cong nhỏ xấp xỉ một **hình bình hành** căng tr
 
 $$\Delta S \approx \lVert r_u \times r_v\rVert\,\Delta u\,\Delta v,$$
 
-và bản thân vector $r_u \times r_v$ vuông góc với cả hai tiếp tuyến nên chính là **vector pháp tuyến** của mặt!
+và bản thân vector $r_u \times r_v$ vuông góc với cả hai tiếp tuyến nên chính là **vector pháp tuyến** của mặt.
 
 ### Video ngắn: Mặt tham số và diện tích mặt
 
@@ -93,7 +93,7 @@ $$A=\int_0^{2\pi}\int_0^1\sqrt{1+4r^2}\,r\,dr\,d\theta=\frac\pi 6\big(5\sqrt 5-1
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Mặt xuyến).** Tính được $\lVert r_u\times r_v\rVert=b(a+b\cos v)$, nên $A=\int_0^{2\pi}\int_0^{2\pi}b(a+b\cos v)\,du\,dv=4\pi^2 ab$: bằng chu vi đường tròn nhỏ ($2\pi b$) nhân quãng đường tâm của nó đi được ($2\pi a$) — chính là định lý Pappus!
+**Ví dụ 3 (Mặt xuyến).** Tính được $\lVert r_u\times r_v\rVert=b(a+b\cos v)$, nên $A=\int_0^{2\pi}\int_0^{2\pi}b(a+b\cos v)\,du\,dv=4\pi^2 ab$: bằng chu vi đường tròn nhỏ ($2\pi b$) nhân quãng đường tâm của nó đi được ($2\pi a$) — chính là định lý Pappus.
 </div>
 
 ## 5. Ứng dụng: Định lý Archimedes và Bản đồ bảo toàn diện tích
@@ -102,9 +102,9 @@ Phần mặt cầu bán kính $R$ nằm kẹp giữa hai mặt phẳng song song
 
 $$\int_0^{2\pi}\int_{\varphi_1}^{\varphi_2}R^2\sin\varphi\,d\varphi\,d\theta=2\pi R^2(\cos\varphi_1-\cos\varphi_2)=2\pi Rh,$$
 
-**chỉ phụ thuộc vào chiều cao $h$**, hoàn toàn không phụ thuộc đới đó nằm ở xích đạo hay gần cực! Con số $2\pi R h$ này trùng khớp với diện tích phần mặt trụ bao quanh mặt cầu có cùng chiều cao $h$. Đây là kết quả mà Archimedes tự hào nhất (và cho khắc lên bia mộ mình).
+**chỉ phụ thuộc vào chiều cao $h$**, hoàn toàn không phụ thuộc đới đó nằm ở xích đạo hay gần cực. Con số $2\pi R h$ này trùng khớp với diện tích phần mặt trụ bao quanh mặt cầu có cùng chiều cao $h$. Đây là kết quả mà Archimedes tự hào nhất (và cho khắc lên bia mộ mình).
 
-**Hệ quả bản đồ học:** Phép chiếu ngang từ quả địa cầu lên hình trụ tiếp xúc (phép chiếu trụ diện tích bằng nhau của Lambert) **bảo toàn chính xác tỷ lệ diện tích** của mọi quốc gia, dù làm dẹt hình dạng gần hai cực!
+**Hệ quả bản đồ học:** Phép chiếu ngang từ quả địa cầu lên hình trụ tiếp xúc (phép chiếu trụ diện tích bằng nhau của Lambert) **bảo toàn chính xác tỷ lệ diện tích** của mọi quốc gia, dù làm dẹt hình dạng gần hai cực.
 
 ## 6. Bài tập và mở rộng
 
@@ -166,7 +166,7 @@ $$\int_0^{2\pi}\int_{\varphi_1}^{\varphi_2}R^2\sin\varphi\,d\varphi\,d\theta=2\p
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Trong bài tập 11 Demidovich bên dưới (*Cửa sổ Viviani*), một mặt trụ cắt một mặt cầu tạo thành đường cong số 8 trong không gian. Hãy hình dung: tại sao diện tích phần mặt cầu nằm *bên trong* hình trụ lại cho kết quả gọn đẹp $2(\pi-2)a^2$?
+8. Trong bài tập 11 Demidovich bên dưới (*Cửa sổ Viviani*), một mặt trụ cắt một mặt cầu tạo thành đường cong số 8 trong không gian. Hãy giải thích vì sao diện tích phần mặt cầu nằm *bên trong* hình trụ lại có biểu thức đơn giản $2(\pi-2)a^2$.
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

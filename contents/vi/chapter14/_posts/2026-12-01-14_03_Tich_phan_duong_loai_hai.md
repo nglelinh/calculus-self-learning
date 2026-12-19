@@ -24,7 +24,7 @@ excerpt: "Công của lực dọc đường đi, dạng P dx + Q dy, chứng min
 ## 1. Bài toán mở đầu: Đi xuôi gió và đi ngược gió
 
 Ở bài 14_02, khối lượng của một sợi dây thép không đổi dù bạn cân từ đầu A sang đầu B hay ngược lại. Nhưng trong thực tế, có những đại lượng mà **chiều đi** làm thay đổi hoàn toàn dấu của kết quả:
-- Bạn đạp xe từ $A$ đến $B$ ngược gió: gió cản thực hiện công **âm**. Khi quay từ $B$ về $A$ xuôi gió: gió đẩy thực hiện công **dương**!
+- Khi di chuyển từ $A$ đến $B$ ngược chiều trường lực, lực cản thực hiện công **âm**; khi quay từ $B$ về $A$ xuôi chiều trường lực, lực đẩy thực hiện công **dương**.
 - Hơn nữa, nếu đi vòng vèo qua một thung lũng lặng gió hay đi thẳng qua đèo gió lộng, công cản tổng cộng có thể khác nhau.
 
 **Câu hỏi:** Công của một trường lực biến thiên $F(x, y, z)$ dọc theo đường cong có hướng $C$ được định nghĩa như thế nào, và khi nào công đó phụ thuộc vào đường đi?
@@ -81,11 +81,11 @@ Nếu đổi tham số cùng chiều $t=\varphi(u)$ ($\varphi'>0$), phép đổi
 - *Đoạn thẳng* $r=(t,t)$: $\int_0^1(t^2+t^2)\,dt=\tfrac23$.
 - *Parabol* $r=(t,t^2)$, $r'=(1,2t)$: $\int_0^1(t^2+t\cdot t^2\cdot 2t)\,dt=\tfrac13+\tfrac25=\tfrac{11}{15}$.
 
-Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne \tfrac{11}{15}$)!
+Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne \tfrac{11}{15}$).
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Trọng lực – không phụ thuộc đường đi).** $F=(0,0,-mg)$. Với **mọi** đường $r(t)$ nối điểm độ cao $h_1$ tới $h_2$: $F\cdot r'=-mg\,z'(t)$, nên công là $-mg(h_2-h_1)$, chỉ phụ thuộc độ cao đầu cuối! (Bài 14_04 sẽ giải thích trọn vẹn điều kiện phân biệt hai loại trường này.)
+**Ví dụ 3 (Trọng lực – không phụ thuộc đường đi).** $F=(0,0,-mg)$. Với **mọi** đường $r(t)$ nối điểm độ cao $h_1$ tới $h_2$: $F\cdot r'=-mg\,z'(t)$, nên công là $-mg(h_2-h_1)$, chỉ phụ thuộc độ cao đầu cuối. (Bài 14_04 sẽ trình bày đầy đủ điều kiện phân biệt hai loại trường này.)
 </div>
 
 
@@ -108,7 +108,7 @@ Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne 
   $$xy\,dx + x^2\,dy = (t \cdot t^2)\,dt + t^2(2t\,dt) = 3t^3\,dt.$$
 - **Bước 3 — Tính tích phân:**
   $$I = \int_0^2 3t^3\,dt = \left[\frac{3}{4}t^4\right]_0^2 = \frac{3}{4}\cdot 16 = 12.$$
-  *(Mẹo kiểm tra chiều: vì $C$ đi từ $x=0$ đến $x=2$, cận dưới bắt buộc là $0$ và cận trên là $2$, bất kể $2$ lớn hơn hay nhỏ hơn $0$!)*
+  *(Lưu ý kiểm tra chiều: vì $C$ đi từ $x=0$ đến $x=2$, cận dưới là $0$ và cận trên là $2$, không phụ thuộc việc cận trên lớn hơn hay nhỏ hơn cận dưới.)*
 
 ### Cạm bẫy thường gặp khi làm bài
 - **Nhầm sang độ dài cung $ds$:** Tích phân đường **loại hai** $\int_C F \cdot dr = \int_a^b F(r(t)) \cdot r'(t)\,dt$ **không có** dấu chuẩn $\|r'(t)\|$ và **không** chia cho $\|r'(t)\|$.
@@ -181,7 +181,7 @@ Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne 
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Trong bài tập 9 Demidovich bên dưới, hai đường đi khác nhau cho cùng kết quả $1$, còn ở Ví dụ 2 thì hai đường cho hai kết quả khác nhau. Hãy kiểm tra biểu thức $Q_x - P_y$ cho cả hai trường $F$ đó để tự khám phá quy luật trước khi sang bài 14_04!
+8. Trong bài tập 9 Demidovich bên dưới, hai đường đi khác nhau cho cùng kết quả $1$, còn ở Ví dụ 2 thì hai đường cho hai kết quả khác nhau. Hãy kiểm tra biểu thức $Q_x - P_y$ cho cả hai trường $F$ đó để nhận ra quy luật trước khi sang bài 14_04.
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

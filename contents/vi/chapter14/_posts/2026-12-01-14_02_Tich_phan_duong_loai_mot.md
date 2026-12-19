@@ -34,10 +34,10 @@ Khác với đoạn thẳng trên trục $Ox$ (dùng $dx$), sợi dây nằm u�
 ![Tích phân đường loại một như diện tích bức màn đứng]({{ site.baseurl }}/img/chapter14/14_02_line_integral_scalar.svg)
 *Tích phân đường loại một $\int_C f(x, y)\,ds$ chính là diện tích bức màn dựng thẳng đứng dọc theo đường cong $C$ với chiều cao $f(x, y)$.*
 
-Nếu $f(x, y) \ge 0$, hãy tưởng tượng dựng thẳng đứng trên đường cong $C$ một **bức rèm** có chiều cao tại mỗi điểm bằng $f(x, y)$. Cắt bức rèm thành nhiều dải hẹp có bề rộng là độ dài cung nhỏ $\Delta s_i$:
+Nếu $f(x, y) \ge 0$, xét **bức rèm** dựng thẳng đứng trên đường cong $C$ có chiều cao tại mỗi điểm bằng $f(x, y)$. Cắt bức rèm thành nhiều dải hẹp có bề rộng là độ dài cung nhỏ $\Delta s_i$:
 - Trên mỗi mẩu cung rất ngắn, đường cong gần như thẳng nên $\Delta s_i \approx \lVert r'(t_i)\rVert\,\Delta t_i$.
 - Diện tích dải rèm thứ $i$ xấp xỉ $f(r(t_i))\,\lVert r'(t_i)\rVert\,\Delta t_i$.
-Cộng tất cả các dải rèm và cho $\Delta t \to 0$, ta thu được toàn bộ diện tích bức rèm!
+Cộng tất cả các dải rèm và cho $\Delta t \to 0$, ta thu được toàn bộ diện tích bức rèm.
 
 {% include reel.html src="line-integral-curtain.mp4" caption="Tích phân đường loại một là diện tích bức rèm: một điểm chạy dọc C quét lên bức rèm cao f; cắt thành dải hẹp, phóng to để thấy ds = √(dx² + dy²), mượn tham số t với ds = ‖r′(t)‖ dt, trải phẳng rèm theo s rồi theo t, đổi tham số mà diện tích không đổi, kiểm tra đường tròn bán kính 2 (16π), và dây nửa vòng tròn có mật độ 1 + y: khối lượng π + 2, trọng tâm (video không lời, khoảng 4 phút 20 giây)." %}
 
@@ -64,7 +64,7 @@ Khi $f \equiv 1$, $\int_C 1\,ds$ cho chính xác **độ dài** của đường 
 - Nếu $\varphi'<0$, thì $\varphi(\alpha)=b, \varphi(\beta)=a$; dấu trừ của $\lvert\varphi'\rvert = -\varphi'$ tự động triệt tiêu với dấu trừ khi đảo ngược hai cận từ $\int_b^a$ thành $\int_a^b$.
 </div>
 
-Vì vậy, khối lượng hay diện tích bức rèm chỉ phụ thuộc vào hình dáng đường cong $C$, hoàn toàn không phụ thuộc bạn đi nhanh hay chậm, đi xuôi hay đi ngược!
+Vì vậy, khối lượng hay diện tích bức rèm chỉ phụ thuộc vào hình dáng đường cong $C$, không phụ thuộc vào cách tham số hóa hay chiều định hướng trên $C$.
 
 ## 4. Tính toán và Ứng dụng: Dây kim loại
 
@@ -86,7 +86,7 @@ $$\int_0^1 t\sqrt{1+4t^2}\,dt=\frac1{12}\big(5^{3/2}-1\big)\approx 0.848.$$
 
 $$\bar y=\frac{1}{\pi R}\int_0^\pi R\sin\theta\cdot R\,d\theta=\frac{2R}{\pi}\approx 0.637 R.$$
 
-So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx 0.424R$), trọng tâm dây nằm cao hơn hẳn vì toàn bộ khối lượng tập trung ở vành ngoài!
+So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx 0.424R$), trọng tâm dây nằm cao hơn hẳn vì toàn bộ khối lượng tập trung ở vành ngoài.
 
 ## 5. Bài tập và mở rộng
 
@@ -135,13 +135,13 @@ So với nửa đĩa đặc (bài 13_06, $\bar y=\tfrac{4R}{3\pi}\approx 0.424R$
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. Cho $C$ là đường tròn tâm $O$, bán kính $1$. Tích phân đường loại một $\int_C x\,ds$ bằng $0$ hay khác $0$? Còn $\int_C (x^2+y^2)\,ds$ thì sao? Hãy giải thích cách tận dụng tính đối xứng của đường cong trước khi đặt bút tham số hóa!
+7. Cho $C$ là đường tròn tâm $O$, bán kính $1$. Tích phân đường loại một $\int_C x\,ds$ bằng $0$ hay khác $0$? Còn $\int_C (x^2+y^2)\,ds$ thì sao? Hãy giải thích cách tận dụng tính đối xứng của đường cong trước khi tham số hóa.
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. $\int_C x\,ds = 0$ vì đường tròn đối xứng qua $Oy$ còn $x$ là hàm lẻ theo $x$. Còn trên $C$, $x^2+y^2 \equiv 1$ là hằng số nên $\int_C 1\,ds = 2\pi$ ngay lập tức mà không cần tính tích phân!
+7. $\int_C x\,ds = 0$ vì đường tròn đối xứng qua $Oy$ còn $x$ là hàm lẻ theo $x$. Trên $C$, $x^2+y^2 \equiv 1$ là hằng số nên $\int_C 1\,ds = 2\pi$ mà không cần tham số hóa.
 {: start="7"}
 
 </details>

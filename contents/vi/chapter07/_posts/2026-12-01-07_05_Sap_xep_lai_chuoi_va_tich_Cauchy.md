@@ -27,20 +27,20 @@ Với một tổng hữu hạn, ta luôn tin chắc $a + b = b + a$: đổi th�
 1. **Cộng song song trên GPU:** Khi hàng nghìn luồng tính toán cộng một chuỗi vô hạn (hoặc rất lớn) theo các thứ tự gom nhóm khác nhau, liệu kết quả có luôn hội tụ về cùng một giá trị không?
 2. **Nhân hai chuỗi vô hạn:** Ta muốn nhân hai khai triển chuỗi $\left(\sum_{n=0}^\infty a_n\right)\left(\sum_{n=0}^\infty b_n\right)$ giống như nhân hai đa thức — tức là mở tung mọi tích $a_i b_j$ rồi sắp xếp lại theo đường chéo $i + j = n$. Liệu tổng mới có bằng tích hai tổng cũ $AB$ không?
 
-Câu trả lời gây bất ngờ bậc nhất của giải tích thế kỷ 19 là: **tính chất giao hoán có thể sụp đổ hoàn toàn với chuỗi vô hạn**, trừ khi chuỗi hội tụ *tuyệt đối*!
+Một kết quả quan trọng của giải tích thế kỷ 19 là: **tính chất giao hoán không còn đúng với mọi chuỗi vô hạn**, trừ khi chuỗi hội tụ *tuyệt đối*.
 
 ## 2. Trực giác hình học: Hai chiếc kho vô tận
 
 ![Sắp xếp lại chuỗi bán hội tụ làm thay đổi tổng]({{ site.baseurl }}/img/chapter07/07_05_rearrangement_cauchy.svg)
 *Chuỗi bán hội tụ khi đổi thứ tự cộng hai số dương trước một số âm cho tổng mới $\frac{3}{2}\ln 2$ khác hẳn $\ln 2$ ban đầu.*
 
-Tại sao chỉ đổi thứ tự cộng lại có thể làm thay đổi tổng? Hãy hình dung một chuỗi bán hội tụ như $1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \cdots$ dưới dạng **hai chiếc kho chứa số hạng**:
-- **Kho dương** gồm $1, \tfrac{1}{3}, \tfrac{1}{5}, \tfrac{1}{7}, \dots$ (tổng bằng $+\infty$!).
-- **Kho âm** gồm $-\tfrac{1}{2}, -\tfrac{1}{4}, -\tfrac{1}{6}, -\tfrac{1}{8}, \dots$ (tổng bằng $-\infty$!).
+Vì sao chỉ đổi thứ tự cộng lại làm thay đổi tổng? Ta tách một chuỗi bán hội tụ như $1 - \tfrac{1}{2} + \tfrac{1}{3} - \tfrac{1}{4} + \cdots$ thành **hai nhóm số hạng**:
+- **Nhóm dương** gồm $1, \tfrac{1}{3}, \tfrac{1}{5}, \tfrac{1}{7}, \dots$ (tổng bằng $+\infty$).
+- **Nhóm âm** gồm $-\tfrac{1}{2}, -\tfrac{1}{4}, -\tfrac{1}{6}, -\tfrac{1}{8}, \dots$ (tổng bằng $-\infty$).
 
-Cả hai kho đều chứa vô hạn năng lượng, nhưng từng viên gạch trong kho nhỏ dần về $0$. Nhờ vậy, bạn có thể đóng vai một "người điều khiển tham lam": muốn đưa tổng tới bất kỳ mục tiêu $L$ nào (ví dụ $L = 1.5$, $L = -100$, hay thậm chí $+\infty$), bạn chỉ cần bốc từ kho dương cho đến khi vừa vượt qua $L$, rồi quay sang bốc từ kho âm cho đến khi vừa tụt xuống dưới $L$, và lặp lại mãi!
+Cả hai nhóm đều có tổng phân kỳ ra vô cực, nhưng từng số hạng riêng lẻ lại tiến về $0$. Do đó, muốn đưa tổng tới một giá trị $L$ bất kỳ (ví dụ $L = 1.5$, $L = -100$, hay $+\infty$), ta chỉ cần lấy các số hạng từ nhóm dương cho đến khi tổng vượt qua $L$, rồi lấy từ nhóm âm cho đến khi tổng xuống dưới $L$, và lặp lại quá trình này.
 
-Ngược lại, với chuỗi **hội tụ tuyệt đối** ($\sum \lvert a_n\rvert < \infty$), cả kho dương lẫn kho âm đều **hữu hạn**: sau chỉ số $N$, toàn bộ phần đuôi cộng dồn lại cũng không đủ sức dịch tổng đi quá $\varepsilon$, dù bạn xáo trộn thứ tự thế nào đi nữa!
+Ngược lại, với chuỗi **hội tụ tuyệt đối** ($\sum \lvert a_n\rvert < \infty$), cả nhóm dương lẫn nhóm âm đều **hữu hạn**: sau chỉ số $N$, toàn bộ phần đuôi cộng dồn lại cũng không làm tổng thay đổi quá $\varepsilon$, bất kể thứ tự sắp xếp.
 
 ## 3. Khám phá quy luật: Thí nghiệm "1 dương – 2 âm"
 
@@ -55,7 +55,7 @@ Gọi $T_k$ là tổng sau $k$ nhóm (mỗi nhóm gồm $3$ số hạng: $1$ dư
 |---|---|---|---|---|---|---|
 | Tổng $T_k$ | $0.25000$ | $0.29167$ | $0.32826$ | $0.33725$ | $0.34574$ | $0.346573$ |
 
-Hãy tự trả lời $4$ câu hỏi khám phá sau từ thí nghiệm trên:
+Câu hỏi phân tích từ thí nghiệm trên:
 1. Rút gọn biểu thức trong ngoặc $\left(\dfrac{1}{2k-1} - \dfrac{1}{2(2k-1)}\right)$ rồi ghép với $-\dfrac{1}{4k}$: chuỗi mới thực chất bằng bao nhiêu lần chuỗi gốc?
 2. Giá trị $0.346573$ bằng bao nhiêu phần của $\ln 2 \approx 0.693147$?
 3. Liệu có số hạng nào của chuỗi gốc bị bỏ sót hay lặp lại trong cách xếp mới không?
@@ -69,8 +69,8 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ thí nghiệm trên:
    $$\frac{1}{2} - \frac{1}{4} + \frac{1}{6} - \frac{1}{8} + \cdots = \frac{1}{2}\left(1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots\right) = \frac{1}{2}\ln 2.$$
 
 2. Đúng bằng **một nửa** tổng ban đầu ($\tfrac{1}{2}\ln 2 \approx 0.346574$).
-3. Không hề bỏ sót hay lặp lại! Mọi số hạng dương $\tfrac{1}{2k-1}$ xuất hiện đúng một lần, mọi số hạng âm $-\tfrac{1}{2m}$ cũng xuất hiện đúng một lần (lần lượt ở vị trí chẵn thứ nhất và thứ hai của nhóm).
-4. **Không!** Vì $1 + \tfrac{1}{4} + \tfrac{1}{9} + \cdots < \infty$, tổng sau khi xếp lại vẫn giữ nguyên tuyệt đối (Định lý Dirichlet).
+3. Không có số hạng nào bị bỏ sót hay lặp lại. Mọi số hạng dương $\tfrac{1}{2k-1}$ xuất hiện đúng một lần, mọi số hạng âm $-\tfrac{1}{2m}$ cũng xuất hiện đúng một lần (lần lượt ở vị trí chẵn thứ nhất và thứ hai của nhóm).
+4. **Không.** Vì $1 + \tfrac{1}{4} + \tfrac{1}{9} + \cdots < \infty$, tổng sau khi xếp lại vẫn giữ nguyên tuyệt đối (Định lý Dirichlet).
 {: start="2"}
 
 </details>
@@ -106,14 +106,14 @@ $$c_n = \sum_{k=0}^n a_k b_{n-k} = a_0 b_n + a_1 b_{n-1} + \dots + a_n b_0.$$
 ## 5. Chứng minh và bản chất toán học: Tại sao lại thế?
 
 <div class="textbook-proof" markdown="1">
-**Ý chứng minh Định lý 1 (Riemann).** Tách các số hạng của chuỗi thành dãy số dương $p_1, p_2, \dots$ và dãy số âm $-q_1, -q_2, \dots$ (với $p_k, q_k > 0$). Vì $\sum a_n$ hội tụ nhưng $\sum\lvert a_n\rvert =\infty$, cả hai chuỗi $\sum p_k$ và $\sum q_k$ đều phải **phân kỳ** ra $+\infty$ (bởi nếu một trong hai hội tụ, từ hiệu hữu hạn của hai phần suy ra phần kia cũng hội tụ, kéo theo $\sum\lvert a_n\rvert$ hội tụ — mâu thuẫn!), đồng thời $p_k, q_k \to 0$.
+**Ý chứng minh Định lý 1 (Riemann).** Tách các số hạng của chuỗi thành dãy số dương $p_1, p_2, \dots$ và dãy số âm $-q_1, -q_2, \dots$ (với $p_k, q_k > 0$). Vì $\sum a_n$ hội tụ nhưng $\sum\lvert a_n\rvert =\infty$, cả hai chuỗi $\sum p_k$ và $\sum q_k$ đều phải **phân kỳ** ra $+\infty$ (bởi nếu một trong hai hội tụ, từ hiệu hữu hạn của hai phần suy ra phần kia cũng hội tụ, kéo theo $\sum\lvert a_n\rvert$ hội tụ — mâu thuẫn), đồng thời $p_k, q_k \to 0$.
 
 Áp dụng thuật toán tham lam cho mục tiêu hữu hạn $L$:
 1. Cộng lần lượt các số $p_k$ cho đến khi tổng lần đầu vượt quá $L$; dừng.
 2. Cộng tiếp các số $-q_k$ cho đến khi tổng lần đầu tụt xuống dưới $L$; dừng.
 3. Lặp lại hai bước trên mãi mãi.
 
-Vì $\sum p_k = \infty$ và $\sum q_k = \infty$ nên quá trình không bao giờ bị kẹt. Mỗi lần đổi chiều, tổng riêng cách $L$ không quá độ lớn số hạng cuối cùng vừa lấy; mà $p_k, q_k \to 0$, nên tổng riêng hội tụ đúng về $L$!
+Vì $\sum p_k = \infty$ và $\sum q_k = \infty$ nên quá trình không bao giờ bị kẹt. Mỗi lần đổi chiều, tổng riêng cách $L$ không quá độ lớn số hạng cuối cùng vừa lấy; mà $p_k, q_k \to 0$, nên tổng riêng hội tụ đúng về $L$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -142,7 +142,7 @@ Mà $S_N$ cũng gần $S$ tùy ý khi $N$ lớn, nên $\tilde{S}_M \to S$.
 </div>
 
 **Bản chất của Tích Cauchy và vai trò của hội tụ tuyệt đối:**
-Vì sao Định lý Mertens vẫn cần ít nhất *một* chuỗi hội tụ tuyệt đối? Khi viết bảng vô hạn các tích $a_i b_j$, phép nhân thông thường $\left(\sum_{i=0}^N a_i\right)\left(\sum_{j=0}^N b_j\right)$ cộng theo **hình vuông** $[0, N]\times[0, N]$, còn tích Cauchy $\sum_{n=0}^N c_n$ cộng theo **tam giác** $i+j \le N$. Chuyển từ hình vuông sang tam giác chính là một phép *sắp xếp lại / gom nhóm* các số hạng $a_i b_j$ — nếu thiếu hội tụ tuyệt đối, phần chênh lệch giữa hình vuông và tam giác có thể không tiến về $0$ (xem Ví dụ 4 bên dưới)!
+Vì sao Định lý Mertens vẫn cần ít nhất *một* chuỗi hội tụ tuyệt đối? Khi viết bảng vô hạn các tích $a_i b_j$, phép nhân thông thường $\left(\sum_{i=0}^N a_i\right)\left(\sum_{j=0}^N b_j\right)$ cộng theo **hình vuông** $[0, N]\times[0, N]$, còn tích Cauchy $\sum_{n=0}^N c_n$ cộng theo **tam giác** $i+j \le N$. Chuyển từ hình vuông sang tam giác chính là một phép *sắp xếp lại / gom nhóm* các số hạng $a_i b_j$ — nếu thiếu hội tụ tuyệt đối, phần chênh lệch giữa hình vuông và tam giác có thể không tiến về $0$ (xem Ví dụ 4 bên dưới).
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Bình phương chuỗi hình học).** Với $\lvert x\rvert < 1$, bình phương chuỗi $\sum_{n\ge 0} x^n = \dfrac{1}{1-x}$ (hội tụ tuyệt đối). Tích Cauchy có $c_n=\sum_{k=0}^n x^k x^{n-k}=(n+1)x^n$, nên theo Định lý Mertens:
@@ -157,7 +157,7 @@ Thay $x=\tfrac{1}{2}$ ta có $\sum_{n=0}^\infty (n+1)2^{-n}=4$, hoàn toàn kh�
 
 $$c_n = \sum_{k=0}^n \frac{a^k}{k!}\frac{b^{n-k}}{(n-k)!} = \frac{1}{n!}\sum_{k=0}^n \binom{n}{k} a^k b^{n-k} = \frac{(a+b)^n}{n!}.$$
 
-Do đó $E(a)E(b)=E(a+b)$: quy tắc đại số $e^a e^b = e^{a+b}$ được chứng minh trực tiếp từ tích Cauchy!
+Do đó $E(a)E(b)=E(a+b)$: quy tắc đại số $e^a e^b = e^{a+b}$ được chứng minh trực tiếp từ tích Cauchy.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -169,7 +169,7 @@ Theo bất đẳng thức AM–GM, $\sqrt{(k+1)(n-k+1)}\le \dfrac{(k+1)+(n-k+1)}
 
 $$\lvert c_n\rvert \ge \frac{2(n+1)}{n+2} \to 2 \ne 0.$$
 
-Số hạng tổng quát không dần về $0$: tích Cauchy **phân kỳ** mặc dù cả hai chuỗi thành phần đều hội tụ!
+Số hạng tổng quát không dần về $0$: tích Cauchy **phân kỳ** mặc dù cả hai chuỗi thành phần đều hội tụ.
 </div>
 
 ## 6. Ứng dụng
@@ -187,8 +187,6 @@ Số hạng tổng quát không dần về $0$: tích Cauchy **phân kỳ** mặ
 - **Ổn định số trên GPU và tính toán phân tán:** Khi GPU hoặc hệ thống tính toán phân tán cộng hàng triệu số theo thứ tự cây nhị phân thay đổi ngẫu nhiên theo luồng thực thi, ngay cả với tổng hữu hạn cũng có thể xuất hiện sai khác nhỏ do làm tròn dấu phẩy động. Với mô hình xấp xỉ vô hạn mà chuỗi chỉ bán hội tụ, việc thay đổi thứ tự cộng có thể phá hủy hoàn toàn kết quả; vì vậy trong thực hành tính toán số, các kỹ sư luôn tìm cách biến đổi bài toán (như phép cộng Ewald hay nhóm số hạng) về các chuỗi **hội tụ tuyệt đối** trước khi cộng song song.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, tiếp nối bởi tuyển tập **Bài tập tổng hợp Demidovich (Chương 7)**.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -243,14 +241,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. (i) Tích Cauchy có thể phân kỳ (Ví dụ 4); (ii) Theo Định lý Mertens, tích Cauchy chắc chắn hội tụ về $AB$ (nhưng có thể chỉ bán hội tụ); (iii) Tích Cauchy hội tụ tuyệt đối về $AB$.
-8. **Không đổi!** Với mọi $m$, tổng riêng chẵn $S_{2m}$ của hai chuỗi hoàn toàn bằng nhau (chỉ đổi thứ tự trong từng cặp hữu hạn $2$ số), còn tổng riêng lẻ chỉ lệch thêm $a_{2m+1}$ hoặc $a_{2m+2} \to 0$. Muốn làm đổi tổng chuỗi bán hội tụ, phép hoán vị phải đẩy các số hạng đi xa *không bị chặn*.
+8. **Không đổi.** Với mọi $m$, tổng riêng chẵn $S_{2m}$ của hai chuỗi hoàn toàn bằng nhau (chỉ đổi thứ tự trong từng cặp hữu hạn $2$ số), còn tổng riêng lẻ chỉ lệch thêm $a_{2m+1}$ hoặc $a_{2m+2} \to 0$. Muốn làm đổi tổng chuỗi bán hội tụ, phép hoán vị phải đẩy các số hạng đi xa *không bị chặn*.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Trong Thí nghiệm 1 ("1 dương – 2 âm") ta thu được $\tfrac{1}{2}\ln 2 = \ln 2 + \tfrac{1}{2}\ln\tfrac{1}{2}$, còn ở Bài 5 ("2 dương – 1 âm") ta thu được $\tfrac{3}{2}\ln 2 = \ln 2 + \tfrac{1}{2}\ln 2$. Hãy thử tổng quát hóa: nếu lấy **$p$ số hạng dương rồi $q$ số hạng âm** liên tiếp từ chuỗi điều hòa đan dấu, hãy chứng minh tổng mới luôn bằng $\ln 2 + \dfrac{1}{2}\ln\dfrac{p}{q}$! Ngoài ra, hãy tìm hiểu **Định lý Abel cho tích Cauchy**: ngay cả khi cả hai chuỗi $\sum a_n = A$ và $\sum b_n = B$ đều bán hội tụ, *nếu* tích Cauchy $\sum c_n$ may mắn hội tụ thì tổng của nó vẫn bắt buộc bằng $AB$.
+9. *(Đọc thêm)* Trong Thí nghiệm 1 ("1 dương – 2 âm") ta thu được $\tfrac{1}{2}\ln 2 = \ln 2 + \tfrac{1}{2}\ln\tfrac{1}{2}$, còn ở Bài 5 ("2 dương – 1 âm") ta thu được $\tfrac{3}{2}\ln 2 = \ln 2 + \tfrac{1}{2}\ln 2$. Hãy thử tổng quát hóa: nếu lấy **$p$ số hạng dương rồi $q$ số hạng âm** liên tiếp từ chuỗi điều hòa đan dấu, hãy chứng minh tổng mới luôn bằng $\ln 2 + \dfrac{1}{2}\ln\dfrac{p}{q}$. Ngoài ra, hãy tìm hiểu **Định lý Abel cho tích Cauchy**: ngay cả khi cả hai chuỗi $\sum a_n = A$ và $\sum b_n = B$ đều bán hội tụ, *nếu* tích Cauchy $\sum c_n$ may mắn hội tụ thì tổng của nó vẫn bắt buộc bằng $AB$.
 {: start="9"}
 
 ## Bài tập tổng hợp Demidovich (Chương 7)

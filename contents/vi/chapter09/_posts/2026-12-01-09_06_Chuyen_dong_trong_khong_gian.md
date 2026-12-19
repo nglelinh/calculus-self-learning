@@ -23,11 +23,11 @@ excerpt: "Vận tốc, tốc độ, gia tốc; vector tiếp tuyến và pháp t
 
 ## 1. Bài toán mở đầu: Điều gì thực sự xảy ra ở khúc cua?
 
-Hãy tưởng tượng bạn đang lái xe ô tô với tốc độ $72\text{ km/h}$ ($20\text{ m/s}$) đi vào một khúc cua tròn bán kính $100\text{ m}$. Dù đồng hồ tốc độ đứng yên ở $72\text{ km/h}$, bạn vẫn cảm thấy một lực đẩy ngang rất mạnh ép mình vào thành cửa xe. Theo định luật II Newton $\mathbf{F} = m\mathbf{a}$, đã có lực ngang nghĩa là phải có **gia tốc**—ngay cả khi tốc độ không đổi!
+Xét một ô tô chuyển động với tốc độ $72\text{ km/h}$ ($20\text{ m/s}$) đi vào một khúc cua tròn bán kính $100\text{ m}$. Dù tốc độ không đổi ở $72\text{ km/h}$, hành khách vẫn chịu một lực đẩy ngang hướng ra ngoài thành xe. Theo định luật II Newton $\mathbf{F} = m\mathbf{a}$, có lực ngang nghĩa là phải có **gia tốc**—ngay cả khi tốc độ không đổi.
 
-Và nếu kỹ sư đường bộ nối thẳng tắp một đoạn đường thẳng vào ngay cung tròn bán kính $100\text{ m}$, tại điểm nối, hành khách sẽ bị một cú "giật" ngang đột ngột cực kỳ khó chịu. Tại sao vậy? Và vì sao vệ tinh bay quanh Trái Đất với tốc độ không đổi lại luôn rơi tự do mà không bao giờ chạm đất?
+Nếu kỹ sư đường bộ nối thẳng tắp một đoạn đường thẳng vào ngay cung tròn bán kính $100\text{ m}$, tại điểm nối, hành khách sẽ chịu một sự thay đổi gia tốc ngang đột ngột. Tại sao vậy? Và vì sao vệ tinh bay quanh Trái Đất với tốc độ không đổi lại luôn rơi tự do mà không chạm đất?
 
-Câu trả lời nằm ở việc **tách gia tốc $\mathbf{a}$ thành hai thành phần vuông góc**: phần dọc theo đường đi làm thay đổi **tốc độ**, và phần vuông góc với đường đi làm bẻ cong **hướng** chuyển động.
+Hiện tượng này được giải thích bằng cách **tách gia tốc $\mathbf{a}$ thành hai thành phần vuông góc**: phần dọc theo đường đi làm thay đổi **tốc độ**, và phần vuông góc với đường đi làm bẻ cong **hướng** chuyển động.
 
 ## 2. Trực giác hình học: Khung $\mathbf{T}, \mathbf{N}$ và Độ cong
 
@@ -36,7 +36,7 @@ Câu trả lời nằm ở việc **tách gia tốc $\mathbf{a}$ thành hai thà
 
 Xét chất điểm chuyển động theo quỹ đạo $\mathbf{r}(t)$ trong $\mathbb{R}^3$. Khi $t$ thay đổi, tại mỗi vị trí trên đường cong ta gắn một hệ trục di động gồm hai vector đơn vị trực giao với nhau:
 - **Vector tiếp tuyến đơn vị $\mathbf{T}(t)$:** chỉ đúng hướng đang đi tới của chất điểm.
-- **Vector pháp tuyến chính đơn vị $\mathbf{N}(t)$:** vì $\lVert\mathbf{T}(t)\rVert = 1$ không đổi nên theo bài 09_03, $\mathbf{T}'(t) \perp \mathbf{T}(t)$. Chuẩn hóa $\mathbf{T}'(t)$ cho $\mathbf{N}(t)$—mũi tên luôn **chỉ vào phía lõm** nơi đường cong đang uốn vào!
+- **Vector pháp tuyến chính đơn vị $\mathbf{N}(t)$:** vì $\lVert\mathbf{T}(t)\rVert = 1$ không đổi nên theo bài 09_03, $\mathbf{T}'(t) \perp \mathbf{T}(t)$. Chuẩn hóa $\mathbf{T}'(t)$ cho $\mathbf{N}(t)$—mũi tên luôn **chỉ vào phía lõm** nơi đường cong uốn vào.
 
 Để đo xem đường cong "gắt" hay "thoai thoải" đến mức nào, ta không thể dùng $\lVert\mathbf{T}'(t)\rVert$ trực tiếp vì nó phụ thuộc vào tốc độ chạy nhanh hay chậm. Thay vào đó, ta đo tốc độ quay của $\mathbf{T}$ theo **độ dài cung $s$** (tức đi với tốc độ chuẩn $1\text{ m/s}$): đại lượng đó chính là **độ cong $\kappa$**.
 
@@ -84,13 +84,13 @@ Tương tự, lấy tích có hướng với $\mathbf{v} = \lVert\mathbf{v}\rVer
 </div>
 
 **Điểm cần lưu ý:**
-- Thành phần pháp tuyến $a_N = \kappa v^2$ tỷ lệ với **bình phương tốc độ** $v^2$: nếu bạn chạy vào cùng một khúc cua với tốc độ tăng gấp đôi, gia tốc ngang (và lực ma sát cần để xe không trượt) tăng gấp **4 lần**!
+- Thành phần pháp tuyến $a_N = \kappa v^2$ tỷ lệ với **bình phương tốc độ** $v^2$: nếu xe chạy vào cùng một khúc cua với tốc độ tăng gấp đôi, gia tốc ngang (và lực ma sát cần thiết để xe không trượt) tăng gấp **4 lần**.
 - Với đồ thị phẳng $y = f(x)$ (coi như đường cong không gian $\mathbf{r}(t) = (t, f(t), 0)$), công thức Định lý 1 rút gọn thành:
   $$\kappa(x) = \frac{\lvert f''(x)\rvert}{\bigl(1 + f'(x)^2\bigr)^{3/2}}.$$
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Đường tròn và Đường xoắn).**
-- Đường tròn bán kính $R$: $\mathbf{r}(t) = (R\cos t, R\sin t, 0)$. Ta có $\lVert\mathbf{r}'\rVert = R$ và $\lVert\mathbf{r}'\times\mathbf{r}''\rVert = R^2$, nên $\kappa = \dfrac{R^2}{R^3} = \dfrac{1}{R}$: đường tròn bán kính càng nhỏ thì uốn cong càng gắt!
+- Đường tròn bán kính $R$: $\mathbf{r}(t) = (R\cos t, R\sin t, 0)$. Ta có $\lVert\mathbf{r}'\rVert = R$ và $\lVert\mathbf{r}'\times\mathbf{r}''\rVert = R^2$, nên $\kappa = \dfrac{R^2}{R^3} = \dfrac{1}{R}$: đường tròn bán kính càng nhỏ thì có độ cong càng lớn.
 - Đường xoắn ốc $\mathbf{r}(t) = (\cos t, \sin t, t)$: $\mathbf{r}'\times\mathbf{r}'' = (-\sin t,\cos t,1)\times(-\cos t,-\sin t,0) = (\sin t, -\cos t, 1)$ có độ dài $\sqrt{2}$, còn $\lVert\mathbf{r}'\rVert = \sqrt{2}$, nên $\kappa = \dfrac{\sqrt{2}}{(\sqrt{2})^3} = \dfrac{1}{2}$ (nhỏ hơn độ cong $1$ của đường tròn đáy vì đường xoắn được "kéo dãn" theo chiều cao $z$).
 </div>
 
@@ -159,8 +159,6 @@ Phân tách gia tốc thành $a_T$ và $a_N$ là công cụ không thể thiếu
 
 ## 6. Bài tập và mở rộng
 
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá, kèm phần Bài tập tổng hợp Demidovich (Chương 9).
-
 **Tầng 1 – Tính toán (Computational).**
 
 1. Cho $\mathbf{r}=(t,t^2,t^3)$. Tính vận tốc, tốc độ, gia tốc tại $t=1$.
@@ -213,7 +211,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Xe A: $a_T = 0, a_N = \frac{10^2}{50} = 2\text{ m/s}^2 \implies \lVert\mathbf{a}_A\rVert = 2\text{ m/s}^2$. Xe B: $a_T = -3\text{ m/s}^2, a_N = \frac{20^2}{50} = 8\text{ m/s}^2 \implies \lVert\mathbf{a}_B\rVert = \sqrt{(-3)^2 + 8^2} = \sqrt{73} \approx 8.54\text{ m/s}^2$ (lớn hơn gấp $4$ lần!).
+7. Xe A: $a_T = 0, a_N = \frac{10^2}{50} = 2\text{ m/s}^2 \implies \lVert\mathbf{a}_A\rVert = 2\text{ m/s}^2$. Xe B: $a_T = -3\text{ m/s}^2, a_N = \frac{20^2}{50} = 8\text{ m/s}^2 \implies \lVert\mathbf{a}_B\rVert = \sqrt{(-3)^2 + 8^2} = \sqrt{73} \approx 8.54\text{ m/s}^2$ (lớn hơn gấp $4$ lần).
 8. Nửa đầu **đúng** ($\mathbf{a} = \mathbf{0} \implies a_T = 0 \implies d\lVert\mathbf{v}\rVert/dt = 0$). Nửa sau **sai**: chuyển động tròn đều có tốc độ không đổi ($a_T = 0$) nhưng $a_N = v^2/R \ne 0$, nên $\mathbf{a} \ne \mathbf{0}$ (gia tốc hướng vào tâm).
 {: start="7"}
 
@@ -221,7 +219,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Bộ đôi $(\mathbf{T}, \mathbf{N})$ mới chỉ mô tả độ uốn của đường cong trong mặt phẳng mật tiếp. Trong không gian 3D, đường cong còn có thể "xoắn" ra khỏi mặt phẳng đó (như đường xoắn ốc). Hãy tìm hiểu **vector binormal** $\mathbf{B} = \mathbf{T}\times\mathbf{N}$, **độ xoắn (torsion) $\tau$** và hệ phương trình **Frenet–Serret** mô tả trọn vẹn hình học của mọi đường cong 3D!
+9. *(Đọc thêm)* Bộ đôi $(\mathbf{T}, \mathbf{N})$ mới chỉ mô tả độ uốn của đường cong trong mặt phẳng mật tiếp. Trong không gian 3D, đường cong còn có thể "xoắn" ra khỏi mặt phẳng đó (như đường xoắn ốc). Hãy tìm hiểu **vector binormal** $\mathbf{B} = \mathbf{T}\times\mathbf{N}$, **độ xoắn (torsion) $\tau$** và hệ phương trình **Frenet–Serret** mô tả trọn vẹn hình học của mọi đường cong 3D.
 {: start="9"}
 
 <details markdown="1">

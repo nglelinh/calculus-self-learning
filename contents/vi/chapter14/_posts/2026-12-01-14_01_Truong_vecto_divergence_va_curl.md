@@ -23,9 +23,9 @@ excerpt: "Trường vector trong mặt phẳng và không gian, divergence là m
 
 ## 1. Bài toán mở đầu: Làm sao đo "độ phun" và "độ xoáy" của một dòng chảy?
 
-Hãy tưởng tượng một dòng nước chảy trên mặt hồ hoặc gió thổi trong không khí: tại mỗi điểm $(x, y, z)$, ta gắn một mũi tên vận tốc $F(x, y, z)$. Ta gọi đó là một **trường vector**.
+Xét một dòng nước chảy trên mặt hồ hoặc trường vận tốc gió trong không khí: tại mỗi điểm $(x, y, z)$, ta gắn một vector vận tốc $F(x, y, z)$. Ánh xạ đó xác định một **trường vector**.
 
-Đặt tại điểm $P$ một cái vòng rất nhỏ hoặc một chiếc chong chóng tí hon:
+Xét một vòng kín rất nhỏ hoặc một chong chóng nhỏ đặt tại điểm $P$:
 1. Lượng nước **phun ra** nhiều hơn **chảy vào** vòng nhỏ đó (như có một cái vòi ngầm bên dưới) hay ngược lại?
 2. Chiếc chong chóng có bị dòng chảy làm **quay tròn** quanh trục của nó không, dù dòng chảy trông có vẻ đi thẳng?
 
@@ -86,7 +86,7 @@ $$\operatorname{curl}(\nabla f)=0,\qquad\operatorname{div}(\operatorname{curl}F)
 $$\operatorname{div}\operatorname{curl}F=(R_y-Q_z)_x+(P_z-R_x)_y+(Q_x-P_y)_z=(R_{yx}-R_{xy})+(P_{zy}-P_{yz})+(Q_{xz}-Q_{zx})=0.$$
 </div>
 
-**Hệ quả thực hành:** Một trường có $\operatorname{curl} F \ne 0$ chắc chắn **không thể** là gradient của bất kỳ hàm thế $f$ nào! Đây là phép thử nhanh nhất cho trường bảo toàn ở bài 14_04.
+**Hệ quả thực hành:** Một trường có $\operatorname{curl} F \ne 0$ **không thể** là gradient của bất kỳ hàm thế $f$ nào. Đây là điều kiện cần nhanh nhất để kiểm tra trường bảo toàn ở bài 14_04.
 
 ## 5. Ứng dụng
 
@@ -119,7 +119,7 @@ $$\operatorname{div}\operatorname{curl}F=(R_y-Q_z)_x+(P_z-R_x)_y+(Q_x-P_y)_z=(R_
 <summary>Đáp án Tầng 2</summary>
 
 3. Quy tắc tích cho từng thành phần: $(fP)_x=f_xP+fP_x$, rồi cộng lại.
-4. $a-3=0 \implies a=3$. Curl $=1-1=0$: vừa không nguồn vừa không xoáy!
+4. $a-3=0 \implies a=3$. Curl $=1-1=0$: vừa không nguồn vừa không xoáy.
 {: start="3"}
 
 </details>
@@ -141,13 +141,13 @@ $$\operatorname{div}\operatorname{curl}F=(R_y-Q_z)_x+(P_z-R_x)_y+(Q_x-P_y)_z=(R_
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. Xét trường trượt ngang $F(x, y) = (y, 0)$ (dòng sông chảy càng xa bờ càng nhanh, các đường dòng đều là đường thẳng nằm ngang!). Liệu một chiếc chong chóng đặt trong dòng sông này có quay không (tính $\operatorname{curl} F$), và vì sao?
+7. Xét trường trượt ngang $F(x, y) = (y, 0)$ (dòng sông chảy càng xa bờ càng nhanh, các đường dòng đều là đường thẳng nằm ngang). Liệu một chiếc chong chóng đặt trong dòng sông này có quay không (tính $\operatorname{curl} F$), và vì sao?
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. $\operatorname{curl} F = Q_x - P_y = 0 - 1 = -1 \ne 0$! Dù đường dòng là đường thẳng, mặt trên của chong chóng bị đẩy mạnh hơn mặt dưới nên chong chóng vẫn quay theo chiều kim đồng hồ! Ngược lại, ở trường xoáy $\big(\frac{-y}{x^2+y^2}, \frac{x}{x^2+y^2}\big)$ ngoài gốc, đường dòng tròn nhưng $\operatorname{curl} = 0$: chong chóng trôi vòng quanh gốc mà không tự xoay quanh trục mình!
+7. $\operatorname{curl} F = Q_x - P_y = 0 - 1 = -1 \ne 0$. Dù đường dòng là đường thẳng, mặt trên của chong chóng bị đẩy mạnh hơn mặt dưới nên chong chóng vẫn quay theo chiều kim đồng hồ. Ngược lại, ở trường xoáy $\big(\frac{-y}{x^2+y^2}, \frac{x}{x^2+y^2}\big)$ ngoài gốc, đường dòng tròn nhưng $\operatorname{curl} = 0$: chong chóng trôi vòng quanh gốc mà không tự xoay quanh trục mình.
 {: start="7"}
 
 </details>

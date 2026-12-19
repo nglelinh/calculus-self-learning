@@ -27,16 +27,16 @@ Hãy thử tính tích phân lặp sau:
 
 $$I = \int_0^1 \int_x^1 \sin(y^2)\,dy\,dx.$$
 
-Nếu bạn cố gắng tính thẳng lớp trong $\int_x^1 \sin(y^2)\,dy$, bạn lập tức bế tắc vì $\sin(y^2)$ **không có nguyên hàm sơ cấp**!
+Nếu tính trực tiếp tích phân lớp trong $\int_x^1 \sin(y^2)\,dy$, ta gặp trở ngại vì $\sin(y^2)$ **không có nguyên hàm sơ cấp**.
 
-**Câu hỏi:** Chẳng lẽ tích phân này không tính được bằng tay? Điều gì xảy ra nếu ta vẽ miền lấy tích phân trên mặt phẳng $Oxy$ và đổi sang quét theo $x$ trước, theo $y$ sau?
+**Câu hỏi:** Liệu tích phân này có tính được bằng giải tích hay không? Điều gì xảy ra nếu ta vẽ miền lấy tích phân trên mặt phẳng $Oxy$ và đổi sang quét theo $x$ trước, theo $y$ sau?
 
 ## 2. Trực giác và Khám phá: Quét miền bằng tia dọc hoặc tia ngang
 
 ![Tích phân kép trên miền tổng quát loại I]({{ site.baseurl }}/img/chapter13/13_02_general_region_slicing.svg)
 *Trên miền loại I, cận trong chạy từ đường dưới $y = g_1(x)$ đến đường trên $y = g_2(x)$, rồi $x$ quét từ $a$ đến $b$.*
 
-Miền thực tế hiếm khi là hình chữ nhật: chúng có thể là tam giác, hình trăng khuyết giữa hai parabol, hay vùng $X < Y$ trong xác suất. Để đặt cận trên một miền $D$ bất kỳ, ta tưởng tượng dùng một tia laser quét qua $D$:
+Miền thực tế hiếm khi là hình chữ nhật: chúng có thể là tam giác, hình trăng khuyết giữa hai parabol, hay vùng $X < Y$ trong xác suất. Để đặt cận trên một miền $D$ bất kỳ, ta xét các đường thẳng song song với các trục tọa độ quét qua $D$:
 - **Miền loại I (quét tia dọc):** Cố định $x \in [a, b]$, kẻ đường thẳng đứng từ dưới lên: tia đi vào miền tại $y = g_1(x)$ và thoát khỏi miền tại $y = g_2(x)$.
 - **Miền loại II (quét tia ngang):** Cố định $y \in [c, d]$, kẻ đường nằm ngang từ trái sang phải: tia đi vào tại $x = h_1(y)$ và thoát ra tại $x = h_2(y)$.
 
@@ -81,7 +81,7 @@ Cận ban đầu mô tả miền tam giác: $0 \le x \le 1$ và $x \le y \le 1$,
 
 $$\int_0^1\int_0^y\sin(y^2)\,dx\,dy=\int_0^1 y\sin(y^2)\,dy=\frac{1-\cos 1}{2}\approx 0.2298.$$
 
-Nhờ đảo thứ tự, biến $y$ thừa số xuất hiện tự nhiên để lấy nguyên hàm $\sin(y^2)$!
+Nhờ đảo thứ tự, thừa số $y$ xuất hiện để thực hiện phép đổi biến lấy nguyên hàm $\sin(y^2)$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -94,7 +94,7 @@ Nhờ đảo thứ tự, biến $y$ thừa số xuất hiện tự nhiên để 
 - **Bước 1 — Tìm giao điểm.** Từ $y = x - 1$ suy ra $x = y + 1$. Thế vào $y^2 = 2x + 6$:
   $$y^2 = 2(y + 1) + 6 = 2y + 8 \implies y^2 - 2y - 8 = 0 \implies (y - 4)(y + 2) = 0.$$
   Hai giao điểm là $A(-1, -2)$ và $B(5, 4)$.
-- **Bước 2 — Chọn tia quét thông minh.** Nếu quét **tia dọc** ($dy\,dx$), từ $x = -3$ đến $x = -1$ miền bị chặn giữa hai nhánh parabol $y = \pm\sqrt{2x+6}$, còn từ $x = -1$ đến $x = 5$ lại bị chặn giữa $y = x - 1$ và $y = \sqrt{2x+6}$ — phải tách thành **hai** tích phân! Ngược lại, nếu quét **tia ngang** ($dx\,dy$), với mọi $y \in [-2, 4]$ tia luôn đi vào parabol $x = \tfrac{1}{2}y^2 - 3$ và đi ra đường thẳng $x = y + 1$. Chỉ cần **một** tích phân duy nhất!
+- **Bước 2 — Chọn thứ tự quét phù hợp.** Nếu quét **tia dọc** ($dy\,dx$), từ $x = -3$ đến $x = -1$ miền bị chặn giữa hai nhánh parabol $y = \pm\sqrt{2x+6}$, còn từ $x = -1$ đến $x = 5$ lại bị chặn giữa $y = x - 1$ và $y = \sqrt{2x+6}$ — phải tách thành **hai** tích phân. Ngược lại, nếu quét **tia ngang** ($dx\,dy$), với mọi $y \in [-2, 4]$ tia luôn đi vào parabol $x = \tfrac{1}{2}y^2 - 3$ và đi ra đường thẳng $x = y + 1$, chỉ cần **một** tích phân duy nhất.
 - **Bước 3 — Đặt cận và tính từng bước:**
   $$\iint_D x\,dA = \int_{-2}^{4} \int_{\frac{1}{2}y^2 - 3}^{y + 1} x\,dx\,dy = \int_{-2}^{4} \left[\frac{x^2}{2}\right]_{\frac{1}{2}y^2 - 3}^{y + 1} dy.$$
   Tính hiệu bình phương (rút $\tfrac{1}{2}$ ra ngoài):
@@ -103,7 +103,7 @@ Nhờ đảo thứ tự, biến $y$ thừa số xuất hiện tự nhiên để 
   &= \frac{1}{2}\int_{-2}^{4}\left(-\frac{1}{4}y^4 + 4y^2 + 2y - 8\right)dy \\
   &= \frac{1}{2}\left[-\frac{y^5}{20} + \frac{4y^3}{3} + y^2 - 8y\right]_{-2}^{4} = \frac{1}{2}\cdot\frac{36}{5} = \frac{18}{5}.
   \end{aligned}$$
-  *(Mẹo kiểm tra nhanh: thử đặt $f = 1$ để tính diện tích $D$, ta được $\int_{-2}^4 (y + 4 - \tfrac{1}{2}y^2)\,dy = 18$. Vì phần parabol nhô sang trái tới $x = -3$, trung bình hoành độ $\bar{x} = \frac{18/5}{18} = 0{,}2$ nằm gọn trong $[-3, 5]$ — hoàn toàn hợp lý!)*
+  *(Kiểm tra lại: đặt $f = 1$ để tính diện tích $D$, ta được $\int_{-2}^4 (y + 4 - \tfrac{1}{2}y^2)\,dy = 18$. Do phần parabol kéo dài về bên trái tới $x = -3$, hoành độ trung bình $\bar{x} = \frac{18/5}{18} = 0{,}2$ nằm trong $[-3, 5]$.)*
 
 **Ví dụ 5 (Đảo thứ tự tích phân có chứa hàm $e^{x^2}$).** Tính $J = \int_0^1 \int_{2y}^{2} e^{x^2}\,dx\,dy$.
 
@@ -114,10 +114,10 @@ Nhờ đảo thứ tự, biến $y$ thừa số xuất hiện tự nhiên để 
   Đặt $u = x^2 \implies du = 2x\,dx \implies \frac{x}{2}\,dx = \frac{1}{4}\,du$. Khi $x = 0$ thì $u = 0$; khi $x = 2$ thì $u = 4$:
   $$J = \frac{1}{4}\int_0^4 e^u\,du = \frac{e^4 - 1}{4}.$$
 
-### Cạm bẫy thường gặp khi làm bài
+### Các lỗi thường gặp
 - **Cận ngoài chứa biến:** Tích phân kép xác định luôn cho ra **một con số**, vì vậy cận của dấu tích phân **ngoài cùng** bắt buộc phải là **hằng số**.
-- **Đảo thứ tự mà quên đảo cận:** Không bao giờ được đổi $\int_0^1\int_x^1 f\,dy\,dx$ thành $\int_x^1\int_0^1 f\,dx\,dy$! Bắt buộc phải vẽ miền $D$ rồi đọc lại cận từ đầu.
-- **Đặt nhầm "đường vào" và "đường ra":** Trên miền loại I, cận dưới là đường nằm **thấp hơn**; trên miền loại II, cận dưới là đường nằm **bên trái**. Nếu kết quả diện tích $\iint_D 1\,dA$ ra số âm thì gần như chắc chắn bạn đã viết ngược hai cận.
+- **Đảo thứ tự mà quên đảo cận:** Không thể đổi trực tiếp $\int_0^1\int_x^1 f\,dy\,dx$ thành $\int_x^1\int_0^1 f\,dx\,dy$. Bắt buộc phải vẽ miền $D$ rồi đọc lại cận từ đầu.
+- **Đặt nhầm "đường vào" và "đường ra":** Trên miền loại I, cận dưới là đường nằm **thấp hơn**; trên miền loại II, cận dưới là đường nằm **bên trái**. Nếu kết quả diện tích $\iint_D 1\,dA$ ra số âm thì hai cận đã bị viết ngược.
 
 ## 5. Ứng dụng: Xác suất của cặp biến ngẫu nhiên
 
@@ -175,7 +175,7 @@ Nếu $(X,Y)$ có hàm mật độ xác suất đồng thời $p(x,y) \ge 0$ ($\
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. Cho miền $D$ giới hạn bởi $y = x^2$ và $y = 2 - x^2$. Viết $D$ theo loại I chỉ cần **một** tích phân lặp, nhưng viết theo loại II lại phải tách thành **hai** tích phân. Hãy vẽ miền $D$ để giải thích vì sao!
+7. Cho miền $D$ giới hạn bởi $y = x^2$ và $y = 2 - x^2$. Viết $D$ theo loại I chỉ cần **một** tích phân lặp, nhưng viết theo loại II lại phải tách thành **hai** tích phân. Hãy vẽ miền $D$ để giải thích.
 {: start="7"}
 
 <details markdown="1">

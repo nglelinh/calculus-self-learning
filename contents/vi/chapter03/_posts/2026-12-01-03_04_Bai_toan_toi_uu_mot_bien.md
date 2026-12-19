@@ -25,7 +25,7 @@ excerpt: "Lập hàm mục tiêu từ đề bài, tìm max và min kể cả ở
 
 Một nhà sản xuất nước giải khát cần thiết kế lon hình trụ có thể tích đúng $V = 330\text{ ml} = 330\text{ cm}^3$. Để tiết kiệm chi phí nhôm, diện tích toàn phần $S$ của vỏ lon (gồm hai nắp tròn và thân trụ) phải **nhỏ nhất**.
 
-Lon nên làm lùn và rộng, hay cao và mảnh? Hãy thử tính vài kích thước bán kính $r$ (với $h = \frac{330}{\pi r^2}$):
+Lon nên làm lùn và rộng, hay cao và mảnh? Bảng sau tính thử vài kích thước bán kính $r$ (với $h = \frac{330}{\pi r^2}$):
 
 | Bán kính $r$ (cm) | $2{,}5$ | $3{,}0$ | $3{,}5$ | $3{,}745$ | $4{,}0$ | $4{,}5$ |
 |---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Hầu hết mọi bài toán "tốt nhất", "rẻ nhất", "nhanh nhất" trong
 ![Đồ thị diện tích toàn phần vỏ lon theo bán kính r]({{ site.baseurl }}/img/chapter03/03_04_optimization_can.svg)
 *Diện tích vỏ lon $A(r) = 2\pi r^2 + \frac{660}{r}$ (thể tích $330\text{ ml}$) đạt cực tiểu khi chiều cao bằng đường kính ($h = 2r$).*
 
-Tại sao một hàm một biến lại có điểm tối ưu? Hãy nắm bốn trực giác chính sau:
+Tại sao một hàm một biến lại có điểm tối ưu? Xét bốn nguyên lý cơ bản sau:
 
 1. **Sự đánh đổi (Trade-off):** Trong bài toán lon nước, diện tích vỏ gồm hai phần đối nghịch: diện tích hai đáy $2\pi r^2$ (tăng khi $r$ tăng) và diện tích thân $\frac{2V}{r}$ (giảm khi $r$ tăng). Cực tiểu nằm đúng tại điểm cân bằng giữa hai xu hướng đó.
 2. **Dùng ràng buộc để khử biến:** Đề bài thực tế thường có 2–3 biến ($r$ và $h$), nhưng luôn đi kèm một phương trình ràng buộc (như $\pi r^2 h = 330$). Ràng buộc giúp rút mọi thứ về **một biến duy nhất**.
@@ -73,14 +73,14 @@ Vì $c$ là cực tiểu địa phương, tồn tại $\delta > 0$ sao cho $f(x)
 $$f(e) \ge f(c) > f(d) \implies e \ne d.$$
 
 - Nếu $e \in (c, d)$: theo định lý Fermat, $f'(e) = 0$, tức $e \ne c$ là một điểm tới hạn thứ hai trong $I$ — mâu thuẫn với giả thiết $c$ duy nhất.
-- Nếu $e = c$: khi đó $f(x) \le f(c)$ trên toàn đoạn $[c, d]$. Kết hợp với $f(x) \ge f(c)$ trên $[c, c+\delta]$, suy ra $f(x) = f(c)$ (hàm hằng) trên $[c, c+\delta]$. Mọi điểm trong $(c, c+\delta)$ đều có $f' = 0$, lại mâu thuẫn với $c$ duy nhất!
+- Nếu $e = c$: khi đó $f(x) \le f(c)$ trên toàn đoạn $[c, d]$. Kết hợp với $f(x) \ge f(c)$ trên $[c, c+\delta]$, suy ra $f(x) = f(c)$ (hàm hằng) trên $[c, c+\delta]$. Mọi điểm trong $(c, c+\delta)$ đều có $f' = 0$, mâu thuẫn với giả thiết $c$ duy nhất.
 
 Vậy không thể có $d \in I$ nào với $f(d) < f(c)$, tức $c$ là cực tiểu toàn cục trên $I$.
 </div>
 
 **Điểm cần lưu ý:**
 - **Địa phương $\ne$ Toàn cục:** Giải $f'(c) = 0$ và thấy $f''(c) > 0$ chỉ mới bảo đảm $c$ là cực tiểu *trong một lân cận nhỏ*. Nếu miền là khoảng mở $(0, \infty)$ mà hàm có nhiều hơn một điểm tới hạn (hoặc có tiệm cận), ta **bắt buộc** phải lập bảng biến thiên hoặc dùng Định lý 1 / tính lồi để khẳng định toàn cục.
-- **Độ nhạy bậc hai quanh điểm tối ưu:** Theo xấp xỉ Taylor bậc hai tại điểm tối ưu $f'(x^*) = 0$, ta có $\Delta f = f(x^* + \Delta x) - f(x^*) \approx \frac{1}{2}f''(x^*)(\Delta x)^2$. Sai số hàm mục tiêu chỉ tỷ lệ với *bình phương* độ lệch biến!
+- **Độ nhạy bậc hai quanh điểm tối ưu:** Theo xấp xỉ Taylor bậc hai tại điểm tối ưu $f'(x^*) = 0$, ta có $\Delta f = f(x^* + \Delta x) - f(x^*) \approx \frac{1}{2}f''(x^*)(\Delta x)^2$. Sai số hàm mục tiêu chỉ tỷ lệ với *bình phương* độ lệch biến.
 
 ## 5. Ví dụ minh họa và thí nghiệm khám phá
 
@@ -114,7 +114,7 @@ Kết luận: lon tiết kiệm nhôm nhất có **chiều cao bằng đường 
 | Lệch $+10\%$ | $4{,}120$ | $+10\%$ | $266{,}9$ | $+0{,}95\%$ |
 | Lon chuẩn $330\text{ ml}$ | $3{,}300$ | $-11{,}9\%$ | $268{,}4$ | $+1{,}51\%$ |
 
-Hãy tự trả lời 3 câu hỏi khám phá sau:
+Xét 3 câu hỏi sau:
 1. Tại sao lệch bán kính tới $\pm 10\%$ mà diện tích nhôm chỉ tăng khoảng $1\%$?
 2. Nếu giữ nguyên tỷ lệ vật liệu (nắp/đáy dày gấp $k$ lần thân), điều kiện $h = 2r$ sẽ thay đổi thành gì (xem thêm bài tập 5)?
 3. Nếu bỏ đi một nắp trên (làm cốc trụ không nắp), chiều cao tối ưu sẽ bằng $r$ hay $2r$?
@@ -123,7 +123,7 @@ Hãy tự trả lời 3 câu hỏi khám phá sau:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Vì tại $r^*$, $S'(r^*) = 0$: sai số cấp một triệt tiêu, độ tăng tỷ lệ với $(\Delta r)^2$, mà $(0{,}1)^2 = 0{,}01 = 1\%$.
-2. Khi nắp và đáy dày gấp $k$ lần thân, lượng vật liệu tỷ lệ với $2k\pi r^2 + \frac{2V}{r}$, cực tiểu đạt tại $h = 2kr$ (nắp dày hơn $\implies$ thu nhỏ bán kính và tăng chiều cao!).
+2. Khi nắp và đáy dày gấp $k$ lần thân, lượng vật liệu tỷ lệ với $2k\pi r^2 + \frac{2V}{r}$, cực tiểu đạt tại $h = 2kr$ (nắp dày hơn $\implies$ thu nhỏ bán kính và tăng chiều cao).
 3. Không nắp: $S = \pi r^2 + \frac{2V}{r}$, đạo hàm $2\pi r - \frac{2V}{r^2} = 0 \implies V = \pi r^3 \implies h = r$ (chiều cao bằng bán kính).
 
 </details>
@@ -149,7 +149,7 @@ $$T(x) = \frac{\sqrt{a^2 + x^2}}{v_1} + \frac{\sqrt{b^2 + (d-x)^2}}{v_2}.$$
 
 $$T'(x) = \frac{x}{v_1\sqrt{a^2 + x^2}} - \frac{d-x}{v_2\sqrt{b^2 + (d-x)^2}} = \frac{\sin\theta_1}{v_1} - \frac{\sin\theta_2}{v_2},$$
 
-với $\theta_1, \theta_2$ là góc tới và góc khúc xạ so với pháp tuyến. Giải $T'(x) = 0$ cho ngay $\dfrac{\sin\theta_1}{v_1} = \dfrac{\sin\theta_2}{v_2}$ — chính là **định luật Snell**! Hơn nữa, cả hai số hạng của $T(x)$ đều có đạo hàm cấp hai dương, nên $T(x)$ lồi và điểm dừng là min toàn cục duy nhất.
+với $\theta_1, \theta_2$ là góc tới và góc khúc xạ so với pháp tuyến. Giải $T'(x) = 0$ cho ngay $\dfrac{\sin\theta_1}{v_1} = \dfrac{\sin\theta_2}{v_2}$, chính là **định luật Snell**. Hơn nữa, cả hai số hạng của $T(x)$ đều có đạo hàm cấp hai dương, nên $T(x)$ lồi và điểm dừng là min toàn cục duy nhất.
 
 ### Nhóm B – Kinh tế học: Giá bán tối ưu
 
@@ -222,20 +222,20 @@ Vì $L''(w) = 2\sum x_i^2 > 0$, $L$ là hàm lồi ngặt nên đây là min to�
 <summary>Gợi ý Tầng 4</summary>
 
 7. Trên $[a, b]$, ta chỉ cần liệt kê điểm tới hạn trong $(a, b)$ và tính $f(a), f(b)$ rồi so sánh trực tiếp (không bắt buộc xét $f''$). Trên $(0, \infty)$ không có đầu mút để tính, nên bắt buộc phải dùng bảng biến thiên, Định lý 1 (duy nhất điểm tới hạn) hoặc tính lồi ($f'' \ge 0$) để loại trừ khả năng hàm tụt sâu hơn ở vô cực.
-8. Lỗi bỏ qua biên rất nguy hiểm khi điểm dừng nằm *ngoài* miền hợp lệ hoặc khi hàm đạt cực trị tại biên. Ví dụ: trong bài toán đường dây từ bờ $A$ ra đảo $B$ (bài 9 dưới đây), nếu chi phí đi trên bờ đắt gần bằng dưới nước (chẳng hạn $480$ vs $500$ triệu/km) và khoảng cách $AC = 5\text{ km}$ quá ngắn, nghiệm giải tích $C'(x) = 0$ có thể vượt quá $5\text{ km}$ (tức $x > 5$, nằm ngoài đoạn $[0, 5]$) — khi đó phương án tối ưu là kéo thẳng một mạch từ $A$ ra $B$ (đầu mút $x = 5$)!
+8. Lỗi bỏ qua biên rất nguy hiểm khi điểm dừng nằm *ngoài* miền hợp lệ hoặc khi hàm đạt cực trị tại biên. Ví dụ: trong bài toán đường dây từ bờ $A$ ra đảo $B$ (bài 9 dưới đây), nếu chi phí đi trên bờ đắt gần bằng dưới nước (chẳng hạn $480$ so với $500$ triệu/km) và khoảng cách $AC = 5\text{ km}$ quá ngắn, nghiệm giải tích $C'(x) = 0$ có thể vượt quá $5\text{ km}$ (tức $x > 5$, nằm ngoài đoạn $[0, 5]$) — khi đó phương án tối ưu là kéo thẳng một mạch từ $A$ ra $B$ (đầu mút $x = 5$).
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Nếu mô hình hóa đường thẳng tổng quát $y = wx + b$ (hai tham số $w, b$) để khớp dữ liệu bằng bình phương tối thiểu $L(w, b) = \sum_{i=1}^n (y_i - wx_i - b)^2$, ta làm thế nào để tối ưu *đồng thời* cả $w$ và $b$? Gợi ý: cố định $w$ để tìm $b$ tối ưu theo bài tập 6, rồi thế ngược lại thành bài toán tối ưu một biến theo $w$!
+9. *(Đọc thêm)* Nếu mô hình hóa đường thẳng tổng quát $y = wx + b$ (hai tham số $w, b$) để khớp dữ liệu bằng bình phương tối thiểu $L(w, b) = \sum_{i=1}^n (y_i - wx_i - b)^2$, ta làm thế nào để tối ưu *đồng thời* cả $w$ và $b$? Gợi ý: cố định $w$ để tìm $b$ tối ưu theo bài tập 6, rồi thế ngược lại thành bài toán tối ưu một biến theo $w$.
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Với $w$ cố định, $b$ cực tiểu $\sum (y_i - wx_i - b)^2$ là trung bình cộng: $b^*(w) = \bar{y} - w\bar{x}$. Thế vào $L(w, b^*(w)) = \sum \big[(y_i - \bar{y}) - w(x_i - \bar{x})\big]^2$: đây lại là bài toán một biến đi qua gốc tọa độ sau khi trừ trung bình, cho ngay $w^* = \dfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$!
+9. Với $w$ cố định, $b$ cực tiểu $\sum (y_i - wx_i - b)^2$ là trung bình cộng: $b^*(w) = \bar{y} - w\bar{x}$. Thế vào $L(w, b^*(w)) = \sum \big[(y_i - \bar{y}) - w(x_i - \bar{x})\big]^2$: đây lại là bài toán một biến đi qua gốc tọa độ sau khi trừ trung bình, cho ngay $w^* = \dfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$.
 {: start="9"}
 
 </details>

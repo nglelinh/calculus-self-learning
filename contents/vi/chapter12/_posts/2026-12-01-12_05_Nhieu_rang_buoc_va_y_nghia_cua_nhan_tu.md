@@ -21,11 +21,11 @@ excerpt: "Điều kiện Lagrange với hai ràng buộc, chứng minh định l
 
 </div>
 
-## 1. Bài toán mở đầu: $\lambda$ không chỉ là một ẩn phụ vô nghĩa!
+## 1. Bài toán mở đầu: $\lambda$ không chỉ là một ẩn phụ trung gian
 
-Ở bài 12_03, ta đưa vào ẩn phụ $\lambda$ chỉ để giải hệ $\nabla f = \lambda \nabla g$, rồi vứt bỏ $\lambda$ ngay khi tìm xong $(x, y)$. Nhưng hãy dừng lại và hỏi một câu thực tế:
+Ở bài 12_03, ta đưa vào ẩn phụ $\lambda$ để giải hệ $\nabla f = \lambda \nabla g$, rồi loại bỏ $\lambda$ ngay sau khi tìm được $(x, y)$. Tuy nhiên, xét bài toán định lượng sau:
 
-Giả sử bạn quản lý một nhà máy đang tối đa hóa lợi nhuận $M(B)$ dưới ràng buộc ngân sách $B$. Nhân tử Lagrange tìm được là $\lambda = 0.204$. Nếu sếp hỏi: *"Nếu tôi cấp thêm $1$ triệu đồng ngân sách, lợi nhuận tối đa sẽ tăng thêm khoảng bao nhiêu?"* — bạn có phải giải lại toàn bộ bài toán tối ưu từ đầu không?
+Giả sử một nhà máy tối đa hóa lợi nhuận $M(B)$ dưới ràng buộc ngân sách $B$, với nhân tử Lagrange tìm được là $\lambda = 0.204$. Khi ngân sách tăng thêm $1$ triệu đồng, lợi nhuận tối đa tăng thêm xấp xỉ bao nhiêu — liệu có cần giải lại toàn bộ bài toán tối ưu từ đầu hay không?
 
 **Câu hỏi:** Bản thân con số $\lambda$ đang mã hóa thông tin gì về độ nhạy của giá trị tối ưu khi nới lỏng ràng buộc? Và nếu có nhiều hơn một ràng buộc cùng lúc (ví dụ vừa giới hạn ngân sách, vừa giới hạn nhân công), điều kiện Lagrange thay đổi ra sao?
 
@@ -74,7 +74,7 @@ Mặt khác, $g(x^*(c))=c$ đúng với mọi $c$; lấy đạo hàm hai vế th
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Kiểm chứng trực tiếp Định lý bao).** Trong Ví dụ 3 bài 12_03, tối đa $U=\sqrt{xy}$ với ngân sách $2x+3y=B$. Giải ra $x=B/4, y=B/6$, nên giá trị tối ưu là $M(B)=B/\sqrt{24}$. Đạo hàm cho $M'(B)=1/\sqrt{24}\approx 0.204$ — **trùng khớp tuyệt đối** với $\lambda \approx 0.204$ đã tìm được!
+**Ví dụ 2 (Kiểm chứng trực tiếp Định lý bao).** Trong Ví dụ 3 bài 12_03, tối đa $U=\sqrt{xy}$ với ngân sách $2x+3y=B$. Giải ra $x=B/4, y=B/6$, nên giá trị tối ưu là $M(B)=B/\sqrt{24}$. Đạo hàm cho $M'(B)=1/\sqrt{24}\approx 0.204$ — **trùng khớp** với $\lambda \approx 0.204$ đã tìm được.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -153,7 +153,7 @@ Mặt khác, $g(x^*(c))=c$ đúng với mọi $c$; lấy đạo hàm hai vế th
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Hãy thử phân tích điều gì xảy ra với tập ràng buộc ở bài tập 11 Demidovich bên dưới ($g = y = 0$ và $h = y - x^2 = 0$): hai đường cong tiếp xúc nhau tại $(0, 0)$ nên $\nabla g$ và $\nabla h$ cùng phương, phá vỡ điều kiện độc lập tuyến tính của Định lý 1!
+8. Hãy thử phân tích điều gì xảy ra với tập ràng buộc ở bài tập 11 Demidovich bên dưới ($g = y = 0$ và $h = y - x^2 = 0$): hai đường cong tiếp xúc nhau tại $(0, 0)$ nên $\nabla g$ và $\nabla h$ cùng phương, phá vỡ điều kiện độc lập tuyến tính của Định lý 1.
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

@@ -37,13 +37,13 @@ Hãy xét hai bài toán kinh điển mà bảng nguyên hàm cơ bản chưa gi
 Thay vì học thuộc lòng một bảng công thức rời rạc, hãy dùng hai hình ảnh hình học đơn giản:
 
 **1. Tam giác vuông Pythagoras cho hàm vô tỷ:**
-Định lý Pythagoras $c^2 = a^2 + b^2$ chính là "cỗ máy khử căn":
-- Gặp $\sqrt{a^2 - x^2}$: hãy hình dung một tam giác vuông có **cạnh huyền $a$** và **cạnh đối $x$** (với góc nhọn $t$). Cạnh kề tự động là $\sqrt{a^2-x^2} = a\cos t$, và phép thế chính là $x = a\sin t$.
-- Gặp $\sqrt{a^2 + x^2}$: hãy đặt hai **cạnh góc vuông là $a$ và $x$**. Cạnh huyền là $\sqrt{a^2+x^2}$, nên $x = a\tan t$ và $\sqrt{a^2+x^2} = \dfrac{a}{\cos t}$.
-- Gặp $\sqrt{x^2 - a^2}$: hãy đặt **cạnh huyền là $x$** và **cạnh kề là $a$**, nên $x = \dfrac{a}{\cos t}$ và cạnh đối là $a\tan t$.
+Định lý Pythagoras $c^2 = a^2 + b^2$ là công cụ trực tiếp để khử căn:
+- Gặp $\sqrt{a^2 - x^2}$: xét một tam giác vuông có **cạnh huyền $a$** và **cạnh đối $x$** (với góc nhọn $t$). Cạnh kề tự động là $\sqrt{a^2-x^2} = a\cos t$, và phép thế chính là $x = a\sin t$.
+- Gặp $\sqrt{a^2 + x^2}$: đặt hai **cạnh góc vuông là $a$ và $x$**. Cạnh huyền là $\sqrt{a^2+x^2}$, nên $x = a\tan t$ và $\sqrt{a^2+x^2} = \dfrac{a}{\cos t}$.
+- Gặp $\sqrt{x^2 - a^2}$: đặt **cạnh huyền là $x$** và **cạnh kề là $a$**, nên $x = \dfrac{a}{\cos t}$ và cạnh đối là $a\tan t$.
 
 **2. Chiếu đường tròn đơn vị cho phép thế $t = \tan\frac{x}{2}$:**
-Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng đi qua điểm cực tây $(-1, 0)$ với hệ số góc $t = \tan\frac{x}{2}$. Đường thẳng này cắt đường tròn tại điểm $P(\cos x, \sin x)$. Nhờ đồng nhất thức hình học này, mọi tọa độ $(\cos x, \sin x)$ trên đường tròn đều biến thành **phân thức hữu tỷ** theo độ dốc $t$!
+Trên đường tròn đơn vị $u^2 + v^2 = 1$, kẻ một đường thẳng đi qua điểm cực tây $(-1, 0)$ với hệ số góc $t = \tan\frac{x}{2}$. Đường thẳng này cắt đường tròn tại điểm $P(\cos x, \sin x)$. Nhờ đồng nhất thức hình học này, mọi tọa độ $(\cos x, \sin x)$ trên đường tròn đều biến thành **phân thức hữu tỷ** theo độ dốc $t$.
 
 
 ### Video ngắn: Tích phân lượng giác và phép thế tam giác
@@ -73,7 +73,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích khám phá</summary>
 
-1. Vì phần còn lại có số mũ **chẵn**, nên dùng $\sin^2 x = 1-\cos^2 x$ luôn biểu diễn được hoàn toàn theo $\cos x$ mà không sinh ra căn thức!
+1. Vì phần còn lại có số mũ **chẵn**, nên dùng $\sin^2 x = 1-\cos^2 x$ luôn biểu diễn được hoàn toàn theo $\cos x$ mà không sinh ra căn thức.
 2. Vì $\sqrt{\cos^2 t} = \lvert\cos t\rvert$. Trên $[-\frac{\pi}{2}, \frac{\pi}{2}]$, $\cos t \ge 0$ nên ta bỏ được trị tuyệt đối thành $a\cos t$ (hơn nữa $\sin t$ đơn ánh trên đoạn này). Nếu chọn $[0, \pi]$, $\cos t$ đổi dấu tại $\frac{\pi}{2}$ và $\sin t$ không có hàm ngược duy nhất.
 3. Vì $t = \tan\frac{x}{2}$ thường tạo ra phân thức bậc cao (mẫu $(1+t^2)^k$) phải phân tích rất dài, trong khi tách thừa số lẻ hoặc hạ bậc giải quyết nhanh hơn nhiều. Chỉ dùng $t = \tan\frac{x}{2}$ như "vũ khí cuối cùng".
 
@@ -133,7 +133,7 @@ Hai đẳng thức còn lại chứng minh hoàn toàn tương tự bằng $\cos
 
 $$4\frac{b}{a}\int_0^{\pi/2}a^2\cos^2 t\,dt=4ab\cdot\frac{\pi}{4}=\pi ab .$$
 
-Với $a=b=1$: $\int_0^1\sqrt{1-x^2}\,dx=\tfrac{\pi}{4}$, đúng bằng một phần tư diện tích hình tròn đơn vị!
+Với $a=b=1$: $\int_0^1\sqrt{1-x^2}\,dx=\tfrac{\pi}{4}$, đúng bằng một phần tư diện tích hình tròn đơn vị.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -155,7 +155,7 @@ $$\int\frac{2\,dt}{2(1+t^2)+1-t^2}=\int\frac{2\,dt}{t^2+3}=\frac{2}{\sqrt{3}}\ar
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**Cẩn thận với điểm gián đoạn.** Nếu thay cận "ngây thơ" vào Ví dụ 4 trên đoạn $[0, 2\pi]$: $\tan\pi=\tan 0=0$, nên kết quả bằng $0$. Điều này vô lý vì hàm dưới dấu tích phân dương hoàn toàn! Nguyên nhân là công thức nguyên hàm trên chỉ đúng trên $(-\pi,\pi)$, còn $\tan(x/2)$ bị gián đoạn tại $x=\pi$. Cách tính đúng: do tính đối xứng của $\cos x$, $\int_0^{2\pi}=2\int_0^\pi$, và khi $x\to\pi^-$ thì $\tan(x/2)\to+\infty$:
+**Cẩn thận với điểm gián đoạn.** Nếu thay cận "ngây thơ" vào Ví dụ 4 trên đoạn $[0, 2\pi]$: $\tan\pi=\tan 0=0$, nên kết quả bằng $0$. Điều này vô lý vì hàm dưới dấu tích phân dương hoàn toàn. Nguyên nhân là công thức nguyên hàm trên chỉ đúng trên $(-\pi,\pi)$, còn $\tan(x/2)$ bị gián đoạn tại $x=\pi$. Cách tính đúng: do tính đối xứng của $\cos x$, $\int_0^{2\pi}=2\int_0^\pi$, và khi $x\to\pi^-$ thì $\tan(x/2)\to+\infty$:
 
 $$\int_0^{2\pi}\frac{dx}{2+\cos x}=2\cdot\frac{2}{\sqrt{3}}\cdot\frac{\pi}{2}=\frac{2\pi}{\sqrt{3}}\approx 3.628 .$$
 
@@ -179,8 +179,6 @@ $$E=k\lambda a\int_{-L}^{L}\frac{dx}{(x^2+a^2)^{3/2}}.$$
 Thế $x=a\tan t$ cho nguyên hàm $\displaystyle\int\frac{dx}{(x^2+a^2)^{3/2}}=\frac{x}{a^2\sqrt{x^2+a^2}}$, nên $E=\dfrac{2k\lambda L}{a\sqrt{L^2+a^2}}$. Khi dây dài vô hạn ($L\to\infty$), $E\to\dfrac{2k\lambda}{a}$, khớp với định luật Gauss trong tĩnh điện học.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -235,7 +233,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. (a) Có $x\,dx$ ở tử nên đặt $u = 9-x^2$ (ra $-\sqrt{9-x^2}+C$). (b) Đặt $x = 3\sin t$ (ra $\arcsin\frac{x}{3}+C$). (c) Viết $9+2x-x^2 = 10 - (x-1)^2$, hoàn thành bình phương rồi đặt $x-1 = \sqrt{10}\sin t$.
-8. Cần cẩn thận dấu! Khi $x < -1$, đạo hàm của $\arccos(1/x)$ là $\frac{-1}{\sqrt{1-1/x^2}}\cdot\left(-\frac{1}{x^2}\right) = \frac{1}{x^2\sqrt{1-1/x^2}} = \frac{1}{\lvert x\rvert\sqrt{x^2-1}} = -\frac{1}{x\sqrt{x^2-1}}$ (vì $\lvert x\rvert = -x$). Do đó nguyên hàm đúng trên $x < -1$ là $-\arccos(1/x) + C$ (hoặc $\operatorname{arcsec}\lvert x\rvert$ kèm dấu, hay $\arctan\sqrt{x^2-1}$ có xét dấu).
+8. Cần lưu ý dấu. Khi $x < -1$, đạo hàm của $\arccos(1/x)$ là $\frac{-1}{\sqrt{1-1/x^2}}\cdot\left(-\frac{1}{x^2}\right) = \frac{1}{x^2\sqrt{1-1/x^2}} = \frac{1}{\lvert x\rvert\sqrt{x^2-1}} = -\frac{1}{x\sqrt{x^2-1}}$ (vì $\lvert x\rvert = -x$). Do đó nguyên hàm đúng trên $x < -1$ là $-\arccos(1/x) + C$ (hoặc $\operatorname{arcsec}\lvert x\rvert$ kèm dấu, hay $\arctan\sqrt{x^2-1}$ có xét dấu).
 {: start="7"}
 
 </details>
@@ -243,13 +241,13 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
 9. *(Hàm Hyperbolic thay cho lượng giác)* Khi gặp $\sqrt{x^2+a^2}$, thay vì $x = a\tan t$, ta có thể dùng phép thế hyperbolic $x = a\sinh u$ (với $\cosh^2 u - \sinh^2 u = 1$). Hãy tính lại $\int\dfrac{dx}{\sqrt{x^2+a^2}}$ bằng $x = a\sinh u$ và giải thích vì sao kết quả khớp với $\ln(x+\sqrt{x^2+a^2}) + C$ (Ví dụ 3).
-10. *(Tích phân không sơ cấp)* Dùng phép thế lượng giác cho $\int \sqrt{1 - k^2\sin^2\theta}\,d\theta$ (chu vi hình elip thực tế, khi tính độ dài cung ở bài 06_02), ta vẫn không tìm được nguyên hàm sơ cấp! Đây là **tích phân elliptic loại 2**—hãy nêu lý do vì sao diện tích elip tính được sơ cấp (Ví dụ 2) nhưng chu vi elip thì không.
+10. *(Tích phân không sơ cấp)* Dùng phép thế lượng giác cho $\int \sqrt{1 - k^2\sin^2\theta}\,d\theta$ (chu vi hình elip thực tế, khi tính độ dài cung ở bài 06_02), ta vẫn không tìm được nguyên hàm sơ cấp. Đây là **tích phân elliptic loại 2**—nêu lý do vì sao diện tích elip tính được sơ cấp (Ví dụ 2) nhưng chu vi elip thì không.
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Đặt $x = a\sinh u \implies dx = a\cosh u\,du$ và $\sqrt{x^2+a^2} = a\cosh u$. Tích phân thành $\int du = u + C = \operatorname{arsinh}(x/a) + C = \ln\left(\frac{x+\sqrt{x^2+a^2}}{a}\right) + C$, trùng với Ví dụ 3!
+9. Đặt $x = a\sinh u \implies dx = a\cosh u\,du$ và $\sqrt{x^2+a^2} = a\cosh u$. Tích phân thành $\int du = u + C = \operatorname{arsinh}(x/a) + C = \ln\left(\frac{x+\sqrt{x^2+a^2}}{a}\right) + C$, trùng với Ví dụ 3.
 10. Diện tích elip chỉ tích phân $y = \frac{b}{a}\sqrt{a^2-x^2}$ (khử được thành $\cos^2 t$). Còn chu vi elip tích phân $\sqrt{1 + (y')^2} = \sqrt{\frac{a^2 - (1-b^2/a^2)x^2}{a^2-x^2}}$, sau khi đặt $x = a\sin t$ vẫn còn thừa $\sqrt{1 - e^2\sin^2 t}$ (với tâm sai $e$), là một hàm vô tỷ bậc $4$ theo $\sin t$ không thể biểu diễn bằng hàm sơ cấp.
 {: start="9"}
 

@@ -34,7 +34,7 @@ excerpt: "Xấp xỉ diện tích dưới đồ thị bằng các hình chữ nh
 
 Nếu vận tốc không đổi, quãng đường đơn giản là $\text{vận tốc} \times \text{thời gian}$. Nhưng ở đây vận tốc tăng dần từ $0$ lên $16\text{ m/s}$, nên không thể nhân một con số cố định với $50$.
 
-Chiến lược tự nhiên nhất là:
+Phương pháp giải quyết gồm ba bước:
 1. Chia $50$ giây thành $5$ khoảng nhỏ dài $\Delta t = 10\text{ s}$.
 2. Trên mỗi khoảng, coi vận tốc gần như không đổi rồi lấy một giá trị đại diện (chẳng hạn vận tốc ở đầu khoảng hoặc cuối khoảng).
 3. Cộng các quãng đường nhỏ lại.
@@ -48,7 +48,7 @@ Chiến lược tự nhiên nhất là:
 
 Trên đồ thị vận tốc theo thời gian $v(t)$, mỗi tích "$\text{vận tốc} \times \text{thời gian}$" chính là **diện tích của một hình chữ nhật** có chiều rộng $\Delta t$ và chiều cao là vận tốc đại diện. Do đó, tổng quãng đường xấp xỉ tổng diện tích các hình chữ nhật, và quãng đường thật chính là **diện tích nằm dưới đường cong** $v(t)$.
 
-Khi chia đoạn $[a, b]$ thành $n$ mảnh bằng nhau có bề rộng $\Delta x = \dfrac{b-a}{n}$, với các điểm chia $x_i = a + i\Delta x$, ta có ba cách tự nhiên để chọn chiều cao của mỗi hình chữ nhật trên mảnh $[x_{i-1}, x_i]$:
+Khi chia đoạn $[a, b]$ thành $n$ mảnh bằng nhau có bề rộng $\Delta x = \dfrac{b-a}{n}$, với các điểm chia $x_i = a + i\Delta x$, ta có ba cách chọn chiều cao của mỗi hình chữ nhật trên mảnh $[x_{i-1}, x_i]$:
 
 1. **Tổng trái ($L_n$):** Lấy chiều cao tại đầu mút trái $f(x_{i-1})$. Nếu hàm tăng, các hình chữ nhật nằm hoàn toàn *bên dưới* đường cong.
 2. **Tổng phải ($R_n$):** Lấy chiều cao tại đầu mút phải $f(x_i)$. Nếu hàm tăng, các hình chữ nhật trùm ra *bên trên* đường cong.
@@ -129,7 +129,7 @@ $$R_n-L_n=\Delta x\sum_{i=1}^n\bigl(f(x_i)-f(x_{i-1})\bigr)=\Delta x\,\bigl(f(x_
 Mọi số hạng trung gian $f(x_1), f(x_2), \dots, f(x_{n-1})$ đều tự triệt tiêu nhau từng đôi một (tổng lồng nhau — telescoping sum).
 </div>
 
-**Ý nghĩa hình học:** Hiệu $R_n - L_n$ chính là tổng diện tích của các "ô sai số" nằm kẹp giữa các bậc thang dưới và bậc thang trên. Khi trượt ngang toàn bộ các ô sai số này về cùng một cột dọc bên phải, chúng xếp khít thành **một hình chữ nhật duy nhất** có bề rộng $\Delta x = \dfrac{b-a}{n}$ và chiều cao $f(b) - f(a)$!
+**Ý nghĩa hình học:** Hiệu $R_n - L_n$ chính là tổng diện tích của các "ô sai số" nằm kẹp giữa các bậc thang dưới và bậc thang trên. Khi trượt ngang toàn bộ các ô sai số này về cùng một cột dọc bên phải, chúng xếp khít thành **một hình chữ nhật duy nhất** có bề rộng $\Delta x = \dfrac{b-a}{n}$ và chiều cao $f(b) - f(a)$.
 
 Hệ quả: với hàm đơn điệu, sai số của $L_n$ hay $R_n$ không quá $\dfrac{\lvert f(b)-f(a)\rvert(b-a)}n$, giảm như $1/n$.
 
@@ -186,8 +186,6 @@ Như ở Ví dụ 3, quãng đường là "diện tích" dưới đồ thị v�
 - **Học máy (AUC của đường cong ROC):** Diện tích dưới đường cong ROC ($\text{AUC}$) đo chất lượng một bộ phân loại nhị phân. Vì đường cong chỉ biết tại một số ngưỡng rời rạc, $\text{AUC}$ được tính bằng một tổng kiểu Riemann (cụ thể là quy tắc hình thang, bài 04_05).
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -255,7 +253,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Với mọi $\xi_i \in [x_{i-1}, x_i]$, ta luôn có $\inf_{[x_{i-1},x_i]} f \le f(\xi_i) \le \sup_{[x_{i-1},x_i]} f$. Nhân với $\Delta x_i > 0$ và cộng lại thu được $L(f, P) \le S(f, P, \xi) \le U(f, P)$. Khi $U(f, P) - L(f, P) \to 0$, mọi tổng Riemann đều bị ép về cùng một giới hạn duy nhất!
+9. Với mọi $\xi_i \in [x_{i-1}, x_i]$, ta luôn có $\inf_{[x_{i-1},x_i]} f \le f(\xi_i) \le \sup_{[x_{i-1},x_i]} f$. Nhân với $\Delta x_i > 0$ và cộng lại thu được $L(f, P) \le S(f, P, \xi) \le U(f, P)$. Khi $U(f, P) - L(f, P) \to 0$, mọi tổng Riemann đều bị ép về cùng một giới hạn duy nhất.
 {: start="9"}
 
 </details>

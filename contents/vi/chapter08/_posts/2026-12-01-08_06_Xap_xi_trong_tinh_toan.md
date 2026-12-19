@@ -23,8 +23,8 @@ excerpt: "Máy tính tính exp và sin ra sao: thu gọn khoảng, đa thức, s
 
 ## 1. Bài toán mở đầu: Vì sao công thức toán học đúng lại cho kết quả sai trên máy tính?
 
-Các bài học trước cho ta chuỗi Taylor hội tụ về đúng giá trị hàm số. Nhưng khi đưa lên máy tính thật, những công thức giải tích hoàn hảo đôi khi cho kết quả... thảm họa:
-- Tính $e^{-20}$ bằng chuỗi $\sum_{n=0}^{100}\frac{(-20)^n}{n!}$ trong Python cho ra số sai gấp $3$ lần giá trị thật (thậm chí có lúc ra số âm!).
+Các bài học trước cho ta chuỗi Taylor hội tụ về đúng giá trị hàm số. Nhưng khi đưa lên máy tính thật, những công thức giải tích hoàn hảo đôi khi cho kết quả sai lệch nghiêm trọng:
+- Tính $e^{-20}$ bằng chuỗi $\sum_{n=0}^{100}\frac{(-20)^n}{n!}$ trong Python cho ra số sai gấp $3$ lần giá trị thật (thậm chí có lúc ra số âm).
 - Tính $1 - \cos(10^{-8})$ cho kết quả bằng đúng $0.0$, dù giá trị thật là $5 \times 10^{-17}$.
 - Tính đạo hàm số $\frac{f(x+h) - f(x)}{h}$ với bước $h = 10^{-12}$ lại **kém chính xác hơn** gấp hàng trăm lần so với $h = 10^{-8}$.
 
@@ -46,9 +46,9 @@ Mỗi phép toán cơ bản $+, -, \times, /$ trên máy đều làm tròn kết
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1 (Những con số bị "nuốt mất").**
+**Ví dụ 1 (Sai số làm tròn trên số dấu phẩy động).**
 - Trong Python, `0.1 + 0.2` trả về `0.30000000000000004`, vì $0.1 = 1/10$ là số thập phân vô hạn tuần hoàn trong hệ nhị phân.
-- Phép tính `1e16 + 1 - 1e16` cho kết quả `0.0`: ở độ lớn $10^{16}$, hai số `double` liên tiếp cách nhau $2$ đơn vị, nên số $1$ bị làm tròn về $0$ và bị "nuốt mất"! Với `float16` (hay dùng khi huấn luyện mạng nơ-ron), $1 + 0.0004$ cũng bị làm tròn thành $1$.
+- Phép tính `1e16 + 1 - 1e16` cho kết quả `0.0`: ở độ lớn $10^{16}$, hai số `double` liên tiếp cách nhau $2$ đơn vị, nên số $1$ bị làm tròn về $0$. Với `float16` (hay dùng khi huấn luyện mạng nơ-ron), $1 + 0.0004$ cũng bị làm tròn thành $1$.
 </div>
 
 Như vậy, mọi phép tính xấp xỉ số luôn chịu sự chi phối của hai thế lực trái ngược:
@@ -63,12 +63,12 @@ Như vậy, mọi phép tính xấp xỉ số luôn chịu sự chi phối của
 
 ## 3. Chiến lược tính $e^x$, $\sin x$ chuẩn công nghiệp & Sơ đồ Horner
 
-Nếu cắt chuỗi $e^x = \sum \frac{x^n}{n!}$ trực tiếp tại $x = 20$ hoặc $x = -20$, các số hạng ở giữa phình to lên cỡ $\frac{20^{20}}{20!} \approx 4 \times 10^7$ rồi mới giảm. Khi cộng trừ các số khổng lồ này trong `double`, phần đuôi nhỏ bị mất sạch chữ số có nghĩa!
+Nếu cắt chuỗi $e^x = \sum \frac{x^n}{n!}$ trực tiếp tại $x = 20$ hoặc $x = -20$, các số hạng ở giữa tăng lên cỡ $\frac{20^{20}}{20!} \approx 4 \times 10^7$ rồi mới giảm. Khi cộng trừ các số lớn này trong `double`, phần đuôi nhỏ bị mất hết các chữ số có nghĩa.
 
 Các thư viện chuẩn (`libm`, `math.exp`) tính $e^x$ qua **3 bước**:
 
 1. **Thu gọn khoảng (Range reduction):** Viết $x = k\ln 2 + r$ với $k$ nguyên và $\lvert r\rvert \le \frac{\ln 2}{2} \approx 0.347$. Khi đó $e^x = 2^k e^r$. Trong hệ nhị phân, nhân với $2^k$ chỉ là cộng $k$ vào số mũ $e$ mà **không mất bất kỳ bit chính xác nào**.
-2. **Đa thức trên khoảng nhỏ:** Trên đoạn nhỏ $\lvert r\rvert \le 0.347$, đa thức Taylor bậc $11$ của $e^r$ có phần dư Lagrange không quá $\frac{e^{0.347}\,0.347^{12}}{12!} \approx 9 \times 10^{-15}$, gần chạm ngưỡng chính xác của `double`! *(Thực tế thư viện còn dùng đa thức "minimax" bậc thấp hơn một chút để rải đều sai số trên cả đoạn.)*
+2. **Đa thức trên khoảng nhỏ:** Trên đoạn nhỏ $\lvert r\rvert \le 0.347$, đa thức Taylor bậc $11$ của $e^r$ có phần dư Lagrange không quá $\frac{e^{0.347}\,0.347^{12}}{12!} \approx 9 \times 10^{-15}$, đạt gần ngưỡng chính xác của `double`. *(Thực tế thư viện còn dùng đa thức "minimax" bậc thấp hơn một chút để rải đều sai số trên cả đoạn.)*
 3. **Sơ đồ Horner:** Thay vì tính từng lũy thừa $r^2, r^3, \dots, r^n$ tốn $\frac{n(n+1)}{2}$ phép nhân, ta lồng ngoặc:
 
 $$p(r) = c_0 + c_1 r + c_2 r^2 + \cdots + c_n r^n = c_0 + r\big(c_1 + r(c_2 + \cdots + r c_n)\big),$$
@@ -119,19 +119,19 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau từ bảng trên:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Sai số chặt cụt $\frac{h}{2}e \approx 1.36 h$ đang thống trị: $h$ giảm $100$ lần thì sai số giảm đúng $100$ lần.
-2. Khi $h \le 10^{-10}$, $e^{1+h}$ và $e^1$ trùng nhau đến $10$ chữ số đầu! Khi trừ hai số gần bằng nhau, các chữ số đúng triệt tiêu nhau hết, chỉ còn lại "rác" làm tròn, rồi chia cho $h = 10^{-12}$ phóng đại rác lên $10^{12}$ lần!
-3. Cân bằng $h^2$ với $\frac{\varepsilon}{h}$ cho $h_{\text{opt}} \sim \varepsilon^{1/3} \approx 6 \times 10^{-6}$, và sai số tối ưu đạt được cỡ $\varepsilon^{2/3} \approx 4 \times 10^{-11}$ (chính xác hơn $100$ lần so với sai phân tiến!).
+2. Khi $h \le 10^{-10}$, $e^{1+h}$ và $e^1$ trùng nhau đến $10$ chữ số đầu. Khi trừ hai số gần bằng nhau, các chữ số có nghĩa triệt tiêu nhau, chỉ còn lại nhiễu làm tròn, rồi chia cho $h = 10^{-12}$ khuếch đại nhiễu lên $10^{12}$ lần.
+3. Cân bằng $h^2$ với $\frac{\varepsilon}{h}$ cho $h_{\text{opt}} \sim \varepsilon^{1/3} \approx 6 \times 10^{-6}$, và sai số tối ưu đạt được cỡ $\varepsilon^{2/3} \approx 4 \times 10^{-11}$ (chính xác hơn $100$ lần so với sai phân tiến).
 
 </details>
 </div>
 
-Hiện tượng ở $h = 10^{-12}$ là một ví dụ điển hình của **triệt tiêu thảm họa (catastrophic cancellation)**: trừ hai số gần bằng nhau làm bay mất các chữ số có nghĩa ở đầu, chỉ giữ lại nhiễu làm tròn. Cách khắc phục là **biến đổi biểu thức đại số hoặc dùng khai triển Taylor** trước khi đưa vào máy tính.
+Hiện tượng ở $h = 10^{-12}$ là một ví dụ điển hình của **triệt tiêu thảm họa (catastrophic cancellation)**: trừ hai số gần bằng nhau làm mất các chữ số có nghĩa ở đầu, chỉ giữ lại nhiễu làm tròn. Để khắc phục, cần **biến đổi biểu thức đại số hoặc dùng khai triển Taylor** trước khi đưa vào máy tính.
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Bốn ca triệt tiêu thảm họa kinh điển và cách cứu).**
+**Ví dụ 3 (Bốn trường hợp triệt tiêu thảm họa kinh điển và cách xử lý).**
 - **$1 - \cos x$ khi $x = 10^{-8}$:** Máy tính làm tròn $\cos(10^{-8})$ thành $1$, cho kết quả $0$. Đổi sang $2\sin^2\tfrac{x}{2}$ (hoặc $\tfrac{x^2}{2}$ theo Taylor) cho đúng $5 \times 10^{-17}$.
 - **$\ln(1+x)$ và $e^x - 1$ khi $x = 10^{-10}$:** Tính trực tiếp bị mất $10$ chữ số nghĩa. Các thư viện số cung cấp hàm chuyên biệt `log1p(x)` và `expm1(x)` dùng khai triển Taylor khi $\lvert x\rvert$ nhỏ.
-- **Nghiệm nhỏ của $x^2 - 10^8 x + 1 = 0$:** Công thức $\tfrac{b - \sqrt{b^2 - 4}}{2}$ cho $7.45 \times 10^{-9}$, sai $25\%$! Nhân liên hợp viết lại thành $\tfrac{2}{b + \sqrt{b^2 - 4}}$ (chỉ toàn phép cộng!) cho đúng $10^{-8}$.
+- **Nghiệm nhỏ của $x^2 - 10^8 x + 1 = 0$:** Công thức $\tfrac{b - \sqrt{b^2 - 4}}{2}$ cho $7.45 \times 10^{-9}$, sai số tới $25\%$. Nhân liên hợp viết lại thành $\tfrac{2}{b + \sqrt{b^2 - 4}}$ (chỉ dùng phép cộng) cho đúng $10^{-8}$.
 - **$e^{-20}$ bằng chuỗi $\sum \tfrac{(-20)^n}{n!}$:** Các số hạng vọt lên $\pm 4 \times 10^7$ rồi triệt tiêu nhau, ra $7.2 \times 10^{-10}$ (sai gấp $3$ lần). Tính $\tfrac{1}{e^{20}}$ (chuỗi toàn số dương, không trừ nhau) cho đúng $2.061 \times 10^{-9}$.
 </div>
 
@@ -139,7 +139,7 @@ Hiện tượng ở $h = 10^{-12}$ là một ví dụ điển hình của **tri�
 
 ### Nhóm A – Học máy: Thủ thuật `log-sum-exp` và ổn định `cross-entropy`
 
-Hàm softmax và hàm mất mát cross-entropy trong mạng nơ-ron đòi hỏi tính $\log \sum_{i} e^{x_i}$. Nếu một logit $x_i = 1000$, máy tính lập tức tính $e^{1000} = \infty$ (**tràn số** / `overflow`), kéo theo kết quả `NaN`!
+Hàm softmax và hàm mất mát cross-entropy trong mạng nơ-ron đòi hỏi tính $\log \sum_{i} e^{x_i}$. Nếu một logit $x_i = 1000$, máy tính lập tức tính $e^{1000} = \infty$ (**tràn số** / `overflow`), dẫn đến kết quả `NaN`.
 
 Bằng một phép biến đổi đơn giản đặt $m = \max_i x_i$:
 
@@ -149,15 +149,13 @@ Lúc này mọi số mũ $x_i - m \le 0$, nên $0 < e^{x_i - m} \le 1$, hoàn to
 
 ### Nhóm B – Kỹ thuật: Huấn luyện AI với độ chính xác thấp (`float16` / `bfloat16`)
 
-Huấn luyện mô hình lớn bằng `float16` giúp tăng tốc gấp đôi và giảm một nửa bộ nhớ GPU. Nhưng như ta thấy ở Ví dụ 1, `float16` có $\varepsilon \approx 9.8 \times 10^{-4}$: nếu bước cập nhật gradient $\eta \nabla L$ nhỏ hơn $10^{-3}$ lần trọng số $w$, phép cộng $w - \eta \nabla L$ sẽ **nuốt mất toàn bộ cập nhật** và mô hình ngừng học!
+Huấn luyện mô hình lớn bằng `float16` giúp tăng tốc gấp đôi và giảm một nửa bộ nhớ GPU. Nhưng như ta thấy ở Ví dụ 1, `float16` có $\varepsilon \approx 9.8 \times 10^{-4}$: nếu bước cập nhật gradient $\eta \nabla L$ nhỏ hơn $10^{-3}$ lần trọng số $w$, phép cộng $w - \eta \nabla L$ sẽ **bị làm tròn về $w$** và mô hình ngừng học.
 
 Giải pháp chuẩn công nghiệp (Mixed Precision Training) gồm hai mẹo:
 1. Giữ một bản sao trọng số chính ở `float32` để tích lũy các cập nhật nhỏ.
 2. Nhân hàm mất mát với một hệ số lớn (**loss scaling**) trước khi lan truyền ngược để đẩy gradient vào vùng biểu diễn tốt của `float16`, rồi chia lại trước khi cập nhật.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -205,21 +203,21 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
 7. *(Tư duy lựa chọn)* Khi viết hàm tính $\ln(1 + x)$ cho một thư viện số, tại sao người ta chia làm hai nhánh: $\lvert x\rvert < 10^{-4}$ (dùng đa thức Taylor) và $\lvert x\rvert \ge 10^{-4}$ (dùng `math.log(1 + x)` hoặc thu gọn khoảng)?
-8. *(Tư duy phản biện)* Một bạn đề xuất giải pháp tính đạo hàm số cực kỳ chính xác: *"Thay vì dùng sai phân hữu hạn bị triệt tiêu thảm họa, cứ chọn $h = 10^{-15}$ nhưng tính trên `float128` là hết sai!"* Ý tưởng này đúng phần nào, và có nhược điểm thực tế gì khi tính gradient cho mạng nơ-ron hàng tỉ tham số? (Gợi ý: so sánh với **Automatic Differentiation**.)
+8. *(Tư duy phản biện)* Một học viên đề xuất giải pháp tính đạo hàm số chính xác: *"Thay vì dùng sai phân hữu hạn bị triệt tiêu thảm họa, chỉ cần chọn $h = 10^{-15}$ và tính trên `float128` là khắc phục được sai số."* Ý tưởng này đúng phần nào, và có nhược điểm thực tế gì khi tính gradient cho mạng nơ-ron hàng tỉ tham số? (Gợi ý: so sánh với **Automatic Differentiation**.)
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Khi $\lvert x\rvert < 10^{-4}$, phép cộng `1 + x` trong `double` làm mất đi các chữ số cuối của $x$ (ví dụ $x = 10^{-12}$ chỉ còn lại $4$ chữ số nghĩa sau khi cộng với $1$). Đa thức Taylor $x - \frac{x^2}{2} + \frac{x^3}{3} - \cdots$ tính trực tiếp trên $x$ mà không bao giờ cộng $x$ với $1$!
-8. Dùng `float128` đúng là đẩy được $\varepsilon$ xuống nhỏ hơn, nhưng phần cứng GPU hiện đại không hỗ trợ `float128` nhanh (chậm gấp hàng chục lần) và vẫn phải đánh giá hàm $2$ lần cho mỗi tham số ($O(N)$ lần chạy mô hình cho $N$ tham số). Trong thực tế, AI dùng **Automatic Differentiation (lan truyền ngược)** tính đạo hàm chính xác đến tận epsilon máy chỉ trong đúng $1$ lượt xuôi + $1$ lượt ngược!
+7. Khi $\lvert x\rvert < 10^{-4}$, phép cộng `1 + x` trong `double` làm mất đi các chữ số cuối của $x$ (ví dụ $x = 10^{-12}$ chỉ còn lại $4$ chữ số nghĩa sau khi cộng với $1$). Đa thức Taylor $x - \frac{x^2}{2} + \frac{x^3}{3} - \cdots$ tính trực tiếp trên $x$ mà không cộng trực tiếp $x$ với $1$.
+8. Dùng `float128` đúng là đẩy được $\varepsilon$ xuống nhỏ hơn, nhưng phần cứng GPU hiện đại không hỗ trợ `float128` nhanh (chậm gấp hàng chục lần) và vẫn phải đánh giá hàm $2$ lần cho mỗi tham số ($O(N)$ lần chạy mô hình cho $N$ tham số). Trong thực tế, AI dùng **Automatic Differentiation (lan truyền ngược)** tính đạo hàm chính xác đến tận epsilon máy chỉ trong $1$ lượt xuôi và $1$ lượt ngược.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Trong bài ta có nhắc đến **đa thức minimax (Remez)** dùng trong thư viện toán thay cho đa thức Taylor. Hãy tìm hiểu sự khác nhau giữa đa thức Taylor (sai số cực nhỏ tại tâm $0$, phình to ở hai đầu $[-r, r]$) và đa thức minimax (sai số dao động đều nhau trên toàn đoạn $[-r, r]$), giúp giảm bậc đa thức cần tính xuống thêm $2$–$3$ bậc mà vẫn đạt chuẩn `double`!
+9. *(Đọc thêm)* Trong bài ta có nhắc đến **đa thức minimax (Remez)** dùng trong thư viện toán thay cho đa thức Taylor. Hãy tìm hiểu sự khác nhau giữa đa thức Taylor (sai số rất nhỏ tại tâm $0$, tăng lớn ở hai đầu $[-r, r]$) và đa thức minimax (sai số dao động đều nhau trên toàn đoạn $[-r, r]$), giúp giảm bậc đa thức cần tính xuống thêm $2$–$3$ bậc mà vẫn đạt chuẩn `double`.
 {: start="9"}
 
 ## Bài tập tổng hợp Demidovich (Chương 8)

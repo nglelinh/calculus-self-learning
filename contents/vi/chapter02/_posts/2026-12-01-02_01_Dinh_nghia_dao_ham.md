@@ -23,19 +23,19 @@ excerpt: "Đạo hàm là giới hạn của tỉ số sai phân: hệ số góc
 
 ## 1. Bài toán mở đầu: Tốc độ tức thời là gì?
 
-Hãy bắt đầu bằng một tình huống quen thuộc. Một chiếc ô tô khởi hành từ trạng thái đứng yên và chuyển động thẳng với quãng đường $s(t) = 1{,}5t^2$ (mét) sau $t$ giây. Tại đúng thời điểm $t = 2\text{ s}$, kim đồng hồ tốc độ trên bảng điều khiển chỉ bao nhiêu?
+Xét một bài toán chuyển động quen thuộc. Một chiếc ô tô khởi hành từ trạng thái đứng yên và chuyển động thẳng với quãng đường $s(t) = 1{,}5t^2$ (mét) sau $t$ giây. Tại đúng thời điểm $t = 2\text{ s}$, kim đồng hồ tốc độ trên bảng điều khiển chỉ bao nhiêu?
 
 Ta dễ dàng tính được **vận tốc trung bình** trên một khoảng thời gian $[2, 2+h]$:
 
 $$\bar{v}(h) = \frac{s(2+h) - s(2)}{h}.$$
 
-Nhưng nếu $h = 0$, biểu thức trở thành $\dfrac{0}{0}$ — vô nghĩa! Vậy làm thế nào đo được tốc độ tại **một khoảnh khắc** $t = 2$ khi thời gian trôi qua bằng $0$?
+Nhưng tại $h = 0$, biểu thức có dạng $\dfrac{0}{0}$ không xác định. Vấn đề đặt ra là làm thế nào xác định tốc độ tại một thời điểm $t = 2$ khi độ dài khoảng thời gian bằng $0$.
 
 Đây không chỉ là bài toán của vật lý. Cùng một câu hỏi xuất hiện khắp nơi:
 - **Hình học:** Làm sao xác định độ dốc của đường cong $y = f(x)$ tại đúng một điểm $(a, f(a))$ khi chỉ có một điểm thì chưa dựng được đường thẳng?
 - **Kinh tế:** Khi nhà máy đang sản xuất $q$ sản phẩm, làm thêm *một phần vô cùng nhỏ* sản phẩm sẽ tốn thêm chi phí với tốc độ bao nhiêu?
 
-Câu trả lời cho cả ba bài toán đều dẫn về một khái niệm trung tâm của giải tích: **đạo hàm**.
+Cả ba bài toán trên đều dẫn về một khái niệm trung tâm của giải tích: **đạo hàm**.
 
 ## 2. Trực giác hình học: Từ cát tuyến đến tiếp tuyến
 
@@ -46,7 +46,7 @@ Câu trả lời cho cả ba bài toán đều dẫn về một khái niệm tru
 
 1. Đường thẳng đi qua hai điểm $P$ và $Q$ là một **cát tuyến**. Hệ số góc của nó chính là **tỷ số sai phân**:
    $$m_{\text{cát}} = \frac{f(a+h) - f(a)}{h}.$$
-2. Bây giờ hãy cho $Q$ trượt dọc theo đường cong tiến sát về $P$, tức là cho $h \to 0$.
+2. Khi $Q$ dịch chuyển dọc theo đường cong tiến về $P$, tức là cho $h \to 0$.
 3. Nếu cát tuyến quay dần và ổn định quanh một vị trí giới hạn duy nhất, đường thẳng giới hạn đó chính là **tiếp tuyến** của đồ thị tại $P$.
 
 {% include interactive-frame.html path="interactives/chapter02/derivative-tangent.html" title="Cát tuyến, tiếp tuyến và đồ thị f′" description="Kéo h về 0 để cát tuyến thành tiếp tuyến; đồ thị dưới là f′." height="800px" %}
@@ -63,7 +63,7 @@ Câu trả lời cho cả ba bài toán đều dẫn về một khái niệm tru
 | $s(2+h)$ (m) | $3{,}375$ | $5{,}415$ | $5{,}94015$ | $6{,}06015$ | $6{,}615$ | $9{,}375$ |
 | $\bar{v}(h)$ (m/s) | $5{,}25$ | $5{,}85$ | $5{,}985$ | $6{,}015$ | $6{,}15$ | $6{,}75$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Xét $3$ câu hỏi sau:
 1. Khi $h$ tiến gần $0$ từ bên trái và bên phải, $\bar{v}(h)$ hội tụ về cùng một con số nào?
 2. Nếu tính bằng đại số $\dfrac{1{,}5(2+h)^2 - 6}{h}$, vì sao ta khử được dạng $\dfrac{0}{0}$?
 3. Nếu lấy trung bình cộng của hai phía $\dfrac{s(2+h) - s(2-h)}{2h}$ với $h = 0{,}5$, kết quả bằng bao nhiêu? Vì sao lại chính xác đến vậy?
@@ -73,7 +73,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Cả hai phía đều tiến về đúng **$6\text{ m/s}$** ($5{,}985 \to 6 \leftarrow 6{,}015$).
 2. Vì $1{,}5(2+h)^2 - 6 = 6h + 1{,}5h^2$, khi chia cho $h \ne 0$ ta triệt tiêu được nhân tử $h$, còn lại $6 + 1{,}5h \xrightarrow{h\to 0} 6$.
-3. $\dfrac{9{,}375 - 3{,}375}{1} = 6\text{ m/s}$ — chính xác tuyệt đối ngay cả khi $h = 0{,}5$! Với hàm bậc hai, sai số bậc nhất của hai phía trái và phải tự triệt tiêu nhờ tính đối xứng.
+3. $\dfrac{9{,}375 - 3{,}375}{1} = 6\text{ m/s}$, khớp chính xác ngay cả khi $h = 0{,}5$. Với hàm bậc hai, sai số bậc nhất của hai phía trái và phải tự triệt tiêu nhờ tính đối xứng.
 
 </details>
 </div>
@@ -156,8 +156,6 @@ Tùy vào việc ta có *công thức hàm số* hay chỉ có *dữ liệu số
   Các thư viện học sâu dùng sai phân trung tâm để kiểm chứng gradient tính bằng lan truyền ngược.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm tuyển chọn bài tập tổng hợp theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

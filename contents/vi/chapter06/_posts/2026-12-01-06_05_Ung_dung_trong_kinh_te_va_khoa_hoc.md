@@ -29,7 +29,7 @@ Hãy quan sát ba bài toán thực tế sau:
 2. **Tài chính:** Bạn gửi tiết kiệm đều đặn $10$ triệu đồng/năm liên tục trong $5$ năm với lãi suất gộp liên tục $6\%$/năm. Sau $5$ năm bạn nhận được bao nhiêu tiền (gốc lẫn lãi)?
 3. **Y sinh:** Để đo cung lượng tim mà không phẫu thuật, bác sĩ tiêm $3\text{ mg}$ chất chỉ thị vào tĩnh mạch rồi đo nồng độ chất đó trong động mạch suốt $10$ giây. Làm sao từ đường cong nồng độ tính được lưu lượng máu qua tim?
 
-Thoạt nhìn, kinh tế, tài chính và y học chẳng liên quan gì đến nhau. Nhưng tất cả đều giải bằng một nguyên lý duy nhất của Định lý cơ bản Giải tích (bài 04_03): **tích phân của tốc độ thay đổi (hoặc giá trị biên) bằng tổng lượng tích lũy**.
+Thoạt nhìn, kinh tế, tài chính và y học thuộc các lĩnh vực tách biệt. Nhưng tất cả đều giải bằng một nguyên lý duy nhất của Định lý cơ bản Giải tích (bài 04_03): **tích phân của tốc độ thay đổi (hoặc giá trị biên) bằng tổng lượng tích lũy**.
 
 ## 2. Trực giác kinh tế và vật lý
 
@@ -59,7 +59,7 @@ Thoạt nhìn, kinh tế, tài chính và y học chẳng liên quan gì đến 
 | $30\%$ | $0.70$ | $24.0\%$ | $-76.0\%$ | $4.17\times$ |
 | $50\%$ | $0.50$ | $6.25\%$ | $-93.75\%$ | $16.00\times$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Câu hỏi phân tích:
 1. Tại sao bán kính mạch chỉ giảm một nửa ($50\%$) mà lưu lượng máu lại sụt giảm tới gần $94\%$?
 2. Để giữ lưu lượng máu nuôi cơ thể không đổi khi mạch hẹp $30\%$, tim phải tăng áp lực lên gấp mấy lần?
 3. Lũy thừa $R^4$ đến từ đâu trong tích phân theo các vành khuyên $2\pi r\,dr$?
@@ -67,7 +67,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Vì $0.5^4 = \tfrac{1}{16} = 0.0625$: hẹp bán kính làm giảm diện tích tiết diện theo $R^2$, *đồng thời* ma sát thành mạch tăng lên khiến vận tốc trung bình cũng giảm theo $R^2$ nữa!
+1. Vì $0.5^4 = \tfrac{1}{16} = 0.0625$: hẹp bán kính làm giảm diện tích tiết diện theo $R^2$, *đồng thời* ma sát thành mạch tăng lên khiến vận tốc trung bình cũng giảm theo $R^2$.
 2. Tim phải bơm mạnh gấp $1 / 0.2401 \approx 4.17$ lần — giải thích vì sao xơ vữa động mạch là nguyên nhân hàng đầu gây tăng huyết áp và suy tim.
 3. Diện tích vành khuyên đóng góp một bậc $r\,dr$ (khi tích phân cho $R^2$), còn phân bố vận tốc parabol $v(r) \propto (R^2 - r^2)$ đóng góp thêm bậc $R^2$ nữa, tổng cộng thành $R^4$.
 
@@ -143,7 +143,7 @@ so với $50$ triệu tiền gốc bỏ ra.
   nằm đúng trong khoảng sinh lý bình thường của người trưởng thành lúc nghỉ.
 - **Học máy (Integrated Gradients):** Để giải thích vì sao mô hình dự đoán ra giá trị $F(x)$, phương pháp *Integrated Gradients* (Sundararajan et al., 2017) so sánh đầu vào $x$ với một điểm gốc $x'$ (ví dụ ảnh đen hoàn toàn) bằng cách tích phân đạo hàm dọc theo đoạn thẳng nối $x'$ đến $x$. Với một biến:
   $$\text{IG} = (x-x')\int_0^1 F'\bigl(x'+\alpha(x-x')\bigr)\,d\alpha = F(x)-F(x')$$
-  (nhờ phép đổi biến và Định lý cơ bản). Tính chất "tổng đóng góp của các đặc trưng bằng đúng chênh lệch đầu ra" chính là Định lý cơ bản của Giải tích!
+  (nhờ phép đổi biến và Định lý cơ bản). Tính chất "tổng đóng góp của các đặc trưng bằng đúng chênh lệch đầu ra" chính là Định lý cơ bản của Giải tích.
 
 ## 7. Bài tập và mở rộng
 
@@ -205,7 +205,7 @@ so với $50$ triệu tiền gốc bỏ ra.
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm: Giá trị vĩnh viễn và Tích phân suy rộng)* Trong tài chính, một quỹ học bổng trao thưởng vĩnh viễn với dòng chi trả không đổi $R(t) = C$ (triệu đồng/năm) và lãi suất liên tục $r > 0$. Hãy dùng tích phân suy rộng $\int_0^\infty C e^{-rt}\,dt$ để tìm số tiền gốc $PV$ cần gửi vào quỹ ngay hôm nay. (Chú ý sự tương đồng với công thức cấp số nhân lùi vô hạn!)
+9. *(Đọc thêm: Giá trị vĩnh viễn và Tích phân suy rộng)* Trong tài chính, một quỹ học bổng trao thưởng vĩnh viễn với dòng chi trả không đổi $R(t) = C$ (triệu đồng/năm) và lãi suất liên tục $r > 0$. Hãy dùng tích phân suy rộng $\int_0^\infty C e^{-rt}\,dt$ để tìm số tiền gốc $PV$ cần gửi vào quỹ ngay hôm nay. (Lưu ý sự tương đồng với công thức cấp số nhân lùi vô hạn.)
 {: start="9"}
 
 <details markdown="1">

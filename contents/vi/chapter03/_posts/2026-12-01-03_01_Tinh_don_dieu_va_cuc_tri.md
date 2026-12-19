@@ -44,13 +44,13 @@ Thay vì thử hàng trăm giá trị $t$ khác nhau, đạo hàm $C'(t)$ cho ta
 ![Tính đơn điệu và cực trị của x^3 - 3x]({{ site.baseurl }}/img/chapter03/03_01_monotonicity_extrema.svg)
 *Dấu của đạo hàm $f'(x)$ quyết định khoảng đồng biến ($f'>0$), nghịch biến ($f'<0$) và các điểm cực đại, cực tiểu của $f(x) = x^3 - 3x$.*
 
-Trước khi phát biểu các định lý, hãy quan sát mối liên hệ trực quan giữa hình dáng đồ thị $y = f(x)$ và độ dốc $f'(x)$ của tiếp tuyến:
+Trước khi phát biểu các định lý, xét mối liên hệ hình học giữa đồ thị $y = f(x)$ và độ dốc $f'(x)$ của tiếp tuyến:
 
 1. **Tiếp tuyến dốc lên hay dốc xuống:** Nếu $f'(x) > 0$ trên một khoảng, tiếp tuyến luôn nghiêng lên sang phải nên đồ thị đi lên ($f$ tăng). Ngược lại, $f'(x) < 0$ làm tiếp tuyến nghiêng xuống nên đồ thị đi xuống ($f$ giảm).
 2. **Tại đỉnh đồi và đáy thung lũng:** Khi chuyển từ đi lên sang đi xuống (hoặc ngược lại), độ dốc tiếp tuyến phải chuyển từ dương sang âm. Điều này chỉ xảy ra theo hai cách:
    - Đồ thị trơn tru lượn qua đỉnh/đáy, tại đó tiếp tuyến nằm ngang: $f'(c) = 0$.
    - Đồ thị có góc nhọn hoặc mũi nhọn (như $f(x) = \lvert x\rvert$ tại $x=0$), tại đó $f'(c)$ không tồn tại.
-3. **Cảnh báo trực giác — "bậc thềm":** Tiếp tuyến nằm ngang ($f'(c) = 0$) *chưa chắc* là cực trị! Chẳng hạn $f(x) = x^3$ có tiếp tuyến nằm ngang tại $x = 0$, nhưng bên trái tiếp tuyến dốc lên ($f' > 0$) và bên phải vẫn tiếp tục dốc lên ($f' > 0$). Do đó cần kiểm tra **sự đổi dấu** của $f'$ khi đi qua $c$.
+3. **Lưu ý về điểm dừng không phải cực trị:** Tiếp tuyến nằm ngang ($f'(c) = 0$) chưa đủ để kết luận cực trị. Chẳng hạn $f(x) = x^3$ có tiếp tuyến nằm ngang tại $x = 0$, nhưng bên trái tiếp tuyến dốc lên ($f' > 0$) và bên phải vẫn tiếp tục dốc lên ($f' > 0$). Do đó cần kiểm tra **sự đổi dấu** của $f'$ khi đi qua $c$.
 4. **Hiệu ứng đầu mút trên đoạn $[a, b]$:** Nếu ta cắt đồ thị trên một đoạn đóng $[a, b]$, giá trị cao nhất hoặc thấp nhất có thể rơi vào hai đầu mút $a, b$ mà không cần tiếp tuyến nằm ngang tại đó.
 
 ## 3. Định nghĩa và Định lý chuẩn xác
@@ -107,7 +107,7 @@ Như vậy $f'$ đổi dấu từ $+$ sang $-$ khi qua $c$. Áp dụng Định l
 </div>
 
 **Điểm cần lưu ý:**
-- **Bản chất hình học của $f''(c)$:** Đạo hàm cấp hai $f''(c)$ đo tốc độ thay đổi của độ dốc. Nếu $f'(c) = 0$ và $f''(c) < 0$, độ dốc đang bằng $0$ và *đang giảm* — nghĩa là trước $c$ độ dốc dương (đồ thị đi lên) và sau $c$ độ dốc âm (đồ thị đi xuống), tạo thành đỉnh lồi lên!
+- **Bản chất hình học của $f''(c)$:** Đạo hàm cấp hai $f''(c)$ đo tốc độ thay đổi của độ dốc. Nếu $f'(c) = 0$ và $f''(c) < 0$, độ dốc đang bằng $0$ và *đang giảm* — nghĩa là trước $c$ độ dốc dương (đồ thị đi lên) và sau $c$ độ dốc âm (đồ thị đi xuống), tạo thành cực đại địa phương.
 - **Tại sao $f''(c) = 0$ vô định?** Ba hàm $f(x) = x^4$, $g(x) = -x^4$, $h(x) = x^3$ đều có $f'(0) = f''(0) = 0$, nhưng tại $x = 0$ chúng lần lượt là cực tiểu, cực đại, và không phải cực trị.
 - **Đừng bỏ sót điểm không khả vi:** Định lý 2 chỉ áp dụng được khi $f'(c) = 0$ và $f''(c)$ tồn tại. Tại các điểm góc nhọn như $x = 0$ của $\lvert x\rvert$ hay $x^{2/3}$, dấu hiệu bậc hai bất lực, chỉ có dấu hiệu bậc nhất phát hiện được cực trị.
 
@@ -136,7 +136,7 @@ Hàm xác định trên $\mathbb{R}$, có $f'(x) = 2x$ khi $\lvert x\rvert > 1$ 
 **Ví dụ 3 (Max, min trên một đoạn).** Tìm max, min của $f(x) = x^3 - 3x^2 - 9x + 5$ trên $[-2, 4]$ và trên $[-2, 0]$.
 
 - Trên $[-2, 4]$: Hai điểm tới hạn $-1, 3$ đều nằm trong $(-2, 4)$. Tính $f(-2) = 3$, $f(-1) = 10$, $f(3) = -22$, $f(4) = -15$. Vậy $\max = 10$ tại $x = -1$, $\min = -22$ tại $x = 3$.
-- Trên $[-2, 0]$: Chỉ có điểm tới hạn $-1 \in (-2, 0)$. So sánh $f(-2) = 3$, $f(-1) = 10$, $f(0) = 5$: $\max = 10$ tại $x = -1$ và $\min = 3$ tại đầu mút $x = -2$. Đầu mút có thể là nơi đạt cực trị toàn cục!
+- Trên $[-2, 0]$: Chỉ có điểm tới hạn $-1 \in (-2, 0)$. So sánh $f(-2) = 3$, $f(-1) = 10$, $f(0) = 5$: $\max = 10$ tại $x = -1$ và $\min = 3$ tại đầu mút $x = -2$. Do đó cần luôn kiểm tra cả giá trị tại hai đầu mút.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -151,7 +151,7 @@ Hàm xác định trên $\mathbb{R}$, có $f'(x) = 2x$ khi $\lvert x\rvert > 1$ 
 | $\lvert x\rvert$ | không tồn tại | không tồn tại | $-$ | $+$ | Cực tiểu |
 | $x^{2/3}$ | không tồn tại | không tồn tại | $-$ | $+$ | Cực tiểu |
 
-Hãy tự trả lời 3 câu hỏi sau từ bảng trên:
+Xét 3 câu hỏi sau từ bảng trên:
 1. Tại sao ba hàm $x^4, -x^4, x^3$ có cùng $f'(0) = 0$ và $f''(0) = 0$ nhưng kết cục hoàn toàn khác nhau?
 2. Trong bảng trên, những hàm nào mà dấu hiệu bậc hai (Định lý 2) *không* dùng được?
 3. Liệu một hàm có thể đạt cực tiểu tại $x = 0$ mà $f$ không khả vi tại $0$, thậm chí không liên tục tại $0$ không?
@@ -161,7 +161,7 @@ Hãy tự trả lời 3 câu hỏi sau từ bảng trên:
 
 1. Vì $f''(0) = 0$ chỉ nói rằng độ cong bậc 2 triệt tiêu, còn hình dáng thực sự quanh $0$ phụ thuộc vào bậc cao hơn ($x^4$ là bậc chẵn hướng lên, $-x^4$ bậc chẵn hướng xuống, $x^3$ bậc lẻ đổi hướng cong).
 2. Định lý 2 chỉ kết luận được cho $x^2$ ($f''(0)=2>0$). Cả 5 hàm còn lại đều rơi vào trường hợp $f''(0)=0$ hoặc $f'(0)$ không tồn tại, buộc phải dùng Định lý 1 (xét đổi dấu $f'$).
-3. Có! Ví dụ $\lvert x\rvert$ không khả vi tại $0$ vẫn đạt cực tiểu; hoặc hàm gián đoạn $f(x) = x^2$ với $x \ne 0$ và $f(0) = -1$ vẫn đạt cực tiểu địa phương tại $0$ (tuy nhiên Định lý 1 đòi hỏi $f$ liên tục tại $c$).
+3. Có. Ví dụ $\lvert x\rvert$ không khả vi tại $0$ vẫn đạt cực tiểu; hoặc hàm gián đoạn $f(x) = x^2$ với $x \ne 0$ và $f(0) = -1$ vẫn đạt cực tiểu địa phương tại $0$ (tuy nhiên Định lý 1 đòi hỏi $f$ liên tục tại $c$).
 
 </details>
 </div>
@@ -200,8 +200,6 @@ Một ứng dụng kinh điển trong Demidovich (Chương 3, §1, bài 857–86
 </div>
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng, tiếp nối bởi phần tuyển chọn Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

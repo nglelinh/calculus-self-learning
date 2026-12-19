@@ -34,10 +34,10 @@ Hãy quan sát $5$ giá trị đầu tiên của dãy:
 | $a_n$ | $1.000000$ | $1.500000$ | $1.416667$ | $1.414216$ | $1.414214$ |
 | Sai số $\lvert a_n - \sqrt{2}\rvert$ | $4.14 \cdot 10^{-1}$ | $8.58 \cdot 10^{-2}$ | $2.45 \cdot 10^{-3}$ | $2.12 \cdot 10^{-6}$ | $1.59 \cdot 10^{-12}$ |
 
-Chỉ sau $4$ bước lặp, sai số đã nhỏ hơn $10^{-11}$! Không chỉ thuật toán tìm căn, mà phương pháp Newton (bài 03_05), thuật toán gradient descent trong học máy, hay số tiền lãi kép theo từng kỳ đều sinh ra một **dãy số** $a_1, a_2, a_3, \dots$
+Chỉ sau $4$ bước lặp, sai số đã nhỏ hơn $10^{-11}$. Không chỉ thuật toán tìm căn, mà phương pháp Newton (bài 03_05), thuật toán gradient descent trong học máy, hay số tiền lãi kép theo từng kỳ đều sinh ra một **dãy số** $a_1, a_2, a_3, \dots$
 
-Hai câu hỏi tự nhiên lập tức nảy sinh:
-1. Làm sao **chứng minh chắc chắn** dãy thực sự tiến tới một giá trị cố định $L$ (chứ không bất ngờ trôi dạt hay dao động khi $n$ cực lớn)?
+Hai vấn đề đặt ra là:
+1. Làm sao **chứng minh chắc chắn** dãy thực sự tiến tới một giá trị cố định $L$ (thay vì trôi dạt hoặc dao động khi $n$ đủ lớn)?
 2. Nếu ta chỉ biết quy luật truy hồi $a_{n+1} = g(a_n)$ mà chưa biết trước giới hạn $L$, làm thế nào biết được giới hạn có tồn tại hay không?
 
 Và sang các bài sau, ngay cả khái niệm tổng vô hạn (chuỗi số) cũng được định nghĩa thông qua giới hạn của dãy các tổng riêng.
@@ -47,7 +47,7 @@ Và sang các bài sau, ngay cả khái niệm tổng vô hạn (chuỗi số) c
 ![Dãy đơn điệu tăng và bị chặn trên hội tụ về L]({{ site.baseurl }}/img/chapter07/07_01_monotone_bounded_seq.svg)
 *Dãy số tăng $a_n$ bị chặn trên bởi $L = \sup\{a_n\}$ buộc phải tiến vào mọi dải $\varepsilon$ quanh $L$.*
 
-Hãy hình dung các số hạng $a_1, a_2, a_3, \dots$ là các điểm nhảy trên trục số thực, còn $L$ là điểm đích.
+Ta biểu diễn các số hạng $a_1, a_2, a_3, \dots$ như các điểm trên trục số thực, còn $L$ là điểm giới hạn.
 
 Nói $a_n \to L$ **không** có nghĩa là $a_n$ phải chạm tới $L$, cũng **không** có nghĩa là mọi số hạng đều gần $L$. Ý tưởng chính xác là một cuộc chơi giữa hai người:
 - **Người thách thức** chọn một "ống dung sai" hẹp tùy ý quanh $L$ có bán kính $\varepsilon > 0$, tức khoảng $(L - \varepsilon, L + \varepsilon)$.
@@ -77,7 +77,7 @@ Ngược lại, dãy $a_n = (-1)^n$ nhảy qua lại giữa $-1$ và $1$ mãi m�
 | $b_n$ | $2.0000$ | $2.2500$ | $2.4883$ | $2.5937$ | $2.7048$ | $2.7169$ |
 | $c_n$ | $0.0000$ | $1.5000$ | $-0.8000$ | $1.1000$ | $1.0100$ | $1.0010$ |
 
-Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
+Câu hỏi phân tích từ bảng trên:
 1. Dãy $a_n$ tiến về giá trị nào? Từ chỉ số $n$ nào trở đi thì $\lvert a_n - 0.5\rvert < 0.01$?
 2. Dãy $b_n$ tăng hay giảm? Nó có tăng mãi ra $\infty$ không?
 3. Với $c_n$, ở $n=100$ và $n=1000$ đều gần $1$, vậy $c_n$ có hội tụ về $1$ không?
@@ -88,8 +88,8 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 
 1. $a_n \to 0.5$. Vì $\left\lvert \dfrac{n+1}{2n-1} - \dfrac{1}{2}\right\rvert = \dfrac{3}{2(2n-1)} < 0.01 \iff 2n-1 > 150 \iff n \ge 76$.
 2. $b_n$ tăng ngặt nhưng bị chặn trên (luôn nhỏ hơn $3$), tiến về hằng số $e \approx 2.71828$.
-3. **Không!** Vì $100$ và $1000$ đều là số chẵn nên $c_{100}, c_{1000}$ gần $1$, nhưng với $n = 1001$ (lẻ) thì $c_{1001} \approx -0.999$. Dãy tiếp tục dao động giữa $-1$ và $1$ nên phân kỳ.
-4. **Không cần!** Chỉ cần biết $b_n$ tăng và bị chặn trên là đủ khẳng định dãy hội tụ (Định lý 2 bên dưới).
+3. **Không.** Vì $100$ và $1000$ đều là số chẵn nên $c_{100}, c_{1000}$ gần $1$, nhưng với $n = 1001$ (lẻ) thì $c_{1001} \approx -0.999$. Dãy tiếp tục dao động giữa $-1$ và $1$ nên phân kỳ.
+4. **Không cần.** Chỉ cần biết $b_n$ tăng và bị chặn trên là đủ khẳng định dãy hội tụ (Định lý 2 bên dưới).
 
 </details>
 </div>
@@ -138,8 +138,8 @@ tức là $\lvert a_n-L\rvert<\varepsilon$. Vậy $a_n \to L$.
 </div>
 
 **Điểm cần lưu ý ("Tại sao lại thế?"):**
-1. **Vai trò của tiên đề đầy đủ $\mathbb{R}$:** Nếu ta chỉ sống trong tập số hữu tỷ $\mathbb{Q}$, dãy xấp xỉ $\sqrt{2}$ ở mục 1 vẫn tăng/giảm và bị chặn, nhưng lại *không* có giới hạn trong $\mathbb{Q}$! Định lý 2 đúng chính xác là nhờ tập số thực $\mathbb{R}$ "không có lỗ hổng".
-2. **Chiến lược cho dãy truy hồi $a_{n+1} = g(a_n)$:** Nếu $g$ liên tục và ta biết $a_n \to L$, thì lấy giới hạn hai vế ta được $L = g(L)$ (giới hạn là **điểm bất động** của $g$). Định lý 2 cho ta phép chứng minh $L$ *tồn tại* mà không cần đoán trước $L$.
+1. **Vai trò của tiên đề đầy đủ $\mathbb{R}$:** Nếu chỉ xét trong tập số hữu tỷ $\mathbb{Q}$, dãy xấp xỉ $\sqrt{2}$ ở mục 1 vẫn tăng/giảm và bị chặn, nhưng không có giới hạn thuộc $\mathbb{Q}$. Định lý 2 đúng nhờ tính đầy đủ của tập số thực $\mathbb{R}$.
+2. **Phương pháp cho dãy truy hồi $a_{n+1} = g(a_n)$:** Nếu $g$ liên tục và ta biết $a_n \to L$, thì lấy giới hạn hai vế ta được $L = g(L)$ (giới hạn là **điểm bất động** của $g$). Định lý 2 cho ta phép chứng minh $L$ *tồn tại* mà không cần đoán trước $L$.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Căn lồng nhau).** Xét $a_1=\sqrt{2}$, $a_{n+1}=\sqrt{2+a_n}$, tức là dãy $\sqrt{2},\ \sqrt{2+\sqrt{2}},\ \sqrt{2+\sqrt{2+\sqrt{2}}},\dots$
@@ -151,7 +151,7 @@ Theo Định lý 2, dãy hội tụ về một giới hạn $L > 0$. Lấy giớ
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**Cảnh báo: Phải chứng minh hội tụ trước khi giải $L = g(L)$!** Với dãy $a_{n+1}=2a_n$, $a_1=1$, nếu vội vàng giải phương trình điểm bất động $L=2L$ ta sẽ ra $L=0$, nhưng thực tế dãy là $1,2,4,8,\dots \to \infty$. Phương trình $L = g(L)$ chỉ cho giá trị của giới hạn **với điều kiện giới hạn đó tồn tại**.
+**Lưu ý: Phải chứng minh hội tụ trước khi giải $L = g(L)$.** Với dãy $a_{n+1}=2a_n$, $a_1=1$, nếu vội vàng giải phương trình điểm bất động $L=2L$ ta sẽ ra $L=0$, nhưng thực tế dãy là $1,2,4,8,\dots \to \infty$. Phương trình $L = g(L)$ chỉ cho giá trị của giới hạn **với điều kiện giới hạn đó tồn tại**.
 </div>
 
 ## 6. Ứng dụng
@@ -171,11 +171,9 @@ Theo Định lý 2, dãy hội tụ về một giới hạn $L > 0$. Lấy giớ
 
   $$0 < \eta < \frac{2}{a}.$$
 
-  Chẳng hạn với $a=2$, nếu chọn $\eta = 0.5$ thì $r = 0$ (tới đích ngay sau $1$ bước); nếu chọn $\eta = 0.9$ thì $x_n = (-0.8)^n x_0$ (dao động tắt dần về $0$); nhưng nếu chọn $\eta = 1.1 > \tfrac{2}{2}=1$ thì $x_n = (-1.2)^n x_0$ (dao động và nổ tung ra vô cùng!). Đây là lý do toán học khiến "tốc độ học quá lớn" làm hàm mất mát phân kỳ khi huấn luyện mạng nơ-ron.
+  Chẳng hạn với $a=2$, nếu chọn $\eta = 0.5$ thì $r = 0$ (tới đích ngay sau $1$ bước); nếu chọn $\eta = 0.9$ thì $x_n = (-0.8)^n x_0$ (dao động tắt dần về $0$); nhưng nếu chọn $\eta = 1.1 > \tfrac{2}{2}=1$ thì $x_n = (-1.2)^n x_0$ (dao động và phân kỳ ra vô cùng). Đây là lý do toán học khiến "tốc độ học quá lớn" làm hàm mất mát phân kỳ khi huấn luyện mạng nơ-ron.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm phần bài tập bổ sung theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

@@ -28,7 +28,7 @@ excerpt: "Mặt có hướng, thông lượng của trường vector qua mặt, 
 - Nếu dòng nước chảy **song song** với tấm lưới, lượng nước xuyên qua bằng $0$.
 - Chỉ thành phần vận tốc **vuông góc** với mặt lưới ($F\cdot n$) mới thực sự đưa nước xuyên qua lưới, và ta phải thống nhất chiều nào là "chảy ra" (dương) và chiều nào là "chảy vào" (âm).
 
-**Câu hỏi:** Đại lượng này gọi là **thông lượng (flux)**. Làm thế nào tính thông lượng qua một mặt cong tổng quát, và có những bề mặt kỳ lạ nào mà ta thậm chí *không thể* chọn được "mặt trong – mặt ngoài" để tính thông lượng?
+**Câu hỏi:** Đại lượng này gọi là **thông lượng (flux)**. Làm thế nào tính thông lượng qua một mặt cong tổng quát, và có những bề mặt nào mà ta không thể xác định được "mặt trong – mặt ngoài" để tính thông lượng?
 
 ## 2. Trực giác hình học: Mặt định hướng được và Dải Möbius
 
@@ -37,7 +37,7 @@ excerpt: "Mặt có hướng, thông lượng của trường vector qua mặt, 
 
 Muốn nói dòng chảy đi "xuyên qua" mặt $S$ theo chiều nào, trên toàn mặt $S$ ta phải chọn được một trường vector pháp tuyến đơn vị $n$ biến thiên liên tục (gọi là chọn **hướng** cho mặt). Với mặt kín bao quanh một khối (như mặt cầu), quy ước chuẩn là **pháp tuyến hướng ra ngoài**.
 
-Nhưng hãy thử làm thí nghiệm với một **dải Möbius** (cắt một băng giấy dài, xoắn nửa vòng $180^\circ$ rồi dán hai đầu lại): đặt một mũi tên pháp tuyến vuông góc với mặt giấy tại điểm xuất phát và trượt nó đi một vòng quanh dải. Khi quay về đúng chỗ cũ, mũi tên lại chỉ **ngược chiều** với chính nó! Dải Möbius chỉ có một mặt duy nhất — nó **không định hướng được**, nên không thể định nghĩa thông lượng qua dải Möbius.
+Xét **dải Möbius** (tạo thành bằng cách xoắn một băng chữ nhật nửa vòng $180^\circ$ rồi dán hai đầu lại): đặt một vector pháp tuyến vuông góc với mặt dải tại điểm xuất phát và dịch chuyển liên tục dọc theo một vòng quanh dải. Khi quay về vị trí ban đầu, vector pháp tuyến chỉ **ngược chiều** với chính nó. Dải Möbius chỉ có một phía duy nhất — nó **không định hướng được**, nên không thể định nghĩa thông lượng qua dải Möbius.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Mặt có hướng & Thông lượng).** Mặt $S$ **định hướng được** nếu tồn tại trường pháp tuyến đơn vị $n$ biến thiên liên tục trên toàn $S$.
@@ -66,7 +66,7 @@ $$\iint_S F\cdot dS = \iint_D \big(-P g_x - Q g_y + R\big)\,dA.$$
 ## 3. Tính toán Thông lượng qua các mặt điển hình
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1 (Mặt cầu).** Tính thông lượng của $F=(x,y,z)$ ra khỏi mặt cầu bán kính $R$ (hướng ra ngoài). Trên mặt cầu, $n=r/R$, nên $F\cdot n = \frac{r\cdot r}{R} = R$ không đổi! Vậy thông lượng là $R\cdot 4\pi R^2 = 4\pi R^3$.
+**Ví dụ 1 (Mặt cầu).** Tính thông lượng của $F=(x,y,z)$ ra khỏi mặt cầu bán kính $R$ (hướng ra ngoài). Trên mặt cầu, $n=r/R$, nên $F\cdot n = \frac{r\cdot r}{R} = R$ không đổi. Vậy thông lượng là $R\cdot 4\pi R^2 = 4\pi R^3$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -74,7 +74,7 @@ $$\iint_S F\cdot dS = \iint_D \big(-P g_x - Q g_y + R\big)\,dA.$$
 
 $$\int_0^{2\pi}\int_0^{\pi/2}\cos\varphi\cdot R^2\sin\varphi\,d\varphi\,d\theta = \pi R^2.$$
 
-Mái vòm nhận được lượng mưa **đúng bằng cái đĩa bóng** của nó dưới mặt đất!
+Lượng mưa đi qua mái vòm **bằng đúng lượng mưa đi qua hình chiếu phẳng** (đĩa tròn đáy) của nó.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -91,7 +91,7 @@ $$\iint_D\big(2xy+2xy+1-x^2-y^2\big)\,dA = 0 + \int_0^{2\pi}\int_0^1 (1-r^2)\,r\
 
 $$\iint_{S_R} E\cdot n\,dS = \frac{q}{4\pi\varepsilon_0 R^2}\cdot 4\pi R^2 = \frac{q}{\varepsilon_0}.$$
 
-Kết quả $q/\varepsilon_0$ **hoàn toàn không phụ thuộc bán kính $R$**: số đường sức đi ra là bảo toàn! Bài 15_05 sẽ chứng minh điều này đúng cho *mọi* mặt kín hình dáng bất kỳ bao quanh điện tích (Định luật Gauss).
+Kết quả $q/\varepsilon_0$ **không phụ thuộc vào bán kính $R$**: tổng thông lượng đi ra được bảo toàn. Bài 15_05 sẽ chứng minh điều này đúng cho *mọi* mặt kín hình dáng bất kỳ bao quanh điện tích (Định luật Gauss).
 
 **Truyền nhiệt:** Theo định luật Fourier, mật độ dòng nhiệt là $q=-k\nabla T$. Thông lượng $\iint_S q\cdot n\,dS$ qua thành nồi chính là công suất nhiệt (tính bằng Watt) đang thất thoát ra môi trường.
 
@@ -135,7 +135,7 @@ Kết quả $q/\varepsilon_0$ **hoàn toàn không phụ thuộc bán kính $R$*
 <summary>Gợi ý Tầng 3</summary>
 
 5. Trên mặt cầu bán kính $R$, $F\cdot n=1/R^2$ và $dS=R^2\,d\Omega \implies \iint F\cdot n\,dS=\iint d\Omega$.
-6. Tại $v=0$: $r_u=(-\sin u,\cos u,0)$, $r_v=\tfrac12(\cos\tfrac u2\cos u,\cos\tfrac u2\sin u,\sin\tfrac u2)$. Ở $u=0$: $r_v=(\tfrac12,0,0)$; ở $u=2\pi$: $r_v=(-\tfrac12,0,0)$ trong khi $r_u=(0,1,0)$ giữ nguyên, nên $r_u\times r_v$ đổi dấu!
+6. Tại $v=0$: $r_u=(-\sin u,\cos u,0)$, $r_v=\tfrac12(\cos\tfrac u2\cos u,\cos\tfrac u2\sin u,\sin\tfrac u2)$. Ở $u=0$: $r_v=(\tfrac12,0,0)$; ở $u=2\pi$: $r_v=(-\tfrac12,0,0)$ trong khi $r_u=(0,1,0)$ giữ nguyên, nên $r_u\times r_v$ đổi dấu.
 {: start="5"}
 
 </details>

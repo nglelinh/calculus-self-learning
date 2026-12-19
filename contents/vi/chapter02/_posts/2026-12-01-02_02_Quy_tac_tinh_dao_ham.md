@@ -23,7 +23,7 @@ excerpt: "Quy tắc tổng, tích, thương và hàm hợp; đạo hàm của x^
 
 ## 1. Bài toán mở đầu: Tại sao không thể dùng mãi định nghĩa?
 
-Ở bài trước, chỉ để tính đạo hàm của $\sqrt{x}$ hay $\dfrac{1}{x}$ từ định nghĩa $\lim_{h\to 0}\dfrac{f(x+h)-f(x)}{h}$, ta đã phải nhân liên hợp hoặc quy đồng khá vất vả. Hãy thử tưởng tượng bạn cần tính đạo hàm của hàm hợp phức tạp hơn, chẳng hạn hàm mật độ kết hợp dao động:
+Ở bài trước, chỉ để tính đạo hàm của $\sqrt{x}$ hay $\dfrac{1}{x}$ từ định nghĩa $\lim_{h\to 0}\dfrac{f(x+h)-f(x)}{h}$, ta đã phải nhân liên hợp hoặc quy đồng khá vất vả. Xét bài toán tính đạo hàm của một hàm hợp phức tạp hơn, chẳng hạn hàm mật độ kết hợp dao động:
 
 $$f(x) = e^{-x^2/2}\sin(3x),$$
 
@@ -40,14 +40,14 @@ Giải pháp của giải tích là chiến lược **"chia để trị"**:
 ![Quy tắc dây chuyền như hai tầng khuếch đại tốc độ]({{ site.baseurl }}/img/chapter02/02_02_chain_rule_gears.svg)
 *Quy tắc dây chuyền: thay đổi nhỏ $\Delta x$ được khuếch đại qua hai tầng liên tiếp với hệ số $g'(x)$ rồi $f'(u)$.*
 
-Trước khi viết công thức, hãy hình dung bản chất của hai quy tắc dễ gây nhầm lẫn nhất:
+Trước khi phát biểu công thức, xét cơ sở trực giác của hai quy tắc dễ gây nhầm lẫn nhất:
 
 1. **Quy tắc tích — Diện tích hình chữ nhật nở ra:** Xét hình chữ nhật có hai cạnh thay đổi theo thời gian là $f(x)$ và $g(x)$, diện tích $S = f(x)g(x)$. Khi $x$ tăng một lượng nhỏ $dx$, cạnh $f$ tăng $df$ và cạnh $g$ tăng $dg$. Diện tích tăng thêm gồm ba mảnh:
    - một dải dọc có diện tích $g\,df$,
    - một dải ngang có diện tích $f\,dg$,
    - một ô vuông nhỏ ở góc có diện tích $df\,dg$ (vô cùng bé bậc hai, biến mất khi chia cho $dx$ và lấy giới hạn).
    Vì vậy tốc độ thay đổi diện tích không phải là $f'g'$, mà là $f'g + fg'$.
-2. **Quy tắc hàm hợp — Bánh răng truyền động:** Giả sử bánh răng $x$ quay làm bánh răng trung gian $u = g(x)$ quay nhanh gấp $2$ lần ($\frac{du}{dx} = 2$), và bánh răng $u$ lại làm bánh răng cuối $y = f(u)$ quay nhanh gấp $3$ lần ($\frac{dy}{du} = 3$). Khi đó $y$ quay nhanh gấp $3 \times 2 = 6$ lần so với $x$: tốc độ thay đổi **nhân** với nhau!
+2. **Quy tắc hàm hợp — Bánh răng truyền động:** Giả sử bánh răng $x$ quay làm bánh răng trung gian $u = g(x)$ quay nhanh gấp $2$ lần ($\frac{du}{dx} = 2$), và bánh răng $u$ lại làm bánh răng cuối $y = f(u)$ quay nhanh gấp $3$ lần ($\frac{dy}{du} = 3$). Khi đó $y$ quay nhanh gấp $3 \times 2 = 6$ lần so với $x$: tốc độ thay đổi **nhân** với nhau.
 3. **Đạo hàm của $\sin t$ — Điểm quay trên đường tròn đơn vị:** Một điểm chuyển động tròn đều với tọa độ $(\cos t, \sin t)$ ở vận tốc góc $1\text{ rad/s}$. Vector vận tốc luôn tiếp xúc với đường tròn và có độ lớn $1$; hình chiếu đứng của nó đúng bằng $\cos t$, nên $(\sin t)' = \cos t$.
 
 {% include reel.html src="why-sin-prime-is-cos.mp4" caption="Vì sao đạo hàm của sin là cos: vận tốc của điểm chuyển động tròn đều, phần dọc của vận tốc là cos t; vì sao sin t / t → 1 (và vì sao phải dùng radian), gia tốc cho (sin t)'' = −sin t, dịch pha π/2 với 4 lần đạo hàm quay về sin, và điểm chạy nhanh gấp đôi cho (sin 2t)' = 2 cos 2t (video không lời, khoảng 3 phút 11 giây)." %}
@@ -65,10 +65,10 @@ Bây giờ xét hàm tích $P(x) = f(x)g(x) = x^5$ và hàm hợp $C(x) = g(f(x)
 
 | Hàm cần xét | Công thức rút gọn | Đạo hàm thật tại $x = 2$ | Thử đoán ngây thơ |
 |---|---|---|---|
-| $P(x) = f(x)g(x)$ | $x^5$ | $5\cdot 2^4 = 80$ | $f'(2)g'(2) = 4\cdot 12 = 48$ (Sai!) |
-| $C(x) = g(f(x))$ | $x^6$ | $6\cdot 2^5 = 192$ | $g'(2) = 12$ hoặc $g'(f(2)) = 3\cdot 4^2 = 48$ (Sai!) |
+| $P(x) = f(x)g(x)$ | $x^5$ | $5\cdot 2^4 = 80$ | $f'(2)g'(2) = 4\cdot 12 = 48$ (Sai) |
+| $C(x) = g(f(x))$ | $x^6$ | $6\cdot 2^5 = 192$ | $g'(2) = 12$ hoặc $g'(f(2)) = 3\cdot 4^2 = 48$ (Sai) |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Xét $3$ câu hỏi sau:
 1. Với $P(2)$, hãy tính thử $f'(2)g(2) + f(2)g'(2)$ và so sánh với $80$.
 2. Với $C(2)$, hãy lấy $g'(f(2)) \cdot f'(2)$ và so sánh với $192$.
 3. Vì sao $g'(f(2))$ chưa đủ mà phải nhân thêm $f'(2)$?
@@ -76,8 +76,8 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. $f'(2)g(2) + f(2)g'(2) = 4\cdot 8 + 4\cdot 12 = 32 + 48 = 80$ — khớp hoàn toàn!
-2. $g'(f(2))\cdot f'(2) = 48 \cdot 4 = 192$ — khớp hoàn toàn!
+1. $f'(2)g(2) + f(2)g'(2) = 4\cdot 8 + 4\cdot 12 = 32 + 48 = 80$, trùng khớp với giá trị đạo hàm.
+2. $g'(f(2))\cdot f'(2) = 48 \cdot 4 = 192$, trùng khớp với giá trị đạo hàm.
 3. Vì $g'$ đo độ nhạy của $g$ theo biến $u = f(x)$, chưa tính đến việc bản thân $u$ cũng đang thay đổi với tốc độ $f'(x)$ khi $x$ nhúc nhích.
 
 </details>
@@ -184,11 +184,9 @@ Trong học máy, hàm kích hoạt logistic sigmoid $\sigma(x) = (1 + e^{-x})^{
 
 $$\sigma'(x) = \frac{e^{-x}}{(1 + e^{-x})^2} = \frac{1}{1 + e^{-x}}\cdot\frac{e^{-x}}{1 + e^{-x}} = \sigma(x)\big(1 - \sigma(x)\big).$$
 
-Tại $x = 0$: $\sigma(0) = \tfrac{1}{2}$ và $\sigma'(0) = \tfrac{1}{4}$. Một nơ-ron đơn giản $y = \sigma(wx + b)$ có đạo hàm theo trọng số là $\dfrac{\partial y}{\partial w} = \sigma'(wx + b)\cdot x$ — đúng là quy tắc hàm hợp! Một mạng nơ-ron sâu là hàm hợp của hàng chục lớp lồng nhau, và **lan truyền ngược (backpropagation)** chính là việc áp dụng quy tắc hàm hợp có hệ thống từ lớp đầu ra ngược về lớp đầu vào, lưu lại các tích trung gian để tránh tính lặp.
+Tại $x = 0$: $\sigma(0) = \tfrac{1}{2}$ và $\sigma'(0) = \tfrac{1}{4}$. Một nơ-ron đơn giản $y = \sigma(wx + b)$ có đạo hàm theo trọng số là $\dfrac{\partial y}{\partial w} = \sigma'(wx + b)\cdot x$, đây chính là quy tắc hàm hợp. Một mạng nơ-ron sâu là hàm hợp của hàng chục lớp lồng nhau, và **lan truyền ngược (backpropagation)** chính là việc áp dụng quy tắc hàm hợp có hệ thống từ lớp đầu ra ngược về lớp đầu vào, lưu lại các tích trung gian để tránh tính lặp.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm các bài tập tổng hợp phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

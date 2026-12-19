@@ -27,7 +27,7 @@ Cho hàm $f(x, y) = x^3 y^2 + e^{xy}$. Hãy thử tính:
 1. Lấy đạo hàm theo $x$ trước rồi theo $y$: $f_x = 3x^2 y^2 + y e^{xy} \implies f_{xy} = 6x^2 y + e^{xy} + xy e^{xy}$.
 2. Lấy đạo hàm theo $y$ trước rồi theo $x$: $f_y = 2x^3 y + x e^{xy} \implies f_{yx} = 6x^2 y + e^{xy} + xy e^{xy}$.
 
-**Câu hỏi:** Hai kết quả trùng khớp hoàn toàn! Phải chăng với mọi hàm số $f(x, y)$, thứ tự lấy đạo hàm hỗn hợp luôn đổi chỗ được cho nhau, hay có trường hợp ngoại lệ? Và tại sao các đạo hàm cấp hai lại tạo thành ngôn ngữ của cả vật lý cổ điển lẫn học máy?
+**Câu hỏi:** Hai kết quả trùng khớp với nhau. Liệu với mọi hàm số $f(x, y)$, thứ tự lấy đạo hàm hỗn hợp luôn đổi chỗ được cho nhau, hay có trường hợp ngoại lệ? Và các đạo hàm cấp hai đóng vai trò gì trong vật lý cổ điển và học máy?
 
 ## 2. Trực giác và Khám phá: Sai phân kép trên hình vuông nhỏ
 
@@ -51,7 +51,7 @@ $$\Delta(h) = f(a+h,b+h) - f(a+h,b) - f(a,b+h) + f(a,b).$$
 - Nhóm theo hàng ngang trước rồi trừ theo chiều dọc $\implies$ ta đo được sự thay đổi theo $y$ của $f_x$, tức $h^2 f_{xy}$.
 - Nhóm theo cột dọc trước rồi trừ theo chiều ngang $\implies$ ta đo được sự thay đổi theo $x$ của $f_y$, tức $h^2 f_{yx}$.
 
-Vì $\Delta(h)$ là **cùng một đại lượng** trên hình vuông đó, nếu $f_{xy}$ và $f_{yx}$ biến thiên liên tục quanh $(a, b)$, chúng buộc phải bằng nhau!
+Vì $\Delta(h)$ là **cùng một đại lượng** trên hình vuông đó, nếu $f_{xy}$ và $f_{yx}$ biến thiên liên tục quanh $(a, b)$, chúng phải bằng nhau.
 
 ### Video ngắn: Đạo hàm riêng cấp cao và định lý Schwarz
 
@@ -79,7 +79,7 @@ Suy ra $f_{xy}(a+\theta_1h,b+\theta_2h)=f_{yx}(a+\theta_3h,b+\theta_4h)$. Cho $h
 - Với $y$ cố định, $f_x(0,y)=\lim_{h\to 0}\tfrac{f(h,y)}{h}=\lim_{h\to 0}\tfrac{y(h^2-y^2)}{h^2+y^2}=-y \implies f_{xy}(0,0)=-1$.
 - Tương tự $f_y(x,0)=x \implies f_{yx}(0,0)=1$.
 
-Hai đạo hàm hỗn hợp khác nhau! Định lý Schwarz không áp dụng được vì $f_{xy}$ bị gián đoạn tại gốc.
+Hai đạo hàm hỗn hợp khác nhau. Định lý Schwarz không áp dụng được vì $f_{xy}$ bị gián đoạn tại gốc.
 </div>
 
 ## 4. Các phương trình đạo hàm riêng cổ điển

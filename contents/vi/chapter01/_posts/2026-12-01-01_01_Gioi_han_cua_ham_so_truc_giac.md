@@ -24,7 +24,7 @@ excerpt: "Ước lượng giới hạn bằng bảng số và đồ thị; giớ
 
 ## 1. Bài toán mở đầu: Tại sao cần khái niệm giới hạn?
 
-Hãy bắt đầu bằng một tình huống vật lý quen thuộc. Một viên bi rơi tự do đi được quãng đường $s(t) = 4{,}9t^2$ mét sau $t$ giây. Ta muốn biết **vận tốc tức thời** của viên bi tại đúng thời điểm $t = 2\text{ s}$.
+Xét một bài toán vật lý quen thuộc. Một viên bi rơi tự do đi được quãng đường $s(t) = 4{,}9t^2$ mét sau $t$ giây. Ta muốn biết **vận tốc tức thời** của viên bi tại đúng thời điểm $t = 2\text{ s}$.
 
 Nếu tính theo công thức vận tốc trung bình từ $t = 2$ đến $t = 2 + h$, ta thu được:
 
@@ -54,11 +54,11 @@ Trong khoa học và kỹ thuật, ta liên tục gặp những câu hỏi mà p
 ![Giới hạn tại lỗ thủng trên đồ thị]({{ site.baseurl }}/img/chapter01/01_01_limit_hole.svg)
 *Hàm $f(x) = \frac{x^2-1}{x-1}$ không xác định tại $x = 1$ (lỗ thủng tại $(1, 2)$), nhưng tiến về giới hạn $L = 2$ từ cả hai phía.*
 
-Trước khi viết ký hiệu toán học, hãy hình dung đồ thị của hàm số $y = f(x)$ như một con đường trên mặt phẳng tọa độ.
+Có thể xem đồ thị của hàm số $y = f(x)$ như một đường cong trên mặt phẳng tọa độ.
 
-Giả sử bạn đang đi bộ dọc theo đồ thị từ cả bên trái ($x < a$) lẫn bên phải ($x > a$) hướng về hoành độ $x = a$. Giới hạn $\lim_{x\to a} f(x) = L$ trả lời đúng một câu hỏi: **"Khi bước gần sát $x = a$, độ cao $y$ của bạn đang nhắm tới mức nào?"**
+Khi điểm $(x, f(x))$ di chuyển dọc theo đồ thị từ cả bên trái ($x < a$) lẫn bên phải ($x > a$) hướng về hoành độ $x = a$, giới hạn $\lim_{x\to a} f(x) = L$ mô tả việc tung độ $f(x)$ tiến sát về giá trị $L$.
 
-Điều thú vị nhất của trực giác này là: **câu trả lời không phụ thuộc vào việc tại đúng $x = a$ mặt đường có bị khoét một lỗ thủng, hay bị nhấc bổng lên một độ cao khác hay không.** Chỉ cần những điểm ngay sát hai bên $a$ đều hội tụ về cùng một độ cao $L$, thì giới hạn vẫn là $L$.
+Đặc điểm quan trọng của khái niệm này là **giá trị giới hạn không phụ thuộc vào việc hàm số có xác định tại $x = a$ hay không, hoặc $f(a)$ nhận giá trị nào**. Chỉ cần các điểm ngay sát hai bên $a$ đều cho giá trị $f(x)$ hội tụ về cùng một mức $L$, thì giới hạn vẫn là $L$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Giới hạn, dạng trực giác).** Cho $f$ xác định ở gần $a$ (có thể trừ chính điểm $a$). Ta viết
@@ -92,7 +92,7 @@ Giới hạn bằng $2$. Lý do hình học: với mọi $x \ne 1$, $\dfrac{x^2-
 
 Ở Ví dụ 1, ta đã rút gọn thừa số $(x-1)$ ở tử và mẫu rồi thay $x = 1$ vào $x + 1$. Tại sao thao tác đó lại hợp lệ về mặt toán học khi hàm ban đầu thậm chí không xác định tại $x = 1$?
 
-Câu trả lời nằm ở định lý sau:
+Cơ sở của thao tác này là định lý sau:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Giới hạn chỉ phụ thuộc giá trị ở gần $a$).** Nếu $f(x)=g(x)$ với mọi $x\ne a$ trong một khoảng chứa $a$, và $\lim_{x\to a}g(x)=L$, thì $\lim_{x\to a}f(x)=L$.
@@ -146,9 +146,9 @@ Bài 01_04 sẽ chứng minh chặt chẽ $\lim_{x\to0}\dfrac{\sin x}{x} = 1$ b�
 Mọi bài toán đo tốc độ tức thời đều quy về giới hạn của tỷ số sai phân $\dfrac{s(t+h)-s(t)}{h}$ khi $h \to 0$. Như ở mục mở đầu, với $s(t) = 4{,}9t^2$, phép rút gọn $h \ne 0$ cho vận tốc tức thời tại $t = 2$ đúng bằng $19{,}6\text{ m/s}$ — mở đường trực tiếp cho khái niệm đạo hàm ở Chương 2.
 
 ### Nhóm B – Tính toán khoa học: Lỗi triệt tiêu dấu phẩy động
-Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng với số thực dấu phẩy động 64 bit trên máy tính, nếu thay trực tiếp $x = 10^{-8}$ vào công thức gốc, máy sẽ trả về $0$ thay vì $0{,}5$! Lý do là $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ vượt quá độ chính xác khoảng $10^{-16}$ của 64 bit, nên máy làm tròn $\cos(10^{-8})$ thành đúng $1$, khiến tử số $1 - \cos x = 0$.
+Ta biết (bài 01_04) $\lim_{x\to0}\dfrac{1-\cos x}{x^2}=\tfrac{1}{2}$. Nhưng với số thực dấu phẩy động 64 bit trên máy tính, nếu thay trực tiếp $x = 10^{-8}$ vào công thức gốc, máy sẽ trả về $0$ thay vì $0{,}5$. Lý do là $\cos(10^{-8}) \approx 1 - 5\cdot 10^{-17}$ vượt quá độ chính xác khoảng $10^{-16}$ của 64 bit, nên máy làm tròn $\cos(10^{-8})$ thành đúng $1$, khiến tử số $1 - \cos x = 0$.
 
-Cách khắc phục tự nhiên là biến đổi đại số trước khi tính: dùng $1-\cos x=2\sin^2\tfrac{x}{2}$ thì máy tính cho kết quả chính xác $0{,}5$.
+Để khắc phục, ta biến đổi đại số trước khi tính: dùng $1-\cos x=2\sin^2\tfrac{x}{2}$ thì máy tính cho kết quả chính xác $0{,}5$.
 
 ## 6. Bài tập và mở rộng
 
@@ -204,7 +204,7 @@ Cách khắc phục tự nhiên là biến đổi đại số trước khi tính
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Kết luận $\lim_{x\to 0}\sin(1000\pi x) = 0$ tình cờ **đúng** (vì $\lvert\sin(1000\pi x)\rvert \le \lvert 1000\pi x\rvert \to 0$), nhưng **lập luận từ bảng số là sai**! Các điểm $0{,}1;\ 0{,}01;\ 0{,}001$ vô tình rơi đúng vào bội của $\pi$ nên không hề kiểm tra được giá trị giữa các đỉnh sóng (ví dụ tại $x = 0{,}0005$ hàm bằng $1$!). Với $\sin(\pi/x)$ thì chính cách thử này dẫn đến kết luận sai hoàn toàn.
+7. Kết luận $\lim_{x\to 0}\sin(1000\pi x) = 0$ tình cờ **đúng** (vì $\lvert\sin(1000\pi x)\rvert \le \lvert 1000\pi x\rvert \to 0$), nhưng **lập luận từ bảng số là sai**. Các điểm $0{,}1;\ 0{,}01;\ 0{,}001$ vô tình rơi đúng vào bội của $\pi$ nên không kiểm tra được giá trị giữa các đỉnh sóng (ví dụ tại $x = 0{,}0005$ hàm bằng $1$). Với $\sin(\pi/x)$ thì chính cách thử này dẫn đến kết luận sai hoàn toàn.
 8. Hai phía khác nhau (như $\lvert x\rvert/x$) thì giá trị hàm bị chặn nhưng nhảy bậc tại $a$; còn $\lim_{x\to a} f(x) = +\infty$ mô tả hàm tăng vượt mọi số thực dương cho trước. $+\infty$ **không** phải là một số thực; đây chỉ là ký hiệu tiện lợi cho kiểu không tồn tại giới hạn hữu hạn do tăng vô hạn.
 {: start="7"}
 
@@ -218,7 +218,7 @@ Cách khắc phục tự nhiên là biến đổi đại số trước khi tính
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Tại $x = 0$: cả hai nhánh hữu tỷ ($x$) và vô tỷ ($0$) đều ép sát về $0$, nên $\lim_{x\to 0} f(x) = 0$. Tại $x = 1$: các điểm hữu tỷ gần $1$ cho giá trị gần $1$, trong khi các điểm vô tỷ gần $1$ luôn cho giá trị $0$, nên $\lim_{x\to 1} f(x)$ không tồn tại!
+9. Tại $x = 0$: cả hai nhánh hữu tỷ ($x$) và vô tỷ ($0$) đều ép sát về $0$, nên $\lim_{x\to 0} f(x) = 0$. Tại $x = 1$: các điểm hữu tỷ gần $1$ cho giá trị gần $1$, trong khi các điểm vô tỷ gần $1$ luôn cho giá trị $0$, nên $\lim_{x\to 1} f(x)$ không tồn tại.
 {: start="9"}
 
 </details>

@@ -21,7 +21,7 @@ excerpt: "So sánh Newton–Leibniz, định lý cơ bản cho tích phân đư�
 
 </div>
 
-## 1. Bài toán mở đầu: Năm định lý trông khác nhau nhưng thực chất là một!
+## 1. Bài toán mở đầu: Năm định lý trông khác nhau nhưng thực chất là một
 
 Từ Chương 4 đến Chương 15, ta đã gặp năm định lý lớn: Newton–Leibniz, Định lý cơ bản cho tích phân đường, Green, Stokes và Gauss. Bề ngoài chúng có ký hiệu khác nhau hoàn toàn ($\int, \oint, \iint, \iiint$; $f', \nabla, \operatorname{curl}, \operatorname{div}$).
 
@@ -74,7 +74,7 @@ $$\int_{\partial\Omega}\omega = \int_\Omega d\omega.$$
 
 $$d\omega=dP\wedge dx+dQ\wedge dy=(P_y\,dy)\wedge dx+(Q_x\,dx)\wedge dy=(Q_x-P_y)\,dx\wedge dy,$$
 
-khôi phục ngay định lý Green!
+khôi phục ngay định lý Green.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -82,9 +82,9 @@ khôi phục ngay định lý Green!
 
 $$d(df)=d(f_x\,dx+f_y\,dy)=(f_{xy}-f_{yx})\,dx\wedge dy=0$$
 
-nhờ định lý Schwarz! Trong $3\text{D}$, đẳng thức $d^2 = 0$ chính là hai đồng nhất thức $\operatorname{curl}(\nabla f)=0$ và $\operatorname{div}(\operatorname{curl}F)=0$ ở bài 14_01.
+nhờ định lý Schwarz. Trong $3\text{D}$, đẳng thức $d^2 = 0$ chính là hai đồng nhất thức $\operatorname{curl}(\nabla f)=0$ và $\operatorname{div}(\operatorname{curl}F)=0$ ở bài 14_01.
 
-Về mặt hình học, đối ngẫu của $d^2=0$ là **biên của biên là rỗng ($\partial\partial\Omega=\varnothing$)**: chẳng hạn biên của quả cầu đặc là mặt cầu, và mặt cầu là mặt kín không có biên! Áp dụng Định lý 1 hai lần cho thấy sự thống nhất tuyệt đối:
+Về mặt hình học, đối ngẫu của $d^2=0$ là **biên của biên là rỗng ($\partial\partial\Omega=\varnothing$)**: chẳng hạn biên của quả cầu đặc là mặt cầu, và mặt cầu là mặt kín không có biên. Áp dụng Định lý 1 hai lần cho thấy sự thống nhất:
 
 $$\int_\Omega d(d\omega) = \int_{\partial\Omega} d\omega = \int_{\partial\partial\Omega} \omega = 0.$$
 </div>
@@ -106,7 +106,7 @@ Từ dạng vi phân trong chân không ($\rho=0, J=0$), lấy curl phương tr�
 
 $$\partial_t^2 E = \frac{1}{\mu_0\varepsilon_0}\Delta E,$$
 
-với tốc độ truyền sóng $c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \approx 3\times 10^8\text{ m/s}$ — chứng minh **ánh sáng chính là sóng điện từ**!
+với tốc độ truyền sóng $c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \approx 3\times 10^8\text{ m/s}$ — chứng minh **ánh sáng là sóng điện từ**.
 
 ## 6. Bài tập và mở rộng
 
@@ -148,7 +148,7 @@ với tốc độ truyền sóng $c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \appr
 <summary>Gợi ý Tầng 3</summary>
 
 5. $\partial(\partial[A,B,C]) = (C-B)-(C-A)+(B-A)=0$.
-6. $\operatorname{div}(\operatorname{curl}B)=0 \implies 0=\mu_0\operatorname{div}J+\mu_0\varepsilon_0\partial_t\operatorname{div}E=\mu_0(\operatorname{div}J+\partial_t\rho)$: **định luật bảo toàn điện tích** (cùng dạng phương trình liên tục ở bài 15_05). Số hạng dòng dịch của Maxwell $\mu_0\varepsilon_0\partial_t E$ là bắt buộc để phương trình này đúng khi điện tích biến thiên!
+6. $\operatorname{div}(\operatorname{curl}B)=0 \implies 0=\mu_0\operatorname{div}J+\mu_0\varepsilon_0\partial_t\operatorname{div}E=\mu_0(\operatorname{div}J+\partial_t\rho)$: **định luật bảo toàn điện tích** (cùng dạng phương trình liên tục ở bài 15_05). Số hạng dòng dịch của Maxwell $\mu_0\varepsilon_0\partial_t E$ là bắt buộc để phương trình này đúng khi điện tích biến thiên.
 {: start="5"}
 
 </details>
@@ -161,7 +161,7 @@ với tốc độ truyền sóng $c = \dfrac{1}{\sqrt{\mu_0\varepsilon_0}} \appr
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Nếu $\omega = df$ với một hàm trơn $f$ thì $\oint_C \omega = 0$ trên mọi vòng kín. Việc $\oint \omega = 2\pi \ne 0$ chứng tỏ tồn tại một "lỗ" ở gốc $(0,0)$ khiến đường tròn đơn vị không là biên của bất kỳ mặt nào nằm trọn trong miền xác định (nên không áp dụng được $\int_{\partial\Omega}\omega = \int_\Omega d\omega$!).
+7. Nếu $\omega = df$ với một hàm trơn $f$ thì $\oint_C \omega = 0$ trên mọi vòng kín. Việc $\oint \omega = 2\pi \ne 0$ chứng tỏ tồn tại một "lỗ" ở gốc $(0,0)$ khiến đường tròn đơn vị không là biên của bất kỳ mặt nào nằm trọn trong miền xác định (nên không áp dụng được $\int_{\partial\Omega}\omega = \int_\Omega d\omega$).
 {: start="7"}
 
 </details>

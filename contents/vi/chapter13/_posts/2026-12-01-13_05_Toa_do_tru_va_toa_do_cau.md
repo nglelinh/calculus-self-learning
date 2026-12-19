@@ -25,7 +25,7 @@ excerpt: "Phần tử thể tích trong toạ độ trụ và toạ độ cầu,
 
 Thả đồng thời một **bánh xe trụ đặc** và một **quả cầu đặc** có cùng khối lượng $M$ và cùng bán kính $R$ lăn không trượt từ đỉnh một mặt phẳng nghiêng xuống. Cái nào về đích trước?
 
-Trong vật lý, độ "lì" chống lại chuyển động quay được đo bằng **mômen quán tính** quanh trục quay:
+Trong vật lý, mức độ cản trở chuyển động quay được đo bằng **mômen quán tính** quanh trục quay:
 
 $$I_z = \iiint_E (x^2 + y^2)\,\rho_m\,dV.$$
 
@@ -45,7 +45,7 @@ Nhưng nếu tính $I_z$ trên quả cầu $x^2+y^2+z^2 \le R^2$ bằng tọa đ
   1. Dọc theo bán kính: $d\rho$.
   2. Dọc theo kinh tuyến (thay đổi vĩ độ $\varphi$ trên đường tròn bán kính $\rho$): $\rho\,d\varphi$.
   3. Dọc theo vĩ tuyến (thay đổi kinh độ $\theta$ trên đường tròn ngang bán kính $\rho\sin\varphi$): $\rho\sin\varphi\,d\theta$.
-  Nhân ba cạnh lại cho thể tích hình hộp cong nhỏ: $dV = \rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta$!
+  Nhân ba cạnh lại cho thể tích hình hộp cong nhỏ: $dV = \rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta$.
 
 ### Video ngắn: Tọa độ trụ và tọa độ cầu
 
@@ -84,7 +84,7 @@ $$\int_0^2\int_0^{2\pi}\int_0^1 r^2\cdot r\,dr\,d\theta\,dz=2\cdot 2\pi\cdot\tfr
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Thể tích hình cầu).** Hình cầu bán kính $R$: $\int_0^{2\pi}\int_0^\pi\int_0^R \rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta=2\pi\cdot 2\cdot\tfrac{R^3}{3}=\tfrac43\pi R^3$ — ngắn hơn nhiều so với cách tính ở bài 13_03!
+**Ví dụ 2 (Thể tích hình cầu).** Hình cầu bán kính $R$: $\int_0^{2\pi}\int_0^\pi\int_0^R \rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta=2\pi\cdot 2\cdot\tfrac{R^3}{3}=\tfrac43\pi R^3$ — ngắn gọn hơn nhiều so với cách tính ở bài 13_03.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -100,7 +100,7 @@ $$V=\int_0^{2\pi}\int_0^{\pi/4}\int_0^1\rho^2\sin\varphi\,d\rho\,d\varphi\,d\the
 - **Quả cầu đặc** (bán kính $R$, khối lượng $M$, mật độ $\tfrac{3M}{4\pi R^3}$): dùng $x^2+y^2=\rho^2\sin^2\varphi$,
   $$I_{\text{cầu}} = \frac{3M}{4\pi R^3}\int_0^R\rho^4\,d\rho\int_0^\pi\sin^3\varphi\,d\varphi\int_0^{2\pi}d\theta = \frac{3M}{4\pi R^3}\cdot\frac{R^5}{5}\cdot\frac{4}{3}\cdot 2\pi = \frac{2}{5}MR^2 = 0.4\,MR^2.$$
 
-Vì $0.4\,MR^2 < 0.5\,MR^2$, quả cầu đặc tích tụ nhiều khối lượng gần trục quay hơn bánh xe, nên ít quán tính quay hơn và **lăn xuống dốc nhanh hơn**!
+Vì $0.4\,MR^2 < 0.5\,MR^2$, quả cầu đặc tập trung nhiều khối lượng gần trục quay hơn bánh xe, nên có quán tính quay nhỏ hơn và **lăn xuống dốc nhanh hơn**.
 
 ## 6. Bài tập và mở rộng
 
@@ -134,7 +134,7 @@ Vì $0.4\,MR^2 < 0.5\,MR^2$, quả cầu đặc tích tụ nhiều khối lượ
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Tính $\iiint_{\rho\le R}\dfrac{dV}{\sqrt{x^2+y^2+z^2}}$. Giải thích vì sao tích phân suy rộng này hội tụ dù hàm dưới dấu tích phân tiến ra $\infty$ tại tâm!
+5. Tính $\iiint_{\rho\le R}\dfrac{dV}{\sqrt{x^2+y^2+z^2}}$. Giải thích vì sao tích phân suy rộng này hội tụ dù hàm dưới dấu tích phân tiến ra $\infty$ tại tâm.
 6. Chứng minh mômen quán tính của vỏ cầu mỏng bán kính $R$, khối lượng $M$ bằng $\tfrac23 MR^2$ (gợi ý: lấy đạo hàm theo $R$ của $\iiint_{\rho\le R}(x^2+y^2)\,dV$).
 {: start="5"}
 

@@ -25,7 +25,7 @@ excerpt: "Định lý Weierstrass trên tập đóng bị chặn có chứng min
 
 Một tấm kim loại hình tròn $x^2 + y^2 \le 1$ được nung nóng với phân bố nhiệt độ $T(x, y) = x^2 + 2y^2 - x$.
 
-Nếu bạn chỉ giải $\nabla T = (2x - 1, 4y) = 0$, bạn tìm được đúng **một** điểm tới hạn bên trong đĩa là $(1/2, 0)$ với nhiệt độ $T = -1/4$. Nhưng tại rìa đĩa $(-1, 0)$, nhiệt độ đã là $T = 2 > -1/4$! Rõ ràng điểm nóng nhất trên tấm kim loại **nằm trên biên** — nơi $\nabla T \ne 0$, giống như điểm cao nhất của một con đường dốc bị chặn lại bởi hàng rào ở rìa.
+Nếu chỉ giải $\nabla T = (2x - 1, 4y) = 0$, ta thu được duy nhất **một** điểm tới hạn bên trong đĩa là $(1/2, 0)$ với nhiệt độ $T = -1/4$. Tuy nhiên, tại biên $(-1, 0)$, nhiệt độ đạt $T = 2 > -1/4$. Như vậy, điểm nóng nhất trên tấm kim loại **nằm trên biên** — nơi $\nabla T \ne 0$.
 
 **Câu hỏi:** Khi nào một hàm nhiều biến chắc chắn đạt được giá trị lớn nhất và nhỏ nhất toàn cục trên miền $D$, và quy trình hệ thống nào đảm bảo ta không bỏ sót bất kỳ ứng viên nào?
 
@@ -67,7 +67,7 @@ Nếu bạn chỉ giải $\nabla T = (2x - 1, 4y) = 0$, bạn tìm được đú
   - $x=3, y\in[0,2]$: $f=9-4y\in[1,9]$.
   - $y=2, x\in[0,3]$: $f=(x-2)^2\in[0,4]$.
   - $x=0, y\in[0,2]$: $f=2y\in[0,4]$.
-- *Kết luận:* Lớn nhất $9$ tại $(3,0)$, nhỏ nhất $0$ tại $(0,0)$ và $(2,2)$ — đều nằm trên biên!
+- *Kết luận:* Lớn nhất $9$ tại $(3,0)$, nhỏ nhất $0$ tại $(0,0)$ và $(2,2)$ — các điểm này đều nằm trên biên.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -92,7 +92,7 @@ $$S(x,y)=xy+\frac{64}{y}+\frac{64}{x}, \qquad x,y>0.$$
 
 Giải $\nabla S=0$ cho $y=64/x^2, x=64/y^2 \implies x=y=4$, $z=2$, $S=48$.
 
-**Lưu ý chặt chẽ:** Miền $x,y>0$ **không đóng và không bị chặn**, nên Định lý Weierstrass không áp dụng trực tiếp! Ta phải kiểm tra hành vi ra biên và vô cực: khi $x\to 0^+$ hoặc $y\to 0^+$, số hạng $64/x$ hoặc $64/y \to +\infty$; khi $x\to\infty$ hoặc $y\to\infty$, $xy$ hoặc một trong hai số hạng kia lớn hơn mọi mức cố định (trừ khi biến kia tiến về $0$, cũng đẩy $S\to\infty$). Do đó giá trị nhỏ nhất buộc phải đạt trên một hình vuông đóng $[\varepsilon, R]^2$, tức tại điểm tới hạn duy nhất $(4,4)$.
+**Lưu ý chặt chẽ:** Miền $x,y>0$ **không đóng và không bị chặn**, nên Định lý Weierstrass không áp dụng trực tiếp. Ta cần kiểm tra hành vi ra biên và vô cực: khi $x\to 0^+$ hoặc $y\to 0^+$, số hạng $64/x$ hoặc $64/y \to +\infty$; khi $x\to\infty$ hoặc $y\to\infty$, $xy$ hoặc một trong hai số hạng kia lớn hơn mọi mức cố định (trừ khi biến kia tiến về $0$, cũng đẩy $S\to\infty$). Do đó giá trị nhỏ nhất buộc phải đạt trên một hình vuông đóng $[\varepsilon, R]^2$, tức tại điểm tới hạn duy nhất $(4,4)$.
 
 ## 5. Bài tập và mở rộng
 
@@ -147,7 +147,7 @@ Giải $\nabla S=0$ cho $y=64/x^2, x=64/y^2 \implies x=y=4$, $z=2$, $S=48$.
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Vì $\nabla f = (a, b)$ khác $0$ mọi nơi (nếu $(a,b)\ne(0,0)$), và dọc theo mỗi đoạn thẳng biên thì $f$ là hàm tuyến tính một biến nên cực trị chỉ có thể nằm tại hai đầu mút (tức các đỉnh). Đây là nguyên lý cơ bản của Quy hoạch tuyến tính!
+7. Vì $\nabla f = (a, b)$ khác $0$ mọi nơi (nếu $(a,b)\ne(0,0)$), và dọc theo mỗi đoạn thẳng biên thì $f$ là hàm tuyến tính một biến nên cực trị chỉ có thể nằm tại hai đầu mút (tức các đỉnh). Đây là nguyên lý cơ bản của Quy hoạch tuyến tính.
 {: start="7"}
 
 </details>

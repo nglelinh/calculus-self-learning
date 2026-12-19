@@ -25,9 +25,9 @@ excerpt: "Đồ thị tính toán, lan truyền xuôi và ngược, chứng minh
 
 Một mạng nơ-ron hiện đại có hàm mất mát $L(w_1, w_2, \dots, w_N)$ với $N$ có thể lên tới hàng triệu hoặc hàng tỷ tham số. Để chạy gradient descent, ở **mỗi bước** ta cần tính toàn bộ $N$ đạo hàm riêng $\dfrac{\partial L}{\partial w_1}, \dots, \dfrac{\partial L}{\partial w_N}$.
 
-Nếu tính theo kiểu thông thường (cho từng $w_i$ nhích một lượng nhỏ $\varepsilon$, hoặc chạy quy tắc chuỗi theo chiều xuôi cho từng $w_i$), ta phải chạy qua mạng tới **$N$ lần** cho một bước cập nhật!
+Nếu tính theo kiểu thông thường (cho từng $w_i$ nhích một lượng nhỏ $\varepsilon$, hoặc chạy quy tắc chuỗi theo chiều xuôi cho từng $w_i$), ta phải chạy qua mạng tới **$N$ lần** cho mỗi bước cập nhật.
 
-**Câu hỏi:** Tại sao các thư viện như PyTorch hay JAX chỉ cần **một lượt xuôi và một lượt ngược** là thu được toàn bộ $N$ đạo hàm riêng cùng lúc? Bí mật toán học đứng sau thuật toán **lan truyền ngược (backpropagation)** là gì?
+**Câu hỏi:** Tại sao các thư viện như PyTorch hay JAX chỉ cần **một lượt xuôi và một lượt ngược** là thu được toàn bộ $N$ đạo hàm riêng cùng lúc? Cơ sở toán học của thuật toán **lan truyền ngược (backpropagation)** là gì?
 
 ## 2. Trực giác: Đồ thị tính toán và sự tái sử dụng phép tính
 
@@ -38,7 +38,7 @@ Mọi biểu thức phức tạp đều có thể tách thành chuỗi các phé
 - **Lượt xuôi (Forward pass):** tính giá trị từng nút từ đầu vào đến đầu ra $L$, lưu lại các giá trị trung gian.
 - **Lượt ngược (Backward pass):** bắt đầu từ đầu ra với $\bar L = \dfrac{\partial L}{\partial L} = 1$, đi ngược về đầu vào để tính **adjoint** $\bar v = \dfrac{\partial L}{\partial v}$ cho mọi nút $v$.
 
-Điểm chính là: các tầng phía sau được tính $\bar w$ **trước** rồi lưu lại; mọi tham số ở tầng trước đều dùng chung các $\bar w$ đó mà không phải tính lại từ đầu!
+Điểm chính là: các tầng phía sau được tính $\bar w$ **trước** rồi lưu lại; mọi tham số ở tầng trước đều dùng chung các $\bar w$ đó mà không phải tính lại từ đầu.
 
 {% include interactive-frame.html path="interactives/chapter11/computation-graph.html" title="Đồ thị tính toán: lượt xuôi và lượt ngược" description="Bấm từng bước để tính giá trị rồi adjoint của mỗi nút." height="720px" %}
 
@@ -68,7 +68,7 @@ Duyệt các nút theo thứ tự tôpô ngược (từ $L$ về đầu vào), t
 
 **So sánh chi phí:**
 - **Forward mode:** mỗi lượt tính được $1$ cột của Jacobian $\implies$ cần $N$ lượt để có đủ $\nabla L$ cho $N$ tham số.
-- **Reverse mode (Backprop):** mỗi lượt ngược tính được $1$ hàng của Jacobian; vì đầu ra $L$ chỉ có **$1$ chiều** ($\mathbb{R}^N \to \mathbb{R}$), **chỉ cần $1$ lượt ngược duy nhất** để có đủ $N$ đạo hàm riêng!
+- **Reverse mode (Backprop):** mỗi lượt ngược tính được $1$ hàng của Jacobian; vì đầu ra $L$ chỉ có **$1$ chiều** ($\mathbb{R}^N \to \mathbb{R}$), **chỉ cần $1$ lượt ngược duy nhất** để thu được toàn bộ $N$ đạo hàm riêng.
 
 ## 4. Thí nghiệm tính tay từng bước
 

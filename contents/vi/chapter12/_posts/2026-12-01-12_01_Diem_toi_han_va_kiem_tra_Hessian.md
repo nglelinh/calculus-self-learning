@@ -27,8 +27,8 @@ excerpt: "Định lý Fermat nhiều biến, kiểm tra đạo hàm cấp hai b�
 
 Nhưng trên mặt cong $z = f(x, y)$ trong $3\text{D}$, xét mặt $z = x^2 - y^2$ tại gốc $(0, 0)$:
 - $\nabla f(0, 0) = (2x, -2y)\big|_{(0,0)} = (0, 0)$ (mặt phẳng tiếp xúc nằm ngang).
-- Nếu bạn đi dọc theo trục $Ox$ ($y = 0$), $z = x^2$ cong lên $\implies$ $(0,0)$ trông như **đáy**.
-- Nếu bạn đi dọc theo trục $Oy$ ($x = 0$), $z = -y^2$ cong xuống $\implies$ $(0,0)$ trông như **đỉnh**.
+- Dọc theo trục $Ox$ ($y = 0$), $z = x^2$ cong lên $\implies$ $(0,0)$ có dạng **đáy**.
+- Dọc theo trục $Oy$ ($x = 0$), $z = -y^2$ cong xuống $\implies$ $(0,0)$ có dạng **đỉnh**.
 
 **Câu hỏi:** Có thêm một dạng điểm dừng thứ ba — **điểm yên ngựa**. Làm sao dựa vào các đạo hàm cấp hai ($f_{xx}, f_{xy}, f_{yy}$) để phân loại chắc chắn một điểm tới hạn là cực tiểu, cực đại, hay yên ngựa theo *mọi* hướng?
 
@@ -88,7 +88,7 @@ $$Q=Ap^2+2Bpq+Cq^2=A\Big(p+\frac BAq\Big)^2+\frac DAq^2.$$
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Phân loại điểm tới hạn của $f=x^3-3x+y^2$.
-$\nabla f=(3x^2-3, 2y)=0 \implies (1,0)$ và $(-1,0)$. ma trận Hessian $H=\operatorname{diag}(6x,2)$:
+$\nabla f=(3x^2-3, 2y)=0 \implies (1,0)$ và $(-1,0)$. Ma trận Hessian $H=\operatorname{diag}(6x,2)$:
 - Tại $(1,0)$: $D=12>0$, $f_{xx}=6>0 \implies$ cực tiểu địa phương, $f=-2$.
 - Tại $(-1,0)$: $D=-12<0 \implies$ điểm yên ngựa.
 </div>
@@ -107,7 +107,7 @@ $\nabla f=(3x^2-3, 2y)=0 \implies (1,0)$ và $(-1,0)$. ma trận Hessian $H=\ope
 
 **Kinh tế: tối đa lợi nhuận hai sản phẩm.** Một công ty có lợi nhuận $P(x,y)=-x^2-y^2+xy+10x+4y$ (triệu đồng) theo sản lượng hai mặt hàng. Giải $\nabla P=(-2x+y+10,\,-2y+x+4)=0$ được $(x,y)=(8,6)$. Hessian $H=\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ có $D=3>0$, $P_{xx}=-2<0$: cực đại, $P(8,6)=52$ triệu đồng.
 
-**Học máy: vì sao điểm yên ngựa thống trị ở chiều cao.** Với $n$ tham số, một điểm tới hạn là cực tiểu địa phương khi **cả $n$ trị riêng** của Hessian đều dương. Nếu dấu các trị riêng ngẫu nhiên, xác suất cả $n$ trị riêng cùng dương chỉ cỡ $2^{-n}$! Ở mạng nơ-ron hàng triệu tham số, hầu hết điểm có $\nabla L \approx 0$ là **điểm yên ngựa** chứ không phải cực tiểu địa phương. Nhiễu ngẫu nhiên trong SGD giúp các tham số trượt khỏi yên ngựa theo hướng có trị riêng âm.
+**Học máy: vì sao điểm yên ngựa thống trị ở chiều cao.** Với $n$ tham số, một điểm tới hạn là cực tiểu địa phương khi **cả $n$ trị riêng** của Hessian đều dương. Nếu dấu các trị riêng phân bố ngẫu nhiên độc lập, xác suất cả $n$ trị riêng cùng dương chỉ cỡ $2^{-n}$. Ở mạng nơ-ron hàng triệu tham số, hầu hết điểm có $\nabla L \approx 0$ là **điểm yên ngựa** chứ không phải cực tiểu địa phương. Nhiễu ngẫu nhiên trong SGD giúp các tham số trượt khỏi yên ngựa theo hướng có trị riêng âm.
 
 ## 6. Bài tập và mở rộng
 
@@ -162,7 +162,7 @@ $\nabla f=(3x^2-3, 2y)=0 \implies (1,0)$ và $(-1,0)$. ma trận Hessian $H=\ope
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Với $n=3$, $\det H = \lambda_1\lambda_2\lambda_3 > 0$ không đảm bảo cả $3$ trị riêng dương (có thể $1$ dương, $2$ âm!). Do đó ở chiều $n \ge 3$ cần kiểm tra dấu của tất cả $n$ trị riêng (hoặc tiêu chuẩn Sylvester về các định thức con chính).
+7. Với $n=3$, $\det H = \lambda_1\lambda_2\lambda_3 > 0$ không đảm bảo cả $3$ trị riêng dương (có thể $1$ dương, $2$ âm). Do đó ở chiều $n \ge 3$ cần kiểm tra dấu của tất cả $n$ trị riêng (hoặc tiêu chuẩn Sylvester về các định thức con chính).
 {: start="7"}
 
 </details>

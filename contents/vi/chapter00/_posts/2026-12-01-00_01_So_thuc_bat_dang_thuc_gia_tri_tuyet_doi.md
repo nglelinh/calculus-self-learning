@@ -46,7 +46,7 @@ Tập số thực $\mathbb{R}$ gồm các số hữu tỷ ($\tfrac{1}{2}$, $-3$,
 - nếu $a<b$ thì $a+c<b+c$ với mọi $c\in\mathbb{R}$ (tịnh tiến trục số giữ nguyên thứ tự);
 - nếu $a<b$ và $c>0$ thì $ac<bc$; nếu $c<0$ thì $ac>bc$ (nhân số âm làm lật ngược trục số nên đổi chiều bất đẳng thức).
 
-Trước khi viết công thức đại số, hãy nhìn $\lvert x-a\rvert$ dưới góc độ hình học: **$\lvert x-a\rvert$ chính là khoảng cách từ điểm $x$ đến điểm $a$ trên trục số**, bất kể $x$ nằm bên trái hay bên phải $a$. Vì thế, điều kiện $\lvert x-a\rvert < r$ ($r>0$) có nghĩa là: đứng tại tâm $a$, đi sang trái tối đa $r$ và đi sang phải tối đa $r$ — ta thu được đúng khoảng mở $(a-r,\, a+r)$.
+Về mặt hình học, $\lvert x-a\rvert$ chính là khoảng cách từ điểm $x$ đến điểm $a$ trên trục số, bất kể $x$ nằm bên trái hay bên phải $a$. Vì thế, điều kiện $\lvert x-a\rvert < r$ ($r>0$) có nghĩa là tập các điểm cách tâm $a$ một khoảng nhỏ hơn $r$, tức là khoảng mở $(a-r,\, a+r)$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Giá trị tuyệt đối).** Với $x\in\mathbb{R}$,
@@ -80,7 +80,7 @@ và $\lvert x-a\rvert>r \iff x<a-r$ hoặc $x>a+r$.
 
 Tại sao $\lvert a+b\rvert \le \lvert a\rvert + \lvert b\rvert$ lại mang tên *bất đẳng thức tam giác* và xuất hiện ở khắp mọi nơi trong giải tích?
 
-Về mặt trực giác, nếu bạn đi từ vị trí $x$ đến $z$ nhưng ghé qua một điểm trung gian $y$, tổng quãng đường $\lvert x-y\rvert + \lvert y-z\rvert$ không bao giờ ngắn hơn việc đi thẳng $\lvert x-z\rvert$. Trong mặt phẳng hay không gian nhiều chiều, ba điểm $x, y, z$ tạo thành một tam giác và tổng độ dài hai cạnh luôn không nhỏ hơn cạnh thứ ba; trên trục số thực 1 chiều, tam giác bị "ép dẹt" xuống đường thẳng:
+Về mặt hình học, nếu đi từ điểm $x$ đến điểm $z$ qua điểm trung gian $y$, tổng quãng đường $\lvert x-y\rvert + \lvert y-z\rvert$ không nhỏ hơn khoảng cách trực tiếp $\lvert x-z\rvert$. Trong mặt phẳng hay không gian nhiều chiều, ba điểm $x, y, z$ tạo thành một tam giác và tổng độ dài hai cạnh luôn không nhỏ hơn cạnh thứ ba; trên trục số thực 1 chiều, tam giác suy biến thành đoạn thẳng:
 - nếu $a$ và $b$ **cùng dấu** (đi cùng một hướng), hai đoạn cộng nối tiếp nhau nên $\lvert a+b\rvert = \lvert a\rvert + \lvert b\rvert$;
 - nếu $a$ và $b$ **trái dấu** (đi ngược chiều rồi quay lại), chúng triệt tiêu bớt lẫn nhau nên $\lvert a+b\rvert < \lvert a\rvert + \lvert b\rvert$.
 
@@ -127,7 +127,7 @@ Nghiệm: $x=-3$ hoặc $x=2$. Ý nghĩa hình học: tổng khoảng cách từ
 
 ## 4. Cận trên đúng, cận dưới đúng và tính đầy đủ của $\mathbb{R}$
 
-Trong đại số sơ cấp ta quen dùng giá trị lớn nhất ($\max$) và giá trị nhỏ nhất ($\min$). Tuy nhiên, nhiều tập hợp trong giải tích lại không có phần tử lớn nhất! Chẳng hạn, tập $A=\lbrace 1-\tfrac1n \mid n=1,2,3,\dots\rbrace =\lbrace 0,\ \tfrac12,\ \tfrac23,\ \tfrac34,\dots\rbrace$ bị chặn bởi $1$ (mọi phần tử đều nhỏ hơn $1$), nhưng phần tử nào của $A$ cũng còn phần tử lớn hơn nó. Số $1$ đóng vai trò "rào chắn sát nhất" ở phía trên — khái niệm cận trên đúng ($\sup$) mô tả chính xác vai trò đó.
+Trong đại số sơ cấp ta quen dùng giá trị lớn nhất ($\max$) và giá trị nhỏ nhất ($\min$). Tuy nhiên, nhiều tập hợp trong giải tích lại không có phần tử lớn nhất. Chẳng hạn, tập $A=\lbrace 1-\tfrac1n \mid n=1,2,3,\dots\rbrace =\lbrace 0,\ \tfrac12,\ \tfrac23,\ \tfrac34,\dots\rbrace$ bị chặn bởi $1$ (mọi phần tử đều nhỏ hơn $1$), nhưng phần tử nào của $A$ cũng còn phần tử lớn hơn nó. Số $1$ đóng vai trò chặn trên sát nhất — khái niệm cận trên đúng ($\sup$) mô tả chính xác vai trò đó.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 2 (Cận trên, cận trên đúng).** Cho $A\subset\mathbb{R}$ khác rỗng.
@@ -142,9 +142,9 @@ Cận dưới và cận dưới đúng $\inf A$ định nghĩa tương tự, đ�
 **Tiên đề về cận trên đúng (tính đầy đủ của $\mathbb{R}$).** Mọi tập con khác rỗng, bị chặn trên của $\mathbb{R}$ đều có cận trên đúng trong $\mathbb{R}$.
 </div>
 
-**Tại sao tiên đề này quan trọng đến vậy?** Tập số hữu tỷ $\mathbb{Q}$ *không* có tính chất này: tập $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace$ bị chặn trên bởi $2$, nhưng "cận trên sát nhất" của nó là $\sqrt2\notin\mathbb{Q}$ — tức trục số hữu tỷ bị "thủng lỗ" tại $\sqrt{2}$. Tính đầy đủ của $\mathbb{R}$ đảm bảo trục số thực không có lỗ thủng, và mọi định lý chính của Giải tích 1 (định lý giá trị trung gian, định lý Weierstrass, sự hội tụ của dãy đơn điệu bị chặn) đều đứng trên nền tảng này.
+**Vai trò của tiên đề đầy đủ.** Tập số hữu tỷ $\mathbb{Q}$ *không* có tính chất này: tập $\lbrace q\in\mathbb{Q}\mid q^2<2\rbrace$ bị chặn trên bởi $2$, nhưng cận trên sát nhất của nó là $\sqrt2\notin\mathbb{Q}$ — tức trục số hữu tỷ không đầy đủ tại $\sqrt{2}$. Tính đầy đủ của $\mathbb{R}$ đảm bảo trục số thực liên tục không có kẽ hở, và mọi định lý cơ bản của Giải tích 1 (định lý giá trị trung gian, định lý Weierstrass, sự hội tụ của dãy đơn điệu bị chặn) đều dựa trên nền tảng này.
 
-Làm thế nào chứng minh một số $s$ là $\sup A$ mà không phải kiểm tra vô hạn cận trên $M$ khác? Ý tưởng rất trực giác: nếu $s$ là cận trên *sát nhất*, thì chỉ cần lùi vào trong một khoảng $\varepsilon > 0$ nhỏ tùy ý (tới $s-\varepsilon$), lập tức phải chạm vào ít nhất một phần tử của $A$ (nếu không thì $s-\varepsilon$ đã là cận trên nhỏ hơn $s$ rồi!).
+Để chứng minh một số $s$ là $\sup A$ mà không phải kiểm tra vô hạn cận trên $M$ khác, ta dựa vào nhận xét sau: nếu $s$ là cận trên nhỏ nhất thì khi giảm đi một lượng $\varepsilon > 0$ nhỏ tùy ý, số $s-\varepsilon$ không còn là cận trên của $A$, nghĩa là phải tồn tại ít nhất một phần tử của $A$ lớn hơn $s-\varepsilon$.
 
 <div class="textbook-lemma" markdown="1">
 **Bổ đề 1 (Tiêu chuẩn $\varepsilon$ cho $\sup$).** Cho $s$ là một cận trên của $A$. Khi đó $s=\sup A$ khi và chỉ khi với mọi $\varepsilon>0$ tồn tại $x\in A$ sao cho $x>s-\varepsilon$.
@@ -212,8 +212,6 @@ Sai số tuyệt đối cộng dồn thành $10\,\Omega$, còn sai số tương 
 - **Chặn sai số xấp xỉ ($\sup$-norm):** Khi đánh giá độ lệch tối đa giữa hàm dự đoán $\hat{f}(x)$ và hàm thật $f(x)$ trên một miền $D$, người ta dùng chuẩn đều $\sup_{x\in D}\lvert \hat{f}(x) - f(x)\rvert$ — tức cận trên đúng của toàn bộ sai số tại mọi điểm $x$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích – Chứng minh, So sánh – Phản biện, và Khám phá – Mở rộng, kèm tuyển tập bài tập tổng hợp Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

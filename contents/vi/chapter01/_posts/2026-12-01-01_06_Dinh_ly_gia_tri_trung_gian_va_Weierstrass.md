@@ -35,7 +35,7 @@ Cả hai câu hỏi về "sự tồn tại" này được giải quyết trọn 
 ![Định lý giá trị trung gian và Weierstrass]({{ site.baseurl }}/img/chapter01/01_06_ivt_weierstrass.svg)
 *Hàm liên tục trên đoạn đóng $[a, b]$ đổi dấu chắc chắn cắt trục hoành tại $c$ (IVT) và đạt cực đại $M$, cực tiểu $m$ (Weierstrass).*
 
-1. **Giá trị trung gian (Định lý Bolzano–Cauchy):** Hãy coi trục hoành là một dòng sông. Đồ thị của hàm liên tục $f$ xuất phát ở bờ dưới ($f(a) < 0$) và kết thúc ở bờ trên ($f(b) > 0$). Vì không thể "nhảy cóc" qua dòng sông (không có bước nhảy gián đoạn), con đường *bắt buộc* phải cắt trục hoành tại ít nhất một điểm $c \in (a, b)$.
+1. **Giá trị trung gian (Định lý Bolzano–Cauchy):** Nếu đồ thị của hàm liên tục $f$ xuất phát ở nửa mặt phẳng dưới ($f(a) < 0$) và kết thúc ở nửa mặt phẳng trên ($f(b) > 0$), vì không có bước nhảy gián đoạn nên đường cong bắt buộc phải cắt trục hoành tại ít nhất một điểm $c \in (a, b)$.
 2. **Weierstrass (Cực trị trên đoạn đóng):** Nếu bạn đi bộ liên tục trên một đoạn đường hữu hạn có cả điểm đầu và điểm cuối ($[a, b]$), bạn không thể leo lên độ cao vô hạn (vì bị chặn), cũng không thể tiến sát một đỉnh bị "khoét lỗ" rồi tụt mất (vì đường liên tục và chứa cả hai đầu mút). Do đó, chắc chắn có một bước cao nhất và một bước thấp nhất.
 3. **Liên tục đều:** Với $f(x) = \frac{1}{x}$ trên $(0, 1]$, càng lại gần $0$ đường cong càng dựng đứng, nên dung sai $\delta$ phải co nhỏ dần về $0$ theo vị trí $a$. Ngược lại, nếu xét trên một đoạn đóng $[a, b]$, hàm liên tục không thể dựng đứng vô hạn tại bất kỳ đâu, nên tồn tại **một $\delta$ dùng chung** cho mọi điểm trên đoạn.
 
@@ -60,8 +60,8 @@ Cả hai câu hỏi về "sự tồn tại" này được giải quyết trọn 
 Vậy $f(c)=y$.
 </div>
 
-**Bản chất toán học ("Tại sao phải dùng $\sup S$?"):**
-Chứng minh trên dựa vào **tiên đề đầy đủ của số thực $\mathbb{R}$**: mọi tập khác rỗng bị chặn trên đều có cận trên đúng $\sup S$. Nếu ta chỉ làm việc trên tập số hữu tỷ $\mathbb{Q}$, định lý này sẽ **sụp đổ**! Chẳng hạn hàm $f(x) = x^2 - 2$ liên tục trên $\mathbb{Q}$, có $f(1) = -1 < 0$ và $f(2) = 2 > 0$, nhưng không có bất kỳ số hữu tỷ $c \in \mathbb{Q}$ nào thoả mãn $f(c) = 0$ (vì $\sqrt{2} \notin \mathbb{Q}$). Tính đầy đủ của $\mathbb{R}$ chính là thứ "lấp kín" mọi kẽ hở trên trục số để đường cong liên tục không thể lọt qua.
+**Vai trò của tính đầy đủ:**
+Chứng minh trên dựa vào **tiên đề đầy đủ của số thực $\mathbb{R}$**: mọi tập khác rỗng bị chặn trên đều có cận trên đúng $\sup S$. Nếu chỉ xét trên tập số hữu tỷ $\mathbb{Q}$, định lý này không còn đúng. Chẳng hạn hàm $f(x) = x^2 - 2$ liên tục trên $\mathbb{Q}$, có $f(1) = -1 < 0$ và $f(2) = 2 > 0$, nhưng không có bất kỳ số hữu tỷ $c \in \mathbb{Q}$ nào thoả mãn $f(c) = 0$ (vì $\sqrt{2} \notin \mathbb{Q}$). Tính đầy đủ của $\mathbb{R}$ bảo đảm trục số không có kẽ hở để đường cong liên tục có thể lọt qua.
 
 <div class="textbook-theorem" markdown="1">
 **Hệ quả 1 (Bolzano).** Nếu $f$ liên tục trên $[a,b]$ và $f(a)f(b)<0$ thì phương trình $f(x)=0$ có nghiệm trong $(a,b)$.
@@ -101,7 +101,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Sau $n$ bước, độ dài đoạn còn $(b-a)2^{-n}$. Với $[0, 1]$: $2^{-n} < 10^{-6} \iff 2^n > 10^6 \implies n = 20$ bước ($2^{20} = 1\,048\,576$).
 2. Ở mỗi bước, nửa đoạn nào đổi dấu sẽ được giữ lại (nếu cả hai nửa đều đổi dấu hoặc trung điểm là nghiệm, thuật toán chọn một nhánh cố định), nên nó hội tụ về **một** nghiệm nằm trong đoạn đó chứ không tìm tất cả các nghiệm.
-3. Không! Thuật toán chia đôi vẫn thu hẹp đoạn về $0{,}5$ — nơi $f$ nhảy dấu mà không hề bằng $0$. Vì vậy, kiểm tra **tính liên tục** trước khi chạy chia đôi là điều kiện bắt buộc.
+3. Không. Thuật toán chia đôi vẫn thu hẹp đoạn về $0{,}5$ — nơi $f$ nhảy dấu mà không hề bằng $0$. Vì vậy, kiểm tra **tính liên tục** trước khi chạy chia đôi là điều kiện bắt buộc.
 
 </details>
 </div>
@@ -163,8 +163,6 @@ Một hàm lợi nhuận $\Pi(q)$ liên tục theo sản lượng $q\in[0,q_{\ma
 
 ## 7. Bài tập và mở rộng
 
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng.
-
 **Tầng 1 – Tính toán (Computational).**
 
 1. Chứng minh $x^5-3x+1=0$ có nghiệm trong $(0,1)$.
@@ -217,15 +215,15 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. **Không** liên tục đều trên $\mathbb{R}$! Lấy $x_n = n + \frac{1}{n}$ và $y_n = n$: $\lvert x_n - y_n\rvert = \frac{1}{n} \to 0$, nhưng $\lvert x_n^2 - y_n^2\rvert = 2 + \frac{1}{n^2} > 2$. Không mâu thuẫn Định lý Cantor vì $\mathbb{R}$ **không phải là đoạn đóng bị chặn**.
-8. **Không tồn tại!** Theo Định lý 1 và 2, ảnh của đoạn đóng $[0, 1]$ qua hàm liên tục bắt buộc là một đoạn đóng $[m, M]$ (chứa cả $m$ và $M$), không bao giờ là khoảng mở $(0, 1)$.
+7. **Không** liên tục đều trên $\mathbb{R}$. Lấy $x_n = n + \frac{1}{n}$ và $y_n = n$: $\lvert x_n - y_n\rvert = \frac{1}{n} \to 0$, nhưng $\lvert x_n^2 - y_n^2\rvert = 2 + \frac{1}{n^2} > 2$. Không mâu thuẫn Định lý Cantor vì $\mathbb{R}$ **không phải là đoạn đóng bị chặn**.
+8. **Không tồn tại.** Theo Định lý 1 và 2, ảnh của đoạn đóng $[0, 1]$ qua hàm liên tục bắt buộc là một đoạn đóng $[m, M]$ (chứa cả $m$ và $M$), không bao giờ là khoảng mở $(0, 1)$.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Bài toán người leo núi)* Một người leo núi khởi hành lúc $7\text{h}00$ sáng từ chân núi lên đỉnh núi và tới đỉnh lúc $17\text{h}00$ chiều (có thể dừng nghỉ, đi nhanh chậm tuỳ ý). Ngày hôm sau, người đó xuất phát lúc $7\text{h}00$ sáng từ đỉnh núi đi xuống theo đúng con đường cũ và về tới chân núi lúc $17\text{h}00$ chiều. Hãy dùng Định lý giá trị trung gian chứng minh rằng: tồn tại ít nhất một thời điểm trong ngày mà ở cả hai ngày người đó ở **cùng một độ cao**!
+9. *(Bài toán người leo núi)* Một người leo núi khởi hành lúc $7\text{h}00$ sáng từ chân núi lên đỉnh núi và tới đỉnh lúc $17\text{h}00$ chiều (có thể dừng nghỉ, đi nhanh chậm tuỳ ý). Ngày hôm sau, người đó xuất phát lúc $7\text{h}00$ sáng từ đỉnh núi đi xuống theo đúng con đường cũ và về tới chân núi lúc $17\text{h}00$ chiều. Hãy dùng Định lý giá trị trung gian chứng minh rằng: tồn tại ít nhất một thời điểm trong ngày mà ở cả hai ngày người đó ở **cùng một độ cao**.
 {: start="9"}
 
 <details markdown="1">

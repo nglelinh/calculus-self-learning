@@ -24,12 +24,12 @@ excerpt: "Tổng riêng và sự hội tụ của chuỗi, tổng của chuỗi 
 
 ## 1. Bài toán mở đầu: Cộng vô hạn số dương có luôn ra vô cùng?
 
-Hãy đặt mình vào ba tình huống thực tế sau:
+Xét ba bài toán thực tế sau:
 1. **Vật lý:** Một quả bóng cao su được thả từ độ cao $2\text{ m}$. Mỗi lần chạm đất, nó nảy lên bằng $80\%$ độ cao trước đó — về mặt lý thuyết, nó nảy *vô số lần*. Liệu tổng quãng đường bóng đi được có phải là vô hạn?
 2. **Tài chính:** Một quỹ học bổng cam kết chi trả $10$ triệu đồng vào cuối mỗi năm *mãi mãi* (trợ cấp vĩnh viễn), với lãi suất chiết khấu $8\%$/năm. Hôm nay ta cần bỏ vào quỹ bao nhiêu tiền để nuôi được lời hứa vô tận đó?
 3. **Học máy (Reinforcement Learning):** Một tác tử nhận phần thưởng $r_k$ ở mỗi bước $k$, nhưng phần thưởng tương lai bị chiết khấu bởi hệ số $\gamma < 1$. Tổng phần thưởng chiết khấu $\sum_{k=0}^\infty \gamma^k r_k$ có hữu hạn không?
 
-Cả ba bài toán đều yêu cầu ta cộng **vô hạn** số hạng. Trực giác thông thường dễ mách bảo rằng "cộng mãi những số dương thì tổng phải tăng ra vô cùng". Nhưng thực tế không đơn giản như vậy — có những tổng vô hạn hội tụ về một con số hữu hạn gọn gàng, trong khi có những tổng với số hạng tiến rất sát về $0$ lại vẫn phình to mãi không có trần!
+Cả ba bài toán đều yêu cầu ta cộng **vô hạn** số hạng. Trực giác thông thường dễ mách bảo rằng "cộng mãi những số dương thì tổng phải tăng ra vô cùng". Tuy nhiên, một tổng vô hạn có thể hội tụ về một giá trị hữu hạn, trong khi một tổng khác có số hạng tổng quát tiến về $0$ vẫn phân kỳ ra vô cùng.
 
 ## 2. Trực giác hình học: Chiếc bánh chia đôi vs. chồng khối nhô khỏi mép bàn
 
@@ -42,7 +42,7 @@ Cả ba bài toán đều yêu cầu ta cộng **vô hạn** số hạng. Trực
 
    $$\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \dots = 1.$$
 
-2. **Chồng gạch nhô khỏi mép bàn (Chuỗi điều hòa):** Nếu xếp các viên gạch giống hệt nhau có chiều dài $1$ sao cho viên trên cùng nhô ra $\tfrac{1}{2}$, viên thứ hai nhô thêm $\tfrac{1}{4}$, viên thứ ba $\tfrac{1}{6}$, ..., viên thứ $n$ nhô thêm $\tfrac{1}{2n}$, thì tổng độ nhô ra khỏi mép bàn là $\tfrac{1}{2}\left(1 + \tfrac{1}{2} + \tfrac{1}{3} + \dots + \tfrac{1}{n}\right)$. Điều đáng kinh ngạc là độ nhô này **không có giới hạn**: bạn có thể cho chồng gạch vươn xa bao nhiêu tùy ý nếu có đủ gạch!
+2. **Chồng gạch nhô khỏi mép bàn (Chuỗi điều hòa):** Nếu xếp các viên gạch giống hệt nhau có chiều dài $1$ sao cho viên trên cùng nhô ra $\tfrac{1}{2}$, viên thứ hai nhô thêm $\tfrac{1}{4}$, viên thứ ba $\tfrac{1}{6}$, ..., viên thứ $n$ nhô thêm $\tfrac{1}{2n}$, thì tổng độ nhô ra khỏi mép bàn là $\tfrac{1}{2}\left(1 + \tfrac{1}{2} + \tfrac{1}{3} + \dots + \tfrac{1}{n}\right)$. Độ nhô này **không bị chặn**: với đủ số gạch, tổng độ nhô có thể vượt quá mọi giới hạn cho trước.
 {: start="2"}
 
 Sự khác biệt nằm ở cách cộng dồn các tổng hữu hạn: ta không bao giờ "cộng vô hạn số cùng lúc", mà quan sát **dãy các tổng riêng** $S_1, S_2, S_3, \dots$ khi cộng thêm từng số hạng một.
@@ -59,7 +59,7 @@ Sự khác biệt nằm ở cách cộng dồn các tổng hữu hạn: ta khôn
 | Tổng riêng Chuỗi A | $0.5000$ | $0.9688$ | $0.9990$ | $1 - 2^{-100}$ | $\approx 1$ | $\approx 1$ |
 | Tổng riêng Chuỗi B | $1.0000$ | $2.2833$ | $2.9290$ | $5.1874$ | $7.4855$ | $14.3927$ |
 
-Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
+Câu hỏi phân tích từ bảng trên:
 1. Tại sao Chuỗi A gần như "đóng băng" ở $1$ ngay từ $N = 10$, còn Chuỗi B vẫn nhích lên đều đặn?
 2. Từ $N = 10$ lên $N = 100$ (gấp $10$ lần số hạng), tổng riêng Chuỗi B tăng thêm bao nhiêu? Từ $N = 100$ lên $N = 1000$ tăng thêm bao nhiêu?
 3. Quy luật tăng thêm mỗi khi nhân $10$ lần $N$ gợi nhớ đến hàm số nào?
@@ -69,9 +69,9 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Số hạng của Chuỗi A giảm theo cấp số nhân ($2^{-n}$), phần đuôi còn lại nhỏ không đáng kể. Số hạng $\tfrac{1}{n}$ của Chuỗi B giảm quá chậm nên phần đuôi vẫn tích lũy được đáng kể.
-2. Từ $10 \to 100$: tăng $5.1874 - 2.9290 \approx 2.258$. Từ $100 \to 1000$: tăng $7.4855 - 5.1874 \approx 2.298$. Chú ý rằng $\ln(10) \approx 2.3026$!
+2. Từ $10 \to 100$: tăng $5.1874 - 2.9290 \approx 2.258$. Từ $100 \to 1000$: tăng $7.4855 - 5.1874 \approx 2.298$. Lưu ý rằng $\ln(10) \approx 2.3026$.
 3. Quy luật tăng cộng tính mỗi khi nhân $N$ chính là đặc trưng của hàm **logarit tự nhiên** $\ln N$. Thực tế $S_N \approx \ln N + 0.5772$, tăng mãi ra $\infty$ (dù rất chậm).
-4. **Không!** $a_n \to 0$ chỉ là điều kiện *cần*, hoàn toàn không phải điều kiện *đủ*.
+4. **Không.** $a_n \to 0$ chỉ là điều kiện *cần*, hoàn toàn không phải điều kiện *đủ*.
 
 </details>
 </div>
@@ -119,7 +119,7 @@ Khi $\lvert r\rvert < 1$, ta có $r^{N+1}\to 0$ nên $S_N\to\dfrac{a}{1-r}$. Khi
 **Chứng minh Định lý 2 (Điều kiện cần).** Nếu $S_N \to S$ (hữu hạn), thì $S_{N-1} \to S$. Do đó $a_N = S_N - S_{N-1} \to S - S = 0$.
 </div>
 
-**Tại sao $a_n \to 0$ vẫn có thể phân kỳ?** Định lý 2 chỉ nói rằng $a_n$ phải nhỏ dần về $0$ để tổng riêng ngừng nhảy vọt từng bước lớn. Nhưng nếu các bước nhảy nhỏ đi *quá chậm*, việc cộng dồn vô hạn bước nhỏ vẫn có thể đẩy tổng vượt mọi giới hạn! Chứng minh kinh điển của Nicole Oresme cho thấy rõ điều này bằng cách gom nhóm:
+**Tại sao $a_n \to 0$ vẫn có thể phân kỳ?** Định lý 2 chỉ nói rằng $a_n$ phải nhỏ dần về $0$ để tổng riêng ngừng nhảy vọt từng bước lớn. Nhưng nếu các bước nhảy nhỏ đi *quá chậm*, việc cộng dồn vô hạn bước nhỏ vẫn có thể làm tổng vượt mọi giới hạn. Chứng minh kinh điển của Nicole Oresme cho thấy rõ điều này bằng cách gom nhóm:
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh Định lý 3 (Oresme, thế kỷ 14).** Gom các số hạng của chuỗi điều hòa thành từng nhóm có độ dài $1, 1, 2, 4, 8, \dots$ (lũy thừa của $2$):
@@ -138,7 +138,7 @@ Chuỗi điều hòa phân kỳ cực kỳ chậm: $S_N\approx\ln N+0.5772$ (h�
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Chuỗi hình học & chuỗi lồng nhau).**
 
-- **Số thập phân vô hạn tuần hoàn:** $0.999\ldots=\dfrac{9}{10}+\dfrac{9}{100}+\dots=\dfrac{9/10}{1-1/10}=1$. Không phải "xấp xỉ $1$", mà bằng đúng $1$ theo định nghĩa giới hạn tổng riêng!
+- **Số thập phân vô hạn tuần hoàn:** $0.999\ldots=\dfrac{9}{10}+\dfrac{9}{100}+\dots=\dfrac{9/10}{1-1/10}=1$. Không phải "xấp xỉ $1$", mà bằng đúng $1$ theo định nghĩa giới hạn tổng riêng.
 - **Chuỗi lồng nhau (telescoping):** Tính $\sum_{n=1}^\infty\dfrac{1}{n(n+1)}$. Phân tích $\dfrac{1}{n(n+1)}=\dfrac{1}{n}-\dfrac{1}{n+1}$, khi đó các số hạng giữa triệt tiêu lẫn nhau:
 
   $$S_N = \left(1 - \frac{1}{2}\right) + \left(\frac{1}{2} - \frac{1}{3}\right) + \dots + \left(\frac{1}{N} - \frac{1}{N+1}\right) = 1 - \frac{1}{N+1} \to 1.$$
@@ -171,11 +171,9 @@ Từ công thức chuỗi hình học $\sum_{n=0}^\infty ar^n = \dfrac{a}{1-r}$,
 
   $$S = 2 + 2\sum_{k=1}^\infty 2\cdot 0.8^k = 2 + 2\cdot\frac{1.6}{1 - 0.8} = 18\text{ m}.$$
 
-  Bóng nảy vô số lần nhưng tổng quãng đường chỉ dài đúng $18\text{ m}$!
+  Bóng nảy vô số lần nhưng tổng quãng đường hữu hạn và bằng $18\text{ m}$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm phần bài tập bổ sung theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -230,14 +228,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Lỗi sai: nhầm lẫn giữa điều kiện *cần* ($a_n \to 0$) và điều kiện *đủ*. Hơn nữa $\dfrac{1}{\sqrt{n}} \ge \dfrac{1}{n}$ với mọi $n \ge 1$, nên tổng riêng của $\sum \dfrac{1}{\sqrt{n}}$ lớn hơn tổng riêng chuỗi điều hòa và tiến ra $\infty$.
-8. Không bị chặn! Nhân một hằng số khác $0$ ($\tfrac{1}{1000}$) không làm đổi tính phân kỳ. Muốn $\tfrac{1}{1000} H_N > 10 \iff H_N > 10000 \iff \ln N \approx 10000$, cần khoảng $N \approx e^{10000}$ số hạng — con số lớn hơn số nguyên tử trong vũ trụ quan sát được, nhưng về mặt toán học chuỗi vẫn phân kỳ ra $\infty$!
+8. Không bị chặn. Nhân một hằng số khác $0$ ($\tfrac{1}{1000}$) không làm đổi tính phân kỳ. Muốn $\tfrac{1}{1000} H_N > 10 \iff H_N > 10000 \iff \ln N \approx 10000$, cần khoảng $N \approx e^{10000}$ số hạng — con số lớn hơn số nguyên tử trong vũ trụ quan sát được, nhưng về mặt toán học chuỗi vẫn phân kỳ ra $\infty$.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Tìm hiểu **chuỗi Kempner**: nếu lấy chuỗi điều hòa $\sum \tfrac{1}{n}$ nhưng **bỏ đi mọi số hạng có chứa chữ số $9$** ở mẫu số (như $\tfrac{1}{9}, \tfrac{1}{19}, \tfrac{1}{90}, \dots$), chuỗi còn lại bất ngờ **hội tụ** về khoảng $22.92$! Hãy thử giải thích vì sao chỉ cần bỏ đi một chữ số lại đủ làm thay đổi hoàn toàn tính hội tụ (gợi ý: đếm số các số có $k$ chữ số không chứa chữ số $9$: có $8 \cdot 9^{k-1}$ số, và mỗi số nghịch đảo đều $\le 10^{-(k-1)}$).
+9. *(Đọc thêm)* Tìm hiểu **chuỗi Kempner**: nếu lấy chuỗi điều hòa $\sum \tfrac{1}{n}$ nhưng **bỏ đi mọi số hạng có chứa chữ số $9$** ở mẫu số (như $\tfrac{1}{9}, \tfrac{1}{19}, \tfrac{1}{90}, \dots$), chuỗi còn lại **hội tụ** về khoảng $22.92$. Hãy thử giải thích vì sao chỉ cần bỏ đi một chữ số lại đủ làm thay đổi hoàn toàn tính hội tụ (gợi ý: đếm số các số có $k$ chữ số không chứa chữ số $9$: có $8 \cdot 9^{k-1}$ số, và mỗi số nghịch đảo đều $\le 10^{-(k-1)}$).
 {: start="9"}
 
 **Bài tập bổ sung (phong cách Demidovich).**
@@ -268,6 +266,6 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Bản chất của chuỗi:** $\sum a_n$ là giới hạn của dãy tổng riêng $S_N = a_1 + \dots + a_N$, không phải phép cộng vô hạn số cùng lúc.
 - **Hai chuỗi tính được trực tiếp:** Chuỗi hình học $\sum_{n\ge 0}ar^n=\tfrac{a}{1-r}$ khi $\lvert r\rvert<1$ (phân kỳ khi $\lvert r\rvert\ge 1$); chuỗi lồng nhau viết $a_n=b_n-b_{n+1}$ để $S_N=b_1-b_{N+1}$.
-- **Bẫy tư duy cần tránh:** $a_n \to 0$ chỉ là điều kiện *cần* (nếu $a_n\not\to 0$ thì phân kỳ ngay), không phải điều kiện *đủ*: chuỗi điều hòa $\sum \tfrac{1}{n}$ phân kỳ với $S_N \approx \ln N$.
+- **Lưu ý:** $a_n \to 0$ chỉ là điều kiện *cần* (nếu $a_n\not\to 0$ thì phân kỳ ngay), không phải điều kiện *đủ*: chuỗi điều hòa $\sum \tfrac{1}{n}$ phân kỳ với $S_N \approx \ln N$.
 - **Ứng dụng:** Niên kim/trợ cấp vĩnh viễn, chiết khấu phần thưởng trong học tăng cường, chia để trị và bài toán quả bóng nảy đều quy về chuỗi hình học.
 </div>

@@ -23,28 +23,28 @@ excerpt: "Hội tụ từng điểm và hội tụ đều của dãy hàm; tiêu
 
 ## 1. Bài toán mở đầu: Khi giới hạn và tích phân "phản bội" nhau
 
-Ở bài 08_04, ta đã mạnh dạn đổi chỗ dấu tích phân $\int$ và tổng vô hạn $\sum$ để tính $\ln(1+x)$ và $\int e^{-x^2}\,dx$. Nhưng phép đổi chỗ giới hạn không phải lúc nào cũng an toàn!
+Ở bài 08_04, ta đã đổi chỗ dấu tích phân $\int$ và tổng vô hạn $\sum$ để tính $\ln(1+x)$ và $\int e^{-x^2}\,dx$. Nhưng phép đổi chỗ giới hạn không phải lúc nào cũng hợp lệ.
 
-Hãy xem một thí nghiệm gây bất ngờ với dãy hàm liên tục $f_n(x) = n x e^{-n x^2}$ trên đoạn $[0, 1]$:
+Xét dãy hàm liên tục $f_n(x) = n x e^{-n x^2}$ trên đoạn $[0, 1]$:
 - Với mọi $x \in [0, 1]$ cố định: tại $x = 0$ ta có $f_n(0) = 0$; tại $x > 0$, hàm mũ $e^{-nx^2}$ thắng $n$, nên $\lim_{n\to\infty} f_n(x) = 0$. Vậy dãy $f_n$ hội tụ tại mọi điểm về hàm hằng $f(x) \equiv 0$, có tích phân $\int_0^1 f(x)\,dx = 0$.
 - Thế nhưng, tích phân của từng hàm $f_n$ lại là:
 
-$$\int_0^1 n x e^{-n x^2}\,dx = \left[-\frac{1}{2}e^{-nx^2}\right]_0^1 = \frac{1 - e^{-n}}{2} \xrightarrow{n\to\infty} \frac{1}{2} \ne 0!$$
+$$\int_0^1 n x e^{-n x^2}\,dx = \left[-\frac{1}{2}e^{-nx^2}\right]_0^1 = \frac{1 - e^{-n}}{2} \xrightarrow{n\to\infty} \frac{1}{2} \ne 0.$$
 
-Tại sao $\lim \int f_n \ne \int \lim f_n$? Bởi vì đỉnh của $f_n$ cao tới $\sqrt{n/2}\,e^{-1/2} \to \infty$ và ngày càng nhọn, dồn hết diện tích $\frac{1}{2}$ vào một cái gai cực hẹp sát $x = 0$!
+Tại sao $\lim \int f_n \ne \int \lim f_n$? Bởi vì đỉnh của $f_n$ cao tới $\sqrt{n/2}\,e^{-1/2} \to \infty$ và ngày càng nhọn, dồn hết diện tích $\frac{1}{2}$ vào một đỉnh nhọn rất hẹp sát $x = 0$.
 
 **Câu hỏi:**
-1. Điều kiện nào ngăn chặn những "cái gai" chạy trốn như vậy, để giới hạn của hàm liên tục vẫn liên tục và tích phân được bảo toàn?
-2. Nếu một hàm không còn là hàm giải tích êm đẹp nữa mà là một **tín hiệu tuần hoàn bị nhảy bậc** (như sóng vuông trong mạch điện tử), ta có thể biểu diễn nó bằng chuỗi các sóng $\sin, \cos$ không, và điều gì xảy ra ngay tại điểm nhảy?
+1. Điều kiện nào ngăn chặn hiện tượng đỉnh nhọn dịch chuyển như vậy, để giới hạn của hàm liên tục vẫn liên tục và tích phân được bảo toàn?
+2. Nếu một hàm không còn là hàm giải tích mà là một **tín hiệu tuần hoàn bị nhảy bậc** (như sóng vuông trong mạch điện tử), ta có thể biểu diễn nó bằng chuỗi các sóng $\sin, \cos$ không, và điều gì xảy ra ngay tại điểm nhảy?
 
 ## 2. Trực giác hình học: "Cái ống" bề rộng $2\varepsilon$
 
 ![Chuỗi Fourier của sóng vuông và hiện tượng Gibbs]({{ site.baseurl }}/img/chapter08/08_05_fourier_gibbs.svg)
 *Tổng riêng Fourier xấp xỉ sóng vuông xuất hiện vọt lố $\approx 9\%$ (hiện tượng Gibbs) ngay sát điểm nhảy gián đoạn.*
 
-Để phân biệt hai kiểu hội tụ của dãy hàm $f_n$ trên tập $I$, hãy hình dung đồ thị của hàm giới hạn $f$:
-- **Hội tụ từng điểm:** Bạn đứng tại từng hoành độ $x$ riêng lẻ và đợi $f_n(x)$ tiến sát $f(x)$. Nhưng ở chỗ này $f_n$ đã sát, ở chỗ khác $f_n$ vẫn có thể vọt lên thành cái gai khổng lồ miễn là gai đó chạy đi chỗ khác khi $n$ tăng.
-- **Hội tụ đều:** Bạn vẽ một **"cái ống"** bề rộng $2\varepsilon$ bao quanh toàn bộ đồ thị $y = f(x)$ (từ $f(x)-\varepsilon$ đến $f(x)+\varepsilon$). Kể từ một chỉ số $N$ nào đó trở đi, **toàn bộ đồ thị của $f_n$ cùng một lúc** phải chui gọn vào bên trong cái ống đó trên khắp tập $I$!
+Để phân biệt hai kiểu hội tụ của dãy hàm $f_n$ trên tập $I$, ta xét đồ thị của hàm giới hạn $f$:
+- **Hội tụ từng điểm:** Tại từng hoành độ $x$ riêng lẻ, $f_n(x)$ tiến sát $f(x)$; tuy nhiên ở chỗ khác $f_n$ vẫn có thể tạo đỉnh nhọn lớn miễn là vị trí đỉnh dịch chuyển khi $n$ tăng.
+- **Hội tụ đều:** Xét một dải bề rộng $2\varepsilon$ bao quanh toàn bộ đồ thị $y = f(x)$ (từ $f(x)-\varepsilon$ đến $f(x)+\varepsilon$). Kể từ một chỉ số $N$ nào đó trở đi, **toàn bộ đồ thị của $f_n$** phải nằm hoàn toàn bên trong dải đó trên khắp tập $I$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Hội tụ từng điểm và hội tụ đều).** Cho dãy hàm $\{f_n\}$ xác định trên tập $I$:
@@ -72,7 +72,7 @@ tức là với mọi $\varepsilon > 0$, tồn tại $N$ (*không phụ thuộc 
 
 ## 3. Bản chất toán học: Các định lý bảo toàn và Tiêu chuẩn Weierstrass
 
-Khi đồ thị $f_n$ đã nằm gọn trong "cái ống" bề rộng $2\varepsilon$ quanh $f$, mọi hiện tượng gai nhọn hay đứt gãy bị triệt tiêu hoàn toàn:
+Khi đồ thị $f_n$ nằm hoàn toàn trong dải bề rộng $2\varepsilon$ quanh $f$, hiện tượng đỉnh nhọn hay gián đoạn không còn xảy ra:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Bảo toàn liên tục và tích phân).** Nếu $f_n \to f$ đều trên $[a, b]$ và mọi $f_n$ đều liên tục, thì:
@@ -88,7 +88,7 @@ $$\lvert f(x) - f(x_0)\rvert \le \lvert f(x) - f_n(x)\rvert + \lvert f_n(x) - f_
 *2. Tích phân:* $\displaystyle\left\lvert \int_a^b f_n(x)\,dx - \int_a^b f(x)\,dx\right\rvert \le \int_a^b \lvert f_n(x) - f(x)\rvert\,dx \le (b-a)\sup_{x\in[a,b]}\lvert f_n(x) - f(x)\rvert \to 0$.
 </div>
 
-Để kiểm tra hội tụ đều cho một chuỗi hàm $\sum u_n(x)$ mà không cần biết trước tổng $f(x)$, Weierstrass đưa ra tiêu chuẩn thực hành cực mạnh: chặn từng số hạng bởi một chuỗi số hội tụ!
+Để kiểm tra hội tụ đều cho một chuỗi hàm $\sum u_n(x)$ mà không cần biết trước tổng $f(x)$, Weierstrass đưa ra tiêu chuẩn bằng cách chặn từng số hạng bởi một chuỗi số hội tụ:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 2 (Tiêu chuẩn M của Weierstrass).** Nếu $\lvert u_n(x)\rvert \le M_n$ với mọi $x \in I$ và chuỗi hằng số $\sum_{n=1}^\infty M_n$ hội tụ, thì chuỗi hàm $\sum_{n=1}^\infty u_n(x)$ hội tụ đều (và tuyệt đối) trên $I$.
@@ -103,7 +103,7 @@ mà vế phải là một dãy số không phụ thuộc vào $x$ và tiến v�
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả cho chuỗi lũy thừa.** Nếu $\sum c_n x^n$ có bán kính hội tụ $R > 0$ và $0 < r < R$, thì trên đoạn $[-r, r]$ ta có $\lvert c_n x^n\rvert \le \lvert c_n\rvert r^n = M_n$ và $\sum M_n$ hội tụ (bài 08_02). Do đó, **chuỗi lũy thừa hội tụ đều trên mọi đoạn con $[-r, r]$ nằm bên trong khoảng hội tụ**. Đây chính là cơ sở chặt chẽ giúp mọi phép tích phân và đạo hàm từng số hạng ở bài 08_04 hoàn toàn hợp lệ!
+**Hệ quả cho chuỗi lũy thừa.** Nếu $\sum c_n x^n$ có bán kính hội tụ $R > 0$ và $0 < r < R$, thì trên đoạn $[-r, r]$ ta có $\lvert c_n x^n\rvert \le \lvert c_n\rvert r^n = M_n$ và $\sum M_n$ hội tụ (bài 08_02). Do đó, **chuỗi lũy thừa hội tụ đều trên mọi đoạn con $[-r, r]$ nằm bên trong khoảng hội tụ**. Đây chính là cơ sở chặt chẽ giúp mọi phép tích phân và đạo hàm từng số hạng ở bài 08_04 hoàn toàn hợp lệ.
 </div>
 
 ## 4. Chuỗi Fourier: Biểu diễn hàm tuần hoàn bằng sóng $\sin$ và $\cos$
@@ -120,7 +120,7 @@ $$a_n = \frac{1}{\pi}\int_{-\pi}^{\pi} f(x)\cos nx\,dx, \qquad b_n = \frac{1}{\p
 
 $$\int_{-\pi}^{\pi} \sin mx \sin nx\,dx = \begin{cases} 0 & m \ne n, \\ \pi & m = n \ge 1, \end{cases} \qquad \int_{-\pi}^{\pi} \sin mx \cos nx\,dx = 0.$$
 
-Khi nhân hai vế khai triển của $f(x)$ với $\sin nx$ rồi lấy tích phân trên $[-\pi, \pi]$, mọi số hạng khác $n$ đều triệt tiêu về $0$, chỉ còn lại duy nhất $\pi b_n$!
+Khi nhân hai vế khai triển của $f(x)$ với $\sin nx$ rồi lấy tích phân trên $[-\pi, \pi]$, mọi số hạng khác $n$ đều triệt tiêu về $0$, chỉ còn lại duy nhất $\pi b_n$.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Chuỗi Fourier của sóng vuông).** Xét sóng vuông tuần hoàn chu kỳ $2\pi$: $f(x) = -1$ trên $(-\pi, 0)$ và $f(x) = 1$ trên $(0, \pi)$. Vì $f$ là hàm lẻ nên $a_n = 0$ với mọi $n \ge 0$, còn:
@@ -131,7 +131,7 @@ Vậy ta thu được chuỗi Fourier của sóng vuông:
 
 $$f(x) = \frac{4}{\pi}\left(\sin x + \frac{\sin 3x}{3} + \frac{\sin 5x}{5} + \cdots\right).$$
 
-Thay $x = \tfrac{\pi}{2}$ vào công thức trên: $1 = \tfrac{4}{\pi}\left(1 - \tfrac{1}{3} + \tfrac{1}{5} - \cdots\right)$, ta lại gặp chuỗi Leibniz $\tfrac{\pi}{4}$ từ bài 08_04!
+Thay $x = \tfrac{\pi}{2}$ vào công thức trên: $1 = \tfrac{4}{\pi}\left(1 - \tfrac{1}{3} + \tfrac{1}{5} - \cdots\right)$, ta thu lại được chuỗi Leibniz cho $\tfrac{\pi}{4}$ từ bài 08_04.
 </div>
 
 ## 5. Thí nghiệm số và khám phá: Hiện tượng Gibbs
@@ -154,9 +154,9 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau từ bảng trên:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Mỗi tổng riêng $S_K(x)$ là tổng hữu hạn các hàm $\sin$ nên liên tục. Nếu $S_K$ hội tụ đều trên một khoảng chứa điểm nhảy $x = 0$, theo Định lý 1 hàm giới hạn phải liên tục—mâu thuẫn với bước nhảy của sóng vuông!
-2. Độ cao của đỉnh vọt **không hề biến mất**, luôn tiến về hằng số Gibbs $\approx 1.1790$ (tức vọt khoảng $8.95\%$ bước nhảy $2$). Khi $K$ tăng, vị trí đỉnh $x_{\max} \approx \frac{\pi}{2K}$ chỉ bị ép dồn sát lại gần $0$ (nhọn và hẹp dần).
-3. Với sóng tam giác (như bài 12 phần Demidovich cho $\lvert x\rvert$), hệ số $O(1/n^2)$ giúp chuỗi hội tụ đều theo tiêu chuẩn Weierstrass ($\sum \frac{1}{n^2} < \infty$). Khi đã hội tụ đều, không còn hiện tượng Gibbs nữa!
+1. Mỗi tổng riêng $S_K(x)$ là tổng hữu hạn các hàm $\sin$ nên liên tục. Nếu $S_K$ hội tụ đều trên một khoảng chứa điểm nhảy $x = 0$, theo Định lý 1 hàm giới hạn phải liên tục—mâu thuẫn với bước nhảy của sóng vuông.
+2. Độ cao của đỉnh vọt **không biến mất**, luôn tiến về hằng số Gibbs $\approx 1.1790$ (tức vọt khoảng $8.95\%$ bước nhảy $2$). Khi $K$ tăng, vị trí đỉnh $x_{\max} \approx \frac{\pi}{2K}$ chỉ bị ép dồn sát lại gần $0$ (nhọn và hẹp dần).
+3. Với sóng tam giác (như bài 12 phần Demidovich cho $\lvert x\rvert$), hệ số $O(1/n^2)$ giúp chuỗi hội tụ đều theo tiêu chuẩn Weierstrass ($\sum \frac{1}{n^2} < \infty$). Khi đã hội tụ đều, không còn hiện tượng Gibbs.
 
 </details>
 </div>
@@ -180,8 +180,6 @@ $$\big(\sin(\omega_k p),\, \cos(\omega_k p)\big)_k.$$
 Tương tự như chuỗi Fourier, các tần số thấp nắm bắt vị trí thô ở đầu/cuối đoạn văn, còn các tần số cao phân biệt vị trí chi tiết giữa các từ đứng cạnh nhau.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá, kèm phần bài tập bổ sung theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -229,21 +227,21 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
 7. *(Tư duy lựa chọn)* So sánh chuỗi **Taylor** và chuỗi **Fourier**: loại chuỗi nào chỉ đòi hỏi hàm tuần hoàn/đoạn hữu hạn (kể cả có điểm gãy hoặc nhảy bậc), và loại chuỗi nào đòi hỏi hàm phải cực kỳ trơn (khả vi vô hạn lần) quanh một điểm?
-8. *(Tư duy phản biện)* Một bạn thấy dãy $f_n(x)$ liên tục trên $[0, 1]$ và hội tụ từng điểm về một hàm $f(x)$ **liên tục** trên $[0, 1]$, liền kết luận: *"Vậy $f_n$ chắc chắn phải hội tụ đều về $f$!"* Kết luận này đúng hay sai? Hãy gợi ý một phản ví dụ từ chính bài học này.
+8. *(Tư duy phản biện)* Một học viên thấy dãy $f_n(x)$ liên tục trên $[0, 1]$ và hội tụ từng điểm về một hàm $f(x)$ **liên tục** trên $[0, 1]$, liền kết luận: *"Vậy $f_n$ chắc chắn phải hội tụ đều về $f$."* Kết luận này đúng hay sai? Hãy gợi ý một phản ví dụ từ chính bài học này.
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
 7. **Taylor** khai triển cục bộ quanh một điểm, đòi hỏi đạo hàm mọi cấp tại tâm; **Fourier** khai triển toàn cục trên một chu kỳ $[-\pi, \pi]$, chỉ cần hàm khả tích (hoặc trơn từng khúc) là đủ để tái tạo tín hiệu có góc nhọn hay nhảy bậc.
-8. **Sai!** Hàm giới hạn liên tục là điều kiện *cần*, không phải điều kiện *đủ* cho hội tụ đều. Ví dụ $f_n(x) = n x e^{-nx^2}$ (hoặc $f_n(x) = \frac{nx}{1+n^2x^2}$ ở bài 10 bên dưới) đều liên tục trên $[0, 1]$ và hội tụ từng điểm về hàm liên tục $f(x) \equiv 0$, nhưng vẫn **không** hội tụ đều vì đỉnh nhọn không biến mất!
+8. **Sai.** Hàm giới hạn liên tục là điều kiện *cần*, không phải điều kiện *đủ* cho hội tụ đều. Ví dụ $f_n(x) = n x e^{-nx^2}$ (hoặc $f_n(x) = \frac{nx}{1+n^2x^2}$ ở bài 10 bên dưới) đều liên tục trên $[0, 1]$ và hội tụ từng điểm về hàm liên tục $f(x) \equiv 0$, nhưng vẫn **không** hội tụ đều vì đỉnh nhọn không biến mất.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Trong xử lý tín hiệu hiện đại (như nén ảnh JPEG hay MP3), ta dùng phiên bản rời rạc gọi là **Biến đổi Fourier Rời rạc (DFT)** và thuật toán **Biến đổi Fourier Nhanh (FFT)** giảm độ phức tạp từ $O(N^2)$ xuống $O(N \log N)$. Tìm hiểu vì sao khi nén ảnh có cạnh sắc nét (như chữ đen trên nền trắng) bằng JPEG ở mức nén cao, xung quanh chữ thường xuất hiện các quầng nhiễu gợn sóng—đó chính là hiện tượng Gibbs trong không gian 2D!
+9. *(Đọc thêm)* Trong xử lý tín hiệu hiện đại (như nén ảnh JPEG hay MP3), ta dùng phiên bản rời rạc gọi là **Biến đổi Fourier Rời rạc (DFT)** và thuật toán **Biến đổi Fourier Nhanh (FFT)** giảm độ phức tạp từ $O(N^2)$ xuống $O(N \log N)$. Tìm hiểu vì sao khi nén ảnh có cạnh sắc nét (như chữ đen trên nền trắng) bằng JPEG ở mức nén cao, xung quanh chữ thường xuất hiện các quầng nhiễu gợn sóng—đó chính là hiện tượng Gibbs trong không gian 2D.
 {: start="9"}
 
 **Bổ sung (phong cách Demidovich).**
@@ -272,7 +270,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 ## Tóm tắt
 
 <div class="content-box summary-box textbook-block" markdown="1">
-- **Hội tụ đều:** $\sup_{x\in I}\lvert f_n(x) - f(x)\rvert \to 0$ ("cả đồ thị nằm trong ống $2\varepsilon$"), mạnh hơn hội tụ từng điểm.
+- **Hội tụ đều:** $\sup_{x\in I}\lvert f_n(x) - f(x)\rvert \to 0$ (toàn bộ đồ thị nằm trong dải $2\varepsilon$), mạnh hơn hội tụ từng điểm.
 - **Định lý bảo toàn:** Giới hạn đều của hàm liên tục là hàm liên tục, và cho phép đổi chỗ $\lim$ với $\int_a^b$.
 - **Tiêu chuẩn Weierstrass:** $\lvert u_n(x)\rvert \le M_n$ với $\sum M_n < \infty$ đảm bảo hội tụ đều; chuỗi lũy thừa hội tụ đều trên mọi $[-r, r]$ với $r < R$.
 - **Chuỗi Fourier & Hiện tượng Gibbs:** Sóng vuông $= \tfrac{4}{\pi}\sum_{n\text{ lẻ}}\tfrac{\sin nx}{n}$; tại điểm nhảy, tổng riêng không hội tụ đều và vọt lố $\approx 9\%$ bước nhảy (hiện tượng Gibbs).

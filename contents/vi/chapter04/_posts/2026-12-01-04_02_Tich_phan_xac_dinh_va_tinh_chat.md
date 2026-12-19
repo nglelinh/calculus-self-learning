@@ -25,7 +25,7 @@ excerpt: "Định nghĩa tích phân xác định là giới hạn của tổng 
 
 Ở bài 04_01, tổng Riemann của $y = x^2$ trên $[0, 1]$ cùng tiến về $\dfrac{1}{3}$ với cả ba kiểu điểm mẫu trái, phải và giữa trên phân hoạch đều.
 
-Nhưng trong thực tế khoa học và dữ liệu, mọi thứ phức tạp hơn:
+Tuy nhiên, trong thực tế, bài toán đặt ra phức tạp hơn:
 - Các điểm đo thường **không cách đều nhau**.
 - Vận tốc $v(t) = t - 2$ có thể **âm** khi vật đi lùi, rồi **dương** khi vật đi tới.
 - Hàm số có thể có điểm nhảy bậc hoặc điểm gián đoạn.
@@ -46,7 +46,7 @@ Nếu $\lVert P\rVert$ nhỏ, mọi hình chữ nhật đều mảnh đi đồng
 Về mặt hình học, tích phân xác định $\int_a^b f(x)\,dx$ mang ba trực giác quan trọng:
 1. **Diện tích có dấu:** Phần đồ thị nằm *trên* trục hoành đóng góp giá trị dương, phần nằm *dưới* trục hoành đóng góp giá trị âm.
 2. **Hộp chữ nhật bao quanh:** Nếu $m \le f(x) \le M$ trên $[a, b]$, vùng dưới đồ thị luôn chứa hình chữ nhật cao $m$ và nằm gọn trong hình chữ nhật cao $M$, tức là diện tích bị chặn giữa $m(b-a)$ và $M(b-a)$.
-3. **Tính đối xứng qua trục $Oy$ hoặc gốc $O$:** Trên đoạn đối xứng $[-a, a]$, hai nửa đồ thị của hàm lẻ triệt tiêu nhau hoàn toàn về $0$; còn của hàm chẵn thì cộng hưởng gấp đôi.
+3. **Tính đối xứng qua trục $Oy$ hoặc gốc $O$:** Trên đoạn đối xứng $[-a, a]$, hai nửa đồ thị của hàm lẻ triệt tiêu nhau hoàn toàn về $0$; còn của hàm chẵn thì bằng hai lần tích phân trên $[0, a]$.
 
 
 ### Video ngắn: Tích phân xác định và tính chất hình học
@@ -182,8 +182,6 @@ Một vật chuyển động thẳng với vận tốc $v(t)=t-2$ (m/s), $0\le t
 - **Kinh tế (Doanh thu tích lũy):** Tổng doanh thu từ thời điểm $t=a$ đến $t=b$ khi biết tốc độ doanh thu $r(t)$ (đồng/ngày) là $\int_a^br(t)\,dt$; tính cộng khoảng cho phép cộng tổng doanh thu theo từng quý thành doanh thu cả năm.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 

@@ -18,7 +18,7 @@ excerpt: "Hai phần của định lý cơ bản: đạo hàm của hàm diện 
 - phát biểu và chứng minh hai phần của Định lý cơ bản của giải tích;
 - tính tích phân xác định nhanh chóng bằng công thức Newton–Leibniz;
 - đạo hàm các hàm tích phân có cận là hàm của $x$: $\dfrac{d}{dx}\int_{u(x)}^{v(x)}f(t)\,dt$;
-- nhận diện bẫy sai lầm khi hàm không liên tục trên đoạn tích phân.
+- nhận diện sai lầm khi hàm không liên tục trên đoạn tích phân.
 
 </div>
 
@@ -26,7 +26,7 @@ excerpt: "Hai phần của định lý cơ bản: đạo hàm của hàm diện 
 
 Ở bài 04_01, để tính chính xác $\int_0^1 x^2\,dx = \dfrac{1}{3}$, ta phải biết công thức $\sum_{i=1}^n i^2$ rồi lấy giới hạn. Nếu gặp một tích phân đơn giản khác như $\int_0^\pi \sin x\,dx$ hay $\int_0^1 \dfrac{dx}{1+x^2}$, việc lập tổng Riemann và tính giới hạn trực tiếp sẽ vô cùng vất vả, thậm chí bất khả thi bằng tay.
 
-Hãy nhìn sang một manh mối từ vật lý: nếu $v(t)$ là vận tốc và $s(t)$ là vị trí của vật chuyển động thẳng, ta biết $s'(t) = v(t)$. Khi đó, tổng quãng đường tích lũy trên $[a, b]$ vừa là diện tích dưới đồ thị $\int_a^b v(t)\,dt$, vừa đơn giản bằng hiệu vị trí $s(b) - s(a)$.
+Xét bài toán tương ứng từ vật lý: nếu $v(t)$ là vận tốc và $s(t)$ là vị trí của vật chuyển động thẳng, ta biết $s'(t) = v(t)$. Khi đó, tổng quãng đường tích lũy trên $[a, b]$ vừa là diện tích dưới đồ thị $\int_a^b v(t)\,dt$, vừa đơn giản bằng hiệu vị trí $s(b) - s(a)$.
 
 **Câu hỏi lớn:** Hai khái niệm tưởng như hoàn toàn xa lạ—*độ dốc tiếp tuyến* (đạo hàm) và *diện tích dưới đường cong* (tích phân)—có phải thực chất là **hai phép toán ngược nhau** cho mọi hàm liên tục?
 
@@ -39,11 +39,11 @@ Cho $f$ liên tục trên $[a, b]$. Thay vì giữ cố định cận trên $b$,
 
 $$F(x) = \int_a^x f(t)\,dt.$$
 
-Hình dung $x$ đang trượt sang phải. Khi $x$ nhích thêm một đoạn nhỏ $h$, diện tích $F(x)$ tăng thêm một dải hẹp nằm trên đoạn $[x, x+h]$. Vì $h$ rất nhỏ và $f$ liên tục, dải hẹp này gần như một **hình chữ nhật** có bề rộng $h$ và chiều cao $f(x)$:
+Khi $x$ tăng thêm một đoạn nhỏ $h$, diện tích $F(x)$ tăng thêm một dải hẹp nằm trên đoạn $[x, x+h]$. Vì $h$ rất nhỏ và $f$ liên tục, dải hẹp này gần như một **hình chữ nhật** có bề rộng $h$ và chiều cao $f(x)$:
 
 $$F(x+h) - F(x) \approx f(x) \cdot h \implies \frac{F(x+h) - F(x)}{h} \approx f(x).$$
 
-Khi $h \to 0$, xấp xỉ trở thành đẳng thức chính xác: **$F'(x) = f(x)$**! Nói cách khác, tốc độ phình to của diện tích tích lũy tại điểm $x$ đúng bằng chiều cao của đồ thị tại điểm đó.
+Khi $h \to 0$, xấp xỉ trở thành đẳng thức chính xác: **$F'(x) = f(x)$**. Nói cách khác, tốc độ tăng của diện tích tích lũy tại điểm $x$ đúng bằng chiều cao của đồ thị tại điểm đó.
 
 ## 3. Khám phá quy luật: Thí nghiệm với hàm diện tích và câu hỏi gợi mở
 
@@ -65,7 +65,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. $F'(x) = (x^2)' = 2x = f(x)$: đạo hàm của hàm diện tích trả lại đúng hàm gốc dưới dấu tích phân.
 2. $F_1(x) = x^2 - 1$ chỉ sai khác $F(x)$ một **hằng số** ($-1$). Vì đạo hàm của hằng số bằng $0$ nên $F_1'(x) = 2x = f(x)$ không đổi.
-3. $G(3) - G(1) = (9 + 100) - (1 + 100) = 8$, bằng đúng $\int_1^3 2t\,dt = F_1(3)$. Hằng số $+100$ tự động bị triệt tiêu khi lấy hiệu $G(b) - G(a)$!
+3. $G(3) - G(1) = (9 + 100) - (1 + 100) = 8$, bằng đúng $\int_1^3 2t\,dt = F_1(3)$. Hằng số $+100$ tự động bị triệt tiêu khi lấy hiệu $G(b) - G(a)$.
 
 </details>
 
@@ -142,7 +142,7 @@ $$\frac{d}{dx}\int_{u(x)}^{v(x)}f(t)\,dt=f\bigl(v(x)\bigr)v'(x)-f\bigl(u(x)\bigr
 
 $$\int_{-1}^1\dfrac{dx}{x^2}=\Big[-\dfrac1x\Big]_{-1}^1=-1-1=-2.$$
 
-Kết quả âm cho một hàm luôn dương: **vô lý!** Lý do: $\dfrac{1}{x^2}$ không bị chặn gần $x = 0$, không khả tích Riemann trên $[-1,1]$, và Định lý 2 đòi hỏi $f$ phải **liên tục trên cả đoạn**. Đây là tích phân suy rộng phân kỳ (bài 05_05).
+Kết quả âm cho một hàm luôn dương là **vô lý**. Lý do: $\dfrac{1}{x^2}$ không bị chặn gần $x = 0$, không khả tích Riemann trên $[-1,1]$, và Định lý 2 đòi hỏi $f$ phải **liên tục trên cả đoạn**. Đây là tích phân suy rộng phân kỳ (bài 05_05).
 </div>
 
 ## Video ngắn
@@ -153,7 +153,7 @@ Kết quả âm cho một hàm luôn dương: **vô lý!** Lý do: $\dfrac{1}{x^
 
 ## 6. Ứng dụng
 
-Định lý cơ bản biến bài toán "tìm tổng tích lũy" và bài toán "tìm tốc độ thay đổi" thành hai mặt của cùng một đồng xu:
+Định lý cơ bản liên kết chặt chẽ bài toán "tìm tổng tích lũy" và bài toán "tìm tốc độ thay đổi":
 
 ### Nhóm A – Vật lý & Kinh tế (Từ tốc độ biên về tổng tích lũy)
 
@@ -172,8 +172,6 @@ Ví dụ: phân phối mũ (mô hình thời gian chờ) có $p(t)=\lambda e^{-\
 $$P(X\le x)=\int_0^x\lambda e^{-\lambda t}\,dt=\Big[-e^{-\lambda t}\Big]_0^x=1-e^{-\lambda x}.$$
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 

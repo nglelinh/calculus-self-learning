@@ -23,7 +23,7 @@ excerpt: "Chuỗi Taylor, khi nào chuỗi bằng hàm; khai triển của e^x, 
 
 ## 1. Bài toán mở đầu: Máy tính bỏ túi tính $\sin(0.2)$ hay $\ln 2$ bằng cách nào?
 
-Khi bạn bấm $\sin(0.2)$ hoặc $\ln 2$ trên máy tính bỏ túi, bộ vi xử lý không có "bộ nhớ tra bảng" chứa vô hạn giá trị của hàm lượng giác hay logarit; phần cứng chỉ biết cộng, trừ, nhân, chia.
+Khi tính $\sin(0.2)$ hoặc $\ln 2$ trên máy tính bỏ túi, bộ vi xử lý không có bảng tra chứa vô hạn giá trị của hàm lượng giác hay logarit; phần cứng chỉ thực hiện bốn phép toán cộng, trừ, nhân, chia.
 
 Trong bài 08_01 và 08_02, ta đã biết cách dựng đa thức Taylor và xét miền hội tụ của chuỗi lũy thừa. Một câu hỏi tự nhiên nảy sinh:
 1. Nếu kéo dài đa thức Taylor đến vô hạn, liệu chuỗi thu được có **luôn bằng** lại đúng hàm $f(x)$ ban đầu không?
@@ -44,13 +44,13 @@ $$\sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!}(x-a)^n = f(a) + f'(a)(x-a) + \frac{f''
 Khi $a = 0$, chuỗi này được gọi là **chuỗi Maclaurin**.
 </div>
 
-Trực giác ban đầu dễ khiến ta lầm tưởng: "Hàm càng trơn, có đạo hàm mọi cấp thì chuỗi Taylor tất nhiên phải bằng hàm đó." **Điều này không tự động đúng!**
+Trực giác ban đầu dễ dẫn đến ngộ nhận: "Hàm càng trơn, có đạo hàm mọi cấp thì chuỗi Taylor tất nhiên phải bằng hàm đó." **Điều này không phải lúc nào cũng đúng.**
 
 Chuỗi Taylor hội tụ về đúng $f(x)$ khi và chỉ khi phần dư $R_n(x) = f(x) - T_n(x) \to 0$ khi $n \to \infty$. Xét phản ví dụ kinh điển của Cauchy:
 
 $$f(x) = \begin{cases} e^{-1/x^2} & \text{nếu } x \ne 0, \\ 0 & \text{nếu } x = 0. \end{cases}$$
 
-Hàm này cực kỳ phẳng tại $x = 0$: mọi đạo hàm tại $0$ đều bằng $0$ ($f^{(n)}(0) = 0$ với mọi $n$). Do đó chuỗi Maclaurin của nó là $0 + 0x + 0x^2 + \cdots \equiv 0$, hội tụ tại mọi $x$ nhưng chỉ bằng $f(x)$ tại duy nhất $x = 0$!
+Hàm này có đồ thị rất phẳng tại $x = 0$: mọi đạo hàm tại $0$ đều bằng $0$ ($f^{(n)}(0) = 0$ với mọi $n$). Do đó chuỗi Maclaurin của nó là $0 + 0x + 0x^2 + \cdots \equiv 0$, hội tụ tại mọi $x$ nhưng chỉ bằng $f(x)$ tại duy nhất $x = 0$.
 
 ## 3. Bản chất toán học: Khi nào chuỗi bằng hàm & Năm khai triển gốc
 
@@ -96,7 +96,7 @@ với hệ số nhị thức tổng quát $\binom{\alpha}{n} = \dfrac{\alpha(\al
 
 ## 4. Công thức Euler: Liên kết giữa hàm mũ và lượng giác
 
-Một trong những phép màu đẹp nhất của toán học xuất hiện khi thay $x$ bằng $ix$ (với $i^2 = -1$) vào chuỗi Maclaurin của $e^x$ rồi tách các số hạng chẵn và lẻ:
+Một kết quả quan trọng thu được khi thay $x$ bằng $ix$ (với $i^2 = -1$) vào chuỗi Maclaurin của $e^x$ rồi tách các số hạng chẵn và lẻ:
 
 $$e^{ix} = \left(1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots\right) + i\left(x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots\right) = \cos x + i\sin x.$$
 
@@ -120,14 +120,14 @@ Bảng so sánh giá trị tổng $N$ số hạng đầu tiên:
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
 1. Để Cách 1 đạt sai số $< 10^{-5}$ (như $4$ số hạng của Cách 2), cần cộng khoảng bao nhiêu số hạng?
-2. Tại sao chỉ bằng một phép đổi biến $\ln\frac{1+x}{1-x}$, tốc độ hội tụ lại tăng vọt từ chậm như rùa lên nhanh như tên lửa?
+2. Tại sao chỉ bằng một phép đổi biến $\ln\frac{1+x}{1-x}$, tốc độ hội tụ lại tăng từ rất chậm thành rất nhanh?
 3. Nếu muốn tính $\ln 3$ bằng Cách 2, ta cần chọn $x$ bằng bao nhiêu?
 
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Vì chuỗi Cách 1 đan dấu với số hạng $\frac{1}{n}$, sai số cỡ $\frac{1}{N+1}$. Muốn $< 10^{-5}$ cần khoảng **$100{,}000$ số hạng**!
-2. Cách 1 đánh giá tại đúng rìa bán kính hội tụ $x = 1$, nơi lũy thừa $1^n = 1$ không hề co lại. Cách 2 chỉ chứa lũy thừa lẻ của $x = \frac{1}{3}$ sâu bên trong khoảng hội tụ, nên mỗi bước cộng thêm một nhân tử $x^2 = \frac{1}{9}$, sai số giảm gần $10$ lần mỗi số hạng!
+1. Vì chuỗi Cách 1 đan dấu với số hạng $\frac{1}{n}$, sai số cỡ $\frac{1}{N+1}$. Để sai số nhỏ hơn $10^{-5}$ cần khoảng **$100{,}000$ số hạng**.
+2. Cách 1 đánh giá tại đúng rìa bán kính hội tụ $x = 1$, nơi lũy thừa $1^n = 1$ không hề co lại. Cách 2 chỉ chứa lũy thừa lẻ của $x = \frac{1}{3}$ sâu bên trong khoảng hội tụ, nên mỗi bước cộng thêm một nhân tử $x^2 = \frac{1}{9}$, sai số giảm gần $10$ lần sau mỗi số hạng.
 3. Giải $\frac{1+x}{1-x} = 3 \implies 1 + x = 3 - 3x \implies x = \frac{1}{2}$ (nằm gọn trong $(-1, 1)$).
 
 </details>
@@ -170,7 +170,7 @@ Theo thuyết tương đối hẹp, động năng của vật khối lượng $m
 
 $$\gamma = 1 + \frac{1}{2}\frac{v^2}{c^2} + \frac{3}{8}\frac{v^4}{c^4} + \cdots \quad\Rightarrow\quad mc^2(\gamma - 1) = \frac{1}{2}mv^2 + \frac{3}{8}m\frac{v^4}{c^2} + \cdots$$
 
-Số hạng đầu tiên chính là động năng cổ điển của Newton! Ở tốc độ thường ngày ($v \ll c$), các số hạng sau nhỏ không đáng kể; khi $v = 0.1c$, giá trị đúng $\gamma - 1 = 0.0050378$, còn hai số hạng đầu đã cho $0.0050375$.
+Số hạng đầu tiên chính là động năng cổ điển của Newton. Ở tốc độ thường ngày ($v \ll c$), các số hạng sau nhỏ không đáng kể; khi $v = 0.1c$, giá trị đúng $\gamma - 1 = 0.0050378$, còn hai số hạng đầu đã cho $0.0050375$.
 
 ### Nhóm B – Học máy: Hàm kích hoạt gần gốc tọa độ
 
@@ -178,11 +178,9 @@ Trong mạng nơ-ron sâu, hai hàm kích hoạt kinh điển có khai triển M
 
 $$\tanh x = x - \frac{x^3}{3} + \cdots, \qquad \sigma(x) = \frac{1}{1+e^{-x}} = \frac{1}{2} + \frac{x}{4} - \frac{x^3}{48} + \cdots$$
 
-Khi $x$ nhỏ, cả hai hàm đều gần như **tuyến tính** (chỉ lệch bởi $O(x^3)$). Điều này giải thích một lỗi khởi tạo trọng số kinh điển: nếu khởi tạo trọng số quá nhỏ, tín hiệu đi qua mọi lớp đều rơi vào vùng tuyến tính của $\tanh$ hoặc $\sigma$, khiến mạng nhiều lớp sụp đổ thành tương đương với một phép biến đổi tuyến tính duy nhất và mất khả năng học đặc trưng phi tuyến!
+Khi $x$ nhỏ, cả hai hàm đều gần như **tuyến tính** (chỉ lệch bởi $O(x^3)$). Điều này giải thích một lỗi khởi tạo trọng số kinh điển: nếu khởi tạo trọng số quá nhỏ, tín hiệu đi qua mọi lớp đều rơi vào vùng tuyến tính của $\tanh$ hoặc $\sigma$, khiến mạng nhiều lớp suy biến thành tương đương với một phép biến đổi tuyến tính duy nhất và mất khả năng học đặc trưng phi tuyến.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá, kèm phần bài tập bổ sung theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -237,7 +235,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Nên **nhân hai chuỗi** $(1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \frac{x^4}{24})(1 - x + x^2 - x^3 + x^4)$, nhanh hơn rất nhiều và ít sai sót hơn so với áp dụng quy tắc thương để lấy đạo hàm đến cấp $4$.
-8. Miền hội tụ của $\ln(1+x)$ là $(-1, 1]$, nên tại $x = 2$ chuỗi phân kỳ! Để tính $\ln 3$, có thể viết $\ln 3 = -\ln\frac{1}{3} = -\ln(1 - \frac{2}{3})$ (với $x = -\frac{2}{3} \in (-1, 1]$) hoặc dùng $\ln\frac{1+x}{1-x}$ tại $x = \frac{1}{2}$ như Thí nghiệm 1.
+8. Miền hội tụ của $\ln(1+x)$ là $(-1, 1]$, nên tại $x = 2$ chuỗi phân kỳ. Để tính $\ln 3$, có thể viết $\ln 3 = -\ln\frac{1}{3} = -\ln(1 - \frac{2}{3})$ (với $x = -\frac{2}{3} \in (-1, 1]$) hoặc dùng $\ln\frac{1+x}{1-x}$ tại $x = \frac{1}{2}$ như Thí nghiệm 1.
 {: start="7"}
 
 </details>

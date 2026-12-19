@@ -26,7 +26,7 @@ excerpt: "Giá trị trung bình của hàm trên một đoạn, định lý gi�
 Hãy xét hai câu hỏi quen thuộc nhưng ẩn chứa hai khái niệm trung bình hoàn toàn khác nhau:
 
 1. **Nhiệt độ trung bình trong ngày:** Nếu bạn đo nhiệt độ mỗi giờ được $24$ số liệu, trung bình là $\tfrac{1}{24}\sum_{i=1}^{24} T_i$. Nhưng nhiệt độ ngoài trời biến thiên *liên tục* tại vô hạn thời điểm trong ngày. Làm sao tính trung bình của vô hạn giá trị?
-2. **Bí ẩn con số 220 V trên ổ điện:** Điện áp lưới xoay chiều ở Việt Nam biến thiên theo hàm sin: $v(t) = V_0\sin(\omega t)$, nửa chu kỳ dương và nửa chu kỳ âm đối xứng nhau. Nếu lấy trung bình cộng thông thường trên một chu kỳ, $\bar v = 0\text{ V}$! Vậy tại sao dòng điện có trung bình bằng $0$ lại làm ấm đun nước sôi sùng sục, và con số **220 V** ghi trên thiết bị điện thực chất đo đại lượng gì?
+2. **Bí ẩn con số 220 V trên ổ điện:** Điện áp lưới xoay chiều ở Việt Nam biến thiên theo hàm sin: $v(t) = V_0\sin(\omega t)$, nửa chu kỳ dương và nửa chu kỳ âm đối xứng nhau. Nếu lấy trung bình cộng thông thường trên một chu kỳ, $\bar v = 0\text{ V}$. Vậy tại sao dòng điện có trung bình bằng $0$ vẫn làm nóng ấm đun nước, và con số **220 V** ghi trên thiết bị điện thực chất đo đại lượng gì?
 
 ## 2. Trực giác hình học và vật lý
 
@@ -37,7 +37,7 @@ Hãy xét hai câu hỏi quen thuộc nhưng ẩn chứa hai khái niệm trung 
    $$\frac{1}{n}\sum_{i=1}^n f(x_i) = \frac{1}{b-a}\sum_{i=1}^n f(x_i)\,\Delta x \xrightarrow{n \to \infty} \frac{1}{b-a}\int_a^b f(x)\,dx.$$
    Về mặt hình học, $\bar f$ chính là **chiều cao của một hình chữ nhật** có đáy $[a, b]$ và có *cùng diện tích (có dấu)* với miền nằm dưới đồ thị $y = f(x)$ — giống như ta san phẳng các đỉnh đồi để lấp đầy các thung lũng cho đến khi mặt nước nằm ngang ở độ cao $\bar f$.
 
-2. **Tại sao điện xoay chiều cần bình phương trước khi lấy trung bình (RMS)?** Công suất tỏa nhiệt trên điện trở $R$ là $P(t) = \dfrac{v(t)^2}{R}$. Dù điện áp $v(t)$ âm hay dương, $v(t)^2$ luôn không âm: dòng điện chạy xuôi hay chạy ngược đều làm nóng dây điện trở! Để tìm một điện áp *một chiều* tương đương tạo ra cùng công suất tỏa nhiệt trung bình, ta phải:
+2. **Tại sao điện xoay chiều cần bình phương trước khi lấy trung bình (RMS)?** Công suất tỏa nhiệt trên điện trở $R$ là $P(t) = \dfrac{v(t)^2}{R}$. Dù điện áp $v(t)$ âm hay dương, $v(t)^2$ luôn không âm: dòng điện theo cả hai chiều đều tỏa nhiệt trên điện trở. Để tìm một điện áp *một chiều* tương đương tạo ra cùng công suất tỏa nhiệt trung bình, ta phải:
    - **Bình phương** tín hiệu ($v^2$, *Square*),
    - **Lấy trung bình** trên một chu kỳ (*Mean*),
    - **Khai căn bậc hai** (*Root*) để đưa kết quả về đúng đơn vị Volt.
@@ -81,7 +81,7 @@ Theo Định lý giá trị trung gian (bài 01_06), một hàm liên tục nh�
 
 **Hai điểm cần lưu ý:**
 1. **Giả thiết liên tục là bắt buộc:** Nếu hàm bị gián đoạn, Định lý 1 có thể sai. Chẳng hạn hàm bằng $0$ trên $[0, 1)$ và bằng $1$ trên $[1, 2]$ có giá trị trung bình $\bar f = \tfrac{1}{2}$, nhưng bản thân hàm chỉ nhận giá trị $0$ và $1$, không bao giờ đạt $\tfrac{1}{2}$.
-2. **Liên hệ với Định lý Lagrange:** Nếu $F$ là một nguyên hàm của $f$ trên $[a, b]$, thì $\tfrac{1}{b-a}\int_a^b f(x)\,dx = \tfrac{F(b)-F(a)}{b-a}$. Vậy $f(c) = \bar f$ chính là $F'(c) = \tfrac{F(b)-F(a)}{b-a}$ — Định lý giá trị trung bình cho tích phân thực chất là Định lý Lagrange viết dưới ngôn ngữ tích phân!
+2. **Liên hệ với Định lý Lagrange:** Nếu $F$ là một nguyên hàm của $f$ trên $[a, b]$, thì $\tfrac{1}{b-a}\int_a^b f(x)\,dx = \tfrac{F(b)-F(a)}{b-a}$. Vậy $f(c) = \bar f$ chính là $F'(c) = \tfrac{F(b)-F(a)}{b-a}$ — Định lý giá trị trung bình cho tích phân thực chất là Định lý Lagrange viết dưới dạng tích phân.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Trung bình của $f(x)=x^2$ trên $[0,3]$ là $\bar f=\tfrac{1}{3}\int_0^3 x^2\,dx=3$. Điểm $c\in[0,3]$ thỏa $c^2=3$ là $c=\sqrt{3}\approx 1.73$.
@@ -117,7 +117,7 @@ Lưới điện Việt Nam ghi $220\text{ V}$ là giá trị hiệu dụng; vậ
 | Sóng sin $V_0\sin(\omega t)$ | $0$ | $V_0/\sqrt{2} \approx 0.707\,V_0$ | $\sqrt{2} \approx 1.414$ |
 | Sóng răng cưa / tam giác | $0$ | $V_0/\sqrt{3} \approx 0.577\,V_0$ | $\sqrt{3} \approx 1.732$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Câu hỏi phân tích:
 1. Trong cả $4$ trường hợp, mối quan hệ bất đẳng thức giữa $\lvert \bar f\rvert$ và $f_{\text{rms}}$ là gì?
 2. Tại sao sóng vuông $\pm V_0$ có $\bar f = 0$ nhưng lại tỏa nhiệt mạnh ngang bằng điện một chiều $V_0$?
 3. Với cùng giá trị hiệu dụng $220\text{ V}$, sóng nào đòi hỏi lớp vỏ cách điện chịu được điện áp đỉnh $V_0$ cao nhất?
@@ -204,7 +204,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm: Định lý giá trị trung bình có trọng số & Chuỗi Fourier)* Trong Định lý 1, ta có $\int_a^b f(x)g(x)\,dx = f(c)\int_a^b g(x)\,dx$ nếu $f$ liên tục và $g \ge 0$ trên $[a, b]$. Ngoài ra, hãy quan sát bài tập 13 bên dưới: hai sóng $\sin(\omega t)$ và $\cos(2\omega t)$ có tích phân tích bằng $0$ trên một chu kỳ (*trực giao*). Nhờ tính trực giao này, giá trị bình phương trung bình của một tín hiệu âm thanh tổng hợp từ nhiều tần số đúng bằng tổng bình phương các biên độ hiệu dụng của từng tần số thành phần (Định lý Parseval)!
+9. *(Đọc thêm: Định lý giá trị trung bình có trọng số & Chuỗi Fourier)* Trong Định lý 1, ta có $\int_a^b f(x)g(x)\,dx = f(c)\int_a^b g(x)\,dx$ nếu $f$ liên tục và $g \ge 0$ trên $[a, b]$. Ngoài ra, hãy quan sát bài tập 13 bên dưới: hai sóng $\sin(\omega t)$ và $\cos(2\omega t)$ có tích phân tích bằng $0$ trên một chu kỳ (*trực giao*). Nhờ tính trực giao này, giá trị bình phương trung bình của một tín hiệu âm thanh tổng hợp từ nhiều tần số đúng bằng tổng bình phương các biên độ hiệu dụng của từng tần số thành phần (Định lý Parseval).
 {: start="9"}
 
 <details markdown="1">

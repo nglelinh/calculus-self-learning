@@ -39,11 +39,11 @@ Với chuỗi số dương ($a_n \ge 0$), dãy tổng riêng $S_N = a_1 + \dots 
 ![Tiêu chuẩn tích phân cho chuỗi 1/n^2]({{ site.baseurl }}/img/chapter07/07_03_integral_comparison_test.svg)
 *Mỗi hình chữ nhật $1/n^2$ nằm hoàn toàn dưới đường cong $1/x^2$ trên $[n-1, n]$, chứng minh $\sum 1/n^2$ hội tụ.*
 
-Để biết một cầu thang đi lên vô hạn bước ($S_N$) có chạm trần hữu hạn hay không, ta có ba trực giác hình học tự nhiên:
+Để kiểm tra dãy tổng riêng $S_N$ tăng có bị chặn trên hay không, ta xét ba cách tiếp cận hình học:
 
 1. **So với diện tích dưới đường cong (Tiêu chuẩn tích phân):** Xem mỗi số hạng $a_n = f(n)$ là diện tích một hình chữ nhật rộng $1$, cao $f(n)$. Nếu $f(x)$ là hàm dương và giảm, các hình chữ nhật này kẹp sát lấy đồ thị $y = f(x)$ — nên tổng các bậc thang $\sum f(n)$ và diện tích liên tục $\int_1^\infty f(x)\,dx$ buộc phải **cùng hữu hạn hoặc cùng vô hạn**.
 2. **Đo bằng thước chuẩn (Tiêu chuẩn so sánh):** Nếu chuỗi của bạn nhỏ hơn một chuỗi đã biết hội tụ (như $\sum \tfrac{1}{n^2}$ hay $\sum r^n$), tổng riêng của nó không thể vượt trần. Ở xa vô cùng, chỉ cần giữ lại số hạng "trội nhất" ở tử và mẫu là đủ đoán hành vi chuỗi.
-3. **Kiểm tra độ co theo cấp số nhân (Tỷ số & Căn):** Nếu từ một lúc nào đó, số hạng sau chỉ bằng khoảng $\rho < 1$ lần số hạng trước ($a_{n+1} \approx \rho a_n$), thì phần đuôi chuỗi co lại nhanh như một chuỗi hình học công bội $\rho$, chắc chắn bị chặn!
+3. **Kiểm tra độ co theo cấp số nhân (Tỷ số & Căn):** Nếu từ một lúc nào đó, số hạng sau chỉ bằng khoảng $\rho < 1$ lần số hạng trước ($a_{n+1} \approx \rho a_n$), thì phần đuôi chuỗi co lại nhanh như một chuỗi hình học công bội $\rho$, thì dãy tổng riêng bị chặn.
 
 ### Video ngắn: Tiêu chuẩn hội tụ chuỗi số dương
 
@@ -67,10 +67,10 @@ Với chuỗi số dương ($a_n \ge 0$), dãy tổng riêng $S_N = a_1 + \dots 
 | $50$ | $4.4992$ | $1.6251$ | $6.3891$ | $0.9612$ | $0.0392$ |
 | $100$ | $5.1874$ | $1.6350$ | $6.3891$ | $0.9803$ | $0.0198$ |
 
-Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
+Câu hỏi phân tích từ bảng trên:
 1. Chuỗi 2 ($\sum 1/n^2$) và Chuỗi 3 ($\sum 2^n/n!$) hội tụ, nhưng tốc độ "đứng yên" của tổng riêng khác nhau thế nào?
 2. Tỷ số $\dfrac{a_{N+1}}{a_N}$ của Chuỗi 3 tiến về đâu? Còn của Chuỗi 2 tiến về đâu?
-3. Với Chuỗi 1 ($\sum 1/n$), tỷ số $\dfrac{a_{N+1}}{a_N} = \dfrac{N}{N+1}$ cũng tiến về $1$ giống hệt Chuỗi 2! Vậy chỉ nhìn giới hạn của tỷ số có phân biệt được hội tụ và phân kỳ cho họ $\sum 1/n^p$ không?
+3. Với Chuỗi 1 ($\sum 1/n$), tỷ số $\dfrac{a_{N+1}}{a_N} = \dfrac{N}{N+1}$ cũng tiến về $1$ tương tự Chuỗi 2. Vậy chỉ nhìn giới hạn của tỷ số có phân biệt được hội tụ và phân kỳ cho họ $\sum 1/n^p$ không?
 4. Trong bảng, Chuỗi 2 còn thiếu khoảng bao nhiêu so với giới hạn đúng $\pi^2/6 \approx 1.64493$ tại $N = 100$? Làm sao ước lượng phần dư đó?
 
 <details markdown="1">
@@ -78,8 +78,8 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 
 1. Chuỗi 3 gần như đạt giới hạn ($e^2 - 1 \approx 6.389056$) ngay từ $N = 10$; trong khi Chuỗi 2 mới đạt $1.6350$ ở $N = 100$ (vẫn còn cách $\pi^2/6 \approx 1.6449$ khoảng $0.01$).
 2. Chuỗi 3: $\dfrac{2}{N+1} \to 0$. Chuỗi 2: $\left(\dfrac{N}{N+1}\right)^2 \to 1$.
-3. **Không!** Mọi chuỗi $p$ ($\sum 1/n^p$) đều có $\lim \dfrac{a_{n+1}}{a_n} = 1$, dù $p=1$ phân kỳ còn $p=2$ hội tụ. Tỷ số $\rho = 1$ là vùng "mù" của tiêu chuẩn d'Alembert.
-4. Sai số tại $N=100$ là $R_{100} \approx 0.00995 \approx \dfrac{1}{100} = \int_{100}^\infty \dfrac{dx}{x^2}$. Tiêu chuẩn tích phân cho phép chặn phần dư chính xác!
+3. **Không.** Mọi chuỗi $p$ ($\sum 1/n^p$) đều có $\lim \dfrac{a_{n+1}}{a_n} = 1$, dù $p=1$ phân kỳ còn $p=2$ hội tụ. Tỷ số $\rho = 1$ là vùng "mù" của tiêu chuẩn d'Alembert.
+4. Sai số tại $N=100$ là $R_{100} \approx 0.00995 \approx \dfrac{1}{100} = \int_{100}^\infty \dfrac{dx}{x^2}$. Tiêu chuẩn tích phân cho phép chặn phần dư.
 
 </details>
 </div>
@@ -118,7 +118,7 @@ Tiêu chuẩn tích phân cũng giải thích vì sao $\sum_{n\le N}\tfrac{1}{n}
 </div>
 
 <div class="content-box insight-box textbook-block" markdown="1">
-**Chiến lược chọn tiêu chuẩn nhanh.**
+**Quy tắc chọn tiêu chuẩn.**
 
 1. Số hạng $a_n$ không dần về $0$? **Phân kỳ ngay** (Điều kiện cần, bài 07_02).
 2. Phân thức của lũy thừa $n$ (có căn, có $\ln$)? **So sánh** hoặc **so sánh giới hạn** với chuỗi $p$ (giữ lại số hạng trội nhất ở tử và mẫu).
@@ -150,7 +150,7 @@ Nếu $\int_1^\infty f$ hội tụ thì $S_N\le a_1+\int_1^\infty f$ bị chặn
 **Điểm cần lưu ý ("Tại sao $\rho = 1$ lại bất phân?"):**
 Cả tiêu chuẩn d'Alembert và Cauchy thực chất đều đang **so sánh ngầm chuỗi $\sum a_n$ với một chuỗi hình học $\sum q^n$**. Chúng cực kỳ mạnh khi số hạng giảm (hoặc tăng) ở cấp độ hàm mũ/giai thừa, nhưng lại quá "thô" đối với cấp độ đa thức $1/n^p$:
 
-$$\frac{a_{n+1}}{a_n} = \left(\frac{n}{n+1}\right)^p \to 1 \quad \text{với mọi } p \in \mathbb{R}!$$
+$$\frac{a_{n+1}}{a_n} = \left(\frac{n}{n+1}\right)^p \to 1 \quad \text{với mọi } p \in \mathbb{R}.$$
 
 Vì vậy, khi gặp $\rho = 1$, ta phải chuyển sang tiêu chuẩn so sánh với chuỗi $p$, tiêu chuẩn tích phân, hoặc tiêu chuẩn tinh hơn (như tiêu chuẩn Raabe ở cuối bài).
 
@@ -193,8 +193,6 @@ Vì vậy, khi gặp $\rho = 1$, ta phải chuyển sang tiêu chuẩn so sánh 
   Để $\dfrac{1}{2N^2} < 10^{-3} \iff N^2 > 500 \implies N \ge 23$. Chỉ cần cộng $23$ số hạng đầu, ta chắc chắn sai số dưới $10^{-3}$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm phần bài tập bổ sung và góc bài tập nâng cao từ Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -249,7 +247,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. (a) So sánh giới hạn với $1/n^2$ (hội tụ); (b) D'Alembert tỷ số ($\rho = 3/e > 1$, phân kỳ); (c) Cauchy căn ($\rho = 2/3 < 1$, hội tụ); (d) So sánh trực tiếp $\dfrac{\arctan n}{n^2} < \dfrac{\pi/2}{n^2}$ (hội tụ).
-8. **Sai!** Chuỗi điều hòa $a_n = \dfrac{1}{n}$ có $\dfrac{a_{n+1}}{a_n} = \dfrac{n}{n+1} < 1$ với mọi $n$, nhưng vẫn phân kỳ. Điều kiện $\lim \dfrac{a_{n+1}}{a_n} = \rho < 1$ buộc tỷ số bị chặn tách khỏi $1$ (nhỏ hơn một số $q < 1$ cố định), còn chỉ nhỏ hơn $1$ thì tỷ số có thể tiến sát $1$ quá nhanh khiến chuỗi không co kịp.
+8. **Sai.** Chuỗi điều hòa $a_n = \dfrac{1}{n}$ có $\dfrac{a_{n+1}}{a_n} = \dfrac{n}{n+1} < 1$ với mọi $n$, nhưng vẫn phân kỳ. Điều kiện $\lim \dfrac{a_{n+1}}{a_n} = \rho < 1$ buộc tỷ số bị chặn tách khỏi $1$ (nhỏ hơn một số $q < 1$ cố định), còn chỉ nhỏ hơn $1$ thì tỷ số có thể tiến sát $1$ quá nhanh khiến chuỗi không co kịp.
 {: start="7"}
 
 </details>
@@ -261,7 +259,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
    $$\sum \frac{1}{n}, \quad \sum \frac{1}{n\ln n}, \quad \sum \frac{1}{n\ln n \ln(\ln n)}, \quad \sum \frac{1}{n\ln n \ln(\ln n)\ln(\ln\ln n)}, \dots$$
 
-   Dùng tiêu chuẩn tích phân, chứng minh mọi chuỗi trong thang logarit trên đều **phân kỳ** (ngày càng chậm hơn), nhưng nếu nâng lũy thừa nhân tử cuối cùng lên $1 + \varepsilon$ ($\varepsilon > 0$ nhỏ tùy ý) thì lại **hội tụ**! Không có "chuỗi phân kỳ chậm nhất" hay "chuỗi hội tụ chậm nhất".
+   Dùng tiêu chuẩn tích phân, chứng minh mọi chuỗi trong thang logarit trên đều **phân kỳ** (ngày càng chậm hơn), nhưng nếu nâng lũy thừa nhân tử cuối cùng lên $1 + \varepsilon$ ($\varepsilon > 0$ nhỏ tùy ý) thì lại **hội tụ**. Không có "chuỗi phân kỳ chậm nhất" hay "chuỗi hội tụ chậm nhất".
 {: start="9"}
 
 **Bài tập bổ sung (phong cách Demidovich).**

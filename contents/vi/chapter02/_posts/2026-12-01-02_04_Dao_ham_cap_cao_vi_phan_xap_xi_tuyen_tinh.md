@@ -59,16 +59,16 @@ Câu hỏi đặt ra là: **có quy tắc nào cho ta biết ngay độ nhạy c
 | $0{,}1$ | $2{,}024846$ | $2{,}025000$ | $0{,}000154$ | $0{,}0154$ |
 | $0{,}01$ | $2{,}00249844$ | $2{,}00250000$ | $0{,}00000156$ | $0{,}0156$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Xét $3$ câu hỏi sau:
 1. Khi giảm $h$ đi $10$ lần (từ $0{,}1$ xuống $0{,}01$), sai số giảm đi khoảng bao nhiêu lần?
-2. Quan sát cột cuối cùng $\dfrac{\text{Sai số}}{h^2} \approx 0{,}0156 \approx \dfrac{1}{64}$. Hãy tính $\dfrac{1}{2}\lvert f''(4)\rvert$ và so sánh!
+2. Quan sát cột cuối cùng $\dfrac{\text{Sai số}}{h^2} \approx 0{,}0156 \approx \dfrac{1}{64}$. Tính $\dfrac{1}{2}\lvert f''(4)\rvert$ và so sánh hai giá trị.
 3. Vì sao $L(4+h)$ luôn lớn hơn giá trị đúng $\sqrt{4+h}$?
 
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Sai số giảm khoảng **$100$ lần** ($0{,}000154 \to 0{,}00000156$), đúng theo tỷ lệ $h^2$!
-2. Với $f(x) = x^{1/2}$, $f''(x) = -\dfrac{1}{4x^{3/2}}$, nên $\lvert f''(4)\rvert = \dfrac{1}{32}$, và $\dfrac{1}{2}\lvert f''(4)\rvert = \dfrac{1}{64} = 0{,}015625$ — khớp chính xác đến 4 chữ số!
+1. Sai số giảm khoảng **$100$ lần** ($0{,}000154 \to 0{,}00000156$), đúng theo tỷ lệ $h^2$.
+2. Với $f(x) = x^{1/2}$, $f''(x) = -\dfrac{1}{4x^{3/2}}$, nên $\lvert f''(4)\rvert = \dfrac{1}{32}$, và $\dfrac{1}{2}\lvert f''(4)\rvert = \dfrac{1}{64} = 0{,}015625$, khớp chính xác đến 4 chữ số.
 3. Vì $f''(x) < 0$ (đồ thị $\sqrt{x}$ lõm xuống), nên đường cong luôn nằm **bên dưới** tiếp tuyến của nó.
 
 </details>
@@ -112,7 +112,7 @@ Hàm $L(x) = f(a) + f'(a)(x - a)$ gọi là *xấp xỉ tuyến tính* (hay tuy�
 **Chứng minh Định lý 2.** Nếu $f$ khả vi tại $a$, đặt phần dư $r(h) = f(a+h) - f(a) - f'(a)h$. Khi đó $\dfrac{r(h)}{h} = \dfrac{f(a+h) - f(a)}{h} - f'(a) \xrightarrow{h\to 0} 0$, tức $r(h) = o(h)$. Ngược lại, nếu $f(a+h) = f(a) + Ah + r(h)$ với $r(h)/h \to 0$ thì $\dfrac{f(a+h) - f(a)}{h} = A + \dfrac{r(h)}{h} \xrightarrow{h\to 0} A$, nên $f$ khả vi tại $a$ và $f'(a) = A$.
 </div>
 
-**Bản chất toán học của vi phân:** Định lý 2 cho thấy số gia thật $\Delta y = f(a+h) - f(a)$ và vi phân $dy = f'(a)\,h$ chỉ khác nhau một vô cùng bé bậc cao hơn $h$ (tức $o(h)$). Chương 8 (Công thức Taylor) sẽ chứng minh cụ thể hơn: nếu $f''$ tồn tại thì sai số xấp xỉ đúng bằng $\tfrac{1}{2}f''(\xi)h^2$ với $\xi$ nằm giữa $a$ và $a+h$ — đúng như quy luật $O(h^2)$ ta vừa phát hiện ở Thí nghiệm 1!
+**Bản chất toán học của vi phân:** Định lý 2 cho thấy số gia thật $\Delta y = f(a+h) - f(a)$ và vi phân $dy = f'(a)\,h$ chỉ khác nhau một vô cùng bé bậc cao hơn $h$ (tức $o(h)$). Chương 8 (Công thức Taylor) sẽ chứng minh cụ thể hơn: nếu $f''$ tồn tại thì sai số xấp xỉ đúng bằng $\tfrac{1}{2}f''(\xi)h^2$ với $\xi$ nằm giữa $a$ và $a+h$, phù hợp với quy luật $O(h^2)$ đã quan sát ở Thí nghiệm 1.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Đạo hàm cấp $n$ của một số hàm quen thuộc).**
@@ -135,7 +135,7 @@ Chọn $f(x) = \sqrt{x}$, $a = 4$, $h = 0{,}1$, $f'(4) = \tfrac{1}{4}$. Vậy $\
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 4 (Tính gần đúng $\sin 31^\circ$ — nhớ đổi sang radian!).**
+**Ví dụ 4 (Tính gần đúng $\sin 31^\circ$, lưu ý đổi sang radian).**
 
 $31^\circ = \tfrac{\pi}{6} + \tfrac{\pi}{180}$. Với $f = \sin$, $a = \tfrac{\pi}{6}$, $h = \tfrac{\pi}{180} \approx 0{,}017453$:
 
@@ -162,11 +162,9 @@ Theo xấp xỉ tuyến tính, khi dịch chuyển biến $x$ ngược chiều �
 
 $$f\big(x - \eta f'(x)\big) \approx f(x) - \eta\big(f'(x)\big)^2.$$
 
-Nếu $f'(x) \ne 0$ và tốc độ học $\eta > 0$ đủ nhỏ thì vế phải nhỏ hơn hẳn $f(x)$: mỗi bước cập nhật đều làm hàm mất mát giảm! Cụm từ *"đủ nhỏ"* ở đây có nghĩa chính xác là: nhỏ đến mức phần dư $o(h)$ (cỡ $\tfrac{1}{2}f''\eta^2(f')^2$) bị bỏ qua không lấn át được số hạng giảm $-\eta(f')^2$ — đúng như phản ví dụ phân kỳ $\eta = 1{,}5$ ở bài 00_04.
+Nếu $f'(x) \ne 0$ và tốc độ học $\eta > 0$ đủ nhỏ thì vế phải nhỏ hơn hẳn $f(x)$: mỗi bước cập nhật đều làm giảm giá trị hàm mất mát. Cụm từ *"đủ nhỏ"* ở đây có nghĩa chính xác là: nhỏ đến mức phần dư $o(h)$ (cỡ $\tfrac{1}{2}f''\eta^2(f')^2$) bị bỏ qua không lấn át được số hạng giảm $-\eta(f')^2$ — đúng như phản ví dụ phân kỳ $\eta = 1{,}5$ ở bài 00_04.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm các bài tập tổng hợp phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -213,7 +211,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy phản biện)* Một bạn tính gần đúng $\sin 31^\circ$ như sau: lấy $f(x) = \sin x$, $a = 30^\circ$, $h = 1^\circ$, nên $\sin 31^\circ \approx \sin 30^\circ + \cos 30^\circ \cdot 1 = 0{,}5 + 0{,}866 = 1{,}366$. Kết quả lớn hơn $1$ — vô lý! Sai lầm nằm ở đâu?
+7. *(Tư duy phản biện)* Một bạn tính gần đúng $\sin 31^\circ$ như sau: lấy $f(x) = \sin x$, $a = 30^\circ$, $h = 1^\circ$, nên $\sin 31^\circ \approx \sin 30^\circ + \cos 30^\circ \cdot 1 = 0{,}5 + 0{,}866 = 1{,}366$. Kết quả lớn hơn $1$ là vô lý. Sai lầm nằm ở đâu?
 8. *(Tư duy lựa chọn)* Xấp xỉ tuyến tính $\sqrt{4{,}1} \approx 2{,}025$ có sai số cỡ $1{,}5\cdot 10^{-4}$, nhưng nếu dùng cùng tiếp tuyến tại $a = 4$ để tính $\sqrt{9}$ ($h = 5$) thì ra $2 + 0{,}25\cdot 5 = 3{,}25$ (sai số tới $0{,}25$). Khi nào xấp xỉ tuyến tính đáng tin, và khi nào cần dùng đa thức bậc cao hơn?
 {: start="7"}
 

@@ -36,7 +36,7 @@ $$E(a,b)=\sum_{i=1}^n(y_i-ax_i-b)^2.$$
 ![Hồi quy bình phương tối thiểu cực tiểu hóa tổng bình phương phần dư]({{ site.baseurl }}/img/chapter12/12_04_least_squares_regression.svg)
 *Đường hồi quy $\hat{y} = ax + b$ chọn sao cho tổng bình phương các đoạn phần dư thẳng đứng $r_i$ đạt giá trị nhỏ nhất.*
 
-- **Cách nhìn giải tích:** $E(a, b)$ là một đa thức bậc hai hướng lên (một paraboloid tròn xoay/elip trong $\mathbb{R}^3$). Điểm có mặt phẳng tiếp xúc nằm ngang $\nabla E = 0$ chính là đáy duy nhất của cái bát.
+- **Cách nhìn giải tích:** $E(a, b)$ là một đa thức bậc hai hướng lên (một mặt paraboloid elip trong $\mathbb{R}^3$). Điểm có mặt phẳng tiếp xúc nằm ngang $\nabla E = 0$ chính là điểm cực tiểu duy nhất của mặt này.
 - **Cách nhìn đại số tuyến tính:** Đặt $y = (y_1, \dots, y_n)^\top$ và $A$ là ma trận $n \times 2$ có hàng thứ $i$ là $(x_i, 1)$, $\beta = (a, b)^\top$. Khi đó $E(\beta) = \lVert y - A\beta\rVert^2$ chính là bình phương khoảng cách từ vector $y \in \mathbb{R}^n$ tới không gian cột của $A$. Điểm gần $y$ nhất trong không gian cột chính là **hình chiếu vuông góc** của $y$, tức vector phần dư $r = y - A\beta^*$ phải vuông góc với mọi cột của $A$: $A^\top r = 0 \iff A^\top A\beta^* = A^\top y$.
 
 {% include interactive-frame.html path="interactives/chapter12/least-squares.html" title="Khớp đường thẳng bằng bình phương tối thiểu" description="Kéo điểm dữ liệu, chỉnh a, b và so với nghiệm tối ưu; thử thêm ridge." height="720px" %}
@@ -80,7 +80,7 @@ Vì $\lVert Ah\rVert^2 > 0$ với mọi $h\ne 0$, $\beta^*$ là cực tiểu to�
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 3 (Hồi quy đa thức).** Mô hình parabol $y=ax^2+b$ với dữ liệu $(0,1)$, $(1,2)$, $(2,5)$: hàng thứ $i$ của $A$ là $(x_i^2,1)$. Phương trình chuẩn $17a+5b=22$, $5a+3b=8$ cho $a=b=1$ ($y=x^2+1$, $E=0$). Mô hình "hồi quy tuyến tính" nghĩa là **tuyến tính theo tham số $(a, b)$**, không bắt buộc phải tuyến tính theo $x$!
+**Ví dụ 3 (Hồi quy đa thức).** Mô hình parabol $y=ax^2+b$ với dữ liệu $(0,1)$, $(1,2)$, $(2,5)$: hàng thứ $i$ của $A$ là $(x_i^2,1)$. Phương trình chuẩn $17a+5b=22$, $5a+3b=8$ cho $a=b=1$ ($y=x^2+1$, $E=0$). Mô hình "hồi quy tuyến tính" nghĩa là **tuyến tính theo tham số $(a, b)$**, không bắt buộc phải tuyến tính theo $x$.
 </div>
 
 ## 5. Ứng dụng: Hồi quy Ridge trong Học máy
@@ -148,7 +148,7 @@ Với dữ liệu Ví dụ 1 và $\lambda=1$: $15a+6b=23$, $6a+4b=12 \implies a=
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. $E_2$ nhạy cảm hơn rất nhiều vì sai số được **bình phương** lên (lệch gấp $10$ lần bị phạt gấp $100$ lần!), kéo đường hồi quy lệch mạnh về phía outlier. Tuy nhiên $E_2$ khả vi trơn và có nghiệm đóng tường minh, còn $E_1$ không khả vi tại $0$.
+7. $E_2$ nhạy cảm hơn rất nhiều vì sai số được **bình phương** lên (sai số gấp $10$ lần kéo theo bình phương sai số gấp $100$ lần), kéo đường hồi quy lệch mạnh về phía outlier. Tuy nhiên $E_2$ khả vi trơn và có nghiệm đóng tường minh, còn $E_1$ không khả vi tại $0$.
 {: start="7"}
 
 </details>

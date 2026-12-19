@@ -27,8 +27,8 @@ excerpt: "Định nghĩa khả vi của hàm hai biến; khả vi mạnh hơn c�
 
 $$f(x, y) = \sqrt{\lvert xy\rvert}.$$
 
-- Trên cả hai trục $Ox$ ($y=0$) và $Oy$ ($x=0$), hàm luôn bằng $0$, nên $f_x(0,0) = f_y(0,0) = 0$ và $f$ liên tục tại gốc! Mặt phẳng tiếp xúc ứng viên ở đây là mặt phẳng ngang $z = 0$.
-- Nhưng nếu bạn đi dọc theo đường chéo $y = x$, $f(x, x) = \lvert x\rvert$ tạo thành một hình chữ V sắc cạnh! Mặt phẳng $z = 0$ hoàn toàn không áp sát được vào đồ thị dọc theo hướng này.
+- Trên cả hai trục $Ox$ ($y=0$) và $Oy$ ($x=0$), hàm luôn bằng $0$, nên $f_x(0,0) = f_y(0,0) = 0$ và $f$ liên tục tại gốc. Mặt phẳng tiếp xúc ứng viên ở đây là mặt phẳng ngang $z = 0$.
+- Tuy nhiên, dọc theo đường chéo $y = x$, hàm rút gọn thành $f(x, x) = \lvert x\rvert$, tạo thành một góc nhọn tại $x = 0$. Mặt phẳng $z = 0$ không thể tiếp xúc với đồ thị dọc theo hướng này.
 
 **Câu hỏi:** Điều kiện chính xác nào đảm bảo mặt cong $z = f(x, y)$ thực sự được xấp xỉ tốt bởi mặt phẳng tiếp xúc theo **mọi** hướng, chứ không chỉ hai hướng trục?
 
@@ -67,7 +67,7 @@ Biểu thức tuyến tính $df=A\,dx+B\,dy$ (với $dx=h$, $dy=k$) gọi là **
 
 Hệ quả: $\tfrac{xy}{x^2+y^2}$ không khả vi tại gốc vì không liên tục; $\sqrt{\lvert xy\rvert}$ cũng không khả vi tại gốc vì dọc $y=x$, $\tfrac{\lvert x\rvert - 0}{\sqrt{2}\lvert x\rvert} = \tfrac{1}{\sqrt{2}} \not\to 0$.
 
-Việc kiểm tra định nghĩa trực tiếp đôi khi khá dài. Định lý sau cho ta tiêu chuẩn thực hành cực kỳ mạnh:
+Việc kiểm tra định nghĩa trực tiếp đôi khi khá dài. Định lý sau cho ta tiêu chuẩn thực hành hữu hiệu:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 2 (Điều kiện đủ $C^1$).** Nếu $f_x$, $f_y$ tồn tại trong một lân cận của $(a,b)$ và **liên tục** tại $(a,b)$, thì $f$ khả vi tại $(a,b)$.
@@ -170,7 +170,7 @@ Chọn $\Delta w_i=-\eta L_{w_i}$ thu được $\Delta L\approx-\eta\left(L_{w_1
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Không nhất thiết! Hàm $(x^2+y^2)\sin\tfrac{1}{\sqrt{x^2+y^2}}$ khả vi tại $(0,0)$ nhưng các đạo hàm riêng dao động không ngừng, không liên tục tại gốc. Khả vi nằm *giữa* "có đạo hàm riêng" và "đạo hàm riêng liên tục".
+7. Không nhất thiết. Hàm $(x^2+y^2)\sin\tfrac{1}{\sqrt{x^2+y^2}}$ khả vi tại $(0,0)$ nhưng các đạo hàm riêng dao động không ngừng, không liên tục tại gốc. Khả vi nằm *giữa* "có đạo hàm riêng" và "đạo hàm riêng liên tục".
 {: start="7"}
 
 </details>

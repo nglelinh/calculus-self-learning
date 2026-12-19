@@ -42,7 +42,7 @@ Ta cần một bộ "quy tắc đại số" để tách biểu thức lớn thà
 *Đồ thị $f(x) = x^2\sin(1/x)$ bị kẹp giữa $-x^2$ và $x^2$, nên buộc phải hội tụ về $0$ khi $x \to 0$.*
 
 1. **Đại số giới hạn:** Nếu khi $x \to a$, đại lượng $f(x)$ tiến sát $L$ và $g(x)$ tiến sát $M$, thì tổng $f(x)+g(x)$ đương nhiên tiến sát $L+M$, tích tiến sát $LM$, và thương tiến sát $L/M$ (miễn là mẫu không tiến về $0$).
-2. **Trực giác "kẹp" (Squeeze):** Giả sử bạn luôn đi giữa hai người bạn $g(x)$ và $h(x)$ ($g(x) \le f(x) \le h(x)$). Nếu cả hai người bạn cùng bước qua một cánh cửa duy nhất có độ cao $L$, bạn không còn lựa chọn nào khác ngoài việc đi qua đúng độ cao $L$ — kể cả khi trên đường đi bạn liên tục nhảy nhót dao động qua lại giữa hai người bạn!
+2. **Nguyên lý kẹp (Squeeze):** Nếu $g(x) \le f(x) \le h(x)$ quanh $a$ và cả hai hàm chặn $g(x), h(x)$ cùng tiến tới một giá trị $L$ khi $x \to a$, thì $f(x)$ cũng buộc phải tiến tới $L$, ngay cả khi $f(x)$ dao động liên tục giữa $g(x)$ và $h(x)$.
 3. **Một phía và vô cực:** Khi đồ thị bị đứt gãy tại $x = a$, ta xét riêng nhánh trái ($x \to a^-$) và nhánh phải ($x \to a^+$). Khi $x \to \pm\infty$, đồ thị ép sát một đường nằm ngang $y = L$ gọi là **tiệm cận ngang**; khi $f(x) \to \pm\infty$ quanh $x = a$, đồ thị dựng đứng áp sát bức tường $x = a$ gọi là **tiệm cận đứng**.
 
 ### Video ngắn: Quy tắc tính giới hạn, định lý kẹp và tiệm cận
@@ -70,7 +70,7 @@ $$\lvert(f+g)(x)-(L+M)\rvert\le\lvert f(x)-L\rvert+\lvert g(x)-M\rvert<\varepsil
 Quy tắc tích và thương chứng minh tương tự, dùng thêm hằng đẳng thức $fg-LM=f(g-M)+M(f-L)$ và tính chất $f$ bị chặn gần $a$.
 </div>
 
-**Bản chất cần chú ý ("Tại sao lại thế?"):** Định lý 1 đòi hỏi *cả hai* giới hạn $\lim f(x)$ và $\lim g(x)$ đều phải tồn tại hữu hạn trước khi tách. Nếu quên điều kiện này, ta dễ mắc sai lầm: chẳng hạn với $f(x) = \frac{1}{x}$ và $g(x) = x$, $\lim_{x\to 0}\big(f(x)g(x)\big) = 1$, nhưng không thể tách thành $(\lim_{x\to 0}\frac{1}{x})(\lim_{x\to 0} x)$ vì $\lim_{x\to 0}\frac{1}{x}$ không tồn tại hữu hạn!
+**Điều kiện áp dụng:** Định lý 1 đòi hỏi *cả hai* giới hạn $\lim f(x)$ và $\lim g(x)$ đều phải tồn tại hữu hạn trước khi tách. Nếu bỏ qua điều kiện này, phép tách sẽ sai: chẳng hạn với $f(x) = \frac{1}{x}$ và $g(x) = x$, $\lim_{x\to 0}\big(f(x)g(x)\big) = 1$, nhưng không thể tách thành $(\lim_{x\to 0}\frac{1}{x})(\lim_{x\to 0} x)$ vì $\lim_{x\to 0}\frac{1}{x}$ không tồn tại hữu hạn.
 
 Hệ quả trực tiếp: với đa thức $p$, $\lim_{x\to a}p(x)=p(a)$; với hàm hữu tỷ $\tfrac{p}{q}$ và $q(a)\ne0$, giới hạn bằng $\tfrac{p(a)}{q(a)}$. Tức là ta có thể thay số trực tiếp; chỉ khi thay số ra dạng $\tfrac{0}{0}$ mới cần biến đổi đại số trước.
 
@@ -117,7 +117,7 @@ $\lim_{x\to+\infty}f(x)=L$ nghĩa là: với mọi $\varepsilon>0$ có $N$ để
 
 Kỹ thuật với hàm hữu tỷ: chia tử và mẫu cho lũy thừa cao nhất của mẫu, dùng $\tfrac{1}{x^k}\to0$.
 
-**Lưu ý quan trọng khi $x \to -\infty$:** Vì $\sqrt{x^2} = \lvert x\rvert$, nên khi $x > 0$ ta có $\sqrt{x^2} = x$, còn khi $x < 0$ ($x \to -\infty$) ta có $\sqrt{x^2} = -x$! Đây là nguồn sai dấu phổ biến nhất khi tìm tiệm cận ngang có chứa căn thức.
+**Lưu ý quan trọng khi $x \to -\infty$:** Vì $\sqrt{x^2} = \lvert x\rvert$, nên khi $x > 0$ ta có $\sqrt{x^2} = x$, còn khi $x < 0$ ($x \to -\infty$) ta có $\sqrt{x^2} = -x$. Đây là nguồn sai dấu phổ biến nhất khi tìm tiệm cận ngang có chứa căn thức.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 4.**
@@ -150,8 +150,8 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Nếu $\deg P < \deg Q$ (như $C(x)$): giới hạn bằng $0$. Nếu $\deg P = \deg Q$ (như $A(x)$): giới hạn bằng tỷ số hai hệ số bậc cao nhất ($3/2$). Nếu $\deg P > \deg Q$ (như $B(x)$): hàm tiến ra $\pm\infty$.
-2. Với hàm hữu tỷ $A(x)$, cả $x \to +\infty$ và $x \to -\infty$ đều cho $3/2$. Với $\dfrac{\sqrt{9x^4+1}}{2x^2+5}$, chia cho $x^2 > 0$ vẫn cho $3/2$. Nhưng với $\dfrac{\sqrt{9x^2+1}}{2x+5}$ khi $x \to -\infty$: tử số có $\sqrt{x^2} = -x > 0$, nên chia cả tử và mẫu cho $x < 0$ cho $\dfrac{-\sqrt{9+1/x^2}}{2+5/x} \to -\dfrac{3}{2}$!
-3. **Không!** Tiệm cận ngang chỉ mô tả hành vi khi $x \to \pm\infty$; ở vùng hữu hạn, đồ thị hoàn toàn có thể cắt tiệm cận ngang (thậm chí vô số lần, như $y = \dfrac{\sin x}{x}$ cắt trục hoành $y = 0$ tại mọi $x = k\pi$).
+2. Với hàm hữu tỷ $A(x)$, cả $x \to +\infty$ và $x \to -\infty$ đều cho $3/2$. Với $\dfrac{\sqrt{9x^4+1}}{2x^2+5}$, chia cho $x^2 > 0$ vẫn cho $3/2$. Nhưng với $\dfrac{\sqrt{9x^2+1}}{2x+5}$ khi $x \to -\infty$: tử số có $\sqrt{x^2} = -x > 0$, nên chia cả tử và mẫu cho $x < 0$ cho $\dfrac{-\sqrt{9+1/x^2}}{2+5/x} \to -\dfrac{3}{2}$.
+3. **Không.** Tiệm cận ngang chỉ mô tả hành vi khi $x \to \pm\infty$; ở vùng hữu hạn, đồ thị hoàn toàn có thể cắt tiệm cận ngang (thậm chí vô số lần, như $y = \dfrac{\sin x}{x}$ cắt trục hoành $y = 0$ tại mọi $x = k\pi$).
 
 </details>
 </div>
@@ -173,8 +173,6 @@ $$\bar C(q)=\frac{5000+20q}{q}=20+\frac{5000}{q}.$$
 Khi quy mô sản xuất tăng lớn ($q\to\infty$), $\dfrac{5000}{q} \to 0$ nên $\bar C(q)\to20$: sản xuất càng nhiều, chi phí cố định phân bổ cho mỗi sản phẩm càng nhỏ, nhưng chi phí trung bình không bao giờ thấp hơn mức tiệm cận ngang $20$ (chi phí biến đổi).
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -228,7 +226,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Khi $x \to -\infty$, ta có $x < 0$ nên $\sqrt{x^2 + x} = -x\sqrt{1 + 1/x}$ (chứ không phải $+x\sqrt{1+1/x}$), và bản thân biểu thức ban đầu có dạng $(+\infty) + (-\infty)$! Phải nhân liên hợp: $\dfrac{x}{\sqrt{x^2 + x} - x} = \dfrac{x}{-x\sqrt{1 + 1/x} - x} = \dfrac{1}{-\sqrt{1+1/x} - 1} \to -\dfrac{1}{2}$.
+7. Khi $x \to -\infty$, ta có $x < 0$ nên $\sqrt{x^2 + x} = -x\sqrt{1 + 1/x}$ (chứ không phải $+x\sqrt{1+1/x}$), và bản thân biểu thức ban đầu có dạng $(+\infty) + (-\infty)$. Phải nhân liên hợp: $\dfrac{x}{\sqrt{x^2 + x} - x} = \dfrac{x}{-x\sqrt{1 + 1/x} - x} = \dfrac{1}{-\sqrt{1+1/x} - 1} \to -\dfrac{1}{2}$.
 8. Vì $\lim_{x\to 0} f(x)$ và $\lim_{x\to 0} g(x)$ đều không tồn tại hữu hạn, nên giả thiết của Định lý 1 không được thoả mãn.
 {: start="7"}
 

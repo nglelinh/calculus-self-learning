@@ -23,18 +23,18 @@ excerpt: "Định nghĩa và ý nghĩa hình học của đạo hàm riêng; quy
 
 ## 1. Bài toán mở đầu: Tốc độ thay đổi khi đứng trên sườn núi
 
-Bạn đang đứng trên một sườn núi có độ cao $z = f(x, y)$ (trong đó $x$ hướng về phía Đông, $y$ hướng về phía Bắc). Nếu bạn bước thẳng về phía Đông (giữ nguyên vĩ độ $y$), độ cao thay đổi nhanh cỡ nào? Nếu bạn bước thẳng về phía Bắc (giữ nguyên kinh độ $x$), độ dốc ra sao?
+Xét một mặt cong có độ cao $z = f(x, y)$ (với $x$ hướng về phía Đông, $y$ hướng về phía Bắc). Khi di chuyển thẳng về phía Đông (giữ nguyên $y$), độ cao thay đổi với tốc độ nào? Khi di chuyển thẳng về phía Bắc (giữ nguyên $x$), độ dốc bằng bao nhiêu?
 
-**Câu hỏi:** Ta đã biết tính đạo hàm của hàm một biến. Làm thế nào tận dụng ngay công cụ một biến đó để đo độ dốc trên mặt cong nhiều biến, và từ hai độ dốc theo hai trục vuông góc liệu có dựng được mặt phẳng áp sát vào mặt cong tại chỗ bạn đứng?
+**Câu hỏi:** Ta đã biết tính đạo hàm của hàm một biến. Làm thế nào tận dụng công cụ một biến đó để đo độ dốc trên mặt cong nhiều biến, và từ hai độ dốc theo hai trục vuông góc liệu có dựng được mặt phẳng tiếp xúc với mặt cong tại điểm xét?
 
 ## 2. Trực giác hình học: Cắt mặt cong bằng lát cắt đứng
 
 ![Đạo hàm riêng và mặt phẳng tiếp xúc trên mặt 3D]({{ site.baseurl }}/img/chapter10/10_03_partial_deriv_tangent_plane.svg)
 *Hai đạo hàm riêng $f_x, f_y$ là độ dốc theo hai lát cắt song song trục tọa độ, cùng xác định mặt phẳng tiếp xúc tại điểm xét.*
 
-Khi bạn đi thẳng về phía Đông tại điểm $(a, b)$, tọa độ $y$ bị **đóng băng** ở $y = b$. Mặt cong $z = f(x, y)$ bị mặt phẳng đứng $y = b$ cắt thành một đường cong một biến quen thuộc: $z = f(x, b)$. Độ dốc của đường cong này tại $x = a$ chính là đạo hàm riêng theo $x$, ký hiệu $f_x(a, b)$.
+Khi dịch chuyển theo hướng Đông tại điểm $(a, b)$, tọa độ $y$ được giữ cố định ở $y = b$. Mặt cong $z = f(x, y)$ bị mặt phẳng đứng $y = b$ cắt theo một đường cong một biến $z = f(x, b)$. Độ dốc của đường cong này tại $x = a$ là đạo hàm riêng theo $x$, ký hiệu $f_x(a, b)$.
 
-Tương tự, đóng băng $x = a$ cho lát cắt $z = f(a, y)$, có độ dốc là $f_y(a, b)$. Hai lát cắt này tạo thành hai đường tiếp tuyến vuông góc nhau về hình chiếu trên $Oxy$ — khung xương để dựng nên mặt phẳng tiếp xúc.
+Tương tự, giữ cố định $x = a$ cho lát cắt $z = f(a, y)$, có độ dốc là $f_y(a, b)$. Hai lát cắt này tạo thành hai đường tiếp tuyến vuông góc nhau về hình chiếu trên $Oxy$ — cơ sở để dựng nên mặt phẳng tiếp xúc.
 
 {% include interactive-frame.html path="interactives/chapter10/tangent-plane.html" title="Mặt phẳng tiếp xúc" description="Kéo (x₀, y₀); hai lát cắt cho f_x và f_y." height="720px" %}
 

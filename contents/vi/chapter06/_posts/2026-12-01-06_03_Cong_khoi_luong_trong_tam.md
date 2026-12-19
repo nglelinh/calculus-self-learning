@@ -23,12 +23,12 @@ excerpt: "Biến bài toán cộng nhiều phần nhỏ thành tích phân: côn
 
 ## 1. Bài toán mở đầu: Khi lực và quãng đường cùng thay đổi
 
-Ở vật lý phổ thông, công cơ học được tính đơn giản bằng công thức $W = F \cdot d$ (lực nhân quãng đường). Nhưng thực tế hiếm khi chiều chuộng ta bằng một lực không đổi:
+Ở vật lý phổ thông, công cơ học được tính đơn giản bằng công thức $W = F \cdot d$ (lực nhân quãng đường). Tuy nhiên, trong thực tế, lực tác dụng thường thay đổi theo vị trí:
 - Khi kéo giãn một lò xo, lực đàn hồi $F(x) = kx$ tăng tỷ lệ thuận với độ giãn $x$.
 - Khi kéo một sợi dây cáp nặng dài $20\text{ m}$ từ nóc nhà lên, phần dây càng ngắn thì lực kéo càng nhẹ dần.
 - Khi bơm hết nước ra khỏi một bồn trụ sâu $3\text{ m}$, lớp nước trên mặt chỉ cần nâng gần $0\text{ m}$, trong khi lớp nước dưới đáy phải nâng đủ $3\text{ m}$.
 
-Ta không thể lấy một con số $F$ hay $d$ duy nhất để nhân với nhau. Chiến lược chung vẫn là tư duy phần tử nhỏ: **chia quá trình hoặc vật thể thành những mảnh đủ nhỏ để trên mỗi mảnh, lực và độ cao nâng coi như không đổi**, tính công (hoặc khối lượng, mômen) cho mảnh đó rồi lấy tích phân.
+Ta không thể lấy một con số $F$ hay $d$ duy nhất để nhân với nhau. Phương pháp chung là **chia quá trình hoặc vật thể thành các phần tử đủ nhỏ để trên mỗi phần tử, lực và độ cao nâng coi như không đổi**, tính công (hoặc khối lượng, mômen) trên từng phần tử rồi lấy tích phân.
 
 ## 2. Trực giác vật lý và hình học
 
@@ -37,7 +37,7 @@ Ta không thể lấy một con số $F$ hay $d$ duy nhất để nhân với nh
 
 1. **Công của lực biến thiên:** Chia đoạn dịch chuyển $[a, b]$ thành các bước nhỏ $dx$. Trên bước $dx$, lực gần như bằng hằng số $F(x)$, sinh công nhỏ $dW = F(x)\,dx$.
 2. **Công bơm nước / kéo dây:** Chia cột nước hoặc sợi dây thành các lớp mỏng (đoạn nhỏ). Mỗi lớp ở vị trí $y$ có trọng lượng $dF$ và phải di chuyển một quãng đường riêng $h(y)$, nên công nhỏ là $dW = h(y)\,dF$.
-3. **Khối tâm là điểm thăng bằng:** Tưởng tượng đặt một thanh dài trên lưỡi dao tại điểm $\bar x$. Mỗi đoạn nhỏ $dx$ tại vị trí $x$ có khối lượng $dm = \rho(x)\,dx$ và tạo ra một mômen xoay $(x - \bar x)\,dm$. Thanh cân bằng khi tổng mômen hai bên triệt tiêu nhau.
+3. **Khối tâm là điểm thăng bằng:** Xét một thanh dài đặt trên điểm tựa tại vị trí $\bar x$. Mỗi đoạn nhỏ $dx$ tại vị trí $x$ có khối lượng $dm = \rho(x)\,dx$ và tạo ra một mômen xoay $(x - \bar x)\,dm$. Thanh cân bằng khi tổng mômen hai bên triệt tiêu nhau.
 4. **Định lý Pappus:** Khi quay một miền phẳng quanh một trục, các điểm xa trục đi quãng đường dài hơn các điểm gần trục. Nhưng tổng hợp lại, thể tích quét được đúng bằng diện tích miền phẳng nhân với quãng đường mà *trọng tâm* của nó đi được.
 
 
@@ -92,7 +92,7 @@ Với tấm phẳng dưới $y = f(x)$, dải thẳng đứng tại $x$ gần nh
 $$V = \pi \int_a^b f(x)^2\,dx = 2\pi \int_a^b \frac{f(x)^2}{2}\,dx = 2\pi \bar y\,A.$$
 </div>
 
-**Điểm cần lưu ý:** Trọng tâm là một khái niệm *hình học trung bình*, không nhất thiết phải nằm bên trong vật thể! Ví dụ, trọng tâm của một chiếc nhẫn tròn hoặc một chữ C nằm ở khoảng trống ở giữa. Tuy nhiên, định lý Pappus vẫn đúng tuyệt đối miễn là trục quay không cắt qua miền phẳng.
+**Điểm cần lưu ý:** Trọng tâm là một khái niệm *hình học trung bình*, không nhất thiết phải nằm bên trong vật thể. Ví dụ, trọng tâm của một chiếc nhẫn tròn hoặc một chữ C nằm ở khoảng trống ở giữa. Tuy nhiên, định lý Pappus vẫn đúng tuyệt đối miễn là trục quay không cắt qua miền phẳng.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Lò xo).** Lực $10\text{ N}$ kéo lò xo giãn $5\text{ cm}$. Theo định luật Hooke $F=kx$, ta có $k=\tfrac{10}{0.05}=200\text{ N/m}$. Công để kéo lò xo từ độ giãn $5\text{ cm}$ đến $15\text{ cm}$ là:
@@ -121,7 +121,7 @@ $$W=\int_0^3\rho g\pi(3-y)\,dy=1000\cdot 9.8\cdot\pi\cdot 4.5\approx 1.39\cdot 1
 
 $$A=\int_0^1 x^2\,dx=\tfrac{1}{3}, \qquad \bar x=3\int_0^1 x^3\,dx=\tfrac{3}{4}, \qquad \bar y=3\int_0^1\tfrac{x^4}{2}\,dx=\tfrac{3}{10}.$$
 
-Kiểm tra Pappus khi quay quanh trục $Ox$: $V = 2\pi\cdot\tfrac{3}{10}\cdot\tfrac{1}{3}=\tfrac{\pi}{5}$, khớp với phương pháp đĩa $\pi\int_0^1 x^4\,dx = \tfrac{\pi}{5}$. Tương tự với hình xuyến (bài 06_01, bài tập 7): $V = 2\pi R\cdot \pi r^2 = 2\pi^2 Rr^2$, không cần tính tích phân nào!
+Kiểm tra Pappus khi quay quanh trục $Ox$: $V = 2\pi\cdot\tfrac{3}{10}\cdot\tfrac{1}{3}=\tfrac{\pi}{5}$, khớp với phương pháp đĩa $\pi\int_0^1 x^4\,dx = \tfrac{\pi}{5}$. Tương tự với hình xuyến (bài 06_01, bài tập 7): $V = 2\pi R\cdot \pi r^2 = 2\pi^2 Rr^2$, không cần tính tích phân.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter06/centroid.html" title="Trọng tâm và định lý Pappus" description="Kéo điểm tựa tìm chỗ cân bằng; kéo trục quay để kiểm tra Pappus." height="760px" %}
@@ -140,7 +140,7 @@ Ta so sánh tích $\rho g V \bar s$ (công nâng *toàn bộ khối nước đ�
 | Bồn trụ | $3\pi$ | $1.50$ | $4.5\pi\rho g$ | $4.5\pi\rho g$ |
 | Bồn nón ngược | $\pi$ | $0.75$ | $0.75\pi\rho g$ | $0.75\pi\rho g$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Câu hỏi phân tích:
 1. Tại sao hai cột cuối cùng luôn cho kết quả bằng nhau tuyệt đối?
 2. Nếu biết trước thể tích $V$ và độ sâu trọng tâm $\bar s$ của một bồn hình bán cầu, bạn có thể tính ngay công bơm hết nước mà không cần lập tích phân không?
 3. Với bài toán kéo sợi dây cáp dài $20\text{ m}$ (Ví dụ 2), quy tắc "nâng trọng tâm" cho kết quả thế nào?
@@ -149,7 +149,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Vì theo định nghĩa trọng tâm theo chiều sâu $s$, $\bar s = \tfrac{1}{V}\int_0^H s\,A(s)\,ds \implies \int_0^H s\,A(s)\,ds = V\bar s$. Nhân cả hai vế với $\rho g$ cho $W = \rho g V \bar s$.
-2. Hoàn toàn được! Nửa hình cầu bán kính $R$ có $V = \tfrac{2}{3}\pi R^3$ và $\bar s = \tfrac{3R}{8}$ (xem bài tập 7 bài 06_03 hoặc bài 06_05), nên $W = \rho g \cdot \tfrac{2}{3}\pi R^3 \cdot \tfrac{3R}{8} = \tfrac{\rho g\pi R^4}{4}$ — khớp với bài tập 4 dưới đây!
+2. Có thể tính trực tiếp. Nửa hình cầu bán kính $R$ có $V = \tfrac{2}{3}\pi R^3$ và $\bar s = \tfrac{3R}{8}$ (xem bài tập 7 bài 06_03 hoặc bài 06_05), nên $W = \rho g \cdot \tfrac{2}{3}\pi R^3 \cdot \tfrac{3R}{8} = \tfrac{\rho g\pi R^4}{4}$ — trùng với kết quả bài tập 4 bên dưới.
 3. Tổng khối lượng dây là $20\cdot 2 = 40\text{ kg}$, trọng tâm nằm ở chính giữa dây (cách nóc $\bar y = 10\text{ m}$), nên $W = m g \bar y = 40 \cdot 9.8 \cdot 10 = 3920\text{ J}$.
 
 </details>
@@ -195,7 +195,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Đáp án Tầng 2</summary>
 
-5. Nửa trên chứa $\tfrac{1}{2}$ lượng nước, trọng tâm ở độ sâu $\tfrac{H}{4}$; cả bồn chứa $1$ phần lượng nước, trọng tâm ở độ sâu $\tfrac{H}{2}$. Do đó tỷ lệ công là $\dfrac{\frac{1}{2}\cdot\frac{H}{4}}{1\cdot\frac{H}{2}} = \dfrac{1}{4} = 25\%$. Nửa dưới nặng việc gấp $3$ lần nửa trên!
+5. Nửa trên chứa $\tfrac{1}{2}$ lượng nước, trọng tâm ở độ sâu $\tfrac{H}{4}$; cả bồn chứa $1$ phần lượng nước, trọng tâm ở độ sâu $\tfrac{H}{2}$. Do đó tỷ lệ công là $\dfrac{\frac{1}{2}\cdot\frac{H}{4}}{1\cdot\frac{H}{2}} = \dfrac{1}{4} = 25\%$. Công bơm nửa dưới lớn gấp $3$ lần nửa trên.
 
 </details>
 
@@ -216,7 +216,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-8. *(Tư duy phản biện)* Một bạn áp dụng định lý Pappus để tính thể tích hình cầu bằng cách quay **cả hình tròn** $x^2 + y^2 \le R^2$ quanh trục $Ox$: trọng tâm là $(0,0)$ nằm ngay trên trục quay ($\bar r = 0$), nên bạn đó kết luận $V = 2\pi \cdot 0 \cdot \pi R^2 = 0$! Sai lầm nằm ở giả thiết nào của Định lý Pappus?
+8. *(Tư duy phản biện)* Một bạn áp dụng định lý Pappus để tính thể tích hình cầu bằng cách quay **cả hình tròn** $x^2 + y^2 \le R^2$ quanh trục $Ox$: trọng tâm là $(0,0)$ nằm ngay trên trục quay ($\bar r = 0$), nên kết luận $V = 2\pi \cdot 0 \cdot \pi R^2 = 0$. Sai lầm nằm ở giả thiết nào của Định lý Pappus?
 {: start="8"}
 
 <details markdown="1">
@@ -234,7 +234,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Quay nửa đường tròn dài $L = \pi R$ quanh trục $Ox$ tạo ra mặt cầu diện tích $S = 4\pi R^2$. Từ $S = 2\pi\bar y L \implies 4\pi R^2 = 2\pi\bar y(\pi R) \implies \bar y = \dfrac{2R}{\pi}$ (khớp với bài tập 14 bên dưới!).
+9. Quay nửa đường tròn dài $L = \pi R$ quanh trục $Ox$ tạo ra mặt cầu diện tích $S = 4\pi R^2$. Từ $S = 2\pi\bar y L \implies 4\pi R^2 = 2\pi\bar y(\pi R) \implies \bar y = \dfrac{2R}{\pi}$ (trùng với kết quả bài tập 14 bên dưới).
 
 </details>
 

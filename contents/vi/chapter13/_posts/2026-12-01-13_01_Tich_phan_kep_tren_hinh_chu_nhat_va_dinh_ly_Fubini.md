@@ -34,11 +34,11 @@ Tích phân một biến cộng các giá trị dọc theo một đoạn thẳng
 ![Định lý Fubini cắt lát thể tích trên hình chữ nhật]({{ site.baseurl }}/img/chapter13/13_01_double_integral_fubini.svg)
 *Định lý Fubini: thể tích dưới mặt $z = f(x, y)$ tính bằng cách lấy diện tích lát cắt $A(x) = \int f(x, y)\,dy$ rồi tích phân theo $x$.*
 
-Hãy hình dung một khối đặc nằm dưới mặt cong $z = f(x, y) \ge 0$ trên đáy hình chữ nhật $R = [a, b] \times [c, d]$. Để tính thể tích khối đó:
+Xét một khối đặc nằm dưới mặt cong $z = f(x, y) \ge 0$ trên đáy hình chữ nhật $R = [a, b] \times [c, d]$. Để tính thể tích khối đó:
 - **Cách 1 (Cắt lát vuông góc trục $Ox$):** Tại mỗi $x$ cố định, diện tích mặt cắt là $A(x) = \int_c^d f(x, y)\,dy$; sau đó cộng tất cả các lát từ $a$ đến $b$: $\int_a^b A(x)\,dx$.
 - **Cách 2 (Cắt lát vuông góc trục $Oy$):** Tại mỗi $y$ cố định, diện tích mặt cắt là $B(y) = \int_a^b f(x, y)\,dx$; sau đó cộng tất cả các lát từ $c$ đến $d$: $\int_c^d B(y)\,dy$.
 
-Cả hai cách đều đang đo thể tích của **cùng một khối vật thể**, nên kết quả phải bằng nhau!
+Cả hai cách đều đo thể tích của **cùng một khối vật thể**, nên kết quả phải bằng nhau.
 
 {% include reel.html src="fubini-slicing.mp4" caption="Định lý Fubini bằng lát cắt: thể tích dưới z = x²y được xấp xỉ bằng các cột rồi cắt thành lát theo x hoặc theo y, cả hai cho cùng kết quả 4; ví dụ sin(x + y), giá trị trung bình, chọn thứ tự, miền tam giác, xác suất, nguyên lý Cavalieri và một phản ví dụ (video không lời, khoảng 3 phút 1 giây)." %}
 
@@ -73,7 +73,7 @@ Nhân với $\Delta x_i$ rồi cộng theo $i$: tổng Riemann kép sai khác $\
 ## 4. Tính toán và Nghệ thuật chọn thứ tự
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 1 (Hàm tách biến).** $\iint_{[0,2]\times[1,2]}x^2y\,dA=\Big(\int_0^2x^2dx\Big)\Big(\int_1^2y\,dy\Big)=\dfrac83\cdot\dfrac32=4$. Khi $f(x,y)=g(x)h(y)$ trên hình chữ nhật, tích phân kép tách thành tích hai tích phân một biến!
+**Ví dụ 1 (Hàm tách biến).** $\iint_{[0,2]\times[1,2]}x^2y\,dA=\Big(\int_0^2x^2dx\Big)\Big(\int_1^2y\,dy\Big)=\dfrac83\cdot\dfrac32=4$. Khi $f(x,y)=g(x)h(y)$ trên hình chữ nhật, tích phân kép tách thành tích hai tích phân một biến.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -82,8 +82,8 @@ Nhân với $\Delta x_i$ rồi cộng theo $i$: tổng Riemann kép sai khác $\
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Chọn thứ tự cứu cả bài toán).** Tính $\iint_{[0,1]^2}xe^{xy}\,dA$.
-- Lấy theo $y$ trước: $\int_0^1\big[e^{xy}\big]_{y=0}^{1}dx=\int_0^1(e^x-1)\,dx=e-2$ (chỉ $2$ dòng!).
-- Nếu lấy theo $x$ trước: phải tích phân từng phần theo $x$, rồi sinh ra $\int \frac{e^y}{y}\,dy$ — hàm không có nguyên hàm sơ cấp!
+- Lấy theo $y$ trước: $\int_0^1\big[e^{xy}\big]_{y=0}^{1}dx=\int_0^1(e^x-1)\,dx=e-2$.
+- Nếu lấy theo $x$ trước: phải tích phân từng phần theo $x$, dẫn tới $\int \frac{e^y}{y}\,dy$ — hàm không có nguyên hàm sơ cấp.
 </div>
 
 ## 5. Ứng dụng
@@ -139,20 +139,20 @@ Nhân với $\Delta x_i$ rồi cộng theo $i$: tổng Riemann kép sai khác $\
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. Khi đối mặt với một tích phân kép $\iint_{[a,b]\times[c,d]} f(x,y)\,dA$, dấu hiệu nào trên biểu thức $f(x,y)$ gợi ý bạn nên chọn tích phân theo $x$ trước hay $y$ trước? (Thử đối chiếu $\frac{x}{(x^2+y)^2}$ và $x e^{xy}$.)
+7. Khi đối mặt với một tích phân kép $\iint_{[a,b]\times[c,d]} f(x,y)\,dA$, dấu hiệu nào trên biểu thức $f(x,y)$ cho thấy nên chọn tích phân theo $x$ trước hay $y$ trước? (Thử đối chiếu $\frac{x}{(x^2+y)^2}$ và $x e^{xy}$.)
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Ưu tiên biến nào xuất hiện đơn giản hơn (ví dụ chỉ ở bậc $1$ hoặc đứng làm thừa số vi phân cho hàm hợp của biến kia): với $x e^{xy}$, $x$ chỉ ở mũ nếu lấy theo $y$ trước ($d(xy)=x\,dy$); với $\frac{x}{(x^2+y)^2}$, $x\,dx = \frac{1}{2}d(x^2+y)$ nên lấy theo $x$ trước!
+7. Ưu tiên biến nào xuất hiện đơn giản hơn (ví dụ chỉ ở bậc $1$ hoặc đứng làm thừa số vi phân cho hàm hợp của biến kia): với $x e^{xy}$, $x$ chỉ ở mũ nếu lấy theo $y$ trước ($d(xy)=x\,dy$); với $\frac{x}{(x^2+y)^2}$, $x\,dx = \frac{1}{2}d(x^2+y)$ nên lấy theo $x$ trước.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Trong bài tập 11 Demidovich bên dưới, ta tính một tích phân một biến *rất khó* $\int_0^1 \frac{x-1}{\ln x}\,dx$ bằng cách viết ngược nó thành một tích phân kép $\int_0^1\int_0^1 x^y\,dy\,dx$ rồi đảo thứ tự! Hãy giải thích cơ chế của mẹo "nâng chiều" (Feynman's trick / Fubini) này.
+8. Trong bài tập 11 Demidovich bên dưới, tích phân một biến $\int_0^1 \frac{x-1}{\ln x}\,dx$ được tính bằng cách viết lại thành một tích phân kép $\int_0^1\int_0^1 x^y\,dy\,dx$ rồi đảo thứ tự. Hãy giải thích cơ chế của kỹ thuật "nâng chiều" (Feynman's trick / Fubini) này.
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

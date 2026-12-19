@@ -23,7 +23,7 @@ excerpt: "Chuỗi lũy thừa, bổ đề Abel, bán kính và khoảng hội t�
 
 ## 1. Bài toán mở đầu: Vì sao một hàm trơn khắp nơi lại có "vùng cấm"?
 
-Xét hàm số rất hiền lành:
+Xét hàm số:
 
 $$f(x) = \frac{1}{1+x^2}.$$
 
@@ -33,11 +33,11 @@ $$\frac{1}{1+x^2} = 1 - x^2 + x^4 - x^6 + x^8 - \cdots$$
 
 Hãy thử thay số:
 - Tại $x = 0.5$: $f(0.5) = \frac{1}{1.25} = 0.8$, còn các tổng riêng $1 - 0.25 + 0.0625 - \cdots$ hội tụ rất nhanh về đúng $0.8$.
-- Tại $x = 2$: $f(2) = \frac{1}{5} = 0.2$, nhưng vế phải lại thành $1 - 4 + 16 - 64 + 256 - \cdots$, dao động và bùng nổ ra vô cùng!
+- Tại $x = 2$: $f(2) = \frac{1}{5} = 0.2$, nhưng vế phải lại thành $1 - 4 + 16 - 64 + 256 - \cdots$, dao động và phân kỳ ra vô cùng.
 
 **Câu hỏi:**
 1. Nếu cho bậc của đa thức Taylor tiến ra vô cùng, ta thu được một chuỗi vô hạn các lũy thừa. Vậy chuỗi đó "sống" (hội tụ) ở những giá trị $x$ nào?
-2. Tại sao đồ thị của $\frac{1}{1+x^2}$ trên trục thực $\mathbb{R}$ chẳng hề có tiệm cận đứng hay điểm gãy nào, vậy mà chuỗi lại đột ngột "chết" ngay tại $\lvert x\rvert = 1$?
+2. Tại sao đồ thị của $\frac{1}{1+x^2}$ trên trục thực $\mathbb{R}$ không hề có tiệm cận đứng hay điểm gián đoạn nào, vậy mà chuỗi lại đột ngột phân kỳ ngay tại $\lvert x\rvert = 1$?
 
 ## 2. Trực giác hình học: Cuộc đua giữa lũy thừa $(x-a)^n$ và hệ số $c_n$
 
@@ -95,7 +95,7 @@ Từ bổ đề Abel (dịch tâm về $a$), đặt $R = \sup \{ \lvert x-a\rver
 Tại hai đầu mút $x = a - R$ và $x = a + R$, chuỗi có thể hội tụ hoặc phân kỳ và phải xét riêng.
 </div>
 
-**Điểm cần lưu ý:** Vì sao tại hai đầu mút $\lvert x - a\rvert = R$ lại không có quy tắc chung? Bởi vì tại biên, tỷ số lũy thừa $q = \frac{\lvert x-a\rvert}{R} = 1$ không còn co chuỗi lại theo cấp số nhân nữa! Sự sống còn của chuỗi tại $x = a \pm R$ hoàn toàn phụ thuộc vào tốc độ giảm chậm của $c_n$ (như $\frac{1}{n}$ hay $\frac{1}{n^2}$) và dấu đan xen, nên ta phải dùng các tiêu chuẩn chuỗi số ở Chương 7 để kiểm tra từng đầu mút.
+**Điểm cần lưu ý:** Vì sao tại hai đầu mút $\lvert x - a\rvert = R$ lại không có quy tắc chung? Bởi vì tại biên, tỷ số lũy thừa $q = \frac{\lvert x-a\rvert}{R} = 1$ không còn co chuỗi lại theo cấp số nhân. Sự hội tụ của chuỗi tại $x = a \pm R$ hoàn toàn phụ thuộc vào tốc độ giảm chậm của $c_n$ (như $\frac{1}{n}$ hay $\frac{1}{n^2}$) và dấu đan xen, nên ta phải dùng các tiêu chuẩn chuỗi số ở Chương 7 để kiểm tra từng đầu mút.
 
 ## 4. Cách tìm bán kính hội tụ và miền hội tụ
 
@@ -147,7 +147,7 @@ Các hệ số bậc lẻ đều bằng $0$ nên không lập tỷ số $\frac{c
 
 Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 1. Tại $x = 0.5$, vì sao sai số giảm rất nhanh khi $N$ tăng từ $2 \to 5 \to 10$?
-2. Tại $x = 1$, $S_N(1)$ dao động $1, 0, 1, 0, \dots$ mà không nổ tung. Có thể nói chuỗi hội tụ tại $x = 1$ không?
+2. Tại $x = 1$, $S_N(1)$ dao động $1, 0, 1, 0, \dots$ nhưng không tăng ra vô cùng. Có thể nói chuỗi hội tụ tại $x = 1$ không?
 3. Tại $x = 1.5$, $S_N(1.5)$ lớn nhanh cỡ nào theo $N$?
 4. Nếu vẫn muốn khai triển $f(x) = \dfrac{1}{1+x^2}$ tại $x = 1.5$, ta phải đổi *tâm khai triển* $a$ sang đâu, và bán kính hội tụ mới sẽ là bao nhiêu?
 
@@ -155,9 +155,9 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Vì $\lvert x\rvert = 0.5 < 1$, sai số của tổng cấp số nhân lùi là $\frac{x^{2N+2}}{1+x^2} = 0.8 \cdot (0.25)^{N+1}$, giảm $4$ lần mỗi bước $N$.
-2. Không! Chuỗi số $1 - 1 + 1 - 1 + \cdots$ phân kỳ vì số hạng tổng quát $(-1)^N$ không tiến về $0$.
+2. Không. Chuỗi số $1 - 1 + 1 - 1 + \cdots$ phân kỳ vì số hạng tổng quát $(-1)^N$ không tiến về $0$.
 3. Độ lớn của số hạng tăng theo cấp số nhân $(1.5)^{2N} = (2.25)^N$, nên $S_{20}(1.5)$ vượt ngưỡng $10^7$.
-4. Chỉ cần chọn tâm $a = 2$ (hoặc $a = 1.5$) gần điểm cần tính. Vì khoảng cách từ tâm $a = 2$ đến hai điểm kỳ dị phức $\pm i$ là $\sqrt{2^2 + 1^2} = \sqrt{5} \approx 2.236$, bán kính hội tụ mới quanh $a = 2$ sẽ là $R = \sqrt{5}$, phủ trọn điểm $x = 1.5$!
+4. Chỉ cần chọn tâm $a = 2$ (hoặc $a = 1.5$) gần điểm cần tính. Vì khoảng cách từ tâm $a = 2$ đến hai điểm kỳ dị phức $\pm i$ là $\sqrt{2^2 + 1^2} = \sqrt{5} \approx 2.236$, bán kính hội tụ mới quanh $a = 2$ sẽ là $R = \sqrt{5}$, chứa điểm $x = 1.5$.
 
 </details>
 </div>
@@ -170,7 +170,7 @@ Khái niệm bán kính hội tụ không chỉ là kỹ thuật tính giới h�
 
 ### Nhóm A – Giải tích phức & Tính toán số: Bí ẩn của điểm kỳ dị
 
-Vì sao $\dfrac{1}{1+x^2} = \sum (-1)^n x^{2n}$ lại dừng ngay ở $\lvert x\rvert = 1$ dù trên $\mathbb{R}$ hàm hoàn toàn trơn? Câu trả lời nằm trong **mặt phẳng phức $\mathbb{C}$**: mẫu số $1 + z^2 = 0$ tại $z = \pm i$. Khoảng cách từ tâm khai triển $0$ đến hai "điểm xấu" (kỳ dị) gần nhất $\pm i$ đúng bằng $1$!
+Vì sao $\dfrac{1}{1+x^2} = \sum (-1)^n x^{2n}$ lại dừng ngay ở $\lvert x\rvert = 1$ dù trên $\mathbb{R}$ hàm hoàn toàn trơn? Nguyên nhân nằm ở **mặt phẳng phức $\mathbb{C}$**: mẫu số $1 + z^2 = 0$ tại $z = \pm i$. Khoảng cách từ tâm khai triển $0$ đến hai điểm kỳ dị gần nhất $\pm i$ đúng bằng $1$.
 
 Tổng quát, bán kính hội tụ $R$ của chuỗi Taylor bằng **khoảng cách từ tâm $a$ đến điểm kỳ dị gần nhất trong mặt phẳng phức**. Trong tính toán số, điều này giải thích vì sao đa thức Taylor của $\dfrac{1}{1+x^2}$ (và các hàm tương tự như hiện tượng Runge) bậc càng cao lại càng sai trầm trọng khi $\lvert x\rvert > 1$.
 
@@ -237,7 +237,7 @@ Vì $\sum_{n=0}^\infty p_n = 1$ (hội tụ tại $s = 1$), bổ đề Abel đ�
 <summary>Gợi ý Tầng 4</summary>
 
 7. Khi chuỗi khuyết nhiều số hạng (như $\sum x^{2n}/4^n$ có $c_{2k+1}=0$, không thể chia cho $c_n$), hoặc khi hệ số chứa lũy thừa bậc $n$ xen kẽ theo tính chẵn lẻ của $n$ (như $c_n = 2^n$ nếu $n$ chẵn, $3^n$ nếu $n$ lẻ), giới hạn $\lvert c_{n+1}/c_n\rvert$ không tồn tại nhưng $\limsup \sqrt[n]{\lvert c_n\rvert} = 3$ cho ngay $R = 1/3$.
-8. **Sai!** Phân kỳ tại $x = 5$ chỉ suy ra bán kính hội tụ $R \le \lvert 5 - 2\rvert = 3$. Trường hợp $R = 3$ hoàn toàn có thể xảy ra: khi đó $x = 5$ và $x = -1$ là hai đầu mút, và chuỗi hoàn toàn có thể phân kỳ tại $5$ nhưng lại **hội tụ có điều kiện** tại $-1$ (ví dụ $\sum \frac{(x-2)^n}{n 3^n}$ ở Ví dụ 2!).
+8. **Sai.** Phân kỳ tại $x = 5$ chỉ suy ra bán kính hội tụ $R \le \lvert 5 - 2\rvert = 3$. Trường hợp $R = 3$ hoàn toàn có thể xảy ra: khi đó $x = 5$ và $x = -1$ là hai đầu mút, và chuỗi hoàn toàn có thể phân kỳ tại $5$ nhưng lại **hội tụ có điều kiện** tại $-1$ (chẳng hạn $\sum \frac{(x-2)^n}{n 3^n}$ ở Ví dụ 2).
 {: start="7"}
 
 </details>

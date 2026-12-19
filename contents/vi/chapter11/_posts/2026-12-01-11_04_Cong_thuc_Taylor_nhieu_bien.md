@@ -28,7 +28,7 @@ Tại điểm đứng bằng phẳng ($\nabla f(a) = 0$), mặt phẳng tiếp x
 - Đỉnh vòm $z = -x^2 - y^2$,
 - Yên ngựa $z = x^2 - y^2$.
 
-Xấp xỉ bậc một nhìn thấy cả ba mặt này... phẳng lì như nhau! Hơn nữa, trong bài 11_02, khi thung lũng bị kéo dẹt $L = (w_1-1)^2 + 10w_2^2$, gradient descent chỉ dùng thông tin bậc một ($\nabla L$) nên phải đi zíc zắc chậm chạp.
+Xấp xỉ bậc một không phân biệt được ba mặt này vì đều cho mặt phẳng ngang giống nhau. Hơn nữa, trong bài 11_02, khi thung lũng bị kéo dẹt $L = (w_1-1)^2 + 10w_2^2$, gradient descent chỉ dùng thông tin bậc một ($\nabla L$) nên phải đi zíc zắc chậm chạp.
 
 **Câu hỏi:** Làm thế nào đưa **độ cong** của mặt vào công thức xấp xỉ quanh điểm $a$, để vừa phân loại được hình dáng mặt cong tại $\nabla f = 0$, vừa nhảy thẳng tới đáy chỉ sau một bước?
 
@@ -102,7 +102,7 @@ Tại $(0.1,0.2)$: xấp xỉ bậc một cho $1.10000$, xấp xỉ bậc hai ch
 
 $$h = -H^{-1}\nabla f.$$
 
-Quay lại hàm mất mát dẹt $L=(w_1-1)^2+10w_2^2$ từ $(0,1)$ ở bài 11_02: $\nabla L=(-2,20)$, $H=\operatorname{diag}(2,20)$, bước Newton cho $h=(1,-1)$, đưa ta tới ngay cực tiểu $(1,0)$ **chỉ sau đúng $1$ bước**, hoàn toàn miễn nhiễm với độ dẹt đường đồng mức! (Cái giá phải trả là chi phí tính và nghịch đảo ma trận $H$ kích thước $n\times n$ rất lớn trong mạng nơ-ron sâu.)
+Quay lại hàm mất mát dẹt $L=(w_1-1)^2+10w_2^2$ từ $(0,1)$ ở bài 11_02: $\nabla L=(-2,20)$, $H=\operatorname{diag}(2,20)$, bước Newton cho $h=(1,-1)$, đưa tới cực tiểu $(1,0)$ **chỉ sau $1$ bước**, không bị ảnh hưởng bởi độ dẹt của đường đồng mức. Tuy nhiên, chi phí tính và nghịch đảo ma trận $H$ kích thước $n\times n$ là rất lớn trong mạng nơ-ron sâu.
 
 **Vật lý: Dao động điều hòa nhỏ.** Gần vị trí cân bằng $\nabla V(a)=0$, thế năng $V(a+h)\approx V(a)+\tfrac12h^\top Hh$, nên mọi hệ cơ học dao động quanh cân bằng đều hành xử như các dao động điều hòa độc lập, với tần số riêng do các trị riêng của $H$ quyết định.
 

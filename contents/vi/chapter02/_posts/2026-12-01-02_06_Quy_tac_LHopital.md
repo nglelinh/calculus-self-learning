@@ -17,7 +17,7 @@ excerpt: "Khử các dạng 0/0 và ∞/∞ bằng đạo hàm, đưa các dạn
 - giải thích được trực giác *phóng to tuyến tính* đằng sau quy tắc L'Hôpital và chứng minh dạng $\tfrac{0}{0}$ bằng định lý Cauchy;
 - khử thành thạo các dạng vô định $\tfrac{0}{0}$, $\tfrac{\infty}{\infty}$ và quy đổi các dạng $0\cdot\infty$, $\infty - \infty$, $1^\infty$, $0^0$, $\infty^0$ về hai dạng đó;
 - so sánh được tốc độ tăng $\ln x \ll x^a \ll e^x$ khi $x \to \infty$ và ý nghĩa thực tế trong độ phức tạp thuật toán;
-- nhận diện được ba cái bẫy khi dùng L'Hôpital (không phải dạng vô định, giới hạn $f'/g'$ không tồn tại, lập luận vòng).
+- nhận diện được ba sai lầm thường gặp khi dùng L'Hôpital (không phải dạng vô định, giới hạn $f'/g'$ không tồn tại, lập luận vòng).
 
 </div>
 
@@ -50,7 +50,7 @@ Khi lấy tỷ số hai hàm gần $a$, thừa số chung $(x - a)$ tự triệt
 
 $$\frac{f(x)}{g(x)} \approx \frac{f'(a)(x - a)}{g'(a)(x - a)} = \frac{f'(a)}{g'(a)}.$$
 
-Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$) nhanh hơn thực chất được quyết định bởi **tỷ số tốc độ biến thiên** $f'(x) / g'(x)$!
+Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$) nhanh hơn thực chất được quyết định bởi **tỷ số tốc độ biến thiên** $f'(x) / g'(x)$.
 
 {% include interactive-frame.html path="interactives/chapter02/lhopital-limit.html" title="f/g và f′/g′ gần a" description="Phóng to quanh a: f và g gần như hai đường thẳng." height="700px" %}
 
@@ -64,7 +64,7 @@ Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$
 ## 3. Khám phá quy luật qua bảng số liệu
 
 <div class="textbook-example" markdown="1">
-**Thí nghiệm 1.** Xét ba hàm số cùng tiến ra $+\infty$ khi $x \to +\infty$: $y_1 = \ln x$, $y_2 = x^{0{,}5} = \sqrt{x}$, và $y_3 = e^{0{,}1 x}$. Hãy quan sát giá trị của chúng khi $x$ tăng mạnh:
+**Thí nghiệm 1.** Xét ba hàm số cùng tiến ra $+\infty$ khi $x \to +\infty$: $y_1 = \ln x$, $y_2 = x^{0{,}5} = \sqrt{x}$, và $y_3 = e^{0{,}1 x}$. Bảng sau ghi lại giá trị của chúng khi $x$ tăng:
 
 | $x$ | $\ln x$ | $\sqrt{x}$ | $e^{0{,}1 x}$ |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Nói cách khác, cuộc đua xem $f(x)$ hay $g(x)$ về $0$ (hoặc ra $\infty$
 | $100$ | $4{,}61$ | $10{,}0$ | $22{,}026$ |
 | $1\,000$ | $6{,}91$ | $31{,}62$ | $2{,}69 \times 10^{43}$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Xét $3$ câu hỏi sau:
 1. Ở $x = 10$, $\sqrt{x}$ vẫn lớn hơn $e^{0{,}1 x}$, nhưng khi $x$ tăng lên $100$ và $1\,000$, thứ tự tốc độ tăng thay đổi thế nào?
 2. Nếu tính $\lim_{x\to\infty}\dfrac{\ln x}{\sqrt{x}}$ bằng cách lấy đạo hàm tử và mẫu, kết quả bằng bao nhiêu?
 3. Nếu chỉ xét $\lim_{x\to 0}\dfrac{x + 1}{x + 2}$, ta có thể lấy đạo hàm tử và mẫu thành $\dfrac{1}{1} = 1$ không? Vì sao?
@@ -82,7 +82,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Ban đầu ở $x$ nhỏ, $\sqrt{x}$ lớn hơn $e^{0{,}1x}$, nhưng hàm mũ bùng nổ theo cấp số nhân và bỏ xa lũy thừa lẫn logarit khi $x \ge 100$.
 2. $\lim_{x\to\infty}\dfrac{1/x}{1/(2\sqrt{x})} = \lim_{x\to\infty}\dfrac{2}{\sqrt{x}} = 0$: mọi lũy thừa dương cuối cùng đều thắng $\ln x$.
-3. **Không!** Giới hạn đúng là $\dfrac{1}{2}$. Vì $\dfrac{x+1}{x+2}$ **không phải dạng vô định** $\tfrac{0}{0}$ hay $\tfrac{\infty}{\infty}$ tại $x = 0$, nên tuyệt đối không được áp dụng L'Hôpital.
+3. **Không.** Giới hạn đúng là $\dfrac{1}{2}$. Vì $\dfrac{x+1}{x+2}$ **không phải dạng vô định** $\tfrac{0}{0}$ hay $\tfrac{\infty}{\infty}$ tại $x = 0$, nên tuyệt đối không được áp dụng L'Hôpital.
 
 </details>
 </div>
@@ -145,7 +145,7 @@ Vậy khi $x \to \infty$, ta có thang bậc tốc độ tăng: $\ln x \ll x^a \
 
 1. **Phải là dạng vô định ($\tfrac{0}{0}$ hoặc $\tfrac{\infty}{\infty}$):** $\lim_{x\to 0}\dfrac{x+1}{x+2} = \dfrac{1}{2}$, nhưng nếu đạo hàm tử và mẫu sẽ ra $1$, sai hoàn toàn.
 2. **Giới hạn của $f'/g'$ có thể không tồn tại trong khi giới hạn của $f/g$ vẫn tồn tại:** $\lim_{x\to\infty}\dfrac{x + \sin x}{x} = 1$ (chia cả tử và mẫu cho $x$), nhưng $\dfrac{1 + \cos x}{1}$ dao động mãi. Quy tắc L'Hôpital chỉ là **điều kiện đủ**, không phải điều kiện cần.
-3. **Lập luận vòng:** Dùng L'Hôpital cho $\lim_{x\to 0}\dfrac{\sin x}{x}$ đòi hỏi biết $(\sin x)' = \cos x$, mà chứng minh đẳng thức này ở bài 02_02 lại phải dùng $\lim_{h\to 0}\dfrac{\sin h}{h} = 1$! Với các giới hạn cơ bản, phải dùng chứng minh trực tiếp ở bài 01_04.
+3. **Lập luận vòng:** Dùng L'Hôpital cho $\lim_{x\to 0}\dfrac{\sin x}{x}$ đòi hỏi biết $(\sin x)' = \cos x$, mà chứng minh đẳng thức này ở bài 02_02 lại phải dùng $\lim_{h\to 0}\dfrac{\sin h}{h} = 1$. Với các giới hạn cơ bản, phải dùng chứng minh trực tiếp ở bài 01_04.
 </div>
 
 ## 6. Ứng dụng
@@ -167,8 +167,6 @@ Vậy $K \approx \tfrac{1}{2}mv^2$ khi $v \ll c$. Với một vệ tinh bay ở 
 Từ thang bậc tăng trưởng ở Ví dụ 2: $\dfrac{n\log n}{n^2} = \dfrac{\log n}{n} \to 0$, nên thuật toán sắp xếp $O(n\log n)$ (như Merge Sort) **cuối cùng** luôn nhanh hơn $O(n^2)$ (như Bubble Sort). Tuy nhiên chữ *"cuối cùng"* có thể rất xa: $x^{0{,}1}$ chỉ vượt $\ln x$ khi $x > 3{,}4\cdot 10^{15}$; tại $x = 10^6$ vẫn có $\ln x \approx 13{,}8 > x^{0{,}1} \approx 3{,}98$. Giới hạn chỉ nói về hành vi tiệm cận khi kích thước dữ liệu rất lớn.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm tuyển chọn bài tập tổng hợp Chương 2 từ Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -223,7 +221,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Sai vì L'Hôpital chỉ là **điều kiện đủ**: khi $\lim f'/g'$ không tồn tại thì không thể kết luận $\lim f/g$ không tồn tại. Chia cả tử và mẫu cho $x$: $\dfrac{1 - \tfrac{\sin x}{x}}{1 + \tfrac{\sin x}{x}} \xrightarrow{x\to\infty} \dfrac{1 - 0}{1 + 0} = 1$.
-8. Với mẫu bậc cao như $x^6$, L'Hôpital phải đạo hàm tới $6$ lần (rất dễ nhầm dấu); trong khi khai triển Taylor (Chương 8) chỉ cần thay $\sin(x^2) = x^2 - \tfrac{x^6}{6} + \dots$ và $x^2\cos x = x^2(1 - \tfrac{x^2}{2} + \tfrac{x^4}{24} - \dots)$ để đọc ra kết quả trong một dòng!
+8. Với mẫu bậc cao như $x^6$, L'Hôpital phải đạo hàm tới $6$ lần (rất dễ nhầm dấu); trong khi khai triển Taylor (Chương 8) chỉ cần thay $\sin(x^2) = x^2 - \tfrac{x^6}{6} + \dots$ và $x^2\cos x = x^2(1 - \tfrac{x^2}{2} + \tfrac{x^4}{24} - \dots)$ để thu được kết quả trực tiếp.
 {: start="7"}
 
 </details>

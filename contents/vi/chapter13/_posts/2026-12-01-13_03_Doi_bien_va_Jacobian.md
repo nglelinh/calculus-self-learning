@@ -23,9 +23,9 @@ excerpt: "Công thức đổi biến trong tích phân kép, trị tuyệt đố
 
 ## 1. Bài toán mở đầu: Tại sao $dx\,dy$ không thể thay trực tiếp bằng $dr\,d\theta$?
 
-Khi tính tích phân trên đĩa tròn $x^2 + y^2 \le 4$ trong hệ Descartes, cận của $y$ là $\pm\sqrt{4 - x^2}$ rất cồng kềnh. Nhưng nếu chuyển sang tọa độ cực $x = r\cos\theta, y = r\sin\theta$, miền tròn lại biến thành một **hình chữ nhật** cực đẹp: $0 \le r \le 2$, $0 \le \theta \le 2\pi$!
+Khi tính tích phân trên đĩa tròn $x^2 + y^2 \le 4$ trong hệ Descartes, cận của $y$ là $\pm\sqrt{4 - x^2}$ rất cồng kềnh. Nhưng nếu chuyển sang tọa độ cực $x = r\cos\theta, y = r\sin\theta$, miền tròn trở thành một **hình chữ nhật** trong mặt phẳng $(r, \theta)$: $0 \le r \le 2$, $0 \le \theta \le 2\pi$.
 
-Ở tích phân một biến, đổi biến $x = g(u)$ bắt buộc phải nhân thêm $dx = g'(u)\,du$ vì đoạn $[u, u+du]$ bị giãn dài thành $g'(u)\,du$. Ở hai biến, một ô lưới cực $[r, r+dr]\times[\theta, \theta+d\theta]$ gần tâm $r \approx 0$ rất bé, còn ở xa tâm $r$ lớn lại có cung tròn dài $r\,d\theta$!
+Ở tích phân một biến, đổi biến $x = g(u)$ bắt buộc phải nhân thêm $dx = g'(u)\,du$ vì đoạn $[u, u+du]$ bị giãn dài thành $g'(u)\,du$. Ở hai biến, một ô lưới cực $[r, r+dr]\times[\theta, \theta+d\theta]$ gần tâm $r \approx 0$ có diện tích rất nhỏ, còn ở xa tâm cung tròn có độ dài $r\,d\theta$.
 
 **Câu hỏi:** Phép đổi biến tổng quát $T(u, v) = (x, y)$ làm biến dạng diện tích của một ô vuông nhỏ $du\,dv$ theo hệ số chính xác nào, và vì sao trong tích phân kép ta luôn lấy **giá trị tuyệt đối** của hệ số đó?
 
@@ -139,7 +139,7 @@ $$J=\det\begin{pmatrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{pmatrix}=-\tfra
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Nếu không có hệ số $r$, mỗi dải vành khăn độ dày $dr$ ở bất kỳ bán kính nào cũng bị đếm là có chiều dài $2\pi$ bằng nhau (như một hình chữ nhật $R \times 2\pi$), làm phần gần tâm bị phóng đại quá mức và phần rìa bị thu hẹp!
+7. Nếu không có hệ số $r$, mỗi dải vành khăn độ dày $dr$ ở bất kỳ bán kính nào cũng bị đếm là có chiều dài $2\pi$ bằng nhau (như một hình chữ nhật $R \times 2\pi$), làm phần gần tâm bị phóng đại và phần ngoài bị thu hẹp.
 {: start="7"}
 
 </details>

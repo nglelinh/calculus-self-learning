@@ -37,7 +37,7 @@ Tương tự, trong tài chính, nếu gửi $1$ đồng với lãi suất năm 
 ![So sánh sin x < x < tan x trên đường tròn đơn vị]({{ site.baseurl }}/img/chapter01/01_04_sinx_over_x.svg)
 *So sánh hình học $\sin x < x < \tan x$ trên đường tròn đơn vị (trái) và đồ thị $\frac{\sin x}{x} \to 1$ khi $x \to 0$ (phải).*
 
-1. **Hình học của $\frac{\sin x}{x}$:** Hãy nhìn lên đường tròn đơn vị tâm $O$, bán kính $1$. Với một góc nhọn $x$ rất nhỏ, cung tròn $AP$ có độ dài $x$, đoạn thẳng đứng $PH$ (chiều cao) có độ dài $\sin x$, và đoạn tiếp tuyến $AT$ có độ dài $\tan x$. Khi góc $x$ khép sát về $0$, cung tròn $x$ gần như thẳng đứng và trùng khít với dây cung $\sin x$ — đó là lý do tỷ số $\frac{\sin x}{x}$ tiến sát về $1$. Về diện tích, tam giác $OAP$ luôn nằm lọt trong hình quạt $OAP$, và hình quạt lại nằm lọt trong tam giác $OAT$.
+1. **Hình học của $\frac{\sin x}{x}$:** Xét đường tròn đơn vị tâm $O$, bán kính $1$. Với một góc nhọn $x$ rất nhỏ, cung tròn $AP$ có độ dài $x$, đoạn thẳng đứng $PH$ (chiều cao) có độ dài $\sin x$, và đoạn tiếp tuyến $AT$ có độ dài $\tan x$. Khi góc $x$ tiến về $0$, cung tròn $x$ gần như trùng với dây cung $\sin x$, nên tỷ số $\frac{\sin x}{x}$ tiến về $1$. Về diện tích, tam giác $OAP$ luôn nằm trong hình quạt $OAP$, và hình quạt nằm trong tam giác $OAT$.
 2. **Trực giác "tốc độ tiến về $0$":** Khi $x \to 0$, cả $x$, $\sin x$, $x^2$, và $1 - \cos x$ đều tiến về $0$ (ta gọi là các **vô cùng bé**). Tuy nhiên, tốc độ về $0$ của chúng khác nhau: $\sin x$ về $0$ *cùng nhịp* với $x$, trong khi $1 - \cos x$ về $0$ *nhanh hơn hẳn* (cùng nhịp với $\frac{x^2}{2}$).
 
 ## 3. Hai giới hạn cơ bản: $\dfrac{\sin x}{x}$ và số $e$
@@ -108,10 +108,10 @@ Các VCB tương đương cơ bản khi $x\to0$ suy ra trực tiếp từ Địn
 **Chứng minh.** Viết $\dfrac{\alpha}{\beta}=\dfrac{\alpha}{\alpha_1}\cdot\dfrac{\alpha_1}{\beta_1}\cdot\dfrac{\beta_1}{\beta}$. Thừa số đầu và cuối tiến tới $1$, nên theo quy tắc tích, giới hạn bằng $\lim\dfrac{\alpha_1}{\beta_1}$.
 </div>
 
-**Bản chất toán học ("Tại sao không được thay tương đương trong hiệu?"):**
+**Điều kiện thay tương đương (tránh sai lầm trong hiệu):**
 Theo định nghĩa, $\alpha \sim \beta$ tương đương với $\dfrac{\alpha - \beta}{\beta} \to 0$, tức là $\alpha = \beta + o(\beta)$ — sai khác giữa $\alpha$ và $\beta$ chỉ là phần dư bậc cao hơn.
-- Trong **tích hoặc thương**, phần chính $\beta$ đóng vai trò nhân tử nên phần dư $o(\beta)$ bị lu mờ hoàn toàn.
-- Nhưng trong **hiệu** $\alpha_1 - \alpha_2$ khi $\alpha_1 \sim x$ và $\alpha_2 \sim x$, hai phần chính $x - x$ triệt tiêu nhau bằng $0$, khiến toàn bộ giá trị giới hạn rơi hết vào phần dư $o(x)$ bị bỏ đi!
+- Trong **tích hoặc thương**, phần chính $\beta$ đóng vai trò nhân tử nên phần dư $o(\beta)$ không ảnh hưởng đến giới hạn.
+- Nhưng trong **hiệu** $\alpha_1 - \alpha_2$ khi $\alpha_1 \sim x$ và $\alpha_2 \sim x$, hai phần chính $x - x$ triệt tiêu nhau bằng $0$, khiến toàn bộ giá trị giới hạn phụ thuộc vào phần dư $o(x)$ đã bị lược bỏ.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3.**
@@ -146,7 +146,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Khi $x$ giảm $10$ lần: $\sin x$ giảm $10$ lần (bậc $1$); $1 - \cos x$ giảm $10^2 = 100$ lần (bậc $2$); $\tan x - \sin x$ giảm $10^3 = 1000$ lần (bậc $3$, vì $\tan x - \sin x \sim \frac{x^3}{2}$).
 2. Vì $1 - \cos x - \frac{x^2}{2} = o(x^2)$ (thực chất cỡ $-\frac{x^4}{24}$): tại $x = 0{,}01$, sai số chỉ cỡ $4\cdot 10^{-10}$, nhỏ hơn nhiều so với $5\cdot 10^{-5}$.
-3. **Có!** $\lim_{x\to 0}\dfrac{f(x)}{x^3/2} = 1 \implies f(x) \sim \dfrac{x^3}{2}$. Đồng thời $\lim_{x\to 0}\dfrac{f(x)}{x^2} = \lim_{x\to 0}\dfrac{f(x)}{x^3}\cdot x = \dfrac{1}{2}\cdot 0 = 0 \implies f(x) = o(x^2)$.
+3. **Có.** $\lim_{x\to 0}\dfrac{f(x)}{x^3/2} = 1 \implies f(x) \sim \dfrac{x^3}{2}$. Đồng thời $\lim_{x\to 0}\dfrac{f(x)}{x^2} = \lim_{x\to 0}\dfrac{f(x)}{x^3}\cdot x = \dfrac{1}{2}\cdot 0 = 0 \implies f(x) = o(x^2)$.
 
 </details>
 </div>
@@ -172,8 +172,6 @@ Gửi $1$ đồng với lãi suất năm $r$, ghép lãi $n$ lần mỗi năm, s
 Ghép lãi càng dày thì số tiền càng lớn, nhưng lợi ích bị chặn trên bởi ngưỡng $e^r$ — đây chính là công thức nền tảng của định giá tài chính liên tục.
 
 ## 8. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -241,7 +239,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Viết $\sin x - x\cos x = (\sin x - x) + x(1 - \cos x)$. Chia cho $x^3$: số hạng đầu $\dfrac{\sin x - x}{x^3} \to -\dfrac{1}{6}$, số hạng sau $\dfrac{1 - \cos x}{x^2} \to \dfrac{1}{2}$. Cộng lại được $-\dfrac{1}{6} + \dfrac{1}{2} = \dfrac{1}{3}$. (Ở đây ta tách tổng hai biểu thức *đều có giới hạn hữu hạn*, hoàn toàn hợp lệ!)
+9. Viết $\sin x - x\cos x = (\sin x - x) + x(1 - \cos x)$. Chia cho $x^3$: số hạng đầu $\dfrac{\sin x - x}{x^3} \to -\dfrac{1}{6}$, số hạng sau $\dfrac{1 - \cos x}{x^2} \to \dfrac{1}{2}$. Cộng lại được $-\dfrac{1}{6} + \dfrac{1}{2} = \dfrac{1}{3}$. (Ở đây ta tách tổng hai biểu thức *đều có giới hạn hữu hạn*, nên hoàn toàn hợp lệ.)
 {: start="9"}
 
 </details>

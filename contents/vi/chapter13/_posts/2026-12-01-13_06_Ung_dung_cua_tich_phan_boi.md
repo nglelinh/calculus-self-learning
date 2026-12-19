@@ -21,13 +21,13 @@ excerpt: "Khối lượng, trọng tâm, mômen quán tính của tấm phẳng;
 
 </div>
 
-## 1. Bài toán mở đầu: Tích phân "bất khả thi" lại giải được khi nâng lên 2D!
+## 1. Bài toán mở đầu: Tích phân "bất khả thi" lại giải được khi nâng lên 2D
 
 Ở bài 04_05 và 05_06, ta đã gặp tích phân nổi tiếng nhất của xác suất – thống kê:
 
 $$I = \int_0^\infty e^{-x^2}\,dx.$$
 
-Hàm $e^{-x^2}$ **không có nguyên hàm sơ cấp** — mọi kỹ thuật đổi biến hay từng phần một chiều đều bó tay! Vậy làm sao các nhà toán học tìm ra chính xác giá trị $\dfrac{\sqrt{\pi}}{2}$ mà không cần xấp xỉ số?
+Hàm $e^{-x^2}$ **không có nguyên hàm sơ cấp**, nên các kỹ thuật đổi biến hay tích phân từng phần một chiều đều không áp dụng được. Vậy làm sao để tìm ra chính xác giá trị $\dfrac{\sqrt{\pi}}{2}$ mà không cần xấp xỉ số?
 
 **Câu hỏi:** Điều gì xảy ra nếu ta bình phương $I$ lên thành tích hai tích phân một chiều, biến nó thành tích phân kép trên góc phần tư mặt phẳng $\mathbb{R}^2$, rồi xoay bằng tọa độ cực?
 
@@ -91,7 +91,7 @@ Chuyển sang tọa độ cực: $\iint_{Q_\rho}e^{-(x^2+y^2)}dA=\int_0^{\pi/2}\
 Công thức thứ hai suy ra từ tính chẵn và phép đổi biến $x=\sqrt 2\,u$.
 </div>
 
-Hệ quả đẹp: $\Gamma(\tfrac12)=\sqrt\pi$ (bài 05_06), và mật độ chuẩn hai chiều chuẩn tắc $p(x,y)=\tfrac{1}{2\pi}e^{-(x^2+y^2)/2}$ có tổng xác suất đúng bằng $\tfrac{1}{2\pi}\int_0^{2\pi}\int_0^\infty e^{-r^2/2}r\,dr\,d\theta=1$.
+Hệ quả: $\Gamma(\tfrac12)=\sqrt\pi$ (bài 05_06), và mật độ chuẩn hai chiều chuẩn tắc $p(x,y)=\tfrac{1}{2\pi}e^{-(x^2+y^2)/2}$ có tổng xác suất đúng bằng $\tfrac{1}{2\pi}\int_0^{2\pi}\int_0^\infty e^{-r^2/2}r\,dr\,d\theta=1$.
 
 ## 5. Bài tập và mở rộng
 
@@ -153,7 +153,7 @@ Hệ quả đẹp: $\Gamma(\tfrac12)=\sqrt\pi$ (bài 05_06), và mật độ chu
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-8. Trong chứng minh Định lý 1, ta kẹp hình vuông $[0, R]^2$ giữa hai hình quạt bán kính $R$ và $R\sqrt{2}$. Điều gì xảy ra nếu ta thử chứng minh theo cách khác: đặt $y = xt$ trong $I^2 = \int_0^\infty\int_0^\infty e^{-(x^2+y^2)}dx\,dy$? Hãy thử tính thử tích phân theo $x$ trước rồi theo $t$!
+8. Trong chứng minh Định lý 1, ta kẹp hình vuông $[0, R]^2$ giữa hai hình quạt bán kính $R$ và $R\sqrt{2}$. Điều gì xảy ra nếu ta chứng minh theo cách khác: đặt $y = xt$ trong $I^2 = \int_0^\infty\int_0^\infty e^{-(x^2+y^2)}dx\,dy$? Hãy tính tích phân theo $x$ trước rồi theo $t$.
 {: start="8"}
 
 **Luyện tập thêm (phong cách Demidovich).**

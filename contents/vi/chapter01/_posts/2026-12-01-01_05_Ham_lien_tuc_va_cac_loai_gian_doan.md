@@ -34,7 +34,7 @@ Dùng $49{,}9\text{ kWh}$ hay $50{,}1\text{ kWh}$ thì tiền điện chỉ chê
 
 Ngược lại, hãy nhìn vào **giá biên** (giá của kWh tiếp theo): trước mức $50\text{ kWh}$ nó bằng $2000\text{ đ}$, vừa bước qua $50\text{ kWh}$ nó nhảy vọt lên $2100\text{ đ}$ — có một bước nhảy **gián đoạn**.
 
-**Câu hỏi:** Ở bài 01_01, ta nhấn mạnh rằng giới hạn $\lim_{x\to a} f(x)$ không quan tâm đến $f(a)$. Nhưng trong đời sống và kỹ thuật, ta thường muốn *không có bất ngờ tại $x = a$*: thay đổi nhỏ ở đầu vào chỉ gây thay đổi nhỏ ở đầu ra. Làm sao phát biểu chặt chẽ tính chất "không đứt gãy" này và phân loại các kiểu đứt gãy có thể xảy ra?
+**Câu hỏi:** Ở bài 01_01, ta nhấn mạnh rằng giới hạn $\lim_{x\to a} f(x)$ không quan tâm đến $f(a)$. Nhưng trong đời sống và kỹ thuật, ta thường yêu cầu *hàm không bị biến đổi đột ngột tại $x = a$*: thay đổi nhỏ ở đầu vào chỉ gây thay đổi nhỏ ở đầu ra. Làm sao phát biểu chặt chẽ tính chất "không đứt gãy" này và phân loại các kiểu đứt gãy có thể xảy ra?
 
 ## 2. Trực giác hình học: "Không đứt gãy" và sự ăn khớp tại điểm $a$
 
@@ -88,7 +88,7 @@ So với định nghĩa giới hạn (bài 01_02), chỉ khác ở hai chỗ: $L
 
 Ta chấp nhận Định lý 3 không chứng minh đầy đủ: với $\sin$, dùng $\lvert\sin x-\sin a\rvert=2\left\lvert\cos\tfrac{x+a}{2}\sin\tfrac{x-a}{2}\right\rvert\le\lvert x-a\rvert$; với $e^x$ và $\ln$, dùng tính đơn điệu; các hàm còn lại có được bằng Định lý 1, 2 và việc hàm ngược của hàm liên tục đơn điệu cũng liên tục.
 
-**Bản chất toán học ("Tại sao được đưa $\lim$ vào trong hàm liên tục?"):**
+**Hệ quả quan trọng (Đưa giới hạn vào trong hàm liên tục):**
 Nếu $f$ liên tục tại $L = \lim_{x\to a} g(x)$, thì chính lập luận của Định lý 2 cho thấy:
 
 $$\lim_{x\to a} f\big(g(x)\big) = f\!\left(\lim_{x\to a} g(x)\right).$$
@@ -133,7 +133,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Chỉ có $f_1(x) = \frac{\sin x}{x}$: hai phía cùng tiến tới $1$, nên chỉ cần đặt $f_1(0) = 1$ là "vá" xong lỗ thủng!
+1. Chỉ có $f_1(x) = \frac{\sin x}{x}$: hai phía cùng tiến tới $1$, nên chỉ cần đặt $f_1(0) = 1$ thì hàm trở thành liên tục tại $0$.
 2. Cả $f_2$ và $f_3$ đều có **hai giới hạn một phía tồn tại hữu hạn nhưng khác nhau** (đều tạo bước nhảy hữu hạn tại $0$, không thể vá bằng một điểm).
 3. Vì hai giới hạn một phía của $f_4$ thậm chí không tồn tại (dao động mãi trong $[-1, 1]$), nên không có giá trị $f_4(0)$ nào khớp được với lân cận.
 
@@ -169,14 +169,12 @@ Hãy chọn hàm bậc thang hoặc hàm có lỗ thủng trong công cụ $\var
 ## 6. Ứng dụng
 
 ### Nhóm A – Kinh tế: Tính công bằng của biểu giá bậc thang
-Tiền điện $T(x)$ ở mục 1 liên tục tại $x = 50$, nhưng giá biên (giá của kWh tiếp theo) có gián đoạn loại một tại $50\text{ kWh}$ với bước nhảy $100\text{ đ/kWh}$. Ngược lại, nếu một biểu giá tính *toàn bộ* lượng điện tiêu thụ theo giá của bậc cao nhất đạt tới, thì $T(x)$ sẽ nhảy từ $100\,000\text{ đ}$ lên $50\cdot2100=105\,000\text{ đ}$ ngay khi vừa vượt $50\text{ kWh}$. Khi đó dùng thêm $0{,}1\text{ kWh}$ làm tiền điện tăng vọt gần $5000\text{ đ}$! Tính liên tục của $T(x)$ chính là điều kiện toán học bảo đảm biểu giá bậc thang công bằng.
+Tiền điện $T(x)$ ở mục 1 liên tục tại $x = 50$, nhưng giá biên (giá của kWh tiếp theo) có gián đoạn loại một tại $50\text{ kWh}$ với bước nhảy $100\text{ đ/kWh}$. Ngược lại, nếu một biểu giá tính *toàn bộ* lượng điện tiêu thụ theo giá của bậc cao nhất đạt tới, thì $T(x)$ sẽ nhảy từ $100\,000\text{ đ}$ lên $50\cdot2100=105\,000\text{ đ}$ ngay khi vừa vượt $50\text{ kWh}$. Khi đó dùng thêm $0{,}1\text{ kWh}$ làm tiền điện tăng vọt gần $5000\text{ đ}$. Tính liên tục của $T(x)$ chính là điều kiện toán học bảo đảm biểu giá bậc thang công bằng.
 
 ### Nhóm B – Học máy: Vì sao phải bỏ hàm kích hoạt bậc thang?
 Mạng nơ-ron nhân tạo đầu tiên (perceptron) dùng hàm kích hoạt bậc thang $H(x)=1$ khi $x\ge0$ và $0$ khi $x<0$, có gián đoạn loại một tại $0$. Thuật toán huấn luyện bằng hạ gradient (gradient descent) đòi hỏi một thay đổi nhỏ ở trọng số phải tạo ra thay đổi nhỏ ở đầu ra (tức là cần tính liên tục và trơn), nên các mô hình hiện đại thay $H$ bằng hàm sigmoid liên tục (bài 00_03) hoặc ReLU liên tục.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -230,21 +228,21 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. **Sai!** Miền xác định của $f(x) = \frac{1}{x}$ là $\mathbb{R}\setminus\lbrace 0\rbrace$, không chứa $x = 0$. Trên miền xác định $\mathbb{R}\setminus\lbrace 0\rbrace$, $f(x)$ liên tục tại mọi điểm (đúng như Định lý 3 khẳng định). Điểm $x = 0$ là điểm gián đoạn loại hai vì $f$ xác định ở lân cận $0$ nhưng không xác định tại $0$.
-8. **Không bắt buộc!** Chẳng hạn lấy $f(x) = D(x)$ (hàm Dirichlet) và $g(x) = -D(x)$: cả hai đều gián đoạn tại mọi điểm, nhưng $f(x)+g(x) \equiv 0$ liên tục trên toàn $\mathbb{R}$. Tương tự, với $f(x) = \operatorname{sgn}(x)$ và $g(x) = x^2$ (liên tục) thì $f(g(x)) = 1$ với $x\ne 0$ và $0$ tại $0$ (vẫn gián đoạn khử được), còn nếu lấy $h(x) = \operatorname{sgn}(x)$ thì $h(h(x)) = \operatorname{sgn}(x)$ (vẫn gián đoạn), nhưng $f(x) = x^2$ không gián đoạn; lấy $f(x) = 1$ ($x \ne 0$), $f(0) = 0$ (gián đoạn tại $0$) và $g(x) = 1 + x^2$ ($g(0)=1$, nhưng nếu lấy $g(x)=1$ thì $g$ liên tục; lấy $g(x) = 1$ với $x\ne 0$ và $g(0)=2$ thì $f(g(x)) \equiv 1$ liên tục tại $0$!).
+7. **Sai.** Miền xác định của $f(x) = \frac{1}{x}$ là $\mathbb{R}\setminus\lbrace 0\rbrace$, không chứa $x = 0$. Trên miền xác định $\mathbb{R}\setminus\lbrace 0\rbrace$, $f(x)$ liên tục tại mọi điểm (đúng như Định lý 3 khẳng định). Điểm $x = 0$ là điểm gián đoạn loại hai vì $f$ xác định ở lân cận $0$ nhưng không xác định tại $0$.
+8. **Không bắt buộc.** Chẳng hạn lấy $f(x) = D(x)$ (hàm Dirichlet) và $g(x) = -D(x)$: cả hai đều gián đoạn tại mọi điểm, nhưng $f(x)+g(x) \equiv 0$ liên tục trên toàn $\mathbb{R}$. Tương tự, với $f(x) = \operatorname{sgn}(x)$ và $g(x) = x^2$ (liên tục) thì $f(g(x)) = 1$ với $x\ne 0$ và $0$ tại $0$ (vẫn gián đoạn khử được), còn nếu lấy $h(x) = \operatorname{sgn}(x)$ thì $h(h(x)) = \operatorname{sgn}(x)$ (vẫn gián đoạn), nhưng $f(x) = x^2$ không gián đoạn; lấy $f(x) = 1$ ($x \ne 0$), $f(0) = 0$ (gián đoạn tại $0$) và $g(x) = 1 + x^2$ ($g(0)=1$, nhưng nếu lấy $g(x)=1$ thì $g$ liên tục; lấy $g(x) = 1$ với $x\ne 0$ và $g(0)=2$ thì $f(g(x)) \equiv 1$ liên tục tại $0$).
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Hàm Thomae — "hạt mưa")* Xét hàm số $T(x) = 0$ nếu $x$ vô tỷ, và $T(p/q) = \dfrac{1}{q}$ nếu $x = p/q$ là phân số tối giản ($q > 0$, riêng $T(0) = 1$). Hãy khám phá xem $T(x)$ liên tục tại những điểm nào và gián đoạn tại những điểm nào trên $(0, 1)$!
+9. *(Hàm Thomae — "hạt mưa")* Xét hàm số $T(x) = 0$ nếu $x$ vô tỷ, và $T(p/q) = \dfrac{1}{q}$ nếu $x = p/q$ là phân số tối giản ($q > 0$, riêng $T(0) = 1$). Hãy khám phá xem $T(x)$ liên tục tại những điểm nào và gián đoạn tại những điểm nào trên $(0, 1)$.
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Kết quả gây kinh ngạc: $T(x)$ **gián đoạn tại mọi số hữu tỷ** (vì quanh $p/q$ luôn có số vô tỷ cho giá trị $0$), nhưng lại **liên tục tại mọi số vô tỷ**! Lý do: với mọi $\varepsilon > 0$, chỉ có *hữu hạn* phân số tối giản có mẫu $q \le 1/\varepsilon$ trong $(0, 1)$. Quanh một số vô tỷ $a$, ta luôn chọn được $\delta > 0$ đủ nhỏ sao cho khoảng $(a-\delta, a+\delta)$ tránh hết các phân số có mẫu nhỏ đó; mọi điểm còn lại đều có $T(x) < \varepsilon$.
+9. Kết quả: $T(x)$ **gián đoạn tại mọi số hữu tỷ** (vì quanh $p/q$ luôn có số vô tỷ cho giá trị $0$), nhưng lại **liên tục tại mọi số vô tỷ**. Lý do: với mọi $\varepsilon > 0$, chỉ có *hữu hạn* phân số tối giản có mẫu $q \le 1/\varepsilon$ trong $(0, 1)$. Quanh một số vô tỷ $a$, ta luôn chọn được $\delta > 0$ đủ nhỏ sao cho khoảng $(a-\delta, a+\delta)$ tránh hết các phân số có mẫu nhỏ đó; mọi điểm còn lại đều có $T(x) < \varepsilon$.
 {: start="9"}
 
 </details>

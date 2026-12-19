@@ -23,10 +23,10 @@ excerpt: "Hàm hai và ba biến, miền xác định, đồ thị mặt, đư�
 
 ## 1. Bài toán mở đầu: Làm sao "nhìn" một hàm phụ thuộc nhiều biến?
 
-Hãy tưởng tượng bạn đang quy hoạch một tuyến đường leo núi qua một vùng đồi phức tạp, hoặc đang huấn luyện một mô hình hồi quy tuyến tính phụ thuộc hai tham số $(w, b)$. Trong cả hai trường hợp, đại lượng cần quan tâm (độ cao $z = f(x, y)$ hoặc hàm mất mát $L(w, b)$) không còn phụ thuộc một biến $x$ duy nhất nữa.
+Xét bài toán quy hoạch một tuyến đường leo núi qua vùng đồi phức tạp, hoặc huấn luyện một mô hình hồi quy tuyến tính phụ thuộc hai tham số $(w, b)$. Trong cả hai trường hợp, đại lượng cần quan tâm (độ cao $z = f(x, y)$ hoặc hàm mất mát $L(w, b)$) không còn phụ thuộc một biến $x$ duy nhất nữa.
 
 - Nếu có $2$ biến đầu vào $(x, y)$, đồ thị là một **mặt cong** trong không gian $\mathbb{R}^3$ — nhìn từ góc này có thể bị che khuất phần khuất sau ngọn đồi.
-- Nếu có $3$ biến đầu vào $(x, y, z)$ (như nhiệt độ $T(x, y, z)$ trong một căn phòng), đồ thị nằm trong không gian $\mathbb{R}^4$ mà mắt người không thể vẽ trực tiếp!
+- Nếu có $3$ biến đầu vào $(x, y, z)$ (như nhiệt độ $T(x, y, z)$ trong một căn phòng), đồ thị nằm trong không gian $\mathbb{R}^4$ nên không thể vẽ trực tiếp.
 
 **Câu hỏi:** Làm thế nào biểu diễn một hàm hai biến trên mặt giấy phẳng $2\text{D}$ mà vẫn đọc được đỉnh, hõm, độ dốc; và làm thế nào hình dung được hàm ba biến?
 
@@ -48,7 +48,7 @@ Thay vì vẽ cả ngọn núi $z = f(x, y)$ trong $3\text{D}$, ta cắt ngọn 
 **Thí nghiệm 1 (Từ hình học đến đường đồng mức).** Quan sát $3$ hàm sau và tự dự đoán hình dạng đường đồng mức trước khi xem phân tích:
 
 1. **Nửa mặt cầu** $f(x,y) = \sqrt{9 - x^2 - y^2}$ trên miền $x^2 + y^2 \le 9$: đường đồng mức $f = c$ ($0 \le c \le 3$) là các đường tròn $x^2 + y^2 = 9 - c^2$.
-   - Khi $c$ tăng đều ($0, 1, 2, 3$), bán kính $\sqrt{9 - c^2}$ giảm từ $3 \to \sqrt{8} \to \sqrt{5} \to 0$. Gần biên ($c$ nhỏ), bán kính đổi rất chậm $\implies$ các vòng tròn dày đặc ở rìa, phản ánh đúng mặt cầu dốc đứng gần xích đạo!
+   - Khi $c$ tăng đều ($0, 1, 2, 3$), bán kính $\sqrt{9 - c^2}$ giảm từ $3 \to \sqrt{8} \to \sqrt{5} \to 0$. Gần biên ($c$ nhỏ), bán kính đổi rất chậm $\implies$ các vòng tròn dày đặc ở rìa, phản ánh mặt cầu dốc đứng gần xích đạo.
 2. **Quả đồi elip** $f(x,y) = 100 - x^2 - 2y^2$: đường đồng mức là họ elip $x^2 + 2y^2 = 100 - c$ đồng tâm quanh đỉnh $(0, 0)$ có độ cao $100$.
 3. **Yên ngựa** $g(x,y) = x^2 - y^2$: đường đồng mức là các hyperbol $x^2 - y^2 = c$; riêng tại $c = 0$ là cặp đường thẳng $y = \pm x$ cắt nhau tại điểm yên ngựa $(0, 0)$ (nơi đi dọc trục $Ox$ thì lên dốc, đi dọc trục $Oy$ thì xuống dốc).
 </div>

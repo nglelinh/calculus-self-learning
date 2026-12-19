@@ -23,7 +23,7 @@ excerpt: "Tiêu chuẩn Leibniz với chứng minh và ước lượng sai số;
 
 ## 1. Bài toán mở đầu: Phép bù trừ dấu có cứu được chuỗi phân kỳ?
 
-Ở bài 07_02, ta đã biết chuỗi điều hòa $1+\tfrac{1}{2}+\tfrac{1}{3}+\cdots$ phân kỳ ra vô cùng. Nhưng hãy tưởng tượng một bài toán vật lý thực tế: trên một đường thẳng dài vô tận có một hàng ion dương và âm xếp xen kẽ cách đều nhau khoảng $d$. Thế năng tĩnh điện tác dụng lên một ion gốc tỷ lệ với tổng:
+Ở bài 07_02, ta đã biết chuỗi điều hòa $1+\tfrac{1}{2}+\tfrac{1}{3}+\cdots$ phân kỳ ra vô cùng. Xét một bài toán vật lý: trên một đường thẳng dài vô tận có một hàng ion dương và âm xếp xen kẽ cách đều nhau khoảng $d$. Thế năng tĩnh điện tác dụng lên một ion gốc tỷ lệ với tổng:
 
 $$1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \frac{1}{5} - \cdots$$
 
@@ -38,13 +38,13 @@ Hai câu hỏi chính đặt ra:
 ![Tổng riêng chuỗi điều hòa đan dấu hội tụ về ln 2]({{ site.baseurl }}/img/chapter07/07_04_alternating_series.svg)
 *Các tổng riêng $S_n$ của chuỗi $1 - \frac{1}{2} + \frac{1}{3} - \cdots$ dao động kẹp chặt dần về $\ln 2 \approx 0{,}693$.*
 
-Hãy hình dung bạn đứng tại gốc $0$ trên trục số thực và đi theo các bước của chuỗi đan dấu $b_1 - b_2 + b_3 - b_4 + \cdots$ (với $b_n > 0$ giảm dần về $0$):
+Xét chuyển động bắt đầu tại gốc $0$ trên trục số thực theo các bước của chuỗi đan dấu $b_1 - b_2 + b_3 - b_4 + \cdots$ (với $b_n > 0$ giảm dần về $0$):
 - Bước 1: Tiến sang phải $b_1$ đến $S_1 = b_1$.
 - Bước 2: Lùi sang trái $b_2 < b_1$, nên $S_2 = b_1 - b_2$ vẫn nằm bên phải $0$ ($0 < S_2 < S_1$).
 - Bước 3: Tiến sang phải $b_3 < b_2$, nên $S_3$ nằm giữa $S_2$ và $S_1$ ($S_2 < S_3 < S_1$).
 - Bước 4: Lùi sang trái $b_4 < b_3$, nên $S_4$ nằm giữa $S_2$ và $S_3$ ($S_2 < S_4 < S_3 < S_1$).
 
-Mỗi lần bước, bạn đảo chiều và **không bao giờ vượt ra khỏi đoạn được tạo bởi hai điểm dừng trước đó**. Các đoạn lồng nhau $[S_2, S_1] \supset [S_2, S_3] \supset [S_4, S_3] \supset \cdots$ có độ dài $b_2, b_3, b_4, \dots \to 0$, nên chúng siết chặt lại quanh đúng **một điểm giới hạn $S$ duy nhất**! Hơn nữa, vì $S$ luôn bị kẹp giữa $S_N$ và $S_{N+1}$, khoảng cách từ điểm dừng hiện tại $S_N$ tới đích $S$ không bao giờ lớn hơn đúng một bước nhảy tiếp theo $b_{N+1}$.
+Sau mỗi bước, hướng dịch chuyển đảo chiều và **không vượt ra khỏi đoạn tạo bởi hai vị trí trước đó**. Các đoạn lồng nhau $[S_2, S_1] \supset [S_2, S_3] \supset [S_4, S_3] \supset \cdots$ có độ dài $b_2, b_3, b_4, \dots \to 0$, nên thu hẹp về **một điểm giới hạn $S$ duy nhất**. Hơn nữa, vì $S$ luôn bị kẹp giữa $S_N$ và $S_{N+1}$, khoảng cách từ điểm dừng hiện tại $S_N$ tới đích $S$ không bao giờ lớn hơn đúng một bước nhảy tiếp theo $b_{N+1}$.
 
 ### Video ngắn: Chuỗi đan dấu và hội tụ tuyệt đối
 
@@ -63,11 +63,11 @@ Mỗi lần bước, bạn đảo chiều và **không bao giờ vượt ra kh�
 | Sai số $S - S_N$ | $-0.30685$ | $+0.19315$ | $-0.14019$ | $+0.10981$ | $-0.09019$ | $+0.04751$ | $+0.00498$ |
 | Số hạng kế $b_{N+1}$ | $0.50000$ | $0.33333$ | $0.25000$ | $0.20000$ | $0.16667$ | $0.09091$ | $0.00990$ |
 
-Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
+Câu hỏi phân tích từ bảng trên:
 1. Các tổng riêng lẻ ($S_1, S_3, S_5$) nằm bên nào của $\ln 2$? Các tổng riêng chẵn ($S_2, S_4, S_{10}, S_{100}$) nằm bên nào?
 2. So sánh $\lvert S - S_N\rvert$ với số hạng kế tiếp $b_{N+1}$ ở từng cột: có khi nào sai số vượt quá $b_{N+1}$ không?
 3. Dấu của $S - S_N$ liên hệ thế nào với dấu của số hạng đầu tiên bị bỏ đi $(-1)^N b_{N+1}$?
-4. Tại $N = 100$, sai số vẫn còn cỡ $0.005$! Tại sao chuỗi này hội tụ chậm như vậy so với chuỗi $\sum \tfrac{(-1)^{n+1}}{n^4}$?
+4. Tại $N = 100$, sai số vẫn ở mức $0.005$. Tại sao chuỗi này hội tụ chậm như vậy so với chuỗi $\sum \tfrac{(-1)^{n+1}}{n^4}$?
 
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
@@ -125,12 +125,12 @@ Hơn nữa, vì $(S_{2m})$ tăng về $S$ và $(S_{2m+1})$ giảm về $S$, ta l
 
 $$a_n = \bigl(a_n + \lvert a_n\rvert\bigr) - \lvert a_n\rvert.$$
 
-Là hiệu của hai chuỗi hội tụ, $\sum a_n$ chắc chắn hội tụ!
+Là hiệu của hai chuỗi hội tụ, $\sum a_n$ hội tụ.
 </div>
 
 **Điểm cần lưu ý ("Hai thế giới hội tụ"):**
 - **Hội tụ tuyệt đối** là sự hội tụ *bền vững*: độ lớn $\lvert a_n\rvert$ tự nó đã co đủ nhanh để tổng hữu hạn, bất chấp dấu của các số hạng có đổi loạn xạ thế nào. Nhờ thế, tiêu chuẩn tỷ số và căn (bài 07_03) áp dụng cho $\lvert a_n\rvert$ cho phép kết luận thẳng chuỗi hội tụ tuyệt đối khi $\rho < 1$ (và phân kỳ khi $\rho > 1$ vì $a_n \not\to 0$).
-- **Bán hội tụ** là sự hội tụ *mong manh*: phần dương cộng riêng ra $+\infty$, phần âm cộng riêng ra $-\infty$ (ta sẽ thấy rõ điều này ở bài 07_05), nhưng nhờ thứ tự đan xen mà hai nửa vô hạn triệt tiêu nhau tạo ra một giới hạn hữu hạn! Chính vì thế, chỉ cần thay đổi thứ tự cộng ở chuỗi bán hội tụ, tổng có thể biến đổi thành bất kỳ số nào (Định lý Riemann, bài 07_05).
+- **Bán hội tụ** là sự hội tụ *mong manh*: phần dương cộng riêng ra $+\infty$, phần âm cộng riêng ra $-\infty$ (ta sẽ thấy rõ điều này ở bài 07_05), nhưng nhờ thứ tự đan xen mà hai nửa vô hạn triệt tiêu nhau tạo ra một giới hạn hữu hạn. Chính vì thế, chỉ cần thay đổi thứ tự cộng ở chuỗi bán hội tụ, tổng có thể biến đổi thành bất kỳ số nào (Định lý Riemann, bài 07_05).
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 ($1/e$).** Ở chương 8 ta sẽ chứng minh $\dfrac{1}{e}=\sum_{n\ge 0}\dfrac{(-1)^n}{n!}=1-1+\tfrac{1}{2}-\tfrac{1}{6}+\tfrac{1}{24}-\tfrac{1}{120}+\cdots$. Cộng đến $n=5$:
@@ -141,7 +141,7 @@ Theo Định lý 1, sai số không vượt quá số hạng kế tiếp $\tfrac
 </div>
 
 <div class="textbook-example" markdown="1">
-**Ví dụ 2 (Cần bao nhiêu số hạng?).** Để tính $\sum_{n\ge 1}\dfrac{(-1)^{n+1}}{n^4}$ với sai số dưới $10^{-4}$, ta chỉ cần giải $\tfrac{1}{(N+1)^4}<10^{-4}$, tức $N+1>10$, nghĩa là chỉ cần $N=10$ số hạng. Ngược lại, với chuỗi điều hòa đan dấu $1-\tfrac{1}{2}+\tfrac{1}{3}-\cdots$, cần tới $N\ge 10^4$ số hạng để đảm bảo cùng độ chính xác theo chặn Leibniz!
+**Ví dụ 2 (Cần bao nhiêu số hạng?).** Để tính $\sum_{n\ge 1}\dfrac{(-1)^{n+1}}{n^4}$ với sai số dưới $10^{-4}$, ta chỉ cần giải $\tfrac{1}{(N+1)^4}<10^{-4}$, tức $N+1>10$, nghĩa là chỉ cần $N=10$ số hạng. Ngược lại, với chuỗi điều hòa đan dấu $1-\tfrac{1}{2}+\tfrac{1}{3}-\cdots$, cần tới $N\ge 10^4$ số hạng để đạt cùng độ chính xác theo ước lượng Leibniz.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -161,7 +161,7 @@ Theo Định lý 1, sai số không vượt quá số hạng kế tiếp $\tfrac
 
   $$M_{1\text{D}} = 2\left(1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots\right) = 2\ln 2 \approx 1.3863.$$
 
-  Đây là một chuỗi bán hội tụ. Khi mở rộng sang mạng tinh thể 3 chiều thực tế (như muối ăn NaCl), các tổng tương tự trở nên **cực kỳ nhạy cảm với thứ tự cộng** (cộng theo từng lớp lập phương hay từng hình cầu có thể cho kết quả khác nhau hoặc phân kỳ!). Vì thế, các nhà vật lý chất rắn phải phát triển kỹ thuật cộng đặc biệt gọi là **phép cộng Ewald** để tách chuỗi thành hai phần hội tụ tuyệt đối rất nhanh.
+  Đây là một chuỗi bán hội tụ. Khi mở rộng sang mạng tinh thể 3 chiều thực tế (như muối ăn NaCl), các tổng tương tự trở nên **cực kỳ nhạy cảm với thứ tự cộng** (cộng theo từng lớp lập phương hay từng hình cầu có thể cho kết quả khác nhau hoặc phân kỳ). Vì thế, các nhà vật lý chất rắn phải phát triển kỹ thuật cộng đặc biệt gọi là **phép cộng Ewald** để tách chuỗi thành hai phần hội tụ tuyệt đối rất nhanh.
 
 ### Nhóm B – Tính toán số (Ước lượng sai số miễn phí)
 
@@ -172,8 +172,6 @@ Theo Định lý 1, sai số không vượt quá số hạng kế tiếp $\tfrac
   Với $x = 0.1\text{ rad}$, phép xấp xỉ góc nhỏ $\sin x \approx x$ có sai số đảm bảo nhỏ hơn $\tfrac{0.001}{6} \approx 1.67 \times 10^{-4}$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm phần bài tập bổ sung theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -225,22 +223,22 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
    $$A = \sum_{n=1}^\infty \frac{(-1)^n}{n + (-1)^n \sqrt{n}} \qquad \text{và} \qquad B = \sum_{n=2}^\infty \frac{(-1)^n}{\sqrt{n} + (-1)^n}.$$
 
-   Tại sao không thể áp dụng trực tiếp tiêu chuẩn Leibniz cho $B$ một cách máy móc bằng cách đặt $b_n = \dfrac{1}{\sqrt{n}+(-1)^n}$? Hãy kiểm tra xem $B$ thực sự hội tụ hay phân kỳ!
-8. *(Tư duy tốc độ)* Muốn tính $\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n}$ và $\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n^4}$ đến sai số $10^{-4}$, lượng công việc chênh lệch bao nhiêu lần? Tại sao cả hai cùng hội tụ theo Leibniz nhưng tốc độ lại một trời một vực?
+   Tại sao không thể áp dụng trực tiếp tiêu chuẩn Leibniz cho $B$ một cách máy móc bằng cách đặt $b_n = \dfrac{1}{\sqrt{n}+(-1)^n}$? Hãy kiểm tra xem $B$ hội tụ hay phân kỳ.
+8. *(Tư duy tốc độ)* Muốn tính $\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n}$ và $\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n^4}$ đến sai số $10^{-4}$, số lượng số hạng cần cộng chênh lệch bao nhiêu lần? Tại sao cả hai cùng hội tụ theo Leibniz nhưng tốc độ lại chênh lệch lớn như vậy?
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Với $B$, dãy $b_n = \dfrac{1}{\sqrt{n}+(-1)^n}$ không đơn điệu giảm! Viết lại $\dfrac{(-1)^n}{\sqrt{n}+(-1)^n} = \dfrac{(-1)^n}{\sqrt{n}} - \dfrac{1}{n + (-1)^n\sqrt{n}}$. Chuỗi đầu $\sum \dfrac{(-1)^n}{\sqrt{n}}$ hội tụ theo Leibniz, nhưng chuỗi sau tương đương $\sum \dfrac{1}{n}$ nên **phân kỳ**; vậy $B$ **phân kỳ**!
-8. Chuỗi thứ hai chỉ cần $N = 10$ số hạng, chuỗi thứ nhất cần $N = 10^4$ số hạng (chênh nhau $1000$ lần!). Nguyên nhân là chặn sai số Leibniz tỷ lệ trực tiếp với $b_{N+1}$: một bên co theo $N^{-4}$, một bên chỉ co theo $N^{-1}$.
+7. Với $B$, dãy $b_n = \dfrac{1}{\sqrt{n}+(-1)^n}$ không đơn điệu giảm. Viết lại $\dfrac{(-1)^n}{\sqrt{n}+(-1)^n} = \dfrac{(-1)^n}{\sqrt{n}} - \dfrac{1}{n + (-1)^n\sqrt{n}}$. Chuỗi đầu $\sum \dfrac{(-1)^n}{\sqrt{n}}$ hội tụ theo Leibniz, nhưng chuỗi sau tương đương $\sum \dfrac{1}{n}$ nên **phân kỳ**; do đó $B$ **phân kỳ**.
+8. Chuỗi thứ hai chỉ cần $N = 10$ số hạng, chuỗi thứ nhất cần $N = 10^4$ số hạng (chênh nhau $1000$ lần). Nguyên nhân là chặn sai số Leibniz tỷ lệ trực tiếp với $b_{N+1}$: một bên co theo $N^{-4}$, một bên chỉ co theo $N^{-1}$.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Tiêu chuẩn Leibniz chỉ áp dụng cho dấu $(-1)^{n+1}$ luân phiên đều đặn. Nếu dấu dao động theo $\sin n$ hay $\cos(nx)$ thì sao? Hãy tìm hiểu **Tiêu chuẩn Dirichlet** (nếu tổng riêng $\sum_{k=1}^n a_k$ bị chặn và dãy $b_n \ge 0$ đơn điệu giảm về $0$ thì $\sum a_n b_n$ hội tụ) — tiêu chuẩn Leibniz thực chất là trường hợp riêng với $a_n = (-1)^{n+1}$! (Xem thêm bài 15 bên dưới với chuỗi $\sum \dfrac{\sin n}{n}$.)
+9. *(Đọc thêm)* Tiêu chuẩn Leibniz chỉ áp dụng cho dấu $(-1)^{n+1}$ luân phiên đều đặn. Nếu dấu dao động theo $\sin n$ hay $\cos(nx)$ thì sao? Hãy tìm hiểu **Tiêu chuẩn Dirichlet** (nếu tổng riêng $\sum_{k=1}^n a_k$ bị chặn và dãy $b_n \ge 0$ đơn điệu giảm về $0$ thì $\sum a_n b_n$ hội tụ) — tiêu chuẩn Leibniz thực chất là trường hợp riêng với $a_n = (-1)^{n+1}$. (Xem thêm bài 15 bên dưới với chuỗi $\sum \dfrac{\sin n}{n}$.)
 {: start="9"}
 
 **Bài tập bổ sung (phong cách Demidovich).**

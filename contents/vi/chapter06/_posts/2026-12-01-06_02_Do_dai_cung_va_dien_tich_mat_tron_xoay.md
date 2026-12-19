@@ -36,9 +36,9 @@ Chia đoạn $[a, b]$ thành $n$ phần bởi $x_0 < x_1 < \dots < x_n$. Trên m
 
 $$\Delta s_i = \sqrt{\Delta x_i^2 + \Delta y_i^2}.$$
 
-**Cảnh báo trực giác ("Cái bẫy bậc thang"):** Tại sao ta phải nối hai đầu mút bằng đoạn thẳng nghiêng mà không đi theo đường gấp khúc ngang–dọc (như bậc thang)? Hãy thử với đường chéo hình vuông đơn vị từ $(0,0)$ đến $(1,1)$:
+**Lưu ý về đường gấp khúc ngang–dọc:** Vì sao phải nối hai đầu mút bằng đoạn thẳng nghiêng thay vì đi theo đường gấp khúc ngang–dọc? Xét đường chéo hình vuông đơn vị từ $(0,0)$ đến $(1,1)$:
 - Đường chéo có độ dài $\sqrt{2} \approx 1.414$.
-- Đường bậc thang $n$ bậc đi ngang $1/n$ rồi lên $1/n$ luôn có tổng chiều dài bằng $n\bigl(\tfrac{1}{n}+\tfrac{1}{n}\bigr) = 2$, **cho dù $n = 10^9$**!
+- Đường bậc thang $n$ bậc đi ngang $1/n$ rồi lên $1/n$ luôn có tổng chiều dài bằng $n\bigl(\tfrac{1}{n}+\tfrac{1}{n}\bigr) = 2$, với mọi $n$, kể cả khi $n = 10^9$.
 
 Đường bậc thang hội tụ về đường chéo về mặt *vị trí*, nhưng độ dài của nó không hội tụ về $\sqrt{2}$ vì hướng đi của nó không bám theo tiếp tuyến của đường cong. Để đo đúng độ dài cung, đường gấp khúc bắt buộc phải có **độ dốc tiến về đạo hàm $f'(x)$**.
 
@@ -59,7 +59,7 @@ $$\Delta s_i = \sqrt{\Delta x_i^2 + \Delta y_i^2}.$$
 
 *(Giá trị đúng: $L \approx 1.478943$.)*
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Câu hỏi phân tích:
 1. Khi tăng gấp đôi số đoạn $n$, sai số $\lvert L - L_n\rvert$ giảm xấp xỉ bao nhiêu lần?
 2. Tại sao $L_n$ luôn nhỏ hơn giá trị đúng $L$?
 3. Vì sao $B_n$ luôn giữ nguyên bằng $2$ dù $n$ tăng lên?
@@ -114,7 +114,7 @@ Tổng độ dài đường gấp khúc là $\sum_{i=1}^n \sqrt{1 + f'(\xi_i)^2}
 
 **Hai điểm cần lưu ý:**
 1. **Ý nghĩa vật lý của công thức tham số:** Vector vận tốc tại thời điểm $t$ là $\bigl(x'(t), y'(t)\bigr)$, nên $\sqrt{x'(t)^2 + y'(t)^2}$ chính là **tốc độ tức thời** $v(t)$. Do đó $L = \int_\alpha^\beta v(t)\,dt$: *độ dài cung chính là quãng đường đi được khi tích phân tốc độ theo thời gian*.
-2. **Tại sao diện tích mặt tròn xoay không dùng $2\pi f(x)\,dx$?** Nếu thay $ds$ bằng $dx$, ta đang xấp xỉ dải mặt cong bằng một hình trụ nằm ngang thay vì hình nón cụt nghiêng. Dù $dx \to 0$, tỷ số $\dfrac{ds}{dx} = \sqrt{1 + f'(x)^2}$ không tiến về $1$ (trừ khi $f'(x)=0$). Bỏ mất nhân tử $\sqrt{1+f'(x)^2}$ sẽ làm sai lệch diện tích hoàn toàn — ví dụ với hình nón tạo bởi $y = x$ trên $[0, 1]$, thiếu $\sqrt{2}$ sẽ làm diện tích mặt xung quanh bị hụt mất gần $30\%$!
+2. **Tại sao diện tích mặt tròn xoay không dùng $2\pi f(x)\,dx$?** Nếu thay $ds$ bằng $dx$, ta đang xấp xỉ dải mặt cong bằng một hình trụ nằm ngang thay vì hình nón cụt nghiêng. Dù $dx \to 0$, tỷ số $\dfrac{ds}{dx} = \sqrt{1 + f'(x)^2}$ không tiến về $1$ (trừ khi $f'(x)=0$). Bỏ mất nhân tử $\sqrt{1+f'(x)^2}$ sẽ làm sai lệch diện tích hoàn toàn — ví dụ với hình nón tạo bởi $y = x$ trên $[0, 1]$, thiếu $\sqrt{2}$ sẽ làm diện tích mặt xung quanh bị hụt gần $30\%$.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Tính độ dài của $y=x^{3/2}$, $0\le x\le 4$. Ta có $f'(x)=\tfrac{3}{2}x^{1/2}$, nên:
@@ -153,7 +153,7 @@ Vậy $S=2\pi\int_{-R}^R R\,dx=4\pi R^2$. Hơn nữa, đới cầu giữa hai m�
 
 $$S = 2\pi\int_1^\infty\frac{1}{x}\sqrt{1+\frac{1}{x^4}}\,dx \ge 2\pi\int_1^\infty\frac{dx}{x} = \infty.$$
 
-Nghịch lý thú vị: một chiếc sừng chứa được đúng $\pi$ lít sơn, nhưng diện tích thành trong vô hạn nên không thể dùng chổi sơn hết mặt trong!
+Nghịch lý: vật thể có thể tích hữu hạn $\pi$, nhưng diện tích mặt xung quanh lại vô hạn.
 </div>
 
 ## Video ngắn
@@ -196,7 +196,7 @@ Nghịch lý thú vị: một chiếc sừng chứa được đúng $\pi$ lít s
 
 **Tầng 2 – Hiểu bản chất (Conceptual).**
 
-5. Một chất điểm chuyển động theo phương trình tham số $x = \cos(2t)$, $y = \sin(2t)$ với $t \in [0, 2\pi]$. Nếu áp dụng máy móc công thức $\int_0^{2\pi} \sqrt{x'(t)^2 + y'(t)^2}\,dt$, ta thu được $4\pi$, gấp đôi chu vi đường tròn đơn vị! Vì sao kết quả lại là $4\pi$ và Định lý 1 đã nhấn mạnh điều kiện gì để tránh lỗi này?
+5. Một chất điểm chuyển động theo phương trình tham số $x = \cos(2t)$, $y = \sin(2t)$ với $t \in [0, 2\pi]$. Nếu áp dụng máy móc công thức $\int_0^{2\pi} \sqrt{x'(t)^2 + y'(t)^2}\,dt$, ta thu được $4\pi$, gấp đôi chu vi đường tròn đơn vị. Vì sao kết quả lại là $4\pi$ và Định lý 1 đã nhấn mạnh điều kiện gì để tránh lỗi này?
 {: start="5"}
 
 <details markdown="1">
@@ -235,7 +235,7 @@ Nghịch lý thú vị: một chiếc sừng chứa được đúng $\pi$ lít s
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm: Đường cong Fractal và chiều dài vô hạn)* Bông tuyết Koch được tạo bằng cách bắt đầu từ một tam giác đều cạnh $1$, rồi ở mỗi bước chia mỗi cạnh thành $3$ phần bằng nhau và dựng thêm một tam giác đều nhỏ ở giữa (tức mỗi cạnh biến thành $4$ cạnh dài bằng $1/3$ ban đầu). Hãy tính chu vi $P_n$ sau $n$ bước và nhận xét giới hạn khi $n \to \infty$ (trong khi diện tích bông tuyết vẫn hữu hạn!).
+9. *(Đọc thêm: Đường cong Fractal và chiều dài vô hạn)* Bông tuyết Koch được tạo bằng cách bắt đầu từ một tam giác đều cạnh $1$, rồi ở mỗi bước chia mỗi cạnh thành $3$ phần bằng nhau và dựng thêm một tam giác đều nhỏ ở giữa (tức mỗi cạnh biến thành $4$ cạnh dài bằng $1/3$ ban đầu). Hãy tính chu vi $P_n$ sau $n$ bước và nhận xét giới hạn khi $n \to \infty$ (trong khi diện tích bông tuyết vẫn hữu hạn).
 {: start="9"}
 
 <details markdown="1">
@@ -272,7 +272,7 @@ Nghịch lý thú vị: một chiếc sừng chứa được đúng $\pi$ lít s
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Độ dài cung:** $L=\int_a^b\sqrt{1+f'(x)^2}\,dx$; đường tham số đơn: $L=\int_\alpha^\beta\sqrt{x'(t)^2+y'(t)^2}\,dt$ (tích phân của tốc độ theo thời gian).
-- **Tránh bẫy trực giác:** Đường gấp khúc phải bám theo hướng tiếp tuyến (không dùng bậc thang ngang–dọc).
+- **Lưu ý về phương pháp:** Đường gấp khúc phải bám theo hướng tiếp tuyến (không dùng đường gấp khúc ngang–dọc).
 - **Diện tích mặt tròn xoay quanh trục $Ox$:** $S=2\pi\int_a^b f(x)\sqrt{1+f'(x)^2}\,dx$ (lớp nón cụt $2\pi f\,ds$, không dùng $dx$).
 - **Thực tế tính toán:** Dây xích $\cosh x$ và cycloid cho tích phân đẹp; nhiều cung như elip dẫn đến tích phân không sơ cấp và cần cầu phương số (Simpson).
 </div>

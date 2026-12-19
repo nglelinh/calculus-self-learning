@@ -28,7 +28,7 @@ Một quả bóng được ném thẳng đứng lên từ mặt đất với v�
 
 Công thức Newton–Leibniz ở bài 04_03 giúp ta tính hiệu giá trị $G(b) - G(a)$ nếu đã biết một nguyên hàm $G$. Nhưng ở đây, ta muốn biết **công thức độ cao $s(t)$ tại mọi thời điểm $t$** để tìm thời điểm bóng lên cao nhất.
 
-Bài toán này đòi hỏi phải **đi ngược từ đạo hàm về hàm gốc**: từ gia tốc $a(t)$ tìm vận tốc $v(t)$, rồi từ vận tốc $v(t)$ tìm vị trí $s(t)$. Bài học này xây dựng nền tảng lý thuyết, "bảng tra" cơ bản và các quy tắc nền cho quá trình đó (các kỹ thuật đổi biến, từng phần mạnh hơn sẽ học ở Chương 5).
+Bài toán này đòi hỏi phải **đi ngược từ đạo hàm về hàm gốc**: từ gia tốc $a(t)$ tìm vận tốc $v(t)$, rồi từ vận tốc $v(t)$ tìm vị trí $s(t)$. Bài học này xây dựng nền tảng lý thuyết, bảng nguyên hàm cơ bản và các quy tắc nền cho quá trình đó (các kỹ thuật đổi biến, từng phần mạnh hơn sẽ học ở Chương 5).
 
 ## 2. Trực giác hình học: Họ các đường cong song song
 
@@ -37,7 +37,7 @@ Bài toán này đòi hỏi phải **đi ngược từ đạo hàm về hàm g�
 
 Biết đạo hàm $F'(x) = f(x)$ có nghĩa là tại mỗi hoành độ $x$, ta biết **độ dốc tiếp tuyến** của đồ thị $y = F(x)$.
 
-Hãy tưởng tượng ta vẽ được một đường cong $y = F(x)$ khớp với mọi độ dốc đó. Nếu ta dịch chuyển toàn bộ đường cong này lên hoặc xuống theo phương thẳng đứng một đoạn $C$ bất kỳ để được $y = F(x) + C$, thì độ dốc tiếp tuyến tại mọi điểm $x$ **không hề thay đổi**.
+Giả sử ta dựng được một đường cong $y = F(x)$ khớp với mọi độ dốc đó. Nếu ta dịch chuyển toàn bộ đường cong này lên hoặc xuống theo phương thẳng đứng một đoạn $C$ bất kỳ để được $y = F(x) + C$, thì độ dốc tiếp tuyến tại mọi điểm $x$ **không thay đổi**.
 
 Do đó, phép lấy nguyên hàm không trả về một đường cong đơn lẻ, mà trả về một **họ vô hạn các đường cong song song theo phương $Oy$** (sai khác nhau một hằng số $C$). Việc cho thêm một *điều kiện ban đầu* $(x_0, y_0)$ chính là chọn ra **duy nhất một đường cong** trong họ đó đi qua điểm $(x_0, y_0)$.
 
@@ -55,7 +55,7 @@ Xét hai tình huống đối chiếu sau:
 | Hàm gốc $f(x)$ | Miền xác định xét | Các nguyên hàm thử nghiệm | Nhận xét |
 |---|---|---|---|
 | $f(x) = 2x$ | Khoảng $\mathbb{R}$ | $F_1(x) = x^2$, $F_2(x) = x^2 + 3$, $F_3(x) = x^2 - 5$ | Đều có đạo hàm $2x$; hiệu hai hàm luôn là **một hằng số duy nhất** |
-| $g(x) = \dfrac{1}{x}$ | $\mathbb{R}\setminus\{0\} = (-\infty, 0) \cup (0, \infty)$ | $G_1(x) = \ln\lvert x\rvert$; $G_2(x) = \begin{cases} \ln x & x>0 \\ \ln(-x) + 5 & x<0 \end{cases}$ | Đều có đạo hàm $\dfrac{1}{x}$ với mọi $x \ne 0$, nhưng $G_2(x) - G_1(x)$ không là hằng số chung! |
+| $g(x) = \dfrac{1}{x}$ | $\mathbb{R}\setminus\{0\} = (-\infty, 0) \cup (0, \infty)$ | $G_1(x) = \ln\lvert x\rvert$; $G_2(x) = \begin{cases} \ln x & x>0 \\ \ln(-x) + 5 & x<0 \end{cases}$ | Đều có đạo hàm $\dfrac{1}{x}$ với mọi $x \ne 0$, nhưng $G_2(x) - G_1(x)$ không là hằng số chung. |
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
 1. Làm thế nào để kiểm tra chắc chắn một công thức nguyên hàm $\int f(x)\,dx = F(x) + C$ là đúng hay sai?
@@ -67,7 +67,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Chỉ cần lấy đạo hàm của $F(x)$: nếu $F'(x) = f(x)$ trên khoảng đang xét thì công thức đúng.
 2. Vì đạo hàm của mọi hằng số bằng $0$, nên $F(x) + C$ luôn là nguyên hàm của $f(x)$ với mọi $C \in \mathbb{R}$.
-3. Vì miền $\mathbb{R}\setminus\{0\}$ bị **đứt đôi** tại $x = 0$, không phải là một khoảng liên thông! Định lý Lagrange không bắc cầu qua được điểm đứt $x = 0$, nên mỗi nhánh có thể tự chọn một hằng số dịch chuyển riêng.
+3. Vì miền $\mathbb{R}\setminus\{0\}$ bị **đứt đôi** tại $x = 0$, không phải là một khoảng liên thông. Định lý Lagrange không bắc cầu qua được điểm đứt $x = 0$, nên mỗi nhánh có thể tự chọn một hằng số dịch chuyển riêng.
 
 </details>
 
@@ -178,8 +178,6 @@ Như ở Ví dụ 3: từ gia tốc $\to$ vận tốc $\to$ vị trí, mỗi bư
 
 ## 7. Bài tập và mở rộng
 
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá.
-
 **Tầng 1 – Tính toán (Computational).**
 
 1. Tính $\int\left(5x^4-3\sqrt x+\dfrac2x\right)dx$.
@@ -232,15 +230,15 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Trên $(-\infty, 0)$, $x < 0$ nên $\ln x$ không xác định! Khi viết $\ln\lvert x\rvert + C$, với $x < 0$ ta có $\lvert x\rvert = -x$, và $(\ln(-x))' = \dfrac{-1}{-x} = \dfrac{1}{x}$.
-8. **Cả ba bạn đều đúng!** Vì đạo hàm của cả ba hàm đều bằng $\sin x\cos x$. Chúng chỉ sai khác nhau một hằng số: $\dfrac{1}{2}\sin^2 x - \left(-\dfrac{1}{2}\cos^2 x\right) = \dfrac{1}{2}$, và $-\dfrac{1}{4}\cos 2x = \dfrac{1}{2}\sin^2 x - \dfrac{1}{4}$.
+7. Trên $(-\infty, 0)$, $x < 0$ nên $\ln x$ không xác định. Khi viết $\ln\lvert x\rvert + C$, với $x < 0$ ta có $\lvert x\rvert = -x$, và $(\ln(-x))' = \dfrac{-1}{-x} = \dfrac{1}{x}$.
+8. **Cả ba bạn đều đúng.** Vì đạo hàm của cả ba hàm đều bằng $\sin x\cos x$. Chúng chỉ sai khác nhau một hằng số: $\dfrac{1}{2}\sin^2 x - \left(-\dfrac{1}{2}\cos^2 x\right) = \dfrac{1}{2}$, và $-\dfrac{1}{4}\cos 2x = \dfrac{1}{2}\sin^2 x - \dfrac{1}{4}$.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Trong giải tích có một sự bất đối xứng thú vị: đạo hàm của *mọi* hàm sơ cấp luôn là một hàm sơ cấp (làm theo thuật toán cơ học), nhưng nguyên hàm của một hàm sơ cấp rất thường **không** phải hàm sơ cấp (như $e^{-x^2}$, $\dfrac{\sin x}{x}$). Hãy tìm hiểu về **Định lý Liouville (trong đại số vi phân)** để biết vì sao toán học chứng minh được rằng $e^{-x^2}$ không bao giờ có nguyên hàm sơ cấp!
+9. *(Đọc thêm)* Trong giải tích có một sự bất đối xứng đáng chú ý: đạo hàm của *mọi* hàm sơ cấp luôn là một hàm sơ cấp (làm theo thuật toán cơ học), nhưng nguyên hàm của một hàm sơ cấp rất thường **không** phải hàm sơ cấp (như $e^{-x^2}$, $\dfrac{\sin x}{x}$). Tìm hiểu về **Định lý Liouville (trong đại số vi phân)** để biết vì sao toán học chứng minh được rằng $e^{-x^2}$ không có nguyên hàm sơ cấp.
 {: start="9"}
 
 <details markdown="1">

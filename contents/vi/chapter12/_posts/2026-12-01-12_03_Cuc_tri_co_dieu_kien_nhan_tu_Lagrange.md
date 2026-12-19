@@ -27,7 +27,7 @@ Trong thực tế, ta hiếm khi được tự do chọn $(x, y)$ tùy thích:
 - Muốn làm chiếc hộp thể tích lớn nhất $V = xyz$ nhưng diện tích vật liệu chỉ cho phép $2(xy+yz+zx) = 24$.
 - Muốn tối đa hóa mức thỏa dụng $U(x, y) = x^{1/2}y^{1/2}$ nhưng ngân sách giới hạn $2x + 3y = 60$.
 
-Đôi khi ta có thể rút một biến từ ràng buộc rồi thế vào hàm mục tiêu, nhưng với những ràng buộc phức tạp như $x^3 + y^3 - 6xy = 0$ hay ràng buộc nhiều biến, việc thế trực tiếp là bất khả thi hoặc phá vỡ tính đối xứng đẹp đẽ của bài toán.
+Đôi khi ta có thể rút một biến từ ràng buộc rồi thế vào hàm mục tiêu, nhưng với những ràng buộc phức tạp như $x^3 + y^3 - 6xy = 0$ hay ràng buộc nhiều biến, việc thế trực tiếp thường bất khả thi hoặc phá vỡ tính đối xứng của bài toán.
 
 **Câu hỏi:** Tại điểm cực trị nằm trên đường ràng buộc $g(x, y) = c$, mối quan hệ hình học nào xảy ra giữa đường đồng mức của $f$ và đường ràng buộc $g = c$?
 
@@ -36,9 +36,9 @@ Trong thực tế, ta hiếm khi được tự do chọn $(x, y)$ tùy thích:
 ![Nhân tử Lagrange: tiếp xúc đường đồng mức và điều kiện song song gradient]({{ site.baseurl }}/img/chapter12/12_03_lagrange_tangent_contours.svg)
 *Tại điểm cực trị có điều kiện, đường đồng mức của $f$ tiếp xúc với đường ràng buộc $g = k$, tương đương hai vector pháp tuyến song song: $\nabla f = \lambda \nabla g$.*
 
-Hãy tưởng tượng bạn đi bộ dọc theo con đường ràng buộc $g(x, y) = c$ trên một bản đồ địa hình có các đường đồng mức $f(x, y) = k$:
-- Nếu con đường $g=c$ **cắt ngang** một đường đồng mức $f=k$, thì đi tiếp một bước bạn sẽ sang đường đồng mức cao hơn hoặc thấp hơn — tức là bạn **chưa** ở cực trị!
-- Tại điểm cao nhất (hoặc thấp nhất) dọc theo con đường, con đường $g=c$ không thể cắt ngang đường đồng mức $f=k$ được nữa; hai đường buộc phải **tiếp xúc** nhau.
+Xét chuyển động dọc theo đường ràng buộc $g(x, y) = c$ trên mặt phẳng chứa các đường đồng mức $f(x, y) = k$:
+- Nếu đường $g=c$ **cắt ngang** một đường đồng mức $f=k$, giá trị của $f$ tiếp tục tăng hoặc giảm khi di chuyển qua giao điểm theo hai chiều dọc theo $g=c$, nên điểm này **chưa phải** cực trị.
+- Tại điểm cực trị dọc theo đường ràng buộc, $g=c$ không thể cắt ngang đường đồng mức $f=k$; hai đường phải **tiếp xúc** nhau.
 
 Vì hai đường tiếp xúc nhau có chung đường tiếp tuyến, hai vector pháp tuyến của chúng — $\nabla f$ và $\nabla g$ (bài 11_02) — phải **cùng phương**: $\nabla f = \lambda \nabla g$.
 
@@ -96,7 +96,7 @@ tức **tỷ lệ thay thế biên** (bài 11_03) bằng **tỷ lệ giá**. Tha
 
 $$\nabla f(0,0) = (1, 0), \qquad \nabla g(0,0) = (-3x^2, 2y)\big|_{(0,0)} = (0, 0),$$
 
-không có $\lambda$ nào thỏa $(1,0)=\lambda(0,0)$! Vì vậy, luôn phải **kiểm tra riêng các điểm $\nabla g=0$** nằm trên ràng buộc.
+không tồn tại $\lambda$ thỏa $(1,0)=\lambda(0,0)$. Vì vậy, luôn phải **kiểm tra riêng các điểm $\nabla g=0$** nằm trên ràng buộc.
 
 ## 6. Bài tập và mở rộng
 
@@ -151,7 +151,7 @@ không có $\lambda$ nào thỏa $(1,0)=\lambda(0,0)$! Vì vậy, luôn phải *
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Trên $xy = 1$, $f = x + y$ có hai điểm dừng Lagrange $(1, 1)$ ($f=2$) và $(-1, -1)$ ($f=-2$), nhưng $f$ không có GTLN hay GTNN toàn cục vì khi $x \to +\infty$, $f \to +\infty$, và khi $x \to -\infty$, $f \to -\infty$. Cả hai điểm chỉ là cực trị *địa phương* trên từng nhánh!
+7. Trên $xy = 1$, $f = x + y$ có hai điểm dừng Lagrange $(1, 1)$ ($f=2$) và $(-1, -1)$ ($f=-2$), nhưng $f$ không có GTLN hay GTNN toàn cục vì khi $x \to +\infty$, $f \to +\infty$, và khi $x \to -\infty$, $f \to -\infty$. Cả hai điểm chỉ là cực trị *địa phương* trên từng nhánh.
 {: start="7"}
 
 </details>

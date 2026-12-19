@@ -25,7 +25,7 @@ excerpt: "Tích phân của hàm vô hướng trên mặt, dùng tính đối x�
 
 Giả sử nhiệt độ trên bề mặt một hành tinh hình cầu bán kính $R$ phụ thuộc vào vĩ độ theo mô hình $T = T_0 - T_1 \cos^2\varphi$ (ấm nhất $T_0$ ở xích đạo $\varphi = \pi/2$, lạnh nhất $T_0 - T_1$ ở hai cực $\varphi = 0, \pi$).
 
-Nếu bạn chỉ lấy trung bình cộng theo góc vĩ độ $\varphi$, bạn sẽ đánh giá vùng cực quá cao vì các vòng vĩ tuyến gần cực rất nhỏ, trong khi vùng xích đạo rộng hơn nhiều! Để tính đúng nhiệt độ trung bình của hành tinh, ta phải cộng nhiệt độ có trọng số theo **diện tích thực tế** từng mảnh vỏ cầu: $\dfrac{1}{A(S)}\iint_S T\,dS$.
+Nếu chỉ lấy trung bình cộng theo góc vĩ độ $\varphi$, vùng cực sẽ bị gán trọng số quá lớn vì các vòng vĩ tuyến gần cực nhỏ hơn nhiều so với vùng xích đạo. Để tính đúng nhiệt độ trung bình của hành tinh, ta phải lấy trung bình có trọng số theo **diện tích thực tế** từng mảnh vỏ cầu: $\dfrac{1}{A(S)}\iint_S T\,dS$.
 
 **Câu hỏi:** Tích phân mặt loại một $\iint_S f\,dS$ được tính như thế nào, và có mẹo đối xứng nào giúp ta tính $\iint_S \cos^2\varphi\,dS$ trong $10$ giây?
 
@@ -60,7 +60,7 @@ Do mặt cầu hoàn toàn đối xứng khi đổi vai trò ba trục $x, y, z$
 
 $$\iint_S x^2\,dS = \iint_S y^2\,dS = \iint_S z^2\,dS.$$
 
-Cộng cả ba tích phân lại: $3\iint_S z^2\,dS = \iint_S (x^2+y^2+z^2)\,dS = \iint_S 1\,dS = 4\pi$. Suy ra ngay $\iint_S z^2\,dS = \dfrac{4\pi}{3}$ mà **không cần tính một tích phân nào**!
+Cộng cả ba tích phân lại: $3\iint_S z^2\,dS = \iint_S (x^2+y^2+z^2)\,dS = \iint_S 1\,dS = 4\pi$. Suy ra ngay $\iint_S z^2\,dS = \dfrac{4\pi}{3}$ mà **không cần tính tích phân trực tiếp**.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -68,7 +68,7 @@ Cộng cả ba tích phân lại: $3\iint_S z^2\,dS = \iint_S (x^2+y^2+z^2)\,dS 
 
 $$\int_0^{2\pi}\int_0^{\pi/2} R\cos\varphi\cdot R^2\sin\varphi\,d\varphi\,d\theta = 2\pi R^3\cdot\frac12 = \pi R^3.$$
 
-Chia cho diện tích $2\pi R^2$: trọng tâm của vỏ bán cầu ở độ cao $\bar z = \dfrac{R}{2}$ (đúng chính giữa — hệ quả trực tiếp của định lý đới cầu Archimedes, cao hơn trọng tâm $\tfrac{3}{8}R$ của bán cầu đặc!).
+Chia cho diện tích $2\pi R^2$: trọng tâm của vỏ bán cầu ở độ cao $\bar z = \dfrac{R}{2}$ (đúng chính giữa — hệ quả trực tiếp của định lý đới cầu Archimedes, cao hơn trọng tâm $\tfrac{3}{8}R$ của bán cầu đặc).
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -84,26 +84,26 @@ $$\int_0^1\int_0^2 y\sqrt{2+4y^2}\,dy\,dx=\Big[\frac{(2+4y^2)^{3/2}}{12}\Big]_0^
   $$g_x = \frac{x}{\sqrt{x^2 + y^2}}, \qquad g_y = \frac{y}{\sqrt{x^2 + y^2}}.$$
   Do đó:
   $$dS = \sqrt{1 + g_x^2 + g_y^2}\,dA = \sqrt{1 + \frac{x^2 + y^2}{x^2 + y^2}}\,dA = \sqrt{2}\,dA.$$
-  *(Ý nghĩa hình học rất đẹp: mặt nón nghiêng đúng $45^\circ$ so với mặt phẳng $Oxy$, nên mọi mảnh diện tích trên nón gấp đúng $\sqrt{2}$ lần bóng của nó dưới sàn!)*
+  *(Ý nghĩa hình học: mặt nón nghiêng $45^\circ$ so với mặt phẳng $Oxy$, nên mỗi phần tử diện tích trên mặt nón bằng $\sqrt{2}$ lần diện tích hình chiếu của nó lên mặt phẳng $Oxy$.)*
 - **Bước 2 — Đọc miền chiếu $D$ trên mặt $Oxy$.** Vì $1 \le z \le 3$ và $z = r$, miền $D$ là hình vành khăn $1 \le x^2 + y^2 \le 9$.
 - **Bước 3 — Chuyển sang tọa độ cực và tính:**
   $$\iint_S z\,dS = \iint_D \sqrt{x^2 + y^2}\cdot\sqrt{2}\,dA = \sqrt{2}\int_0^{2\pi}\int_1^3 r \cdot r\,dr\,d\theta = 2\pi\sqrt{2}\left[\frac{r^3}{3}\right]_1^3 = \frac{52\pi\sqrt{2}}{3}.$$
-  *(Kiểm tra nhanh diện tích khi đặt $f = 1$: $\iint_S 1\,dS = \sqrt{2}\cdot\pi(3^2 - 1^2) = 8\pi\sqrt{2}$, khớp công thức diện tích xung quanh nón cụt $\pi(R_1 + R_2)\ell = \pi(1+3)(2\sqrt{2}) = 8\pi\sqrt{2}$!)*
+  *(Kiểm tra nhanh diện tích khi đặt $f = 1$: $\iint_S 1\,dS = \sqrt{2}\cdot\pi(3^2 - 1^2) = 8\pi\sqrt{2}$, khớp công thức diện tích xung quanh nón cụt $\pi(R_1 + R_2)\ell = \pi(1+3)(2\sqrt{2}) = 8\pi\sqrt{2}$.)*
 
-**Ví dụ 5 (Mặt trụ thẳng đứng — không viết được dạng $z = g(x, y)$!).** Tính khối lượng vỏ trụ $S: x^2 + y^2 = 4$, $0 \le z \le 3$, với mật độ khối lượng mặt $\rho(x, y, z) = z + 1$.
+**Ví dụ 5 (Mặt trụ thẳng đứng — không viết được dạng $z = g(x, y)$).** Tính khối lượng vỏ trụ $S: x^2 + y^2 = 4$, $0 \le z \le 3$, với mật độ khối lượng mặt $\rho(x, y, z) = z + 1$.
 
 - **Bước 1 — Tham số hóa mặt trụ.** Dùng góc $\theta$ và chiều cao $z$:
   $$r(\theta, z) = (2\cos\theta,\, 2\sin\theta,\, z), \qquad 0 \le \theta \le 2\pi, \quad 0 \le z \le 3.$$
 - **Bước 2 — Tính yếu tố diện tích $dS$:**
   $$r_\theta = (-2\sin\theta,\, 2\cos\theta,\, 0), \qquad r_z = (0, 0, 1),$$
   $$r_\theta \times r_z = (2\cos\theta,\, 2\sin\theta,\, 0) \implies \|r_\theta \times r_z\| = 2.$$
-  Vậy $dS = 2\,d\theta\,dz$ (rất trực quan: mở phẳng vỏ trụ thành hình chữ nhật dài $2\pi R = 4\pi$, cao $3$!).
+  Vậy $dS = 2\,d\theta\,dz$ (trực quan: khi trải phẳng vỏ trụ ta thu được hình chữ nhật có chiều dài $2\pi R = 4\pi$ và chiều cao $3$).
 - **Bước 3 — Tính tích phân khối lượng:**
   $$M = \iint_S (z + 1)\,dS = \int_0^{2\pi}\int_0^3 (z + 1)\cdot 2\,dz\,d\theta = 4\pi\left[\frac{z^2}{2} + z\right]_0^3 = 4\pi\left(\frac{9}{2} + 3\right) = 30\pi.$$
 
 ### Cạm bẫy thường gặp khi làm bài
 - **Cố ép mặt trụ $x^2 + y^2 = R^2$ thành $z = g(x, y)$:** Không làm được vì mặt trụ đứng không biểu diễn được $z$ theo $(x, y)$. Hãy dùng tham số $(\theta, z)$ hoặc đổi sang $x = g(y, z)$ cho từng nửa.
-- **Thay $dS = dA$:** Sai nghiêm trọng! Yếu tố diện tích mặt cong luôn **phóng đại** so với bóng chiếu dưới mặt phẳng theo hệ số $\sqrt{1 + g_x^2 + g_y^2} \ge 1$ (bằng $1$ chỉ khi mặt nằm ngang).
+- **Thay $dS = dA$:** Sai số lớn vì yếu tố diện tích mặt cong luôn lớn hơn hoặc bằng diện tích hình chiếu phẳng theo hệ số $\sqrt{1 + g_x^2 + g_y^2} \ge 1$ (bằng $1$ chỉ khi mặt nằm ngang).
 - **Quên thay $z = g(x, y)$ vào hàm dưới dấu tích phân:** Khi chiếu về $D$ trên mặt phẳng $Oxy$, biểu thức bên trong $\iint_D$ chỉ được còn $x$ và $y$ — mọi chữ $z$ đều phải được thay bằng phương trình mặt $S$.
 
 ## 4. Ứng dụng: Mômen quán tính vỏ cầu và Nhiệt độ hành tinh
@@ -112,9 +112,9 @@ $$\int_0^1\int_0^2 y\sqrt{2+4y^2}\,dy\,dx=\Big[\frac{(2+4y^2)^{3/2}}{12}\Big]_0^
 
 $$I_z = \frac23 MR^2.$$
 
-Vì $\tfrac23 > \tfrac25$, một quả bóng rỗng có mômen quán tính lớn hơn quả cầu đặc cùng khối lượng và bán kính — nên nó khó quay hơn và lăn chậm hơn quả cầu đặc!
+Vì $\tfrac23 > \tfrac25$, một quả bóng rỗng có mômen quán tính lớn hơn quả cầu đặc cùng khối lượng và bán kính — nên nó khó quay hơn và lăn chậm hơn quả cầu đặc.
 
-**Khí hậu: Giải bài toán mở đầu.** Với $T = T_0 - T_1\cos^2\varphi = T_0 - T_1\tfrac{z^2}{R^2}$, nhờ Ví dụ 1, giá trị trung bình của $\tfrac{z^2}{R^2}$ trên mặt cầu là $\tfrac13$. Vậy nhiệt độ trung bình hành tinh là $T_0 - \tfrac13 T_1$ (gần nhiệt độ xích đạo hơn nhiệt độ cực, vì xích đạo chiếm nhiều diện tích nhất!).
+**Khí hậu: Giải bài toán mở đầu.** Với $T = T_0 - T_1\cos^2\varphi = T_0 - T_1\tfrac{z^2}{R^2}$, nhờ Ví dụ 1, giá trị trung bình của $\tfrac{z^2}{R^2}$ trên mặt cầu là $\tfrac13$. Vậy nhiệt độ trung bình hành tinh là $T_0 - \tfrac13 T_1$ (gần nhiệt độ xích đạo hơn nhiệt độ cực, vì vùng xích đạo chiếm diện tích lớn hơn).
 
 ## 5. Bài tập và mở rộng
 
@@ -148,14 +148,14 @@ Vì $\tfrac23 > \tfrac25$, một quả bóng rỗng có mômen quán tính lớn
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. *(Định lý vỏ cầu Newton)* Tính $\iint_S\dfrac{dS}{\lVert X-P\rVert}$ với $S$ là mặt cầu đơn vị tâm $O$ và điểm $P=(0,0,d)$ nằm ngoài cầu ($d>1$). Giải thích ý nghĩa vật lý!
+5. *(Định lý vỏ cầu Newton)* Tính $\iint_S\dfrac{dS}{\lVert X-P\rVert}$ với $S$ là mặt cầu đơn vị tâm $O$ và điểm $P=(0,0,d)$ nằm ngoài cầu ($d>1$). Giải thích ý nghĩa vật lý.
 6. Chứng minh trọng tâm vỏ bán cầu nằm ở độ cao $\bar z = R/2$ chỉ bằng định lý đới cầu của Archimedes (bài 15_01), không cần tính tích phân $z$.
 {: start="5"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 3</summary>
 
-5. $\lVert X-P\rVert^2=1+d^2-2d\cos\varphi$. Đặt $w=\cos\varphi$: $2\pi\int_{-1}^1\tfrac{dw}{\sqrt{1+d^2-2dw}}=\tfrac{2\pi}{d}\big[(d+1)-(d-1)\big]=\tfrac{4\pi}{d}$. Thế năng hấp dẫn bên ngoài vỏ cầu y hệt như khi toàn bộ khối lượng $4\pi$ tập trung tại tâm $O$!
+5. $\lVert X-P\rVert^2=1+d^2-2d\cos\varphi$. Đặt $w=\cos\varphi$: $2\pi\int_{-1}^1\tfrac{dw}{\sqrt{1+d^2-2dw}}=\tfrac{2\pi}{d}\big[(d+1)-(d-1)\big]=\tfrac{4\pi}{d}$. Thế năng hấp dẫn bên ngoài vỏ cầu giống như khi toàn bộ khối lượng $4\pi$ tập trung tại tâm $O$.
 6. Theo Archimedes, diện tích đới cầu độ dày $dz$ là $2\pi R\,dz$ (đều theo $z \in [0, R]$), nên giá trị trung bình của $z$ đúng bằng trung điểm $R/2$.
 {: start="5"}
 

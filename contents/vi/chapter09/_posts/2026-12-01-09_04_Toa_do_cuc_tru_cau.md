@@ -60,7 +60,7 @@ $$x = r\cos\theta, \quad y = r\sin\theta; \qquad r^2 = x^2 + y^2, \quad \tan\the
 
 Tại sao diện tích miền giới hạn bởi đường cong cực $r = f(\theta)$ trên $[\alpha, \beta]$ lại là $\dfrac{1}{2}\int_\alpha^\beta r^2\,d\theta$, chứ không phải $\int_\alpha^\beta r\,d\theta$?
 
-Bởi khi chia $[a, b]$ trong tọa độ Descartes, mỗi mảnh con là một **hình chữ nhật** rộng $\Delta x$, cao $y$. Còn trong tọa độ cực, khi chia góc $[\alpha, \beta]$ thành các góc nhỏ $\Delta\theta_i$, mỗi mảnh con không phải hình chữ nhật mà là một **hình quạt tròn** bán kính $r = f(\theta_i^*)$! Một hình quạt góc $\Delta\theta$ chiếm tỷ lệ $\dfrac{\Delta\theta}{2\pi}$ của cả hình tròn diện tích $\pi r^2$, nên diện tích của nó là $\dfrac{\Delta\theta}{2\pi}\cdot \pi r^2 = \dfrac{1}{2}r^2\Delta\theta$.
+Bởi khi chia $[a, b]$ trong tọa độ Descartes, mỗi mảnh con là một **hình chữ nhật** rộng $\Delta x$, cao $y$. Còn trong tọa độ cực, khi chia góc $[\alpha, \beta]$ thành các góc nhỏ $\Delta\theta_i$, mỗi mảnh con không phải hình chữ nhật mà là một **hình quạt tròn** bán kính $r = f(\theta_i^*)$. Một hình quạt góc $\Delta\theta$ chiếm tỷ lệ $\dfrac{\Delta\theta}{2\pi}$ của cả hình tròn diện tích $\pi r^2$, nên diện tích của nó là $\dfrac{\Delta\theta}{2\pi}\cdot \pi r^2 = \dfrac{1}{2}r^2\Delta\theta$.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Diện tích trong tọa độ cực).** Nếu $f(\theta) \ge 0$ liên tục trên $[\alpha, \beta]$ với $0 < \beta - \alpha \le 2\pi$, thì diện tích miền giới hạn bởi $r = f(\theta)$ và hai tia $\theta = \alpha$, $\theta = \beta$ là
@@ -146,9 +146,9 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Khi $k$ lẻ, điểm ở góc $\theta + \pi$ có $r(\theta+\pi) = \cos(k\theta + k\pi) = -\cos(k\theta) = -r(\theta)$, tức là **trùng khít** với điểm ở góc $\theta$! Do đó nửa sau $[\pi, 2\pi]$ vẽ đè lại y hệt $k$ cánh đã có ở $[0, \pi]$. Khi $k$ chẵn, $r(\theta+\pi) = +r(\theta)$, nên nửa sau tạo ra $k$ cánh mới đối xứng ở góc phần tư khác, thành $2k$ cánh.
-2. Khi $k$ lẻ: tổng diện tích luôn bằng $\tfrac{\pi}{4}$ (đúng $\tfrac{1}{4}$ hình tròn). Khi $k$ chẵn: tổng diện tích luôn bằng $\tfrac{\pi}{2}$ (đúng $\tfrac{1}{2}$ hình tròn), không phụ thuộc vào $k$!
-3. Vì đi từ $0$ đến $2\pi$ đã quét mỗi cánh **hai lần**, làm kết quả bị nhân đôi thành $\tfrac{\pi}{2}$ thay vì $\tfrac{\pi}{4}$!
+1. Khi $k$ lẻ, điểm ở góc $\theta + \pi$ có $r(\theta+\pi) = \cos(k\theta + k\pi) = -\cos(k\theta) = -r(\theta)$, tức là **trùng khít** với điểm ở góc $\theta$. Do đó nửa sau $[\pi, 2\pi]$ vẽ đè lại y hệt $k$ cánh đã có ở $[0, \pi]$. Khi $k$ chẵn, $r(\theta+\pi) = +r(\theta)$, nên nửa sau tạo ra $k$ cánh mới đối xứng ở góc phần tư khác, thành $2k$ cánh.
+2. Khi $k$ lẻ: tổng diện tích luôn bằng $\tfrac{\pi}{4}$ (đúng $\tfrac{1}{4}$ hình tròn). Khi $k$ chẵn: tổng diện tích luôn bằng $\tfrac{\pi}{2}$ (đúng $\tfrac{1}{2}$ hình tròn), không phụ thuộc vào $k$.
+3. Vì đi từ $0$ đến $2\pi$ đã quét mỗi cánh **hai lần**, làm kết quả bị nhân đôi thành $\tfrac{\pi}{2}$ thay vì $\tfrac{\pi}{4}$.
 4. Chỉ làm **xoay** bông hoa đi một góc $\tfrac{\pi}{2k}$ (vì $\sin(k\theta) = \cos(k\theta - \tfrac{\pi}{2})$); số cánh và diện tích giữ nguyên hoàn toàn.
 
 </details>
@@ -174,11 +174,9 @@ Hệ tọa độ cực, trụ và cầu là nền tảng cho định vị địa
 ### Nhóm B – Kỹ thuật Radar và Robot
 
 - **Radar và LiDAR:** Các cảm biến quét môi trường đo trực tiếp khoảng cách $r$ và góc quét $\theta$ (hoặc $(\rho, \varphi, \theta)$ trong LiDAR 3D) của vật cản. Dữ liệu thô thu được chính là tọa độ cực/cầu trước khi chuyển sang tọa độ Descartes $(x, y, z)$ để dựng bản đồ.
-- **Vùng với tới của robot:** Cánh tay robot hai khớp có độ dài $L_1, L_2$ (bài 09_03) quét được miền hình vành khăn quanh gốc, mô tả cực kỳ gọn trong tọa độ cực: $\lvert L_1 - L_2\rvert \le r \le L_1 + L_2$.
+- **Vùng với tới của robot:** Cánh tay robot hai khớp có độ dài $L_1, L_2$ (bài 09_03) quét được miền hình vành khăn quanh gốc, mô tả rất gọn trong tọa độ cực: $\lvert L_1 - L_2\rvert \le r \le L_1 + L_2$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá, kèm phần bài tập bổ sung phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -233,14 +231,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Mặt cầu $x^2+y^2+z^2=9$ đối xứng quanh gốc $O$ nên trong tọa độ cầu chỉ là $\rho = 3$ (rất gọn). Mặt paraboloid $z = 4 - (x^2+y^2)$ đối xứng quanh trục $Oz$ nên trong tọa độ trụ chỉ là $z = 4 - r^2$ (trong tọa độ cầu sẽ dính $\cos\varphi, \sin^2\varphi$ rất rối).
-8. Đã bỏ sót **gốc cực $O(0,0)$**! Đường thứ nhất đi qua gốc khi $\theta = \pi$ ($r=0$), còn đường thứ hai đi qua gốc khi $\theta = 0$ ($r=0$). Vì tọa độ cực của gốc không duy nhất (ứng với các góc $\theta$ khác nhau), giải đại số $f_1(\theta) = f_2(\theta)$ có thể bỏ sót gốc hoặc giao điểm dạng $(-r, \theta + \pi)$—luôn cần kiểm tra riêng gốc và vẽ phác hình!
+8. Đã bỏ sót **gốc cực $O(0,0)$**. Đường thứ nhất đi qua gốc khi $\theta = \pi$ ($r=0$), còn đường thứ hai đi qua gốc khi $\theta = 0$ ($r=0$). Vì tọa độ cực của gốc không duy nhất (ứng với các góc $\theta$ khác nhau), giải đại số $f_1(\theta) = f_2(\theta)$ có thể bỏ sót gốc hoặc giao điểm dạng $(-r, \theta + \pi)$—luôn cần kiểm tra riêng gốc và vẽ phác hình.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Hai góc $(\varphi, \theta)$ trong tọa độ cầu mô tả một hướng bất kỳ trong không gian 3D (mặt cầu đơn vị $S^2$). Hãy tìm hiểu về **diện tích mặt cầu vi phân** $dS = \rho^2\sin\varphi\,d\varphi\,d\theta$ (tại sao có thừa số $\sin\varphi$?) và **tích phân Gauss** $\int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$ bằng cách bình phương thành tích phân kép rồi chuyển sang tọa độ cực!
+9. *(Đọc thêm)* Hai góc $(\varphi, \theta)$ trong tọa độ cầu mô tả một hướng bất kỳ trong không gian 3D (mặt cầu đơn vị $S^2$). Hãy tìm hiểu về **diện tích mặt cầu vi phân** $dS = \rho^2\sin\varphi\,d\varphi\,d\theta$ (tại sao có thừa số $\sin\varphi$?) và **tích phân Gauss** $\int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$ bằng cách bình phương thành tích phân kép rồi chuyển sang tọa độ cực.
 {: start="9"}
 
 <details markdown="1">

@@ -49,7 +49,7 @@ $$\frac{1}{P} + \frac{1}{M - P} = \frac{(M - P) + P}{P(M - P)} = \frac{M}{P(M - 
 - Nếu mẫu là $(x-a)^k$ ($k \ge 2$), nguyên hàm ra lũy thừa $-\dfrac{1}{(k-1)(x-a)^{k-1}}$.
 - Nếu mẫu là tam thức bậc hai vô nghiệm $x^2 + px + q$, tách tử theo đạo hàm của mẫu sẽ ra $\ln(x^2+px+q)$ và $\arctan$.
 
-Nói cách khác, thay vì vật lộn với một đa thức mẫu bậc cao, ta **chia để trị** thành các mẫu bậc $1$ và bậc $2$.
+Nói cách khác, thay vì xử lý trực tiếp một đa thức mẫu bậc cao, ta **chia để trị** thành các mẫu bậc $1$ và bậc $2$.
 
 
 ### Video ngắn: Tích phân hàm hữu tỷ và phân tích nhân tử
@@ -77,9 +77,9 @@ Hãy trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích khám phá</summary>
 
-1. Nếu bỏ $\frac{B}{x-1}$ và quy đồng $\frac{A}{x} + \frac{C}{(x-1)^2} = \frac{A(x-1)^2 + Cx}{x(x-1)^2}$, ta chỉ có $2$ ẩn $A, C$ để khớp với $3$ hệ số của một đa thức bậc $2$ ($0\cdot x^2 + 1\cdot x + 3$). Thay $x=0 \implies A=3$, $x=1 \implies C=4$, nhưng hệ số $x^2$ lại là $A = 3 \ne 0$: vô nghiệm! Phải có $\frac{B}{x-1}$ mới đủ $3$ bậc tự do ($B = -3$).
+1. Nếu bỏ $\frac{B}{x-1}$ và quy đồng $\frac{A}{x} + \frac{C}{(x-1)^2} = \frac{A(x-1)^2 + Cx}{x(x-1)^2}$, ta chỉ có $2$ ẩn $A, C$ để khớp với $3$ hệ số của một đa thức bậc $2$ ($0\cdot x^2 + 1\cdot x + 3$). Thay $x=0 \implies A=3$, $x=1 \implies C=4$, nhưng hệ số $x^2$ lại là $A = 3 \ne 0$: vô nghiệm. Phải có $\frac{B}{x-1}$ mới đủ $3$ bậc tự do ($B = -3$).
 2. Vì $(x^2+2x+5)$ là nhân tử bậc $2$ bất khả quy trên $\mathbb{R}$; phần dư khi chia cho đa thức bậc $2$ có thể đạt tới bậc $1$, tức $Bx+C$ ($2$ bậc tự do).
-3. **Số ẩn hệ số luôn bằng đúng $\deg Q$**! Khi quy đồng, bài toán tìm hệ số chính là giải một hệ $\deg Q$ phương trình tuyến tính với $\deg Q$ ẩn.
+3. **Số ẩn hệ số luôn bằng đúng $\deg Q$.** Khi quy đồng, bài toán tìm hệ số chính là giải một hệ $\deg Q$ phương trình tuyến tính với $\deg Q$ ẩn.
 
 </details>
 </div>
@@ -108,7 +108,7 @@ Khi đó $\dfrac{R(x)}{Q(x)}$ bằng tổng tất cả các số hạng trên v�
 ## 5. Bản chất toán học và quy trình tính toán
 
 **Tại sao phân tích luôn tồn tại duy nhất và luôn tích phân được?**
-Về mặt đại số tuyến tính, không gian các đa thức $R(x)$ có bậc nhỏ hơn $n = \deg Q$ là một không gian vector $n$ chiều. Các tử số sau khi quy đồng của $n$ phân thức đơn giản tạo thành $n$ đa thức độc lập tuyến tính (do tính nguyên tố cùng nhau giữa các nhân tử khác nhau của $Q$), nên chúng lập thành một **cơ sở** cho không gian $n$ chiều đó. Vì vậy, mọi $R(x)$ bậc $< n$ đều biểu diễn được một cách **duy nhất**!
+Về mặt đại số tuyến tính, không gian các đa thức $R(x)$ có bậc nhỏ hơn $n = \deg Q$ là một không gian vector $n$ chiều. Các tử số sau khi quy đồng của $n$ phân thức đơn giản tạo thành $n$ đa thức độc lập tuyến tính (do tính nguyên tố cùng nhau giữa các nhân tử khác nhau của $Q$), nên chúng lập thành một **cơ sở** cho không gian $n$ chiều đó. Vì vậy, mọi $R(x)$ bậc $< n$ đều biểu diễn được một cách **duy nhất**.
 
 Về mặt giải tích, quy trình $4$ bước sau đảm bảo tích phân được mọi hàm hữu tỷ:
 1. Nếu $\deg P\ge\deg Q$, chia đa thức: $\dfrac{P}{Q}=S(x)+\dfrac{R(x)}{Q(x)}$ với $\deg R<\deg Q$.
@@ -183,8 +183,6 @@ Mỗi phân thức đơn giản $\dfrac{1}{s+a}$ ứng ngược lại với hàm
 
 ## 7. Bài tập và mở rộng
 
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá.
-
 **Tầng 1 – Tính toán (Computational).**
 
 1. Tính $\int\dfrac{dx}{x(x+1)}$.
@@ -237,8 +235,8 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Không cần phân tích mẫu phức tạp! Với $\int\frac{2x}{x^2+1}\,dx$, đặt $u = x^2+1$ ra ngay $\ln(x^2+1)+C$. Với $\int\frac{x}{x^4+1}\,dx$, đặt $u = x^2$ ($du = 2x\,dx$) ra ngay $\frac{1}{2}\arctan(x^2)+C$, nhanh hơn nhiều so với tách $x^4+1$ thành hai tam thức bậc hai!
-8. Sai vì $\deg(x^2) = 2 = \deg(x^2-1)$: chưa chia đa thức! Thực ra $\dfrac{x^2}{x^2-1} = 1 + \dfrac{1}{x^2-1} = 1 + \dfrac{1}{2(x-1)} - \dfrac{1}{2(x+1)}$, nên kết quả đúng phải có thêm số hạng $x$: $x + \dfrac{1}{2}\ln\left\lvert\dfrac{x-1}{x+1}\right\rvert + C$.
+7. Không cần phân tích mẫu phức tạp. Với $\int\frac{2x}{x^2+1}\,dx$, đặt $u = x^2+1$ ra ngay $\ln(x^2+1)+C$. Với $\int\frac{x}{x^4+1}\,dx$, đặt $u = x^2$ ($du = 2x\,dx$) ra ngay $\frac{1}{2}\arctan(x^2)+C$, nhanh hơn nhiều so với tách $x^4+1$ thành hai tam thức bậc hai.
+8. Sai vì $\deg(x^2) = 2 = \deg(x^2-1)$: chưa chia đa thức. Thực ra $\dfrac{x^2}{x^2-1} = 1 + \dfrac{1}{x^2-1} = 1 + \dfrac{1}{2(x-1)} - \dfrac{1}{2(x+1)}$, nên kết quả đúng phải có thêm số hạng $x$: $x + \dfrac{1}{2}\ln\left\lvert\dfrac{x-1}{x+1}\right\rvert + C$.
 {: start="7"}
 
 </details>

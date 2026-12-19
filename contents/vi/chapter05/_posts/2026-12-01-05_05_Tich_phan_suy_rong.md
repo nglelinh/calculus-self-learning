@@ -25,8 +25,8 @@ excerpt: "Tích phân trên khoảng vô hạn và tích phân của hàm không
 ## 1. Bài toán mở đầu: Phóng vệ tinh và cái bẫy $\int_{-1}^1 x^{-2}\,dx$
 
 Trong nhiều bài toán thực tế, khoảng tích phân hoặc giá trị hàm số không còn nằm gọn trong một hình chữ nhật hữu hạn:
-1. **Hàng không vũ trụ:** Để đưa một vệ tinh khối lượng $m$ từ mặt đất (bán kính $R$) thoát hẳn khỏi lực hút Trái Đất ra vô cùng, ta cần thực hiện công $W = \displaystyle\int_R^\infty \frac{GMm}{r^2}\,dr$. Cận trên là $+\infty$!
-2. **Nghịch lý cũ từ bài 04_03:** Nếu áp dụng mù quáng công thức Newton–Leibniz cho $\displaystyle\int_{-1}^1 \frac{dx}{x^2}$, ta ra $\left[-\dfrac{1}{x}\right]_{-1}^1 = -1 - 1 = -2 < 0$, dù hàm $\dfrac{1}{x^2} > 0$ tại mọi điểm!
+1. **Hàng không vũ trụ:** Để đưa một vệ tinh khối lượng $m$ từ mặt đất (bán kính $R$) thoát khỏi lực hút Trái Đất ra vô cùng, ta cần thực hiện công $W = \displaystyle\int_R^\infty \frac{GMm}{r^2}\,dr$. Cận trên là $+\infty$.
+2. **Nghịch lý ở bài 04_03:** Nếu áp dụng trực tiếp công thức Newton–Leibniz cho $\displaystyle\int_{-1}^1 \frac{dx}{x^2}$, ta thu được $\left[-\dfrac{1}{x}\right]_{-1}^1 = -1 - 1 = -2 < 0$, dù hàm $\dfrac{1}{x^2} > 0$ tại mọi điểm.
 
 **Câu hỏi:** Tích phân Riemann (Chương 4) chỉ định nghĩa cho hàm *bị chặn* trên đoạn *hữu hạn*. Khi cận chạy ra $\pm\infty$ hoặc hàm vọt lên $\infty$ tại một điểm, làm sao ta định nghĩa chặt chẽ tích phân và biết được khi nào diện tích đó là một con số hữu hạn?
 
@@ -35,12 +35,12 @@ Trong nhiều bài toán thực tế, khoảng tích phân hoặc giá trị hà
 ![Tích phân suy rộng 1/x^2 hội tụ và 1/x phân kỳ]({{ site.baseurl }}/img/chapter05/05_05_improper_integral.svg)
 *Trên $[1, \infty)$, diện tích dưới $1/x^2$ (xanh) hội tụ về $1$, trong khi $1/x$ (đỏ) suy giảm quá chậm nên phân kỳ ra $\infty$.*
 
-Hãy hình dung hai cách một miền hình học có thể "vươn tới vô cùng" nhưng vẫn chứa diện tích hữu hạn:
+Xét hai trường hợp một miền không bị chặn vẫn có thể có diện tích hữu hạn:
 
-1. **Chiếc đuôi kéo dài vô tận (Loại 1, miền $[1, \infty)$):** Diện tích dưới đường cong $y = \dfrac{1}{x^p}$ từ $1$ đến $\infty$ kéo dài mãi sang phải. Nếu đường cong ép sát trục hoành **đủ nhanh** ($p > 1$, ví dụ $1/x^2$), phần diện tích tăng thêm ở phía xa co nhỏ lại nhanh đến mức tổng cộng lại vẫn hữu hạn. Ngược lại, nếu ép quá chậm ($p \le 1$, như $1/x$), diện tích cứ tích tụ mãi và vượt mọi giới hạn.
-2. **Ống khói cao vô tận (Loại 2, miền $(0, 1]$):** Gần $x = 0$, đồ thị $y = \dfrac{1}{x^p}$ vọt thẳng đứng lên $\infty$. Nếu bề ngang của ống khói thu hẹp về trục tung đủ nhanh khi đi lên cao ($p < 1$, ví dụ $1/\sqrt{x}$), diện tích vẫn hữu hạn! Ngược lại, nếu ống khói quá "béo" ($p \ge 1$, như $1/x$ hay $1/x^2$), diện tích bằng $+\infty$ — đó là lý do $\int_{-1}^1 \frac{dx}{x^2}$ ở bài 04_03 hoàn toàn không thể bằng $-2$.
+1. **Miền kéo dài vô tận (Loại 1, miền $[1, \infty)$):** Diện tích dưới đường cong $y = \dfrac{1}{x^p}$ từ $1$ đến $\infty$ kéo dài vô hạn sang phải. Nếu đường cong tiệm cận trục hoành **đủ nhanh** ($p > 1$, ví dụ $1/x^2$), phần diện tích tăng thêm ở phía xa co nhỏ lại nhanh đến mức tổng cộng lại vẫn hữu hạn. Ngược lại, nếu giảm quá chậm ($p \le 1$, như $1/x$), diện tích vượt mọi giới hạn.
+2. **Miền không bị chặn theo phương đứng (Loại 2, miền $(0, 1]$):** Gần $x = 0$, đồ thị $y = \dfrac{1}{x^p}$ tiến ra $\infty$. Nếu bề rộng miền thu hẹp về trục tung đủ nhanh khi $y$ tăng ($p < 1$, ví dụ $1/\sqrt{x}$), diện tích vẫn hữu hạn. Ngược lại, nếu $p \ge 1$ (như $1/x$ hay $1/x^2$), diện tích bằng $+\infty$ — đó là lý do $\int_{-1}^1 \frac{dx}{x^2}$ ở bài 04_03 không thể bằng $-2$.
 
-Điều thú vị là đường cong ranh giới $y = \dfrac{1}{x}$ ($p=1$) có phép đối xứng qua đường $y = x$: nó phân kỳ ở **cả hai đầu**!
+Đường cong ranh giới $y = \dfrac{1}{x}$ ($p=1$) đối xứng qua đường thẳng $y = x$ và phân kỳ ở **cả hai đầu**.
 
 ## 3. Khám phá quy luật qua bảng số liệu
 
@@ -61,9 +61,9 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích khám phá</summary>
 
-1. Vì $\lim_{b\to\infty} \ln b = +\infty$: dù chậm đến đâu (để $\ln b = 100$ cần $b \approx 2.7 \times 10^{43}$!), hàm $\ln b$ vẫn không bị chặn trên, nên không có giới hạn hữu hạn.
-2. Trên $(0, 1]$, ta đặt $u = 1/x \in [1, \infty)$, biến $x \to 0^+$ thành $u \to \infty$: $\int_0^1 x^{-p}\,dx = \int_1^\infty u^{p-2}\,du$. Điều kiện hội tụ ở vô cùng là $2 - p > 1 \iff p < 1$!
-3. Vì với mọi $x \ge 1$, $0 < e^{-x^2} \le e^{-x}$, nên diện tích dưới $e^{-x^2}$ bị kẹp dưới diện tích hữu hạn của $e^{-x}$ ($\int_1^\infty e^{-x}\,dx = e^{-1}$). Do đó nó buộc phải hội tụ!
+1. Vì $\lim_{b\to\infty} \ln b = +\infty$: dù tăng rất chậm (để $\ln b = 100$ cần $b \approx 2.7 \times 10^{43}$), hàm $\ln b$ vẫn không bị chặn trên, nên không có giới hạn hữu hạn.
+2. Trên $(0, 1]$, ta đặt $u = 1/x \in [1, \infty)$, biến $x \to 0^+$ thành $u \to \infty$: $\int_0^1 x^{-p}\,dx = \int_1^\infty u^{p-2}\,du$. Điều kiện hội tụ ở vô cùng là $2 - p > 1 \iff p < 1$.
+3. Vì với mọi $x \ge 1$, $0 < e^{-x^2} \le e^{-x}$, nên diện tích dưới $e^{-x^2}$ bị kẹp dưới diện tích hữu hạn của $e^{-x}$ ($\int_1^\infty e^{-x}\,dx = e^{-1}$). Do đó tích phân buộc phải hội tụ.
 
 </details>
 </div>
@@ -132,7 +132,7 @@ Quy tắc ghi nhớ thực hành: ở vô cùng, hàm phải giảm **nhanh hơn
 - $\int_0^\infty e^{-x}\,dx=\lim_{b\to\infty}\bigl(1-e^{-b}\bigr)=1$.
 - $\int_{-\infty}^\infty\dfrac{dx}{1+x^2}=\lim_{b\to\infty}\arctan b-\lim_{a\to-\infty}\arctan a=\dfrac{\pi}{2}+\dfrac{\pi}{2}=\pi$.
 - $\int_0^1\ln x\,dx=\lim_{c\to 0^+}\Big[x\ln x-x\Big]_c^1=-1-\lim_{c\to 0^+}(c\ln c-c)=-1$ (vì $c\ln c\to 0$, bài 02_06).
-- $\int_{-1}^1\dfrac{dx}{x^2}$: tách tại $0$; $\int_0^1\dfrac{dx}{x^2}=\lim_{c\to 0^+}\left(\dfrac{1}{c}-1\right)=\infty$. Phân kỳ!
+- $\int_{-1}^1\dfrac{dx}{x^2}$: tách tại $0$; $\int_0^1\dfrac{dx}{x^2}=\lim_{c\to 0^+}\left(\dfrac{1}{c}-1\right)=\infty$. Phân kỳ.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -173,11 +173,9 @@ Tích phân suy rộng là ngôn ngữ tự nhiên để mô tả các quá trì
 - **Kinh tế (Dòng tiền vĩnh viễn):** Một trái phiếu vĩnh viễn trả $R=100$ triệu đồng/năm mãi mãi, lãi suất liên tục $r=8\%$:
   $$PV=\int_0^\infty Re^{-rt}\,dt=\dfrac{R}{r}=1250\text{ triệu đồng}.$$
   So với $688.3$ triệu đồng cho $10$ năm ở bài 05_01, toàn bộ phần thu nhập từ năm thứ $11$ đến vô cùng chỉ đóng góp thêm $561.7$ triệu đồng giá trị hiện tại.
-- **Học máy và Xác suất (Phân phối đuôi nặng):** Mọi hàm mật độ xác suất $p(x)$ phải thỏa $\int_{-\infty}^\infty p(x)\,dx=1$. Phân phối Cauchy $p(x)=\dfrac{1}{\pi(1+x^2)}$ thỏa điều kiện này (Ví dụ 1), nhưng $\int_{-\infty}^\infty\lvert x\rvert p(x)\,dx$ lại **phân kỳ** (so sánh giới hạn với $1/x$): phân phối Cauchy **không có kỳ vọng**, nên trung bình mẫu của nó không hội tụ dù lấy bao nhiêu dữ liệu đi nữa!
+- **Học máy và Xác suất (Phân phối đuôi nặng):** Mọi hàm mật độ xác suất $p(x)$ phải thỏa $\int_{-\infty}^\infty p(x)\,dx=1$. Phân phối Cauchy $p(x)=\dfrac{1}{\pi(1+x^2)}$ thỏa điều kiện này (Ví dụ 1), nhưng $\int_{-\infty}^\infty\lvert x\rvert p(x)\,dx$ lại **phân kỳ** (so sánh giới hạn với $1/x$): phân phối Cauchy **không có kỳ vọng**, nên trung bình mẫu của nó không hội tụ dù kích thước mẫu lớn đến đâu.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -224,15 +222,15 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy lựa chọn)* Khi nào nên dùng **Tiêu chuẩn so sánh trực tiếp** (Định lý 2) và khi nào nên dùng **Tiêu chuẩn so sánh giới hạn** (Định lý 3)? Hãy minh họa trên $\displaystyle\int_1^\infty \frac{dx}{x^2 - \frac{1}{2}}$ (để ý dấu trừ ở mẫu!).
-8. *(Tư duy phản biện)* Một bạn phát biểu: *"Nếu $\displaystyle\int_a^\infty f(x)\,dx$ hội tụ, thì bắt buộc $\displaystyle\lim_{x\to\infty} f(x) = 0$."* Phát biểu này đúng hay sai? (Gợi ý: hãy nghĩ tới một hàm liên tục có các "gai nhọn" ngày càng cao nhưng ngày càng hẹp!)
+7. *(Tư duy lựa chọn)* Khi nào nên dùng **Tiêu chuẩn so sánh trực tiếp** (Định lý 2) và khi nào nên dùng **Tiêu chuẩn so sánh giới hạn** (Định lý 3)? Minh họa trên $\displaystyle\int_1^\infty \frac{dx}{x^2 - \frac{1}{2}}$ (lưu ý dấu trừ ở mẫu).
+8. *(Tư duy phản biện)* Có nhận định: *"Nếu $\displaystyle\int_a^\infty f(x)\,dx$ hội tụ, thì bắt buộc $\displaystyle\lim_{x\to\infty} f(x) = 0$."* Phát biểu này đúng hay sai? (Gợi ý: xét một hàm liên tục có các đỉnh nhọn ngày càng cao nhưng ngày càng hẹp.)
 {: start="7"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Dấu trừ ở mẫu làm $\frac{1}{x^2 - 1/2} > \frac{1}{x^2}$, nên không kẹp $\le \frac{1}{x^2}$ một cách thô sơ được (dùng Định lý 2 trực tiếp hơi bất tiện, phải chặn $\le \frac{2}{x^2}$ với $x \ge 1$). Dùng **Định lý 3 (so sánh giới hạn)** với $g(x) = \frac{1}{x^2}$ cho $\lim_{x\to\infty}\frac{x^2}{x^2 - 1/2} = 1$, kết luận hội tụ ngay lập tức!
-8. **Sai!** Nếu $f \ge 0$ có các xung tam giác tại mỗi số nguyên $n \ge 1$ với chiều cao $1$ (hoặc thậm chí chiều cao $n$) và đáy rộng $\frac{1}{n^3}$, tổng diện tích các tam giác là $\sum \frac{1}{2n^2} < \infty$ nên $\int_1^\infty f(x)\,dx$ hội tụ, nhưng $\lim_{x\to\infty} f(x)$ **không tồn tại** (không bằng $0$)! (Điều này khác với chuỗi số $\sum a_n$ hội tụ $\implies a_n \to 0$.)
+7. Dấu trừ ở mẫu làm $\frac{1}{x^2 - 1/2} > \frac{1}{x^2}$, nên không kẹp $\le \frac{1}{x^2}$ một cách thô sơ được (dùng Định lý 2 trực tiếp hơi bất tiện, phải chặn $\le \frac{2}{x^2}$ với $x \ge 1$). Dùng **Định lý 3 (so sánh giới hạn)** với $g(x) = \frac{1}{x^2}$ cho $\lim_{x\to\infty}\frac{x^2}{x^2 - 1/2} = 1$, suy ra hội tụ.
+8. **Sai.** Nếu $f \ge 0$ có các xung tam giác tại mỗi số nguyên $n \ge 1$ với chiều cao $1$ (hoặc thậm chí chiều cao $n$) và đáy rộng $\frac{1}{n^3}$, tổng diện tích các tam giác là $\sum \frac{1}{2n^2} < \infty$ nên $\int_1^\infty f(x)\,dx$ hội tụ, nhưng $\lim_{x\to\infty} f(x)$ **không tồn tại** (không bằng $0$). (Điều này khác với chuỗi số $\sum a_n$ hội tụ $\implies a_n \to 0$.)
 {: start="7"}
 
 </details>
@@ -246,7 +244,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Nghịch lý biến mất khi xét độ dày lớp sơn $d$: để sơn bề mặt cần lượng sơn thể tích $d \cdot S$, nhưng bên trong kèn khi bán kính $y = 1/x < d$ thì lớp sơn dày $d$ không còn nằm vừa với độ dày cố định nữa (đổ đầy bên trong thực chất phủ mặt trong bằng một lớp sơn *mỏng dần về $0$* theo $1/x$!).
+9. Nghịch lý biến mất khi xét độ dày lớp sơn $d$: để sơn bề mặt cần lượng sơn thể tích $d \cdot S$, nhưng bên trong kèn khi bán kính $y = 1/x < d$ thì lớp sơn dày $d$ không còn nằm vừa với độ dày cố định nữa (đổ đầy bên trong thực chất phủ mặt trong bằng một lớp sơn *mỏng dần về $0$* theo $1/x$).
 10. Phân kỳ, vì tương ứng với $\int_2^\infty \frac{dx}{x\ln x} = \infty$ (đã tính ở Bài 2 Tầng 1).
 {: start="9"}
 

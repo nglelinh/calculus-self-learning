@@ -17,13 +17,13 @@ excerpt: "Định lý cơ bản cho tích phân đường, sự tương đương
 - áp dụng định lý cơ bản cho tích phân đường $\int_C\nabla f\cdot dr=f(B)-f(A)$;
 - chứng minh sự tương đương giữa trường bảo toàn, tích phân độc lập đường đi và tích phân vòng kín bằng $0$;
 - dùng phép thử $\operatorname{curl}F=0$ ($P_y=Q_x$) và dựng hàm thế $f$;
-- nhận diện bẫy tôpô khi miền có lỗ (phản ví dụ trường xoáy quanh gốc).
+- nhận diện cản trở tôpô khi miền không đơn liên (phản ví dụ trường xoáy quanh gốc).
 
 </div>
 
 ## 1. Bài toán mở đầu: Bí mật của định luật bảo toàn năng lượng
 
-Ở bài 14_03, công của trọng lực khi đi từ độ cao $h_1$ lên $h_2$ luôn là $-mg(h_2-h_1)$ bất kể bạn leo cầu thang xoắn ốc hay đi cáp treo thẳng đứng. Ngược lại, công của $F=(x^2, xy)$ từ $(0,0)$ đến $(1,1)$ lại phụ thuộc hoàn toàn vào con đường bạn chọn!
+Ở bài 14_03, công của trọng lực khi dịch chuyển từ độ cao $h_1$ lên $h_2$ luôn là $-mg(h_2-h_1)$, không phụ thuộc vào quỹ đạo nối hai vị trí đó. Ngược lại, công của trường $F=(x^2, xy)$ từ $(0,0)$ đến $(1,1)$ lại phụ thuộc vào đường đi.
 
 **Câu hỏi:** Điều kiện toán học nào biến một tích phân đường phức tạp thành một phép trừ đơn giản $f(B) - f(A)$ chỉ phụ thuộc hai đầu mút? Và nếu một trường thỏa mãn $P_y = Q_x$ ở mọi nơi, liệu nó có *chắc chắn* bảo toàn không?
 
@@ -84,9 +84,9 @@ Vậy $f=x^2y+x+y^3$, và công từ $(0,0)$ tới $(1,2)$ là $f(1,2)-f(0,0)=2+
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 2 (Phản ví dụ trên mặt phẳng bỏ gốc).** Xét $F=\Big(\dfrac{-y}{x^2+y^2},\dfrac{x}{x^2+y^2}\Big)$ trên $\mathbb{R}^2\setminus\lbrace(0,0)\rbrace$.
-- Tính trực tiếp: $Q_x=P_y=\dfrac{y^2-x^2}{(x^2+y^2)^2}$ mọi nơi khác gốc!
-- Nhưng dọc đường tròn đơn vị $r=(\cos t,\sin t)$: $F=(-\sin t,\cos t)$ và $F\cdot r'=1 \implies \oint F\cdot dr = 2\pi \ne 0$!
-*Tại sao?* Về địa phương $F = \nabla \theta$ (góc cực), nhưng mỗi khi đi một vòng quanh cái "lỗ" ở gốc $(0,0)$, góc $\theta$ lại tăng thêm $2\pi$ nên $\theta$ không thể là một hàm đơn trị trên cả miền bỏ gốc!
+- Tính trực tiếp: $Q_x=P_y=\dfrac{y^2-x^2}{(x^2+y^2)^2}$ tại mọi điểm khác gốc.
+- Nhưng dọc đường tròn đơn vị $r=(\cos t,\sin t)$: $F=(-\sin t,\cos t)$ và $F\cdot r'=1 \implies \oint F\cdot dr = 2\pi \ne 0$.
+*Giải thích:* Về địa phương, $F = \nabla \theta$ (góc cực), nhưng khi đi một vòng quanh gốc $(0,0)$, góc $\theta$ tăng thêm $2\pi$ nên $\theta$ không xác định thành hàm đơn trị trên toàn bộ miền bỏ gốc.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -99,7 +99,7 @@ Nếu $F=-\nabla V$ và theo định luật Newton $m\ddot r=F$, thì đạo hà
 
 $$\frac{d}{dt}\Big(\frac12 m\lVert\dot r\rVert^2+V(r)\Big)=m\dot r\cdot\ddot r+\nabla V\cdot\dot r=\dot r\cdot(F-F)=0.$$
 
-Động năng cộng thế năng luôn bảo toàn! Trong học máy, dòng gradient liên tục $\dot w = -\nabla L(w)$ cũng làm $L$ giảm ngặt ($\tfrac{d}{dt}L=-\lVert\nabla L\rVert^2 \le 0$), nên quỹ đạo huấn luyện không bao giờ quay vòng.
+Động năng cộng thế năng luôn bảo toàn. Trong học máy, dòng gradient liên tục $\dot w = -\nabla L(w)$ cũng làm $L$ giảm ngặt ($\tfrac{d}{dt}L=-\lVert\nabla L\rVert^2 \le 0$), nên quỹ đạo huấn luyện không bao giờ quay vòng.
 
 ## 5. Bài tập và mở rộng
 
@@ -133,7 +133,7 @@ $$\frac{d}{dt}\Big(\frac12 m\lVert\dot r\rVert^2+V(r)\Big)=m\dot r\cdot\ddot r+\
 
 **Tầng 3 – Phân tích & Chứng minh (Analytical).**
 
-5. Trên nửa mặt phẳng $x>0$ (không chứa lỗ gốc!), chứng minh trường ở Ví dụ 2 là bảo toàn và tìm hàm thế tường minh.
+5. Trên nửa mặt phẳng $x>0$ (không chứa gốc tọa độ), chứng minh trường ở Ví dụ 2 là bảo toàn và tìm hàm thế tường minh.
 6. Chứng minh trực tiếp (không dùng Green): nếu $P_y=Q_x$ liên tục trên cả $\mathbb{R}^2$ thì $f(x,y)=\int_0^x P(s,0)\,ds+\int_0^y Q(x,t)\,dt$ là một hàm thế của $F=(P,Q)$.
 {: start="5"}
 
@@ -154,7 +154,7 @@ $$\frac{d}{dt}\Big(\frac12 m\lVert\dot r\rVert^2+V(r)\Big)=m\dot r\cdot\ddot r+\
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Trong $\mathbb{R}^2$, khoét $1$ điểm tạo ra một "lỗ" không thể co thắt vòng dây thòng lọng quanh gốc lại thành $1$ điểm ($\mathbb{R}^2\setminus\lbrace 0\rbrace$ không đơn liên). Trong $\mathbb{R}^3$, khoét $1$ điểm gốc thì mọi vòng dây kín vẫn trượt tránh qua gốc để co về $1$ điểm được ($\mathbb{R}^3\setminus\lbrace 0\rbrace$ vẫn **đơn liên**)!
+7. Trong $\mathbb{R}^2$, bỏ đi một điểm tạo ra một "lỗ" khiến vòng kín bao quanh gốc không thể co liên tục về một điểm ($\mathbb{R}^2\setminus\lbrace 0\rbrace$ không đơn liên). Trong $\mathbb{R}^3$, bỏ đi một điểm gốc thì mọi vòng kín vẫn co liên tục về một điểm được ($\mathbb{R}^3\setminus\lbrace 0\rbrace$ vẫn **đơn liên**).
 {: start="7"}
 
 </details>

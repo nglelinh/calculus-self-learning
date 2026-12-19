@@ -35,7 +35,7 @@ Cả hai bài toán đều quy về việc thay thế một quan hệ cong phứ
 ![Phương pháp Newton hội tụ về căn bậc hai của 2]({{ site.baseurl }}/img/chapter03/03_05_newtons_method.svg)
 *Phương pháp Newton xuất phát từ $x_0 = 2$ lần theo giao điểm của các tiếp tuyến trên $y = x^2 - 2$ để hội tụ nhanh về $\sqrt{2}$.*
 
-- **Trực giác của phương pháp Newton:** Đường cong $y = f(x)$ khó giải trực tiếp, nhưng đường thẳng thì giải ngay được! Tại điểm đoán hiện tại $x_n$, ta thay đồ thị $f(x)$ bằng **đường tiếp tuyến** tại $(x_n, f(x_n))$, rồi tìm giao điểm của tiếp tuyến đó với trục hoành làm điểm đoán mới $x_{n+1}$. Càng gần nghiệm, đường cong càng giống tiếp tuyến, nên $x_{n+1}$ lao về nghiệm với tốc độ chóng mặt.
+- **Trực giác của phương pháp Newton:** Đường cong $y = f(x)$ khó giải trực tiếp, nhưng phương trình đường thẳng có thể giải ngay được. Tại điểm đoán hiện tại $x_n$, ta thay đồ thị $f(x)$ bằng **đường tiếp tuyến** tại $(x_n, f(x_n))$, rồi tìm giao điểm của tiếp tuyến đó với trục hoành làm điểm đoán mới $x_{n+1}$. Càng gần nghiệm, đường cong càng giống tiếp tuyến, nên $x_{n+1}$ hội tụ về nghiệm rất nhanh.
 - **Trực giác của tốc độ liên quan:** Khi hai đại lượng $x(t)$ và $y(t)$ bị "buộc" vào nhau bởi một phương trình hình học $F(x, y) = 0$ (như $x^2 + y^2 = 25$), chúng không thể biến thiên độc lập. Đạo hàm hai vế theo thời gian $t$ sẽ biến ràng buộc về *vị trí* thành ràng buộc về *tốc độ* $\frac{dx}{dt}$ và $\frac{dy}{dt}$.
 
 ## 3. Định nghĩa, Định lý và Quy trình chuẩn xác
@@ -83,8 +83,8 @@ Bằng quy nạp, sai số giảm ít nhất theo cấp số nhân công bội $
 </div>
 
 **Bản chất toán học cần nhớ:**
-- **Hội tụ bậc hai nghĩa là gì?** Nếu sai số hiện tại cỡ $10^{-2}$, bước sau sai số bình phương lên còn cỡ $(10^{-2})^2 = 10^{-4}$, rồi $10^{-8}$, rồi $10^{-16}$ — **số chữ số đúng gần như gấp đôi sau mỗi bước!** Trong khi phương pháp chia đôi (bisection) chỉ thêm được khoảng $0{,}3$ chữ số mỗi bước.
-- **Tại sao không được thay số trước khi đạo hàm trong tốc độ liên quan?** Nếu thay $x = 3$ vào $x^2 + y^2 = 25$ ngay từ đầu, phương trình bị đóng băng thành hằng số, đạo hàm ra $0 = 0$ làm mất sạch thông tin chuyển động $\frac{dx}{dt}$!
+- **Hội tụ bậc hai nghĩa là gì?** Nếu sai số hiện tại cỡ $10^{-2}$, bước sau sai số bình phương lên còn cỡ $(10^{-2})^2 = 10^{-4}$, rồi $10^{-8}$, rồi $10^{-16}$ — **số chữ số đúng xấp xỉ gấp đôi sau mỗi bước**. Trong khi phương pháp chia đôi (bisection) chỉ thêm được khoảng $0{,}3$ chữ số mỗi bước.
+- **Tại sao không được thay số trước khi đạo hàm trong tốc độ liên quan?** Nếu thay $x = 3$ vào $x^2 + y^2 = 25$ ngay từ đầu, phương trình bị đóng băng thành hằng số, đạo hàm ra $0 = 0$, làm mất toàn bộ thông tin về tốc độ biến thiên $\frac{dx}{dt}$.
 
 <div class="content-box warning-box textbook-block" markdown="1">
 **Khi nào phương pháp Newton thất bại?**
@@ -112,7 +112,7 @@ Xuất phát từ $x_0 = 1$:
 | $3$ | $1{,}4142157$ | $2{,}1 \cdot 10^{-6}$ |
 | $4$ | $1{,}41421356237$ | $1{,}6 \cdot 10^{-12}$ |
 
-Chỉ sau $4$ bước đã đúng $12$ chữ số thập phân! Đây chính là thuật toán Babylon cổ đại tính căn bậc hai bằng cách lấy trung bình cộng hai cạnh của hình chữ nhật có diện tích $2$.
+Chỉ sau $4$ bước, kết quả đã chính xác tới $12$ chữ số thập phân. Đây chính là thuật toán Babylon cổ đại tính căn bậc hai bằng cách lấy trung bình cộng hai cạnh của hình chữ nhật có diện tích $2$.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter03/newton-method.html" title="Phương pháp Newton" description="Kéo x₀, tăng số bước và xem sai số giảm." height="700px" %}
@@ -128,8 +128,8 @@ Nghiệm gần đúng $r \approx 2{,}0945515$ đạt độ chính xác $7$ chữ
 </div>
 
 <div class="textbook-example" markdown="1">
-**Thí nghiệm khám phá.** Hãy thử chạy trên mô phỏng Newton hoặc tự tính $3$ bước cho ba tình huống sau:
-1. Với $f(x) = x^2 - 2$, để đạt sai số $< 10^{-12}$ từ $[1, 2]$, phương pháp **chia đôi** cần khoảng $40$ bước ($\frac{1}{2^{40}} \approx 9\cdot 10^{-13}$), trong khi Newton chỉ cần $4$ bước!
+**Thí nghiệm khám phá.** Xét $3$ bước lặp cho ba trường hợp sau (có thể kiểm chứng trên mô phỏng Newton):
+1. Với $f(x) = x^2 - 2$, để đạt sai số $< 10^{-12}$ từ $[1, 2]$, phương pháp **chia đôi** cần khoảng $40$ bước ($\frac{1}{2^{40}} \approx 9\cdot 10^{-13}$), trong khi Newton chỉ cần $4$ bước.
 2. Với $f(x) = x^3 - 2x + 2$ xuất phát từ $x_0 = 0$: tính $x_1, x_2, x_3$.
 3. Với $f(x) = x^2$ xuất phát từ $x_0 = 1$: tính $x_1, x_2, x_3$.
 
@@ -140,7 +140,7 @@ Hãy trả lời 2 câu hỏi sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-- Tình huống 2: $x_1 = 0 - \frac{2}{-2} = 1$, $x_2 = 1 - \frac{1}{1} = 0$, $x_3 = 1 \dots$ Dãy bị **kẹt vĩnh viễn** trong chu kỳ $0 \to 1 \to 0$ và không bao giờ tiến về nghiệm thực $r \approx -1{,}769$!
+- Tình huống 2: $x_1 = 0 - \frac{2}{-2} = 1$, $x_2 = 1 - \frac{1}{1} = 0$, $x_3 = 1 \dots$ Dãy bị **kẹt vĩnh viễn** trong chu kỳ $0 \to 1 \to 0$ và không hội tụ về nghiệm thực $r \approx -1{,}769$.
 - Tình huống 3: $x_{n+1} = x_n - \frac{x_n^2}{2x_n} = \frac{x_n}{2}$ ($1 \to 0{,}5 \to 0{,}25 \to 0{,}125$). Vì $r = 0$ là nghiệm kép ($f'(0) = 0$), sai số chỉ giảm một nửa mỗi bước (hội tụ tuyến tính), chậm hơn hẳn nghiệm đơn.
 
 </details>
@@ -206,8 +206,6 @@ $$\frac{dC}{dt} = C'(q)\frac{dq}{dt} = (0{,}02 \cdot 100 + 5) \cdot 10 = 70\text
 
 ## 7. Bài tập và mở rộng
 
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng, tiếp nối bởi bộ bài tập tổng hợp Demidovich Chương 3.
-
 **Tầng 1 – Tính toán (Computational).**
 
 1. Viết công thức lặp Newton tính $\sqrt[3]{5}$ và tính $x_1, x_2$ từ $x_0 = 2$.
@@ -261,14 +259,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Chia đôi chậm ($O(2^{-n})$) nhưng *luôn chắc chắn hội tụ* nếu $f(a)f(b) < 0$ và không cần tính đạo hàm $f'$. Newton siêu nhanh (hội tụ bậc hai) nhưng có thể phân kỳ nếu $x_0$ xa nghiệm hoặc $f' \approx 0$. Phần mềm giải phương trình thực tế (như `scipy.optimize.brentq` hay các bộ giải lai) thường dùng chia đôi vài bước để thu hẹp khoảng an toàn, rồi chuyển sang Newton/dây cung để chốt nghiệm nhanh.
-8. Khi thay $x = 3$ trước khi đạo hàm, ta đã coi $x$ là hằng số ($\frac{dx}{dt} = 0$), tức giả sử chân thang đứng yên thì dĩ nhiên đỉnh thang cũng đứng yên! Quy tắc bắt buộc: chỉ thay giá trị tức thời **sau khi** đã đạo hàm.
+8. Khi thay $x = 3$ trước khi đạo hàm, ta đã coi $x$ là hằng số ($\frac{dx}{dt} = 0$), tức giả sử chân thang đứng yên, suy ra đỉnh thang cũng đứng yên. Quy tắc bắt buộc: chỉ thay giá trị tức thời **sau khi** đã đạo hàm.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Nếu không tính được công thức đạo hàm $f'(x_n)$ (hoặc tính quá tốn kém), ta có thể thay $f'(x_n)$ bằng hệ số góc cát tuyến $\dfrac{f(x_n) - f(x_{n-1})}{x_n - x_{n-1}}$ — đó là **phương pháp dây cung (secant method)**. Hãy viết công thức lặp dây cung và tìm hiểu xem bậc hội tụ của nó có còn bằng $2$ không (gợi ý: tỷ lệ vàng $\varphi \approx 1{,}618$!).
+9. *(Đọc thêm)* Nếu không tính được công thức đạo hàm $f'(x_n)$ (hoặc tính quá tốn kém), ta có thể thay $f'(x_n)$ bằng hệ số góc cát tuyến $\dfrac{f(x_n) - f(x_{n-1})}{x_n - x_{n-1}}$ — đó là **phương pháp dây cung (secant method)**. Viết công thức lặp dây cung và tìm hiểu xem bậc hội tụ của nó có còn bằng $2$ không (gợi ý: tỷ lệ vàng $\varphi \approx 1{,}618$).
 {: start="9"}
 
 <details markdown="1">

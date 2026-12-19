@@ -30,24 +30,24 @@ Một kỹ sư thiết kế bồn chứa nước bằng thép không gỉ có d�
 
 Với hình trụ hay hình hộp chữ nhật, ta có sẵn công thức nhân diện tích đáy với chiều cao. Nhưng thành bồn ở đây cong, bán kính thay đổi liên tục theo độ cao $y$. Ta không có một công thức sơ cấp có sẵn nào cho hình khối này.
 
-Chiến lược giải quyết của giải tích tích phân gồm đúng ba bước:
+Phương pháp của giải tích tích phân gồm ba bước:
 1. **Chia nhỏ** miền hoặc vật thể thành vô số mảnh nguyên tố cực mỏng (dải chữ nhật, lát cắt phẳng, đĩa tròn, hoặc vỏ trụ).
 2. **Xấp xỉ** diện tích hoặc thể tích của mỗi mảnh bằng một hình sơ cấp có công thức quen thuộc.
 3. **Cộng lại và lấy giới hạn** khi độ dày tiến về $0$ — tổng Riemann biến thành một tích phân xác định.
 
-Khi nắm vững tư duy "phần tử nhỏ" này, bạn không cần học thuộc máy móc công thức mà có thể tự dựng lại chúng cho mọi hình dạng mới.
+Khi nắm vững nguyên lý chia nhỏ này, ta có thể tự thiết lập công thức cho các hình dạng mới thay vì ghi nhớ máy móc.
 
 ## 2. Trực giác hình học: Từ dải hẹp đến lát cắt, đĩa và vỏ trụ
 
 ![Diện tích miền phẳng giữa y = x và y = x^2]({{ site.baseurl }}/img/chapter06/06_01_area_volume_solids.svg)
 *Miền phẳng kẹp giữa $y = x$ và $y = x^2$ trên $[0, 1]$ có diện tích bằng $\int_0^1 (x - x^2)\,dx = \frac{1}{6}$.*
 
-Trước khi viết các định nghĩa chính thức, hãy hình dung bốn bức tranh hình học chính:
+Trước khi phát biểu các định nghĩa chính thức, ta xét bốn mô hình hình học sau:
 
 1. **Diện tích phẳng (cắt theo dải dọc hoặc dải ngang):** Giữa hai đường $y = f(x)$ (trên) và $y = g(x)$ (dưới), một dải thẳng đứng rất hẹp tại $x$ gần như là một hình chữ nhật có chiều cao $f(x) - g(x)$ và bề rộng $dx$. Nếu hai đường cong dễ viết theo $y$ ($x = u(y)$ bên phải, $x = v(y)$ bên trái), ta xoay $90^\circ$ và cắt thành các dải nằm ngang có chiều dài $u(y) - v(y)$, bề rộng $dy$.
 2. **Thể tích theo lát cắt (nguyên lý Cavalieri):** Cắt một ổ bánh mì thành hàng trăm lát mỏng vuông góc với trục $x$. Lát ở vị trí $x$ có mặt cắt diện tích $A(x)$ và độ dày $dx$, nên thể tích gần như một lăng trụ mỏng $A(x)\,dx$.
 3. **Phương pháp đĩa và vòng đệm (lát cắt vuông góc trục quay):** Khi quay một dải hẹp *thẳng đứng* quanh trục $Ox$, nó quét thành một chiếc **đĩa** tròn đặc bán kính $f(x)$ (nếu sát trục) hoặc một chiếc **vòng đệm** (hình vành khuyên dày $dx$) có bán kính ngoài $f(x)$ và bán kính trong $g(x)$.
-4. **Phương pháp vỏ trụ (lát cắt song song trục quay):** Nếu lấy chính dải hẹp thẳng đứng đó quay quanh trục $Oy$, nó không tạo ra đĩa mà quét thành một **vỏ trụ** mỏng (như một lớp vỏ hành tây) có bán kính $x$, chiều cao $f(x) - g(x)$ và độ dày $dx$. Hãy tưởng tượng dùng kéo cắt dọc vỏ trụ đó rồi trải phẳng ra: ta được một tấm hình hộp chữ nhật kích thước $2\pi x \times \bigl(f(x)-g(x)\bigr) \times dx$.
+4. **Phương pháp vỏ trụ (lát cắt song song trục quay):** Nếu lấy chính dải hẹp thẳng đứng đó quay quanh trục $Oy$, nó không tạo ra đĩa mà quét thành một **vỏ trụ** mỏng (như một lớp vỏ hành tây) có bán kính $x$, chiều cao $f(x) - g(x)$ và độ dày $dx$. Nếu cắt dọc vỏ trụ đó rồi trải phẳng, ta thu được một tấm hình hộp chữ nhật kích thước $2\pi x \times \bigl(f(x)-g(x)\bigr) \times dx$.
 
 ## 3. Định nghĩa và Định lý chuẩn xác
 
@@ -76,7 +76,7 @@ Trước khi viết các định nghĩa chính thức, hãy hình dung bốn b�
 
 ### Tại sao vỏ trụ không mất phần sai số khi trải phẳng?
 
-Một câu hỏi tự nhiên: khi cắt một vỏ trụ mỏng có bán kính trong $x$, bán kính ngoài $x + dx$ và chiều cao $h = f(x) - g(x)$ để trải phẳng, mặt ngoài ($2\pi(x+dx)$) rộng hơn mặt trong ($2\pi x$). Liệu công thức $2\pi x h\,dx$ có bỏ sót phần thể tích đáng kể nào không?
+Xét một vấn đề phát sinh: khi cắt một vỏ trụ mỏng có bán kính trong $x$, bán kính ngoài $x + dx$ và chiều cao $h = f(x) - g(x)$ để trải phẳng, mặt ngoài ($2\pi(x+dx)$) rộng hơn mặt trong ($2\pi x$). Liệu công thức $2\pi x h\,dx$ có bỏ sót phần thể tích đáng kể nào không?
 
 <div class="textbook-proof" markdown="1">
 **Giải thích đại số.** Thể tích chính xác của vỏ trụ giữa bán kính $x$ và $x + \Delta x$ (chiều cao $h$) là hiệu hai hình trụ:
@@ -87,7 +87,7 @@ Khi chia đoạn $[a, b]$ thành $n$ phần đều nhau có $\Delta x = \dfrac{b
 
 $$\sum_{i=1}^n \pi h_i (\Delta x)^2 = \Delta x \sum_{i=1}^n \pi h_i\,\Delta x \xrightarrow{n \to \infty} 0 \cdot \int_a^b \pi h(x)\,dx = 0.$$
 
-Phần sai số $(\Delta x)^2$ nhỏ hơn bậc của $\Delta x$, nên triệt tiêu hoàn toàn khi qua giới hạn!
+Phần sai số $(\Delta x)^2$ nhỏ hơn bậc của $\Delta x$, nên triệt tiêu hoàn toàn khi qua giới hạn.
 </div>
 
 ### Khi nào chọn Đĩa/Vòng đệm, khi nào chọn Vỏ trụ?
@@ -96,7 +96,7 @@ Phần sai số $(\Delta x)^2$ nhỏ hơn bậc của $\Delta x$, nên triệt t
 - **Dải cắt vuông góc trục quay $\implies$ Đĩa hoặc Vòng đệm.**
 - **Dải cắt song song trục quay $\implies$ Vỏ trụ.**
 
-Nếu quay quanh trục $Oy$ mà miền phẳng cho sẵn theo $y = f(x)$ (như $y = x - x^3$ trên $[0, 1]$), việc giải ngược $x$ theo $y$ để dùng vòng đệm đòi hỏi giải phương trình bậc ba — gần như bất khả thi. Trong khi đó, dải thẳng đứng theo $dx$ song song với trục $Oy$ cho phép dùng ngay **vỏ trụ** $2\pi \int_0^1 x(x-x^3)\,dx$ chỉ trong hai dòng!
+Nếu quay quanh trục $Oy$ mà miền phẳng cho sẵn theo $y = f(x)$ (như $y = x - x^3$ trên $[0, 1]$), việc giải ngược $x$ theo $y$ để dùng vòng đệm đòi hỏi giải phương trình bậc ba — gần như bất khả thi. Trong khi đó, dải thẳng đứng theo $dx$ song song với trục $Oy$ cho phép dùng ngay **vỏ trụ** $2\pi \int_0^1 x(x-x^3)\,dx$ chỉ trong hai dòng.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1 (Diện tích hai đường cong).** Tính diện tích giới hạn bởi $y=x^2-2$ và $y=x$.
@@ -126,7 +126,7 @@ $$V=\pi\int_{-R}^R(R^2-x^2)\,dx=\pi\Big[R^2x-\tfrac{x^3}{3}\Big]_{-R}^R=\frac{4}
 - **Quay quanh trục $Ox$ (vòng đệm):** $V=\pi\int_0^1(x^2-x^4)\,dx=\pi\left(\tfrac{1}{3}-\tfrac{1}{5}\right)=\tfrac{2\pi}{15}$.
 - **Quay quanh trục $Oy$ (vỏ trụ):** $V=2\pi\int_0^1x(x-x^2)\,dx=2\pi\left(\tfrac{1}{3}-\tfrac{1}{4}\right)=\tfrac{\pi}{6}$.
 
-Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính ngoài là $\sqrt{y}$, bán kính trong là $y$, nên $V=\pi\int_0^1(y-y^2)\,dy=\tfrac{\pi}{6}$. Hoàn toàn khớp!
+Kiểm tra lần hai bằng vòng đệm theo $y$: với $y\in[0,1]$, bán kính ngoài là $\sqrt{y}$, bán kính trong là $y$, nên $V=\pi\int_0^1(y-y^2)\,dy=\tfrac{\pi}{6}$. Hai kết quả trùng khớp.
 </div>
 
 {% include interactive-frame.html path="interactives/chapter06/solid-of-revolution.html" title="Vật thể tròn xoay" description="Dựng vật thể bằng đĩa hoặc vỏ trụ, tăng số lát để tổng gần thể tích đúng." height="720px" %}
@@ -156,7 +156,7 @@ Ta lập bảng tỷ lệ phần trăm dung tích $\dfrac{V(h)}{V(H)}$ theo tỷ
 | $0.75$ ($3/4$ chiều cao) | $75.0\%$ | $56.25\%$ | $42.19\%$ |
 | $1.00$ (đầy bồn) | $100\%$ | $100\%$ | $100\%$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Câu hỏi phân tích:
 1. Tại sao ở nửa chiều cao ($h/H = 0.5$), bồn paraboloid chỉ chứa $25\%$ nước còn bồn nón chỉ chứa $12.5\%$?
 2. Nếu bơm nước vào bồn nón ngược với lưu lượng không đổi (lít/phút), mực nước dâng nhanh nhất lúc mới bắt đầu bơm hay lúc gần đầy?
 3. Với bồn paraboloid $y = x^2$ cao $4\text{ m}$ ở bài toán mở đầu, vạch $50\%$ dung tích phải đặt ở độ cao bao nhiêu mét?
@@ -166,7 +166,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 
 1. Vì phần dưới của paraboloid và nón ngược bị thu hẹp lại rất nhiều so với phần miệng phía trên; thể tích tập trung chủ yếu ở nửa trên.
 2. Lúc mới bắt đầu bơm ($h$ nhỏ), thiết diện $A(h)$ rất nhỏ nên mực nước dâng lên cực nhanh; khi gần đầy, thiết diện loe rộng nên mực nước dâng chậm lại.
-3. Cần $(h/4)^2 = 0.5 \implies h = 4/\sqrt{2} = 2\sqrt{2} \approx 2.83\text{ m}$, cao hơn hẳn mức $2\text{ m}$!
+3. Cần $(h/4)^2 = 0.5 \implies h = 4/\sqrt{2} = 2\sqrt{2} \approx 2.83\text{ m}$, cao hơn mức $2\text{ m}$.
 
 </details>
 </div>
@@ -191,8 +191,6 @@ Khi mực nước cao $h$, thể tích là $\tfrac{\pi}{2}h^2$: ở nửa chiề
   Giá trị bằng $0$ khi hai phân phối trùng nhau, và bằng $1$ khi chúng hoàn toàn tách rời.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập dưới đây được sắp xếp theo **5 tầng năng lực toán học**, kèm theo các bài tập tổng hợp rèn luyện kỹ năng.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -256,13 +254,13 @@ Hệ thống bài tập dưới đây được sắp xếp theo **5 tầng năng
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-11. *(Nguyên lý Cavalieri & Vật thể Steinmetz)* Hai hình trụ tròn bán kính $R$ cắt nhau vuông góc (trục nằm trên $Ox$ và $Oy$). Hãy dùng phương pháp lát cắt nằm ngang (vuông góc với $Oz$) để chứng minh phần giao chung của hai hình trụ có thể tích $V = \tfrac{16}{3}R^3$ (một giá trị hữu tỷ đẹp không chứa $\pi$!).
+11. *(Nguyên lý Cavalieri & Vật thể Steinmetz)* Hai hình trụ tròn bán kính $R$ cắt nhau vuông góc (trục nằm trên $Ox$ và $Oy$). Hãy dùng phương pháp lát cắt nằm ngang (vuông góc với $Oz$) để chứng minh phần giao chung của hai hình trụ có thể tích $V = \tfrac{16}{3}R^3$ (một giá trị hữu tỷ không chứa $\pi$).
 {: start="11"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-11. Ở độ cao $z \in [-R, R]$, lát cắt của mỗi hình trụ là một dải rộng $2\sqrt{R^2-z^2}$; giao của hai dải vuông góc là một hình vuông cạnh $2\sqrt{R^2-z^2}$, diện tích $A(z) = 4(R^2-z^2)$. Tích phân $\int_{-R}^R 4(R^2-z^2)\,dz = \tfrac{16}{3}R^3$ (chính là dạng tổng quát của bài tập 8!).
+11. Ở độ cao $z \in [-R, R]$, lát cắt của mỗi hình trụ là một dải rộng $2\sqrt{R^2-z^2}$; giao của hai dải vuông góc là một hình vuông cạnh $2\sqrt{R^2-z^2}$, diện tích $A(z) = 4(R^2-z^2)$. Tích phân $\int_{-R}^R 4(R^2-z^2)\,dz = \tfrac{16}{3}R^3$ (là dạng tổng quát của bài tập 8).
 
 </details>
 

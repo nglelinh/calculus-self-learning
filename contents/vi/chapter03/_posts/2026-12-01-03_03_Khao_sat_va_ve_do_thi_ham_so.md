@@ -23,7 +23,7 @@ excerpt: "Quy trình khảo sát đầy đủ: miền xác định, tiệm cận
 
 ## 1. Bài toán mở đầu: Bẫy khung nhìn của phần mềm vẽ đồ thị
 
-Phần mềm vẽ đồ thị rất mạnh, nhưng nó chỉ vẽ trong đúng khung nhìn mà bạn chọn. Hãy thử nhìn đồ thị hàm $f(x) = \dfrac{x^2}{x-1}$ ở hai khung khác nhau:
+Phần mềm vẽ đồ thị chỉ hiển thị trong đúng khung nhìn được chọn. Xét đồ thị hàm $f(x) = \dfrac{x^2}{x-1}$ ở hai khung khác nhau:
 
 | Khung nhìn | Hình ảnh hiển thị trên màn hình | Điều gì bị che khuất? |
 |---|---|---|
@@ -32,7 +32,7 @@ Phần mềm vẽ đồ thị rất mạnh, nhưng nó chỉ vẽ trong đúng k
 
 **Câu hỏi:** Nếu máy tính có thể bị "mù" trước cấu trúc đồ thị khi chọn sai tỷ lệ, làm thế nào để ta biết trước mọi điểm đặc biệt (tiệm cận, đỉnh, đáy, điểm uốn) để chọn khung nhìn — hoặc tự tay vẽ chính xác dáng đồ thị?
 
-Câu trả lời là **khảo sát hàm số**: dùng giới hạn, $f'$ và $f''$ để dựng "bộ khung xương" hoàn chỉnh của đồ thị trước khi đặt bút vẽ.
+Giải pháp là **khảo sát hàm số**: dùng giới hạn, $f'$ và $f''$ để xác định cấu trúc đầy đủ của đồ thị trước khi vẽ.
 
 ## 2. Trực giác hình học: Bốn lớp thông tin của một đồ thị
 
@@ -89,9 +89,9 @@ Tương tự khi $x \to -\infty$.
 </div>
 
 **Điểm cần lưu ý:**
-- **Hai phía $\pm\infty$ có thể có hai tiệm cận khác nhau:** Với hàm phân thức hữu tỷ, tiệm cận xiên ở $+\infty$ và $-\infty$ là một. Nhưng với hàm chứa căn như $f(x) = \sqrt{x^2 + 2x}$, khi $x \to +\infty$ ta có $\sqrt{x^2} = x$ cho tiệm cận $y = x + 1$, còn khi $x \to -\infty$ thì $\sqrt{x^2} = -x$ lại cho tiệm cận $y = -x - 1$!
+- **Hai phía $\pm\infty$ có thể có hai tiệm cận khác nhau:** Với hàm phân thức hữu tỷ, tiệm cận xiên ở $+\infty$ và $-\infty$ là một. Nhưng với hàm chứa căn như $f(x) = \sqrt{x^2 + 2x}$, khi $x \to +\infty$ ta có $\sqrt{x^2} = x$ cho tiệm cận $y = x + 1$, còn khi $x \to -\infty$ thì $\sqrt{x^2} = -x$ lại cho tiệm cận $y = -x - 1$.
 - **Cực đại địa phương có thể nhỏ hơn cực tiểu địa phương:** Ở các hàm có tiệm cận đứng chia đồ thị thành hai nhánh rời nhau (như $\frac{x^2}{x-1}$), đỉnh của nhánh trái có thể nằm thấp hơn hẳn đáy của nhánh phải.
-- **Đồ thị *có thể* cắt tiệm cận ngang hoặc xiên:** Tiệm cận chỉ mô tả hành vi khi $x \to \pm\infty$, không cấm đồ thị cắt qua nó ở vùng hữu hạn (ví dụ $y = \frac{\sin x}{x}$ cắt tiệm cận ngang $y = 0$ vô số lần!).
+- **Đồ thị *có thể* cắt tiệm cận ngang hoặc xiên:** Tiệm cận chỉ mô tả hành vi khi $x \to \pm\infty$, không cấm đồ thị cắt qua nó ở vùng hữu hạn (ví dụ $y = \frac{\sin x}{x}$ cắt tiệm cận ngang $y = 0$ vô số lần).
 
 ## 5. Ví dụ minh họa và thí nghiệm khám phá
 
@@ -131,7 +131,7 @@ Tương tự khi $x \to -\infty$.
 | $k = 0$ | Nghiệm kép $x = 0$ | $0$ | $(0, 0)$ | Tăng ngặt, tiếp tuyến ngang tại $0$ |
 | $k > 0$ | $x = \pm\sqrt{k/3}$ | $2$ (1 CĐ, 1 CT) | $(0, 0)$ | Có đỉnh và đáy, đối xứng qua $(0, 0)$ |
 
-Hãy tự trả lời 3 câu hỏi khám phá sau (và kiểm chứng trên mô phỏng bên dưới):
+Xét 3 câu hỏi sau (có thể kiểm chứng trên mô phỏng bên dưới):
 1. Khi kéo $k$ tăng từ giá trị âm qua $0$ sang dương, cặp cực đại – cực tiểu "nảy sinh" từ điểm nào?
 2. Khoảng cách theo phương ngang giữa cực đại và cực tiểu thay đổi thế nào khi $k$ tăng gấp $4$ lần?
 3. Điểm uốn $(0, 0)$ có dịch chuyển khi $k$ thay đổi không? Vì sao?
@@ -166,7 +166,7 @@ Khảo sát nhanh:
 - Đạo hàm: $V'(r) = \dfrac{4\varepsilon}{r}\left[-12\left(\dfrac{\sigma}{r}\right)^{12} + 6\left(\dfrac{\sigma}{r}\right)^6\right] = 0 \iff \left(\dfrac{\sigma}{r}\right)^6 = \dfrac{1}{2}$, tức $r^* = 2^{1/6}\sigma \approx 1{,}122\sigma$.
 - Giá trị cực tiểu: $V(r^*) = 4\varepsilon\left(\frac{1}{4} - \frac{1}{2}\right) = -\varepsilon$.
 
-Như vậy, chỉ cần đọc đồ thị: **hoành độ cực tiểu $r^*$ chính là khoảng cách cân bằng** giữa hai nguyên tử, còn **độ sâu của đáy $-\varepsilon$ chính là năng lượng liên kết** cần thiết để tách chúng ra!
+Như vậy, chỉ cần đọc đồ thị: **hoành độ cực tiểu $r^*$ chính là khoảng cách cân bằng** giữa hai nguyên tử, còn **độ sâu của đáy $-\varepsilon$ chính là năng lượng liên kết** cần thiết để tách chúng ra.
 
 ### Nhóm B – Kinh tế và Sinh học: Đường cong tăng trưởng logistic
 
@@ -181,8 +181,6 @@ $$P'' = r P'\left(1 - \frac{2P}{K}\right).$$
 Điểm uốn xảy ra tại $P = \dfrac{K}{2}$: khi sản phẩm chiếm được **một nửa thị trường**, tốc độ tăng trưởng $P'$ đạt cực đại, sau đó tăng chậm dần lại. Trong thực tế, các doanh nghiệp theo dõi dấu hiệu vượt qua điểm uốn từ dữ liệu nửa đầu để dự báo quy mô thị trường bão hòa $K$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng, tiếp nối bởi mức tổng hợp Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

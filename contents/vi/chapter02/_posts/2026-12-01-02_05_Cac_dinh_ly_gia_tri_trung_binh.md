@@ -25,7 +25,7 @@ excerpt: "Định lý Fermat, Rolle, Lagrange và Cauchy, cùng chứng minh; h�
 
 Một đoạn đường cao tốc dài $15\text{ km}$ lắp hai camera đo biển số ở đầu vào và đầu ra (giới hạn tốc độ $90\text{ km/h}$). Một chiếc xe đi qua camera đầu lúc $8{:}00$ và qua camera cuối lúc $8{:}09$ — hết đúng $9$ phút ($0{,}15$ giờ), tức vận tốc trung bình là $\dfrac{15}{0{,}15} = 100\text{ km/h}$.
 
-Khi nhận giấy phạt, tài xế cãi: *"Cả hai camera chỉ đo thời điểm chứ không đo vận tốc tức thời; lúc đi qua hai camera tôi chỉ chạy đúng $80\text{ km/h}$!"*
+Khi nhận giấy phạt, tài xế lập luận: *"Hai camera chỉ ghi nhận thời điểm chứ không đo vận tốc tức thời; tại thời điểm qua hai camera, xe chỉ chạy ở tốc độ $80\text{ km/h}$."*
 
 Câu hỏi đặt ra: **Có khả năng nào xe đi được $15\text{ km}$ trong $9$ phút mà đồng hồ tốc độ suốt chặng đường không bao giờ chỉ $100\text{ km/h}$ không?**
 
@@ -36,11 +36,11 @@ Trực giác nói không — nhưng toán học cần một lời khẳng địn
 ![Định lý giá trị trung bình Lagrange]({{ site.baseurl }}/img/chapter02/02_05_mvt_rolle.svg)
 *Định lý giá trị trung bình: tồn tại ít nhất một điểm $c \in (a, b)$ có tiếp tuyến song song với dây cung nối $(a, f(a))$ và $(b, f(b))$.*
 
-Hãy quan sát chuỗi logic hình học đi từ đỉnh đồi đến dây cung nghiêng:
+Xét chuỗi lập luận hình học đi từ cực trị đến dây cung nghiêng:
 
 1. **Đỉnh đồi nằm ngang (Fermat):** Nếu một đường cong trơn đạt đỉnh cao nhất (cực đại) hoặc đáy thấp nhất (cực tiểu) tại điểm trong $c$, tiếp tuyến tại $c$ không thể chúc lên hay chúc xuống — nó buộc phải **nằm ngang** ($f'(c) = 0$).
 2. **Hai đầu bằng nhau thì có đỉnh/đáy ở giữa (Rolle):** Nếu một sợi dây trơn nối hai điểm có cùng độ cao $f(a) = f(b)$, sợi dây hoặc nằm ngang thẳng tắp, hoặc phải vồng lên cao nhất / võng xuống thấp nhất tại ít nhất một điểm trong $c \in (a, b)$ — nơi tiếp tuyến nằm ngang ($f'(c) = 0$).
-3. **Nghiêng khung tọa độ (Lagrange):** Nếu $f(a) \ne f(b)$, hãy nối hai đầu mút bằng một **dây cung** có hệ số góc $\dfrac{f(b)-f(a)}{b-a}$. Nếu ta xoay nghiêng tờ giấy sao cho dây cung trở thành nằm ngang, tình huống quay về đúng định lý Rolle! Điểm có tiếp tuyến song song với dây cung chính là điểm mà $f'(c) = \dfrac{f(b)-f(a)}{b-a}$.
+3. **Nghiêng khung tọa độ (Lagrange):** Nếu $f(a) \ne f(b)$, nối hai đầu mút bằng một **dây cung** có hệ số góc $\dfrac{f(b)-f(a)}{b-a}$. Khi trừ đi hàm bậc nhất biểu diễn dây cung (hoặc xoay hệ trục để dây cung nằm ngang), bài toán quy về đúng định lý Rolle. Điểm có tiếp tuyến song song với dây cung chính là điểm mà $f'(c) = \dfrac{f(b)-f(a)}{b-a}$.
 
 {% include reel.html src="mean-value-theorem.mp4" caption="Định lý giá trị trung bình: xe đi 120 km hết 2 giờ, có lúc đồng hồ chỉ đúng 60 km/h, nơi tiếp tuyến song song với cát tuyến; với x² điểm c nằm chính giữa, |x| có góc nhọn nên định lý hỏng, ước lượng |sin b − sin a| ≤ |b − a| và tính nhẩm √101 (video không lời, khoảng 3 phút 5 giây)." %}
 
@@ -57,7 +57,7 @@ Hãy quan sát chuỗi logic hình học đi từ đỉnh đồi đến dây cun
 | $f_2(x) = \cos(\pi x) + 2$ | $1$ và $1$ | Có ($f_2'(x) = -\pi\sin(\pi x)$) | $c = 0$ (nếu xét trên $[-2, 2]$ có tới $3$ điểm) |
 | $f_3(x) = \lvert x\rvert$ | $1$ và $1$ | **Không** (gãy tại $x = 0$) | **Không có** điểm nào ($f_3' = \pm 1 \ne 0$) |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Xét $3$ câu hỏi sau:
 1. Định lý Rolle đảm bảo tồn tại *ít nhất một* điểm $c$, nhưng $c$ có nhất thiết duy nhất không?
 2. Nếu bỏ giả thiết *"khả vi trên khoảng mở $(a, b)$"* (như $f_3(x) = \lvert x\rvert$), kết luận còn đúng không?
 3. Định lý có đòi hỏi $f$ phải khả vi tại hai đầu mút $a$ và $b$ không? (Gợi ý: thử xét $f(x) = \sqrt{1 - x^2}$ trên $[-1, 1]$.)
@@ -135,7 +135,7 @@ Tính trực tiếp được $h(a) = f(b)g(a) - g(b)f(a) = h(b)$. Theo Rolle có
 </div>
 
 **Điểm cần lưu ý:**
-- Hệ quả 1.1 (*"$f' = 0$ trên khoảng thì $f$ hằng"*) là lý do hai nguyên hàm bất kỳ của cùng một hàm trên một khoảng chỉ khác nhau một hằng số (Chương 4). Lưu ý từ khóa **"trên một khoảng"**: nếu miền xác định bị tách làm hai khoảng rời nhau (như $f(x) = \operatorname{sgn}(x)$ trên $\mathbb{R}\setminus\{0\}$), $f'$ vẫn bằng $0$ khắp nơi nhưng $f$ không hằng trên toàn miền!
+- Hệ quả 1.1 (*"$f' = 0$ trên khoảng thì $f$ hằng"*) là lý do hai nguyên hàm bất kỳ của cùng một hàm trên một khoảng chỉ khác nhau một hằng số (Chương 4). Lưu ý từ khóa **"trên một khoảng"**: nếu miền xác định bị tách làm hai khoảng rời nhau (như $f(x) = \operatorname{sgn}(x)$ trên $\mathbb{R}\setminus\{0\}$), $f'$ vẫn bằng $0$ tại mọi điểm thuộc miền xác định nhưng $f$ không là hàm hằng trên toàn miền.
 - Định lý Lagrange là trường hợp riêng của Định lý Cauchy khi $g(x) = x$. Còn Định lý Cauchy chính là công cụ để chứng minh Quy tắc L'Hôpital ở bài sau.
 
 <div class="textbook-example" markdown="1">
@@ -169,8 +169,6 @@ $$\lvert\sigma(x) - \sigma(y)\rvert \le \frac{1}{4}\lvert x - y\rvert.$$
 Một mạng nơ-ron nhiều lớp có hằng số Lipschitz không vượt quá tích các hằng số Lipschitz của từng lớp. Nếu tích này quá lớn, một nhiễu nhỏ ở ảnh đầu vào có thể bị khuếch đại thành dự đoán sai hoàn toàn (adversarial examples). Kỹ thuật *spectral normalization* kiểm soát chuẩn ma trận trọng số từng lớp để giữ tích này nhỏ, giúp mạng sinh ảnh (GAN) và bộ phân loại ổn định hơn.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm các bài tập tổng hợp phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -217,7 +215,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 4 – So sánh & Phản biện (Comparative).**
 
-7. *(Tư duy phản biện)* Xét hàm $f(x) = \dfrac{1}{x}$ trên $[-1, 1]$. Vì $f(-1) = -1$ và $f(1) = 1$, hệ số góc dây cung là $\dfrac{1 - (-1)}{1 - (-1)} = 1$. Thế nhưng $f'(x) = -\dfrac{1}{x^2} < 0$ với mọi $x \ne 0$, không bao giờ bằng $1$! Điều này có mâu thuẫn với Định lý Lagrange không?
+7. *(Tư duy phản biện)* Xét hàm $f(x) = \dfrac{1}{x}$ trên $[-1, 1]$. Vì $f(-1) = -1$ và $f(1) = 1$, hệ số góc dây cung là $\dfrac{1 - (-1)}{1 - (-1)} = 1$. Thế nhưng $f'(x) = -\dfrac{1}{x^2} < 0$ với mọi $x \ne 0$, không nhận giá trị $1$. Điều này có mâu thuẫn với Định lý Lagrange không?
 8. *(Tư duy lựa chọn)* Trong Định lý Cauchy, tại sao ta không thể thay $\dfrac{f(b)-f(a)}{g(b)-g(a)} = \dfrac{f'(c)}{g'(c)}$ bằng cách áp dụng Định lý Lagrange riêng cho $f$ (ra $f'(c_1)$) và riêng cho $g$ (ra $g'(c_2)$) rồi chia cho nhau?
 {: start="7"}
 
@@ -232,7 +230,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Tìm hiểu **Định lý Giá trị Trung bình của Tích phân** (Chương 4) và **Định lý Darboux**: dù $f'$ không nhất thiết liên tục (như $f(x) = x^2\sin\tfrac{1}{x}$ ở bài 02_01), nhưng nếu $f$ khả vi trên $[a, b]$ thì $f'$ vẫn mang tính chất giá trị trung gian — tức nhận mọi giá trị nằm giữa $f'(a)$ và $f'(b)$!
+9. *(Đọc thêm)* Tìm hiểu **Định lý Giá trị Trung bình của Tích phân** (Chương 4) và **Định lý Darboux**: dù $f'$ không nhất thiết liên tục (như $f(x) = x^2\sin\tfrac{1}{x}$ ở bài 02_01), nhưng nếu $f$ khả vi trên $[a, b]$ thì $f'$ vẫn mang tính chất giá trị trung gian — tức nhận mọi giá trị nằm giữa $f'(a)$ và $f'(b)$.
 {: start="9"}
 
 **Mức tổng hợp (phong cách Demidovich).**

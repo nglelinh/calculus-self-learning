@@ -23,7 +23,7 @@ excerpt: "Lượng từ với mọi và tồn tại, cách phủ định câu nh
 
 ## 1. Bài toán mở đầu: Đọc đúng bản thiết kế của một định nghĩa Giải tích
 
-Hãy nhìn vào định nghĩa "dãy số $(a_n)$ hội tụ về $L$" sẽ gặp ở Chương 7 (và người anh em $\varepsilon$–$\delta$ của nó ở Chương 1):
+Xét định nghĩa "dãy số $(a_n)$ hội tụ về $L$" ở Chương 7 (cùng dạng $\varepsilon$–$\delta$ tương ứng ở Chương 1):
 
 $$\forall\varepsilon>0\ \ \exists N\ \ \forall n\ge N:\quad \lvert a_n-L\rvert<\varepsilon .$$
 
@@ -129,9 +129,9 @@ Bất đẳng thức Bernoulli sẽ dùng ở Chương 7 để chứng minh $q^n
 
 ## 4. Bản chất toán học: Tại sao chứng minh $\varepsilon$–$\delta$ lại phải "nháp ngược, viết xuôi"?
 
-Một người mới học Giải tích thường thắc mắc: *"Tại sao trong sách giải lại bỗng dưng đặt $\delta = \varepsilon/3$ hay $\delta = \min(1, \varepsilon/5)$ như thể đoán trúng từ trên trời rơi xuống?"*
+Khi đọc lời giải chuẩn, người học thường thấy việc đặt $\delta = \varepsilon/3$ hay $\delta = \min(1, \varepsilon/5)$ xuất hiện ngay ở đầu chứng minh mà không rõ nguồn gốc.
 
-Bí mật nằm ở sự tách biệt giữa **quá trình tìm kiếm (nháp)** và **quá trình trình bày (bài viết)**:
+Lý do nằm ở sự tách biệt giữa **quá trình tìm kiếm (nháp)** và **quá trình trình bày (chứng minh chính thức)**:
 1. **Nháp (đi ngược từ đích):** Ta xuất phát từ bất đẳng thức đầu ra $\lvert f(x) - L\rvert < \varepsilon$ rồi biến đổi đại số để xem điều kiện nào trên $\lvert x - a\rvert$ là *đủ* để kéo theo nó. Từ đó ta tìm ra công thức cho $\delta$.
 2. **Bài viết (đi xuôi từ giả thiết):** Khi trình bày chứng minh logic, ta phải bắt đầu bằng "Cho $\varepsilon > 0$ bất kỳ. Đặt $\delta = \dots$", rồi giả sử $\lvert x - a\rvert < \delta$ và suy xuôi ra $\lvert f(x) - L\rvert < \varepsilon$.
 
@@ -146,7 +146,7 @@ Với số cụ thể: $\varepsilon=0{,}03$ cho $\delta=0{,}01$. Lấy $x=2{,}00
 </div>
 
 <div class="content-box insight-box textbook-block" markdown="1">
-**Nhận xét.** Người đọc chỉ thấy phần *bài viết đi xuôi*, nhưng người chứng minh luôn phải làm phần *nháp đi ngược* trước. Đừng bao giờ cố thuộc lòng công thức $\delta$ — hãy làm nháp từ bất đẳng thức $\lvert f(x) - L\rvert < \varepsilon$.
+**Nhận xét.** Người đọc chỉ thấy phần *chứng minh đi xuôi*, nhưng người chứng minh luôn phải làm phần *nháp đi ngược* trước. Không cần ghi nhớ máy móc công thức $\delta$; luôn thực hiện bước nháp từ bất đẳng thức $\lvert f(x) - L\rvert < \varepsilon$.
 </div>
 
 ## 5. Thí nghiệm số và khám phá
@@ -170,7 +170,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. Ở dòng 3 ($\varepsilon = 0{,}001$): nếu giữ $\delta = 0{,}01$, Đối thủ lấy $x = 2{,}005$ (thỏa $\lvert x-2\rvert = 0{,}005 < 0{,}01$) nhưng $\lvert 3x-6\rvert = 0{,}015 \ge 0{,}001$. Vì thế $\delta$ **phải** phụ thuộc vào $\varepsilon$.
-2. Vẫn đúng! Vì nếu $\lvert x-2\rvert < \varepsilon/6$ thì $\lvert 3x-6\rvert < \varepsilon/2 < \varepsilon$. Trong chứng minh $\varepsilon$–$\delta$, $\delta$ không cần là số lớn nhất có thể, chỉ cần đủ nhỏ là được.
+2. Vẫn đúng. Vì nếu $\lvert x-2\rvert < \varepsilon/6$ thì $\lvert 3x-6\rvert < \varepsilon/2 < \varepsilon$. Trong chứng minh $\varepsilon$–$\delta$, $\delta$ không cần là số lớn nhất có thể, chỉ cần đủ nhỏ là được.
 3. Nếu $\delta = 0$ thì điều kiện $0 < \lvert x-2\rvert < \delta$ trở thành rỗng, không kiểm soát được các điểm lân cận quanh $2$.
 4. Vì trong mệnh đề phủ định $\exists\varepsilon>0\ \forall N\ \exists n\ge N:\ \lvert a_n-1\rvert \ge \varepsilon$, lượng từ đầu tiên là $\exists\varepsilon$, nên chỉ cần tìm ra *một* giá trị $\varepsilon = 1$ phản ví dụ là đủ bác bỏ sự hội tụ.
 
@@ -191,8 +191,6 @@ Tư duy lượng từ, phản chứng và ước lượng $\varepsilon$–$\delt
 - **Đặc tả dung sai đầu vào – đầu ra (bài toán mở đầu):** Câu *"Với mọi sai số đầu ra cho phép $\varepsilon$, tồn tại dung sai đầu vào $\delta$..."* chính xác là định nghĩa tính liên tục của hàm truyền hệ thống. Nếu bộ khuếch đại tuyến tính có đầu ra $y=3x$ quanh điểm làm việc $x=2$, thì như Ví dụ 3 đã chỉ ra, dung sai đầu vào $\delta$ phải nhỏ hơn ít nhất $3$ lần so với sai số đầu ra cho phép $\varepsilon$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích – Chứng minh, So sánh – Phản biện, và Khám phá – Mở rộng.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -247,14 +245,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Dùng **phản đảo** khi mệnh đề cần chứng minh có dạng $P \Rightarrow Q$ rõ ràng và giả thiết phủ định $\neg Q$ cho công thức đại số trực tiếp để suy ra $\neg P$ (như $n$ lẻ $\implies n^2$ lẻ). Dùng **phản chứng** khi kết luận không ở dạng kéo theo tự nhiên (như $\sqrt{2}$ vô tỷ) hoặc cần huy động thêm một mâu thuẫn bất kỳ từ hệ quả của việc giả sử điều ngược lại.
-8. Sai vì lượng từ là $\forall\varepsilon>0\ \exists\delta>0\ \forall x$, tức $\delta$ chỉ được phép phụ thuộc vào $\varepsilon$ (và tâm $a=1$), **không được phụ thuộc vào biến $x$**! Ta phải chặn trên $\lvert x+1\rvert$ bằng một hằng số (như $3$ khi khống chế thêm $\lvert x-1\rvert < 1$).
+8. Sai vì lượng từ là $\forall\varepsilon>0\ \exists\delta>0\ \forall x$, tức $\delta$ chỉ được phép phụ thuộc vào $\varepsilon$ (và tâm $a=1$), **không được phụ thuộc vào biến $x$**. Ta phải chặn trên $\lvert x+1\rvert$ bằng một hằng số (như $3$ khi khống chế thêm $\lvert x-1\rvert < 1$).
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm — Nghịch lý chứng minh quy nạp bị thiếu bước cơ sở)* Xét mệnh đề sai hiển nhiên: *"Mọi số tự nhiên $n \ge 1$ đều bằng $n + 1$."* Một bạn viết bước quy nạp: *"Giả sử $P(n)$ đúng, tức $n = n+1$. Cộng $1$ vào hai vế được $n+1 = n+2$, tức $P(n+1)$ đúng!"* Bước quy nạp này hoàn toàn hợp lệ về mặt logic, vậy tại sao mệnh đề vẫn sai? Ngoài ra, hãy tìm hiểu thêm lỗi sai kinh điển trong bài toán *"Mọi con ngựa đều cùng màu"* (lỗi ở bước chuyển từ $n=1$ sang $n=2$).
+9. *(Đọc thêm — Nghịch lý chứng minh quy nạp bị thiếu bước cơ sở)* Xét mệnh đề sai hiển nhiên: *"Mọi số tự nhiên $n \ge 1$ đều bằng $n + 1$."* Một bạn viết bước quy nạp: *"Giả sử $P(n)$ đúng, tức $n = n+1$. Cộng $1$ vào hai vế được $n+1 = n+2$, tức $P(n+1)$ đúng."* Bước quy nạp này hoàn toàn hợp lệ về mặt logic, vậy tại sao mệnh đề vẫn sai? Ngoài ra, hãy tìm hiểu thêm lỗi sai kinh điển trong bài toán *"Mọi con ngựa đều cùng màu"* (lỗi ở bước chuyển từ $n=1$ sang $n=2$).
 {: start="9"}
 
 <details markdown="1">

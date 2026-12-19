@@ -23,19 +23,19 @@ excerpt: "Hàm vector và đường cong tham số trong mặt phẳng và khôn
 
 ## 1. Bài toán mở đầu: Tại sao đồ thị $y = f(x)$ không đủ?
 
-Trong các chương trước, hầu hết đường cong đều có dạng $y = f(x)$: mỗi $x$ chỉ có tối đa một $y$. Nhưng thế giới thực không chịu bó buộc như vậy! Hãy thử mô tả ba chuyển động quen thuộc sau bằng $y = f(x)$:
+Trong các chương trước, hầu hết đường cong đều có dạng $y = f(x)$: mỗi $x$ chỉ có tối đa một $y$. Nhưng nhiều đường cong trong hình học và vật lý không có dạng hàm một trị như vậy. Hãy xét ba trường hợp quen thuộc sau:
 1. **Đường tròn và elip:** ngay cả đường tròn đơn vị $x^2 + y^2 = 1$ cũng không phải đồ thị của một hàm số duy nhất.
 2. **Đường đi của một điểm trên vành bánh xe đang lăn (cycloid):** điểm đó vừa tiến tới vừa lên xuống, lặp lại theo từng vòng quay.
 3. **Đường xoắn lò xo hoặc quỹ đạo cánh tay robot trong không gian 3D:** đường cong uốn lượn tự do theo ba chiều $x, y, z$, thậm chí có thể tự cắt chính nó.
 
-Giải pháp tự nhiên nhất là tách từng tọa độ thành hàm theo một biến chung $t$ (thường đóng vai trò **thời gian**): $x = x(t), y = y(t), z = z(t)$. Khi đó mỗi tọa độ là một hàm một biến thông thường, và toàn bộ công cụ đạo hàm, tích phân của các chương 2–6 dùng được ngay!
+Cách tiếp cận chuẩn là tách từng tọa độ thành hàm theo một biến chung $t$ (thường đóng vai trò **thời gian**): $x = x(t), y = y(t), z = z(t)$. Khi đó mỗi tọa độ là một hàm một biến thông thường, và toàn bộ công cụ đạo hàm, tích phân của các chương 2–6 đều áp dụng được ngay.
 
 ## 2. Trực giác hình học: Quỹ đạo, tiếp tuyến và điều kiện trơn
 
 ![Đường cong tham số cycloid và vector vận tốc r'(t)]({{ site.baseurl }}/img/chapter09/09_03_parametric_cycloid.svg)
 *Đường cycloid $(t - \sin t, 1 - \cos t)$ cùng vector tiếp tuyến $\mathbf{r}'(t)$ chỉ hướng chuyển động tức thời.*
 
-Hãy hình dung một chất điểm chuyển động trong không gian; tại thời điểm $t$, vị trí của nó là đầu mút của vector vị trí $\mathbf{r}(t) = (x(t), y(t), z(t))$. Khi $t$ thay đổi trên một khoảng $I$, đầu mút ấy vạch ra một **đường cong tham số**.
+Xét một chất điểm chuyển động trong không gian; tại thời điểm $t$, vị trí của nó là đầu mút của vector vị trí $\mathbf{r}(t) = (x(t), y(t), z(t))$. Khi $t$ thay đổi trên một khoảng $I$, đầu mút ấy vạch ra một **đường cong tham số**.
 
 Để tìm hướng chuyển động tức thời tại $t$, ta xét dây cung $\mathbf{r}(t+h) - \mathbf{r}(t)$ nối vị trí lúc $t$ với vị trí lúc $t+h$. Chia cho khoảng thời gian $h$ được vận tốc trung bình; khi $h \to 0$, dây cung xoay dần về tiếp tuyến của đường cong và tỷ số tiến tới **vector tiếp tuyến** $\mathbf{r}'(t)$.
 
@@ -53,7 +53,7 @@ Một vài đường cong kinh điển: đường tròn $(\cos t, \sin t)$; elip
 
 $$\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{y'(t)}{x'(t)}.$$
 
-*Vì sao cần điều kiện $\mathbf{r}'(t) \ne \mathbf{0}$ trong định nghĩa "trơn"?* Bởi nếu vận tốc bằng $\mathbf{0}$ tại một thời điểm $t_0$, chất điểm dừng hẳn lại rồi có thể đổi hướng đột ngột (thậm chí quay ngược $180^\circ$), tạo ra một **góc nhọn** hoặc **điểm lùi** trên hình vẽ dù $x(t), y(t)$ đều khả vi vô hạn!
+*Vì sao cần điều kiện $\mathbf{r}'(t) \ne \mathbf{0}$ trong định nghĩa "trơn"?* Bởi nếu vận tốc bằng $\mathbf{0}$ tại một thời điểm $t_0$, chất điểm dừng lại rồi có thể đổi hướng đột ngột (thậm chí quay ngược $180^\circ$), tạo ra một **góc nhọn** hoặc **điểm lùi** trên hình vẽ dù $x(t), y(t)$ đều khả vi vô hạn.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.**
@@ -89,14 +89,14 @@ $$\lVert\mathbf{r}(t_i) - \mathbf{r}(t_{i-1})\rVert = \sqrt{\bigl(x(t_i)-x(t_{i-
 Áp dụng Định lý Giá trị Trung bình trên $[t_{i-1}, t_i]$ cho từng tọa độ: $x(t_i) - x(t_{i-1}) = x'(t_i^*)\Delta t_i$, tương tự với $y'(t_i^{**})\Delta t_i$ và $z'(t_i^{***})\Delta t_i$. Khi $\Delta t_i \to 0$, các điểm trung gian hội tụ về nhau và tổng độ dài đường gấp khúc tiến tới tổng Riemann của $\sqrt{x'(t)^2 + y'(t)^2 + z'(t)^2}$, tức $\int_a^b \lVert\mathbf{r}'(t)\rVert\,dt$. (Lưu ý công thức độ dài đồ thị $y = f(x)$ ở bài 06_02 chính là trường hợp riêng $\mathbf{r}(t) = (t, f(t), 0)$.)
 </div>
 
-**Tại sao cần điều kiện "đi qua đúng một lần"?** Tích phân $\int_a^b \lVert\mathbf{r}'(t)\rVert\,dt$ thực chất đo **tổng quãng đường chất điểm đã đi** (tích phân của tốc độ). Nếu chất điểm chạy vòng quanh đường tròn đơn vị $2$ lần ($t \in [0, 4\pi]$), tích phân cho $4\pi$ chứ không phải chu vi $2\pi$ của đường tròn!
+**Tại sao cần điều kiện "đi qua đúng một lần"?** Tích phân $\int_a^b \lVert\mathbf{r}'(t)\rVert\,dt$ thực chất đo **tổng quãng đường chất điểm đã đi** (tích phân của tốc độ). Nếu chất điểm chạy vòng quanh đường tròn đơn vị $2$ lần ($t \in [0, 4\pi]$), tích phân cho $4\pi$ chứ không phải chu vi $2\pi$ của đường tròn.
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 3 (Đường xoắn ốc).** Với $\mathbf{r}(t) = (\cos t, \sin t, t)$, ta có $\mathbf{r}'(t) = (-\sin t, \cos t, 1)$, nên tốc độ không đổi $\lVert\mathbf{r}'(t)\rVert = \sqrt{\sin^2 t + \cos^2 t + 1} = \sqrt{2}$. Độ dài một vòng ($0 \le t \le 2\pi$) là
 
 $$L = \int_0^{2\pi}\sqrt{2}\,dt = 2\pi\sqrt{2} \approx 8.886.$$
 
-*Trực giác:* nếu cắt dọc mặt trụ bán kính $1$ và trải phẳng ra, một vòng đường xoắn chính là đường chéo của hình chữ nhật có đáy là chu vi $2\pi$ và chiều cao $2\pi$, nên dài $\sqrt{(2\pi)^2 + (2\pi)^2} = 2\pi\sqrt{2}$!
+*Trực giác:* nếu cắt dọc mặt trụ bán kính $1$ và trải phẳng ra, một vòng đường xoắn chính là đường chéo của hình chữ nhật có đáy là chu vi $2\pi$ và chiều cao $2\pi$, nên có độ dài $\sqrt{(2\pi)^2 + (2\pi)^2} = 2\pi\sqrt{2}$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -104,7 +104,7 @@ $$L = \int_0^{2\pi}\sqrt{2}\,dt = 2\pi\sqrt{2} \approx 8.886.$$
 
 $$\lVert\mathbf{r}'(t)\rVert = \sqrt{(1-\cos t)^2 + \sin^2 t} = \sqrt{2 - 2\cos t} = \sqrt{4\sin^2\tfrac{t}{2}} = 2\left\lvert\sin\tfrac{t}{2}\right\rvert.$$
 
-Một vòm cycloid ($0 \le t \le 2\pi$, nơi $\sin\tfrac{t}{2} \ge 0$) có độ dài $\int_0^{2\pi} 2\sin\tfrac{t}{2}\,dt = \Bigl[-4\cos\tfrac{t}{2}\Bigr]_0^{2\pi} = 8$—gấp đúng $4$ lần đường kính bánh xe!
+Một vòm cycloid ($0 \le t \le 2\pi$, nơi $\sin\tfrac{t}{2} \ge 0$) có độ dài $\int_0^{2\pi} 2\sin\tfrac{t}{2}\,dt = \Bigl[-4\cos\tfrac{t}{2}\Bigr]_0^{2\pi} = 8$—gấp đúng $4$ lần đường kính bánh xe.
 </div>
 
 **Tham số hóa theo độ dài cung (chuẩn hóa tốc độ):** Một đường cong hình học có thể được vẽ với nhiều tốc độ khác nhau tùy cách chọn tham số $t$. Để tách riêng **hình dạng hình học** khỏi *tốc độ chạy*, ta đặt hàm độ dài cung tính từ $a$:
@@ -157,11 +157,9 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau:
 
 - **Thiết kế phông chữ và đồ họa vector:** Các phần mềm như Illustrator, Figma hay trình dựng phông chữ TrueType/OpenType dùng **đường cong Bézier bậc ba** nối hai đầu mút $\mathbf{P}_0, \mathbf{P}_3$ nhờ hai điểm điều khiển $\mathbf{P}_1, \mathbf{P}_2$:
   $$\mathbf{B}(t) = (1-t)^3\mathbf{P}_0 + 3(1-t)^2 t\,\mathbf{P}_1 + 3(1-t)t^2\mathbf{P}_2 + t^3\mathbf{P}_3, \qquad t \in [0, 1].$$
-  Lấy đạo hàm tại $t = 0$ và $t = 1$, ta được $\mathbf{B}'(0) = 3(\mathbf{P}_1 - \mathbf{P}_0)$ và $\mathbf{B}'(1) = 3(\mathbf{P}_3 - \mathbf{P}_2)$. Điều này giải thích trực tiếp thao tác quen thuộc khi vẽ vector: **"tay nắm"** $\mathbf{P}_1$ bạn kéo ra khỏi điểm neo $\mathbf{P}_0$ chính là vector chỉ hướng tiếp tuyến ban đầu, và kéo tay nắm càng dài thì đường cong càng "bám" theo hướng đó lâu hơn trước khi uốn về $\mathbf{P}_3$!
+  Lấy đạo hàm tại $t = 0$ và $t = 1$, ta được $\mathbf{B}'(0) = 3(\mathbf{P}_1 - \mathbf{P}_0)$ và $\mathbf{B}'(1) = 3(\mathbf{P}_3 - \mathbf{P}_2)$. Điều này giải thích trực tiếp thao tác khi vẽ vector: điểm điều khiển $\mathbf{P}_1$ kéo ra khỏi điểm neo $\mathbf{P}_0$ chính là vector chỉ hướng tiếp tuyến ban đầu, và kéo điểm điều khiển càng xa thì đường cong càng bám theo hướng đó lâu hơn trước khi uốn về $\mathbf{P}_3$.
 
 ## 6. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá, kèm phần bài tập bổ sung phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -215,7 +213,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Với $t \in [0, 2\pi]$, góc $2t$ chạy từ $0$ đến $4\pi$, tức là điểm $\mathbf{r}(t)$ quay đúng **hai vòng** quanh đường tròn! Định lý 1 yêu cầu đường cong chỉ được đi qua đúng một lần ($t \in [0, \pi]$).
+7. Với $t \in [0, 2\pi]$, góc $2t$ chạy từ $0$ đến $4\pi$, tức là điểm $\mathbf{r}(t)$ quay **hai vòng** quanh đường tròn. Định lý 1 yêu cầu đường cong chỉ được đi qua đúng một lần ($t \in [0, \pi]$).
 8. Vì $\lVert d\mathbf{r}/ds\rVert = 1$, các bước chia đều $\Delta s$ tạo ra các điểm cách đều nhau dọc theo chiều dài đường cong; ngược lại, nếu tốc độ $\lVert\mathbf{r}'(t)\rVert$ biến thiên mạnh, các điểm vẽ sẽ dồn cục ở chỗ chậm và thưa thớt (gãy khúc) ở chỗ nhanh.
 {: start="7"}
 
@@ -223,7 +221,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Hầu hết đường cong tham số quen thuộc (như đường elip $\mathbf{r}(t) = (a\cos t, b\sin t)$ với $a \ne b$) không thể tính được độ dài cung bằng hàm sơ cấp! Hãy tìm hiểu về **tích phân elliptic loại hai** $E(k) = \int_0^{\pi/2}\sqrt{1 - k^2\sin^2\theta}\,d\theta$ và thử áp dụng quy tắc Simpson (bài 04_05) với $n = 4$ để ước lượng chu vi elip có $a = 2, b = 1$.
+9. *(Đọc thêm)* Hầu hết đường cong tham số quen thuộc (như đường elip $\mathbf{r}(t) = (a\cos t, b\sin t)$ với $a \ne b$) không thể tính được độ dài cung bằng hàm sơ cấp. Hãy tìm hiểu về **tích phân elliptic loại hai** $E(k) = \int_0^{\pi/2}\sqrt{1 - k^2\sin^2\theta}\,d\theta$ và thử áp dụng quy tắc Simpson (bài 04_05) với $n = 4$ để ước lượng chu vi elip có $a = 2, b = 1$.
 {: start="9"}
 
 <details markdown="1">

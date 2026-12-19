@@ -23,7 +23,7 @@ excerpt: "Phương trình tham số của đường thẳng, phương trình t�
 
 ## 1. Bài toán mở đầu: Mô tả hình học tuyến tính trong không gian 3D
 
-Trong mặt phẳng $\mathbb{R}^2$, một phương trình bậc nhất $ax + by = c$ xác định một đường thẳng. Nhưng khi bước sang không gian $\mathbb{R}^3$, một phương trình bậc nhất $ax + by + cz = d$ không còn là đường thẳng nữa—nó xác định cả một **mặt phẳng** vô hạn!
+Trong mặt phẳng $\mathbb{R}^2$, một phương trình bậc nhất $ax + by = c$ xác định một đường thẳng. Nhưng khi bước sang không gian $\mathbb{R}^3$, một phương trình bậc nhất $ax + by + cz = d$ không còn là đường thẳng—nó xác định một **mặt phẳng** vô hạn.
 
 Hãy xét tình huống trong **đồ họa máy tính (ray tracing)**: một camera đặt tại gốc tọa độ $O(0,0,0)$ phát ra tia sáng đi theo hướng $\mathbf{d} = (1, 2, 3)$ hướng tới một tam giác tường phẳng có ba đỉnh $A(1,0,0)$, $B(0,2,0)$, $C(0,0,3)$. Để dựng hình ảnh, máy tính cần trả lời ba câu hỏi:
 1. Làm sao biểu diễn tia sáng (đường thẳng) và bức tường (mặt phẳng) bằng đại số?
@@ -37,7 +37,7 @@ Hãy xét tình huống trong **đồ họa máy tính (ray tracing)**: một ca
 ![Mặt phẳng xác định bởi điểm P0 và vector pháp tuyến n]({{ site.baseurl }}/img/chapter09/09_02_lines_planes.svg)
 *Mặt phẳng đi qua $P_0$ nhận vector pháp tuyến $\mathbf{n}$ gồm mọi điểm $P$ sao cho $\mathbf{n}\cdot(P - P_0) = 0$.*
 
-**Đường thẳng ($1$ bậc tự do):** Một đường thẳng hoàn toàn được xác định nếu biết *nơi xuất phát* $P_0$ và *hướng đi* $\mathbf{d} \ne \mathbf{0}$. Hãy hình dung một hạt xuất phát tại $P_0$ ở thời điểm $t = 0$ và chuyển động thẳng đều với vận tốc $\mathbf{d}$: tại thời điểm $t$, vị trí của hạt là $\mathbf{r}_0 + t\mathbf{d}$.
+**Đường thẳng ($1$ bậc tự do):** Một đường thẳng hoàn toàn được xác định nếu biết *điểm đi qua* $P_0$ và *hướng* $\mathbf{d} \ne \mathbf{0}$. Xét một chất điểm xuất phát tại $P_0$ ở thời điểm $t = 0$ và chuyển động thẳng đều với vận tốc $\mathbf{d}$: tại thời điểm $t$, vị trí của chất điểm là $\mathbf{r}_0 + t\mathbf{d}$.
 
 **Mặt phẳng ($2$ bậc tự do):** Ta có thể mô tả mặt phẳng bằng $P_0$ và *hai* vector chỉ phương không cùng phương nằm trên nó. Tuy nhiên, có một cách gọn hơn nhiều: thay vì chỉ ra hai hướng nằm *trong* mặt phẳng, ta chỉ ra **một hướng duy nhất vuông góc** với mặt phẳng đó—gọi là **vector pháp tuyến** $\mathbf{n} \ne \mathbf{0}$. Một điểm $P$ nằm trên mặt phẳng khi và chỉ khi mũi tên nối từ $P_0$ đến $P$ vuông góc với $\mathbf{n}$.
 
@@ -84,7 +84,7 @@ $$6t + 6t + 6t = 6 \implies 18t = 6 \implies t = \frac{1}{3}.$$
 Giao điểm là $\left(\tfrac{1}{3}, \tfrac{2}{3}, 1\right)$. Ngoài ra, góc giữa mặt phẳng $6x + 3y + 2z = 6$ (pháp tuyến $\mathbf{n}_1 = (6,3,2)$) và mặt phẳng $z = 0$ (pháp tuyến $\mathbf{n}_2 = \mathbf{k} = (0,0,1)$) thỏa mãn $\cos\varphi = \dfrac{2}{7} \implies \varphi \approx 73.4^\circ$.
 </div>
 
-Bây giờ, tại sao công thức khoảng cách từ điểm đến mặt phẳng và khoảng cách giữa hai đường thẳng chéo nhau lại có dạng trị tuyệt đối chia cho độ dài pháp tuyến? Câu trả lời nằm ở **hình chiếu vuông góc** (bài 09_01).
+Công thức khoảng cách từ điểm đến mặt phẳng và khoảng cách giữa hai đường thẳng chéo nhau đều có dạng trị tuyệt đối chia cho độ dài vector pháp tuyến vì bản chất của chúng là **hình chiếu vuông góc** (bài 09_01).
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Công thức khoảng cách).**
@@ -98,7 +98,7 @@ Bây giờ, tại sao công thức khoảng cách từ điểm đến mặt ph�
 **Chứng minh.**
 1. Lấy một điểm $P_0$ bất kỳ trên mặt phẳng (vector vị trí $\mathbf{r}_0$, nên $\mathbf{n}\cdot\mathbf{r}_0 = d$). Khoảng cách ngắn nhất từ $Q$ (vector vị trí $\mathbf{q}$) đến mặt phẳng chính là độ dài hình chiếu vuông góc của $\overrightarrow{P_0Q} = \mathbf{q} - \mathbf{r}_0$ lên vector pháp tuyến $\mathbf{n} = (a,b,c)$:
    $$\operatorname{dist}(Q, \text{mp}) = \frac{\lvert\mathbf{n}\cdot(\mathbf{q} - \mathbf{r}_0)\rvert}{\lVert\mathbf{n}\rVert} = \frac{\lvert\mathbf{n}\cdot\mathbf{q} - \mathbf{n}\cdot\mathbf{r}_0\rvert}{\lVert\mathbf{n}\rVert} = \frac{\lvert ax_1 + by_1 + cz_1 - d\rvert}{\sqrt{a^2 + b^2 + c^2}}.$$
-2. Hai đường thẳng $L_1, L_2$ nằm trên hai mặt phẳng song song có cùng vector pháp tuyến chung $\mathbf{n} = \mathbf{u}\times\mathbf{v}$ (vuông góc với cả hai hướng $\mathbf{u}$ và $\mathbf{v}$). Lấy đoạn nối $\mathbf{b} - \mathbf{a}$ từ điểm $A \in L_1$ đến điểm $B \in L_2$ rồi chiếu lên phương pháp tuyến $\mathbf{n}$: độ dài hình chiếu chính là khoảng cách giữa hai mặt phẳng song song đó, tức công thức (2). (Lưu ý tử số là thể tích hình hộp và mẫu số là diện tích đáy!) Khi $L_1$ và $L_2$ cắt nhau, $\mathbf{b}-\mathbf{a}, \mathbf{u}, \mathbf{v}$ đồng phẳng nên khoảng cách bằng $0$.
+2. Hai đường thẳng $L_1, L_2$ nằm trên hai mặt phẳng song song có cùng vector pháp tuyến chung $\mathbf{n} = \mathbf{u}\times\mathbf{v}$ (vuông góc với cả hai hướng $\mathbf{u}$ và $\mathbf{v}$). Lấy đoạn nối $\mathbf{b} - \mathbf{a}$ từ điểm $A \in L_1$ đến điểm $B \in L_2$ rồi chiếu lên phương pháp tuyến $\mathbf{n}$: độ dài hình chiếu chính là khoảng cách giữa hai mặt phẳng song song đó, tức công thức (2). (Lưu ý tử số là thể tích hình hộp và mẫu số là diện tích đáy.) Khi $L_1$ và $L_2$ cắt nhau, $\mathbf{b}-\mathbf{a}, \mathbf{u}, \mathbf{v}$ đồng phẳng nên khoảng cách bằng $0$.
 </div>
 
 <div class="textbook-example" markdown="1">
@@ -135,7 +135,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau:
 1. $\mathbf{d}\cdot\mathbf{n}$ là hệ số của $t$. Khi $\mathbf{d}\cdot\mathbf{n} \ne 0$, đường thẳng không vuông góc với pháp tuyến nên chắc chắn cắt mặt phẳng tại đúng một điểm.
 2. Khi $\mathbf{d}\cdot\mathbf{n} = 0$, ta kiểm tra xem điểm xuất phát $M_0$ có nằm trên $(P)$ không (tức $6x_0 + 3y_0 + 2z_0 = 6$ hay không): ở TH 2 thì $0 \ne 6$ (song song), còn TH 3 thì $6 = 6$ (nằm trong $(P)$).
 3. Lấy bất kỳ điểm nào trên $L$, chẳng hạn $M_0(0,0,0)$: khoảng cách là $\dfrac{\lvert 0 - 6\rvert}{7} = \dfrac{6}{7}$.
-4. Đường thẳng vuông góc với $(P)$ khi chỉ phương $\mathbf{d}$ cùng phương với pháp tuyến $\mathbf{n}$, chẳng hạn $\mathbf{d} = (6,3,2)$ (ứng với $c = \tfrac{2}{3}$ nếu viết dạng $(1, 2, c)$ thì không cùng phương với $(6,3,2)$, vì $1:2 \ne 6:3$!).
+4. Đường thẳng vuông góc với $(P)$ khi chỉ phương $\mathbf{d}$ cùng phương với pháp tuyến $\mathbf{n}$, chẳng hạn $\mathbf{d} = (6,3,2)$ (ứng với $c = \tfrac{2}{3}$ nếu viết dạng $(1, 2, c)$ thì không cùng phương với $(6,3,2)$, vì $1:2 \ne 6:3$).
 
 </details>
 </div>
@@ -154,8 +154,6 @@ Từ hình học tuyến tính của đường thẳng và mặt phẳng, hai l�
 - Với quy ước chuẩn hóa $\lvert\mathbf{w}\cdot\mathbf{x}_i + b\rvert = 1$ tại các điểm gần siêu phẳng nhất (gọi là các *vector hỗ trợ*), bề rộng của hành lang an toàn (**lề** – margin) giữa hai lớp dữ liệu đúng bằng $\dfrac{2}{\lVert\mathbf{w}\rVert}$. Thuật toán **SVM** tìm siêu phẳng tốt nhất bằng cách cực đại hóa lề, tức cực tiểu hóa $\lVert\mathbf{w}\rVert$.
 
 ## 6. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá, kèm phần bài tập bổ sung phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -210,7 +208,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <summary>Gợi ý Tầng 4</summary>
 
 7. Mỗi phương trình tuyến tính độc lập làm giảm $1$ bậc tự do: trong $\mathbb{R}^3$, $1$ phương trình $ax+by+cz=d$ cắt còn $3 - 1 = 2$ bậc tự do (mặt phẳng); để còn $1$ bậc tự do (đường thẳng), cần giao của *hai* mặt phẳng độc lập. Phương trình tham số mô tả trực tiếp $1$ bậc tự do thông qua đúng $1$ tham số $t$.
-8. Khi $\mathbf{u}\times\mathbf{v} = \mathbf{0}$, hai đường thẳng **song song** (hoặc trùng nhau), không phải chéo nhau! Khi đó chỉ cần lấy một điểm $A \in L_1$ và tính khoảng cách từ $A$ đến $L_2$: $d = \dfrac{\lVert(\mathbf{b}-\mathbf{a})\times\mathbf{v}\rVert}{\lVert\mathbf{v}\rVert}$.
+8. Khi $\mathbf{u}\times\mathbf{v} = \mathbf{0}$, hai đường thẳng **song song** (hoặc trùng nhau), không phải chéo nhau. Khi đó chỉ cần lấy một điểm $A \in L_1$ và tính khoảng cách từ $A$ đến $L_2$: $d = \dfrac{\lVert(\mathbf{b}-\mathbf{a})\times\mathbf{v}\rVert}{\lVert\mathbf{v}\rVert}$.
 {: start="7"}
 
 </details>
@@ -223,7 +221,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Các hệ số $\alpha, \beta, \gamma$ chính là tỷ số diện tích các tam giác con $\frac{S_{PBC}}{S_{ABC}}$, $\frac{S_{APC}}{S_{ABC}}$, $\frac{S_{ABP}}{S_{ABC}}$, có thể tính trực tiếp bằng tích có hướng! Phương pháp **Möller–Trumbore** nổi tiếng trong đồ họa tính trực tiếp $(t, \beta, \gamma)$ chỉ bằng tích vô hướng và tích có hướng mà không cần dựng phương trình mặt phẳng riêng.
+9. Các hệ số $\alpha, \beta, \gamma$ chính là tỷ số diện tích các tam giác con $\frac{S_{PBC}}{S_{ABC}}$, $\frac{S_{APC}}{S_{ABC}}$, $\frac{S_{ABP}}{S_{ABC}}$, có thể tính trực tiếp bằng tích có hướng. Phương pháp **Möller–Trumbore** thông dụng trong đồ họa tính trực tiếp $(t, \beta, \gamma)$ chỉ bằng tích vô hướng và tích có hướng mà không cần dựng phương trình mặt phẳng riêng.
 {: start="9"}
 
 </details>

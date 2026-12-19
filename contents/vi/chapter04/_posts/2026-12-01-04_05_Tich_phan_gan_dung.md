@@ -23,7 +23,7 @@ excerpt: "Từ bài toán đo vận tốc rời rạc đến trực giác xấp 
 
 ## 1. Bài toán mở đầu: Tại sao cần tích phân gần đúng?
 
-Hãy bắt đầu bằng một tình huống thực tế. Một chiếc ô tô chuyển động trên đường thẳng, cảm biến ghi lại vận tốc mỗi giây trong $5$ giây đầu tiên:
+Xét một tình huống thực tế. Một chiếc ô tô chuyển động trên đường thẳng, cảm biến ghi lại vận tốc mỗi giây trong $5$ giây đầu tiên:
 
 | Thời gian $t$ (s) | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |
 |---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Hãy bắt đầu bằng một tình huống thực tế. Một chiếc ô tô c
 
 **Câu hỏi:** Ta chỉ biết vận tốc tại $6$ thời điểm rời rạc, hoàn toàn không biết công thức giải tích của $v(t)$ tại mọi thời điểm. Làm sao tính được quãng đường ô tô đã đi trong $5$ giây đó?
 
-Chiến lược tự nhiên nhất là:
+Phương pháp thực hiện gồm ba bước:
 1. Chia khoảng thời gian $[0, 5]$ thành những khoảng nhỏ.
 2. Xấp xỉ vận tốc trên mỗi khoảng bằng một hình đơn giản (hằng số hoặc đường thẳng).
 3. Cộng các quãng đường nhỏ lại.
@@ -43,14 +43,14 @@ Trong thực hành khoa học và kỹ thuật, điều này xảy ra rất thư
 - **Không có nguyên hàm sơ cấp:** chẳng hạn $\int_0^1 e^{-x^2}\,dx$ (xuất hiện trong phân phối chuẩn của xác suất – thống kê) không thể viết dưới dạng hàm sơ cấp (bài 04_04).
 - **Nguyên hàm quá cồng kềnh:** việc tìm công thức giải tích tốn kém hoặc khó đánh giá hơn nhiều so với tính xấp xỉ số.
 
-Đó chính là lý do tồn tại của các **phương pháp cầu phương (numerical integration)**.
+Đó là lý do dẫn đến các **phương pháp cầu phương (numerical integration)**.
 
 ## 2. Trực giác hình học: Xấp xỉ diện tích dưới đường cong
 
 ![Quy tắc hình thang và quy tắc Simpson]({{ site.baseurl }}/img/chapter04/04_05_trapezoid_simpson.svg)
 *Xấp xỉ tích phân bằng dây cung tuyến tính (quy tắc hình thang) so với cung parabol bậc hai (quy tắc Simpson).*
 
-Thay vì học rời rạc ba công thức, hãy đặt một câu hỏi chung: **Làm thế nào tính diện tích dưới đồ thị $y = f(x)$ trên $[a, b]$ khi không biết nguyên hàm?**
+Thay vì xét rời rạc từng công thức, ta đặt bài toán chung: **Làm thế nào tính diện tích dưới đồ thị $y = f(x)$ trên $[a, b]$ khi không biết nguyên hàm?**
 
 Chia $[a, b]$ thành $n$ đoạn bằng nhau có độ dài $h = \dfrac{b-a}{n}$, với các điểm chia $x_i = a + ih$ và giá trị $y_i = f(x_i)$ ($i = 0, 1, \dots, n$). Ta đi qua bốn ý tưởng cải tiến dần:
 
@@ -185,7 +185,7 @@ Các bài toán thực tế chia làm hai nhóm rõ rệt tùy vào việc ta bi
 
 ### Nhóm A – Tích phân từ dữ liệu rời rạc
 
-Khi chỉ có bảng số liệu đo đạc—đặc biệt khi các điểm đo có **bước chia không đều**—quy tắc hình thang áp dụng trên từng đoạn $[x_{i-1}, x_i]$ là lựa chọn tự nhiên và tổng quát nhất:
+Khi chỉ có bảng số liệu đo đạc—đặc biệt khi các điểm đo có **bước chia không đều**—quy tắc hình thang áp dụng trên từng đoạn $[x_{i-1}, x_i]$ là lựa chọn phù hợp và tổng quát nhất:
 
 $$\int_{x_0}^{x_n} f(x)\,dx \approx \sum_{i=1}^n (x_i - x_{i-1})\frac{y_{i-1} + y_i}{2}.$$
 
@@ -209,8 +209,6 @@ Khi biết công thức hàm trơn $f(x)$ nhưng không có nguyên hàm sơ c�
 - **Khoa học & Kỹ thuật:** Tính độ dài cung đường cong, năng lượng, hay thông lượng qua mặt cong khi hàm dưới dấu tích phân chứa căn thức hoặc hàm đặc biệt không lấy được nguyên hàm sơ cấp.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -276,7 +274,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-10. *(Đọc thêm)* Tìm hiểu quy tắc cầu phương **Gauss–Legendre** (chỉ dùng $2$ điểm $x = \pm 1/\sqrt{3}$ trên $[-1, 1]$ đã tính đúng mọi đa thức bậc $\le 3$!). Tại sao việc chọn *vị trí nút lấy mẫu tự do* lại giúp đạt độ chính xác cao hơn với ít điểm hơn so với các nút cách đều? Ngoài ra, hãy tìm hiểu thêm về **tích phân Romberg** (khử sai số lặp từ $T_n, T_{2n}, T_{4n}, \dots$) và **cầu phương thích nghi (adaptive quadrature)**.
+10. *(Đọc thêm)* Tìm hiểu quy tắc cầu phương **Gauss–Legendre** (chỉ dùng $2$ điểm $x = \pm 1/\sqrt{3}$ trên $[-1, 1]$ đã tính đúng mọi đa thức bậc $\le 3$). Tại sao việc chọn *vị trí nút lấy mẫu tự do* lại giúp đạt độ chính xác cao hơn với ít điểm hơn so với các nút cách đều? Ngoài ra, tìm hiểu thêm về **tích phân Romberg** (khử sai số lặp từ $T_n, T_{2n}, T_{4n}, \dots$) và **cầu phương thích nghi (adaptive quadrature)**.
 {: start="10"}
 
 ## Bài tập tổng hợp Demidovich (Chương 4)

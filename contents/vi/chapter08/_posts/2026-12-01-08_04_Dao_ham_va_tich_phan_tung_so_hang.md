@@ -23,13 +23,13 @@ excerpt: "Đạo hàm và tích phân chuỗi lũy thừa từng số hạng bê
 
 ## 1. Bài toán mở đầu: Làm sao tính $\int_0^1 e^{-x^2}\,dx$ và số $\pi$?
 
-Trong xác suất – thống kê, mật độ phân phối chuẩn chứa hàm $e^{-x^2}$, và trong xử lý tín hiệu xuất hiện hàm $\dfrac{\sin x}{x}$. Ở bài 04_04, ta đã biết một sự thật phũ phàng: **cả hai hàm này đều không có nguyên hàm sơ cấp!**
+Trong xác suất – thống kê, mật độ phân phối chuẩn chứa hàm $e^{-x^2}$, và trong xử lý tín hiệu xuất hiện hàm $\dfrac{\sin x}{x}$. Ở bài 04_04, ta đã biết một kết quả quan trọng: **cả hai hàm này đều không có nguyên hàm sơ cấp.**
 
-Điều đó có nghĩa là công thức Newton–Leibniz truyền thống bó tay hoàn toàn. Tuy nhiên, nếu viết $e^{-x^2}$ thành chuỗi lũy thừa:
+Điều đó có nghĩa là công thức Newton–Leibniz truyền thống không áp dụng trực tiếp được. Tuy nhiên, nếu viết $e^{-x^2}$ thành chuỗi lũy thừa:
 
 $$e^{-x^2} = 1 - x^2 + \frac{x^4}{2!} - \frac{x^6}{3!} + \cdots$$
 
-thì từng số hạng chỉ là lũy thừa $x^{2n}$—thứ mà ta lấy tích phân dễ như trở bàn tay!
+thì từng số hạng chỉ là lũy thừa $x^{2n}$, vốn rất dễ lấy tích phân.
 
 **Câu hỏi:**
 1. Với tổng *hữu hạn*, tích phân của tổng bằng tổng các tích phân. Nhưng với tổng *vô hạn*, liệu ta có được phép đẩy dấu $\int$ và $\frac{d}{dx}$ vào bên trong dấu $\sum_{n=0}^\infty$ không?
@@ -44,7 +44,7 @@ Với một đa thức $P(x) = \sum_{n=0}^N c_n (x-a)^n$, ta mặc nhiên:
 - Lấy đạo hàm từng số hạng: $P'(x) = \sum_{n=1}^N n c_n (x-a)^{n-1}$.
 - Lấy tích phân từng số hạng: $\int_a^x P(t)\,dt = \sum_{n=0}^N \frac{c_n}{n+1}(x-a)^{n+1}$.
 
-Khi $N = \infty$, điều nguy hiểm có thể xảy ra nếu các tổng riêng hội tụ không đủ "đồng đều" (ta sẽ thấy ví dụ phản bác ở bài 08_05). Nhưng **bên trong khoảng hội tụ mở $(a-R, a+R)$**, chuỗi lũy thừa hội tụ cực kỳ trơn tru và đều đặn: hệ số $n$ (khi đạo hàm) hay $\frac{1}{n+1}$ (khi tích phân) chỉ thay đổi theo lũy thừa bậc $1$ của $n$, quá yếu so với tốc độ co giãn theo cấp số nhân $q^n$ của $(x-a)^n$.
+Khi $N = \infty$, điều nguy hiểm có thể xảy ra nếu các tổng riêng hội tụ không đủ "đồng đều" (ta sẽ thấy ví dụ phản bác ở bài 08_05). Nhưng **bên trong khoảng hội tụ mở $(a-R, a+R)$**, chuỗi lũy thừa hội tụ rất đều đặn: hệ số $n$ (khi đạo hàm) hay $\frac{1}{n+1}$ (khi tích phân) chỉ thay đổi theo lũy thừa bậc $1$ của $n$, quá yếu so với tốc độ co giãn theo cấp số nhân $q^n$ của $(x-a)^n$.
 
 ### Video ngắn: Đạo hàm và tích phân từng số hạng
 
@@ -73,9 +73,9 @@ Chuỗi $\sum n q^{n-1}$ hội tụ theo tiêu chuẩn tỷ số, nên chuỗi �
 *2. Hợp lệ của việc đổi chỗ giới hạn và tổng:* Chuỗi lũy thừa hội tụ đều trên mọi đoạn đóng $[a-r, a+r] \subset (a-R, a+R)$ (bài 08_05), cho phép tích phân từng số hạng. Phần đạo hàm suy ra bằng cách áp dụng định lý cơ bản của giải tích cho chuỗi đạo hàm.
 </div>
 
-**Hệ quả sâu sắc (Tính duy nhất của khai triển):** Áp dụng liên tiếp Định lý 1, ta thấy $f$ khả vi vô hạn lần trên $(a-R, a+R)$ và $f^{(n)}(a) = n!\,c_n$, tức $c_n = \dfrac{f^{(n)}(a)}{n!}$. Điều này chứng tỏ **mọi chuỗi lũy thừa đều là chuỗi Taylor của chính tổng của nó**, và **khai triển là duy nhất**: dù bạn tìm chuỗi bằng phép chia, đổi biến, đạo hàm hay tích phân, các hệ số thu được luôn giống hệt nhau!
+**Hệ quả sâu sắc (Tính duy nhất của khai triển):** Áp dụng liên tiếp Định lý 1, ta thấy $f$ khả vi vô hạn lần trên $(a-R, a+R)$ và $f^{(n)}(a) = n!\,c_n$, tức $c_n = \dfrac{f^{(n)}(a)}{n!}$. Điều này chứng tỏ **mọi chuỗi lũy thừa đều là chuỗi Taylor của chính tổng của nó**, và **khai triển là duy nhất**: dù tìm chuỗi bằng phép chia, đổi biến, đạo hàm hay tích phân, các hệ số thu được luôn giống hệt nhau.
 
-*Lưu ý về hai đầu mút:* Bán kính hội tụ $R$ không đổi, nhưng hành vi tại hai đầu mút $x = a \pm R$ **có thể thay đổi**! Tích phân làm hệ số nhỏ đi (chia cho $n+1$) nên thường làm chuỗi dễ hội tụ hơn ở biên; ngược lại, đạo hàm nhân thêm $n$ nên dễ làm biên bị phân kỳ.
+*Lưu ý về hai đầu mút:* Bán kính hội tụ $R$ không đổi, nhưng hành vi tại hai đầu mút $x = a \pm R$ **có thể thay đổi**. Tích phân làm hệ số nhỏ đi (chia cho $n+1$) nên thường làm chuỗi dễ hội tụ hơn ở biên; ngược lại, đạo hàm nhân thêm $n$ nên dễ làm biên bị phân kỳ.
 
 ## 4. Khai triển mới và tính tích phân từ chuỗi hình học
 
@@ -167,8 +167,6 @@ suy ra trực tiếp từ công thức đạo hàm chuỗi hình học $\sum_{n=
 
 ## 7. Bài tập và mở rộng
 
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá, kèm phần bài tập bổ sung theo phong cách Demidovich.
-
 **Tầng 1 – Tính toán (Computational).**
 
 1. Từ $\tfrac{1}{1-x} = \sum x^n$, khai triển $\tfrac{1}{(1-x)^2}$ và $\tfrac{1}{(1-x)^3}$.
@@ -221,15 +219,15 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Tại $x = 1$, chuỗi Maclaurin chỉ cần $6$ số hạng (rất nhanh, không cần chia lưới). Nhưng nếu cận trên là $x = 10$, các số hạng đầu của chuỗi $10^{2n}/n!$ phình to khổng lồ gây mất chính xác số học (bài 08_06); khi đó quy tắc Simpson hoặc cầu phương thích nghi ổn định hơn hẳn!
-8. **Sai!** Định lý 1 chỉ bảo toàn **bán kính hội tụ** ($R = 1$) trên khoảng mở $(-1, 1)$, không bảo toàn tính hội tụ ở hai đầu mút. Chuỗi đạo hàm $\sum \frac{x^{n-1}}{n}$ phân kỳ tại $x = 1$ (chuỗi điều hòa) và chỉ còn hội tụ tại $x = -1$.
+7. Tại $x = 1$, chuỗi Maclaurin chỉ cần $6$ số hạng (rất nhanh, không cần chia lưới). Nhưng nếu cận trên là $x = 10$, các số hạng đầu của chuỗi $10^{2n}/n!$ tăng rất lớn gây mất chính xác số học (bài 08_06); khi đó quy tắc Simpson hoặc cầu phương thích nghi ổn định hơn hẳn.
+8. **Sai.** Định lý 1 chỉ bảo toàn **bán kính hội tụ** ($R = 1$) trên khoảng mở $(-1, 1)$, không bảo toàn tính hội tụ ở hai đầu mút. Chuỗi đạo hàm $\sum \frac{x^{n-1}}{n}$ phân kỳ tại $x = 1$ (chuỗi điều hòa) và chỉ còn hội tụ tại $x = -1$.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Trong Vật lý và Kỹ thuật, nhiều phương trình vi phân như phương trình Bessel $x^2 y'' + x y' + (x^2 - \nu^2)y = 0$ không giải được bằng hàm sơ cấp. Hãy tìm hiểu **phương pháp chuỗi lũy thừa (phương pháp Frobenius)**: giả sử nghiệm có dạng $y = \sum c_n x^n$, lấy đạo hàm từng số hạng rồi đồng nhất hệ số để tìm nghiệm $J_0(x)$ (xuất hiện ở bài 15 bên dưới!).
+9. *(Đọc thêm)* Trong Vật lý và Kỹ thuật, nhiều phương trình vi phân như phương trình Bessel $x^2 y'' + x y' + (x^2 - \nu^2)y = 0$ không giải được bằng hàm sơ cấp. Hãy tìm hiểu **phương pháp chuỗi lũy thừa (phương pháp Frobenius)**: giả sử nghiệm có dạng $y = \sum c_n x^n$, lấy đạo hàm từng số hạng rồi đồng nhất hệ số để tìm nghiệm $J_0(x)$ (xuất hiện ở bài 15 bên dưới).
 {: start="9"}
 
 **Bổ sung (phong cách Demidovich).**

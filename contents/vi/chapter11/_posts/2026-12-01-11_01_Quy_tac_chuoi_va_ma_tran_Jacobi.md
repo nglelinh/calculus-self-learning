@@ -24,7 +24,7 @@ excerpt: "Đạo hàm của hàm hợp nhiều biến, chứng minh quy tắc ch
 ## 1. Bài toán mở đầu: Tác động gián tiếp qua nhiều mắt xích
 
 Trong thực tế, các đại lượng hiếm khi phụ thuộc trực tiếp vào một biến gốc duy nhất:
-- Nhiệt độ trên đồng bằng phụ thuộc vị trí $(x, y)$, mà một thiết bị bay không người lái lại bay theo quỹ đạo $(x(t), y(t))$ theo thời gian $t$. Cảm biến trên thiết bị đo được nhiệt độ thay đổi nhanh cỡ nào theo $t$?
+- Nhiệt độ trên đồng bằng phụ thuộc vị trí $(x, y)$, trong khi một thiết bị bay không người lái di chuyển theo quỹ đạo $(x(t), y(t))$ theo thời gian $t$. Cảm biến trên thiết bị đo được nhiệt độ biến thiên với tốc độ nào theo $t$?
 - Sản lượng kinh tế $Q(K, L)$ phụ thuộc vốn $K$ và lao động $L$, nhưng cả $K(t)$ và $L(t)$ đều biến động theo từng năm.
 
 **Câu hỏi:** Khi biến gốc $t$ nhích một lượng nhỏ $\Delta t$, sự thay đổi đó lan truyền qua nhiều nhánh trung gian $(x, y)$ để làm $z = f(x, y)$ biến đổi ra sao? Và nếu có nhiều biến đầu vào lẫn nhiều biến đầu ra ($\mathbb{R}^n \to \mathbb{R}^p \to \mathbb{R}^m$), cấu trúc toán học nào gom gọn toàn bộ quy tắc chuỗi thành một phép tính duy nhất?
@@ -184,7 +184,7 @@ Nếu vốn tăng $5\%/\text{năm}$, lao động tăng $1\%/\text{năm}$ và $A$
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Vì $G(F(x,y))=(x,y)$, lấy Jacobi hai vế được $J_G(F(a))\,J_F(a)=I_2 \implies J_G=(J_F)^{-1}$. Nếu $\det J_F = 0$, ánh xạ làm sập diện tích xuống $0$ (mất thông tin theo một phương), nên không thể đảo ngược cục bộ.
+7. Vì $G(F(x,y))=(x,y)$, lấy Jacobi hai vế được $J_G(F(a))\,J_F(a)=I_2 \implies J_G=(J_F)^{-1}$. Nếu $\det J_F = 0$, ánh xạ làm suy biến diện tích về $0$ (mất thông tin theo một phương), nên không thể đảo ngược cục bộ.
 {: start="7"}
 
 </details>

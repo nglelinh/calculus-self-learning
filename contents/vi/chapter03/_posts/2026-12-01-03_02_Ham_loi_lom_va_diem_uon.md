@@ -35,7 +35,7 @@ Kinh tế học giải thích hiện tượng này bằng **hàm độ thỏa d�
 |---|---|---|---|
 | Độ thỏa dụng $u(w) = \ln w$ | $3{,}912$ | $4{,}605$ | $5{,}011$ |
 
-Nhìn vào bảng: từ $100$ triệu lên $150$ triệu, độ thỏa dụng chỉ tăng thêm $0{,}406$; nhưng từ $100$ triệu tụt xuống $50$ triệu, độ thỏa dụng mất đi tới $0{,}693$. Mất $50$ triệu *đau hơn* được $50$ triệu *sướng*!
+Nhìn vào bảng: từ $100$ triệu lên $150$ triệu, độ thỏa dụng chỉ tăng thêm $0{,}406$; nhưng từ $100$ triệu tụt xuống $50$ triệu, độ thỏa dụng mất đi tới $0{,}693$. Khoản mất $50$ triệu gây sụt giảm độ thỏa dụng lớn hơn mức tăng do khoản nhận thêm $50$ triệu mang lại.
 
 Cả $y = w$ và $u(w) = \ln w$ đều là hàm tăng ($u' > 0$). Điều làm nên sự khác biệt nằm ở **độ cong** của đồ thị — thứ được đo bằng đạo hàm cấp hai $f''$.
 
@@ -44,7 +44,7 @@ Cả $y = w$ và $u(w) = \ln w$ đều là hàm tăng ($u' > 0$). Điều làm n
 ![Hàm lồi, dây cung và điểm uốn]({{ site.baseurl }}/img/chapter03/03_02_convexity_jensen.svg)
 *Hàm lồi ($f'' > 0$) luôn nằm dưới dây cung nối hai điểm trên đồ thị (bất đẳng thức Jensen) và đổi chiều uốn tại $f'' = 0$.*
 
-Hãy quan sát hai cách cong của một đồ thị trên khoảng $I$:
+Xét hai dạng độ cong của một đồ thị trên khoảng $I$:
 
 1. **Tốc độ thay đổi của độ dốc:** Với $f(x) = x^2$ hay $e^x$, càng đi sang phải, tiếp tuyến càng dốc lên ($f'$ tăng, tức $f'' \ge 0$) — đồ thị uốn lên như một cái bát ngửa. Ngược lại, với $\ln x$ hay $\sqrt{x}$, độ dốc giảm dần ($f'$ giảm, tức $f'' \le 0$) — đồ thị uốn xuống như một mái vòm.
 2. **Phép thử dây cung:** Nối hai điểm bất kỳ $(x, f(x))$ và $(y, f(y))$ trên đồ thị bằng một đoạn thẳng (dây cung). Nếu dây cung luôn nằm *phía trên* (hoặc trùng) đồ thị thì hàm là **hàm lồi**; nếu dây cung nằm *phía dưới* thì hàm là **hàm lõm**.
@@ -105,7 +105,7 @@ $$f(sy + \lambda_{n+1}x_{n+1}) \le s f(y) + \lambda_{n+1} f(x_{n+1}) \le s \sum_
 
 **Điểm cần lưu ý:**
 - **Tại sao $f''(c) = 0$ chưa đủ để có điểm uốn?** Điểm uốn đòi hỏi $f''$ phải **đổi dấu** qua $c$ (tức lồi sang lõm hoặc ngược lại). Chẳng hạn $f(x) = x^4$ có $f''(0) = 0$, nhưng $f''(x) = 12x^2 \ge 0$ ở cả hai phía nên $x^4$ lồi trên toàn $\mathbb{R}$ và *không có điểm uốn*.
-- **Tính lồi vượt xa đạo hàm:** Định nghĩa dây cung không đòi hỏi $f$ phải khả vi! Chẳng hạn $f(x) = \lvert x\rvert$ không có đạo hàm tại $0$, nhưng vẫn là hàm lồi chuẩn mực vì dây cung nối hai điểm bất kỳ luôn nằm trên đồ thị hình chữ V.
+- **Tính lồi vượt xa đạo hàm:** Định nghĩa qua dây cung không đòi hỏi $f$ phải khả vi. Chẳng hạn $f(x) = \lvert x\rvert$ không có đạo hàm tại $0$, nhưng vẫn là hàm lồi chuẩn mực vì dây cung nối hai điểm bất kỳ luôn nằm trên đồ thị hình chữ V.
 
 ## 5. Ví dụ minh họa và thí nghiệm khám phá
 
@@ -140,7 +140,7 @@ Vì $\ln$ là hàm tăng ngặt, suy ra $\dfrac{x_1 + \dots + x_n}{n} \ge \sqrt[
 | $\ln x$ | $[1, 3]$ | $\ln 2 \approx 0{,}693$ | $\frac{\ln 3}{2} \approx 0{,}549$ | $f\!\left(\frac{a+b}{2}\right) > \frac{f(a)+f(b)}{2}$ ($f'' < 0$) |
 | $\sin x$ | $[0, \pi]$ | $\sin(\frac{\pi}{2}) = 1$ | $\frac{0+0}{2} = 0$ | $f\!\left(\frac{a+b}{2}\right) > \frac{f(a)+f(b)}{2}$ ($f'' \le 0$) |
 
-Hãy tự trả lời 3 câu hỏi khám phá sau:
+Xét 3 câu hỏi sau:
 1. Chênh lệch $\dfrac{f(a)+f(b)}{2} - f\!\left(\dfrac{a+b}{2}\right)$ (gọi là *khoảng cách Jensen*) dương khi nào và âm khi nào?
 2. Nếu xét $\sin x$ trên $[0, 2\pi]$ với $a = 0, b = 2\pi$, bất đẳng thức Jensen có còn đúng không? Vì sao?
 3. Với bài toán tối ưu $f(x)$ có đạo hàm, nếu $f$ lồi thì mọi điểm có $f'(x^*) = 0$ đều là gì?
@@ -150,7 +150,7 @@ Hãy tự trả lời 3 câu hỏi khám phá sau:
 
 1. Khoảng cách Jensen luôn $\ge 0$ với hàm lồi ($f'' \ge 0$) và $\le 0$ với hàm lõm ($f'' \le 0$).
 2. Không còn đúng trên $[0, 2\pi]$, vì $\sin x$ lõm trên $[0, \pi]$ nhưng lồi trên $[\pi, 2\pi]$ — không thuần lồi hay thuần lõm trên toàn đoạn $[0, 2\pi]$.
-3. Nếu $f$ lồi khả vi, đồ thị nằm hoàn toàn phía trên tiếp tuyến tại $x^*$ (nằm ngang), nên $f(y) \ge f(x^*)$ với mọi $y$ — tức $x^*$ là **cực tiểu toàn cục**!
+3. Nếu $f$ lồi khả vi, đồ thị nằm hoàn toàn phía trên tiếp tuyến tại $x^*$ (nằm ngang), nên $f(y) \ge f(x^*)$ với mọi $y$ — tức $x^*$ là **cực tiểu toàn cục**.
 
 </details>
 </div>
@@ -180,8 +180,6 @@ Trong hồi quy tuyến tính, hàm mất mát bình phương $L(w) = \sum_{i=1}
 Đó là lý do vì sao hồi quy tuyến tính và hồi quy logistic luôn bảo đảm tìm được lời giải tốt nhất bằng thuật toán giảm gradient (gradient descent), trong khi mạng nơ-ron sâu (hàm mất mát không lồi, nhiều cực tiểu địa phương và điểm yên ngựa) không có được sự bảo đảm này.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng, tiếp nối bởi mức tổng hợp Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 

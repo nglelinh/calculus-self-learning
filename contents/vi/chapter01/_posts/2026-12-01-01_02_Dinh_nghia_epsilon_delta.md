@@ -38,18 +38,18 @@ $$
 
 Nếu mạch đo đòi hỏi khắt khe hơn, chẳng hạn $\varepsilon = 0{,}001\,\Omega$, ta chỉ việc thu hẹp $\delta = \frac{0{,}001}{0{,}385} \approx 0{,}0026\,^\circ\text{C}$.
 
-Ở bài 01_01, ta nói $\lim_{x\to a}f(x)=L$ nghĩa là "$f(x)$ gần $L$ tuỳ ý khi $x$ đủ gần $a$". Nhưng chữ *"gần tuỳ ý"* và *"đủ gần"* quá mơ hồ để làm toán: gần $0{,}1$ đã gọi là gần chưa, hay phải $10^{-9}$? Câu trả lời của Cauchy và Weierstrass ở thế kỷ XIX là biến hai chữ đó thành một **cuộc đối thoại giữa hai đại lượng $\varepsilon$ và $\delta$**: với *mọi* ngưỡng sai số $\varepsilon > 0$ do bạn đặt ra, tôi luôn tìm được một dung sai $\delta > 0$ tương ứng.
+Ở bài 01_01, ta nói $\lim_{x\to a}f(x)=L$ nghĩa là "$f(x)$ gần $L$ tuỳ ý khi $x$ đủ gần $a$". Nhưng chữ *"gần tuỳ ý"* và *"đủ gần"* chưa đủ chặt chẽ để chứng minh toán học. Cauchy và Weierstrass ở thế kỷ XIX đã hình thức hóa hai cụm từ đó thành **quan hệ giữa hai đại lượng $\varepsilon$ và $\delta$**: với *mọi* ngưỡng sai số $\varepsilon > 0$ cho trước, luôn tồn tại một dung sai $\delta > 0$ tương ứng.
 
 ## 2. Trực giác hình học: Trò chơi dải ngang – dải dọc
 
 ![Định nghĩa giới hạn bằng dải ngang epsilon và dải dọc delta]({{ site.baseurl }}/img/chapter01/01_02_epsilon_delta.svg)
 *Dải dung sai ngang $(L-\varepsilon, L+\varepsilon)$ và dải dọc tương ứng $(a-\delta, a+\delta)$ trong định nghĩa $\varepsilon\text{--}\delta$.*
 
-Hãy tưởng tượng định nghĩa $\varepsilon$–$\delta$ như một trò chơi hai người trên đồ thị hàm $y = f(x)$:
+Định nghĩa $\varepsilon$–$\delta$ có thể xem như một trò chơi hai người trên đồ thị hàm $y = f(x)$:
 
-1. **Người thách đấu chọn $\varepsilon > 0$:** Họ kẻ một **dải ngang** $(L - \varepsilon,\, L + \varepsilon)$ bao quanh đường thẳng $y = L$. Thông điệp: *"Hãy giữ đồ thị nằm gọn bên trong hành lang ngang này!"*
-2. **Bạn đáp trả bằng $\delta > 0$:** Bạn kẻ một **dải dọc** $(a - \delta,\, a + \delta)$ quanh đường $x = a$ (nhưng khoét bỏ đúng đường $x = a$).
-3. **Luật thắng:** Toàn bộ phần đồ thị nằm trong dải dọc (trừ $x = a$) phải rơi hoàn toàn vào bên trong dải ngang. Nếu làm được điều này với *mọi* $\varepsilon > 0$ dù nhỏ đến đâu, bạn thắng — giới hạn đúng bằng $L$.
+1. **Người thách đấu chọn $\varepsilon > 0$:** Kẻ một **dải ngang** $(L - \varepsilon,\, L + \varepsilon)$ bao quanh đường thẳng $y = L$, yêu cầu phần đồ thị xét phải nằm gọn bên trong dải ngang này.
+2. **Người chơi đáp trả bằng $\delta > 0$:** Kẻ một **dải dọc** $(a - \delta,\, a + \delta)$ quanh đường $x = a$ (loại trừ đúng đường $x = a$).
+3. **Điều kiện đạt:** Toàn bộ phần đồ thị nằm trong dải dọc (trừ $x = a$) phải rơi hoàn toàn vào bên trong dải ngang. Nếu thực hiện được với *mọi* $\varepsilon > 0$ nhỏ tùy ý, giới hạn đúng bằng $L$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa 1 (Giới hạn).** Cho $f$ xác định trên một khoảng mở chứa $a$, có thể trừ điểm $a$. Ta nói $f$ có giới hạn $L$ khi $x$ tiến tới $a$, viết $\lim_{x\to a}f(x)=L$, nếu
@@ -81,9 +81,9 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <details markdown="1">
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
-1. Nếu $\varepsilon = 14$ mà chọn $\delta = 2$, thì tại $x = 4{,}9$ ($0 < \lvert x - 3\rvert < 2$), ta có $\lvert 4{,}9^2 - 9\rvert = 15{,}01 > 14$ — thất bại! Phép $\min(1, \dots)$ ép $\lvert x - 3\rvert < 1$ trước để khống chế $2 < x < 4$, nhờ đó $\lvert x + 3\rvert < 7$ luôn đúng.
-2. Số $7$ là chặn trên của $\lvert x + 3\rvert$ khi $\lvert x - 3\rvert < 1$. Nếu giả sử trước $\lvert x - 3\rvert < 0{,}5$, thì $2{,}5 < x < 3{,}5 \implies \lvert x + 3\rvert < 6{,}5$, nên có thể chọn $\delta = \min\left(0{,}5,\, \dfrac{\varepsilon}{6{,}5}\right)$ — hoàn toàn hợp lệ!
-3. Có! Trong trò chơi $\varepsilon$–$\delta$, nếu một $\delta$ đã thắng thì mọi $\delta' \in (0, \delta)$ (dải dọc hẹp hơn) đều thắng. Ta không cần tìm $\delta$ lớn nhất, chỉ cần tìm **một** $\delta > 0$ đủ nhỏ.
+1. Nếu $\varepsilon = 14$ mà chọn $\delta = 2$, thì tại $x = 4{,}9$ ($0 < \lvert x - 3\rvert < 2$), ta có $\lvert 4{,}9^2 - 9\rvert = 15{,}01 > 14$ (không thỏa mãn). Phép $\min(1, \dots)$ ép $\lvert x - 3\rvert < 1$ trước để khống chế $2 < x < 4$, nhờ đó $\lvert x + 3\rvert < 7$ luôn đúng.
+2. Số $7$ là chặn trên của $\lvert x + 3\rvert$ khi $\lvert x - 3\rvert < 1$. Nếu giả sử trước $\lvert x - 3\rvert < 0{,}5$, thì $2{,}5 < x < 3{,}5 \implies \lvert x + 3\rvert < 6{,}5$, nên có thể chọn $\delta = \min\left(0{,}5,\, \dfrac{\varepsilon}{6{,}5}\right)$ — hoàn toàn hợp lệ.
+3. Có. Trong phép chứng minh $\varepsilon$–$\delta$, nếu một $\delta$ thỏa mãn thì mọi $\delta' \in (0, \delta)$ (dải dọc hẹp hơn) đều thỏa mãn. Ta không cần tìm $\delta$ lớn nhất, chỉ cần tìm **một** $\delta > 0$ đủ nhỏ.
 
 </details>
 </div>
@@ -118,7 +118,7 @@ Với $x\ne1$, $\dfrac{x^2-1}{x-1}-2=(x+1)-2=x-1$. Cho $\varepsilon>0$, chọn $
 
 ## 4. Bản chất toán học: Tính duy nhất và chứng minh giới hạn không tồn tại
 
-Một câu hỏi tự nhiên: liệu một hàm số có thể cùng lúc tiến tới hai giới hạn khác nhau $L \ne M$ khi $x \to a$ hay không? Trực giác nói không — và định nghĩa $\varepsilon$–$\delta$ chứng minh được điều đó chỉ bằng một phép chọn $\varepsilon$ khéo léo.
+Một câu hỏi đặt ra là liệu một hàm số có thể tiến tới hai giới hạn khác nhau $L \ne M$ khi $x \to a$ hay không. Định nghĩa $\varepsilon$–$\delta$ cho phép chứng minh tính duy nhất này bằng một phép chọn $\varepsilon$ thích hợp.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Giới hạn là duy nhất).** Nếu $\lim_{x\to a}f(x)=L$ và $\lim_{x\to a}f(x)=M$ thì $L=M$.
@@ -132,7 +132,7 @@ $$\lvert L-M\rvert\le\lvert L-f(x)\rvert+\lvert f(x)-M\rvert<2\varepsilon=\lvert
 mâu thuẫn. Vậy bắt buộc $L = M$.
 </div>
 
-**Điểm cần lưu ý:** Ở đây hai dải ngang $(L-\varepsilon, L+\varepsilon)$ và $(M-\varepsilon, M+\varepsilon)$ hoàn toàn rời nhau vì $\varepsilon = \frac{\lvert L-M\rvert}{2}$. Một điểm $f(x)$ không thể nằm đồng thời trong cả hai dải rời nhau! Chính thứ tự $\forall\varepsilon\ \exists\delta$ đảm bảo điều này: nếu đảo ngược thành $\exists\delta\ \forall\varepsilon$ thì định nghĩa sẽ trở nên vô nghĩa (chỉ còn đúng với hàm hằng).
+**Điểm cần lưu ý:** Ở đây hai dải ngang $(L-\varepsilon, L+\varepsilon)$ và $(M-\varepsilon, M+\varepsilon)$ hoàn toàn rời nhau vì $\varepsilon = \frac{\lvert L-M\rvert}{2}$. Một điểm $f(x)$ không thể nằm đồng thời trong cả hai dải rời nhau. Chính thứ tự $\forall\varepsilon\ \exists\delta$ đảm bảo điều này: nếu đảo ngược thành $\exists\delta\ \forall\varepsilon$ thì định nghĩa sẽ trở nên vô nghĩa (chỉ còn đúng với hàm hằng).
 
 ### Phủ định định nghĩa: Khi nào giới hạn không tồn tại?
 
@@ -167,8 +167,6 @@ Bài toán cảm biến PT100 ở mục mở đầu chính là một bước ki�
 Một mô hình $f$ có tính chất $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$ (với hằng số Lipschitz $K > 0$) thì với mọi ngưỡng sai số đầu ra $\varepsilon$ ta luôn chọn được $\delta=\varepsilon/K$. Nghiên cứu về độ bền của mạng nơ-ron trước nhiễu đối kháng (adversarial robustness) dùng đúng ý tưởng này: nếu giữ hằng số Lipschitz $K$ của mạng đủ nhỏ, nhiễu nhỏ ($\delta$) ở ảnh đầu vào không thể làm xác suất dự đoán đầu ra nhảy vọt quá $\varepsilon$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích & Chứng minh, So sánh & Phản biện, và Khám phá & Mở rộng.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -222,7 +220,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Nếu giả sử $\lvert x - 2\rvert < 3$ thì $x$ nằm trong $(-1, 5)$, chứa cả $x = 0$ — nơi $\dfrac{1}{x}$ không xác định và không bị chặn! Khoảng chặn phụ $\lvert x - a\rvert < r$ phải đủ nhỏ để tránh xa mọi điểm kỳ dị (như $x = 0$).
+7. Nếu giả sử $\lvert x - 2\rvert < 3$ thì $x$ nằm trong $(-1, 5)$, chứa cả $x = 0$ — nơi $\dfrac{1}{x}$ không xác định và không bị chặn. Khoảng chặn phụ $\lvert x - a\rvert < r$ phải đủ nhỏ để tránh xa mọi điểm kỳ dị (như $x = 0$).
 8. Với một $\delta > 0$ cố định, bất đẳng thức $\lvert f(x) - L\rvert < \varepsilon$ phải đúng với *mọi* $\varepsilon > 0$, suy ra $\lvert f(x) - L\rvert = 0$, tức là $f(x) \equiv L$ (hàm hằng) trên $(a-\delta, a+\delta)\setminus\lbrace a\rbrace$. Phát biểu đảo ngược quá chặt nên không mô tả khái niệm giới hạn.
 {: start="7"}
 

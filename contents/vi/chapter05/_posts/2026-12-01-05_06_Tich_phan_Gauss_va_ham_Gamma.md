@@ -40,7 +40,7 @@ Cả hai câu hỏi này dẫn đến hai tích phân suy rộng quan trọng nh
 2. **Tại sao số $\pi$ lại xuất hiện trong $\int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$?**
    Thoạt nhìn, $e^{-x^2}$ không liên quan gì đến đường tròn. Nhưng nếu xét tích phân hai chiều trên toàn mặt phẳng $\mathbb{R}^2$:
    $$I^2 = \left(\int_{-\infty}^\infty e^{-x^2}\,dx\right)\left(\int_{-\infty}^\infty e^{-y^2}\,dy\right) = \iint_{\mathbb{R}^2} e^{-(x^2+y^2)}\,dx\,dy,$$
-   ta nhận ra $x^2+y^2 = r^2$ chỉ phụ thuộc vào **bán kính $r$**! Đường đồng mức của hàm mũ $2$ chiều chính là các **đường tròn đồng tâm**—tích phân theo góc $\theta \in [0, 2\pi]$ sinh ra thừa số $\pi$, và lấy căn bậc hai cho $\sqrt{\pi}$.
+   ta nhận ra $x^2+y^2 = r^2$ chỉ phụ thuộc vào **bán kính $r$**. Đường đồng mức của hàm mũ $2$ chiều chính là các **đường tròn đồng tâm**—tích phân theo góc $\theta \in [0, 2\pi]$ sinh ra thừa số $\pi$, và lấy căn bậc hai cho $\sqrt{\pi}$.
 
 
 ### Video ngắn: Tích phân Gauss và Hàm Gamma
@@ -64,7 +64,7 @@ Cả hai câu hỏi này dẫn đến hai tích phân suy rộng quan trọng nh
 | $3$ | $2! = 2$ | $2.0000$ | $5$ | $1$ |
 
 Hãy tự trả lời $3$ câu hỏi khám phá sau:
-1. Tại sao ở $s = 1$ và $s = 2$, $\Gamma(1) = \Gamma(2) = 1$, rồi sau đó $\Gamma(s)$ mới tăng nhanh? (Nghĩa là $\Gamma(s)$ có cực tiểu ở đâu đó giữa $1$ và $2$!)
+1. Tại sao ở $s = 1$ và $s = 2$, $\Gamma(1) = \Gamma(2) = 1$, rồi sau đó $\Gamma(s)$ mới tăng nhanh? (Nghĩa là $\Gamma(s)$ có cực tiểu trên khoảng $(1, 2)$.)
 2. Ở bảng bên phải, $\int_0^\infty x e^{-x^2}\,dx = \frac{1}{2}$ và $\int_0^\infty x^3 e^{-x^2}\,dx = \frac{1}{2}$ tính được bằng phương pháp sơ cấp nào (không cần $\sqrt{\pi}$)? Tại sao với $n$ lẻ thì ra số hữu tỷ, còn với $n$ chẵn lại luôn dính $\sqrt{\pi}$?
 3. Từ $\Gamma(\frac{1}{2}) = \sqrt{\pi}$ và quy luật $\Gamma(s+1) = s\Gamma(s)$, hãy dự đoán giá trị của $\Gamma(\frac{7}{2})$.
 
@@ -72,7 +72,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích khám phá</summary>
 
 1. Theo định lý Rolle (bài 02_05), vì $\Gamma(1) = \Gamma(2) = 1$ và $\Gamma$ khả vi, tồn tại cực tiểu địa phương trên $(1, 2)$ (thực tế tại $s \approx 1.4616$, $\Gamma_{\min} \approx 0.8856$).
-2. Với $n$ lẻ ($n=1, 3, 5$), đặt $t = x^2$ ($dt = 2x\,dx$) biến $x^{2k+1}e^{-x^2}\,dx$ thành $\frac{1}{2}t^k e^{-t}\,dt$, cho $\frac{1}{2}k!$ (số hữu tỷ)! Với $n$ chẵn, đặt $t = x^2$ cho $\frac{1}{2}\Gamma(k+\frac{1}{2})$, luôn chứa thừa số $\Gamma(\frac{1}{2}) = \sqrt{\pi}$.
+2. Với $n$ lẻ ($n=1, 3, 5$), đặt $t = x^2$ ($dt = 2x\,dx$) biến $x^{2k+1}e^{-x^2}\,dx$ thành $\frac{1}{2}t^k e^{-t}\,dt$, cho $\frac{1}{2}k!$ (số hữu tỷ). Với $n$ chẵn, đặt $t = x^2$ cho $\frac{1}{2}\Gamma(k+\frac{1}{2})$, luôn chứa thừa số $\Gamma(\frac{1}{2}) = \sqrt{\pi}$.
 3. $\Gamma(\frac{7}{2}) = \frac{5}{2}\Gamma(\frac{5}{2}) = \frac{5}{2}\cdot\frac{3}{4}\sqrt{\pi} = \frac{15}{8}\sqrt{\pi}$.
 
 </details>
@@ -164,7 +164,7 @@ Hàm Gamma và tích phân Gauss là hai phần chính tính toán của xác su
 - **Phân phối chuẩn (Gaussian Distribution):** Thực hiện đổi biến $x=\mu+\sigma\sqrt{2}\,u$ ($dx = \sigma\sqrt{2}\,du$) trong Định lý 3:
   $$\int_{-\infty}^\infty e^{-(x-\mu)^2/(2\sigma^2)}\,dx=\sigma\sqrt{2\pi} .$$
   Nhờ đó hàm mật độ $p(x)=\dfrac{1}{\sigma\sqrt{2\pi}}e^{-(x-\mu)^2/(2\sigma^2)}$ có tổng xác suất đúng bằng $1$. Hằng số chuẩn hóa $\sigma\sqrt{2\pi}$ xuất hiện trực tiếp trong hàm mất mát log-likelihood của hồi quy tuyến tính, mô hình hỗn hợp Gauss (GMM), và mạng sinh VAE.
-- **Phân phối Gamma và phân phối $\chi^2$:** Thời gian chờ đến sự kiện thứ $k$ trong một quá trình Poisson có mật độ $p(x)=\dfrac{x^{k-1}e^{-x/\theta}}{\Gamma(k)\,\theta^k}$ ($x>0$). Ví dụ 1 đảm bảo $\int_0^\infty p(x)\,dx=1$ và kỳ vọng bằng $k\theta$ (bài tập 6). Đặc biệt, phân phối khi bình phương ($\chi^2_\nu$) với $\nu$ bậc tự do là trường hợp riêng $\theta=2$, $k=\tfrac{\nu}{2}$ — nên khi $\nu$ lẻ ta bắt buộc phải tính $\Gamma$ tại nửa số nguyên!
+- **Phân phối Gamma và phân phối $\chi^2$:** Thời gian chờ đến sự kiện thứ $k$ trong một quá trình Poisson có mật độ $p(x)=\dfrac{x^{k-1}e^{-x/\theta}}{\Gamma(k)\,\theta^k}$ ($x>0$). Ví dụ 1 đảm bảo $\int_0^\infty p(x)\,dx=1$ và kỳ vọng bằng $k\theta$ (bài tập 6). Đặc biệt, phân phối khi bình phương ($\chi^2_\nu$) với $\nu$ bậc tự do là trường hợp riêng $\theta=2$, $k=\tfrac{\nu}{2}$ — nên khi $\nu$ lẻ ta bắt buộc phải tính $\Gamma$ tại nửa số nguyên.
 
 ### Nhóm B – Vật lý thống kê
 
@@ -175,8 +175,6 @@ $$\int_0^\infty v^2 e^{-av^2}\,dv=\dfrac{\sqrt{\pi}}{4a^{3/2}}, \qquad \int_0^\i
 cả hai đều suy ra trực tiếp từ Ví dụ 3 bằng phép đổi biến $u = \sqrt{a}\,v$.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -230,23 +228,23 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. Cả hai cách cho cùng kết quả ($\frac{1}{2}\Gamma(3) = 1$ cho $A$ và $\frac{1}{2}\Gamma(\frac{5}{2}) = \frac{3\sqrt{\pi}}{8}$ cho $B$), nhưng công thức Gamma đồng nhất hóa cả $n$ chẵn lẫn $n$ lẻ chỉ trong một dòng! (Với $A$, nếu không nhớ Gamma, đặt $t=x^2$ rồi từng phần $2$ lần vẫn ra $1$.)
-8. Tại $s = 0, -1, -2, \dots$, mẫu số triệt tiêu khi tử số hữu hạn khác $0$, nên hàm Gamma **tiến ra $\pm\infty$** (có cực đơn tại các số nguyên không dương, tích phân định nghĩa phân kỳ). Tuy nhiên tại $s = -\frac{1}{2}$ (không phải nguyên âm!), công thức thác triển giải tích vẫn cho giá trị hữu hạn hoàn toàn xác định: $\Gamma(-\frac{1}{2}) = \frac{\Gamma(1/2)}{-1/2} = -2\sqrt{\pi}$!
+7. Cả hai cách cho cùng kết quả ($\frac{1}{2}\Gamma(3) = 1$ cho $A$ và $\frac{1}{2}\Gamma(\frac{5}{2}) = \frac{3\sqrt{\pi}}{8}$ cho $B$), nhưng công thức Gamma đồng nhất hóa cả $n$ chẵn lẫn $n$ lẻ chỉ trong một dòng. (Với $A$, nếu không nhớ Gamma, đặt $t=x^2$ rồi từng phần $2$ lần vẫn ra $1$.)
+8. Tại $s = 0, -1, -2, \dots$, mẫu số triệt tiêu khi tử số hữu hạn khác $0$, nên hàm Gamma **tiến ra $\pm\infty$** (có cực đơn tại các số nguyên không dương, tích phân định nghĩa phân kỳ). Tuy nhiên tại $s = -\frac{1}{2}$ (không phải nguyên âm), công thức thác triển giải tích vẫn cho giá trị hữu hạn hoàn toàn xác định: $\Gamma(-\frac{1}{2}) = \frac{\Gamma(1/2)}{-1/2} = -2\sqrt{\pi}$.
 {: start="7"}
 
 </details>
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Hàm Beta)* Định nghĩa hàm Beta bởi $B(p, q) = \displaystyle\int_0^1 x^{p-1}(1-x)^{q-1}\,dx$ ($p, q > 0$). Hãy đặt $x = \sin^2\theta$ để biến $B(p, q)$ thành tích phân lượng giác $2\int_0^{\pi/2}\sin^{2p-1}\theta\cos^{2q-1}\theta\,d\theta$, rồi tính $B(\tfrac{1}{2}, \tfrac{1}{2})$ và so sánh với $\dfrac{\Gamma(1/2)\Gamma(1/2)}{\Gamma(1)}$!
-10. *(Thể tích hình cầu $n$ chiều)* Trong không gian $\mathbb{R}^n$, thể tích của quả cầu đơn vị bán kính $1$ là $V_n = \dfrac{\pi^{n/2}}{\Gamma(\frac{n}{2}+1)}$. Hãy kiểm tra công thức này với $n = 2$ (hình tròn) và $n = 3$ (hình cầu), rồi quan sát chuyện gì xảy ra với $V_n$ khi $n \to \infty$!
+9. *(Hàm Beta)* Định nghĩa hàm Beta bởi $B(p, q) = \displaystyle\int_0^1 x^{p-1}(1-x)^{q-1}\,dx$ ($p, q > 0$). Đặt $x = \sin^2\theta$ để biến $B(p, q)$ thành tích phân lượng giác $2\int_0^{\pi/2}\sin^{2p-1}\theta\cos^{2q-1}\theta\,d\theta$, rồi tính $B(\tfrac{1}{2}, \tfrac{1}{2})$ và so sánh với $\dfrac{\Gamma(1/2)\Gamma(1/2)}{\Gamma(1)}$.
+10. *(Thể tích hình cầu $n$ chiều)* Trong không gian $\mathbb{R}^n$, thể tích của quả cầu đơn vị bán kính $1$ là $V_n = \dfrac{\pi^{n/2}}{\Gamma(\frac{n}{2}+1)}$. Kiểm tra công thức này với $n = 2$ (hình tròn) và $n = 3$ (hình cầu), rồi khảo sát sự biến thiên của $V_n$ khi $n \to \infty$.
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
 9. $B(\frac{1}{2}, \frac{1}{2}) = 2\int_0^{\pi/2} 1\,d\theta = \pi$, trùng khớp với $\frac{\Gamma(1/2)^2}{\Gamma(1)} = \frac{(\sqrt{\pi})^2}{1} = \pi$. Tổng quát, $B(p, q) = \dfrac{\Gamma(p)\Gamma(q)}{\Gamma(p+q)}$ (chứng minh ở Chương 13 bằng tọa độ cực).
-10. Với $n=2$: $V_2 = \frac{\pi}{\Gamma(2)} = \pi$. Với $n=3$: $V_3 = \frac{\pi^{3/2}}{\Gamma(5/2)} = \frac{\pi^{3/2}}{(3/4)\sqrt{\pi}} = \frac{4}{3}\pi$. Khi $n \to \infty$, $\Gamma(\frac{n}{2}+1)$ tăng nhanh hơn $\pi^{n/2}$ rất nhiều nên $V_n \to 0$ (đạt cực đại ở $n=5$)!
+10. Với $n=2$: $V_2 = \frac{\pi}{\Gamma(2)} = \pi$. Với $n=3$: $V_3 = \frac{\pi^{3/2}}{\Gamma(5/2)} = \frac{\pi^{3/2}}{(3/4)\sqrt{\pi}} = \frac{4}{3}\pi$. Khi $n \to \infty$, $\Gamma(\frac{n}{2}+1)$ tăng nhanh hơn $\pi^{n/2}$ rất nhiều nên $V_n \to 0$ (đạt cực đại ở $n=5$).
 {: start="9"}
 
 </details>

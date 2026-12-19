@@ -29,16 +29,16 @@ Cho đến bài trước, mọi quy tắc tính đạo hàm đều giả định
 2. **Chuyển động tham số:** Quỹ đạo của quả bóng ném xiên được mô tả tự nhiên theo thời gian $t$: $x = x(t)$, $y = y(t)$. Làm sao biết độ dốc của quỹ đạo $\dfrac{dy}{dx}$ mà không cần khử $t$?
 3. **Hàm ngược và hàm mũ tổng quát:** Các hàm $\ln x$, $\arcsin x$, $\arctan x$ được định nghĩa bằng cách *đảo ngược* $e^y$, $\sin y$, $\tan y$; còn $y = x^x$ thì biến $x$ nằm ở cả cơ số lẫn số mũ.
 
-Làm thế nào tính $\dfrac{dy}{dx}$ trong cả ba tình huống này? Câu trả lời hóa ra đều dựa trên **một ý tưởng duy nhất**: xem $y$ (hoặc $t$) là một hàm ẩn chứa trong phương trình, rồi dùng **quy tắc hàm hợp**.
+Trong cả ba trường hợp này, việc tính $\dfrac{dy}{dx}$ đều dựa trên **một ý tưởng duy nhất**: xem $y$ (hoặc $t$) là một hàm ẩn chứa trong phương trình, rồi áp dụng **quy tắc hàm hợp**.
 
 ## 2. Trực giác hình học trước công thức
 
 ![Đạo hàm hàm ngược qua đối xứng y = x]({{ site.baseurl }}/img/chapter02/02_03_inverse_implicit.svg)
 *Đồ thị $f^{-1}$ là ảnh đối xứng của $f$ qua $y = x$, nên hệ số góc tiếp tuyến tại $(y_0, x_0)$ bằng nghịch đảo $1/f'(x_0)$.*
 
-Hãy nhìn bức tranh hình học của cả ba trường hợp:
+Xét ý nghĩa hình học của cả ba trường hợp:
 
-1. **Hàm ngược — Lật qua đường chéo $y = x$:** Đồ thị của $f^{-1}$ là ảnh đối xứng của đồ thị $f$ qua đường thẳng $y = x$. Khi lật qua $y = x$, hoành độ và tung độ đổi chỗ cho nhau ($\Delta x \leftrightarrow \Delta y$). Vì thế độ dốc của tiếp tuyến mới là $\dfrac{\Delta x}{\Delta y} = \dfrac{1}{\Delta y / \Delta x}$ — tức **nghịch đảo** độ dốc cũ! Tiếp tuyến càng dốc đứng ở $f$ thì càng thoải ở $f^{-1}$, và tiếp tuyến nằm ngang ở $f$ ($f'(x) = 0$) biến thành tiếp tuyến thẳng đứng ở $f^{-1}$.
+1. **Hàm ngược — Lật qua đường chéo $y = x$:** Đồ thị của $f^{-1}$ là ảnh đối xứng của đồ thị $f$ qua đường thẳng $y = x$. Khi lật qua $y = x$, hoành độ và tung độ đổi chỗ cho nhau ($\Delta x \leftrightarrow \Delta y$). Vì thế độ dốc của tiếp tuyến mới là $\dfrac{\Delta x}{\Delta y} = \dfrac{1}{\Delta y / \Delta x}$ — tức **nghịch đảo** độ dốc ban đầu. Tiếp tuyến càng dốc đứng ở $f$ thì càng thoải ở $f^{-1}$, và tiếp tuyến nằm ngang ở $f$ ($f'(x) = 0$) biến thành tiếp tuyến thẳng đứng ở $f^{-1}$.
 2. **Hàm ẩn — Khóa chặt trên đường đồng mức:** Phương trình $F(x, y) = 0$ ràng buộc điểm $(x, y)$ phải nằm trên một đường cong cố định. Nếu $x$ nhúc nhích một chút, $y$ buộc phải dịch theo đúng tỷ lệ $\dfrac{dy}{dx}$ để giữ $F(x, y)$ không đổi bằng $0$.
 3. **Đường cong tham số — Tỷ số hai vận tốc:** Một hạt chạy theo tọa độ $(x(t), y(t))$ có vận tốc ngang $x'(t)$ và vận tốc đứng $y'(t)$. Độ dốc của quỹ đạo chính là $\dfrac{\text{tốc độ đi lên}}{\text{tốc độ sang ngang}} = \dfrac{y'(t)}{x'(t)}$.
 
@@ -60,7 +60,7 @@ Hãy nhìn bức tranh hình học của cả ba trường hợp:
 | $\dfrac{\Delta y}{\Delta x}$ quanh $x=1$ | $3{,}71$ | $3{,}9701$ | — | $4{,}0301$ | $4{,}31$ |
 | $\dfrac{\Delta x}{\Delta y}$ quanh $y=2$ | $0{,}2695$ | $0{,}2519$ | — | $0{,}2481$ | $0{,}2320$ |
 
-Hãy tự trả lời $3$ câu hỏi khám phá sau:
+Xét $3$ câu hỏi sau:
 1. Tại $x = 1$, $f'(1) = 3(1)^2 + 1 = 4$. Tỷ số $\dfrac{\Delta x}{\Delta y}$ tiến về giá trị nào khi $y \to 2$?
 2. Ta có cần tìm công thức tường minh của $f^{-1}(y)$ để tính $(f^{-1})'(2)$ không?
 3. Nếu tại điểm nào đó $f'(x_0) = 0$ (ví dụ $g(x) = x^3$ tại $x_0 = 0$), điều gì xảy ra với $(g^{-1})'(0)$?
@@ -69,7 +69,7 @@ Hãy tự trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích thí nghiệm</summary>
 
 1. $\dfrac{\Delta x}{\Delta y}$ tiến về $\dfrac{1}{4} = 0{,}25$ (trung bình của $0{,}2519$ và $0{,}2481$ là $0{,}2500$).
-2. **Không!** Chỉ cần biết $f(1) = 2$ và $f'(1) = 4$, ta có ngay $(f^{-1})'(2) = \dfrac{1}{f'(1)} = \dfrac{1}{4}$.
+2. **Không cần thiết.** Chỉ cần biết $f(1) = 2$ và $f'(1) = 4$, ta có ngay $(f^{-1})'(2) = \dfrac{1}{f'(1)} = \dfrac{1}{4}$.
 3. Với $g(x) = x^3$, $g'(0) = 0$. Khi lật qua $y = x$, tiếp tuyến nằm ngang ở $g$ trở thành tiếp tuyến thẳng đứng của $g^{-1}(y) = \sqrt[3]{y}$ tại $y = 0$, nên $(g^{-1})'(0)$ không tồn tại (hữu hạn).
 
 </details>
@@ -167,8 +167,6 @@ Hệ số góc của quỹ đạo tại thời điểm $t$ là $\dfrac{dy}{dx} =
 
 ## 7. Bài tập và mở rộng
 
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**, kèm các bài tập tổng hợp phong cách Demidovich.
-
 **Tầng 1 – Tính toán (Computational).**
 
 1. Tính đạo hàm của $\arctan(2x)$ và $\ln(\cos x)$.
@@ -229,7 +227,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Trong Giải tích nhiều biến (Chương 11), **Định lý Hàm ẩn** khẳng định rằng nếu $F(x_0, y_0) = 0$ và đạo hàm riêng $\dfrac{\partial F}{\partial y}(x_0, y_0) \ne 0$, thì quanh $(x_0, y_0)$ phương trình $F(x, y) = 0$ xác định duy nhất một hàm khả vi $y(x)$ với $\dfrac{dy}{dx} = -\dfrac{\partial F / \partial x}{\partial F / \partial y}$. Hãy thử kiểm tra công thức này trên đường tròn $F(x, y) = x^2 + y^2 - 25 = 0$!
+9. *(Đọc thêm)* Trong Giải tích nhiều biến (Chương 11), **Định lý Hàm ẩn** khẳng định rằng nếu $F(x_0, y_0) = 0$ và đạo hàm riêng $\dfrac{\partial F}{\partial y}(x_0, y_0) \ne 0$, thì quanh $(x_0, y_0)$ phương trình $F(x, y) = 0$ xác định duy nhất một hàm khả vi $y(x)$ với $\dfrac{dy}{dx} = -\dfrac{\partial F / \partial x}{\partial F / \partial y}$. Có thể kiểm chứng trực tiếp công thức này trên đường tròn $F(x, y) = x^2 + y^2 - 25 = 0$.
 {: start="9"}
 
 **Mức tổng hợp (phong cách Demidovich).**

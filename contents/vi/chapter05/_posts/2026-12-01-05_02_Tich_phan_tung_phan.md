@@ -29,7 +29,7 @@ $$i(t) = t e^{-t}\text{ (A)}.$$
 
 **Câu hỏi:** Tổng điện lượng chạy qua mạch trong giây đầu tiên là $Q = \displaystyle\int_0^1 t e^{-t}\,dt$.
 
-Hãy thử áp dụng phép đổi biến ở bài 05_01: nếu đặt $u = -t$, tích phân vẫn có dạng $-u e^u$; nếu đặt $u = e^{-t}$, ta vẫn còn thừa $t = -\ln u$. Không có "hàm bên trong" nào có đạo hàm xuất hiện ở ngoài cả! Tương tự, các tích phân rất tự nhiên như $\int x\sin x\,dx$ hay $\int \ln x\,dx$ (viết thành $\int 1\cdot\ln x\,dx$) đều là **tích của hai họ hàm khác nhau** (đa thức, mũ, lượng giác, logarit).
+Áp dụng phép đổi biến ở bài 05_01: nếu đặt $u = -t$, tích phân vẫn có dạng $-u e^u$; nếu đặt $u = e^{-t}$, ta vẫn còn thừa $t = -\ln u$. Không có "hàm bên trong" nào có đạo hàm xuất hiện ở ngoài. Tương tự, các tích phân cơ bản như $\int x\sin x\,dx$ hay $\int \ln x\,dx$ (viết thành $\int 1\cdot\ln x\,dx$) đều là **tích của hai họ hàm khác nhau** (đa thức, mũ, lượng giác, logarit).
 
 Để xử lý chúng, ta cần một công cụ có thể **trao đổi vai trò** giữa các thừa số: lấy đạo hàm của thừa số này (để nó đơn giản đi) và bù lại bằng cách lấy nguyên hàm của thừa số kia. Đó chính là **tích phân từng phần**.
 
@@ -60,8 +60,8 @@ Giả sử $u(x)$ và $v(x)$ cùng tăng từ điểm $A\bigl(u(a), v(a)\bigr)$ 
 
 | Tích phân | Cách chọn A | Tích phân mới $\int v\,du$ | Cách chọn B | Tích phân mới $\int v\,du$ |
 |---|---|---|---|---|
-| $\int x e^x\,dx$ | $u = x$, $dv = e^x\,dx$ | $\int e^x\,dx$ (tính được ngay!) | $u = e^x$, $dv = x\,dx$ | $\int \dfrac{x^2}{2}e^x\,dx$ (bậc $x$ tăng lên!) |
-| $\int \ln x\,dx$ | $u = \ln x$, $dv = dx$ | $\int x\cdot\dfrac{1}{x}\,dx = \int 1\,dx$ | $u = 1$, $dv = \ln x\,dx$ | Không biết $\int \ln x\,dx$ để tìm $v$! |
+| $\int x e^x\,dx$ | $u = x$, $dv = e^x\,dx$ | $\int e^x\,dx$ (tính được trực tiếp) | $u = e^x$, $dv = x\,dx$ | $\int \dfrac{x^2}{2}e^x\,dx$ (bậc $x$ tăng lên) |
+| $\int \ln x\,dx$ | $u = \ln x$, $dv = dx$ | $\int x\cdot\dfrac{1}{x}\,dx = \int 1\,dx$ | $u = 1$, $dv = \ln x\,dx$ | Chưa biết $\int \ln x\,dx$ để tìm $v$ |
 
 Hãy trả lời $3$ câu hỏi khám phá sau:
 1. Vì sao ở $\int x e^x\,dx$, chọn $u = x$ thành công còn $u = e^x$ lại làm bài toán tệ hơn?
@@ -72,7 +72,7 @@ Hãy trả lời $3$ câu hỏi khám phá sau:
 <summary>Gợi ý phân tích khám phá</summary>
 
 1. Đạo hàm của $x$ là $1$ (bậc giảm từ $1$ xuống $0$), còn nguyên hàm của $e^x$ vẫn là $e^x$. Chọn ngược lại sẽ lấy nguyên hàm của $x$ thành $\frac{x^2}{2}$, làm bậc đa thức tăng lên.
-2. Đạo hàm của $\ln x$ là $\frac{1}{x}$ và của $\arctan x$ là $\frac{1}{1+x^2}$ — đều là **hàm đại số** (phân thức hữu tỷ)! Khi ghép với $v = x$, $\int v\,du$ trở thành tích phân hữu tỷ sơ cấp.
+2. Đạo hàm của $\ln x$ là $\frac{1}{x}$ và của $\arctan x$ là $\frac{1}{1+x^2}$ — đều là **hàm đại số** (phân thức hữu tỷ). Khi ghép với $v = x$, $\int v\,du$ trở thành tích phân hữu tỷ sơ cấp.
 3. Quy tắc nhớ nhanh **LIATE** (ưu tiên chọn $u$ từ trái sang phải): **L**ogarit ($\ln x$) $\to$ **I**nverse trig (lượng giác ngược: $\arctan x, \arcsin x$) $\to$ **A**lgebraic (đa thức $x^n$) $\to$ **T**rigonometric ($\sin x, \cos x$) $\to$ **E**xponential ($e^x$).
 
 </details>
@@ -157,7 +157,7 @@ dùng $\cos^2 x=1-\sin^2 x$. Suy ra công thức truy hồi $I_n=\dfrac{n-1}{n}I
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**Lỗi hay gặp.** (1) Trong tích phân quay vòng (Ví dụ 3), nếu lần 1 chọn $u=\sin x$ (lượng giác) mà lần 2 lại đổi sang chọn $u=e^x$ (mũ), ta sẽ nhận được đồng nhất thức vô ích $I = I$. Hãy giữ nhất quán họ hàm làm $u$! (2) Khi giải phương trình $I = \dots - I$ cho tích phân bất định, đừng quên cộng hằng số $+C$ vào kết quả cuối cùng. (3) Đôi khi chọn $v = \int dv$ có thêm hằng số thuận tiện (ví dụ với $\int x\arctan x\,dx$, chọn $v = \frac{x^2+1}{2}$ thay vì $\frac{x^2}{2}$) sẽ giúp triệt tiêu mẫu số $1+x^2$ ngay lập tức!
+**Lỗi hay gặp.** (1) Trong tích phân quay vòng (Ví dụ 3), nếu lần 1 chọn $u=\sin x$ (lượng giác) mà lần 2 lại đổi sang chọn $u=e^x$ (mũ), ta sẽ nhận được đồng nhất thức vô ích $I = I$; cần giữ nhất quán họ hàm làm $u$. (2) Khi giải phương trình $I = \dots - I$ cho tích phân bất định, cần cộng hằng số $+C$ vào kết quả cuối cùng. (3) Đôi khi chọn $v = \int dv$ có thêm hằng số thuận tiện (ví dụ với $\int x\arctan x\,dx$, chọn $v = \frac{x^2+1}{2}$ thay vì $\frac{x^2}{2}$) sẽ giúp triệt tiêu mẫu số $1+x^2$ trực tiếp.
 </div>
 
 ## 6. Ứng dụng
@@ -179,8 +179,6 @@ $$Q=\int_0^1 te^{-t}\,dt=\Big[-(t+1)e^{-t}\Big]_0^1=1-\frac{2}{e}\approx 0.264\t
 - **Học máy và Xác suất (Kỳ vọng phân phối mũ):** Kỳ vọng của phân phối mũ với tham số tần suất $\lambda > 0$ là $E[X]=\int_0^\infty t\lambda e^{-\lambda t}\,dt$. Từng phần với $u=t$, $dv=\lambda e^{-\lambda t}\,dt$ cho $\int_0^b t\lambda e^{-\lambda t}\,dt=\dfrac{1}{\lambda}-\Bigl(b+\dfrac{1}{\lambda}\Bigr)e^{-\lambda b}$, và khi $b\to\infty$ được $E[X]=\dfrac{1}{\lambda}$ (tích phân suy rộng, bài 05_05). Thời gian chờ trung bình bằng nghịch đảo của tần suất xuất hiện sự kiện.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -236,7 +234,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 <details markdown="1">
 <summary>Gợi ý Tầng 4</summary>
 
-7. $A = \int x e^{x^2}\,dx$ dùng **đổi biến** $u = x^2$ (ra $\frac{1}{2}e^{x^2}+C$). $C = \int x e^x\,dx$ dùng **từng phần** ($u=x, dv=e^x\,dx$). Còn $B = \int x^2 e^{x^2}\,dx = \frac{1}{2}\int x \cdot (2x e^{x^2}\,dx)$ nếu từng phần một bước sẽ ra $\frac{1}{2}x e^{x^2} - \frac{1}{2}\int e^{x^2}\,dx$, dẫn tới $\int e^{x^2}\,dx$ không có nguyên hàm sơ cấp!
+7. $A = \int x e^{x^2}\,dx$ dùng **đổi biến** $u = x^2$ (ra $\frac{1}{2}e^{x^2}+C$). $C = \int x e^x\,dx$ dùng **từng phần** ($u=x, dv=e^x\,dx$). Còn $B = \int x^2 e^{x^2}\,dx = \frac{1}{2}\int x \cdot (2x e^{x^2}\,dx)$ nếu từng phần một bước sẽ ra $\frac{1}{2}x e^{x^2} - \frac{1}{2}\int e^{x^2}\,dx$, dẫn tới $\int e^{x^2}\,dx$ không có nguyên hàm sơ cấp.
 8. Ký hiệu $\int \frac{1}{x}\,dx$ biểu thị **họ** các nguyên hàm sai khác nhau một hằng số $C$, chứ không phải một số thực duy nhất. Đẳng thức đúng phải là $F(x) = 1 + G(x)$ với hai hằng số có thể chênh nhau $1$, nên không thể trừ $I$ ở cả hai vế để suy ra $0=1$.
 {: start="7"}
 
@@ -244,14 +242,14 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Phương pháp bảng – Tabular Integration)* Khi tính $\int x^4 e^{2x}\,dx$, phải từng phần $4$ lần liên tiếp. Hãy tìm hiểu **phương pháp lập bảng** (cột trái lấy đạo hàm liên tiếp $x^4 \to 4x^3 \to \dots \to 0$, cột phải lấy nguyên hàm liên tiếp $e^{2x} \to \frac{1}{2}e^{2x} \to \dots$, nhân chéo đan dấu $+, -, +, -, +$) và kiểm tra lại kết quả của Ví dụ 2 ($\int x^2\sin x\,dx$) bằng bảng chỉ trong $10$ giây!
+9. *(Phương pháp bảng – Tabular Integration)* Khi tính $\int x^4 e^{2x}\,dx$, phải từng phần $4$ lần liên tiếp. Tìm hiểu **phương pháp lập bảng** (cột trái lấy đạo hàm liên tiếp $x^4 \to 4x^3 \to \dots \to 0$, cột phải lấy nguyên hàm liên tiếp $e^{2x} \to \frac{1}{2}e^{2x} \to \dots$, nhân chéo đan dấu $+, -, +, -, +$) và kiểm tra lại kết quả của Ví dụ 2 ($\int x^2\sin x\,dx$) bằng bảng.
 10. *(Liên kết giải tích nhiều biến)* Định lý tích phân từng phần 1 chiều $\int_a^b u\,dv = [uv]_a^b - \int_a^b v\,du$ là phiên bản đơn giản nhất của định lý nổi tiếng nào trong giải tích vector (Chương 14–15)?
 {: start="9"}
 
 <details markdown="1">
 <summary>Gợi ý Tầng 5</summary>
 
-9. Với $\int x^2\sin x\,dx$: cột đạo hàm là $x^2, 2x, 2, 0$; cột nguyên hàm là $\sin x, -\cos x, -\sin x, \cos x$. Nhân chéo đan dấu: $+x^2(-\cos x) - 2x(-\sin x) + 2(\cos x) = -x^2\cos x + 2x\sin x + 2\cos x + C$, khớp hoàn toàn Ví dụ 2!
+9. Với $\int x^2\sin x\,dx$: cột đạo hàm là $x^2, 2x, 2, 0$; cột nguyên hàm là $\sin x, -\cos x, -\sin x, \cos x$. Nhân chéo đan dấu: $+x^2(-\cos x) - 2x(-\sin x) + 2(\cos x) = -x^2\cos x + 2x\sin x + 2\cos x + C$, khớp hoàn toàn với Ví dụ 2.
 10. Tổng quát hóa lên nhiều chiều chính là **Công thức tích phân từng phần theo định lý phân kỳ (Divergence Theorem / Green's identity)** (Chương 15): chuyển đạo hàm từ một hàm sang hàm kia và xuất hiện tích phân trên biên $\partial \Omega$ (tương ứng với giá trị tại hai đầu mút $a, b$).
 {: start="9"}
 

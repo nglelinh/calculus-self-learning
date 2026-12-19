@@ -23,7 +23,7 @@ excerpt: "Đa thức Taylor bậc n, phần dư dạng Lagrange và dạng Peano
 
 ## 1. Bài toán mở đầu: Máy tính "tính" $\sin x$ và $e^x$ bằng cách nào?
 
-Hãy tưởng tượng bạn đang lập trình cho một bộ vi điều khiển nhỏ (như trên cảm biến hoặc tàu thăm dò) chỉ có bộ xử lý thực hiện nhanh bốn phép toán cơ bản $+, -, \times, /$. Cảm biến cần tính $\sin(0.5)$ hoặc $\sqrt{1.1}$ với sai số nhỏ hơn $10^{-5}$. Bộ vi điều khiển không thể lưu một bảng tra vô hạn mọi giá trị của $\sin x$!
+Xét bài toán lập trình cho một bộ vi điều khiển nhỏ (như trên cảm biến hoặc tàu thăm dò) chỉ có bộ xử lý thực hiện nhanh bốn phép toán cơ bản $+, -, \times, /$. Cảm biến cần tính $\sin(0.5)$ hoặc $\sqrt{1.1}$ với sai số nhỏ hơn $10^{-5}$. Bộ vi điều khiển không thể lưu một bảng tra vô hạn mọi giá trị của $\sin x$.
 
 Ở bài 02_04, ta đã dùng **xấp xỉ tuyến tính** (tiếp tuyến):
 
@@ -42,7 +42,7 @@ Công thức Taylor trả lời trọn vẹn cả hai câu hỏi đó.
 ![Đa thức Taylor T1, T3, T5 xấp xỉ sin x]({{ site.baseurl }}/img/chapter08/08_01_taylor_polynomials.svg)
 *Khi bậc đa thức Taylor tăng ($T_1 \to T_3 \to T_5$), đường cong đa thức ôm sát $\sin x$ trên khoảng ngày càng rộng quanh $0$.*
 
-Muốn một đa thức $T_n(x)$ bậc không quá $n$ bám sát nhất có thể vào đồ thị $y = f(x)$ gần điểm $x = a$, chiến lược tự nhiên là bắt $T_n(x)$ và $f(x)$ phải "giống hệt nhau" tại $x = a$ ở nhiều cấp độ nhất có thể:
+Để một đa thức $T_n(x)$ bậc không quá $n$ xấp xỉ tốt nhất đồ thị $y = f(x)$ gần điểm $x = a$, ta yêu cầu $T_n(x)$ và $f(x)$ trùng khớp tại $x = a$ đến nhiều cấp đạo hàm nhất có thể:
 
 1. **Bậc $0$ (Hằng số):** Khớp *vị trí* $T_0(a) = f(a) \implies T_0(x) = f(a)$. Đồ thị là đường nằm ngang.
 2. **Bậc $1$ (Tiếp tuyến):** Khớp thêm *độ dốc* $T_1'(a) = f'(a) \implies T_1(x) = f(a) + f'(a)(x-a)$.
@@ -111,7 +111,7 @@ suy ra $R_n(x) = \varphi(a) = \dfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$.
 </div>
 
 **Điểm cần lưu ý:**
-- Với $n = 0$, Định lý 1 chính là **định lý giá trị trung bình Lagrange**: $f(x) - f(a) = f'(c)(x-a)$. Như vậy công thức Taylor là sự tổng quát tự nhiên của định lý Lagrange lên bậc cao!
+- Với $n = 0$, Định lý 1 chính là **định lý giá trị trung bình Lagrange**: $f(x) - f(a) = f'(c)(x-a)$. Như vậy, công thức Taylor tổng quát hóa định lý Lagrange lên bậc cao.
 - Trong thực hành, ta thường không biết chính xác $c$, nhưng chỉ cần chặn được đạo hàm cấp $n+1$: nếu $\lvert f^{(n+1)}(t)\rvert \le M$ với mọi $t$ giữa $a$ và $x$ thì
 
 $$\lvert R_n(x)\rvert \le \frac{M}{(n+1)!}\lvert x-a\rvert^{n+1}.$$
@@ -128,7 +128,7 @@ $$f(x) = T_n(x) + o\big((x-a)^n\big) \quad \text{khi } x \to a,$$
 nghĩa là $\displaystyle\lim_{x\to a}\frac{R_n(x)}{(x-a)^n} = 0$.
 </div>
 
-Khi $f$ có đạo hàm cấp $n+1$ bị chặn quanh $a$, điều này suy ra ngay từ Định lý 1 vì $\dfrac{\lvert R_n(x)\rvert}{\lvert x-a\rvert^n} \le \dfrac{M}{(n+1)!}\lvert x-a\rvert \to 0$. Dạng Peano giúp tính giới hạn cực nhanh, thay thế cho nhiều bước dùng quy tắc L'Hôpital liên tiếp:
+Khi $f$ có đạo hàm cấp $n+1$ bị chặn quanh $a$, điều này suy ra ngay từ Định lý 1 vì $\dfrac{\lvert R_n(x)\rvert}{\lvert x-a\rvert^n} \le \dfrac{M}{(n+1)!}\lvert x-a\rvert \to 0$. Dạng Peano giúp tính giới hạn nhanh chóng, thay thế cho nhiều bước dùng quy tắc L'Hôpital liên tiếp:
 
 $$\lim_{x\to 0}\frac{\sin x - x}{x^3} = \lim_{x\to 0}\frac{\left(x - \tfrac{x^3}{6} + o(x^3)\right) - x}{x^3} = \lim_{x\to 0}\left(-\frac{1}{6} + \frac{o(x^3)}{x^3}\right) = -\frac{1}{6}.$$
 
@@ -158,7 +158,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 1. Sai số giảm khoảng $100$ đến $300$ lần mỗi bước: tỷ số hai chặn liên tiếp là $\dfrac{0.5^2}{(n+2)(n+3)}$, vừa có $0.25$ vừa có tích hai số nguyên tăng dần ở mẫu.
 2. Tại $x = 2.0$, $x^n$ tăng theo cấp số nhân trước khi $(n+1)!$ thắng thế, nên ở $n = 7$ sai số vẫn còn $1.36\times 10^{-3}$ (gấp gần $300{,}000$ lần so với tại $x = 0.5$).
 3. Vì tại $x = 0.5$, $\cos c$ gần với $\cos 0 = 1$ (sai khác dưới $13\%$), nên chặn $\lvert \sin^{(n+2)}(c)\rvert \le 1$ rất sát với giá trị thực.
-4. Không nên dùng trực tiếp $T_n(100)$ vì $100^n / n!$ ban đầu phình to khổng lồ trước khi giảm (gây tràn số và triệt tiêu thảm họa ở bài 08_06). Thay vào đó, ta dùng tính tuần hoàn đưa $100$ về khoảng nhỏ $[-\pi/4, \pi/4]$ trước rồi mới dùng đa thức Taylor!
+4. Không nên dùng trực tiếp $T_n(100)$ vì $100^n / n!$ ban đầu tăng rất lớn trước khi giảm (gây tràn số và triệt tiêu thảm họa ở bài 08_06). Thay vào đó, ta dùng tính tuần hoàn đưa $100$ về khoảng nhỏ $[-\pi/4, \pi/4]$ trước rồi mới dùng đa thức Taylor.
 
 </details>
 </div>
@@ -194,11 +194,9 @@ Khi huấn luyện mô hình với hàm mất mát $L(w)$ quanh trọng số hi�
 $$L(w+h) \approx L(w) + L'(w)h + \frac{1}{2}L''(w)h^2.$$
 
 - **Gradient Descent** chỉ dùng xấp xỉ bậc $1$ ($L(w) + L'(w)h$), không biết độ cong nên phải dò tốc độ học $\eta$.
-- **Phương pháp Newton** (bài 03_05) cực tiểu hóa ngay đa thức bậc $2$ theo $h$ bằng cách giải $L'(w) + L''(w)h = 0$, cho bước nhảy tối ưu $h = -\dfrac{L'(w)}{L''(w)}$. Độ cong $L''(w)$ tự động điều chỉnh kích thước bước đi!
+- **Phương pháp Newton** (bài 03_05) cực tiểu hóa ngay đa thức bậc $2$ theo $h$ bằng cách giải $L'(w) + L''(w)h = 0$, cho bước nhảy tối ưu $h = -\dfrac{L'(w)}{L''(w)}$. Độ cong $L''(w)$ tự động điều chỉnh kích thước bước đi.
 
 ## 7. Bài tập và mở rộng
-
-Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán học**: Tính toán, Hiểu bản chất, Phân tích, So sánh – Phản biện, và Khám phá, kèm phần bài tập bổ sung theo phong cách Demidovich.
 
 **Tầng 1 – Tính toán (Computational).**
 
@@ -260,7 +258,7 @@ Hệ thống bài tập được sắp xếp theo **5 tầng năng lực toán h
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Đa thức Taylor tối ưu hóa độ khớp tại **một điểm** $a$, nên sai số nhỏ xíu gần $a$ nhưng phình to ở hai đầu đoạn $[a-h, a+h]$. Hãy tìm hiểu về **đa thức xấp xỉ đều (minimax)** và **đa thức Chebyshev**: bằng cách phân bố các nút nội suy dày hơn ở gần hai đầu mút, làm thế nào chúng giảm được sai số cực đại trên cả đoạn so với đa thức Taylor cùng bậc?
+9. *(Đọc thêm)* Đa thức Taylor tối ưu hóa độ khớp tại **một điểm** $a$, nên sai số rất nhỏ gần $a$ nhưng tăng lớn ở hai đầu đoạn $[a-h, a+h]$. Hãy tìm hiểu về **đa thức xấp xỉ đều (minimax)** và **đa thức Chebyshev**: bằng cách phân bố các nút nội suy dày hơn ở gần hai đầu mút, làm thế nào chúng giảm được sai số cực đại trên cả đoạn so với đa thức Taylor cùng bậc?
 {: start="9"}
 
 **Bổ sung (phong cách Demidovich).**

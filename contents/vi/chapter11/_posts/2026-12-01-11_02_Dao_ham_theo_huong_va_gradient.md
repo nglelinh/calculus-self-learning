@@ -35,7 +35,7 @@ excerpt: "Đạo hàm theo hướng, vector gradient, chứng minh gradient là 
 ![Vector gradient vuông góc với đường đồng mức]({{ site.baseurl }}/img/chapter11/11_02_gradient_orthogonal_contours.svg)
 *Vector gradient $\nabla f$ luôn vuông góc với đường đồng mức đi qua điểm xét và chỉ theo hướng hàm tăng nhanh nhất.*
 
-Nhờ quy tắc chuỗi (bài 11_01), nếu hàm $f$ khả vi tại $a$, thì chuyển động thẳng $a + h\mathbf{u}$ với vector đơn vị $\mathbf{u} = (u_1, u_2)$ chỉ là sự kết hợp tuyến tính của hai thành phần $u_1$ theo trục $Ox$ và $u_2$ theo trục $Oy$. Do đó, ta không cần tính giới hạn lại cho từng hướng: chỉ cần gom $(f_x, f_y)$ thành một vector — **vector gradient** $\nabla f$ — rồi lấy tích vô hướng với $\mathbf{u}$!
+Nhờ quy tắc chuỗi (bài 11_01), nếu hàm $f$ khả vi tại $a$, thì chuyển động thẳng $a + h\mathbf{u}$ với vector đơn vị $\mathbf{u} = (u_1, u_2)$ chỉ là sự kết hợp tuyến tính của hai thành phần $u_1$ theo trục $Ox$ và $u_2$ theo trục $Oy$. Do đó, ta không cần tính giới hạn lại cho từng hướng: chỉ cần gom $(f_x, f_y)$ thành một vector — **vector gradient** $\nabla f$ — rồi lấy tích vô hướng với $\mathbf{u}$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa.** Với vector đơn vị $u$ ($\lVert u\rVert = 1$), **đạo hàm theo hướng** $u$ của $f$ tại $a$ là
@@ -55,14 +55,14 @@ $$D_uf(a)=\lim_{h\to 0}\frac{f(a+hu)-f(a)}{h}.$$
 
 <div class="textbook-example" markdown="1">
 **Ví dụ 1.** Tính đạo hàm của $f=x^2+3xy$ tại $(1,2)$ theo hướng vector $\mathbf{v}=(3,4)$.
-- Chuẩn hóa thành vector đơn vị: $u=\dfrac{(3,4)}{5}$. (Quên chuẩn hóa là sai lầm phổ biến nhất!)
+- Chuẩn hóa thành vector đơn vị: $u=\dfrac{(3,4)}{5}$ (cần lưu ý chuẩn hóa vector hướng về độ dài đơn vị).
 - Tính gradient: $\nabla f=(2x+3y,3x) \implies \nabla f(1,2)=(8,3)$.
 - Đạo hàm theo hướng: $D_uf=(8\cdot 3+3\cdot 4)/5=36/5=7.2$.
 </div>
 
 ## 3. Hai tính chất vàng của Gradient
 
-Từ công thức tích vô hướng $D_uf = \nabla f \cdot u = \lVert\nabla f\rVert\lVert u\rVert\cos\theta = \lVert\nabla f\rVert\cos\theta$, mọi tính chất hình học của gradient hiện ra lập tức:
+Từ công thức tích vô hướng $D_uf = \nabla f \cdot u = \lVert\nabla f\rVert\lVert u\rVert\cos\theta = \lVert\nabla f\rVert\cos\theta$, các tính chất hình học của gradient được suy ra trực tiếp:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý 2 (Ý nghĩa hình học của Gradient).** Giả sử $f$ khả vi tại $a$ và $\nabla f(a)\ne 0$.
@@ -103,7 +103,7 @@ với $\eta>0$ là **tốc độ học** (learning rate).
 
 Xét hàm mất mát có hai trục lệch tỷ lệ $L=(w_1-1)^2+10w_2^2$, $\nabla L=(2(w_1-1),20w_2)$. Mỗi bước cập nhật nhân $(w_1-1)$ với $(1-2\eta)$ và nhân $w_2$ với $(1-20\eta)$:
 - Với $\eta=0.05$ từ $(0,1)$: $w_2$ nhảy ngay về $0$ sau một bước, còn $w_1$ tiến chậm tới $1$.
-- Với $\eta=0.1$: $1 - 20(0.1) = -1$, nên $w_2$ dao động $1, -1, 1, \dots$ mãi mãi không hội tụ!
+- Với $\eta=0.1$: $1 - 20(0.1) = -1$, nên $w_2$ dao động $1, -1, 1, \dots$ và không hội tụ.
 
 Đường đồng mức bị kéo dẹt (tỷ lệ độ cong $10:1$) buộc $\eta$ phải rất nhỏ để không văng khỏi thung lũng hẹp, làm chậm trục còn lại — đó là động lực ra đời của momentum, Adam, và phương pháp Newton (bài 11_04).
 
