@@ -61,6 +61,8 @@ Ngược lại, dãy $a_n = (-1)^n$ nhảy qua lại giữa $-1$ và $1$ mãi m�
 
 {% include reel.html src="calc-0701-sequences-limits.mp4" caption="Định nghĩa giới hạn dãy qua ống epsilon quanh L, ba kiểu hành vi dãy, định lý kẹp và định lý Weierstrass cho dãy đơn điệu bị chặn (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0701-sequence-convergence-toolkit.mp4" caption="Chuyên sâu: Quy tắc giới hạn dãy và hàm liên tục, định lý kẹp, định lý đơn điệu bị chặn và bẫy điểm bất động giả khi giải dãy truy hồi (video có lời, khoảng 3 phút 6 giây)." %}
+
 ## 3. Khám phá quy luật: Thí nghiệm số với ba kiểu dãy
 
 <div class="textbook-example" markdown="1">

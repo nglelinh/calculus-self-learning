@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.880
+Nhân tử Lagrange λ chính là 'giá bóng' của ràng buộc — tăng 1 đơn vị tài nguyên, tối ưu tăng λ!
+
+00:00:18.000 --> 00:00:27.600
+Nhiều ràng buộc: ∇f(x*) = λ₁∇g₁(x*) + … + λ_m∇g_m(x*) và g_i(x*) = 0.
+
+00:00:34.125 --> 00:00:43.885
+Điều kiện chính quy (LICQ): các vectơ ∇g₁, …, ∇g_m phải độc lập tuyến tính.
+
+00:00:50.375 --> 00:01:00.775
+Định lý Bao (Envelope): d f*(c) / dc = λ*(c) — chính là giá bóng (shadow price)!
+
+00:01:07.292 --> 00:01:19.772
+Δf* ≈ λ* · Δc — ước lượng tức thì giá trị của việc nới lỏng ràng buộc!
+
+00:01:26.292 --> 00:01:37.412
+Bất đẳng thức g_i(x) ≤ 0: nâng cấp Lagrange thành điều kiện KKT!
+
+00:01:43.917 --> 00:01:58.637
+4 điều kiện KKT (min f, g_i ≤ 0): dừng • g_i ≤ 0 • λ_i ≥ 0 • λ_i·g_i = 0.
+
+00:02:05.167 --> 00:02:19.167
+Độ lệch bù: g_i < 0 (chưa chạm biên) ⇒ λ_i = 0 • λ_i > 0 ⇒ bắt buộc g_i = 0!
+
+00:02:25.667 --> 00:02:38.547
+Ứng dụng SVM: điểm nằm xa lề có λ_i = 0 • điểm chạm lề có λ_i > 0 (Support Vectors!).
+
+00:02:45.042 --> 00:02:56.402
+Tóm tắt: ∇f = Σλ_i∇g_i • λ = df*/dc (giá bóng) • KKT & độ lệch bù λ_i·g_i = 0.

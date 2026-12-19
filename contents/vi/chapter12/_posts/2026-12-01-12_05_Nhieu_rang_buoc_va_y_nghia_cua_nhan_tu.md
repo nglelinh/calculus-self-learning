@@ -55,6 +55,8 @@ Hệ $(1,2,3)=\lambda(1,-1,1)+\mu(2x,2y,0)$. Thành phần $z$: $\lambda=3$. Suy
 
 {% include reel.html src="calc-1205-multi-constraints-lagrange.mp4" caption="Mở rộng Lagrange cho nhiều ràng buộc, định lý Bao giải mã nhân tử lambda là giá bóng của ràng buộc, điều kiện KKT cho bất đẳng thức và ứng dụng trong cơ học, kinh tế, SVM (video có lời, khoảng 3 phút 8 giây)." %}
 
+{% include reel.html src="calc-1205-shadow-price-kkt.mp4" caption="Chuyên sâu: Định lý Bao và ý nghĩa giá bóng của nhân tử Lagrange, mở rộng sang bất đẳng thức KKT, độ lệch bù và nghiệm thưa SVM (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Bản chất của nhân tử: Định lý bao
 
 <div class="textbook-theorem" markdown="1">

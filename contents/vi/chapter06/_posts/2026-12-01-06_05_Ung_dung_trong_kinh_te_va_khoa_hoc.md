@@ -44,6 +44,8 @@ Thoạt nhìn, kinh tế, tài chính và y học chẳng liên quan gì đến 
 
 {% include reel.html src="calc-0605-economics-science-apps.mp4" caption="Thặng dư tiêu dùng và thặng dư sản xuất dưới góc nhìn tích phân, dòng tiền liên tục và định luật Poiseuille lưu lượng ống mạch tỷ lệ với lũy thừa bậc bốn của bán kính (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0605-surplus-poiseuille.mp4" caption="Chuyên sâu: Thặng dư tiêu dùng và sản xuất, dòng chảy tầng parabol, định luật Poiseuille bậc bốn của bán kính và đo cung lượng tim bằng tích phân (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Khám phá quy luật: Tác động lũy thừa bậc $4$ trong định luật Poiseuille
 
 <div class="textbook-example" markdown="1">
