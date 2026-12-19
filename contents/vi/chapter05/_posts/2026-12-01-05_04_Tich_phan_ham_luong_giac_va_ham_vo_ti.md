@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Tích phân hàm lượng giác và hàm vô tỉ"
+title: "Tích phân hàm lượng giác và hàm vô tỷ"
 chapter: '05'
 order: 4
 lang: vi
