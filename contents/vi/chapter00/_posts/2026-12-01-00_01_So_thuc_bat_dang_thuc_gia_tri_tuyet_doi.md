@@ -74,6 +74,8 @@ và $\lvert x-a\rvert>r \iff x<a-r$ hoặc $x>a+r$.
 
 {% include reel.html src="calc-0001-abs-inequality-sup.mp4" caption="Trực giác |x−a| < r là khoảng cách trên trục số, giải |x−1|+|x+2|=5, bất đẳng thức tam giác và tiêu chuẩn ε cho sup." %}
 
+{% include reel.html src="calc-0001-abs-triangle-sup.mp4" caption="Chuyên sâu: Trị tuyệt đối đo khoảng cách |x − a| < δ, bất đẳng thức tam giác và ngược, mẹo chèn trung gian, max vs sup/inf, tiên đề đầy đủ của ℝ và tính chất Archimedes (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Bản chất toán học: Bất đẳng thức tam giác và kỹ thuật chia khoảng
 
 Tại sao $\lvert a+b\rvert \le \lvert a\rvert + \lvert b\rvert$ lại mang tên *bất đẳng thức tam giác* và xuất hiện ở khắp mọi nơi trong giải tích?

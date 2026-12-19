@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.080
+Giá trị tuyệt đối là thước đo khoảng cách nền tảng của toàn bộ giải tích!
+
+00:00:17.667 --> 00:00:29.827
+Ý nghĩa hình học: |x − a| < δ  ⇔  a − δ < x < a + δ.
+
+00:00:36.750 --> 00:00:47.950
+Bất đẳng thức tam giác: |a + b| ≤ |a| + |b|  (mọi a, b ∈ ℝ).
+
+00:00:54.875 --> 00:01:04.635
+Bất đẳng thức tam giác ngược: ||a| − |b|| ≤ |a − b|.
+
+00:01:11.583 --> 00:01:23.103
+Kỹ thuật chèn trung gian: |x − z| ≤ |x − y| + |y − z|.
+
+00:01:30.042 --> 00:01:42.042
+Khoảng (0, 1): KHÔNG có max, nhưng có sup(0, 1) = 1 và inf(0, 1) = 0!
+
+00:01:49.000 --> 00:02:00.520
+Tiên đề đầy đủ: tập S ≠ ∅ bị chặn trên trong ℝ ⇒ tồn tại sup S ∈ ℝ!
+
+00:02:07.458 --> 00:02:20.978
+Đặc trưng ε: ∀ε > 0, ∃x ∈ S sao cho s − ε < x ≤ s.
+
+00:02:27.917 --> 00:02:38.637
+Tính chất Archimedes: ∀ε > 0, ∃n ∈ ℕ sao cho 0 < 1/n < ε.
+
+00:02:45.583 --> 00:02:55.983
+|x − a| < δ • |a + b| ≤ |a| + |b| • sup/inf & Tiên đề đầy đủ • 1/n < ε.
