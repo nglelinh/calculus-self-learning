@@ -68,6 +68,8 @@ tức là với mọi $\varepsilon > 0$, tồn tại $N$ (*không phụ thuộc 
 
 {% include reel.html src="calc-0805-uniform-conv-fourier.mp4" caption="Phân biệt hội tụ điểm và hội tụ đều qua ống 2ε, tiêu chuẩn Weierstrass M-test, phân tích sóng vuông thành chuỗi Fourier và hiện tượng Gibbs tại điểm gián đoạn (video có lời, khoảng 3 phút 2 giây)." %}
 
+{% include reel.html src="calc-0805-gibbs-weierstrass-audit.mp4" caption="Chuyên sâu: Bẫy hội tụ từng điểm với xⁿ, chuẩn sup-norm của hội tụ đều, tiêu chuẩn Weierstrass M-test, điều kiện đổi giới hạn với đạo hàm và hiện tượng Gibbs ~8.95% ở sóng vuông (video có lời, khoảng 3 phút 3 giây)." %}
+
 ## 3. Bản chất toán học: Các định lý bảo toàn và Tiêu chuẩn Weierstrass
 
 Khi đồ thị $f_n$ đã nằm gọn trong "cái ống" bề rộng $2\varepsilon$ quanh $f$, mọi hiện tượng gai nhọn hay đứt gãy bị triệt tiêu hoàn toàn:

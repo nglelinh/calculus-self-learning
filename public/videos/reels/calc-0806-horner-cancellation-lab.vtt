@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.960
+1 − cos(10⁻⁸) trên máy tính = 0.0! Bí mật của sai số IEEE 754 & sơ đồ Horner.
+
+00:00:20.083 --> 00:00:33.523
+IEEE 754 FP64: ε_máy ≈ 2.22 × 10⁻¹⁶ (~15–17 chữ số có nghĩa).
+
+00:00:40.000 --> 00:00:53.360
+Triệt tiêu thảm họa: trừ hai số gần bằng nhau làm mất sạch chữ số có nghĩa!
+
+00:00:59.833 --> 00:01:10.553
+Sửa lỗi: 1 − cos x = 2 sin²(x/2) — loại bỏ hoàn toàn phép trừ nguy hiểm!
+
+00:01:17.042 --> 00:01:28.322
+Hai nguồn sai số: chặt cụt O(h) vs làm tròn O(ε/h) — tạo đường cong chữ U!
+
+00:01:34.792 --> 00:01:47.432
+Bước tối ưu: sai phân tiến h* ≈ √ε ≈ 1.5×10⁻⁸ • trung tâm h* ≈ ∛ε ≈ 6×10⁻⁶!
+
+00:01:53.917 --> 00:02:05.597
+Sơ đồ Horner: p(x) = a₀ + x(a₁ + x(a₂ + …)) — chỉ n phép nhân, nhanh & ổn định!
+
+00:02:12.083 --> 00:02:24.963
+Thu gọn miền: eˣ = 2ᵏ · eʳ với |r| ≤ ln(2)/2 — đa thức bậc thấp vẫn siêu chính xác!
+
+00:02:31.458 --> 00:02:44.258
+Trong AI (FP16/BF16), ε lớn hơn FP64 rất nhiều ⇒ bắt buộc ổn định số học!
+
+00:02:50.750 --> 00:03:01.550
+4 quy tắc vàng: khử triệt tiêu • h tối ưu • Horner O(n) • thu gọn miền!
