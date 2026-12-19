@@ -77,6 +77,35 @@ Chia cho diện tích $2\pi R^2$: trọng tâm của vỏ bán cầu ở độ c
 $$\int_0^1\int_0^2 y\sqrt{2+4y^2}\,dy\,dx=\Big[\frac{(2+4y^2)^{3/2}}{12}\Big]_0^2=\frac{18^{3/2}-2^{3/2}}{12}=\frac{13\sqrt 2}{3}\approx 6.13.$$
 </div>
 
+
+**Ví dụ 4 (Mặt nón tròn xoay — tham số hóa trực tiếp hay mặt đồ thị?).** Tính $\iint_S z\,dS$, trong đó $S$ là phần mặt nón $z = \sqrt{x^2 + y^2}$ nằm giữa hai mặt phẳng $z = 1$ và $z = 3$.
+
+- **Bước 1 — Dùng công thức mặt đồ thị $z = g(x, y)$.** Với $g(x, y) = \sqrt{x^2 + y^2}$ (khả vi với $(x, y) \ne (0, 0)$):
+  $$g_x = \frac{x}{\sqrt{x^2 + y^2}}, \qquad g_y = \frac{y}{\sqrt{x^2 + y^2}}.$$
+  Do đó:
+  $$dS = \sqrt{1 + g_x^2 + g_y^2}\,dA = \sqrt{1 + \frac{x^2 + y^2}{x^2 + y^2}}\,dA = \sqrt{2}\,dA.$$
+  *(Ý nghĩa hình học rất đẹp: mặt nón nghiêng đúng $45^\circ$ so với mặt phẳng $Oxy$, nên mọi mảnh diện tích trên nón gấp đúng $\sqrt{2}$ lần bóng của nó dưới sàn!)*
+- **Bước 2 — Đọc miền chiếu $D$ trên mặt $Oxy$.** Vì $1 \le z \le 3$ và $z = r$, miền $D$ là hình vành khăn $1 \le x^2 + y^2 \le 9$.
+- **Bước 3 — Chuyển sang tọa độ cực và tính:**
+  $$\iint_S z\,dS = \iint_D \sqrt{x^2 + y^2}\cdot\sqrt{2}\,dA = \sqrt{2}\int_0^{2\pi}\int_1^3 r \cdot r\,dr\,d\theta = 2\pi\sqrt{2}\left[\frac{r^3}{3}\right]_1^3 = \frac{52\pi\sqrt{2}}{3}.$$
+  *(Kiểm tra nhanh diện tích khi đặt $f = 1$: $\iint_S 1\,dS = \sqrt{2}\cdot\pi(3^2 - 1^2) = 8\pi\sqrt{2}$, khớp công thức diện tích xung quanh nón cụt $\pi(R_1 + R_2)\ell = \pi(1+3)(2\sqrt{2}) = 8\pi\sqrt{2}$!)*
+
+**Ví dụ 5 (Mặt trụ thẳng đứng — không viết được dạng $z = g(x, y)$!).** Tính khối lượng vỏ trụ $S: x^2 + y^2 = 4$, $0 \le z \le 3$, với mật độ khối lượng mặt $\rho(x, y, z) = z + 1$.
+
+- **Bước 1 — Tham số hóa mặt trụ.** Dùng góc $\theta$ và chiều cao $z$:
+  $$r(\theta, z) = (2\cos\theta,\, 2\sin\theta,\, z), \qquad 0 \le \theta \le 2\pi, \quad 0 \le z \le 3.$$
+- **Bước 2 — Tính yếu tố diện tích $dS$:**
+  $$r_\theta = (-2\sin\theta,\, 2\cos\theta,\, 0), \qquad r_z = (0, 0, 1),$$
+  $$r_\theta \times r_z = (2\cos\theta,\, 2\sin\theta,\, 0) \implies \|r_\theta \times r_z\| = 2.$$
+  Vậy $dS = 2\,d\theta\,dz$ (rất trực quan: mở phẳng vỏ trụ thành hình chữ nhật dài $2\pi R = 4\pi$, cao $3$!).
+- **Bước 3 — Tính tích phân khối lượng:**
+  $$M = \iint_S (z + 1)\,dS = \int_0^{2\pi}\int_0^3 (z + 1)\cdot 2\,dz\,d\theta = 4\pi\left[\frac{z^2}{2} + z\right]_0^3 = 4\pi\left(\frac{9}{2} + 3\right) = 30\pi.$$
+
+### Cạm bẫy thường gặp khi làm bài
+- **Cố ép mặt trụ $x^2 + y^2 = R^2$ thành $z = g(x, y)$:** Không làm được vì mặt trụ đứng không biểu diễn được $z$ theo $(x, y)$. Hãy dùng tham số $(\theta, z)$ hoặc đổi sang $x = g(y, z)$ cho từng nửa.
+- **Thay $dS = dA$:** Sai nghiêm trọng! Yếu tố diện tích mặt cong luôn **phóng đại** so với bóng chiếu dưới mặt phẳng theo hệ số $\sqrt{1 + g_x^2 + g_y^2} \ge 1$ (bằng $1$ chỉ khi mặt nằm ngang).
+- **Quên thay $z = g(x, y)$ vào hàm dưới dấu tích phân:** Khi chiếu về $D$ trên mặt phẳng $Oxy$, biểu thức bên trong $\iint_D$ chỉ được còn $x$ và $y$ — mọi chữ $z$ đều phải được thay bằng phương trình mặt $S$.
+
 ## 4. Ứng dụng: Mômen quán tính vỏ cầu và Nhiệt độ hành tinh
 
 **Vật lý: Mômen quán tính của vỏ cầu rỗng.** Vỏ cầu mỏng đồng chất bán kính $R$, khối lượng $M$ (mật độ mặt $\sigma = \tfrac{M}{4\pi R^2}$): dùng kết quả đối xứng ở Ví dụ 1 (phóng theo $R$), $\iint_S (x^2+y^2)\,dS = \tfrac23 R^2\cdot 4\pi R^2$, nhân với $\sigma$ được:

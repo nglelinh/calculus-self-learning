@@ -88,6 +88,33 @@ Cùng điểm đầu và điểm cuối, nhưng công khác nhau ($\tfrac23 \ne 
 **Ví dụ 3 (Trọng lực – không phụ thuộc đường đi).** $F=(0,0,-mg)$. Với **mọi** đường $r(t)$ nối điểm độ cao $h_1$ tới $h_2$: $F\cdot r'=-mg\,z'(t)$, nên công là $-mg(h_2-h_1)$, chỉ phụ thuộc độ cao đầu cuối! (Bài 14_04 sẽ giải thích trọn vẹn điều kiện phân biệt hai loại trường này.)
 </div>
 
+
+**Ví dụ 4 (Cùng một đường cong, nhưng đi ngược chiều đổi dấu).** Cho $F(x, y) = (y^2, x)$ và đoạn thẳng $C$ nối từ $A(0, 0)$ đến $B(2, 4)$.
+
+- **Bước 1 — Tham số hóa $C$ theo chiều $A \to B$:**
+  $$r(t) = (2t, 4t), \qquad t \in [0, 1] \implies r'(t) = (2, 4).$$
+- **Bước 2 — Tính $F(r(t))$ và tích vô hướng $F(r(t)) \cdot r'(t)$:**
+  $$F(r(t)) = ((4t)^2, 2t) = (16t^2, 2t),$$
+  $$F(r(t)) \cdot r'(t) = 16t^2 \cdot 2 + 2t \cdot 4 = 32t^2 + 8t.$$
+- **Bước 3 — Tích phân theo $t$:**
+  $$\int_C F \cdot dr = \int_0^1 (32t^2 + 8t)\,dt = \left[\frac{32}{3}t^3 + 4t^2\right]_0^1 = \frac{44}{3}.$$
+- **Nhận xét về hướng:** Nếu đi ngược từ $B(2,4)$ về $A(0,0)$ dọc cùng đoạn thẳng đó ($-C$), công đổi dấu ngay thành $\int_{-C} F \cdot dr = -\frac{44}{3}$ — khác hẳn tích phân đường loại một (luôn giữ nguyên dấu).
+
+**Ví dụ 5 (Tích phân dạng vi phân $\int_C P\,dx + Q\,dy$ trong $\mathbb{R}^2$).** Tính $I = \int_C (x\,y\,dx + x^2\,dy)$, với $C$ là cung parabol $y = x^2$ đi từ $(0, 0)$ đến $(2, 4)$.
+
+- **Bước 1 — Tham số hóa tự nhiên theo $x$:**
+  Chọn $x = t$, $y = t^2$ với $t$ chạy từ $0$ đến $2$. Khi đó $dx = dt$ và $dy = 2t\,dt$.
+- **Bước 2 — Thay đồng thời cả $x, y$ lẫn $dx, dy$:**
+  $$xy\,dx + x^2\,dy = (t \cdot t^2)\,dt + t^2(2t\,dt) = 3t^3\,dt.$$
+- **Bước 3 — Tính tích phân:**
+  $$I = \int_0^2 3t^3\,dt = \left[\frac{3}{4}t^4\right]_0^2 = \frac{3}{4}\cdot 16 = 12.$$
+  *(Mẹo kiểm tra chiều: vì $C$ đi từ $x=0$ đến $x=2$, cận dưới bắt buộc là $0$ và cận trên là $2$, bất kể $2$ lớn hơn hay nhỏ hơn $0$!)*
+
+### Cạm bẫy thường gặp khi làm bài
+- **Nhầm sang độ dài cung $ds$:** Tích phân đường **loại hai** $\int_C F \cdot dr = \int_a^b F(r(t)) \cdot r'(t)\,dt$ **không có** dấu chuẩn $\|r'(t)\|$ và **không** chia cho $\|r'(t)\|$.
+- **Viết sai chiều cận $a, b$:** Luôn đặt $t = a$ ứng với **điểm đầu** và $t = b$ ứng với **điểm cuối** của đường định hướng $C$. Đôi khi $a > b$ hoàn toàn bình thường (ví dụ đi theo góc $\theta$ giảm từ $\pi$ về $0$).
+- **Quên thay $dx, dy$ khi viết dạng vi phân:** Trong $\int_C P\,dx + Q\,dy$, sau khi chọn tham số $t$, phải đổi **tất cả** $x, y, z$ và **cả** $dx = x'(t)\,dt$, $dy = y'(t)\,dt$, $dz = z'(t)\,dt$.
+
 ## 5. Ứng dụng
 
 **Vật lý: Lực không bảo toàn (Ma sát).** Lực ma sát luôn ngược chiều vận tốc ($F\cdot T=-\mu N$), nên công là $-\mu N\cdot(\text{độ dài đường đi})$. Đường đi càng dài càng tốn công, và công quanh một vòng kín luôn âm (khác $0$).

@@ -88,6 +88,37 @@ Nhờ đảo thứ tự, biến $y$ thừa số xuất hiện tự nhiên để 
 **Ví dụ 3 (Diện tích miền phẳng).** Diện tích miền $D$ chính là $\iint_D 1\,dA$. Miền giữa $y=x^2$ và $y=x$ có diện tích $\int_0^1(x-x^2)\,dx=\tfrac16$.
 </div>
 
+
+**Ví dụ 4 (Miền phải tách làm hai nếu quét sai hướng).** Tính $\iint_D x\,dA$, trong đó $D$ là miền phẳng bị chặn bởi đường thẳng $y = x - 1$ và parabol $y^2 = 2x + 6$.
+
+- **Bước 1 — Tìm giao điểm.** Từ $y = x - 1$ suy ra $x = y + 1$. Thế vào $y^2 = 2x + 6$:
+  $$y^2 = 2(y + 1) + 6 = 2y + 8 \implies y^2 - 2y - 8 = 0 \implies (y - 4)(y + 2) = 0.$$
+  Hai giao điểm là $A(-1, -2)$ và $B(5, 4)$.
+- **Bước 2 — Chọn tia quét thông minh.** Nếu quét **tia dọc** ($dy\,dx$), từ $x = -3$ đến $x = -1$ miền bị chặn giữa hai nhánh parabol $y = \pm\sqrt{2x+6}$, còn từ $x = -1$ đến $x = 5$ lại bị chặn giữa $y = x - 1$ và $y = \sqrt{2x+6}$ — phải tách thành **hai** tích phân! Ngược lại, nếu quét **tia ngang** ($dx\,dy$), với mọi $y \in [-2, 4]$ tia luôn đi vào parabol $x = \tfrac{1}{2}y^2 - 3$ và đi ra đường thẳng $x = y + 1$. Chỉ cần **một** tích phân duy nhất!
+- **Bước 3 — Đặt cận và tính từng bước:**
+  $$\iint_D x\,dA = \int_{-2}^{4} \int_{\frac{1}{2}y^2 - 3}^{y + 1} x\,dx\,dy = \int_{-2}^{4} \left[\frac{x^2}{2}\right]_{\frac{1}{2}y^2 - 3}^{y + 1} dy.$$
+  Tính hiệu bình phương (rút $\tfrac{1}{2}$ ra ngoài):
+  $$\begin{aligned}
+  \frac{1}{2}\int_{-2}^{4}\left[(y+1)^2 - \left(\frac{1}{2}y^2 - 3\right)^2\right]dy
+  &= \frac{1}{2}\int_{-2}^{4}\left(-\frac{1}{4}y^4 + 4y^2 + 2y - 8\right)dy \\
+  &= \frac{1}{2}\left[-\frac{y^5}{20} + \frac{4y^3}{3} + y^2 - 8y\right]_{-2}^{4} = \frac{1}{2}\cdot\frac{360}{5} = 36.
+  \end{aligned}$$
+  *(Mẹo kiểm tra nhanh: thử đặt $f = 1$ để tính diện tích $D$, ta được $\int_{-2}^4 (y + 4 - \tfrac{1}{2}y^2)\,dy = 18$. Vì trung bình hoành độ của $D$ nằm quanh $x \approx 2$, tích phân $\iint_D x\,dA = 36 = 2 \cdot 18$ hoàn toàn hợp lý!)*
+
+**Ví dụ 5 (Đảo thứ tự tích phân có chứa hàm $e^{x^2}$).** Tính $J = \int_0^1 \int_{2y}^{2} e^{x^2}\,dx\,dy$.
+
+- **Bước 1 — Đọc miền $D$ từ cận.** Cận gốc nói: $0 \le y \le 1$ và $2y \le x \le 2$. Vẽ tam giác với ba đỉnh $(0,0)$, $(2,0)$, $(2,1)$ (cạnh xiên là $x = 2y$, tức $y = x/2$).
+- **Bước 2 — Đổi sang quét tia dọc.** Khi $x$ chạy từ $0$ đến $2$, tia dọc đi vào tại đáy $y = 0$ và thoát ra tại cạnh xiên $y = x/2$.
+- **Bước 3 — Tính tích phân mới:**
+  $$J = \int_0^2 \int_0^{x/2} e^{x^2}\,dy\,dx = \int_0^2 \frac{x}{2}\,e^{x^2}\,dx.$$
+  Đặt $u = x^2 \implies du = 2x\,dx \implies \frac{x}{2}\,dx = \frac{1}{4}\,du$. Khi $x = 0$ thì $u = 0$; khi $x = 2$ thì $u = 4$:
+  $$J = \frac{1}{4}\int_0^4 e^u\,du = \frac{e^4 - 1}{4}.$$
+
+### Cạm bẫy thường gặp khi làm bài
+- **Cận ngoài chứa biến:** Tích phân kép xác định luôn cho ra **một con số**, vì vậy cận của dấu tích phân **ngoài cùng** bắt buộc phải là **hằng số**.
+- **Đảo thứ tự mà quên đảo cận:** Không bao giờ được đổi $\int_0^1\int_x^1 f\,dy\,dx$ thành $\int_x^1\int_0^1 f\,dx\,dy$! Bắt buộc phải vẽ miền $D$ rồi đọc lại cận từ đầu.
+- **Đặt nhầm "đường vào" và "đường ra":** Trên miền loại I, cận dưới là đường nằm **thấp hơn**; trên miền loại II, cận dưới là đường nằm **bên trái**. Nếu kết quả diện tích $\iint_D 1\,dA$ ra số âm thì gần như chắc chắn bạn đã viết ngược hai cận.
+
 ## 5. Ứng dụng: Xác suất của cặp biến ngẫu nhiên
 
 Nếu $(X,Y)$ có hàm mật độ xác suất đồng thời $p(x,y) \ge 0$ ($\iint_{\mathbb{R}^2} p\,dA = 1$), thì xác suất rơi vào biến cố $D$ là $P\big((X,Y)\in D\big)=\iint_D p\,dA$:
