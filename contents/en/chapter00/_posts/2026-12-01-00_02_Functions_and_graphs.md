@@ -203,8 +203,6 @@ Functions, inverse functions, and graph transformations form the direct modeling
 
 ## 7. Exercises and extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory & Extension, followed by Demidovich-style synthesis problems.
-
 **Tier 1 – Computational.**
 
 1. Find the domain of $f(x)=\ln(x^2-9)$.

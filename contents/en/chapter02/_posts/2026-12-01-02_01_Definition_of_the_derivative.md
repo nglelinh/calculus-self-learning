@@ -153,8 +153,6 @@ Depending on whether we have an *explicit formula* or only *discrete numerical d
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**, followed by a Demidovich-style synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Use the definition to compute the derivative of $f(x) = 3x^2 - x$.

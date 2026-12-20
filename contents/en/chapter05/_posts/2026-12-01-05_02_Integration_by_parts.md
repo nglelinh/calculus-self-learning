@@ -178,8 +178,6 @@ $$Q=\int_0^1 te^{-t}\,dt=\Big[-(t+1)e^{-t}\Big]_0^1=1-\frac{2}{e}\approx 0.264\t
 
 ## 7. Exercises and extensions
 
-The exercises are organised across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\int x\cos x\,dx$ and $\int\arctan x\,dx$.

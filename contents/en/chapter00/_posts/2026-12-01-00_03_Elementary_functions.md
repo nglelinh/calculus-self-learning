@@ -201,8 +201,6 @@ The inverse of the sigmoid is the **logit** function in logistic regression: $\s
 
 ## 7. Exercises and extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory & Extension, followed by Demidovich-style synthesis problems.
-
 **Tier 1 – Computational.**
 
 1. Compute $\log_2 48-\log_2 3$ and $e^{2\ln3}$.

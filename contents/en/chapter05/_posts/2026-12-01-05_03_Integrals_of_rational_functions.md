@@ -176,8 +176,6 @@ Each simple fraction $\dfrac{1}{s+a}$ corresponds in the time domain to a decayi
 
 ## 7. Exercises and extensions
 
-The exercises are organised across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\int\dfrac{dx}{x(x+1)}$.

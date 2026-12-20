@@ -186,8 +186,6 @@ At $x = 0$: $\sigma(0) = \tfrac{1}{2}$ and $\sigma'(0) = \tfrac{1}{4}$. A single
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**, followed by a Demidovich-style synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Differentiate $x^3e^x$ and $\dfrac{x^2-1}{x^2+1}$.

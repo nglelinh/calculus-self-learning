@@ -160,8 +160,6 @@ The slope of the trajectory at time $t$ is $\dfrac{dy}{dx} = \dfrac{y'(t)}{x'(t)
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**, followed by a Demidovich-style synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Differentiate $\arctan(2x)$ and $\ln(\cos x)$.

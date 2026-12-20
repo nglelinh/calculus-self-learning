@@ -169,8 +169,6 @@ By Theorem 2, the sequence converges to some limit $L > 0$. Taking limits in the
 
 ## 7. Exercises and extensions
 
-The exercises are organised into **5 tiers of mathematical proficiency**, followed by supplementary Demidovich-style problems.
-
 **Tier 1 – Computational.**
 
 1. Find $\lim\dfrac{3n^2+1}{n^2-n}$ and $\lim\dfrac{(-1)^n}{n}$.

@@ -159,8 +159,6 @@ If $f'(x) \ne 0$ and the learning rate $\eta > 0$ is small enough, the right-han
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**, followed by a Demidovich-style synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Compute $f''$ for $f(x) = x\ln x$ and $f(x) = e^{-x^2}$.

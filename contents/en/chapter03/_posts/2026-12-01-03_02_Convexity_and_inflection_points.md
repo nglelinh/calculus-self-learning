@@ -179,8 +179,6 @@ That is why linear regression and logistic regression are always guaranteed to f
 
 ## 7. Exercises and Extensions
 
-The exercises are structured across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory, followed by a Demidovich synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Find the intervals of convexity/concavity and the inflection points of $f(x) = x^3 - 6x^2 + 5$.

@@ -171,8 +171,6 @@ As in Example 3: acceleration $\to$ velocity $\to$ position—each step is an an
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\int\left(5x^4-3\sqrt x+\dfrac2x\right)dx$.

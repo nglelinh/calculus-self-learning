@@ -168,8 +168,6 @@ A multilayer neural network has a Lipschitz constant bounded above by the produc
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**, followed by a Demidovich-style synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Find $c$ in Lagrange's mean value theorem for $f(x) = x^2 - 3x$ on $[1, 4]$.

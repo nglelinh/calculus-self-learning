@@ -190,8 +190,6 @@ At water height $h$, the volume is $\tfrac{\pi}{2}h^2$: at half height ($h=2\tex
 
 ## 7. Exercises and Extensions
 
-The exercises below are structured across **5 levels of mathematical proficiency**, followed by supplementary problem-solving practice.
-
 **Tier 1 – Computational.**
 
 1. Find the area enclosed by $y=x^2$ and $y=2x$.

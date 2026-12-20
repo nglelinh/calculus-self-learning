@@ -161,8 +161,6 @@ From the growth hierarchy in Example 2: $\dfrac{n\log n}{n^2} = \dfrac{\log n}{n
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**, followed by a Demidovich synthesis problem set for Chapter 2.
-
 **Tier 1 – Computational.**
 
 1. Compute $\lim_{x\to 0}\dfrac{\tan x - x}{x^3}$.

@@ -170,8 +170,6 @@ The earliest neural network (the perceptron) used the step activation $H(x)=1$ f
 
 ## 7. Exercises and extensions
 
-The exercises are organized into **5 levels of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Where is $f(x)=\dfrac{x^2-x}{x}$ discontinuous, and of what kind?

@@ -169,8 +169,6 @@ both of which follow directly from Example 3 via the substitution $u = \sqrt{a}\
 
 ## 7. Exercises and extensions
 
-The exercises are organised across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\Gamma(5)$ and $\Gamma(\tfrac{7}{2})$.

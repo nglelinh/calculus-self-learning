@@ -199,8 +199,6 @@ A classic technique in Demidovich (Ch. 3, Sec. 1, Problems 857–860) is proving
 
 ## 7. Exercises and Extensions
 
-The exercises are structured across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory, followed by a Demidovich synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Find the intervals of monotonicity and the extrema of $f(x) = x^4 - 2x^2$.

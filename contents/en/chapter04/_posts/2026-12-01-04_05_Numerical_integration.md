@@ -203,8 +203,6 @@ When an analytical formula for a smooth function $f(x)$ is known but no elementa
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $T_4$ and $S_4$ for $\int_0^2 x^3\,dx$. Compare with the exact value $4$.

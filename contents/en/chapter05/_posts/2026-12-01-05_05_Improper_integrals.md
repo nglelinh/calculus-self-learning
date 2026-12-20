@@ -175,8 +175,6 @@ Improper integrals are the natural language for describing processes that extend
 
 ## 7. Exercises and extensions
 
-The exercises are organised across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\int_1^\infty\dfrac{dx}{x^3}$ and $\int_0^1\dfrac{dx}{\sqrt{x}}$.

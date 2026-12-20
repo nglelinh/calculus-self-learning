@@ -176,8 +176,6 @@ A particle moves along a line with velocity $v(t)=t-2$ (m/s), $0\le t\le4$.
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\int_0^3\lvert x-1\rvert\,dx$ geometrically.

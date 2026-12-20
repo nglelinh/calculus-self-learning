@@ -173,8 +173,6 @@ From the geometric series formula $\sum_{n=0}^\infty ar^n = \dfrac{a}{1-r}$, a w
 
 ## 7. Exercises and extensions
 
-The exercises are organised into **5 tiers of mathematical proficiency**, followed by supplementary Demidovich-style problems.
-
 **Tier 1 – Computational.**
 
 1. Compute $\sum_{n=0}^\infty\left(\tfrac{2}{3}\right)^n$ and $\sum_{n=1}^\infty 3\left(-\tfrac{1}{2}\right)^n$.

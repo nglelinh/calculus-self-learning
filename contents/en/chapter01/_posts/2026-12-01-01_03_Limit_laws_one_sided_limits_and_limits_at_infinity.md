@@ -168,8 +168,6 @@ As production scales up ($q\to\infty$), $\dfrac{5000}{q} \to 0$ so $\bar C(q)\to
 
 ## 7. Exercises and extensions
 
-The exercises are organized into **5 levels of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\lim_{x\to-1}\dfrac{x^2+3x+2}{x+1}$.

@@ -175,8 +175,6 @@ The inflection point occurs at $P = \dfrac{K}{2}$: when the product reaches **ha
 
 ## 7. Exercises and Extensions
 
-The exercises are structured across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory, followed by a Demidovich synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Find the asymptotes of $f(x) = \dfrac{2x^2 + 3x}{x + 1}$.

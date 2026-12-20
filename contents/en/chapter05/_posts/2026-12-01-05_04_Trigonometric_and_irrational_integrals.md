@@ -173,8 +173,6 @@ Substituting $x=a\tan t$ gives the antiderivative $\displaystyle\int\frac{dx}{(x
 
 ## 7. Exercises and extensions
 
-The exercises are organised across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\int\cos^3 x\,dx$ and $\int_0^\pi\sin^2 x\,dx$.

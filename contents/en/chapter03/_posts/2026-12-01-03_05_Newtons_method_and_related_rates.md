@@ -204,8 +204,6 @@ $$\frac{dC}{dt} = C'(q)\frac{dq}{dt} = (0.02 \cdot 100 + 5) \cdot 10 = 70\text{ 
 
 ## 7. Exercises and Extensions
 
-The exercises are structured across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory, followed by a comprehensive Chapter 3 Demidovich problem set.
-
 **Tier 1 – Computational.**
 
 1. Write Newton's iteration for $\sqrt[3]{5}$ and compute $x_1, x_2$ starting from $x_0 = 2$.

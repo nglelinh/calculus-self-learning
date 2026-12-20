@@ -167,8 +167,6 @@ By Theorem 1, the error is at most the next term $\tfrac{1}{6!}=\tfrac{1}{720}\a
 
 ## 7. Exercises and extensions
 
-The exercises are organised into **5 tiers of mathematical proficiency**, followed by supplementary Demidovich-style problems.
-
 **Tier 1 – Computational.**
 
 1. Classify as absolutely convergent, conditionally convergent, or divergent: $\sum\dfrac{(-1)^n}{\sqrt{n}}$, $\sum\dfrac{(-1)^n n}{n+1}$, $\sum\dfrac{(-1)^n}{2^n}$.

@@ -207,8 +207,6 @@ The absolute errors add up to $10\,\Omega$, while the relative error remains $10
 
 ## 7. Exercises and extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory & Extension, followed by a Demidovich-style synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Solve $\lvert x+4\rvert<3$.

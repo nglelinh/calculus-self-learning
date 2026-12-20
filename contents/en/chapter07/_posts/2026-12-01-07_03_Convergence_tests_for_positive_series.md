@@ -188,8 +188,6 @@ Thus, whenever $\rho = 1$, we must switch to comparison with a $p$-series, the i
 
 ## 7. Exercises and extensions
 
-The exercises are organised into **5 tiers of mathematical proficiency**, followed by supplementary problems and a Demidovich corner.
-
 **Tier 1 – Computational.**
 
 1. Decide convergence: $\sum\dfrac{1}{n^3+n}$, $\sum\dfrac{1}{2n-1}$.

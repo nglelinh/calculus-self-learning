@@ -171,8 +171,6 @@ More frequent compounding yields more, but the gain is capped above by $e^r$—t
 
 ## 8. Exercises and extensions
 
-The exercises are organized into **5 levels of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\lim_{x\to0}\dfrac{\tan 2x}{x}$.

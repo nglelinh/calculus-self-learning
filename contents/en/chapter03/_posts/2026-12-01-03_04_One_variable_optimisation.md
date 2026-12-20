@@ -167,8 +167,6 @@ Since $L''(w) = 2\sum x_i^2 > 0$, $L$ is strictly convex, so this is the unique 
 
 ## 7. Exercises and Extensions
 
-The exercises are structured across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory, followed by a Demidovich synthesis set.
-
 **Tier 1 – Computational.**
 
 1. Two positive numbers add up to $20$. What is their largest possible product?

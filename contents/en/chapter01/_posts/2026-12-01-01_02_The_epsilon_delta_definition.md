@@ -166,8 +166,6 @@ If a model $f$ satisfies $\lvert f(x)-f(y)\rvert\le K\lvert x-y\rvert$ (with Lip
 
 ## 7. Exercises and extensions
 
-The exercises are organized into **5 levels of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Prove $\lim_{x\to2}(5x-2)=8$. What is $\delta$ for $\varepsilon=0.1$?

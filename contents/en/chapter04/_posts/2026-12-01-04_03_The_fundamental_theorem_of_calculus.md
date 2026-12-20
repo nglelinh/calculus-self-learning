@@ -171,8 +171,6 @@ $$P(X\le x)=\int_0^x\lambda e^{-\lambda t}\,dt=\Big[-e^{-\lambda t}\Big]_0^x=1-e
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $\int_1^4\left(2x-\dfrac1{\sqrt x}\right)dx$ and $\int_0^{\pi/2}\cos x\,dx$.

@@ -186,8 +186,6 @@ Quantifier reasoning, proof by contradiction, and $\varepsilon$–$\delta$ estim
 
 ## 7. Exercises and extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical & Proof, Comparative & Critical Thinking, and Exploratory & Extension.
-
 **Tier 1 – Computational.**
 
 1. Negate the statement: "Every student in the class has at least one test scored 10."

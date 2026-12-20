@@ -157,8 +157,6 @@ A profit function $\Pi(q)$ continuous in output $q\in[0,q_{\max}]$ is guaranteed
 
 ## 7. Exercises and extensions
 
-The exercises are organized into **5 levels of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Show that $x^5-3x+1=0$ has a root in $(0,1)$.

@@ -185,8 +185,6 @@ As in Example 3, distance is the "area" under the velocity–time graph. By the 
 
 ## 7. Exercises and Extensions
 
-The exercises are organized across **5 tiers of mathematical proficiency**: Computational, Conceptual, Analytical, Comparative, and Exploratory.
-
 **Tier 1 – Computational.**
 
 1. Compute $L_4$ and $R_4$ for $f(x)=x^3$ on $[0,2]$. The true area is $4$; does it lie between the two sums?

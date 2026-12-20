@@ -186,8 +186,6 @@ The general term does not tend to $0$: the Cauchy product **diverges** even thou
 
 ## 7. Exercises and extensions
 
-The exercises are organised into **5 tiers of mathematical proficiency**, followed by the **Demidovich Problem Set (Chapter 7)**.
-
 **Tier 1 – Computational.**
 
 1. Compute the Cauchy product of $\sum_{n\ge 0} x^n$ and $\sum_{n\ge 0}(-1)^n x^n$ for $\lvert x\rvert < 1$, and verify that it matches $\dfrac{1}{1-x^2}$.
