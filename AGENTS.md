@@ -118,3 +118,8 @@ Custom plugins need the Actions-based deploy (`.github/workflows/jekyll.yml`), n
 ## Course conventions
 
 See `PLAN.md` and `.cursor/rules/lecture-notes-rule.mdc` (course-specific rule for this course).
+
+## University Exams / Đề thi các trường
+
+Xem `.cursor/rules/university-exams-rule.mdc`. Khi tìm thấy đề thi đại học phù hợp với môn học, thu thập ảnh đề gốc và đăng vào mục **Đề thi** (`Exam Problems`) của khóa học: ảnh đề gốc dạng lưới 2×2, bảng đáp án nhanh kèm bài học tham chiếu, lời giải ngắn gom theo chủ đề có link bài học, song ngữ Việt – Anh.
+Nếu đề mới gặp khi duyệt Facebook, gửi giảng viên duyệt trước. Rà soát độ phủ bài học và đề xuất mục cần bổ sung; kiểm tra tính toán, LaTeX và link trước khi đăng.
