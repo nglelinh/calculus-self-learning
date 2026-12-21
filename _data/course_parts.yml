@@ -12,3 +12,6 @@ parts:
   - title_vi: "Giai đoạn IV: Từ cục bộ đến toàn cục"
     title_en: "Stage IV: From Local Change to Global Structure"
     chapters: [13, 14, 15]
+  - title_vi: "Đề thi"
+    title_en: "Exam Problems"
+    chapters: [16]
