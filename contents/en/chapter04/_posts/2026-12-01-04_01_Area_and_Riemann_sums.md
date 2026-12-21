@@ -245,7 +245,7 @@ As in Example 3, distance is the "area" under the velocity–time graph. By the 
 
 **Tier 5 – Exploratory.**
 
-9. *(Further reading)* Explore the concepts of the **upper Darboux sum** $U(f, P)$ and **lower Darboux sum** $L(f, P)$ (where instead of choosing arbitrary sample points $\xi_i$, one takes $\sup$ and $\inf$ of $f$ on each subinterval). Prove that every Riemann sum for a partition $P$ is trapped between $L(f, P)$ and $U(f, P)$. What does this suggest for the general definition of the integral in lesson 04_02?
+9. *(Further reading)* Explore the concepts of the **upper Darboux sum** $U(f, P)$ and **lower Darboux sum** $L(f, P)$ (where instead of choosing arbitrary sample points $\xi_i$, one takes $\sup$ and $\inf$ of $f$ on each subinterval). Prove that every Riemann sum for a partition $P$ is trapped between $L(f, P)$ and $U(f, P)$. What does this suggest for the general definition of the integral in lesson 04_02? (See [Darboux sums and the integrability criterion]({{ '/contents/en/chapter04/04_02_The_definite_integral_and_its_properties/' | relative_url }}#darboux-sums) in lesson 04_02.)
 {: start="9"}
 
 <details markdown="1">

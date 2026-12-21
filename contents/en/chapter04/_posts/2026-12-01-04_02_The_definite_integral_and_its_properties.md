@@ -85,6 +85,61 @@ The symbol $\int$ is an elongated S (sum), and $dx$ recalls $\Delta x$. The vari
 
 Endpoint conventions: $\int_a^af(x)\,dx=0$ and $\int_b^af(x)\,dx=-\int_a^bf(x)\,dx$.
 
+### Darboux sums and the integrability criterion
+{: #darboux-sums}
+
+Let $f \colon [a, b] \to \mathbb{R}$ be bounded and let $P = \{a = x_0 < x_1 < \dots < x_n = b\}$ be a partition of $[a, b]$. On each subinterval $[x_{i-1}, x_i]$, set
+
+$$m_i = \inf_{[x_{i-1}, x_i]} f, \qquad M_i = \sup_{[x_{i-1}, x_i]} f .$$
+
+<div class="textbook-definition" markdown="1">
+**Definition 2 (Darboux sums).** The lower Darboux sum and the upper Darboux sum of $f$ for the partition $P$ are
+
+$$L(f, P) = \sum_{i=1}^n m_i\,\Delta x_i, \qquad U(f, P) = \sum_{i=1}^n M_i\,\Delta x_i .$$
+</div>
+
+Since $m_i \le f(\xi_i) \le M_i$ for every sample point $\xi_i$, every Riemann sum for $P$ is trapped: $L(f, P) \le \sum f(\xi_i)\,\Delta x_i \le U(f, P)$.
+
+A partition $P'$ is a **refinement** of $P$ if $P \subset P'$.
+
+<div class="textbook-theorem" markdown="1">
+**Monotonicity under refinement.** If $P'$ is a refinement of $P$, then
+
+$$L(f, P) \le L(f, P') \le U(f, P') \le U(f, P).$$
+
+Consequently $L(f, P_1) \le U(f, P_2)$ for any two partitions $P_1, P_2$.
+</div>
+
+Adding a point $c$ inside a subinterval $[x_{i-1}, x_i]$, the $\inf$ on each new subinterval is at least $m_i$ and the $\sup$ on each new subinterval is at most $M_i$, so the lower sum does not decrease and the upper sum does not increase; repeating this for each added point gives the inequality above. For any two partitions, $L(f, P_1) \le L(f, P_1 \cup P_2) \le U(f, P_1 \cup P_2) \le U(f, P_2)$.
+
+The set of lower sums is bounded above (by every upper sum) and the set of upper sums is bounded below, so the **lower integral** and the **upper integral**
+
+$$\underline{\int_a^b} f = \sup_P L(f, P), \qquad \overline{\int_a^b} f = \inf_P U(f, P)$$
+
+exist, and always $\underline{\int_a^b} f \le \overline{\int_a^b} f$.
+
+<div class="textbook-statement" markdown="1">
+**Darboux integrability criterion.** A bounded function $f$ is integrable on $[a, b]$ if and only if for every $\varepsilon > 0$ there exists a partition $P$ of $[a, b]$ such that
+
+$$U(f, P) - L(f, P) < \varepsilon .$$
+
+This is equivalent to $\underline{\int_a^b} f = \overline{\int_a^b} f$, and then the common value equals $\int_a^b f(x)\,dx$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Example (A step function with one discontinuity).** Consider on $[0, 2]$ the function
+
+$$f(x) = \begin{cases} 1, & 0 \le x < 1, \\ 3, & 1 \le x \le 2. \end{cases}$$
+
+Let $\varepsilon > 0$. Choose $h > 0$ with $h < 1$ and $4h < \varepsilon$, and take $P = \{0,\ 1 - h,\ 1 + h,\ 2\}$. On $[0, 1 - h]$ the function equals $1$, on $[1 + h, 2]$ it equals $3$, and on $[1 - h, 1 + h]$ one has $\inf f = 1$, $\sup f = 3$. Hence
+
+$$U(f, P) - L(f, P) = (3 - 1)\cdot 2h = 4h < \varepsilon .$$
+
+By the Darboux criterion, $f$ is integrable on $[0, 2]$, and $\int_0^2 f(x)\,dx = 1\cdot 1 + 3\cdot 1 = 4$.
+</div>
+
+For the Dirichlet function $D$ on $[0, 1]$, every subinterval has $\inf D = 0$ and $\sup D = 1$, so $U(D, P) - L(D, P) = 1$ for every partition $P$: the criterion fails and $D$ is not integrable.
+
 <div class="textbook-theorem" markdown="1">
 **Theorem 1 (Integrable functions).** On a closed interval $[a,b]$:
 
@@ -276,6 +331,7 @@ by considering $P(t)=\displaystyle\int_a^b \big(f(x)+t\,g(x)\big)^2\,dx \ge 0$ f
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Formal definition:** $\int_a^b f(x)\,dx = \lim_{\lVert P\rVert\to 0}\sum f(\xi_i)\Delta x_i$, independent of the partition and sample points as the mesh size tends to $0$.
+- **Darboux sums:** For bounded $f$, $L(f, P) \le U(f, P)$; refinement increases the lower sum and decreases the upper sum. $f$ is integrable if and only if for every $\varepsilon > 0$ there is a partition $P$ with $U(f, P) - L(f, P) < \varepsilon$.
 - **Integrability conditions:** Continuous functions, monotone functions, and bounded functions with finitely many discontinuities are integrable. The Dirichlet function is bounded but densely discontinuous, so it is not Riemann integrable.
 - **Core properties:** Linearity, interval additivity, comparison, bounds $m(b-a)\le\int_a^b f\le M(b-a)$, $\left\lvert\int_a^b f\right\rvert\le\int_a^b\lvert f\rvert$, and even/odd symmetry on $[-a, a]$.
 - **Physical distinction:** The integral of velocity $v(t)$ is displacement (signed); the integral of speed $\lvert v(t)\rvert$ is distance travelled.

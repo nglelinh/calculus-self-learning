@@ -247,7 +247,7 @@ Như ở Ví dụ 3, quãng đường là "diện tích" dưới đồ thị v�
 
 **Tầng 5 – Khám phá & Mở rộng (Exploratory).**
 
-9. *(Đọc thêm)* Tìm hiểu khái niệm **Tổng Darboux trên** $U(f, P)$ và **Tổng Darboux dưới** $L(f, P)$ (thay vì chọn điểm mẫu $\xi_i$ tùy ý, ta lấy $\sup$ và $\inf$ của $f$ trên từng đoạn con). Chứng minh rằng mọi tổng Riemann ứng với phân hoạch $P$ đều bị kẹp giữa $L(f, P)$ và $U(f, P)$. Điều này gợi ý gì cho cách định nghĩa tích phân tổng quát ở bài 04_02?
+9. *(Đọc thêm)* Tìm hiểu khái niệm **Tổng Darboux trên** $U(f, P)$ và **Tổng Darboux dưới** $L(f, P)$ (thay vì chọn điểm mẫu $\xi_i$ tùy ý, ta lấy $\sup$ và $\inf$ của $f$ trên từng đoạn con). Chứng minh rằng mọi tổng Riemann ứng với phân hoạch $P$ đều bị kẹp giữa $L(f, P)$ và $U(f, P)$. Điều này gợi ý gì cho cách định nghĩa tích phân tổng quát ở bài 04_02? (Xem [Tổng Darboux và tiêu chuẩn khả tích]({{ '/contents/vi/chapter04/04_02_Tich_phan_xac_dinh_va_tinh_chat/' | relative_url }}#tong-darboux) ở bài 04_02.)
 {: start="9"}
 
 <details markdown="1">

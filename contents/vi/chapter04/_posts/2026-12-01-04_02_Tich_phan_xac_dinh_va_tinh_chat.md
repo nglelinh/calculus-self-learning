@@ -92,6 +92,61 @@ Ký hiệu $\int$ là chữ S kéo dài (sum), $dx$ nhắc đến $\Delta x$. Bi
 
 Quy ước cận tích phân: $\int_a^af(x)\,dx=0$ và $\int_b^af(x)\,dx=-\int_a^bf(x)\,dx$.
 
+### Tổng Darboux và tiêu chuẩn khả tích
+{: #tong-darboux}
+
+Cho $f \colon [a, b] \to \mathbb{R}$ bị chặn và $P = \{a = x_0 < x_1 < \dots < x_n = b\}$ là một phân hoạch của $[a, b]$. Trên mỗi đoạn con $[x_{i-1}, x_i]$, đặt
+
+$$m_i = \inf_{[x_{i-1}, x_i]} f, \qquad M_i = \sup_{[x_{i-1}, x_i]} f .$$
+
+<div class="textbook-definition" markdown="1">
+**Định nghĩa 2 (Tổng Darboux).** Tổng Darboux dưới và tổng Darboux trên của $f$ ứng với phân hoạch $P$ là
+
+$$L(f, P) = \sum_{i=1}^n m_i\,\Delta x_i, \qquad U(f, P) = \sum_{i=1}^n M_i\,\Delta x_i .$$
+</div>
+
+Vì $m_i \le f(\xi_i) \le M_i$ với mọi điểm mẫu $\xi_i$, mọi tổng Riemann ứng với $P$ đều bị kẹp: $L(f, P) \le \sum f(\xi_i)\,\Delta x_i \le U(f, P)$.
+
+Phân hoạch $P'$ gọi là **tinh chế** của $P$ nếu $P \subset P'$.
+
+<div class="textbook-theorem" markdown="1">
+**Tính đơn điệu khi tinh chế.** Nếu $P'$ là tinh chế của $P$ thì
+
+$$L(f, P) \le L(f, P') \le U(f, P') \le U(f, P).$$
+
+Do đó $L(f, P_1) \le U(f, P_2)$ với hai phân hoạch bất kỳ $P_1, P_2$.
+</div>
+
+Thêm một điểm chia $c$ vào đoạn con $[x_{i-1}, x_i]$ thì $\inf$ trên mỗi đoạn con mới không nhỏ hơn $m_i$ và $\sup$ trên mỗi đoạn con mới không lớn hơn $M_i$, nên tổng dưới không giảm và tổng trên không tăng; lặp lại cho từng điểm thêm vào được bất đẳng thức trên. Với hai phân hoạch bất kỳ, $L(f, P_1) \le L(f, P_1 \cup P_2) \le U(f, P_1 \cup P_2) \le U(f, P_2)$.
+
+Tập các tổng dưới bị chặn trên (bởi mọi tổng trên) và tập các tổng trên bị chặn dưới, nên tồn tại **tích phân dưới** và **tích phân trên**
+
+$$\underline{\int_a^b} f = \sup_P L(f, P), \qquad \overline{\int_a^b} f = \inf_P U(f, P),$$
+
+và luôn có $\underline{\int_a^b} f \le \overline{\int_a^b} f$.
+
+<div class="textbook-statement" markdown="1">
+**Tiêu chuẩn khả tích Darboux.** Hàm bị chặn $f$ khả tích trên $[a, b]$ khi và chỉ khi với mọi $\varepsilon > 0$, tồn tại phân hoạch $P$ của $[a, b]$ sao cho
+
+$$U(f, P) - L(f, P) < \varepsilon .$$
+
+Điều này tương đương với $\underline{\int_a^b} f = \overline{\int_a^b} f$, và khi đó giá trị chung bằng $\int_a^b f(x)\,dx$.
+</div>
+
+<div class="textbook-example" markdown="1">
+**Ví dụ (Hàm bậc thang có một điểm gián đoạn).** Xét trên $[0, 2]$ hàm
+
+$$f(x) = \begin{cases} 1, & 0 \le x < 1, \\ 3, & 1 \le x \le 2. \end{cases}$$
+
+Cho $\varepsilon > 0$. Chọn $h > 0$ với $h < 1$ và $4h < \varepsilon$, rồi lấy $P = \{0,\ 1 - h,\ 1 + h,\ 2\}$. Trên $[0, 1 - h]$ hàm bằng $1$, trên $[1 + h, 2]$ hàm bằng $3$, còn trên $[1 - h, 1 + h]$ có $\inf f = 1$, $\sup f = 3$. Do đó
+
+$$U(f, P) - L(f, P) = (3 - 1)\cdot 2h = 4h < \varepsilon .$$
+
+Theo tiêu chuẩn Darboux, $f$ khả tích trên $[0, 2]$, và $\int_0^2 f(x)\,dx = 1\cdot 1 + 3\cdot 1 = 4$.
+</div>
+
+Với hàm Dirichlet $D$ trên $[0, 1]$, mọi đoạn con đều có $\inf D = 0$ và $\sup D = 1$, nên $U(D, P) - L(D, P) = 1$ với mọi phân hoạch $P$: tiêu chuẩn không thỏa, $D$ không khả tích.
+
 <div class="textbook-theorem" markdown="1">
 **Định lý 1 (Hàm khả tích).** Trên đoạn $[a,b]$:
 
@@ -283,6 +338,7 @@ bằng cách xét $P(t)=\displaystyle\int_a^b \big(f(x)+t\,g(x)\big)^2\,dx \ge 0
 
 <div class="content-box summary-box textbook-block" markdown="1">
 - **Định nghĩa chuẩn xác:** $\int_a^b f(x)\,dx = \lim_{\lVert P\rVert\to 0}\sum f(\xi_i)\Delta x_i$, độc lập với cách chia và cách chọn điểm mẫu khi bước chia lớn nhất tiến về $0$.
+- **Tổng Darboux:** Với $f$ bị chặn, $L(f, P) \le U(f, P)$; tinh chế làm tổng dưới tăng và tổng trên giảm. Hàm $f$ khả tích khi và chỉ khi với mọi $\varepsilon > 0$ có phân hoạch $P$ sao cho $U(f, P) - L(f, P) < \varepsilon$.
 - **Điều kiện khả tích:** Hàm liên tục, hàm đơn điệu, hàm bị chặn có hữu hạn điểm gián đoạn đều khả tích. Hàm Dirichlet bị chặn nhưng gián đoạn dày đặc nên không khả tích Riemann.
 - **Bộ tính chất chính:** Tuyến tính, cộng khoảng, so sánh, chặn $m(b-a)\le\int_a^b f\le M(b-a)$, $\left\lvert\int_a^b f\right\rvert\le\int_a^b\lvert f\rvert$, và tính đối xứng chẵn/lẻ trên $[-a, a]$.
 - **Phân biệt thực tế:** Tích phân của vận tốc $v(t)$ là độ dời (có dấu); tích phân của tốc độ $\lvert v(t)\rvert$ là quãng đường đi được.
