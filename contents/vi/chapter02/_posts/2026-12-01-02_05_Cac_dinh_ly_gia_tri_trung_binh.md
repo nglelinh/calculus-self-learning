@@ -31,6 +31,8 @@ Câu hỏi đặt ra: **Có khả năng nào xe đi được $15\text{ km}$ tron
 
 Trực giác nói không — nhưng toán học cần một lời khẳng định chặt chẽ: nếu vị trí $s(t)$ thay đổi liên tục và có vận tốc tức thời ở mọi thời điểm, thì **chắc chắn tồn tại ít nhất một thời điểm $c$ mà vận tốc tức thời $s'(c)$ bằng đúng vận tốc trung bình $100\text{ km/h}$**. Đó là nội dung của **Định lý giá trị trung bình Lagrange** — liên kết quan trọng nhất giữa *thông tin cục bộ* ($f'$) và *hành vi toàn cục* ($f$).
 
+{% include living-textbook.html src="living_textbook_calc_mvt.mp4" caption="Định lý giá trị trung bình Lagrange: trượt song song đường dây cung nối hai đầu mút [a, b] cho tới khi tiếp xúc đường cong tại điểm c có độ dốc tức thời bằng độ dốc trung bình (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Đường dây cung và tiếp tuyến song song
 
 ![Định lý giá trị trung bình Lagrange]({{ site.baseurl }}/img/chapter02/02_05_mvt_rolle.svg)
