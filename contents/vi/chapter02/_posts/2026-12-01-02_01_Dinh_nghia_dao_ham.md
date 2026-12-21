@@ -37,6 +37,8 @@ Nhưng tại $h = 0$, biểu thức có dạng $\dfrac{0}{0}$ không xác địn
 
 Cả ba bài toán trên đều dẫn về một khái niệm trung tâm của giải tích: **đạo hàm**.
 
+{% include living-textbook.html src="living_textbook_calc_derivative.mp4" caption="Định nghĩa đạo hàm: khi khoảng bước h tiến về 0, đường cát tuyến xoay mượt về tiếp tuyến và tỷ số sai phân hội tụ về độ dốc tức thời f′(a) (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Từ cát tuyến đến tiếp tuyến
 
 ![Cát tuyến tiến về tiếp tuyến tại (1, 1)]({{ site.baseurl }}/img/chapter02/02_01_secant_to_tangent.svg)

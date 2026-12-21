@@ -30,6 +30,8 @@ Xét bài toán tương ứng từ vật lý: nếu $v(t)$ là vận tốc và $
 
 **Câu hỏi lớn:** Hai khái niệm tưởng như hoàn toàn xa lạ—*độ dốc tiếp tuyến* (đạo hàm) và *diện tích dưới đường cong* (tích phân)—có phải thực chất là **hai phép toán ngược nhau** cho mọi hàm liên tục?
 
+{% include living-textbook.html src="living_textbook_calc_ftc.mp4" caption="Định lý cơ bản của giải tích: tốc độ tăng tức thời của hàm diện tích tích lũy F(x) chính bằng chiều cao f(x) của dải hình chữ nhật mỏng ở biên phải (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Tốc độ lớn lên của hàm diện tích
 
 ![Định lý cơ bản của giải tích]({{ site.baseurl }}/img/chapter04/04_03_ftc_area_derivative.svg)

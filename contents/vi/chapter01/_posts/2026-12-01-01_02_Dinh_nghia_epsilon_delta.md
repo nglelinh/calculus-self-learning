@@ -40,6 +40,8 @@ Nếu mạch đo đòi hỏi khắt khe hơn, chẳng hạn $\varepsilon = 0{,}0
 
 Ở bài 01_01, ta nói $\lim_{x\to a}f(x)=L$ nghĩa là "$f(x)$ gần $L$ tuỳ ý khi $x$ đủ gần $a$". Nhưng chữ *"gần tuỳ ý"* và *"đủ gần"* chưa đủ chặt chẽ để chứng minh toán học. Cauchy và Weierstrass ở thế kỷ XIX đã hình thức hóa hai cụm từ đó thành **quan hệ giữa hai đại lượng $\varepsilon$ và $\delta$**: với *mọi* ngưỡng sai số $\varepsilon > 0$ cho trước, luôn tồn tại một dung sai $\delta > 0$ tương ứng.
 
+{% include living-textbook.html src="living_textbook_calc_eps_delta.mp4" caption="Định nghĩa giới hạn ε–δ: khi dải sai số ngang ε thu hẹp, cửa sổ ngang δ co lại tương ứng giữ đường cong gọn trong dải mục tiêu (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Trò chơi dải ngang – dải dọc
 
 ![Định nghĩa giới hạn bằng dải ngang epsilon và dải dọc delta]({{ site.baseurl }}/img/chapter01/01_02_epsilon_delta.svg)
