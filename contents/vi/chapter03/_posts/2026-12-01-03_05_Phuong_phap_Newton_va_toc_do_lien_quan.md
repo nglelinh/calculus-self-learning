@@ -30,6 +30,8 @@ Bài học này nối kết hai câu hỏi thực tế cùng dựa trên sức m
 
 Cả hai bài toán đều quy về việc thay thế một quan hệ cong phức tạp bằng **xấp xỉ tuyến tính cục bộ** — chính là đường tiếp tuyến và quy tắc chuỗi.
 
+{% include living-textbook.html src="living_textbook_calc_newton.mp4" caption="Sách giáo khoa sống: Phương pháp Newton — hội tụ nhanh về nghiệm qua các đường tiếp tuyến." %}
+
 ## 2. Trực giác hình học: Tiếp tuyến thay đường cong & Ràng buộc chuyển động
 
 ![Phương pháp Newton hội tụ về căn bậc hai của 2]({{ site.baseurl }}/img/chapter03/03_05_newtons_method.svg)

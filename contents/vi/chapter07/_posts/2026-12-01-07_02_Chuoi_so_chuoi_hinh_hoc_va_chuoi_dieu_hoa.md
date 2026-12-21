@@ -31,6 +31,8 @@ Xét ba bài toán thực tế sau:
 
 Cả ba bài toán đều yêu cầu ta cộng **vô hạn** số hạng. Trực giác thông thường dễ mách bảo rằng "cộng mãi những số dương thì tổng phải tăng ra vô cùng". Tuy nhiên, một tổng vô hạn có thể hội tụ về một giá trị hữu hạn, trong khi một tổng khác có số hạng tổng quát tiến về $0$ vẫn phân kỳ ra vô cùng.
 
+{% include living-textbook.html src="living_textbook_calc_geom.mp4" caption="Sách giáo khoa sống: Chuỗi hình học — lấp đầy hình vuông đơn vị với tỉ số 1/2." %}
+
 ## 2. Trực giác hình học: Chiếc bánh chia đôi vs. chồng khối nhô khỏi mép bàn
 
 ![Chuỗi hình học hội tụ so với chuỗi điều hòa phân kỳ]({{ site.baseurl }}/img/chapter07/07_02_geometric_harmonic_series.svg)
