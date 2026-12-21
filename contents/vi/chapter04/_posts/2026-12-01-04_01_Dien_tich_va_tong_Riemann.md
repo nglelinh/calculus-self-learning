@@ -41,6 +41,8 @@ Phương pháp giải quyết gồm ba bước:
 
 Đạo hàm trả lời câu hỏi *"tại một thời điểm, đại lượng thay đổi nhanh bao nhiêu?"*. Tích phân trả lời câu hỏi ngược lại: **"sau một khoảng thời gian, đại lượng đó cộng dồn được bao nhiêu?"**.
 
+{% include living-textbook.html src="living_textbook_calc_riemann.mp4" caption="Tổng Riemann và diện tích: khi số đoạn chia n tăng từ 4 lên 64 rồi tiến ra vô cùng, sai số bậc thang biến mất và tổng diện tích hội tụ về tích phân xác định (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Từ hình chữ nhật đến diện tích dưới đường cong
 
 ![Tổng Riemann cho f(x) = x^2 trên [0, 1]]({{ site.baseurl }}/img/chapter04/04_01_riemann_sums.svg)

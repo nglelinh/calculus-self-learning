@@ -39,6 +39,8 @@ Nhìn vào bảng: từ $100$ triệu lên $150$ triệu, độ thỏa dụng ch
 
 Cả $y = w$ và $u(w) = \ln w$ đều là hàm tăng ($u' > 0$). Điều làm nên sự khác biệt nằm ở **độ cong** của đồ thị — thứ được đo bằng đạo hàm cấp hai $f''$.
 
+{% include living-textbook.html src="living_textbook_calc_convexity.mp4" caption="Tính lồi, lõm và điểm uốn: quan sát tiếp tuyến trượt dọc đường cong bậc ba khi f′′(x) đổi dấu từ âm sang dương qua điểm uốn x₀ (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Dây cung, tiếp tuyến và độ cong
 
 ![Hàm lồi, dây cung và điểm uốn]({{ site.baseurl }}/img/chapter03/03_02_convexity_jensen.svg)

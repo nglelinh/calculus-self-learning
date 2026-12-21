@@ -30,6 +30,8 @@ Tương tự, trong kinh tế, một doanh nghiệp có hàm lợi nhuận liên
 
 Cả hai câu hỏi về "sự tồn tại" này được giải quyết trọn vẹn nhờ ba định lý lớn về hàm liên tục trên đoạn đóng $[a, b]$: **Định lý Giá trị trung gian**, **Định lý Weierstrass**, và **Định lý Cantor**.
 
+{% include living-textbook.html src="living_textbook_calc_ivt.mp4" caption="Định lý giá trị trung gian (IVT): một đường cong liên tục nối hai đầu mút (a, f(a)) và (b, f(b)) luôn phải cắt mọi đường ngang y = k nằm giữa hai giá trị đầu mút (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Vượt sông không nhảy cóc và đoạn đóng an toàn
 
 ![Định lý giá trị trung gian và Weierstrass]({{ site.baseurl }}/img/chapter01/01_06_ivt_weierstrass.svg)
