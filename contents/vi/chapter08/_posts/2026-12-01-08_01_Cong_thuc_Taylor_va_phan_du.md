@@ -37,6 +37,8 @@ $$f(x) \approx f(a) + f'(a)(x - a).$$
 
 Công thức Taylor trả lời trọn vẹn cả hai câu hỏi đó.
 
+{% include living-textbook.html src="living_textbook_calc_taylor.mp4" caption="Đa thức Taylor quanh gốc tọa độ: khi lần lượt bổ sung các số hạng bậc 1, 3, 5 và 7, đường cong đa thức uốn lượn ôm sát lấy đồ thị sin x trên khoảng ngày càng rộng (Living Math Textbook, thuyết minh tiếng Việt)." %}
+
 ## 2. Trực giác hình học: Khớp từ vị trí, độ dốc đến độ cong
 
 ![Đa thức Taylor T1, T3, T5 xấp xỉ sin x]({{ site.baseurl }}/img/chapter08/08_01_taylor_polynomials.svg)
