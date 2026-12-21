@@ -121,29 +121,7 @@ Thus the inequality holds for $n+1$.
 
 Bernoulli's inequality is used in Chapter 7 to prove $q^n\to0$ when $0<q<1$ and that the sequence $(1+1/n)^n$ is increasing.
 
-## 4. Mathematical essence: Why must $\varepsilon$–$\delta$ proofs be drafted backwards and written forwards?
-
-A newcomer to Analysis often wonders: *"Why does the textbook solution suddenly set $\delta = \varepsilon/3$ or $\delta = \min(1, \varepsilon/5)$ as if pulling the right guess out of thin air?"*
-
-The secret lies in separating **the discovery process (scratch work)** from **the presentation (write-up)**:
-1. **Scratch work (working backwards from the goal):** Start from the output inequality $\lvert f(x) - L\rvert < \varepsilon$ and manipulate it algebraically to see what condition on $\lvert x - a\rvert$ is *sufficient* to imply it. That reveals the formula for $\delta$.
-2. **Write-up (working forwards from the hypothesis):** In the formal proof, we must start with "Let $\varepsilon > 0$ be arbitrary. Set $\delta = \dots$", then assume $\lvert x - a\rvert < \delta$ and deduce $\lvert f(x) - L\rvert < \varepsilon$.
-
-<div class="textbook-example" markdown="1">
-**Example 3.** Prove: $\forall\varepsilon>0\ \exists\delta>0:\ \lvert x-2\rvert<\delta\Rightarrow\lvert 3x-6\rvert<\varepsilon$.
-
-*Scratch work.* We need $\lvert3x-6\rvert=3\lvert x-2\rvert<\varepsilon$, i.e., $\lvert x-2\rvert<\varepsilon/3$. So choose $\delta=\varepsilon/3$.
-
-*Write-up.* Let $\varepsilon>0$. Set $\delta=\varepsilon/3>0$. If $\lvert x-2\rvert<\delta$, then $\lvert3x-6\rvert=3\lvert x-2\rvert<3\delta=\varepsilon$.
-
-With concrete numbers: $\varepsilon=0.03$ gives $\delta=0.01$. Taking $x=2.009$: $\lvert3x-6\rvert=0.027<0.03$.
-</div>
-
-<div class="content-box insight-box textbook-block" markdown="1">
-**Remark.** The reader only sees the *forward write-up*, but the author always has to do the *backward scratch work* first. Never try to memorize formulas for $\delta$—always work backwards from $\lvert f(x) - L\rvert < \varepsilon$.
-</div>
-
-## 5. Numerical experiment and discovery
+## 4. Numerical experiment and discovery
 
 <div class="textbook-example" markdown="1">
 **Experiment 1.** Let us test the $\varepsilon$–$\delta$ game directly for $\forall\varepsilon>0\ \exists\delta>0:\ \lvert x-2\rvert<\delta \implies \lvert 3x-6\rvert<\varepsilon$ (using the rule $\delta = \varepsilon/3$):
@@ -171,7 +149,7 @@ Answer the following $4$ discovery questions from the table above:
 </details>
 </div>
 
-## 6. Applications
+## 5. Applications
 
 Quantifier reasoning, proof by contradiction, and $\varepsilon$–$\delta$ estimates appear directly in algorithms and systems engineering.
 
@@ -182,9 +160,9 @@ Quantifier reasoning, proof by contradiction, and $\varepsilon$–$\delta$ estim
 
 ### Group B – Systems engineering and tolerance specifications
 
-- **Input–output tolerance specification (opening problem):** The sentence *"For every allowable output error $\varepsilon$, there exists an input tolerance $\delta$..."* is literally the definition of continuity for a system's transfer function. If a linear amplifier has output $y=3x$ near the operating point $x=2$, then as Example 3 showed, the input tolerance $\delta$ must be at least $3$ times smaller than the allowable output error $\varepsilon$.
+- **Input–output tolerance specification (opening problem):** The sentence *"For every allowable output error $\varepsilon$, there exists an input tolerance $\delta$..."* is literally the definition of continuity for a system's transfer function. If a linear amplifier has output $y=3x$ near the operating point $x=2$, then as Experiment 1 shows, the input tolerance $\delta$ must be at least $3$ times smaller than the allowable output error $\varepsilon$.
 
-## 7. Exercises and extensions
+## 6. Exercises and extensions
 
 **Tier 1 – Computational.**
 

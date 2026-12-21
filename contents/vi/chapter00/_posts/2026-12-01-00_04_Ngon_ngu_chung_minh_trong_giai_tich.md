@@ -127,29 +127,7 @@ Vậy bất đẳng thức đúng với $n+1$.
 
 Bất đẳng thức Bernoulli sẽ dùng ở Chương 7 để chứng minh $q^n\to0$ khi $0<q<1$ và dãy $(1+1/n)^n$ tăng.
 
-## 4. Bản chất toán học: Tại sao chứng minh $\varepsilon$–$\delta$ lại phải "nháp ngược, viết xuôi"?
-
-Khi đọc lời giải chuẩn, người học thường thấy việc đặt $\delta = \varepsilon/3$ hay $\delta = \min(1, \varepsilon/5)$ xuất hiện ngay ở đầu chứng minh mà không rõ nguồn gốc.
-
-Lý do nằm ở sự tách biệt giữa **quá trình tìm kiếm (nháp)** và **quá trình trình bày (chứng minh chính thức)**:
-1. **Nháp (đi ngược từ đích):** Ta xuất phát từ bất đẳng thức đầu ra $\lvert f(x) - L\rvert < \varepsilon$ rồi biến đổi đại số để xem điều kiện nào trên $\lvert x - a\rvert$ là *đủ* để kéo theo nó. Từ đó ta tìm ra công thức cho $\delta$.
-2. **Bài viết (đi xuôi từ giả thiết):** Khi trình bày chứng minh logic, ta phải bắt đầu bằng "Cho $\varepsilon > 0$ bất kỳ. Đặt $\delta = \dots$", rồi giả sử $\lvert x - a\rvert < \delta$ và suy xuôi ra $\lvert f(x) - L\rvert < \varepsilon$.
-
-<div class="textbook-example" markdown="1">
-**Ví dụ 3.** Chứng minh: $\forall\varepsilon>0\ \exists\delta>0:\ \lvert x-2\rvert<\delta\Rightarrow\lvert 3x-6\rvert<\varepsilon$.
-
-*Nháp.* Ta cần $\lvert3x-6\rvert=3\lvert x-2\rvert<\varepsilon$, tức $\lvert x-2\rvert<\varepsilon/3$. Vậy chọn $\delta=\varepsilon/3$.
-
-*Bài viết.* Cho $\varepsilon>0$. Đặt $\delta=\varepsilon/3>0$. Nếu $\lvert x-2\rvert<\delta$ thì $\lvert3x-6\rvert=3\lvert x-2\rvert<3\delta=\varepsilon$.
-
-Với số cụ thể: $\varepsilon=0{,}03$ cho $\delta=0{,}01$. Lấy $x=2{,}009$: $\lvert3x-6\rvert=0{,}027<0{,}03$.
-</div>
-
-<div class="content-box insight-box textbook-block" markdown="1">
-**Nhận xét.** Người đọc chỉ thấy phần *chứng minh đi xuôi*, nhưng người chứng minh luôn phải làm phần *nháp đi ngược* trước. Không cần ghi nhớ máy móc công thức $\delta$; luôn thực hiện bước nháp từ bất đẳng thức $\lvert f(x) - L\rvert < \varepsilon$.
-</div>
-
-## 5. Thí nghiệm số và khám phá
+## 4. Thí nghiệm số và khám phá
 
 <div class="textbook-example" markdown="1">
 **Thí nghiệm 1.** Ta kiểm nghiệm trực tiếp trò chơi $\varepsilon$–$\delta$ cho mệnh đề $\forall\varepsilon>0\ \exists\delta>0:\ \lvert x-2\rvert<\delta \implies \lvert 3x-6\rvert<\varepsilon$ (với quy tắc chọn $\delta = \varepsilon/3$):
@@ -177,7 +155,7 @@ Hãy tự trả lời $4$ câu hỏi khám phá sau từ bảng trên:
 </details>
 </div>
 
-## 6. Ứng dụng
+## 5. Ứng dụng
 
 Tư duy lượng từ, phản chứng và ước lượng $\varepsilon$–$\delta$ xuất hiện trực tiếp trong thuật toán và kỹ thuật hệ thống.
 
@@ -188,9 +166,9 @@ Tư duy lượng từ, phản chứng và ước lượng $\varepsilon$–$\delt
 
 ### Nhóm B – Kỹ thuật hệ thống và đặc tả dung sai
 
-- **Đặc tả dung sai đầu vào – đầu ra (bài toán mở đầu):** Câu *"Với mọi sai số đầu ra cho phép $\varepsilon$, tồn tại dung sai đầu vào $\delta$..."* chính xác là định nghĩa tính liên tục của hàm truyền hệ thống. Nếu bộ khuếch đại tuyến tính có đầu ra $y=3x$ quanh điểm làm việc $x=2$, thì như Ví dụ 3 đã chỉ ra, dung sai đầu vào $\delta$ phải nhỏ hơn ít nhất $3$ lần so với sai số đầu ra cho phép $\varepsilon$.
+- **Đặc tả dung sai đầu vào – đầu ra (bài toán mở đầu):** Câu *"Với mọi sai số đầu ra cho phép $\varepsilon$, tồn tại dung sai đầu vào $\delta$..."* chính xác là định nghĩa tính liên tục của hàm truyền hệ thống. Nếu bộ khuếch đại tuyến tính có đầu ra $y=3x$ quanh điểm làm việc $x=2$, thì theo Thí nghiệm 1, dung sai đầu vào $\delta$ phải nhỏ hơn ít nhất $3$ lần so với sai số đầu ra cho phép $\varepsilon$.
 
-## 7. Bài tập và mở rộng
+## 6. Bài tập và mở rộng
 
 **Tầng 1 – Tính toán (Computational).**
 
