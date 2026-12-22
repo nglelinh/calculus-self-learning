@@ -35,6 +35,8 @@ Giải pháp của giải tích là chiến lược **"chia để trị"**:
 
 Đó cũng chính là cách các thư viện vi phân tự động (như PyTorch hay JAX) vận hành.
 
+{% include living-textbook.html src="living_textbook_calc_chain.mp4" caption="Sách giáo khoa sống: Quy tắc dây chuyền — phóng đại biến đổi vi phân qua hai bước." %}
+
 ## 2. Trực giác hình học và cơ chế bên trong các quy tắc
 
 ![Quy tắc dây chuyền như hai tầng khuếch đại tốc độ]({{ site.baseurl }}/img/chapter02/02_02_chain_rule_gears.svg)

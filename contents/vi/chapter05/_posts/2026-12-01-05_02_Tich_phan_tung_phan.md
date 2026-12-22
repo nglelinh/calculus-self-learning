@@ -33,6 +33,8 @@ $$i(t) = t e^{-t}\text{ (A)}.$$
 
 Để xử lý chúng, ta cần một công cụ có thể **trao đổi vai trò** giữa các thừa số: lấy đạo hàm của thừa số này (để nó đơn giản đi) và bù lại bằng cách lấy nguyên hàm của thừa số kia. Đó chính là **tích phân từng phần**.
 
+{% include living-textbook.html src="living_textbook_calc_ibp.mp4" caption="Sách giáo khoa sống: Tích phân từng phần — phân tách hiệu hai hình chữ nhật trên mặt phẳng (u, v)." %}
+
 ## 2. Trực giác hình học: Chia đôi hình chữ nhật
 
 ![Minh họa hình học tích phân từng phần]({{ site.baseurl }}/img/chapter05/05_02_integration_by_parts.svg)
