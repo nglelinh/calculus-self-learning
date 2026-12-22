@@ -34,6 +34,8 @@ excerpt: "Tiêu chuẩn so sánh, so sánh giới hạn, tích phân, d'Alembert
 
 Với chuỗi số dương ($a_n \ge 0$), dãy tổng riêng $S_N = a_1 + \dots + a_N$ luôn **tăng**. Nhờ Định lý dãy đơn điệu bị chặn (bài 07_01), câu hỏi "chuỗi có hội tụ không?" rút gọn thành một câu hỏi duy nhất: **dãy tổng riêng $(S_N)$ có bị chặn trên hay không?** Mọi tiêu chuẩn trong bài đều là những cách khéo léo để trả lời câu hỏi đó.
 
+{% include living-textbook.html src="living_textbook_calc_pseries.mp4" caption="Sách giáo khoa sống: Tiêu chuẩn tích phân và chuỗi p — kẹp tổng hình chữ nhật dưới đường cong f(x)." %}
+
 ## 2. Trực giác hình học: Ba cách kiểm tra "có trần chặn trên"
 
 ![Tiêu chuẩn tích phân cho chuỗi 1/n^2]({{ site.baseurl }}/img/chapter07/07_03_integral_comparison_test.svg)

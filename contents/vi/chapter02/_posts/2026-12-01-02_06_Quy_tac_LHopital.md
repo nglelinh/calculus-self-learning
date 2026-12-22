@@ -37,6 +37,8 @@ Khi $u \to 0$, cả tử lẫn mẫu đều tiến về $0$: đây là **dạng 
 
 Đó chính là **Quy tắc L'Hôpital**.
 
+{% include living-textbook.html src="living_textbook_calc_lhopital.mp4" caption="Sách giáo khoa sống: Quy tắc L'Hôpital — phóng to quanh giao điểm, tỉ lệ độ cao bằng tỉ lệ độ dốc tiếp tuyến." %}
+
 ## 2. Trực giác hình học: Phóng to quanh giao điểm
 
 ![Trực giác quy tắc L'Hôpital khi phóng đại quanh giao điểm]({{ site.baseurl }}/img/chapter02/02_06_lhopital_zoom.svg)

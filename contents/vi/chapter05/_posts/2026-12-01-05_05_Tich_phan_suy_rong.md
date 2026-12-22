@@ -30,6 +30,8 @@ Trong nhiều bài toán thực tế, khoảng tích phân hoặc giá trị hà
 
 **Câu hỏi:** Tích phân Riemann (Chương 4) chỉ định nghĩa cho hàm *bị chặn* trên đoạn *hữu hạn*. Khi cận chạy ra $\pm\infty$ hoặc hàm vọt lên $\infty$ tại một điểm, làm sao ta định nghĩa chặt chẽ tích phân và biết được khi nào diện tích đó là một con số hữu hạn?
 
+{% include living-textbook.html src="living_textbook_calc_improper.mp4" caption="Sách giáo khoa sống: Tích phân suy rộng — so sánh phần đuôi hội tụ của 1/x² và phân kỳ của 1/x." %}
+
 ## 2. Trực giác hình học: Chiếc đuôi mảnh và ống khói hẹp
 
 ![Tích phân suy rộng 1/x^2 hội tụ và 1/x phân kỳ]({{ site.baseurl }}/img/chapter05/05_05_improper_integral.svg)
