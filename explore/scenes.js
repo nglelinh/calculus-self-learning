@@ -1,22 +1,16 @@
-/* Sơ đồ toán học SVG phẳng sáng & mô phỏng từng bước cho 15 cảnh Giải tích (4 cấp độ) */
+/* Sơ đồ toán học SVG phẳng sáng & mô phỏng từng bước cho 15 cảnh Giải tích (4 cấp độ)
+ * Nâng cấp theo chuẩn course-explorer: ExploreKit.fitText() chống tràn chữ,
+ * KaTeX 0.16 + mathPill() chuẩn in, hover/focus .clickable, .ek-active/.ek-dim và .ek-flow.
+ */
 window.EXPLORE_SCENES = {};
 
 (function () {
-  const NS = "http://www.w3.org/2000/svg";
-
-  function el(tag, attrs, text) {
-    const n = document.createElementNS(NS, tag);
-    if (attrs) Object.keys(attrs).forEach(function (k) { n.setAttribute(k, attrs[k]); });
-    if (text != null) n.textContent = text;
-    return n;
-  }
+  const K = window.ExploreKit;
+  const el = K.el;
 
   function addDefs(svg) {
-    const defs = el("defs", {});
-    const pat = el("pattern", { id: "calc-dots", width: "24", height: "24", patternUnits: "userSpaceOnUse" });
-    pat.appendChild(el("circle", { cx: "2", cy: "2", r: "1.1", fill: "#cbd5e1", opacity: "0.75" }));
-    defs.appendChild(pat);
-
+    K.initStage(svg);
+    const defs = svg.querySelector("defs");
     const arrowColors = {
       emerald: "#059669", blue: "#2563eb", amber: "#d97706", rose: "#e11d48", slate: "#475569", violet: "#7c3aed"
     };
@@ -25,48 +19,14 @@ window.EXPLORE_SCENES = {};
       m.appendChild(el("path", { d: "M 0 1 L 10 5 L 0 9 z", fill: arrowColors[k] }));
       defs.appendChild(m);
     });
-    svg.appendChild(defs);
-    svg.appendChild(el("rect", { x: 0, y: 0, width: 960, height: 620, rx: 14, fill: "#f8fafc" }));
-    svg.appendChild(el("rect", { x: 0, y: 0, width: 960, height: 620, rx: 14, fill: "url(#calc-dots)" }));
   }
 
   function addHeader(svg, title, sub) {
-    svg.appendChild(el("text", { x: 40, y: 44, fill: "#0f172a", "font-size": "21", "font-weight": "700" }, title));
-    if (sub) svg.appendChild(el("text", { x: 40, y: 66, fill: "#475569", "font-size": "13.5" }, sub));
+    return K.header(svg, title, sub);
   }
 
   function makeCard(parent, x, y, w, h, opts) {
-    const o = opts || {};
-    const g = el("g", o.targetId ? { class: "clickable", tabindex: "0", role: "button", "aria-label": o.title || o.targetId } : {});
-    g.appendChild(el("rect", {
-      x: x, y: y, width: w, height: h, rx: o.rx || 14,
-      fill: o.fill || "#ffffff", stroke: o.stroke || "#cbd5e1", "stroke-width": o.sw || "2"
-    }));
-    if (o.accent) {
-      g.appendChild(el("rect", { x: x, y: y, width: w, height: 6, rx: 3, fill: o.accent }));
-    }
-    if (o.badge) {
-      g.appendChild(el("text", { x: x + 16, y: y + 28, fill: o.accent || "#059669", "font-size": "11.5", "font-weight": "700", "font-family": "ui-monospace, monospace" }, o.badge));
-    }
-    if (o.title) {
-      g.appendChild(el("text", { x: x + 16, y: y + (o.badge ? 50 : 34), fill: o.dark ? "#f8fafc" : "#0f172a", "font-size": o.titleSize || "16", "font-weight": "700" }, o.title));
-    }
-    if (o.sub) {
-      g.appendChild(el("text", { x: x + 16, y: y + (o.badge ? 72 : 56), fill: o.dark ? "#cbd5e1" : "#475569", "font-size": "12.5" }, o.sub));
-    }
-    if (o.formula) {
-      g.appendChild(el("text", { x: x + 16, y: y + h - 18, fill: o.accent || "#0f766e", "font-size": "13", "font-weight": "700", "font-family": "ui-monospace, monospace" }, o.formula));
-    }
-    if (o.targetId && o.go) {
-      const pill = el("g", {});
-      pill.appendChild(el("rect", { x: x + w - 34, y: y + 12, width: 22, height: 20, rx: 6, fill: "rgba(16,185,129,0.16)", stroke: "#10b981", "stroke-width": "1.2" }));
-      pill.appendChild(el("text", { x: x + w - 23, y: y + 26, "text-anchor": "middle", fill: "#059669", "font-size": "12.5", "font-weight": "700" }, "↗"));
-      g.appendChild(pill);
-      g.onclick = function () { o.go(o.targetId); };
-      g.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); o.go(o.targetId); } };
-    }
-    parent.appendChild(g);
-    return g;
+    return K.card(parent, x, y, w, h, opts);
   }
 
   function makeAxes(parent, ox, oy, xmin, xmax, ymin, ymax, sx, sy, xLabel, yLabel) {
@@ -75,8 +35,8 @@ window.EXPLORE_SCENES = {};
     const y1 = oy - ymax * sy, y2 = oy - ymin * sy;
     g.appendChild(el("line", { x1: x1, y1: oy, x2: x2, y2: oy, stroke: "#64748b", "stroke-width": "1.8", "marker-end": "url(#arr-slate)" }));
     g.appendChild(el("line", { x1: ox, y1: y2, x2: ox, y2: y1, stroke: "#64748b", "stroke-width": "1.8", "marker-end": "url(#arr-slate)" }));
-    if (xLabel) g.appendChild(el("text", { x: x2 - 4, y: oy + 20, fill: "#334155", "font-size": "13", "font-weight": "600", "text-anchor": "end" }, xLabel));
-    if (yLabel) g.appendChild(el("text", { x: ox + 10, y: y1 + 12, fill: "#334155", "font-size": "13", "font-weight": "600" }, yLabel));
+    if (xLabel) K.fitText(g, xLabel, x2 - 4, oy + 20, 120, { fill: "#334155", size: 13, minSize: 10.5, weight: "600", anchor: "end" });
+    if (yLabel) K.fitText(g, yLabel, ox + 10, y1 + 12, 120, { fill: "#334155", size: 13, minSize: 10.5, weight: "600" });
     parent.appendChild(g);
     return g;
   }
@@ -92,64 +52,27 @@ window.EXPLORE_SCENES = {};
   }
 
   function makeStepController(ctx, steps, onStep, ms) {
-    let idx = -1, timer = null, slow = false;
-    const baseMs = ms || 2300;
-    const lang = ctx.lang;
+    return K.stepController(ctx, steps, onStep, ms || 2300);
+  }
 
-    function stop() {
-      if (timer) { clearInterval(timer); timer = null; }
-      updateBtns();
-    }
-    function show(i) {
-      idx = i;
-      if (idx < 0) {
-        ctx.banner.hidden = true;
-        onStep(-1, null);
-      } else {
-        const st = steps[idx];
-        ctx.banner.hidden = false;
-        const ch = st.ch || "01";
-        ctx.badge.textContent = (lang === "en" ? "Step " : "Bước ") + (idx + 1) + "/" + steps.length + " · Ch." + ch + " ↗";
-        ctx.badge.href = "../contents/" + lang + "/chapter" + ch + "/";
-        ctx.stepText.textContent = st.title[lang] + ": " + st.desc[lang];
-        onStep(idx, st);
-      }
-      updateBtns();
-    }
-    function next() { show((idx + 1) >= steps.length ? 0 : idx + 1); }
-    function play() {
-      if (timer) { stop(); return; }
-      if (idx < 0 || idx >= steps.length - 1) show(0);
-      timer = setInterval(function () {
-        if (idx + 1 >= steps.length) stop();
-        else show(idx + 1);
-      }, slow ? baseMs * 1.7 : baseMs);
-      updateBtns();
-    }
+  /** Helper tạo nhãn văn bản được bảo vệ chống tràn bởi ExploreKit.fitText() */
+  function fittedLabel(parent, attrs, text, maxW) {
+    return K.fitText(parent, text, attrs.x, attrs.y, maxW || 280, {
+      fill: attrs.fill || "#0f172a",
+      size: Number(attrs["font-size"] || 13.5),
+      minSize: 10,
+      weight: attrs["font-weight"] || "700",
+      anchor: attrs["text-anchor"] || "start",
+      mono: /monospace/i.test(attrs["font-family"] || ""),
+      math: /serif/i.test(attrs["font-family"] || "")
+    });
+  }
 
-    const left = document.createElement("div"); left.className = "ctrl-group";
-    const btnPlay = document.createElement("button"); btnPlay.type = "button"; btnPlay.className = "btn btn-primary"; btnPlay.onclick = play;
-    const btnStep = document.createElement("button"); btnStep.type = "button"; btnStep.className = "btn";
-    btnStep.textContent = lang === "en" ? "Next step →" : "Bước tiếp →";
-    btnStep.onclick = function () { stop(); next(); };
-    const btnSlow = document.createElement("button"); btnSlow.type = "button"; btnSlow.className = "btn";
-    btnSlow.onclick = function () { slow = !slow; updateBtns(); };
-    const btnReset = document.createElement("button"); btnReset.type = "button"; btnReset.className = "btn btn-ghost";
-    btnReset.textContent = lang === "en" ? "↺ Reset" : "↺ Đặt lại";
-    btnReset.onclick = function () { stop(); show(-1); };
-
-    left.append(btnPlay, btnStep, btnSlow, btnReset);
-    const hint = document.createElement("span");
-    hint.className = "ctrl-hint";
-    hint.textContent = lang === "en" ? "Click any card with ↗ to zoom deeper" : "Bấm vào khối có dấu ↗ để phóng sâu hơn";
-    ctx.controls.append(left, hint);
-
-    function updateBtns() {
-      btnPlay.textContent = timer ? (lang === "en" ? "⏸ Pause" : "⏸ Tạm dừng") : (lang === "en" ? "▶ Animate" : "▶ Chạy mô phỏng");
-      btnSlow.textContent = slow ? (lang === "en" ? "Speed: 0.6×" : "Tốc độ: 0.6×") : (lang === "en" ? "Speed: 1×" : "Tốc độ: 1×");
-    }
-    updateBtns();
-    return function () { stop(); };
+  function dynText(attrs, text) {
+    const n = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    Object.keys(attrs).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+    if (text != null) n.textContent = text;
+    return n;
   }
 
   /* =====================================================================
@@ -250,11 +173,11 @@ window.EXPLORE_SCENES = {};
     const pMax = el("circle", { cx: ox + 1.06 * sx, cy: oy - fn(1.06) * sy, r: 6.5, fill: "#7c3aed" });
     const pMin = el("circle", { cx: ox + 2.94 * sx, cy: oy - fn(2.94) * sy, r: 6.5, fill: "#7c3aed" });
 
-    svg.appendChild(el("text", { x: ox + a * sx - 12, y: oy - fn(a) * sy + 22, fill: "#be123c", "font-size": "12.5", "font-weight": "700" }, "f(a) < 0"));
-    svg.appendChild(el("text", { x: ox + b * sx - 20, y: oy - fn(b) * sy - 12, fill: "#047857", "font-size": "12.5", "font-weight": "700" }, "f(b) > 0"));
-    const lblC = el("text", { x: ox + c * sx + 8, y: oy + 20, fill: "#b45309", "font-size": "13", "font-weight": "700" }, "f(c) = 0 (IVT)");
-    const lblMax = el("text", { x: ox + 1.06 * sx - 25, y: oy - fn(1.06) * sy - 12, fill: "#6d28d9", "font-size": "12.5", "font-weight": "700" }, "Max M");
-    const lblMin = el("text", { x: ox + 2.94 * sx - 18, y: oy - fn(2.94) * sy + 22, fill: "#6d28d9", "font-size": "12.5", "font-weight": "700" }, "Min m");
+    svg.appendChild(dynText({ x: ox + a * sx - 12, y: oy - fn(a) * sy + 22, fill: "#be123c", "font-size": "12.5", "font-weight": "700" }, "f(a) < 0"));
+    svg.appendChild(dynText({ x: ox + b * sx - 20, y: oy - fn(b) * sy - 12, fill: "#047857", "font-size": "12.5", "font-weight": "700" }, "f(b) > 0"));
+    const lblC = dynText({ x: ox + c * sx + 8, y: oy + 20, fill: "#b45309", "font-size": "13", "font-weight": "700" }, "f(c) = 0 (IVT)");
+    const lblMax = dynText({ x: ox + 1.06 * sx - 25, y: oy - fn(1.06) * sy - 12, fill: "#6d28d9", "font-size": "12.5", "font-weight": "700" }, "Max M");
+    const lblMin = dynText({ x: ox + 2.94 * sx - 18, y: oy - fn(2.94) * sy + 22, fill: "#6d28d9", "font-size": "12.5", "font-weight": "700" }, "Min m");
     svg.append(pA, pB, pC, pMax, pMin, lblC, lblMax, lblMin);
 
     // Right side clickable card to zoom into ε–δ
@@ -319,11 +242,11 @@ window.EXPLORE_SCENES = {};
     svg.appendChild(el("line", { x1: ox + a * sx, y1: oy, x2: ox + a * sx, y2: oy - Lval * sy, stroke: "#64748b", "stroke-dasharray": "4 4" }));
     svg.appendChild(el("line", { x1: ox, y1: oy - Lval * sy, x2: ox + a * sx, y2: oy - Lval * sy, stroke: "#64748b", "stroke-dasharray": "4 4" }));
     svg.appendChild(el("circle", { cx: ox + a * sx, cy: oy - Lval * sy, r: 6.5, fill: "#ffffff", stroke: "#e11d48", "stroke-width": "3" }));
-    svg.appendChild(el("text", { x: ox + a * sx - 6, y: oy + 22, fill: "#1d4ed8", "font-size": "13.5", "font-weight": "700" }, "a = 2"));
-    svg.appendChild(el("text", { x: ox - 56, y: oy - Lval * sy + 5, fill: "#047857", "font-size": "13.5", "font-weight": "700" }, "L = 1.6"));
+    fittedLabel(svg, { x: ox + a * sx - 6, y: oy + 22, fill: "#1d4ed8", "font-size": "13.5", "font-weight": "700" }, "a = 2");
+    fittedLabel(svg, { x: ox - 56, y: oy - Lval * sy + 5, fill: "#047857", "font-size": "13.5", "font-weight": "700" }, "L = 1.6");
 
-    const readout = el("text", { x: 640, y: 150, fill: "#0f172a", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
-    const readout2 = el("text", { x: 640, y: 176, fill: "#2563eb", "font-size": "14", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const readout = dynText({ x: 640, y: 150, fill: "#0f172a", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const readout2 = dynText({ x: 640, y: 176, fill: "#2563eb", "font-size": "14", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
     svg.append(readout, readout2);
 
     function setEps(eps) {
@@ -390,15 +313,15 @@ window.EXPLORE_SCENES = {};
     const bEls = boxes.map(function (b) {
       const g = el("g", {});
       g.appendChild(el("rect", { x: b.x, y: 400, width: 220, height: 132, rx: 12, fill: "#f8fafc", stroke: b.col, "stroke-width": "2.4" }));
-      g.appendChild(el("text", { x: b.x + 110, y: 454, "text-anchor": "middle", fill: b.col, "font-size": "28", "font-weight": "800", "font-family": "ui-monospace, monospace" }, b.label));
-      g.appendChild(el("text", { x: b.x + 110, y: 492, "text-anchor": "middle", fill: "#334155", "font-size": "14", "font-weight": "600" }, b.desc));
+      fittedLabel(g, { x: b.x + 110, y: 454, "text-anchor": "middle", fill: b.col, "font-size": "28", "font-weight": "800", "font-family": "ui-monospace, monospace" }, b.label);
+      fittedLabel(g, { x: b.x + 110, y: 492, "text-anchor": "middle", fill: "#334155", "font-size": "14", "font-weight": "600" }, b.desc);
       svg.appendChild(g);
       return g;
     });
     svg.appendChild(el("line", { x1: 296, y1: 466, x2: 364, y2: 466, stroke: "#059669", "stroke-width": "2.6", "marker-end": "url(#arr-emerald)" }));
-    svg.appendChild(el("text", { x: 330, y: 452, "text-anchor": "middle", fill: "#047857", "font-size": "13", "font-weight": "700" }, "d/dx"));
+    fittedLabel(svg, { x: 330, y: 452, "text-anchor": "middle", fill: "#047857", "font-size": "13", "font-weight": "700" }, "d/dx");
     svg.appendChild(el("line", { x1: 590, y1: 466, x2: 658, y2: 466, stroke: "#e11d48", "stroke-width": "2.6", "marker-end": "url(#arr-rose)" }));
-    svg.appendChild(el("text", { x: 624, y: 452, "text-anchor": "middle", fill: "#be123c", "font-size": "13", "font-weight": "700" }, "d/dx"));
+    fittedLabel(svg, { x: 624, y: 452, "text-anchor": "middle", fill: "#be123c", "font-size": "13", "font-weight": "700" }, "d/dx");
 
     const steps = [
       { ch: "02", title: { vi: "Hàm gốc f(x)", en: "Original function f(x)" }, desc: { vi: "Cho biết độ cao hay vị trí tại mỗi thời điểm x.", en: "Gives height or position at each instant x." } },
@@ -445,8 +368,8 @@ window.EXPLORE_SCENES = {};
     const triV = el("line", { stroke: "#d97706", "stroke-width": "2", "stroke-dasharray": "4 3" });
     const ptP = el("circle", { cx: ox + x0 * sx, cy: oy - y0 * sy, r: 7, fill: "#059669", stroke: "#ffffff", "stroke-width": "2" });
     const ptQ = el("circle", { r: 7, fill: "#e11d48", stroke: "#ffffff", "stroke-width": "2" });
-    const stat = el("text", { x: 560, y: 150, fill: "#0f172a", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
-    const stat2 = el("text", { x: 560, y: 178, fill: "#e11d48", "font-size": "14.5", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const stat = dynText({ x: 560, y: 150, fill: "#0f172a", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const stat2 = dynText({ x: 560, y: 178, fill: "#e11d48", "font-size": "14.5", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
     svg.append(secLine, triH, triV, ptP, ptQ, stat, stat2);
 
     function setH(h) {
@@ -503,16 +426,16 @@ window.EXPLORE_SCENES = {};
     const gMax = el("g", {});
     gMax.appendChild(el("line", { x1: ox + (xMax - 0.6) * sx, y1: oy - fn(xMax) * sy, x2: ox + (xMax + 0.6) * sx, y2: oy - fn(xMax) * sy, stroke: "#e11d48", "stroke-width": "2.4" }));
     gMax.appendChild(el("circle", { cx: ox + xMax * sx, cy: oy - fn(xMax) * sy, r: 7, fill: "#e11d48" }));
-    gMax.appendChild(el("text", { x: ox + xMax * sx, y: oy - fn(xMax) * sy - 14, "text-anchor": "middle", fill: "#be123c", "font-size": "13", "font-weight": "700" }, "f'=0, f''<0 (Max)"));
+    gMax.appendChild(dynText({ x: ox + xMax * sx, y: oy - fn(xMax) * sy - 14, "text-anchor": "middle", fill: "#be123c", "font-size": "13", "font-weight": "700" }, "f'=0, f''<0 (Max)"));
 
     const gMin = el("g", {});
     gMin.appendChild(el("line", { x1: ox + (xMin - 0.6) * sx, y1: oy - fn(xMin) * sy, x2: ox + (xMin + 0.6) * sx, y2: oy - fn(xMin) * sy, stroke: "#059669", "stroke-width": "2.4" }));
     gMin.appendChild(el("circle", { cx: ox + xMin * sx, cy: oy - fn(xMin) * sy, r: 7, fill: "#059669" }));
-    gMin.appendChild(el("text", { x: ox + xMin * sx, y: oy - fn(xMin) * sy + 24, "text-anchor": "middle", fill: "#047857", "font-size": "13", "font-weight": "700" }, "f'=0, f''>0 (Min)"));
+    gMin.appendChild(dynText({ x: ox + xMin * sx, y: oy - fn(xMin) * sy + 24, "text-anchor": "middle", fill: "#047857", "font-size": "13", "font-weight": "700" }, "f'=0, f''>0 (Min)"));
 
     const gInf = el("g", {});
     gInf.appendChild(el("circle", { cx: ox + xInf * sx, cy: oy - fn(xInf) * sy, r: 7.5, fill: "#f59e0b", stroke: "#0f172a", "stroke-width": "1.8" }));
-    gInf.appendChild(el("text", { x: ox + xInf * sx + 14, y: oy - fn(xInf) * sy - 8, fill: "#b45309", "font-size": "13", "font-weight": "700" }, "f''=0 (Inflection)"));
+    gInf.appendChild(dynText({ x: ox + xInf * sx + 14, y: oy - fn(xInf) * sy - 8, fill: "#b45309", "font-size": "13", "font-weight": "700" }, "f''=0 (Inflection)"));
 
     // MVT chord from a=0.5 to b=3.6
     const a = 0.5, b = 3.6, mChord = (fn(b) - fn(a)) / (b - a);
@@ -526,7 +449,7 @@ window.EXPLORE_SCENES = {};
       stroke: "#2563eb", "stroke-width": "2.8"
     }));
     gMvt.appendChild(el("circle", { cx: ox + cMvt * sx, cy: oy - fn(cMvt) * sy, r: 6.5, fill: "#2563eb" }));
-    gMvt.appendChild(el("text", { x: ox + cMvt * sx + 12, y: oy - fn(cMvt) * sy + 18, fill: "#1d4ed8", "font-size": "12.5", "font-weight": "700" }, "MVT: f'(c) = m_AB"));
+    gMvt.appendChild(dynText({ x: ox + cMvt * sx + 12, y: oy - fn(cMvt) * sy + 18, fill: "#1d4ed8", "font-size": "12.5", "font-weight": "700" }, "MVT: f'(c) = m_AB"));
 
     svg.append(gMax, gMin, gInf, gMvt);
 
@@ -612,8 +535,8 @@ window.EXPLORE_SCENES = {};
     makeAxes(svg, ox, oy, -0.2, 4.0, -0.3, 4.2, sx, sy, "x", "y");
     svg.appendChild(el("path", { d: plotPath(fn, 0.1, 3.7, 90, ox, oy, sx, sy), fill: "none", stroke: "#0f172a", "stroke-width": "3.2" }));
 
-    const readout = el("text", { x: 180, y: 150, fill: "#0f172a", "font-size": "16", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
-    const readout2 = el("text", { x: 180, y: 178, fill: "#059669", "font-size": "14.5", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const readout = dynText({ x: 180, y: 150, fill: "#0f172a", "font-size": "16", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const readout2 = dynText({ x: 180, y: 178, fill: "#059669", "font-size": "14.5", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
     svg.append(readout, readout2);
 
     function drawN(n) {
@@ -696,7 +619,7 @@ window.EXPLORE_SCENES = {};
       return { path: path, col: p.col, txt: p.txt };
     });
 
-    const lbl = el("text", { x: 80, y: 136, fill: "#059669", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "sin(x) vs P₁, P₃, P₅, P₇");
+    const lbl = dynText({ x: 80, y: 136, fill: "#059669", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "sin(x) vs P₁, P₃, P₅, P₇");
     svg.appendChild(lbl);
 
     const steps = [
@@ -785,7 +708,7 @@ window.EXPLORE_SCENES = {};
       svg.appendChild(el("ellipse", { cx: cx, cy: cy, rx: rx, ry: rx / Math.SQRT2, fill: k === 0 ? "rgba(16,185,129,0.12)" : "none", stroke: "#94a3b8", "stroke-width": "1.5" }));
     });
     svg.appendChild(el("circle", { cx: cx, cy: cy, r: 5.5, fill: "#059669" }));
-    svg.appendChild(el("text", { x: cx + 10, y: cy + 5, fill: "#047857", "font-size": "13", "font-weight": "700" }, "Min (0,0)"));
+    svg.appendChild(dynText({ x: cx + 10, y: cy + 5, fill: "#047857", "font-size": "13", "font-weight": "700" }, "Min (0,0)"));
 
     // Descent trajectory points
     const pts = [
@@ -800,12 +723,12 @@ window.EXPLORE_SCENES = {};
       const len = Math.hypot(dx, dy) || 1;
       const gx = (dx / len) * 58, gy = (dy / len) * 58;
       g.appendChild(el("line", { x1: p.x, y1: p.y, x2: p.x + gx, y2: p.y + gy, stroke: "#e11d48", "stroke-width": "2.6", "marker-end": "url(#arr-rose)" }));
-      if (k === 0) g.appendChild(el("text", { x: p.x + gx + 8, y: p.y + gy, fill: "#be123c", "font-size": "13.5", "font-weight": "700" }, "+∇f"));
+      if (k === 0) fittedLabel(g, { x: p.x + gx + 8, y: p.y + gy, fill: "#be123c", "font-size": "13.5", "font-weight": "700" }, "+∇f");
       if (k < pts.length - 1) {
         g.appendChild(el("line", { x1: p.x, y1: p.y, x2: pts[k + 1].x, y2: pts[k + 1].y, stroke: "#2563eb", "stroke-width": "3", "marker-end": "url(#arr-blue)" }));
       }
       g.appendChild(el("circle", { cx: p.x, cy: p.y, r: 6.5, fill: "#2563eb", stroke: "#ffffff", "stroke-width": "1.8" }));
-      g.appendChild(el("text", { x: p.x - 16, y: p.y - 12, fill: "#1e293b", "font-size": "12.5", "font-weight": "700" }, "x" + k));
+      fittedLabel(g, { x: p.x - 16, y: p.y - 12, fill: "#1e293b", "font-size": "12.5", "font-weight": "700" }, "x" + k);
       svg.appendChild(g);
       pathEls.push(g);
     }
@@ -839,7 +762,7 @@ window.EXPLORE_SCENES = {};
     // Constraint line x + y = 2.6 (in pixel: from (0, 2.6) to (2.6, 0))
     const cLine = el("line", { x1: ox - 40, y1: oy - 326, x2: ox + 340, y2: oy + 54, stroke: "#2563eb", "stroke-width": "3.2" });
     svg.appendChild(cLine);
-    svg.appendChild(el("text", { x: ox + 295, y: oy - 24, fill: "#1d4ed8", "font-size": "14", "font-weight": "700" }, "g(x,y) = x + y = c"));
+    svg.appendChild(dynText({ x: ox + 295, y: oy - 24, fill: "#1d4ed8", "font-size": "14", "font-weight": "700" }, "g(x,y) = x + y = c"));
 
     // Tangency point is (1.3, 1.3), distance = 1.3 * sqrt(2) * 110 = 202.2 px
     const rOpt = 1.3 * Math.SQRT2 * 110;
@@ -851,10 +774,10 @@ window.EXPLORE_SCENES = {};
     gTan.appendChild(el("circle", { cx: tx, cy: ty, r: 7.5, fill: "#e11d48", stroke: "#ffffff", "stroke-width": "2" }));
     gTan.appendChild(el("line", { x1: tx, y1: ty, x2: tx + 68, y2: ty - 68, stroke: "#e11d48", "stroke-width": "3", "marker-end": "url(#arr-rose)" }));
     gTan.appendChild(el("line", { x1: tx, y1: ty, x2: tx + 46, y2: ty - 46, stroke: "#2563eb", "stroke-width": "2.6", "marker-end": "url(#arr-blue)" }));
-    gTan.appendChild(el("text", { x: tx + 76, y: ty - 66, fill: "#be123c", "font-size": "14.5", "font-weight": "700" }, "∇f = λ∇g"));
+    fittedLabel(gTan, { x: tx + 76, y: ty - 66, fill: "#be123c", "font-size": "14.5", "font-weight": "700" }, "∇f = λ∇g");
     svg.appendChild(gTan);
 
-    const status = el("text", { x: 590, y: 150, fill: "#0f172a", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const status = dynText({ x: 590, y: 150, fill: "#0f172a", "font-size": "15", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
     svg.appendChild(status);
 
     const radii = [110, rOpt, 255, rOpt];
@@ -893,22 +816,22 @@ window.EXPLORE_SCENES = {};
 
     // Left panel: (r, θ) space
     svg.appendChild(el("rect", { x: 40, y: 92, width: 390, height: 484, rx: 14, fill: "#ffffff", stroke: "#cbd5e1", "stroke-width": "1.8" }));
-    svg.appendChild(el("text", { x: 64, y: 126, fill: "#1d4ed8", "font-size": "15", "font-weight": "700" }, "(r, θ) Parameter Box"));
+    svg.appendChild(dynText({ x: 64, y: 126, fill: "#1d4ed8", "font-size": "15", "font-weight": "700" }, "(r, θ) Parameter Box"));
     makeAxes(svg, 95, 515, -0.1, 2.7, -0.1, 3.1, 105, 110, "r", "θ");
 
     // Right panel: (x, y) space
     svg.appendChild(el("rect", { x: 520, y: 92, width: 400, height: 484, rx: 14, fill: "#ffffff", stroke: "#cbd5e1", "stroke-width": "1.8" }));
-    svg.appendChild(el("text", { x: 544, y: 126, fill: "#059669", "font-size": "15", "font-weight": "700" }, "(x, y) = (r cos θ, r sin θ)"));
+    svg.appendChild(dynText({ x: 544, y: 126, fill: "#059669", "font-size": "15", "font-weight": "700" }, "(x, y) = (r cos θ, r sin θ)"));
     makeAxes(svg, 575, 515, -0.1, 2.9, -0.1, 3.1, 105, 110, "x", "y");
 
     // Mapping arrow
     svg.appendChild(el("line", { x1: 438, y1: 330, x2: 510, y2: 330, stroke: "#d97706", "stroke-width": "3", "marker-end": "url(#arr-amber)" }));
-    svg.appendChild(el("text", { x: 475, y: 314, "text-anchor": "middle", fill: "#b45309", "font-size": "13.5", "font-weight": "700" }, "T(r,θ)"));
+    svg.appendChild(dynText({ x: 475, y: 314, "text-anchor": "middle", fill: "#b45309", "font-size": "13.5", "font-weight": "700" }, "T(r,θ)"));
 
     // Draw grid + highlighted patch
     const boxEl = el("rect", { fill: "rgba(37,99,235,0.28)", stroke: "#2563eb", "stroke-width": "2.4" });
     const secEl = el("path", { fill: "rgba(16,185,129,0.28)", stroke: "#059669", "stroke-width": "2.4" });
-    const infoTxt = el("text", { x: 544, y: 154, fill: "#0f172a", "font-size": "13.5", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
+    const infoTxt = dynText({ x: 544, y: 154, fill: "#0f172a", "font-size": "13.5", "font-weight": "700", "font-family": "ui-monospace, monospace" }, "");
     svg.append(boxEl, secEl, infoTxt);
 
     function showPatch(r0, dr, th0, dth) {
@@ -992,7 +915,7 @@ window.EXPLORE_SCENES = {};
     // Tiny paddlewheel at center showing positive curl = 2
     const wheel = el("g", {});
     wheel.appendChild(el("circle", { cx: cx, cy: cy, r: 22, fill: "rgba(225,29,72,0.14)", stroke: "#e11d48", "stroke-width": "2.2" }));
-    wheel.appendChild(el("text", { x: cx, y: cy + 5, "text-anchor": "middle", fill: "#be123c", "font-size": "13", "font-weight": "700" }, "curl=2"));
+    fittedLabel(wheel, { x: cx, y: cy + 5, "text-anchor": "middle", fill: "#be123c", "font-size": "13", "font-weight": "700" }, "curl=2");
     svg.appendChild(wheel);
 
     // Clickable Level 4 card on the right
@@ -1048,7 +971,7 @@ window.EXPLORE_SCENES = {};
       for (let c = 0; c < cols; c++) {
         const cx = x0 + c * cell, cy = y0 + r * cell;
         microLoops.appendChild(el("rect", { x: cx + 8, y: cy + 8, width: cell - 16, height: cell - 16, rx: 10, fill: "rgba(37,99,235,0.08)", stroke: "#2563eb", "stroke-width": "1.8", "stroke-dasharray": "5 4" }));
-        microLoops.appendChild(el("text", { x: cx + cell / 2, y: cy + cell / 2 + 5, "text-anchor": "middle", fill: "#1d4ed8", "font-size": "14", "font-weight": "700" }, "↺ dω"));
+        fittedLabel(microLoops, { x: cx + cell / 2, y: cy + cell / 2 + 5, "text-anchor": "middle", fill: "#1d4ed8", "font-size": "14", "font-weight": "700" }, "↺ dω");
       }
     }
 
@@ -1076,7 +999,7 @@ window.EXPLORE_SCENES = {};
     outerBnd.appendChild(el("line", { x1: x0 + W, y1: y0 + H * 0.65, x2: x0 + W, y2: y0 + H * 0.35, stroke: "#059669", "stroke-width": "4", "marker-end": "url(#arr-emerald)" }));
     outerBnd.appendChild(el("line", { x1: x0 + W * 0.65, y1: y0, x2: x0 + W * 0.35, y2: y0, stroke: "#059669", "stroke-width": "4", "marker-end": "url(#arr-emerald)" }));
     outerBnd.appendChild(el("line", { x1: x0, y1: y0 + H * 0.35, x2: x0, y2: y0 + H * 0.65, stroke: "#059669", "stroke-width": "4", "marker-end": "url(#arr-emerald)" }));
-    outerBnd.appendChild(el("text", { x: x0 + W / 2, y: y0 + H + 38, "text-anchor": "middle", fill: "#047857", "font-size": "16", "font-weight": "800" }, "∂Ω :  ∫∂Ω ω = ∫Ω dω"));
+    K.mathPill(outerBnd, x0 + 30, y0 + H + 16, W - 60, "∂Ω :  ∫∂Ω ω = ∫Ω dω", { fill: "rgba(16,185,129,0.12)", stroke: "#10b981", color: "#047857", size: 15.5, h: 32 });
 
     svg.append(microLoops, sharedWalls, outerBnd);
 
@@ -1105,4 +1028,42 @@ window.EXPLORE_SCENES = {};
       outerBnd.style.opacity = (i === 0 || i === 1) ? "0.25" : "1";
     });
   };
+
+  /* Khởi chạy CourseExplorer Engine thống nhất cho Giải tích 1 & 2 */
+  window.CourseExplorer.init({
+    storagePrefix: "calc-explore",
+    rootId: "calculus-map",
+    brand: { vi: "Khám phá Giải tích", en: "Calculus Explorer" },
+    pageTitle: { vi: "Khám phá Giải tích — Giải tích Tự học", en: "Calculus Explorer — Calculus Self-Learning" },
+    ovTitle: { vi: "Bản đồ Giải tích 4 cấp", en: "4-Level Calculus Concept Map" },
+    ovSub: {
+      vi: "Bấm vào bất kỳ chủ đề nào từ Giới hạn ε–δ, Đạo hàm, Tích phân Riemann, Chuỗi Taylor, Gradient, Hessian–Lagrange, Jacobian đến Định lý Stokes để mở trực tiếp.",
+      en: "Jump directly to any topic from ε–δ Limits, Tangents, Riemann Sums & FTC, Taylor Series, Gradients, Hessian–Lagrange, Jacobians to Generalized Stokes."
+    },
+    ovPh: {
+      vi: "Tìm nhanh (ε-δ, Tiếp tuyến, MVT, Riemann, FTC, Taylor, Gradient, Lagrange, Hessian, Jacobian, Stokes...)",
+      en: "Quick filter (ε-δ, Tangent, MVT, Riemann, FTC, Taylor, Gradient, Lagrange, Hessian, Jacobian, Stokes...)"
+    },
+    chapters: window.EXPLORE_CHAPTERS,
+    nodes: window.EXPLORE_NODES,
+    scenes: window.EXPLORE_SCENES,
+    overviewGroups: [
+      {
+        title: { vi: "Cấp 1 · Toàn cảnh Giải tích", en: "Level 1 · The Calculus Universe" },
+        ids: ["calculus-map"]
+      },
+      {
+        title: { vi: "Cấp 2 · Bốn trụ cột Giải tích 1 & 2", en: "Level 2 · Four Pillars of Calculus I & II" },
+        ids: ["limits-continuity", "derivatives", "integrals-series", "multivariable"]
+      },
+      {
+        title: { vi: "Cấp 3 · Cơ chế hình học & Định lý cốt lõi", en: "Level 3 · Geometric Mechanisms & Core Theorems" },
+        ids: ["epsilon-delta", "tangent-slope", "mvt-optimization", "riemann-ftc", "taylor-fourier", "gradient-directional", "lagrange-hessian", "multiple-jacobian", "vector-fields-flux"]
+      },
+      {
+        title: { vi: "Cấp 4 · Đỉnh cao hợp nhất (Stokes tổng quát)", en: "Level 4 · Grand Unification (Generalized Stokes)" },
+        ids: ["stokes-unification"]
+      }
+    ]
+  });
 })();
