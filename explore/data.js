@@ -51,8 +51,8 @@ window.EXPLORE_NODES = {
     specs: [
       [{ vi: "Phạm vi khóa học", en: "Course scope" }, { vi: "16 chương · 86 bài giảng song ngữ (Giải tích 1 & 2)", en: "16 chapters · 86 bilingual lessons (Calculus I & II)" }],
       [{ vi: "Nền tảng logic", en: "Logical foundation" }, { vi: "Tính đầy đủ của ℝ (tiên đề sup) & giới hạn ε–δ", en: "Completeness of ℝ (supremum axiom) & ε–δ limits" }],
-      [{ vi: "Phép toán đối ngẫu", en: "Dual operations" }, { vi: "Vi phân d/dx (cục bộ) ⇄ Tích phân ∫ (toàn cục)", en: "Differentiation d/dx (local) ⇄ Integration ∫ (global)" }],
-      [{ vi: "Đỉnh cao hợp nhất", en: "Grand unification" }, { vi: "∫∂Ω ω = ∫Ω dω (FTC, Green, Stokes, Gauss)", en: "∫∂Ω ω = ∫Ω dω (FTC, Green, Stokes, Gauss)" }]
+      [{ vi: "Phép toán đối ngẫu", en: "Dual operations" }, { vi: "Vi phân $\\frac{d}{dx}$ (cục bộ) $\\rightleftarrows$ Tích phân $\\int$ (toàn cục)", en: "Differentiation $\\frac{d}{dx}$ (local) $\\rightleftarrows$ Integration $\\int$ (global)" }],
+      [{ vi: "Đỉnh cao hợp nhất", en: "Grand unification" }, { vi: "$\\int_{\\partial\\Omega} \\omega = \\int_{\\Omega} d\\omega$ (FTC, Green, Stokes, Gauss)", en: "$\\int_{\\partial\\Omega} \\omega = \\int_{\\Omega} d\\omega$ (FTC, Green, Stokes, Gauss)" }]
     ],
     fact: {
       vi: "Hãy bấm vào từng trụ cột trên sơ đồ (có dấu ↗) để phóng sâu xuống cấp cơ chế hình học, hoặc chạy nút '▶ Chạy mô phỏng' để xem dòng chảy tư tưởng xuyên suốt 16 chương.",
@@ -89,9 +89,9 @@ window.EXPLORE_NODES = {
       en: "Without completeness of ℝ (working only over rationals ℚ), f(x) = x² − 2 changes sign without ever hitting zero because √2 ∉ ℚ. Limits and continuity prevent every paradox of the infinite."
     },
     specs: [
-      [{ vi: "Định nghĩa ε–δ", en: "ε–δ definition" }, "∀ε > 0, ∃δ > 0 : 0 < |x − a| < δ ⇒ |f(x) − L| < ε"],
-      [{ vi: "Liên tục tại a", en: "Continuity at a" }, "lim(x→a) f(x) = f(a)"],
-      [{ vi: "Định lý Giá trị Trung gian", en: "Intermediate Value Thm" }, { vi: "f liên tục trên [a,b], f(a)·f(b) < 0 ⇒ ∃c ∈ (a,b): f(c) = 0", en: "f continuous on [a,b], f(a)·f(b) < 0 ⇒ ∃c ∈ (a,b): f(c) = 0" }],
+      [{ vi: "Định nghĩa ε–δ", en: "ε–δ definition" }, "$\\forall \\varepsilon > 0,\; \\exists \\delta > 0 : 0 < |x - a| < \\delta \\Rightarrow |f(x) - L| < \\varepsilon$"],
+      [{ vi: "Liên tục tại a", en: "Continuity at a" }, "$\\lim_{x \\to a} f(x) = f(a)$"],
+      [{ vi: "Định lý Giá trị Trung gian", en: "Intermediate Value Thm" }, { vi: "$f$ liên tục trên $[a,b]$, $f(a)f(b) < 0 \\Rightarrow \\exists c \\in (a,b) : f(c) = 0$", en: "$f$ continuous on $[a,b]$, $f(a)f(b) < 0 \\Rightarrow \\exists c \\in (a,b) : f(c) = 0$" }],
       [{ vi: "Định lý Weierstrass", en: "Extreme Value Thm" }, { vi: "f liên tục trên đoạn đóng [a,b] ⇒ đạt GTLN và GTNN", en: "f continuous on closed [a,b] ⇒ attains global max & min" }]
     ],
     fact: {
@@ -129,10 +129,10 @@ window.EXPLORE_NODES = {
       en: "Every rigorous proof of differentiation rules, Riemann integrability, uniform convergence of series, and continuity in metric or topological spaces is a direct generalization of this ε–δ game."
     },
     specs: [
-      [{ vi: "Thứ tự lượng từ", en: "Quantifier order" }, { vi: "∀ε > 0 đứng trước ∃δ > 0 (δ phụ thuộc vào ε và a)", en: "∀ε > 0 comes before ∃δ > 0 (δ depends on ε and a)" }],
-      [{ vi: "Loại trừ tâm", en: "Punctured neighborhood" }, { vi: "0 < |x − a| < δ (không yêu cầu f(a) = L)", en: "0 < |x − a| < δ (does not require f(a) = L)" }],
+      [{ vi: "Thứ tự lượng từ", en: "Quantifier order" }, { vi: "$\\forall \\varepsilon > 0$ đứng trước $\\exists \\delta > 0$ ($\\delta$ phụ thuộc $\\varepsilon$ và $a$)", en: "$\\forall \\varepsilon > 0$ comes before $\\exists \\delta > 0$ ($\\delta$ depends on $\\varepsilon$ and $a$)" }],
+      [{ vi: "Loại trừ tâm", en: "Punctured neighborhood" }, { vi: "$0 < |x - a| < \\delta$ (không yêu cầu $f(a) = L$)", en: "$0 < |x - a| < \\delta$ (does not require $f(a) = L$)" }],
       [{ vi: "Liên tục đều", en: "Uniform continuity" }, { vi: "δ chỉ phụ thuộc ε, dùng chung cho mọi a ∈ D", en: "δ depends only on ε, uniform across all a ∈ D" }],
-      [{ vi: "Ví dụ chuẩn", en: "Canonical example" }, { vi: "f(x) = 2x + 1 ⇒ chọn δ = ε/2", en: "f(x) = 2x + 1 ⇒ choose δ = ε/2" }]
+      [{ vi: "Ví dụ chuẩn", en: "Canonical example" }, { vi: "$f(x) = 2x + 1 \\Rightarrow \\delta = \\varepsilon / 2$", en: "$f(x) = 2x + 1 \\Rightarrow \\delta = \\varepsilon / 2$" }]
     ],
     fact: {
       vi: "Chỉ cần đảo ngược thứ tự lượng từ (∃δ trước ∀ε) thì mệnh đề trở thành 'f là hàm hằng cục bộ' — một sai lầm kinh điển cho thấy tại sao thứ tự lượng từ trong Giải tích lại sống còn.",
@@ -169,10 +169,10 @@ window.EXPLORE_NODES = {
       en: "From minimizing material cost in engineering design, to escape velocity, to quadratically convergent Newton–Raphson root finding — all rest on replacing a curve locally with its tangent line."
     },
     specs: [
-      [{ vi: "Định nghĩa giới hạn", en: "Limit definition" }, "f'(x₀) = lim(h→0) [f(x₀ + h) − f(x₀)] / h"],
-      [{ vi: "Xấp xỉ tuyến tính", en: "Linearization" }, "f(x₀ + Δx) = f(x₀) + f'(x₀)Δx + o(Δx)"],
-      [{ vi: "Quy tắc chuỗi", en: "Chain rule" }, "(f ∘ g)'(x) = f'(g(x)) · g'(x)"],
-      [{ vi: "Định lý MVT", en: "Mean Value Theorem" }, "∃c ∈ (a,b) : f'(c) = [f(b) − f(a)] / (b − a)"]
+      [{ vi: "Định nghĩa giới hạn", en: "Limit definition" }, "$f'(x_0) = \\lim_{h \\to 0} \\dfrac{f(x_0 + h) - f(x_0)}{h}$"],
+      [{ vi: "Xấp xỉ tuyến tính", en: "Linearization" }, "$f(x_0 + \\Delta x) = f(x_0) + f'(x_0)\\Delta x + o(\\Delta x)$"],
+      [{ vi: "Quy tắc chuỗi", en: "Chain rule" }, "$(f \\circ g)'(x) = f'(g(x)) \\cdot g'(x)$"],
+      [{ vi: "Định lý MVT", en: "Mean Value Theorem" }, "$\\exists c \\in (a,b) : f'(c) = \\dfrac{f(b) - f(a)}{b - a}$"]
     ],
     fact: {
       vi: "Mọi hàm khả vi đều liên tục, nhưng ngược lại không đúng: hàm |x| liên tục tại 0 nhưng có góc nhọn không có tiếp tuyến duy nhất, còn hàm Weierstrass liên tục ở mọi nơi nhưng không khả vi tại bất kỳ điểm nào!",
@@ -209,10 +209,10 @@ window.EXPLORE_NODES = {
       en: "Viewing the derivative as the best local linear map generalizes effortlessly to higher dimensions: in ℝⁿ, the derivative becomes the Gradient vector and Jacobian matrix."
     },
     specs: [
-      [{ vi: "Độ dốc cát tuyến", en: "Secant slope" }, "m_sec(h) = [f(x₀ + h) − f(x₀)] / h"],
-      [{ vi: "Độ dốc tiếp tuyến", en: "Tangent slope" }, "m_tan = f'(x₀) = lim(h→0) m_sec(h)"],
-      [{ vi: "Phương trình tiếp tuyến", en: "Tangent line eq." }, "y = f(x₀) + f'(x₀)(x − x₀)"],
-      [{ vi: "Sai số xấp xỉ", en: "Approximation error" }, "f(x₀ + h) − L(x₀ + h) = ½ f''(ξ) h² = O(h²)"]
+      [{ vi: "Độ dốc cát tuyến", en: "Secant slope" }, "$m_{\\text{sec}}(h) = \\dfrac{f(x_0 + h) - f(x_0)}{h}$"],
+      [{ vi: "Độ dốc tiếp tuyến", en: "Tangent slope" }, "$m_{\\text{tan}} = f'(x_0) = \\lim_{h \\to 0} m_{\\text{sec}}(h)$"],
+      [{ vi: "Phương trình tiếp tuyến", en: "Tangent line eq." }, "$y = f(x_0) + f'(x_0)(x - x_0)$"],
+      [{ vi: "Sai số xấp xỉ", en: "Approximation error" }, "$f(x_0 + h) - L(x_0 + h) = \\tfrac{1}{2} f''(\\xi) h^2 = O(h^2)$"]
     ],
     fact: {
       vi: "Trong tính toán số (Numerical Differentiation), dùng sai phân trung tâm [f(x+h) − f(x−h)] / (2h) giúp triệt tiêu sai số bậc nhất và đạt độ chính xác O(h²) thay vì O(h).",
@@ -249,10 +249,10 @@ window.EXPLORE_NODES = {
       en: "MVT is the proof engine behind calculus: it proves f' > 0 implies monotonicity, justifies L'Hôpital's rule for 0/0 forms, yields Taylor's remainder formula, and underpins the Fundamental Theorem of Calculus."
     },
     specs: [
-      [{ vi: "Điều kiện cần Fermat", en: "Fermat's condition" }, { vi: "Cực trị nội điểm khả vi ⇒ f'(c) = 0", en: "Interior smooth extremum ⇒ f'(c) = 0" }],
-      [{ vi: "Kiểm tra bậc hai", en: "Second derivative test" }, { vi: "f'(c)=0, f''(c)>0 ⇒ cực tiểu; f''(c)<0 ⇒ cực đại", en: "f'(c)=0, f''(c)>0 ⇒ local min; f''(c)<0 ⇒ local max" }],
-      [{ vi: "Quy tắc L'Hôpital", en: "L'Hôpital's rule" }, "lim f(x)/g(x) = lim f'(x)/g'(x) (dạng 0/0, ∞/∞)"],
-      [{ vi: "Lặp Newton–Raphson", en: "Newton–Raphson step" }, "x_{k+1} = x_k − f(x_k) / f'(x_k)"]
+      [{ vi: "Điều kiện cần Fermat", en: "Fermat's condition" }, { vi: "Cực trị nội điểm khả vi $\\Rightarrow f'(c) = 0$", en: "Interior smooth extremum $\\Rightarrow f'(c) = 0$" }],
+      [{ vi: "Kiểm tra bậc hai", en: "Second derivative test" }, { vi: "$f'(c)=0, f''(c)>0 \\Rightarrow$ cực tiểu; $f''(c)<0 \\Rightarrow$ cực đại", en: "$f'(c)=0, f''(c)>0 \\Rightarrow$ local min; $f''(c)<0 \\Rightarrow$ local max" }],
+      [{ vi: "Quy tắc L'Hôpital", en: "L'Hôpital's rule" }, "$\\lim \\dfrac{f(x)}{g(x)} = \\lim \\dfrac{f'(x)}{g'(x)}$ ($0/0,\; \\infty/\\infty$)"],
+      [{ vi: "Lặp Newton–Raphson", en: "Newton–Raphson step" }, "$x_{k+1} = x_k - \\dfrac{f(x_k)}{f'(x_k)}$"]
     ],
     fact: {
       vi: "Nếu bạn lái xe 120 km hết đúng 2 giờ (vận tốc trung bình 60 km/h), Định lý Giá trị Trung bình đảm bảo có ít nhất một khoảnh khắc đồng hồ tốc độ chỉ đúng 60 km/h — dù bạn tăng tốc hay phanh thế nào đi nữa.",
@@ -289,10 +289,10 @@ window.EXPLORE_NODES = {
       en: "Integrals compute areas, volumes of revolution, arc length, Gaussian probabilities, and mechanical work; Taylor and Fourier series power scientific calculators, JPEG/MP3 compression, and PDE solvers."
     },
     specs: [
-      [{ vi: "Tích phân Riemann", en: "Riemann integral" }, "∫_a^b f(x) dx = lim(‖P‖→0) ∑ f(x_i*) Δx_i"],
-      [{ vi: "Định lý cơ bản (FTC)", en: "Fundamental Thm (FTC)" }, "d/dx ∫_a^x f(t) dt = f(x) ;  ∫_a^b F'(x) dx = F(b) − F(a)"],
-      [{ vi: "Tích phân Gauss", en: "Gaussian integral" }, "∫_{-∞}^{∞} e^(−x²) dx = √π"],
-      [{ vi: "Chuỗi Taylor", en: "Taylor series" }, "f(x) = ∑_{n=0}^∞ [f^(n)(a) / n!] (x − a)^n"]
+      [{ vi: "Tích phân Riemann", en: "Riemann integral" }, "$\\int_a^b f(x)\\,dx = \\lim_{\\|P\\| \\to 0} \\sum f(x_i^*)\\Delta x_i$"],
+      [{ vi: "Định lý cơ bản (FTC)", en: "Fundamental Thm (FTC)" }, "$\\dfrac{d}{dx}\\int_a^x f(t)\\,dt = f(x);\\quad \\int_a^b F'(x)\\,dx = F(b) - F(a)$"],
+      [{ vi: "Tích phân Gauss", en: "Gaussian integral" }, "$\\int_{-\\infty}^{\\infty} e^{-x^2}\\,dx = \\sqrt{\\pi}$"],
+      [{ vi: "Chuỗi Taylor", en: "Taylor series" }, "$f(x) = \\sum_{n=0}^{\\infty} \\dfrac{f^{(n)}(a)}{n!}(x - a)^n$"]
     ],
     fact: {
       vi: "Tiêu chuẩn tích phân (Integral Test) nối trực tiếp chuỗi rời rạc với tích phân suy rộng: chuỗi điều hòa ∑ 1/n phân kỳ đúng bằng tốc độ tăng của ∫ 1/x dx = ln x, còn ∑ 1/n² hội tụ về π²/6!",
@@ -329,9 +329,9 @@ window.EXPLORE_NODES = {
       en: "Newton–Leibniz F(b) − F(a) is literally the 1D special case of Generalized Stokes ∫_Ω dω = ∫_∂Ω ω: the domain Ω is the interval [a, b], and its oriented boundary ∂Ω is simply {b} − {a}."
     },
     specs: [
-      [{ vi: "Tổng Riemann trái/giữa", en: "Left/Midpoint sum" }, "S_n = ∑_{i=1}^n f(x_i*) Δx,  Δx = (b−a)/n"],
-      [{ vi: "FTC Phần 1", en: "FTC Part 1" }, "A(x) = ∫_a^x f(t) dt ⇒ A'(x) = f(x)"],
-      [{ vi: "FTC Phần 2", en: "FTC Part 2" }, "∫_a^b f(x) dx = F(b) − F(a) với F' = f"],
+      [{ vi: "Tổng Riemann trái/giữa", en: "Left/Midpoint sum" }, "$S_n = \\sum_{i=1}^n f(x_i^*)\\Delta x,\\quad \\Delta x = \\dfrac{b-a}{n}$"],
+      [{ vi: "FTC Phần 1", en: "FTC Part 1" }, "$A(x) = \\int_a^x f(t)\\,dt \\Rightarrow A'(x) = f(x)$"],
+      [{ vi: "FTC Phần 2", en: "FTC Part 2" }, "$\\int_a^b f(x)\\,dx = F(b) - F(a)$ ($F' = f$)"],
       [{ vi: "Kỹ thuật tích phân", en: "Core techniques" }, { vi: "Đổi biến (u-sub), Từng phần (IBP), Phân thức, Suy rộng", en: "u-substitution, Integration by parts, Partial fractions, Improper" }]
     ],
     fact: {
@@ -369,10 +369,10 @@ window.EXPLORE_NODES = {
       en: "CPUs evaluate sin(x) and e^x using polynomial approximations! In physics, sin θ ≈ θ yields harmonic oscillators; in optimization, second-order Taylor expansion defines Newton's method and the Hessian matrix."
     },
     specs: [
-      [{ vi: "Khai triển sin(x)", en: "sin(x) expansion" }, "x − x³/3! + x⁵/5! − x⁷/7! + ... (R = ∞)"],
-      [{ vi: "Khai triển e^x", en: "e^x expansion" }, "1 + x + x²/2! + x³/3! + ... (R = ∞)"],
-      [{ vi: "Bán kính hội tụ R", en: "Radius of convergence" }, "1/R = lim sup |a_n|^(1/n) (Cauchy–Hadamard)"],
-      [{ vi: "Công thức Euler", en: "Euler's formula" }, "e^(iθ) = cos θ + i sin θ (kết nối Taylor với Fourier)"]
+      [{ vi: "Khai triển sin(x)", en: "sin(x) expansion" }, "$x - \\dfrac{x^3}{3!} + \\dfrac{x^5}{5!} - \\dfrac{x^7}{7!} + \\cdots\\quad (R = \\infty)$"],
+      [{ vi: "Khai triển e^x", en: "e^x expansion" }, "$1 + x + \\dfrac{x^2}{2!} + \\dfrac{x^3}{3!} + \\cdots\\quad (R = \\infty)$"],
+      [{ vi: "Bán kính hội tụ R", en: "Radius of convergence" }, "$\\dfrac{1}{R} = \\limsup_{n\\to\\infty} |a_n|^{1/n}$ (Cauchy–Hadamard)"],
+      [{ vi: "Công thức Euler", en: "Euler's formula" }, "$e^{i\\theta} = \\cos\\theta + i\\sin\\theta$ (Taylor $\\leftrightarrow$ Fourier)"]
     ],
     fact: {
       vi: "Cẩn thận: tồn tại hàm trơn vô hạn C^∞ (như e^(−1/x²) tại x = 0) có mọi đạo hàm tại 0 đều bằng 0 nên chuỗi Taylor bằng 0 đồng nhất, khác hẳn chính hàm số đó!",
@@ -409,10 +409,10 @@ window.EXPLORE_NODES = {
       en: "This is the native language of deep learning (backpropagation over billions of weights), fluid dynamics (Navier–Stokes), electromagnetism (Maxwell's equations), and 3D computer graphics."
     },
     specs: [
-      [{ vi: "Gradient", en: "Gradient" }, "∇f = (∂f/∂x₁, ..., ∂f/∂x_n) — hướng dốc lên nhanh nhất"],
-      [{ vi: "Ma trận Hessian", en: "Hessian matrix" }, "H_{ij} = ∂²f / (∂x_i ∂x_j) — phân loại cực trị / yên ngựa"],
-      [{ vi: "Định thức Jacobian", en: "Jacobian determinant" }, "dV = |det(∂(x,y,z)/∂(u,v,w))| du dv dw"],
-      [{ vi: "Toán tử Vector", en: "Vector operators" }, "div F = ∇·F (nguồn/rò),  curl F = ∇×F (độ xoáy)"]
+      [{ vi: "Gradient", en: "Gradient" }, "$\\nabla f = (\\partial_{x_1} f, \\dots, \\partial_{x_n} f)$"],
+      [{ vi: "Ma trận Hessian", en: "Hessian matrix" }, "$H_{ij} = \\dfrac{\\partial^2 f}{\\partial x_i \\partial x_j}$"],
+      [{ vi: "Định thức Jacobian", en: "Jacobian determinant" }, "$dV = \\left|\\det \\dfrac{\\partial(x,y,z)}{\\partial(u,v,w)}\\right| du\\,dv\\,dw$"],
+      [{ vi: "Toán tử Vector", en: "Vector operators" }, "$\\operatorname{div}\\mathbf{F} = \\nabla\\cdot\\mathbf{F},\\quad \\operatorname{curl}\\mathbf{F} = \\nabla\\times\\mathbf{F}$"]
     ],
     fact: {
       vi: "Trong không gian ℝⁿ, sự tồn tại của mọi đạo hàm riêng chưa đủ để đảm bảo hàm khả vi (hay thậm chí liên tục)! Khả vi toàn phần yêu cầu tồn tại một siêu phẳng tiếp xúc xấp xỉ tốt theo mọi hướng đồng thời.",
@@ -449,10 +449,10 @@ window.EXPLORE_NODES = {
       en: "When composing layers in a neural network, the multivariable chain rule multiplies Jacobians backward from loss to weights — literally the Backpropagation algorithm of modern AI."
     },
     specs: [
-      [{ vi: "Đạo hàm theo hướng", en: "Directional derivative" }, "D_u f(p) = ∇f(p) · u"],
-      [{ vi: "Mặt phẳng tiếp xúc", en: "Tangent plane" }, "z = f(a,b) + f_x(a,b)(x−a) + f_y(a,b)(y−b)"],
-      [{ vi: "Quy tắc chuỗi", en: "Multivariable chain rule" }, "d/dt f(r(t)) = ∇f(r(t)) · r'(t)"],
-      [{ vi: "Hạ Gradient", en: "Gradient Descent" }, "θ_{k+1} = θ_k − η ∇L(θ_k)"]
+      [{ vi: "Đạo hàm theo hướng", en: "Directional derivative" }, "$D_{\\mathbf{u}} f(p) = \\nabla f(p) \\cdot \\mathbf{u}$"],
+      [{ vi: "Mặt phẳng tiếp xúc", en: "Tangent plane" }, "$z = f(a,b) + f_x(a,b)(x-a) + f_y(a,b)(y-b)$"],
+      [{ vi: "Quy tắc chuỗi", en: "Multivariable chain rule" }, "$\\dfrac{d}{dt} f(\\mathbf{r}(t)) = \\nabla f(\\mathbf{r}(t)) \\cdot \\mathbf{r}'(t)$"],
+      [{ vi: "Hạ Gradient", en: "Gradient Descent" }, "$\\theta_{k+1} = \\theta_k - \\eta \\nabla L(\\theta_k)$"]
     ],
     fact: {
       vi: "Nếu bạn đứng trên sườn núi và bước dọc theo đường đồng mức (vuông góc với ∇f), độ cao không đổi; muốn xuống núi nhanh nhất trong một bước ngắn, hãy đi theo hướng −∇f.",
@@ -489,9 +489,9 @@ window.EXPLORE_NODES = {
       en: "The multiplier λ carries a deep economic and physical meaning: it is the shadow price — the sensitivity of the optimal value f* when the constraint budget c relaxes by one unit (∂f*/∂c = λ)."
     },
     specs: [
-      [{ vi: "Phương trình Lagrange", en: "Lagrange condition" }, "∇f(x*) = λ ∇g(x*),  g(x*) = c"],
-      [{ vi: "Tiêu chuẩn Hessian 2D", en: "2D Hessian test" }, "D = f_xx f_yy − (f_xy)² : D>0 cực trị, D<0 yên ngựa"],
-      [{ vi: "Ý nghĩa λ", en: "Meaning of λ" }, "λ = df*/dc (độ nhạy theo ràng buộc)"],
+      [{ vi: "Phương trình Lagrange", en: "Lagrange condition" }, "$\\nabla f(x^*) = \\lambda \\nabla g(x^*),\\quad g(x^*) = c$"],
+      [{ vi: "Tiêu chuẩn Hessian 2D", en: "2D Hessian test" }, "$D = f_{xx} f_{yy} - (f_{xy})^2$ ($D>0$: cực trị, $D<0$: yên ngựa)"],
+      [{ vi: "Ý nghĩa λ", en: "Meaning of λ" }, "$\\lambda = \\dfrac{df^*}{dc}$ (độ nhạy theo ràng buộc)"],
       [{ vi: "Tổng quát hóa", en: "Generalization" }, { vi: "Điều kiện KKT cho bất đẳng thức g(x) ≤ c", en: "KKT conditions for inequality constraints g(x) ≤ c" }]
     ],
     fact: {
@@ -529,10 +529,10 @@ window.EXPLORE_NODES = {
       en: "Polar coordinates (dA = r dr dθ) evaluate the famous Gaussian integral ∫ e^(−x²) dx = √π in three lines! In generative AI (Normalizing Flows), |det J| governs exact probability density transformation."
     },
     specs: [
-      [{ vi: "Tọa độ cực (2D)", en: "Polar (2D)" }, "x = r cos θ, y = r sin θ  ⇒  dA = r dr dθ"],
-      [{ vi: "Tọa độ trụ (3D)", en: "Cylindrical (3D)" }, "dV = r dr dθ dz"],
-      [{ vi: "Tọa độ cầu (3D)", en: "Spherical (3D)" }, "dV = ρ² sin φ dρ dφ dθ"],
-      [{ vi: "Công thức tổng quát", en: "General formula" }, "∬_R f(x,y) dx dy = ∬_S f(T(u,v)) |det J| du dv"]
+      [{ vi: "Tọa độ cực (2D)", en: "Polar (2D)" }, "$x = r\\cos\\theta,\; y = r\\sin\\theta \\Rightarrow dA = r\\,dr\\,d\\theta$"],
+      [{ vi: "Tọa độ trụ (3D)", en: "Cylindrical (3D)" }, "$dV = r\\,dr\\,d\\theta\\,dz$"],
+      [{ vi: "Tọa độ cầu (3D)", en: "Spherical (3D)" }, "$dV = \\rho^2 \\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$"],
+      [{ vi: "Công thức tổng quát", en: "General formula" }, "$\\iint_R f(x,y)\\,dx\\,dy = \\iint_S f(T(u,v))\\,|\\det J|\\,du\\,dv$"]
     ],
     fact: {
       vi: "Ở gần gốc tọa độ (r → 0), yếu tố Jacobian r làm diện tích mảnh quạt co về 0; ở xa gốc (r lớn), cùng một góc dθ quét ra cung dài hơn r·dθ — đó là lý do trực quan vì sao không thể viết dA = dr dθ.",
@@ -569,10 +569,10 @@ window.EXPLORE_NODES = {
       en: "All of classical electromagnetism (Maxwell's 4 equations), aerodynamics (lift via circulation), and conservation laws of mass and energy are written directly in terms of div, curl, Stokes, and Gauss."
     },
     specs: [
-      [{ vi: "Định lý Green (2D)", en: "Green's Thm (2D)" }, "∮_∂D (P dx + Q dy) = ∬_D (∂Q/∂x − ∂P/∂y) dA"],
-      [{ vi: "Định lý Stokes (3D)", en: "Stokes' Thm (3D)" }, "∮_∂S F · dr = ∬_S (∇ × F) · dS"],
-      [{ vi: "Định lý Gauss (3D)", en: "Gauss Divergence" }, "∬_∂V F · dS = ∭_V (∇ · F) dV"],
-      [{ vi: "Trường bảo toàn", en: "Conservative field" }, "F = ∇φ ⇒ ∇ × F = 0, tích phân không phụ thuộc đường đi"]
+      [{ vi: "Định lý Green (2D)", en: "Green's Thm (2D)" }, "$\\oint_{\\partial D} (P\\,dx + Q\\,dy) = \\iint_D \\left(\\dfrac{\\partial Q}{\\partial x} - \\dfrac{\\partial P}{\\partial y}\\right) dA$"],
+      [{ vi: "Định lý Stokes (3D)", en: "Stokes' Thm (3D)" }, "$\\oint_{\\partial S} \\mathbf{F}\\cdot d\\mathbf{r} = \\iint_S (\\nabla \\times \\mathbf{F})\\cdot d\\mathbf{S}$"],
+      [{ vi: "Định lý Gauss (3D)", en: "Gauss Divergence" }, "$\\iint_{\\partial V} \\mathbf{F}\\cdot d\\mathbf{S} = \\iiint_V (\\nabla \\cdot \\mathbf{F})\\,dV$"],
+      [{ vi: "Trường bảo toàn", en: "Conservative field" }, "$\\mathbf{F} = \\nabla\\varphi \\Rightarrow \\nabla \\times \\mathbf{F} = \\mathbf{0}$"]
     ],
     fact: {
       vi: "Bấm vào khối 'Hợp nhất Stokes ↗' ngay trên sơ đồ để phóng sâu lên Cấp 4 — xem cách mọi vòng xoáy bên trong tự triệt tiêu ở vách ngăn chung chỉ còn lại đường biên ngoài cùng!",
@@ -609,10 +609,10 @@ window.EXPLORE_NODES = {
       en: "Paired with 'the boundary of a boundary is empty' (∂(∂Ω) = ∅) and its dual d(dω) = 0 (encoding curl(∇f) = 0 and div(curl F) = 0), Stokes' Theorem opens the door straight into Differential Geometry and de Rham Cohomology."
     },
     specs: [
-      [{ vi: "1D · Newton–Leibniz", en: "1D · FTC" }, "∫_a^b f'(x) dx = f(b) − f(a)  (Ω = [a,b], ∂Ω = {b}−{a})"],
-      [{ vi: "2D · Định lý Green", en: "2D · Green" }, "∬_D (Q_x − P_y) dA = ∮_∂D P dx + Q dy"],
-      [{ vi: "2D trong ℝ³ · Stokes", en: "Surface · Stokes" }, "∬_S (∇ × F)·dS = ∮_∂S F·dr"],
-      [{ vi: "3D · Gauss Divergence", en: "3D · Gauss" }, "∭_V (∇·F) dV = ∬_∂V F·dS"]
+      [{ vi: "1D · Newton–Leibniz", en: "1D · FTC" }, "$\\int_a^b f'(x)\\,dx = f(b) - f(a)\\quad (\\Omega = [a,b])$"],
+      [{ vi: "2D · Định lý Green", en: "2D · Green" }, "$\\iint_D (Q_x - P_y)\\,dA = \\oint_{\\partial D} P\\,dx + Q\\,dy$"],
+      [{ vi: "2D trong ℝ³ · Stokes", en: "Surface · Stokes" }, "$\\iint_S (\\nabla \\times \\mathbf{F})\\cdot d\\mathbf{S} = \\oint_{\\partial S} \\mathbf{F}\\cdot d\\mathbf{r}$"],
+      [{ vi: "3D · Gauss Divergence", en: "3D · Gauss" }, "$\\iiint_V (\\nabla\\cdot\\mathbf{F})\\,dV = \\iint_{\\partial V} \\mathbf{F}\\cdot d\\mathbf{S}$"]
     ],
     fact: {
       vi: "Đạo hàm ngoài thỏa mãn d² = 0 ở mọi chiều: ở bậc 0→1→2 nó là curl(grad f) = 0; ở bậc 1→2→3 nó là div(curl F) = 0. Tất cả đều là bóng chiếu của một sự thật hình học duy nhất: biên của một miền kín không có biên!",
