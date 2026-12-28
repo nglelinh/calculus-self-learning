@@ -36,6 +36,10 @@ $$\int_{\partial\Omega} \omega = \int_{\Omega} d\omega$$
   </figcaption>
 </figure>
 
+## Bản đồ Khám phá Giải tích tương tác
+
+Trải nghiệm **[Khám phá Giải tích (Calculus Explorer)]({{ '/explore/' | relative_url }})** — bản đồ tương tác 4 cấp song ngữ Việt – Anh phóng sâu từ *Giới hạn $\varepsilon\text{--}\delta$*, *Cát tuyến $\to$ Tiếp tuyến*, *Tổng Riemann & FTC*, *Đa thức Taylor*, *Gradient & Hạ Gradient*, *Hessian & Nhân tử Lagrange*, *Định thức Jacobian* cho tới *Công thức Stokes tổng quát*, kèm mô phỏng từng bước và liên kết trực tiếp vào đủ 16 chương học.
+
 ## Bốn giai đoạn quan trọng của khóa học
 
 Khóa học gồm **16 chương (86 bài giảng song ngữ Việt – Anh)**, bao trọn **Giải tích 1** (Chương 00–08, 48 bài) và **Giải tích 2** (Chương 09–15, 38 bài), được tổ chức theo bốn bước  tư duy giải tích:
