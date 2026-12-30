@@ -97,6 +97,8 @@ $\nabla f=(3x^2-3, 2y)=0 \implies (1,0)$ và $(-1,0)$. Ma trận Hessian $H=\ope
 **Ví dụ 2 ($D=0$ không kết luận được).** Cả $f(x,y)=x^4+y^4$ và $g(x,y)=x^4-y^4$ đều có $\nabla = 0$ và $H(0,0)=0$ ($D=0$). Nhưng gốc là cực tiểu của $f$ ($x^4+y^4 \ge 0$) và là điểm yên ngựa của $g$ (dọc $Ox$ dương, dọc $Oy$ âm).
 </div>
 
+{% include reel.html src="peano-surface-obsidian3d.mp4" caption="Mặt Peano f(x, y) = (y − x²)(y − 3x²) (Obsidian 3D): phản ví dụ kinh điển năm 1899 của Giuseppe Peano khi det H(0, 0) = 0 — mọi tia thẳng từ gốc đều đi lên dốc, nhưng giữa hai parabol y = x² và y = 3x² ẩn một rãnh đỏ tụt xuống (f(x, 2x²) = −x⁴ < 0)." %}
+
 <div class="textbook-example" markdown="1">
 **Ví dụ 3.** $f=x^3+y^3-3xy$. Giải $\nabla f=(3x^2-3y, 3y^2-3x)=0$ được $(0,0)$ và $(1,1)$. $H=\begin{pmatrix}6x&-3\\-3&6y\end{pmatrix}$:
 - Tại $(0,0)$: $D=-9<0 \implies$ điểm yên ngựa.
