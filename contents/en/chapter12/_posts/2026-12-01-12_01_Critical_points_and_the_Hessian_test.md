@@ -82,6 +82,8 @@ In terms of eigenvalues: the symmetric $H$ has two real eigenvalues $\lambda_1$,
 **Example 2 ($D=0$).** $x^4+y^4$ and $x^4-y^4$ both have $H(0,0)=0$, $D=0$. The first has a minimum at the origin, the second a saddle point. Second order carries no information here; higher-order terms decide.
 </div>
 
+{% include reel.html src="peano-surface-obsidian3d.mp4" caption="The Peano Surface f(x, y) = (y − x²)(y − 3x²) (Obsidian 3D): Giuseppe Peano’s classic 1899 counterexample when det H(0, 0) = 0 — every straight line through the origin curves upward, yet a hidden crimson valley between y = x² and y = 3x² drops below zero along y = 2x²." %}
+
 <div class="textbook-example" markdown="1">
 **Example 3.** $f=x^3+y^3-3xy$. $\nabla f=(3x^2-3y,3y^2-3x)=0$ gives $y=x^2$, $x^4=x$, so $(0,0)$ and $(1,1)$. $H=\begin{pmatrix}6x&-3\\\\-3&6y\end{pmatrix}$.
 

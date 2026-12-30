@@ -71,6 +71,8 @@ Ten Surface Integrals, Stokes' Theorem, and Divergence Theorem problems from Dem
 
 In each row, the left side is an integral over the (oriented) boundary and the right side is an integral of a "derivative" ($f'$, $\nabla$, curl, div) over the region. Every proof has the same idea: cut the region into small cells, apply the fundamental theorem of calculus on each cell, and the shared faces cancel.
 
+{% include reel.html src="vector-calculus-blueprint.mp4" caption="All of Vector Calculus on a Technical Blueprint: connecting Gradient ∇f and conservative fields, Divergence ∇·F and Gauss’s theorem, Curl ∇×F and Stokes’ theorem, and unifying Green, Stokes, and Gauss under ∫_Ω dω = ∫_{∂Ω} ω." %}
+
 ## Differential forms and the general formula
 
 Without going into technical detail, the unifying language can be described as follows.

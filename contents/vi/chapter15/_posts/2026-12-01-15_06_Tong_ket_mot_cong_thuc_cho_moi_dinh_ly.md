@@ -48,6 +48,8 @@ Trong mọi hàng: **bên trái** là tích phân trên *biên có hướng* $\p
 
 {% include reel.html src="calc-1506-stokes-forms-maxwell.mp4" caption="Chuyên sâu: Đại hợp nhất giải tích dưới một công thức ∫_{∂Ω} ω = ∫_Ω dω — thống nhất Newton–Leibniz, tích phân đường, Green, Stokes, Gauss, đẳng thức d² = 0 và 4 phương trình Maxwell (video có lời, khoảng 3 phút 3 giây)." %}
 
+{% include reel.html src="vector-calculus-blueprint.mp4" caption="Toàn cảnh Giải tích Vectơ theo phong cách Bản vẽ Kỹ thuật (Blueprint): kết nối Gradient ∇f và trường bảo toàn, Divergence ∇·F và Định lý Gauss, Curl ∇×F và Định lý Stokes, hợp nhất Green–Stokes–Gauss thành một công thức duy nhất ∫_Ω dω = ∫_{∂Ω} ω." %}
+
 ## 3. Ngôn ngữ thống nhất: Dạng vi phân và Định lý Stokes tổng quát
 
 Để gom cả $5$ hàng vào một công thức, Élie Cartan đưa ra ngôn ngữ **dạng vi phân (differential forms)** và **đạo hàm ngoài $d$**:
