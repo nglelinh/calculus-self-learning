@@ -44,6 +44,8 @@ Nếu mạch đo đòi hỏi khắt khe hơn, chẳng hạn $\varepsilon = 0{,}0
 
 ## 2. Trực giác hình học: Trò chơi dải ngang – dải dọc
 
+{% include reel.html src="01_02_gioi_han_epsilon_delta.mp4" caption="Định nghĩa giới hạn ε–δ: với mọi dải ε quanh L, tồn tại một hành lang δ quanh a." %}
+
 ![Định nghĩa giới hạn bằng dải ngang epsilon và dải dọc delta]({{ site.baseurl }}/img/chapter01/01_02_epsilon_delta.svg)
 *Dải dung sai ngang $(L-\varepsilon, L+\varepsilon)$ và dải dọc tương ứng $(a-\delta, a+\delta)$ trong định nghĩa $\varepsilon\text{--}\delta$.*
 

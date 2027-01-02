@@ -42,6 +42,8 @@ In lesson 01_01, we said $\lim_{x\to a}f(x)=L$ means "$f(x)$ is arbitrarily clos
 
 ## 2. Geometric intuition: The horizontal-band, vertical-band game
 
+{% include reel.html src="01_02_gioi_han_epsilon_delta.mp4" caption="The ε–δ definition of a limit: for every ε band around L, there exists a δ corridor around a (Vietnamese narration)." %}
+
 ![Epsilon-delta band definition]({{ site.baseurl }}/img/chapter01/01_02_epsilon_delta.svg)
 *Horizontal tolerance band $(L-\varepsilon, L+\varepsilon)$ and matching vertical band $(a-\delta, a+\delta)$ in the $\varepsilon\text{--}\delta$ definition.*
 

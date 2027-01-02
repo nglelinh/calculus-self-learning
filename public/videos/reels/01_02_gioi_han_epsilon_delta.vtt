@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:02.888
+Khái niệm cơ bản đầu tiên của toán giải tích: giới hạn.
+
+2
+00:00:03.438 --> 00:00:13.257
+Giới hạn của hàm f tại a bằng L nghĩa là: bóp dải epsilon quanh giá trị L hẹp đến đâu, vẫn luôn có một hành lang delta quanh a để mọi giá trị của hàm trong hành lang chui lọt vào bên trong dải.
+
+3
+00:00:13.807 --> 00:00:18.654
+Thử với hàm x nhân sin một chia x gần 0. Đồ thị dao động vô hạn lần, càng gần 0 càng dày.
+
+4
+00:00:19.204 --> 00:00:28.799
+Bóp epsilon từ 0,5 xuống 0,1 rồi 0,01. Lần nào hành lang delta bằng epsilon cũng đủ, vì đồ thị bị kẹp giữa hai đường y bằng x và y bằng trừ x.
+
+5
+00:00:29.349 --> 00:00:35.871
+Một ví dụ lạ hơn là hàm bỏng ngô Thomae. Tại phân số tối giản p trên q, hàm bằng 1 trên q. Tại số vô tỷ, hàm bằng 0.
+
+6
+00:00:36.421 --> 00:00:41.574
+Hàm này có giới hạn bằng 0 tại mọi điểm, kể cả tại 1 phần 2, nơi giá trị hàm bằng 1 phần 2.
+
+7
+00:00:42.124 --> 00:00:48.203
+Với mỗi epsilon, chỉ có hữu hạn chấm cao từ epsilon trở lên, là các phân số có mẫu không quá 1 chia epsilon.
+
+8
+00:00:48.753 --> 00:00:54.572
+Hành lang delta chỉ cần tránh những chấm đó. Bóp epsilon nhỏ hơn thì hành lang hẹp lại, nhưng vẫn luôn tồn tại.
+
+9
+00:00:55.122 --> 00:00:58.880
+Giá trị tại chính điểm a không được tính. Vì thế định nghĩa chỉ xét x khác a.
+
+10
+00:00:59.430 --> 00:01:06.410
+Phản ví dụ thứ nhất là sin của một chia x tại 0. Tại các điểm một chia n pi, hàm bằng 0, nên dãy điểm này gợi ý giới hạn bằng 0.
+
+11
+00:01:06.960 --> 00:01:17.299
+Nhưng trong mọi hành lang delta, hàm vẫn chạm cả 1 và trừ 1. Với epsilon bằng 0,5, không hành lang nào chui lọt. Điều kiện phải đúng cho mọi x trong hành lang, không chỉ dọc một dãy.
+
+12
+00:01:17.849 --> 00:01:25.207
+Phản ví dụ thứ hai: hàm bằng 0 bên trái và bằng 0,3 bên phải điểm 0. Với epsilon bằng 1, quanh L bằng 0 mọi hành lang đều đạt.
+
+13
+00:01:25.757 --> 00:01:35.104
+Bóp epsilon xuống 0,1, dải chỉ rộng 0,2, không chứa được bước nhảy 0,3 dù đặt L ở đâu. Thỏa vài giá trị epsilon là chưa đủ, phải thỏa với mọi epsilon.
+
+14
+00:01:35.654 --> 00:01:44.467
+Phản ví dụ cuối là hàm Dirichlet, bằng 1 tại số hữu tỷ và 0 tại số vô tỷ. Hành lang nào cũng chứa cả hai loại số, nên hàm không có giới hạn tại bất kỳ điểm nào.
+
+15
+00:01:45.017 --> 00:01:49.478
+Giới hạn là một cam kết: epsilon nào được đưa ra, delta tương ứng phải tồn tại.
