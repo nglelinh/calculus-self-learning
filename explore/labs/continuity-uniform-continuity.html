@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên tục vs Liên tục đều ($\varepsilon$-$\delta$) · Khám phá Giải tích & Giải tích Thực</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="calc-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Liên tục vs Liên tục đều ($\varepsilon$-$\delta$)</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/1</span>
+        <span id="lab-step-summary">Thay đổi tham số và quan sát kết quả trực quan cho Liên tục vs Liên tục đều ($\varepsilon$-$\delta$).</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Liên tục vs Liên tục đều ($\varepsilon$-$\delta$).">
+<div class="lab-card"><div id="canvas-container">
+<svg id="canvas"></svg>
+</div></div><div class="lab-card"><div id="info">
+<h2 style="color: #4caf50; font-size: 1.8em; margin-bottom: 20px; text-align: center;">🎮 MINH HỌA TƯƠNG TÁC</h2>
+<div style="text-align: center; margin-bottom: 20px; background: rgba(76, 175, 80, 0.1); padding: 15px; border-radius: 10px;">
+<p style="font-size: 16px; color: #81c784; margin: 0;">Khám phá trực quan các khái niệm liên tục và liên tục đều thông qua biểu diễn đồ thị động và tương tác epsilon-delta</p>
+</div>
+<div class="control-group">
+<label>Function:</label>
+<select id="functionSelect">
+<optgroup label="📈 Uniformly Continuous">
+<option value="linear">Linear: f(x) = x</option>
+<option value="sin">Sine: f(x) = sin(x)</option>
+<option value="abs">Absolute Value: f(x) = |x|</option>
+<option value="sqrt">Square Root: f(x) = √x</option>
+<option value="logistic">Logistic: f(x) = 1/(1+e^(-x))</option>
+<option value="rational">Rational: f(x) = x/(1+x²)</option>
+</optgroup>
+<optgroup label="📉 Not Uniformly Continuous">
+<option value="quadratic">Quadratic: f(x) = x²</option>
+<option value="cubic">Cubic: f(x) = x³</option>
+<option value="exp">Exponential: f(x) = e^x</option>
+<option value="reciprocal">Reciprocal: f(x) = 1/x</option>
+<option value="tan">Tangent: f(x) = tan(x)</option>
+</optgroup>
+<optgroup label="🚫 Discontinuous">
+<option value="step">Step Function</option>
+</optgroup>
+</select>
+</div>
+<div class="control-group">
+<label>Test Point (x₀):</label>
+<input id="testPoint" max="3" min="-3" step="0.1" type="range" value="1"/>
+<span id="testPointValue">1.0</span>
+</div>
+<div class="control-group">
+<label>Epsilon (ε):</label>
+<input id="epsilon" max="2" min="0.1" step="0.1" type="range" value="0.5"/>
+<span id="epsilonValue">0.5</span>
+</div>
+<div class="control-group">
+<label>Delta (δ):</label>
+<input id="delta" max="2" min="0.1" step="0.1" type="range" value="0.5"/>
+<span id="deltaValue">0.5</span>
+</div>
+<div class="control-group">
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+<button id="findDeltaBtn" style="background: #2196F3;">🎯 Find Required δ</button>
+<button id="testUniformBtn" style="background: #FF9800;">🧪 Test Uniform Continuity</button>
+</div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px;">
+<button id="animateBtn" style="background: #9C27B0;">🎬 Animate ε-δ</button>
+<button id="compareBtn" style="background: #4CAF50;">📊 Compare Functions</button>
+</div>
+</div>
+<div class="point-info">
+<strong>At Current Point:</strong><br/>
+<div>x₀ = <span class="value-display" id="currentX0">1.0</span></div>
+<div>f(x₀) = <span class="value-display" id="currentF0">1.0</span></div>
+<div>Continuity: <span class="continuous" id="continuityStat">Continuous</span></div>
+<div>Required δ: <span class="value-display" id="requiredDelta">N/A</span></div>
+</div>
+<div class="definition-section example-section">
+<h4>Current Analysis</h4>
+<div>Function: <span class="value-display" id="functionName">f(x) = x</span></div>
+<div>Domain: <span class="value-display" id="domainInfo">ℝ</span></div>
+<div>Uniform Continuity: <span class="uniformly-continuous" id="uniformStatus">Yes</span></div>
+<div id="uniformReason" style="font-size: 12px; margin-top: 5px;"></div>
+</div>
+<div class="control-group">
+<input checked="" id="showEpsilonBand" type="checkbox"/> Show ε-neighborhood
+        <input checked="" id="showDeltaInterval" type="checkbox"/> Show δ-interval
+        <input checked="" id="showGrid" type="checkbox"/> Show Grid
+      </div>
+<div style="background: rgba(156, 39, 176, 0.1); padding: 15px; border-radius: 8px; margin: 15px 0; border: 1px solid #9c27b0;">
+<h4>🎮 Interactive Instructions</h4>
+<div style="display: grid; grid-template-columns: 1fr; gap: 10px; margin: 15px 0;">
+<div style="background: rgba(76, 175, 80, 0.1); padding: 10px; border-radius: 5px;">
+<strong>🎯 Visualization Guide</strong>
+<div>• <span style="color: #4CAF50;">Green band:</span> ε-neighborhood of f(x₀)</div>
+<div>• <span style="color: #FFC107;">Yellow region:</span> δ-neighborhood of x₀</div>
+<div>• <span style="color: #f44336;">Red dot:</span> Current test point</div>
+<div>• <span style="color: #2196F3;">Blue curve:</span> Function graph</div>
+</div>
+</div>
+<div style="background: rgba(156, 39, 176, 0.1); padding: 15px; border-radius: 8px; margin: 15px 0; border: 1px solid #9c27b0;">
+<h4>🧪 Experimental Suggestions</h4>
+<div><strong>1. Explore Quadratic Function:</strong> Try x² at different points. Notice how δ gets smaller as |x| increases.</div>
+<div><strong>2. Test Reciprocal Function:</strong> Try 1/x near x=0. See how no finite δ works uniformly.</div>
+<div><strong>3. Compare Linear vs Quadratic:</strong> Linear functions need the same δ everywhere; quadratic functions don't.</div>
+</div>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 1 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 1 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Liên tục vs Liên tục đều ($\varepsilon$-$\delta$)</h1>
+        <p class="info-lead">So sánh định nghĩa $\varepsilon$-$\delta$ cục bộ với độ rộng $\delta$ thống nhất trên toàn miền.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Tại sao liên tục tại từng điểm vẫn có thể 'vỡ trận' ở biên?</h2>
+<p>Hàm $f(x) = 1/x$ liên tục tại mọi điểm trên $(0, 1)$, nhưng càng tiến sát $0$, đồ thị dựng đứng vô hạn khiến không một bước $\delta$ cố định nào kiểm soát nổi sai số $\varepsilon$ trên toàn miền. Đó chính là ranh giới giữa liên tục thường và <strong>liên tục đều</strong>.</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: So sánh $f(x) = x^2$ trên $[0, 1]$ vs $[0, \infty)$</h2>
+<p>1. Trên $[0, 1]$: $|x^2 - y^2| = |x+y|\,|x-y| \le 2|x-y|$, chọn $\delta = \varepsilon/2$ dùng chung cho mọi điểm ⇒ <strong>liên tục đều</strong>.<br/>2. Trên $[0, \infty)$: $|x+y|$ không bị chặn, nên không tồn tại một $\delta$ chung duy nhất ⇒ chỉ liên tục thường.</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="../real-analysis/cauchy_sequences_bolzano.html">Dãy Cauchy &amp; Bolzano</a> → <strong>Trọng tâm: Liên tục điểm vs Liên tục đều (ε–δ)</strong> → Mở rộng: <a href="differentiation.html">Đạo hàm 1 biến</a>
+</div><div class="info-sec"><div style="background: linear-gradient(145deg, rgba(25, 25, 60, 0.9), rgba(15, 15, 40, 0.7)); padding: 30px; border-radius: 15px; margin: 30px auto; max-width: 1200px; text-align: left; border: 2px solid rgba(100, 200, 255, 0.4);">
+<h2>📖 LÝ THUYẾT</h2>
+<div class="math-section" style="background: rgba(255, 215, 0, 0.15); padding: 20px; border-radius: 10px; margin-bottom: 25px; border-left: 4px solid #FFD700;">
+<h3 style="color: #FFD700; margin-top: 0;">📚 Mathematical Foundation</h3>
+<div class="definition-box">
+<h4>Fundamental Concepts</h4>
+<p><strong>Continuity</strong> captures the intuitive notion that small changes in input produce small changes in output. It's a <em>local</em> property - we examine behavior near each individual point.</p>
+<p><strong>Uniform Continuity</strong> strengthens this: the same δ works for the same ε everywhere on the domain. It's a <em>global</em> property of the entire function.</p>
+<h4>🎯 Key Insight</h4>
+<p>The difference lies in <em>quantifier order</em>:</p>
+<ul>
+<li><strong>Continuity:</strong> For each point, then for each ε, find a δ</li>
+<li><strong>Uniform Continuity:</strong> For each ε, find one δ that works everywhere</li>
+</ul>
+</div>
+</div>
+<div class="definition-section continuity">
+<h4>Continuity at a Point</h4>
+<div>A function $f$ is <strong>continuous</strong> at $x_0$ if:</div>
+<div class="formula-container">
+<div class="formula-title">Definition of Continuity</div>
+<div class="math-environment">
+          $$\forall \varepsilon &gt; 0, \exists \delta &gt; 0 \text{ such that}$$
+          $$|x - x_0| &lt; \delta \Rightarrow |f(x) - f(x_0)| &lt; \varepsilon$$
+        </div>
+<div class="formula-description">$\delta$ can depend on both $\varepsilon$ and $x_0$</div>
+</div>
+</div>
+<div class="definition-section uniform-continuity">
+<h4>Uniform Continuity</h4>
+<div>A function $f$ is <strong>uniformly continuous</strong> if:</div>
+<div class="formula-container">
+<div class="formula-title">Definition of Uniform Continuity</div>
+<div class="math-environment">
+          $$\forall \varepsilon &gt; 0, \exists \delta &gt; 0 \text{ such that } \forall x,y:$$
+          $$|x - y| &lt; \delta \Rightarrow |f(x) - f(y)| &lt; \varepsilon$$
+        </div>
+<div class="formula-description">$\delta$ depends only on $\varepsilon$, not on the point</div>
+</div>
+</div>
+<div class="theorem-section">
+<h3>🎓 Fundamental Theorems</h3>
+<div class="example-box">
+<h4>Theorem 1: Relationship Between Continuities</h4>
+<p><strong>Uniform Continuity ⟹ Continuity</strong></p>
+<p><strong>Proof:</strong> If $f$ is uniformly continuous, then for any $x_0$ and any $\varepsilon &gt; 0$, there exists $\delta &gt; 0$ such that for all $x,y$ with $|x-y| &lt; \delta$, we have $|f(x) - f(y)| &lt; \varepsilon$. Taking $y = x_0$ gives continuity at $x_0$. Since $x_0$ was arbitrary, $f$ is continuous everywhere. □</p>
+</div>
+<div class="example-box">
+<h4>Theorem 2: Heine-Cantor Theorem</h4>
+<p><strong>Continuous on Compact Set ⟹ Uniformly Continuous</strong></p>
+<p><strong>Statement:</strong> If $f: K \to \mathbb{R}$ is continuous and $K$ is compact, then $f$ is uniformly continuous on $K$.</p>
+</div>
+<div class="example-box">
+<h4>Theorem 3: Lipschitz Continuity</h4>
+<p><strong>Lipschitz Continuous ⟹ Uniformly Continuous</strong></p>
+<p><strong>Definition:</strong> $f$ is Lipschitz continuous if $\exists L &gt; 0$ such that $|f(x) - f(y)| \leq L|x - y|$ for all $x,y$.</p>
+<p><strong>Proof:</strong> Given $\varepsilon &gt; 0$, choose $\delta = \varepsilon/L$. Then $|x - y| &lt; \delta \Rightarrow |f(x) - f(y)| \leq L|x - y| &lt; L \cdot \frac{\varepsilon}{L} = \varepsilon$. □</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); gap: 20px; margin-top: 20px;">
+<div style="background: rgba(76, 175, 80, 0.1); padding: 15px; border-radius: 8px; border: 1px solid #4caf50;">
+<h4 style="color: #28a745;">✅ Uniformly Continuous Functions</h4>
+<p><strong>1. Linear Functions:</strong> $f(x) = ax + b$</p>
+<p>$|f(x) - f(y)| = |a||x - y|$, so choose $\delta = \varepsilon/|a|$ (if $a \neq 0$)</p>
+<p><strong>2. Sine and Cosine:</strong> $f(x) = \sin(x)$ or $\cos(x)$</p>
+<p>$|\sin(x) - \sin(y)| \leq |x - y|$ by mean value theorem, so $\delta = \varepsilon$</p>
+<p><strong>3. Square Root:</strong> $f(x) = \sqrt{x}$ on $[0,\infty)$</p>
+<p>Choose $\delta = \varepsilon^2$ for $\varepsilon \leq 1$</p>
+</div>
+<div style="background: rgba(244, 67, 54, 0.1); padding: 15px; border-radius: 8px; border: 1px solid #f44336;">
+<h4 style="color: #dc3545;">❌ Not Uniformly Continuous</h4>
+<p><strong>1. Quadratic Function:</strong> $f(x) = x^2$ on $\mathbb{R}$</p>
+<p>Take $x_n = n$, $y_n = n + 1/n$. Then $|x_n - y_n| = 1/n \to 0$</p>
+<p>But $|f(x_n) - f(y_n)| = 2 + 1/n^2 \to 2 \not\to 0$</p>
+<p><strong>2. Reciprocal Function:</strong> $f(x) = 1/x$ on $(0,1]$</p>
+<p>Take $x_n = 1/n$, $y_n = 1/(n+1)$</p>
+<p>But $|f(x_n) - f(y_n)| = 1 \not\to 0$</p>
+<p><strong>3. Exponential Function:</strong> $f(x) = e^x$ on $\mathbb{R}$</p>
+<p>$f'(x) = e^x$ is unbounded, so not uniformly continuous</p>
+</div>
+</div>
+</div></div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=3KMqU5j7irw" target="_blank" rel="noopener noreferrer">↗ Continuity at a point | Limits and continuity | AP Calculus AB | Khan Academy</a></li><li><a href="https://www.youtube.com/watch?v=-ejyeII0i5c" target="_blank" rel="noopener noreferrer">↗ Epsilon-delta limit definition 1 | Limits | Differential Calculus | Khan Academy</a></li><li><a href="https://www.youtube.com/watch?v=Bb-iXXoJ9T8" target="_blank" rel="noopener noreferrer">↗ Uniform Continuity</a></li></ul></div>
+      </div>
+    </aside>
+  </main>
+
+<script>
+
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      },
+      svg: {
+        fontCache: 'global'
+      }
+    };
+  
+</script>
+<script>
+
+    const svg = document.getElementById('canvas');
+    const container = document.getElementById('canvas-container');
+    
+    // Function parameters
+    let currentFunction = 'linear';
+    let testPoint = 1.0;
+    let epsilon = 0.5;
+    let delta = 0.5;
+    
+    // Function definitions
+    const functions = {
+      linear: {
+        f: x => x,
+        name: 'f(x) = x',
+        domain: 'ℝ',
+        uniformlyContinuous: true,
+        reason: 'Linear functions are Lipschitz continuous with L = 1'
+      },
+      quadratic: {
+        f: x => x * x,
+        name: 'f(x) = x²',
+        domain: 'ℝ',
+        uniformlyContinuous: false,
+        reason: 'f\'(x) = 2x is unbounded on ℝ'
+      },
+      cubic: {
+        f: x => x * x * x,
+        name: 'f(x) = x³',
+        domain: 'ℝ',
+        uniformlyContinuous: false,
+        reason: 'f\'(x) = 3x² is unbounded on ℝ'
+      },
+      sqrt: {
+        f: x => x >= 0 ? Math.sqrt(x) : NaN,
+        name: 'f(x) = √x',
+        domain: '[0,∞)',
+        uniformlyContinuous: true,
+        reason: 'f\'(x) = 1/(2√x) → 0 as x → ∞, bounded on [δ,∞) for any δ > 0'
+      },
+      reciprocal: {
+        f: x => x !== 0 ? 1/x : NaN,
+        name: 'f(x) = 1/x',
+        domain: 'ℝ \\ {0}',
+        uniformlyContinuous: false,
+        reason: 'Not uniformly continuous on (0,1]: as x → 0⁺, |f\'(x)| → ∞'
+      },
+      logistic: {
+        f: x => 1 / (1 + Math.exp(-x)),
+        name: 'f(x) = 1/(1+e^(-x))',
+        domain: 'ℝ',
+        uniformlyContinuous: true,
+        reason: 'Logistic function has bounded derivative: |f\'(x)| ≤ 1/4'
+      },
+      rational: {
+        f: x => x / (1 + x*x),
+        name: 'f(x) = x/(1+x²)',
+        domain: 'ℝ',
+        uniformlyContinuous: true,
+        reason: 'Bounded function with bounded derivative'
+      },
+      exp: {
+        f: x => Math.exp(x),
+        name: 'f(x) = eˣ',
+        domain: 'ℝ',
+        uniformlyContinuous: false,
+        reason: 'f\'(x) = eˣ is unbounded on ℝ'
+      },
+      sin: {
+        f: x => Math.sin(x),
+        name: 'f(x) = sin(x)',
+        domain: 'ℝ',
+        uniformlyContinuous: true,
+        reason: '|f\'(x)| = |cos(x)| ≤ 1, so f is Lipschitz continuous'
+      },
+      tan: {
+        f: x => Math.tan(x),
+        name: 'f(x) = tan(x)',
+        domain: 'ℝ \\ {π/2 + nπ}',
+        uniformlyContinuous: false,
+        reason: 'f\'(x) = sec²(x) is unbounded near x = π/2 + nπ'
+      },
+      abs: {
+        f: x => Math.abs(x),
+        name: 'f(x) = |x|',
+        domain: 'ℝ',
+        uniformlyContinuous: true,
+        reason: '|f(x) - f(y)| = ||x| - |y|| ≤ |x - y|, so f is Lipschitz continuous'
+      },
+      step: {
+        f: x => x >= 0 ? 1 : 0,
+        name: 'f(x) = step function',
+        domain: 'ℝ',
+        uniformlyContinuous: false,
+        reason: 'Discontinuous at x = 0'
+      }
+    };
+
+    // Setup SVG
+    function setupSVG() {
+      const rect = container.getBoundingClientRect();
+      svg.setAttribute('width', rect.width);
+      svg.setAttribute('height', rect.height);
+      svg.setAttribute('viewBox', `0 0 ${rect.width} ${rect.height}`);
+    }
+
+    // Coordinate transformation
+    function toSVG(x, y) {
+      const rect = container.getBoundingClientRect();
+      const margin = 50;
+      const xRange = 6; // -3 to 3
+      const yRange = 6; // -3 to 3
+      
+      const scaleX = (rect.width - 2 * margin) / xRange;
+      const scaleY = (rect.height - 2 * margin) / yRange;
+      
+      return {
+        x: margin + (x + 3) * scaleX,
+        y: rect.height - margin - (y + 3) * scaleY
+      };
+    }
+
+    function fromSVG(svgX, svgY) {
+      const rect = container.getBoundingClientRect();
+      const margin = 50;
+      const xRange = 6;
+      const yRange = 6;
+      
+      const scaleX = (rect.width - 2 * margin) / xRange;
+      const scaleY = (rect.height - 2 * margin) / yRange;
+      
+      return {
+        x: (svgX - margin) / scaleX - 3,
+        y: -((svgY - (rect.height - margin)) / scaleY - 3)
+      };
+    }
+
+    // Draw grid
+    function drawGrid() {
+      if (!document.getElementById('showGrid').checked) return;
+      
+      // Vertical grid lines
+      for (let x = -3; x <= 3; x += 0.5) {
+        const start = toSVG(x, -3);
+        const end = toSVG(x, 3);
+        
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', start.x);
+        line.setAttribute('y1', start.y);
+        line.setAttribute('x2', end.x);
+        line.setAttribute('y2', end.y);
+        line.setAttribute('class', x === 0 ? 'axis' : 'grid-line');
+        svg.appendChild(line);
+      }
+      
+      // Horizontal grid lines
+      for (let y = -3; y <= 3; y += 0.5) {
+        const start = toSVG(-3, y);
+        const end = toSVG(3, y);
+        
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', start.x);
+        line.setAttribute('y1', start.y);
+        line.setAttribute('x2', end.x);
+        line.setAttribute('y2', end.y);
+        line.setAttribute('class', y === 0 ? 'axis' : 'grid-line');
+        svg.appendChild(line);
+      }
+    }
+
+    // Draw function
+    function drawFunction() {
+      const func = functions[currentFunction];
+      const points = [];
+      
+      for (let x = -3; x <= 3; x += 0.01) {
+        const y = func.f(x);
+        if (!isNaN(y) && Math.abs(y) <= 10) {
+          const svgPoint = toSVG(x, Math.max(-3, Math.min(3, y)));
+          points.push(`${svgPoint.x},${svgPoint.y}`);
+        }
+      }
+      
+      if (points.length > 0) {
+        const polyline = document.createElementNS('http://www.w3.org/2000/svg', 'polyline');
+        polyline.setAttribute('points', points.join(' '));
+        polyline.setAttribute('class', 'function-curve');
+        svg.appendChild(polyline);
+      }
+    }
+
+    // Draw epsilon band
+    function drawEpsilonBand() {
+      if (!document.getElementById('showEpsilonBand').checked) return;
+      
+      const func = functions[currentFunction];
+      const f0 = func.f(testPoint);
+      
+      if (isNaN(f0)) return;
+      
+      const upperY = f0 + epsilon;
+      const lowerY = f0 - epsilon;
+      
+      const startPoint = toSVG(-3, Math.max(-3, Math.min(3, upperY)));
+      const width = toSVG(3, 0).x - toSVG(-3, 0).x;
+      const height = Math.abs(toSVG(0, upperY).y - toSVG(0, lowerY).y);
+      
+      const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      rect.setAttribute('x', startPoint.x);
+      rect.setAttribute('y', Math.min(toSVG(0, upperY).y, toSVG(0, lowerY).y));
+      rect.setAttribute('width', width);
+      rect.setAttribute('height', height);
+      rect.setAttribute('class', 'epsilon-band');
+      svg.appendChild(rect);
+    }
+
+    // Draw delta interval
+    function drawDeltaInterval() {
+      if (!document.getElementById('showDeltaInterval').checked) return;
+      
+      const leftX = testPoint - delta;
+      const rightX = testPoint + delta;
+      
+      const leftPoint = toSVG(leftX, -3);
+      const rightPoint = toSVG(rightX, -3);
+      const width = rightPoint.x - leftPoint.x;
+      const height = toSVG(0, 3).y - toSVG(0, -3).y;
+      
+      const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      rect.setAttribute('x', leftPoint.x);
+      rect.setAttribute('y', toSVG(0, 3).y);
+      rect.setAttribute('width', width);
+      rect.setAttribute('height', height);
+      rect.setAttribute('class', 'delta-interval');
+      svg.appendChild(rect);
+    }
+
+    // Draw test point
+    function drawTestPoint() {
+      const func = functions[currentFunction];
+      const f0 = func.f(testPoint);
+      
+      if (isNaN(f0)) return;
+      
+      const point = toSVG(testPoint, f0);
+      
+      const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      circle.setAttribute('cx', point.x);
+      circle.setAttribute('cy', point.y);
+      circle.setAttribute('r', 5);
+      circle.setAttribute('class', 'test-point');
+      svg.appendChild(circle);
+    }
+
+    // Update display
+    function updateDisplay() {
+      // Clear SVG
+      svg.innerHTML = '';
+      
+      // Draw everything
+      drawGrid();
+      drawEpsilonBand();
+      drawDeltaInterval();
+      drawFunction();
+      drawTestPoint();
+      
+      // Update text displays
+      const func = functions[currentFunction];
+      const f0 = func.f(testPoint);
+      
+      document.getElementById('functionName').textContent = func.name;
+      document.getElementById('domainInfo').textContent = func.domain;
+      document.getElementById('uniformStatus').textContent = func.uniformlyContinuous ? 'Yes' : 'No';
+      document.getElementById('uniformStatus').className = func.uniformlyContinuous ? 'uniformly-continuous' : 'not-uniformly-continuous';
+      document.getElementById('uniformReason').textContent = func.reason;
+      
+      document.getElementById('currentX0').textContent = testPoint.toFixed(2);
+      document.getElementById('currentF0').textContent = isNaN(f0) ? 'Undefined' : f0.toFixed(3);
+      
+      // Check continuity at current point
+      const isContinuous = !isNaN(f0) && currentFunction !== 'step' || (currentFunction === 'step' && testPoint !== 0);
+      document.getElementById('continuityStat').textContent = isContinuous ? 'Continuous' : 'Discontinuous';
+      document.getElementById('continuityStat').className = isContinuous ? 'continuous' : 'discontinuous';
+      
+      // Calculate required delta
+      calculateRequiredDelta();
+    }
+
+    // Calculate required delta for given epsilon
+    function calculateRequiredDelta() {
+      const func = functions[currentFunction];
+      const f0 = func.f(testPoint);
+      
+      if (isNaN(f0) || currentFunction === 'step') {
+        document.getElementById('requiredDelta').textContent = 'N/A';
+        return;
+      }
+      
+      let requiredDelta = 0.1;
+      
+      // For different functions, calculate theoretical delta
+      switch (currentFunction) {
+        case 'linear':
+          requiredDelta = epsilon; // Lipschitz with L=1
+          break;
+        case 'quadratic':
+          requiredDelta = epsilon / (2 * Math.abs(testPoint) + epsilon);
+          break;
+        case 'sin':
+          requiredDelta = epsilon; // Lipschitz with L=1
+          break;
+        case 'abs':
+          requiredDelta = epsilon; // Lipschitz with L=1
+          break;
+        default:
+          // Numerical approximation
+          for (let d = 0.01; d <= 2; d += 0.01) {
+            let maxDiff = 0;
+            for (let x = testPoint - d; x <= testPoint + d; x += 0.01) {
+              const fx = func.f(x);
+              if (!isNaN(fx)) {
+                maxDiff = Math.max(maxDiff, Math.abs(fx - f0));
+              }
+            }
+            if (maxDiff <= epsilon) {
+              requiredDelta = d;
+              break;
+            }
+          }
+      }
+      
+      document.getElementById('requiredDelta').textContent = requiredDelta.toFixed(3);
+    }
+
+    // Find optimal delta
+    function findDelta() {
+      calculateRequiredDelta();
+      const requiredDelta = parseFloat(document.getElementById('requiredDelta').textContent);
+      if (!isNaN(requiredDelta)) {
+        delta = Math.min(requiredDelta, 2);
+        document.getElementById('delta').value = delta;
+        document.getElementById('deltaValue').textContent = delta.toFixed(1);
+        updateDisplay();
+      }
+    }
+
+    // Test uniform continuity
+    function testUniformContinuity() {
+      const func = functions[currentFunction];
+      let isUniform = true;
+      let problemPoint = null;
+      
+      // Test multiple points
+      for (let x1 = -2.5; x1 <= 2.5 && isUniform; x1 += 0.5) {
+        for (let x2 = x1 + 0.1; x2 <= x1 + delta && x2 <= 3; x2 += 0.1) {
+          const f1 = func.f(x1);
+          const f2 = func.f(x2);
+          
+          if (!isNaN(f1) && !isNaN(f2)) {
+            if (Math.abs(f2 - f1) > epsilon) {
+              isUniform = false;
+              problemPoint = {x1, x2, f1, f2};
+              break;
+            }
+          }
+        }
+      }
+      
+      const statusText = isUniform ? 'PASSED: δ works for all points' : 
+                        `FAILED: Found points where |f(x₁)-f(x₂)| > ε`;
+      
+      alert(statusText);
+    }
+
+    // Animation for epsilon-delta
+    let animationRunning = false;
+    function animateEpsilonDelta() {
+      if (animationRunning) {
+        animationRunning = false;
+        document.getElementById('animateBtn').textContent = '🎬 Animate ε-δ';
+        return;
+      }
+      
+      animationRunning = true;
+      document.getElementById('animateBtn').textContent = '⏹️ Stop Animation';
+      
+      let step = 0;
+      const maxSteps = 100;
+      
+      function animate() {
+        if (!animationRunning) return;
+        
+        const t = (Math.sin(step * 0.1) + 1) / 2;
+        epsilon = 0.1 + t * 1.5;
+        
+        document.getElementById('epsilon').value = epsilon;
+        document.getElementById('epsilonValue').textContent = epsilon.toFixed(1);
+        
+        calculateRequiredDelta();
+        const requiredDelta = parseFloat(document.getElementById('requiredDelta').textContent);
+        if (!isNaN(requiredDelta)) {
+          delta = Math.min(requiredDelta, 2);
+          document.getElementById('delta').value = delta;
+          document.getElementById('deltaValue').textContent = delta.toFixed(1);
+        }
+        
+        updateDisplay();
+        
+        step++;
+        if (step < maxSteps && animationRunning) {
+          setTimeout(animate, 100);
+        } else {
+          animationRunning = false;
+          document.getElementById('animateBtn').textContent = '🎬 Animate ε-δ';
+        }
+      }
+      
+      animate();
+    }
+
+    // Compare multiple functions
+    function compareFunctions() {
+      const testFunctions = ['linear', 'quadratic', 'sin', 'reciprocal'];
+      let comparison = "📊 Function Comparison (for ε = 0.5):\n\n";
+      
+      testFunctions.forEach(funcName => {
+        const func = functions[funcName];
+        if (func) {
+          comparison += `${func.name}:\n`;
+          comparison += `  Uniformly Continuous: ${func.uniformlyContinuous ? 'Yes' : 'No'}\n`;
+          comparison += `  Reason: ${func.reason}\n\n`;
+        }
+      });
+      
+      alert(comparison);
+    }
+
+    // Event listeners
+    document.getElementById('functionSelect').addEventListener('change', (e) => {
+      currentFunction = e.target.value;
+      updateDisplay();
+    });
+
+    document.getElementById('testPoint').addEventListener('input', (e) => {
+      testPoint = parseFloat(e.target.value);
+      document.getElementById('testPointValue').textContent = testPoint.toFixed(1);
+      updateDisplay();
+    });
+
+    document.getElementById('epsilon').addEventListener('input', (e) => {
+      epsilon = parseFloat(e.target.value);
+      document.getElementById('epsilonValue').textContent = epsilon.toFixed(1);
+      updateDisplay();
+    });
+
+    document.getElementById('delta').addEventListener('input', (e) => {
+      delta = parseFloat(e.target.value);
+      document.getElementById('deltaValue').textContent = delta.toFixed(1);
+      updateDisplay();
+    });
+
+    document.getElementById('findDeltaBtn').addEventListener('click', findDelta);
+    document.getElementById('testUniformBtn').addEventListener('click', testUniformContinuity);
+    document.getElementById('animateBtn').addEventListener('click', animateEpsilonDelta);
+    document.getElementById('compareBtn').addEventListener('click', compareFunctions);
+
+    document.getElementById('showEpsilonBand').addEventListener('change', updateDisplay);
+    document.getElementById('showDeltaInterval').addEventListener('change', updateDisplay);
+    document.getElementById('showGrid').addEventListener('change', updateDisplay);
+
+    // Mouse interaction for setting test point
+    svg.addEventListener('click', (event) => {
+      const rect = svg.getBoundingClientRect();
+      const svgX = event.clientX - rect.left;
+      const svgY = event.clientY - rect.top;
+      const coords = fromSVG(svgX, svgY);
+      
+      if (coords.x >= -3 && coords.x <= 3) {
+        testPoint = coords.x;
+        document.getElementById('testPoint').value = testPoint;
+        document.getElementById('testPointValue').textContent = testPoint.toFixed(1);
+        updateDisplay();
+      }
+    });
+
+    // Window resize
+    window.addEventListener('resize', () => {
+      setupSVG();
+      updateDisplay();
+    });
+
+    // Initialize
+    setupSVG();
+    updateDisplay();
+    
+    // Initialize MathJax
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.MathJax && window.MathJax.typesetPromise) {
+        MathJax.typesetPromise().then(() => {
+          console.log('MathJax typesetting complete for continuity demo');
+        }).catch((err) => console.log('MathJax typeset failed: ' + err.message));
+      }
+    });
+  
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>

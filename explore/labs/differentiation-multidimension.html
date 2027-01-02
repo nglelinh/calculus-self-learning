@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đạo hàm riêng & Mặt phẳng tiếp xúc · Khám phá Giải tích & Giải tích Thực</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="calc-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Đạo hàm riêng & Mặt phẳng tiếp xúc</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Trực quan nhanh</button>
+    <button type="button" class="chip" role="tab" data-step-target="2"><span class="chip-dot blue"></span> 2. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/2</span>
+        <span id="lab-step-summary">Thử nghiệm tương tác trực quan cốt lõi của Đạo hàm riêng & Mặt phẳng tiếp xúc.</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thử nghiệm tương tác trực quan cốt lõi của Đạo hàm riêng & Mặt phẳng tiếp xúc.">
+<div class="lab-card"><section class="active-explorable" style="max-width:960px;margin:28px auto;padding:22px;background:#161b2e;border:1px solid #2d3748;border-radius:12px;color:#e2e8f0;">
+<h2 style="color:#6cb6ff;margin-top:0;">🎯 Dự đoán → Thử nghiệm: Đường mức &amp; Vector Gradient \(\nabla f(x,y)\)</h2>
+<p style="margin-bottom:12px;"><strong>Dự đoán:</strong> Với \(f(x,y) = x^2 + k y^2\), vector gradient \(\nabla f = (2x, 2ky)\) luôn tạo góc bao nhiêu độ với tiếp tuyến đường mức tại điểm \((x_0, y_0)\)?</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px;font-family:monospace;">
+<label>x₀: <input id="g-x" max="2" min="-2" step="0.2" type="range" value="1.2"/> <span id="gv-x">1.2</span></label>
+<label>y₀: <input id="g-y" max="2" min="-2" step="0.2" type="range" value="1.0"/> <span id="gv-y">1.0</span></label>
+<label>k: <input id="g-k" max="3" min="0.4" step="0.2" type="range" value="2.0"/> <span id="gv-k">2.0</span></label>
+</div>
+<svg id="grad-svg-viz" style="max-height:280px;background:#0b1120;border-radius:8px;" viewbox="-160 -130 320 260" width="100%"></svg>
+<p id="grad-svg-info" style="margin:10px 0 0;font-family:monospace;color:#f5c542;"></p>
+
+</section></div>
+        </div>
+        <div class="lab-step-panel" data-lab-step="2" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Đạo hàm riêng & Mặt phẳng tiếp xúc.">
+<div class="lab-card"><div id="controls">
+<h3>Function Selection</h3>
+<select id="functionSelect">
+<option value="sincos">f(x,y) = sin(x)cos(y)</option>
+<option value="paraboloid">f(x,y) = x² + y²</option>
+<option value="saddle">f(x,y) = x² - y²</option>
+<option value="ripple">f(x,y) = sin(√(x²+y²))</option>
+<option value="gaussian">f(x,y) = e^(-(x²+y²))</option>
+</select>
+<div class="function-info" id="functionInfo">
+      Function: $f(x,y) = \sin(x)\cos(y)$<br/>
+      $\frac{\partial f}{\partial x} = \cos(x)\cos(y)$<br/>
+      $\frac{\partial f}{\partial y} = -\sin(x)\sin(y)$
+    </div>
+<button onclick="resetView()">Reset View</button>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 2 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 2 · Trực quan</span>
+        <h1 class="info-title">Đạo hàm riêng & Mặt phẳng tiếp xúc</h1>
+        <p class="info-lead">Trực quan hóa đạo hàm riêng theo từng trục và xấp xỉ tuyến tính mặt cong nhiều biến.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Đứng trên sườn núi 3D, hướng nào dốc nhất?</h2>
+<p>Khi hàm phụ thuộc nhiều biến $f(x, y)$, cắt mặt cong theo trục $x$ cho đạo hàm riêng $\frac{\partial f}{\partial x}$, cắt theo trục $y$ cho $\frac{\partial f}{\partial y}$. Ghép hai độ dốc đó lại tạo nên mặt phẳng tiếp xúc cục bộ và vector Gradient chỉ thẳng lên đỉnh dốc nhất.</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Mặt $f(x, y) = x^2 + y^2$ tại $(1, 2)$</h2>
+<p>1. Đạo hàm riêng: $\frac{\partial f}{\partial x} = 2x = 2$, $\frac{\partial f}{\partial y} = 2y = 4$.<br/>2. Vector gradient $\nabla f(1, 2) = (2, 4)$ chỉ hướng tăng nhanh nhất, độ dốc cực đại $\|\nabla f\| = \sqrt{20} \approx 4{,}47$.</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="differentiation.html">Đạo hàm 1 biến</a> → <strong>Trọng tâm: Đạo hàm riêng, mặt phẳng tiếp xúc &amp; Gradient 3D</strong> → Mở rộng: <a href="gradient_illustration.html">Trực quan hóa Gradient</a>
+</div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=AXqhWeUEtQU" target="_blank" rel="noopener noreferrer">↗ Partial derivatives, introduction</a></li><li><a href="https://www.youtube.com/watch?v=tIpKfDc295M" target="_blank" rel="noopener noreferrer">↗ Gradient</a></li><li><a href="https://www.youtube.com/watch?v=9yCtWfI_Vjg" target="_blank" rel="noopener noreferrer">↗ The Multi-Variable Chain Rule: Derivatives of Compositions</a></li></ul></div>
+      </div>
+      <div class="lab-info-panel" data-lab-info="2">
+        <span class="level-tag">Bước 2 / 2 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Đạo hàm riêng & Mặt phẳng tiếp xúc</h1>
+        <p class="info-lead">Trực quan hóa đạo hàm riêng theo từng trục và xấp xỉ tuyến tính mặt cong nhiều biến.</p>
+<div class="info-sec"><div id="info">
+<strong>🔬 Multidimensional Differentiation</strong><br/>
+    Click anywhere on the 3D surface to explore partial derivatives and gradients.<br/>
+<span id="values">Click to start exploring...</span>
+</div></div>
+      </div>
+    </aside>
+  </main>
+
+<script type="importmap">
+
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+      }
+    }
+  
+</script>
+<script>
+
+    let camera, controls, scene, renderer, updateAt;
+    
+    function resetView() {
+      if (camera && controls) {
+        camera.position.set(5, 5, 8);
+        controls.target.set(0, 0, 0);
+        controls.update();
+        if (updateAt) {
+          updateAt(0, 0);
+        }
+      }
+    }
+  
+</script>
+<script type="module">
+
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    // Scene setup - assign to global variables
+    scene = new THREE.Scene();
+    camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 1000);
+    renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setClearColor(0x111111);
+    document.body.appendChild(renderer.domElement);
+
+    controls = new OrbitControls(camera, renderer.domElement);
+    camera.position.set(5, 5, 8);
+    controls.update();
+
+    let currentFunction = 'sincos';
+    let surface, movingPoint, arrowHelper;
+
+    // Function definitions
+    const functions = {
+      sincos: {
+        f: (x, y) => Math.sin(x) * Math.cos(y),
+        dfdx: (x, y) => Math.cos(x) * Math.cos(y),
+        dfdy: (x, y) => -Math.sin(x) * Math.sin(y),
+        name: 'f(x,y) = sin(x)cos(y)',
+        partialX: '∂f/∂x = cos(x)cos(y)',
+        partialY: '∂f/∂y = -sin(x)sin(y)',
+        range: Math.PI * 2,
+        color: 0x00ffcc
+      },
+      paraboloid: {
+        f: (x, y) => (x * x + y * y) * 0.2,
+        dfdx: (x, y) => 0.4 * x,
+        dfdy: (x, y) => 0.4 * y,
+        name: 'f(x,y) = x² + y²',
+        partialX: '∂f/∂x = 2x',
+        partialY: '∂f/∂y = 2y',
+        range: 6,
+        color: 0xff6b6b
+      },
+      saddle: {
+        f: (x, y) => (x * x - y * y) * 0.2,
+        dfdx: (x, y) => 0.4 * x,
+        dfdy: (x, y) => -0.4 * y,
+        name: 'f(x,y) = x² - y²',
+        partialX: '∂f/∂x = 2x',
+        partialY: '∂f/∂y = -2y',
+        range: 6,
+        color: 0x4ecdc4
+      },
+      ripple: {
+        f: (x, y) => {
+          const r = Math.sqrt(x * x + y * y);
+          return r === 0 ? 1 : Math.sin(r) / r;
+        },
+        dfdx: (x, y) => {
+          const r = Math.sqrt(x * x + y * y);
+          if (r === 0) return 0;
+          return (x / r) * (Math.cos(r) / r - Math.sin(r) / (r * r));
+        },
+        dfdy: (x, y) => {
+          const r = Math.sqrt(x * x + y * y);
+          if (r === 0) return 0;
+          return (y / r) * (Math.cos(r) / r - Math.sin(r) / (r * r));
+        },
+        name: 'f(x,y) = sin(√(x²+y²))/√(x²+y²)',
+        partialX: '∂f/∂x = x·[cos(r)/r - sin(r)/r²]/r',
+        partialY: '∂f/∂y = y·[cos(r)/r - sin(r)/r²]/r',
+        range: 8,
+        color: 0xf39c12
+      },
+      gaussian: {
+        f: (x, y) => Math.exp(-(x * x + y * y) * 0.5),
+        dfdx: (x, y) => -x * Math.exp(-(x * x + y * y) * 0.5),
+        dfdy: (x, y) => -y * Math.exp(-(x * x + y * y) * 0.5),
+        name: 'f(x,y) = e^(-(x²+y²)/2)',
+        partialX: '∂f/∂x = -x·e^(-(x²+y²)/2)',
+        partialY: '∂f/∂y = -y·e^(-(x²+y²)/2)',
+        range: 6,
+        color: 0x9b59b6
+      }
+    };
+
+    const f = (x, y) => functions[currentFunction].f(x, y);
+    const dfdx = (x, y) => functions[currentFunction].dfdx(x, y);
+    const dfdy = (x, y) => functions[currentFunction].dfdy(x, y);
+
+    // Lights
+    scene.add(new THREE.AmbientLight(0xffffff, 0.4));
+    const light = new THREE.DirectionalLight(0xffffff, 0.8);
+    light.position.set(5, 5, 8);
+    scene.add(light);
+
+    const raycaster = new THREE.Raycaster();
+    const mouse = new THREE.Vector2();
+
+    function createSurface() {
+      if (surface) {
+        scene.remove(surface);
+        surface.geometry.dispose();
+        surface.material.dispose();
+      }
+
+      const func = functions[currentFunction];
+      const range = func.range;
+      const steps = 80;
+      const geo = new THREE.PlaneGeometry(range, range, steps, steps);
+      const pos = geo.attributes.position;
+
+      for (let i = 0; i < pos.count; i++) {
+        const x = pos.getX(i);
+        const y = pos.getY(i);
+        pos.setZ(i, func.f(x, y));
+      }
+      geo.computeVertexNormals();
+
+      const mat = new THREE.MeshStandardMaterial({
+        color: func.color,
+        flatShading: false,
+        side: THREE.DoubleSide,
+        transparent: true,
+        opacity: 0.9
+      });
+
+      surface = new THREE.Mesh(geo, mat);
+      scene.add(surface);
+    }
+
+    function createPoint() {
+      if (movingPoint) {
+        scene.remove(movingPoint);
+        movingPoint.geometry.dispose();
+        movingPoint.material.dispose();
+      }
+
+      const pointGeo = new THREE.SphereGeometry(0.15, 16, 16);
+      const pointMat = new THREE.MeshBasicMaterial({ color: 0xff0000 });
+      movingPoint = new THREE.Mesh(pointGeo, pointMat);
+      scene.add(movingPoint);
+    }
+
+    function createArrow() {
+      if (arrowHelper) {
+        scene.remove(arrowHelper);
+      }
+
+      arrowHelper = new THREE.ArrowHelper(
+        new THREE.Vector3(0, 0, 1), 
+        new THREE.Vector3(), 
+        1, 
+        0xffff00,
+        undefined,
+        0.3
+      );
+      scene.add(arrowHelper);
+    }
+
+    updateAt = function(x, y) {
+      const z = f(x, y);
+      const dx = dfdx(x, y);
+      const dy = dfdy(x, y);
+      
+      movingPoint.position.set(x, y, z);
+      
+      // Create gradient vector and normalize for visualization
+      const gradLength = Math.sqrt(dx * dx + dy * dy);
+      const grad = new THREE.Vector3(dx, dy, 0);
+      
+      if (gradLength > 0) {
+        grad.normalize();
+        arrowHelper.setDirection(grad);
+        arrowHelper.setLength(Math.min(gradLength * 2 + 0.5, 3)); // Scale for visibility
+      } else {
+        arrowHelper.setDirection(new THREE.Vector3(0, 0, 1));
+        arrowHelper.setLength(0.1);
+      }
+      
+      arrowHelper.position.set(x, y, z + 0.1);
+      
+      document.getElementById('values').innerHTML =
+        `<strong>Point:</strong> (${x.toFixed(2)}, ${y.toFixed(2)})<br/>` +
+        `<strong>f(x,y) =</strong> ${z.toFixed(3)}<br/>` +
+        `<strong>$\\frac{\\partial f}{\\partial x}$ =</strong> ${dx.toFixed(3)}<br/>` +
+        `<strong>$\\frac{\\partial f}{\\partial y}$ =</strong> ${dy.toFixed(3)}<br/>` +
+        `<strong>$|\\nabla f|$ =</strong> ${gradLength.toFixed(3)}`;
+    }
+
+    function updateFunctionInfo() {
+      const func = functions[currentFunction];
+      document.getElementById('functionInfo').innerHTML = 
+        `Function: ${func.name}<br/>${func.partialX}<br/>${func.partialY}`;
+    }
+
+    function switchFunction(newFunction) {
+      currentFunction = newFunction;
+      createSurface();
+      updateFunctionInfo();
+      updateAt(0, 0); // Reset to origin
+    }
+
+    // Event listeners
+    window.addEventListener('pointerdown', (event) => {
+      const rect = renderer.domElement.getBoundingClientRect();
+      mouse.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+      mouse.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(mouse, camera);
+      
+      const intersects = raycaster.intersectObject(surface);
+      if (intersects.length > 0) {
+        const pt = intersects[0].point;
+        updateAt(pt.x, pt.y);
+      }
+    });
+
+    document.getElementById('functionSelect').addEventListener('change', (e) => {
+      switchFunction(e.target.value);
+    });
+
+    // resetView is defined globally above
+
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+    function syncViewportSize() {
+      const host = renderer.domElement.parentElement;
+      const w = (host && host.classList.contains('wired-3d-viewport') && host.clientWidth > 50) ? host.clientWidth : window.innerWidth;
+      const h = (host && host.classList.contains('wired-3d-viewport') && host.clientHeight > 50) ? host.clientHeight : window.innerHeight;
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      renderer.setSize(w, h);
+    }
+    window.addEventListener('resize', syncViewportSize);
+    setTimeout(syncViewportSize, 150);
+
+    // Initialize
+    createSurface();
+    createPoint();
+    createArrow();
+    updateFunctionInfo();
+    updateAt(0, 0);
+    animate();
+  
+</script>
+<script>
+
+  (function(){
+    var s=42;
+    function draw(){
+      var x=+document.getElementById("g-x").value, y=+document.getElementById("g-y").value, k=+document.getElementById("g-k").value;
+      document.getElementById("gv-x").textContent=x; document.getElementById("gv-y").textContent=y; document.getElementById("gv-k").textContent=k;
+      var c = x*x + k*y*y;
+      var ellipses = "";
+      [0.4, 1.0, 2.0, c].forEach(function(lv, idx){
+        if(lv<=0.01) return;
+        var rx = Math.sqrt(lv)*s, ry = Math.sqrt(lv/k)*s;
+        ellipses += '<ellipse cx="0" cy="0" rx="'+rx+'" ry="'+ry+'" fill="none" stroke="'+(idx===3?'#6cb6ff':'#334155')+'" stroke-width="'+(idx===3?2:1)+'"/>';
+      });
+      var gx=2*x, gy=2*k*y, norm=Math.hypot(gx,gy)||1, scale=38/norm;
+      var px=x*s, py=-y*s, ex=px+gx*scale, ey=py-gy*scale;
+      document.getElementById("grad-svg-viz").innerHTML =
+        '<line x1="-150" y1="0" x2="150" y2="0" stroke="#1e293b"/><line x1="0" y1="-120" x2="0" y2="120" stroke="#1e293b"/>' +
+        ellipses +
+        '<line x1="'+px+'" y1="'+py+'" x2="'+ex+'" y2="'+ey+'" stroke="#f5c542" stroke-width="3"/>' +
+        '<circle cx="'+px+'" cy="'+py+'" r="5" fill="#6bd68a"/>';
+      document.getElementById("grad-svg-info").textContent = "∇f = ("+gx.toFixed(2)+", "+gy.toFixed(2)+") — vuông góc đường mức f = "+c.toFixed(2);
+    }
+    ["g-x","g-y","g-k"].forEach(function(id){ document.getElementById(id).addEventListener("input", draw); });
+    draw();
+  })();
+  
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>

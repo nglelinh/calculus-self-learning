@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vector Gradient & Đạo hàm theo hướng · Khám phá Giải tích & Giải tích Thực</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="calc-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Vector Gradient & Đạo hàm theo hướng</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/1</span>
+        <span id="lab-step-summary">Thay đổi tham số và quan sát kết quả trực quan cho Vector Gradient & Đạo hàm theo hướng.</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Vector Gradient & Đạo hàm theo hướng.">
+<div class="lab-card"><div class="toggle-buttons">
+<button class="toggle-btn active" id="theoryBtn" onclick="showSection('theory')">Theory</button>
+<button class="toggle-btn" id="illustrationBtn" onclick="showSection('illustration')">Illustration</button>
+</div></div><div class="lab-card"><div class="section" id="illustrationSection" style="display:none;">
+<h2>Interactive Gradient Visualization</h2>
+<div class="control-panel">
+<div class="control-group">
+<label>Function Type:</label>
+<select id="functionType" onchange="updateVisualization()">
+<option value="quadratic">Quadratic (x² + y²)</option>
+<option value="rosenbrock">Rosenbrock</option>
+<option value="himmelblau">Himmelblau</option>
+<option value="ackley">Ackley</option>
+</select>
+</div>
+<div class="control-group">
+<label>Point X: <span class="value-display" id="xValue">0</span></label>
+<input id="pointX" max="3" min="-3" oninput="updateVisualization()" step="0.1" type="range" value="0"/>
+</div>
+<div class="control-group">
+<label>Point Y: <span class="value-display" id="yValue">0</span></label>
+<input id="pointY" max="3" min="-3" oninput="updateVisualization()" step="0.1" type="range" value="0"/>
+</div>
+<div class="control-group">
+<label>Grid Density: <span class="value-display" id="gridValue">20</span></label>
+<input id="gridDensity" max="50" min="10" oninput="updateVisualization()" step="5" type="range" value="20"/>
+</div>
+<div class="control-group">
+<label>Vector Scale: <span class="value-display" id="scaleValue">1</span></label>
+<input id="vectorScale" max="3" min="0.5" oninput="updateVisualization()" step="0.1" type="range" value="1"/>
+</div>
+<div class="control-group">
+<label>Show Options:</label>
+<div>
+<input checked="" id="showContours" onchange="updateVisualization()" type="checkbox"/> Contour Lines<br/>
+<input checked="" id="showGradientField" onchange="updateVisualization()" type="checkbox"/> Gradient Field<br/>
+<input checked="" id="showGradientAtPoint" onchange="updateVisualization()" type="checkbox"/> Gradient at Point
+                </div>
+</div>
+</div>
+<canvas height="600" id="gradientCanvas" width="1000"></canvas>
+<div class="example" id="gradientInfo">
+<b>Gradient Information:</b>
+<div id="gradientDetails"></div>
+</div>
+<div class="example">
+<b>Instructions:</b>
+<ul>
+<li>Choose different function types to see various gradient behaviors</li>
+<li>Move the point using X and Y sliders to see how gradient changes</li>
+<li>Observe how gradient vectors point toward steepest ascent</li>
+<li>Notice that gradient is perpendicular to contour lines</li>
+</ul>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 1 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 1 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Vector Gradient & Đạo hàm theo hướng</h1>
+        <p class="info-lead">Khám phá lý do vector $\nabla f$ luôn chỉ theo hướng tăng nhanh nhất và vuông góc với đường mức.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Chiếc la bàn dẫn đường cho mọi mô hình AI khi huấn luyện</h2>
+<p>Một mạng nơ-ron có hàng tỷ tham số nằm trên bề mặt hàm mất mát phức tạp. Không thể nhìn thấy toàn bộ bản đồ, thuật toán Gradient Descent chỉ cần hỏi chiếc la bàn $\nabla f$: hướng nào tăng nhanh nhất, rồi bước ngược lại để đi xuống thung lũng cực tiểu.</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Một bước Gradient Descent trên $f(x, y) = x^2 + y^2$</h2>
+<p>1. Xuất phát tại $(x_0, y_0) = (2, 1)$ với tốc độ học $\alpha = 0{,}1$: $\nabla f(2, 1) = (4, 2)$.<br/>2. Cập nhật: $(x_1, y_1) = (2, 1) - 0{,}1(4, 2) = (1{,}6,\; 0{,}8)$ — giá trị hàm giảm ngay từ $5$ xuống $3{,}2$!</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="differentiation_multidimension.html">Đạo hàm nhiều biến</a> → <strong>Trọng tâm: Vector Gradient, tính vuông góc đường mức &amp; Gradient Descent</strong> → Mở rộng: <a href="level_curves.html">Đường mức (Level Curves)</a>
+</div><div class="info-sec"><div class="section theory" id="theorySection">
+<h2>Theory</h2>
+<div class="example">
+<h3>🚀 Tại sao Gradient là linh hồn của AI?</h3>
+<p><strong>Gradient = hướng tăng nhanh nhất của function!</strong> Mọi neural network đều học thông qua gradient descent - đi ngược hướng gradient để minimize loss function. Backpropagation chính là việc tính gradient qua chain rule!</p>
+</div>
+<h3>Định nghĩa Gradient</h3>
+<p>
+            Gradient của một hàm số \( f(x, y) \) tại điểm \( (x_0, y_0) \) là vector chỉ hướng tăng nhanh nhất của hàm số:
+        </p>
+<p style="font-size: 1.2em; text-align: center;">
+            \[
+                \nabla f(x, y) = \left( \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y} \right)
+            \]
+        </p>
+<h3>Ý nghĩa hình học</h3>
+<ul>
+<li><strong>Hướng:</strong> Vector gradient chỉ hướng tăng nhanh nhất của hàm số</li>
+<li><strong>Độ dài:</strong> Độ lớn của gradient cho biết tốc độ tăng</li>
+<li><strong>Vuông góc:</strong> Gradient luôn vuông góc với đường contour (level curves)</li>
+</ul>
+<div class="example">
+<h4>🧠 Deep Learning Applications:</h4>
+<ul>
+<li><strong>🎯 Training GPT-3:</strong> 175 billion parameters được update qua gradients!</li>
+<li><strong>🖼️ Image Recognition:</strong> CNN học edge detectors qua gradient-based optimization</li>
+<li><strong>🗣️ Speech Recognition:</strong> RNNs học sequence patterns từ gradient signals</li>
+<li><strong>🎮 Game AI:</strong> AlphaGo sử dụng policy gradients để master Go</li>
+</ul>
+</div>
+<h3>Gradient Descent Algorithm</h3>
+<p>
+            Thuật toán gradient descent sử dụng gradient để tìm minimum của hàm số:
+        </p>
+<p style="font-size: 1.2em; text-align: center;">
+            \[
+                x_{n+1} = x_n - \alpha \nabla f(x_n)
+            \]
+        </p>
+<p>
+            Trong đó \( \alpha \) là learning rate - tốc độ học.
+        </p>
+<div class="example">
+<b>Ví dụ cụ thể:</b><br/>
+            Cho hàm số \( f(x, y) = x^2 + y^2 \):<br/>
+            \[
+                \nabla f(x, y) = (2x, 2y)
+            \]
+            <i>Gradient tại mọi điểm đều chỉ ra khỏi gốc tọa độ, vì đây là hàm parabol với minimum tại (0,0).</i>
+</div>
+<h3>Các loại Functions phổ biến</h3>
+<div class="example">
+<b>1. Quadratic Function:</b> \( f(x, y) = x^2 + y^2 \)<br/>
+<b>2. Rosenbrock Function:</b> \( f(x, y) = (1-x)^2 + 100(y-x^2)^2 \)<br/>
+<b>3. Himmelblau Function:</b> \( f(x, y) = (x^2+y-11)^2 + (x+y^2-7)^2 \)<br/>
+<b>4. Ackley Function:</b> Phức tạp với nhiều local minima
+        </div>
+<div class="theory-box">
+<h3>🧠 Gradient trong Deep Learning:</h3>
+<h4>🔴 Gradient Descent Algorithm:</h4>
+<div class="formula-container">
+<div class="formula-title">Parameter Update Rule</div>
+<div class="math-environment">$$\theta = \theta - \alpha \nabla f(\theta)$$</div>
+<div class="formula-description">$\alpha$ = learning rate (step size)</div>
+</div>
+<p>Neural networks update billions parameters using this simple rule!</p>
+<h4>🟢 Backpropagation = Chain Rule:</h4>
+<div class="formula-container">
+<div class="formula-title">Chain Rule for Backpropagation</div>
+<div class="math-environment">$$\frac{\partial \text{Loss}}{\partial w_1} = \frac{\partial \text{Loss}}{\partial \text{output}} \times \frac{\partial \text{output}}{\partial w_1}$$</div>
+<div class="formula-description">Gradient flows backward through network layers</div>
+</div>
+<p>Gradient flows backward through network layers via chain rule</p>
+<h4>🔵 Gradient Problems &amp; Solutions:</h4>
+<ul>
+<li><strong>Vanishing Gradients:</strong> $|\nabla f| \to 0$, training slows down (ReLU activation solves this)</li>
+<li><strong>Exploding Gradients:</strong> $|\nabla f| \to \infty$, training unstable (Gradient clipping solves this)</li>
+<li><strong>Saddle Points:</strong> Gradient = 0 nhưng không phải minimum (Momentum helps escape)</li>
+</ul>
+</div>
+<div class="example-box">
+<h3>🎯 Real-world ML Applications:</h3>
+<h4>📈 Loss Function Optimization:</h4>
+<ul>
+<li><strong>Linear Regression:</strong> MSE loss = $\frac{1}{2}\sum(y - \hat{y})^2$, gradient = $-X^T(y - X\theta)$</li>
+<li><strong>Logistic Regression:</strong> Cross-entropy loss, gradient qua sigmoid activation</li>
+<li><strong>Neural Networks:</strong> Complex loss landscapes với millions local minima</li>
+</ul>
+<h4>🚀 Advanced Optimizers:</h4>
+<ul>
+<li><strong>SGD + Momentum:</strong> Accelerated gradients, escape local minima</li>
+<li><strong>Adam:</strong> Adaptive learning rates, industry standard cho deep learning</li>
+<li><strong>RMSprop:</strong> Root Mean Square Propagation, good cho RNNs</li>
+</ul>
+</div>
+<div class="theory-box">
+<h3>💼 Industry Success Stories:</h3>
+<ul>
+<li><strong>🎬 Netflix:</strong> Recommendation system trained với gradient descent → $15B revenue</li>
+<li><strong>🚗 Tesla:</strong> Autopilot neural networks = gradient-based computer vision</li>
+<li><strong>📱 Siri/Alexa:</strong> Speech recognition models trained qua gradient methods</li>
+<li><strong>🏥 Medical AI:</strong> Cancer detection models achieve 94% accuracy qua optimization</li>
+</ul>
+</div>
+<div class="theory-box">
+<h3>🎯 Gradient &amp; Level Curves - The Heart of Optimization!</h3>
+<h4>🔥 Critical Insight: Gradient ALWAYS perpendicular to Level Curves!</h4>
+<p><strong>Tại sao?</strong> Level curve = f(x,y) = constant. Moving along level curve → function value không đổi → df = 0</p>
+<p><strong>Mathematically:</strong> df = (∂f/∂x)dx + (∂f/∂y)dy = ∇f · [dx, dy] = 0</p>
+<p><strong>Result:</strong> Gradient ⊥ tangent vector của level curve!</p>
+<h4>🧠 ML Interpretation - Why This Matters:</h4>
+<ul>
+<li><strong>🎯 Gradient Descent:</strong> Gradient points away from level curves → fastest escape route!</li>
+<li><strong>⚡ Newton's Method:</strong> Uses curvature to predict where level curves bend</li>
+<li><strong>🔍 Constrained Optimization:</strong> Lagrange multipliers = gradients must align with constraint curves</li>
+<li><strong>🎪 Neural Networks:</strong> Loss function level curves = contours of same error</li>
+</ul>
+</div>
+<div class="theory-box">
+<h3>🔬 Mathematical Foundation:</h3>
+<ul>
+<li><strong>Gradient $\nabla f$:</strong> Vector của partial derivatives $[\frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}, \frac{\partial f}{\partial z}, \ldots]$</li>
+<li><strong>Directional Derivative:</strong> $D_u f = \nabla f \cdot \vb{u}$ (rate of change theo direction $\vb{u}$)</li>
+<li><strong>Steepest Ascent:</strong> Direction của maximum increase = $\frac{\nabla f}{|\nabla f|}$</li>
+<li><strong>Level Sets:</strong> $f(x,y) = c$, gradient perpendicular to level curves</li>
+<li><strong>Critical Points:</strong> $\nabla f = \vb{0}$, potential minima/maxima/saddle points</li>
+<li><strong>⊥ Perpendicularity:</strong> $\nabla f \cdot \text{tangent vector} = 0$ (fundamental optimization principle)</li>
+</ul>
+</div>
+<div class="theory-box">
+<h3>🔥 Gradient-Level Curve Applications in ML &amp; Engineering:</h3>
+<h4>🎯 Gradient Descent Navigation:</h4>
+<ul>
+<li><strong>🧭 Why it works:</strong> Gradient ⊥ level curves → steepest path away from current loss level</li>
+<li><strong>🎪 Neural Networks:</strong> Each weight update moves perpendicular to current error contour</li>
+<li><strong>🏔️ Mountain Climbing Analogy:</strong> Always walk perpendicular to elevation lines for steepest ascent</li>
+</ul>
+<h4>🚗 Real-world Examples:</h4>
+<ul style="font-size: 16px;">
+<li><strong>GPS Navigation:</strong> Gradient of travel time function ⊥ isochrone lines (constant travel time)</li>
+<li><strong>Heat Transfer:</strong> Heat flow ⊥ isotherms (temperature level curves)</li>
+<li><strong>Economics:</strong> Price gradient ⊥ indifference curves (constant utility)</li>
+<li><strong>Computer Graphics:</strong> Normal mapping uses gradient ⊥ surface level curves</li>
+</ul>
+<h4>⚡ Mathematical Proof:</h4>
+<div class="formula-container">
+<div class="formula-title">Proof of Perpendicularity</div>
+<div class="math-environment">
+                    $$\text{Level curve: } f(x,y) = c$$
+                    $$\text{Implicit differentiation: } \frac{\partial f}{\partial x} + \frac{\partial f}{\partial y}\frac{dy}{dx} = 0$$
+                    $$\text{Slope of level curve: } \frac{dy}{dx} = -\frac{\partial f/\partial x}{\partial f/\partial y}$$
+                    $$\text{Gradient slope: } \frac{\partial f/\partial y}{\partial f/\partial x}$$
+                  </div>
+<div class="formula-description">Product = -1 → Perpendicular! ✓</div>
+</div>
+</div>
+</div></div><div class="info-sec"><div style="background: linear-gradient(145deg, rgba(15, 40, 15, 0.9), rgba(25, 60, 25, 0.7)); padding: 30px; border-radius: 15px; margin: 30px auto; border: 2px solid rgba(76, 175, 80, 0.4);">
+</div></div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=tIpKfDc295M" target="_blank" rel="noopener noreferrer">↗ Gradient</a></li><li><a href="https://www.youtube.com/watch?v=ZTbTYEMvo10" target="_blank" rel="noopener noreferrer">↗ Gradient and contour maps</a></li><li><a href="https://www.youtube.com/watch?v=IHZwWFHWa-w" target="_blank" rel="noopener noreferrer">↗ Gradient descent, how neural networks learn | Deep Learning Chapter 2</a></li></ul></div>
+      </div>
+    </aside>
+  </main>
+
+<script>
+
+        const canvas = document.getElementById('gradientCanvas');
+        const ctx = canvas.getContext('2d');
+        
+    
+</script>
+<script>
+
+(function(){ function boot3d(){ if(window.Wired3D) Wired3D.mountLesson3D({"kind": "surface", "preset": "paraboloid", "title": "Bề mặt z = f(x,y) + vector leo dốc 3D & hình chiếu ∇f"}); } if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", function(){ setTimeout(boot3d, 220); }); else setTimeout(boot3d, 220); })();
+
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>

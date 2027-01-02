@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chuỗi Taylor & Đa thức xấp xỉ · Khám phá Giải tích & Giải tích Thực</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="calc-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Chuỗi Taylor & Đa thức xấp xỉ</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/1</span>
+        <span id="lab-step-summary">Thay đổi tham số và quan sát kết quả trực quan cho Chuỗi Taylor & Đa thức xấp xỉ.</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Chuỗi Taylor & Đa thức xấp xỉ.">
+<div class="lab-card"><div class="toggle-buttons">
+<button class="toggle-btn active" id="theoryBtn" onclick="showSection('theory')">Theory</button>
+<button class="toggle-btn" id="illustrationBtn" onclick="showSection('illustration')">Illustration</button>
+</div></div><div class="lab-card"><div class="section" id="illustrationSection" style="display:none;">
+<h2>Interactive Illustration</h2>
+<p>
+            Below is an interactive illustration of the Taylor series approximation for various functions at \( a = 0 \) (Maclaurin series):
+        </p>
+<div class="control-panel">
+<div style="margin-bottom: 25px;">
+<label for="functionSelect">Select Function:</label>
+<select id="functionSelect" onchange="updateTaylor()">
+<option value="sin">sin(x)</option>
+<option value="cos">cos(x)</option>
+<option value="exp">e^x</option>
+<option value="ln">ln(1+x)</option>
+</select>
+</div>
+<div>
+<label for="order">Taylor Polynomial Order (n):</label>
+<input id="order" max="15" min="1" oninput="updateTaylor()" type="range" value="3"/>
+<span id="orderValue">3</span>
+</div>
+</div>
+<canvas height="500" id="taylorCanvas" width="1000"></canvas>
+<div class="example">
+<b>Instructions:</b>
+<ul>
+<li>Select a function from the dropdown menu</li>
+<li>Use the slider to change the order \( n \) of the Taylor polynomial</li>
+<li>Watch how higher-order terms improve the approximation near \( x = 0 \)</li>
+<li>Notice that the approximation gets worse as you move away from the center point \( x = 0 \)</li>
+</ul>
+</div>
+<div class="example">
+<b>Visual Elements:</b>
+<ul>
+<li><span style="color: #0074D9;">Blue curve:</span> True function</li>
+<li><span style="color: #FF4136;">Red curve:</span> Taylor polynomial approximation of order \( n \)</li>
+<li><span style="color: #2ECC40;">Green curve:</span> Error = \( |f(x) - P_n(x)| \)</li>
+</ul>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 1 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 1 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Chuỗi Taylor & Đa thức xấp xỉ</h1>
+        <p class="info-lead">Tăng bậc đa thức Taylor để quan sát vùng hội tụ bám sát hàm gốc.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Máy tính bỏ túi tính sin(0.5) hay e^x bằng cách nào?</h2>
+<p>CPU chỉ biết cộng, trừ, nhân, chia — không có nút bấm lượng giác tự nhiên. Chuỗi Taylor xấp xỉ mọi hàm trơn quanh điểm $x_0$ bằng một đa thức chỉ dùng các phép cộng và nhân, càng thêm bậc càng bám sát đồ thị gốc.</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Xấp xỉ $\sin(0{,}5)$ bằng Taylor bậc 3 quanh $x_0 = 0$</h2>
+<p>1. Công thức: $\sin(x) \approx x - \frac{x^3}{6}$.<br/>2. Thay $x = 0{,}5$: $0{,}5 - \frac{0{,}125}{6} \approx 0{,}47917$, so với giá trị đúng $\sin(0{,}5) \approx 0{,}47943$ (sai số chỉ $0{,}00026$!).</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="differentiation.html">Đạo hàm 1 biến</a> → <strong>Trọng tâm: Khai triển Taylor &amp; sai số xấp xỉ đa thức</strong> → Mở rộng: <a href="../fourier-analysis/fourier.html">Chuỗi Fourier</a>
+</div><div class="info-sec"><div class="section theory" id="theorySection">
+<h2>Theory</h2>
+<p>
+            The Taylor series is a representation of a function as an infinite sum of terms, each term being derived from the derivatives of the function at a single point. It is a cornerstone of mathematical analysis, providing polynomial approximations to functions that are infinitely differentiable at a point.
+        </p>
+<p>
+<b>General Form:</b><br/>
+            For a function \( f(x) \) that is infinitely differentiable at \( x = a \), the Taylor series expansion about \( a \) is:
+        </p>
+<p style="font-size: 1.2em; text-align: center;">
+            \[
+                f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!} (x-a)^n
+            \]
+        </p>
+<p>
+<b>Special Case: Maclaurin Series</b><br/>
+            When \( a = 0 \), the Taylor series is called the Maclaurin series:
+        </p>
+<p style="font-size: 1.2em; text-align: center;">
+            \[
+                f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(0)}{n!} x^n
+            \]
+        </p>
+<h3>Why Taylor Series?</h3>
+<ul>
+<li>Approximates complicated functions with polynomials</li>
+<li>Used in numerical methods, physics, engineering, and computer science</li>
+<li>Helps analyze local behavior of functions</li>
+<li>Foundation for many computational algorithms</li>
+</ul>
+<h3>Common Examples</h3>
+<div class="example">
+<b>Example 1: Taylor Series for \( e^x \) at \( a = 0 \)</b><br/>
+            \[
+                e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \frac{x^4}{4!} + \cdots = \sum_{n=0}^{\infty} \frac{x^n}{n!}
+            \]
+            <i>All derivatives of \( e^x \) are \( e^x \), so at \( x=0 \), each derivative equals 1.</i>
+</div>
+<div class="example">
+<b>Example 2: Taylor Series for \( \sin(x) \) at \( a = 0 \)</b><br/>
+            \[
+                \sin(x) = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \cdots = \sum_{n=0}^{\infty} \frac{(-1)^n x^{2n+1}}{(2n+1)!}
+            \]
+            <i>The series alternates in sign and only odd powers appear.</i>
+</div>
+<div class="example">
+<b>Example 3: Taylor Series for \( \cos(x) \) at \( a = 0 \)</b><br/>
+            \[
+                \cos(x) = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \cdots = \sum_{n=0}^{\infty} \frac{(-1)^n x^{2n}}{(2n)!}
+            \]
+            <i>Only even powers appear, alternating in sign.</i>
+</div>
+<div class="example">
+<b>Example 4: Taylor Series for \( \ln(1+x) \) at \( a = 0 \), \( |x| &lt; 1 \)</b><br/>
+            \[
+                \ln(1+x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \cdots = \sum_{n=1}^{\infty} \frac{(-1)^{n+1} x^n}{n}
+            \]
+            <i>This series converges for \( |x| &lt; 1 \).</i>
+</div>
+<h3>Convergence and Radius of Convergence</h3>
+<p>
+            The Taylor series does not always converge to the function for all values of \( x \). The <b>radius of convergence</b> \( R \) determines the interval \( |x-a| &lt; R \) where the series converges to the function.
+        </p>
+<ul>
+<li>For \( e^x \): \( R = \infty \) (converges everywhere)</li>
+<li>For \( \sin(x) \) and \( \cos(x) \): \( R = \infty \)</li>
+<li>For \( \ln(1+x) \): \( R = 1 \)</li>
+<li>For \( \frac{1}{1-x} \): \( R = 1 \)</li>
+</ul>
+</div></div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=3d6DsjIBzJ4" target="_blank" rel="noopener noreferrer">↗ Taylor series | Chapter 11, Essence of calculus</a></li><li><a href="https://www.youtube.com/watch?v=WUvTyaaNkzM" target="_blank" rel="noopener noreferrer">↗ The essence of calculus</a></li></ul></div>
+      </div>
+    </aside>
+  </main>
+
+<script>
+
+        function getFunction(functionType) {
+            switch(functionType) {
+                case 'sin': return Math.sin;
+                case 'cos': return Math.cos;
+                case 'exp': return Math.exp;
+                case 'ln': return x => x > -1 ? Math.log(1 + x) : NaN;
+                default: return Math.sin;
+            }
+        }
+        
+        function getFunctionName(functionType) {
+            switch(functionType) {
+                case 'sin': return 'sin(x)';
+                case 'cos': return 'cos(x)';
+                case 'exp': return 'e^x';
+                case 'ln': return 'ln(1+x)';
+                default: return 'sin(x)';
+            }
+        }
+        
+        function taylorSin(x, n) {
+            let sum = 0;
+            for (let k = 0; k < n; k++) {
+                let coeff = (k % 2 === 0 ? 1 : -1);
+                sum += coeff * Math.pow(x, 2*k+1) / factorial(2*k+1);
+            }
+            return sum;
+        }
+        
+        function taylorCos(x, n) {
+            let sum = 0;
+            for (let k = 0; k < n; k++) {
+                let coeff = (k % 2 === 0 ? 1 : -1);
+                sum += coeff * Math.pow(x, 2*k) / factorial(2*k);
+            }
+            return sum;
+        }
+        
+        function taylorExp(x, n) {
+            let sum = 0;
+            for (let k = 0; k < n; k++) {
+                sum += Math.pow(x, k) / factorial(k);
+            }
+            return sum;
+        }
+        
+        function taylorLn(x, n) {
+            if (x <= -1) return NaN;
+            let sum = 0;
+            for (let k = 1; k <= n; k++) {
+                let coeff = (k % 2 === 1 ? 1 : -1);
+                sum += coeff * Math.pow(x, k) / k;
+            }
+            return sum;
+        }
+        
+        function getTaylorFunction(functionType) {
+            switch(functionType) {
+                case 'sin': return taylorSin;
+                case 'cos': return taylorCos;
+                case 'exp': return taylorExp;
+                case 'ln': return taylorLn;
+                default: return taylorSin;
+            }
+        }
+        
+        function factorial(n) {
+            if (n === 0 || n === 1) return 1;
+            let res = 1;
+            for (let i = 2; i <= n; i++) res *= i;
+            return res;
+        }
+        
+        function updateTaylor() {
+            const order = parseInt(document.getElementById('order').value);
+            const functionType = document.getElementById('functionSelect').value;
+            document.getElementById('orderValue').textContent = order;
+            
+            const canvas = document.getElementById('taylorCanvas');
+            if (!canvas) return;
+            
+            const ctx = canvas.getContext('2d');
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Set up coordinate system
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height / 2;
+            const scaleX = 60; // pixels per unit
+            const scaleY = 80; // pixels per unit
+            
+            // Adjust scale for different functions
+            let yScale = scaleY;
+            if (functionType === 'exp') {
+                yScale = 20; // e^x grows very fast
+            }
+            
+            // Draw grid
+            ctx.strokeStyle = '#f0f0f0';
+            ctx.lineWidth = 1;
+            for (let i = -10; i <= 10; i++) {
+                if (i !== 0) {
+                    // Vertical lines
+                    ctx.beginPath();
+                    ctx.moveTo(centerX + i * scaleX, 0);
+                    ctx.lineTo(centerX + i * scaleX, canvas.height);
+                    ctx.stroke();
+                    
+                    // Horizontal lines
+                    ctx.beginPath();
+                    ctx.moveTo(0, centerY + i * yScale);
+                    ctx.lineTo(canvas.width, centerY + i * yScale);
+                    ctx.stroke();
+                }
+            }
+            
+            // Draw axes
+            ctx.strokeStyle = '#666';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(0, centerY); 
+            ctx.lineTo(canvas.width, centerY); // x-axis
+            ctx.moveTo(centerX, 0); 
+            ctx.lineTo(centerX, canvas.height); // y-axis
+            ctx.stroke();
+            
+            // Draw axis labels
+            ctx.fillStyle = '#000';
+            ctx.font = 'bold 16px Arial';
+            ctx.textAlign = 'center';
+            for (let i = -6; i <= 6; i++) {
+                if (i !== 0) {
+                    ctx.fillText(i.toString(), centerX + i * scaleX, centerY + 25);
+                }
+            }
+            ctx.textAlign = 'left';
+            let yLabelMax = functionType === 'exp' ? 10 : 2;
+            for (let i = -yLabelMax; i <= yLabelMax; i++) {
+                if (i !== 0) {
+                    ctx.fillText(i.toString(), centerX + 8, centerY - i * yScale + 5);
+                }
+            }
+            
+            // Get functions
+            const originalFunc = getFunction(functionType);
+            const taylorFunc = getTaylorFunction(functionType);
+            const funcName = getFunctionName(functionType);
+            
+            // Draw original function
+            ctx.strokeStyle = '#0074D9';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            let first = true;
+            for (let px = 0; px <= canvas.width; px += 2) {
+                let x = (px - centerX) / scaleX;
+                let y = originalFunc(x);
+                
+                // Skip invalid values
+                if (isNaN(y) || !isFinite(y)) continue;
+                
+                // Clamp values for display
+                if (functionType === 'exp' && Math.abs(y) > 20) continue;
+                if (functionType === 'ln' && x <= -1) continue;
+                
+                let py = centerY - y * yScale;
+                
+                if (first) {
+                    ctx.moveTo(px, py);
+                    first = false;
+                } else {
+                    ctx.lineTo(px, py);
+                }
+            }
+            ctx.stroke();
+            
+            // Draw Taylor approximation
+            ctx.strokeStyle = '#FF4136';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            first = true;
+            for (let px = 0; px <= canvas.width; px += 2) {
+                let x = (px - centerX) / scaleX;
+                let y = taylorFunc(x, order);
+                
+                // Skip invalid values
+                if (isNaN(y) || !isFinite(y)) continue;
+                
+                // Clamp y values to avoid drawing off-screen
+                if (Math.abs(y) > (functionType === 'exp' ? 20 : 10)) continue;
+                
+                let py = centerY - y * yScale;
+                
+                if (first) {
+                    ctx.moveTo(px, py);
+                    first = false;
+                } else {
+                    ctx.lineTo(px, py);
+                }
+            }
+            ctx.stroke();
+            
+            // Draw error curve
+            ctx.strokeStyle = '#2ECC40';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            first = true;
+            for (let px = 0; px <= canvas.width; px += 2) {
+                let x = (px - centerX) / scaleX;
+                let originalY = originalFunc(x);
+                let taylorY = taylorFunc(x, order);
+                
+                if (isNaN(originalY) || isNaN(taylorY) || !isFinite(originalY) || !isFinite(taylorY)) continue;
+                if (functionType === 'ln' && x <= -1) continue;
+                
+                let error = Math.abs(originalY - taylorY);
+                if (error > (functionType === 'exp' ? 20 : 5)) continue; // Don't draw huge errors
+                
+                let py = centerY - error * yScale;
+                
+                if (first) {
+                    ctx.moveTo(px, py);
+                    first = false;
+                } else {
+                    ctx.lineTo(px, py);
+                }
+            }
+            ctx.stroke();
+            
+            // Legend
+            ctx.fillStyle = '#0074D9';
+            ctx.fillRect(30, 30, 25, 25);
+            ctx.fillStyle = '#000';
+            ctx.font = 'bold 18px Arial';
+            ctx.fillText(funcName, 65, 48);
+            
+            ctx.fillStyle = '#FF4136';
+            ctx.fillRect(30, 65, 25, 25);
+            ctx.fillStyle = '#000';
+            ctx.fillText('Taylor Polynomial (order ' + order + ')', 65, 83);
+            
+            ctx.fillStyle = '#2ECC40';
+            ctx.fillRect(30, 100, 25, 25);
+            ctx.fillStyle = '#000';
+            ctx.fillText('|Error|', 65, 118);
+        }
+        
+        function showSection(section) {
+            const theorySection = document.getElementById('theorySection');
+            const illustrationSection = document.getElementById('illustrationSection');
+            const theoryBtn = document.getElementById('theoryBtn');
+            const illustrationBtn = document.getElementById('illustrationBtn');
+            
+            if (section === 'theory') {
+                theorySection.style.display = 'block';
+                illustrationSection.style.display = 'none';
+                theoryBtn.classList.add('active');
+                illustrationBtn.classList.remove('active');
+            } else {
+                theorySection.style.display = 'none';
+                illustrationSection.style.display = 'block';
+                theoryBtn.classList.remove('active');
+                illustrationBtn.classList.add('active');
+                // Update the illustration when showing it
+                setTimeout(updateTaylor, 100);
+            }
+        }
+        
+        // Initialize on page load
+        window.onload = function() {
+            showSection('theory');
+        };
+    
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>
