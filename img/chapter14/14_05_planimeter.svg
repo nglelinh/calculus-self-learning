@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="system-ui, -apple-system, sans-serif">
+<defs>
+  <marker id="pl-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker>
+  <marker id="pl-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  <marker id="pl-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/></marker>
+  <marker id="pl-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/></marker>
+</defs>
+<rect x="1" y="1" width="678" height="398" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+<!-- arc of the elbow E around the pole O (radius |OE| = 158.1) -->
+<path d="M 199.1 216.9 A 158.1 158.1 0 0 1 275.7 107.5" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+<!-- traced curve C, positively oriented -->
+<path d="M 470 170 C 540 150, 600 190, 590 240 C 582 285, 520 320, 460 305 C 400 290, 380 240, 410 205 C 425 186, 445 178, 470 170 Z" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb" stroke-width="1.8"/>
+<path d="M 404 262 L 398 244" fill="none" stroke="#2563eb" stroke-width="1.6" marker-end="url(#pl-axis)"/>
+<text x="590" y="300" fill="#2563eb" font-size="14" font-style="italic">C</text>
+<text x="520" y="250" fill="#1d4ed8" font-size="14" font-style="italic">D</text>
+
+<!-- pole arm O E -->
+<line x1="120" y1="80" x2="250" y2="170" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<!-- tracer arm E P -->
+<line x1="250" y1="170" x2="470" y2="170" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+
+<!-- wheel on the tracer arm, axis parallel to the arm -->
+<g transform="translate(340 170)">
+  <ellipse cx="0" cy="0" rx="7" ry="17" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <line x1="-20" y1="0" x2="20" y2="0" stroke="#d97706" stroke-width="1" stroke-dasharray="3 2"/>
+</g>
+<line x1="340" y1="148" x2="340" y2="104" stroke="#d97706" stroke-width="1.4" marker-end="url(#pl-amber)"/>
+<text x="348" y="112" fill="#b45309" font-size="13" font-style="italic">n</text>
+
+<!-- direction u along the tracer arm -->
+<line x1="392" y1="170" x2="432" y2="170" stroke="#059669" stroke-width="1.4" marker-end="url(#pl-green)"/>
+<text x="408" y="160" fill="#047857" font-size="13" font-style="italic">u</text>
+
+<!-- length L -->
+<line x1="250" y1="146" x2="470" y2="146" stroke="#64748b" stroke-width="1"/>
+<line x1="250" y1="141" x2="250" y2="151" stroke="#64748b" stroke-width="1"/>
+<line x1="470" y1="141" x2="470" y2="151" stroke="#64748b" stroke-width="1"/>
+<text x="360" y="138" fill="#334155" font-size="13" font-style="italic" text-anchor="middle">L</text>
+
+<!-- points -->
+<circle cx="120" cy="80" r="5" fill="#0f172a"/>
+<circle cx="120" cy="80" r="11" fill="none" stroke="#0f172a" stroke-width="1"/>
+<text x="96" y="72" fill="#0f172a" font-size="14" font-style="italic">O</text>
+<circle cx="250" cy="170" r="4.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+<text x="236" y="160" fill="#0f172a" font-size="14" font-style="italic">E</text>
+<circle cx="470" cy="170" r="4" fill="#dc2626"/>
+<text x="476" y="160" fill="#dc2626" font-size="14" font-style="italic">P</text>
+
+<!-- legend -->
+<g font-size="12.5" fill="#334155">
+  <circle cx="40" cy="330" r="4" fill="#0f172a"/><text x="52" y="334">O: pole (fixed) &#183; E: elbow &#183; P: tracer point</text>
+  <line x1="32" y1="352" x2="50" y2="352" stroke="#334155" stroke-width="2.2"/><text x="52" y="356">OE: pole arm &#183; EP: tracer arm of length L</text>
+  <ellipse cx="41" cy="376" rx="4" ry="8" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/><text x="52" y="380">wheel: rolls only along n, perpendicular to EP</text>
+</g>
+</svg>

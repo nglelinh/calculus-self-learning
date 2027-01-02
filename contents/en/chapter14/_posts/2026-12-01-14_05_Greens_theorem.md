@@ -85,9 +85,64 @@ For the field $F=\big(\tfrac{-y}{x^2+y^2},\tfrac{x}{x^2+y^2}\big)$ of lesson 14_
 
 **Consequence.** On a simply connected region (no holes), if $P_y=Q_x$, then every simple closed curve $C$ bounds a region $D$ inside that region, so $\oint_CF\cdot dr=\iint_D0\,dA=0$, and $F$ is conservative (lesson 14_04, theorem 2). (Self-intersecting closed curves are split into simple loops.)
 
-## Application: the planimeter
+## Application: the polar planimeter
 
-A mechanical planimeter has a small wheel that rolls as the user traces the boundary of a shape on a map with a stylus. The mechanism is designed so that the number of turns of the wheel is proportional to $\oint x\,dy-y\,dx$ (or an equivalent integral), so by Green it gives the area directly, however complicated the boundary.
+A polar planimeter, introduced by Jakob Amsler in 1854, measures the area of a plane figure with a single small wheel. It consists of two arms joined at an elbow $E$ (see the figure). The pole arm $OE$ turns about the fixed pole $O$, so the elbow $E$ moves only on the circle of centre $O$ and radius $R=\lvert OE\rvert$. The tracer arm $EP$ has length $L$, and its end $P$ is the tracing point. A wheel on the tracer arm has its axis parallel to $EP$: it rolls only when the arm moves perpendicular to itself, while a motion of the arm along its own length makes the wheel slide sideways and leaves the reading unchanged.
+
+![Polar planimeter]({{ site.baseurl }}/img/chapter14/14_05_planimeter.svg)
+*Polar planimeter: the pole $O$ is fixed, the elbow $E$ moves on an arc of the circle about $O$ (dashed), and the tracing point $P$ goes once around the boundary $C$ of the region $D$. The vector $u$ points along the tracer arm, and $n$ is the unit normal to the tracer arm.*
+
+To measure, place the pole outside the figure, lead $P$ once around the boundary $C$ in the positive direction back to the starting point, and read the net roll $s$ of the wheel. On the way the wheel rolls forwards at times and backwards at others; $s$ is the difference of the two.
+
+<div class="textbook-theorem" markdown="1">
+**Theorem 2 (Polar planimeter).** Suppose the tracing point $P$ goes once around the boundary $C$ of a region $D$ in the positive direction and the mechanism returns to its initial position. If the pole $O$ lies outside $D$, the elbow $E$ does not go all the way around $O$, and the tracer arm returns to its initial direction without a full turn, then the area of $D$ is
+
+$$A=L\,s,$$
+
+where $s$ is the net roll of the wheel.
+</div>
+
+<div class="textbook-proof" markdown="1">
+**Proof.** Let $u$ be the unit vector pointing from $E$ to $P$, and let $n$ be $u$ rotated by a right angle in the positive direction, so that $n\cdot v=u\times v$ for every $v$, where $(a_1,a_2)\times(b_1,b_2)=a_1b_2-a_2b_1$. Then $P=E+Lu$.
+
+*Step 1: the wheel reading.* Suppose the wheel sits at $W=E+au$ with $0\le a\le L$ fixed. It records only the component of motion along $n$, so
+
+$$s=\oint n\cdot dW=\oint n\cdot dE+a\oint n\cdot du.$$
+
+Since $u$ is a unit vector, $du$ is perpendicular to $u$, that is $du=d\varphi\,n$ with $\varphi$ the angle of the tracer arm. Hence $\oint n\cdot du=\Delta\varphi$, the total rotation of the tracer arm. Similarly $\oint_C n\cdot dP=\oint n\cdot dE+L\,\Delta\varphi$. If the tracer arm returns to its initial direction without a full turn, then $\Delta\varphi=0$, so
+
+$$s=\oint_C n\cdot dP=\oint_C u\times dP,$$
+
+which does not depend on the position $a$ of the wheel on the arm.
+
+*Step 2: relation to the area.* By the area formula above, $A=\tfrac12\oint_C x\,dy-y\,dx=\tfrac12\oint_C P\times dP$. Expanding,
+
+$$P\times dP=E\times dE+L\,E\times du+L\,u\times dE+L^2\,u\times du.$$
+
+Here $u\times du=d\varphi$. Since $d(E\times u)=E\times du-u\times dE$ and the mechanism returns to its initial position, $\oint d(E\times u)=0$, so $\oint E\times du=\oint u\times dE$. Therefore
+
+$$\oint_C P\times dP=\oint E\times dE+2L\oint u\times dE+L^2\Delta\varphi.$$
+
+On the other hand $u\times dP=u\times dE+L\,d\varphi$, so $\oint u\times dE=\oint_C u\times dP-L\,\Delta\varphi$. Substituting and halving,
+
+$$A=\frac12\oint E\times dE+L\oint_C n\cdot dP-\frac{L^2}{2}\,\Delta\varphi.$$
+
+*Step 3: using the conditions.* The elbow $E$ moves on the circle of centre $O$. If $O$ lies outside $D$ and $E$ does not go all the way around $O$, the closed path of $E$ is only an arc traversed back and forth, so the signed area it encloses is $0$: $\tfrac12\oint E\times dE=0$. With $\Delta\varphi=0$ and Step 1, we get $A=Ls$.
+</div>
+
+**When the conditions are dropped.** If the pole lies inside $D$, the elbow $E$ traverses the whole circle of centre $O$ and radius $R$, so $\tfrac12\oint E\times dE=\pi R^2$, and the tracer arm makes a full turn, $\Delta\varphi=2\pi$. Then $Ls$ differs from the area by a constant that depends only on the instrument (the lengths of the two arms and the position of the wheel). This constant is the area of the *zero circle*, the circle traced by the tracing point when the arms are held so that the wheel does not roll; the area is obtained by adding this constant to $Ls$. If the tracer arm makes a full turn even with the pole outside, the term containing $\Delta\varphi$ does not vanish either.
+
+<div class="textbook-example" markdown="1">
+**Example 4 (Measured data).** With tracer arm $L=12$ cm and net roll $s=7.79$ cm, the area is $A=12\cdot 7.79=93.48\approx 93.5$ cm². In this measurement the backward roll of the wheel has already been subtracted from the forward roll before $s$ is read.
+</div>
+
+<details markdown="1">
+<summary>Try it: why must the tracer arm not make a full turn?</summary>
+
+Suppose the pole is outside $D$ and the path of $E$ encloses zero area, but the tracer arm makes a full turn, $\Delta\varphi=2\pi$. Then Step 1 gives $s=\oint_C n\cdot dP-L\,\Delta\varphi+a\,\Delta\varphi$, and Step 2 gives $A=L\oint_C n\cdot dP-\tfrac{L^2}{2}\Delta\varphi$. Hence $A=Ls+La\,\Delta\varphi-\tfrac{L^2}{2}\Delta\varphi=Ls+2\pi La-\pi L^2$, which differs from $Ls$ in general and depends on the wheel position $a$.
+</details>
+
+Sources: [Planimeter](https://en.wikipedia.org/wiki/Planimeter) (Wikipedia); R. Foote, [How Planimeters Work](http://persweb.wabash.edu/facstaff/footer/Planimeter/HowPlanimetersWork.htm) (Wabash College); J. Y. Wheatley, *The Polar Planimeter* (1908), [The Zero Circle](https://leinweb.com/snackbar/planimtr/wheatley/s3-8.html).
 
 ## Exercises
 
