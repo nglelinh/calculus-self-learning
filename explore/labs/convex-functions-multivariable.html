@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hàm lồi nhiều biến & Ma trận Hessian · Khám phá Giải tích & Giải tích Thực</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="calc-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Hàm lồi nhiều biến & Ma trận Hessian</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/1</span>
+        <span id="lab-step-summary">Thay đổi tham số và quan sát kết quả trực quan cho Hàm lồi nhiều biến & Ma trận Hessian.</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Hàm lồi nhiều biến & Ma trận Hessian.">
+<div class="lab-card"><div class="toggle-buttons">
+<button class="toggle-btn active" id="theoryBtn" onclick="showSection('theory')">📚 Theory</button>
+<button class="toggle-btn" id="illustrationBtn" onclick="showSection('illustration')">🎮 3D Visualization</button>
+</div></div><div class="lab-card"><div class="section" id="illustrationSection" style="display:none;">
+<h2>🎮 Interactive 3D Visualization</h2>
+<div class="control-panel">
+<div class="controls-grid">
+<div class="control-group">
+<label>🎛️ Function Type:</label>
+<select id="functionType" onchange="updateVisualization()">
+<option value="quadratic_convex">✅ Convex Quadratic (x² + y²)</option>
+<option value="quadratic_scaled">✅ Scaled Quadratic (ax² + by²)</option>
+<option value="exponential">✅ Exponential (e^(x+y))</option>
+<option value="log_sum_exp">✅ Log-Sum-Exp</option>
+<option value="norm_l1">✅ L1 Norm (|x| + |y|)</option>
+<option value="norm_l2">✅ L2 Norm (√(x² + y²))</option>
+<option value="rosenbrock">❌ Non-Convex: Rosenbrock</option>
+<option value="himmelblau">❌ Non-Convex: Himmelblau</option>
+<option value="saddle">❌ Non-Convex: Saddle (x²-y²)</option>
+<option value="sine_product">❌ Non-Convex: sin(x)sin(y)</option>
+<option value="ackley">❌ Non-Convex: Ackley</option>
+<option value="beale">❌ Non-Convex: Beale</option>
+</select>
+</div>
+<div class="control-group">
+<label>📏 Grid Resolution: <span class="value-display" id="resolutionValue">50</span></label>
+<input id="resolutionSlider" max="100" min="20" oninput="updateVisualization()" step="10" type="range" value="50"/>
+</div>
+<div class="control-group">
+<label>🔍 Zoom Level: <span class="value-display" id="zoomValue">5</span></label>
+<input id="zoomSlider" max="10" min="2" oninput="updateVisualization()" step="0.5" type="range" value="5"/>
+</div>
+<div class="control-group">
+<label>🎨 Color Scheme:</label>
+<select id="colorScheme" onchange="updateVisualization()">
+<option value="rainbow">🌈 Rainbow</option>
+<option value="blue_red">🔵🔴 Blue-Red</option>
+<option value="green_yellow">🟢🟡 Green-Yellow</option>
+<option value="purple_orange">🟣🟠 Purple-Orange</option>
+<option value="grayscale">⚫⚪ Grayscale</option>
+</select>
+</div>
+</div>
+<div class="control-group">
+<label>🎮 Visualization Options:</label>
+<div class="checkbox-group">
+<label><input id="showWireframe" onchange="updateVisualization()" type="checkbox"/> 🕸️ Wireframe</label>
+<label><input checked="" id="showAxes" onchange="updateVisualization()" type="checkbox"/> 📐 Axes</label>
+<label><input id="showContours" onchange="updateVisualization()" type="checkbox"/> 📊 Contour Lines</label>
+<label><input checked="" id="enableRotation" onchange="toggleRotation()" type="checkbox"/> 🔄 Auto-Rotate</label>
+</div>
+</div>
+</div>
+<div id="threejs-container">
+<div class="camera-controls">
+                    🖱️ Left Click: Rotate | 🖱️ Right Click: Pan | 🎚️ Scroll: Zoom
+                </div>
+</div>
+<div class="info-panel">
+<h4>📊 Function Analysis:</h4>
+<div id="functionDetails">Select a function to see its mathematical properties...</div>
+</div>
+<div class="example">
+<h4>🎮 3D Interaction Guide:</h4>
+<ul>
+<li><strong>🖱️ Mouse Controls:</strong> Left-click and drag to rotate, right-click to pan, scroll to zoom</li>
+<li><strong>🎛️ Function Selection:</strong> Compare convex vs non-convex 3D surfaces</li>
+<li><strong>🔍 Resolution Control:</strong> Adjust mesh density for performance vs quality</li>
+<li><strong>🎨 Color Mapping:</strong> Height-based coloring reveals function behavior</li>
+<li><strong>🕸️ Wireframe Mode:</strong> See the underlying mesh structure</li>
+<li><strong>📐 Coordinate System:</strong> Red=X, Green=Y, Blue=Z axes</li>
+</ul>
+</div>
+</div></div><div class="lab-card"><div class="section" id="illustrationSection_dup2" style="display:none;">
+<h2>Interactive Convex/Non-Convex Function Visualization</h2>
+<div class="control-panel">
+<div class="control-group">
+<label>Function Type:</label>
+<select id="functionType_dup2" onchange="updateVisualization()">
+<option value="quadratic_convex">Convex Quadratic (x² + y²)</option>
+<option value="norm_l1">L1 Norm (|x| + |y|)</option>
+<option value="norm_l2">L2 Norm (√(x² + y²))</option>
+<option value="exponential">Exponential (e^(x+y))</option>
+<option value="log_sum_exp">Log-Sum-Exp</option>
+<option value="rosenbrock">Non-Convex: Rosenbrock</option>
+<option value="himmelblau">Non-Convex: Himmelblau</option>
+<option value="saddle">Non-Convex: Saddle (x²-y²)</option>
+<option value="sine_product">Non-Convex: sin(x)sin(y)</option>
+<option value="ackley">Non-Convex: Ackley</option>
+</select>
+</div>
+<div class="control-group">
+<label>Point A - X: <span class="value-display" id="pointAX">-1</span></label>
+<input id="pointAXSlider" max="3" min="-3" oninput="updateVisualization()" step="0.1" type="range" value="-1"/>
+</div>
+<div class="control-group">
+<label>Point A - Y: <span class="value-display" id="pointAY">-1</span></label>
+<input id="pointAYSlider" max="3" min="-3" oninput="updateVisualization()" step="0.1" type="range" value="-1"/>
+</div>
+<div class="control-group">
+<label>Point B - X: <span class="value-display" id="pointBX">1</span></label>
+<input id="pointBXSlider" max="3" min="-3" oninput="updateVisualization()" step="0.1" type="range" value="1"/>
+</div>
+<div class="control-group">
+<label>Point B - Y: <span class="value-display" id="pointBY">1</span></label>
+<input id="pointBYSlider" max="3" min="-3" oninput="updateVisualization()" step="0.1" type="range" value="1"/>
+</div>
+<div class="control-group">
+<label>λ (Convex Combination): <span class="value-display" id="lambdaValue">0.5</span></label>
+<input id="lambdaSlider" max="1" min="0" oninput="updateVisualization()" step="0.01" type="range" value="0.5"/>
+</div>
+<div class="control-group">
+<label>Visualization Options:</label>
+<div class="checkbox-group">
+<label><input checked="" id="showContours_dup2" onchange="updateVisualization()" type="checkbox"/> Contour Lines</label>
+<label><input checked="" id="showLineSegment" onchange="updateVisualization()" type="checkbox"/> Line Segment AB</label>
+<label><input checked="" id="showConvexTest" onchange="updateVisualization()" type="checkbox"/> Convexity Test</label>
+<label><input id="showHessian" onchange="updateVisualization()" type="checkbox"/> Hessian Info</label>
+</div>
+</div>
+</div>
+<canvas height="600" id="convexCanvas" width="1000"></canvas>
+<div class="example" id="convexity-proof">
+<h4>🔍 Mathematical Convexity Proofs</h4>
+<div id="proof-content">
+<p><em>Select a function to see its mathematical proof of convexity or non-convexity...</em></p>
+</div>
+</div>
+<div class="example" id="convexInfo">
+<h4>📊 Function Analysis:</h4>
+<div id="functionDetails_dup2"></div>
+<div id="convexityTest"></div>
+<div id="hessianInfo" style="display:none;"></div>
+</div>
+<div class="example">
+<h4>🎮 Interactive Instructions:</h4>
+<ul>
+<li><strong>Choose Function Type:</strong> Compare convex vs non-convex functions</li>
+<li><strong>Move Points A &amp; B:</strong> See how line segment relates to function surface</li>
+<li><strong>Adjust λ:</strong> Explore convex combinations along the line segment</li>
+<li><strong>Convexity Test:</strong> Red line = function values, Blue line = linear interpolation</li>
+<li><strong>For Convex Functions:</strong> Red line always ≤ Blue line</li>
+<li><strong>For Non-Convex Functions:</strong> Red line can go above Blue line</li>
+</ul>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 1 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 1 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Hàm lồi nhiều biến & Ma trận Hessian</h1>
+        <p class="info-lead">Kiểm tra tính lồi qua bất đẳng thức dây cung và trị riêng ma trận Hessian.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Tại sao giới tối ưu hóa lại mê mẩn 'cái bát lồi'?</h2>
+<p>Trên một mặt không lồi đầy ổ gà, thuật toán tìm cực tiểu dễ mắc kẹt ở một hố nông cục bộ. Nhưng với hàm lồi nhiều biến (ma trận Hessian nửa xác định dương $\nabla^2 f \succeq 0$), mọi cực tiểu địa phương đều tự động là cực tiểu toàn cục duy nhất!</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Kiểm tra Hessian của $f(x, y) = x^2 + 2xy + 3y^2$</h2>
+<p>1. Ma trận Hessian: $H = \begin{bmatrix} 2 &amp; 2 \\ 2 &amp; 6 \end{bmatrix}$.<br/>2. Định thức con chính: $H_{11} = 2 &gt; 0$ và $\det(H) = 12 - 4 = 8 &gt; 0 \implies H \succ 0$ ⇒ hàm lồi chặt trên toàn $\mathbb{R}^2$.</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="level_curves.html">Đường mức</a> → <strong>Trọng tâm: Hàm lồi nhiều biến, ma trận Hessian &amp; điều kiện lồi</strong> → Mở rộng: <a href="../convex-analysis/convex_sets_illustration.html">Tập lồi</a>
+</div><div class="info-sec"><div class="section theory" id="theorySection">
+<h2>🔬 Mathematical Theory</h2>
+<div class="highlight-box">
+<h3>🚀 Why Convexity Matters in AI &amp; Optimization</h3>
+<p><strong>Convex functions = Global Optimization Guarantee!</strong> Every local minimum is a global minimum. This is why linear regression, SVM, and many deep learning components use convex loss functions. No more getting stuck in bad local minima!</p>
+</div>
+<h3>Definition of Convex Functions (Multiple Variables)</h3>
+<p>
+                A function \( f: \mathbb{R}^n \rightarrow \mathbb{R} \) is <strong>convex</strong> if for all \( \mathbf{x}, \mathbf{y} \in \text{domain}(f) \) and all \( \lambda \in [0,1] \):
+            </p>
+<div class="math-formula">
+                \[
+                    f(\lambda \mathbf{x} + (1-\lambda) \mathbf{y}) \leq \lambda f(\mathbf{x}) + (1-\lambda) f(\mathbf{y})
+                \]
+            </div>
+<p>
+<strong>Geometric Interpretation:</strong> The function lies below the line segment connecting any two points on its graph.
+            </p>
+<h3>Second-Order Characterization (Hessian Test)</h3>
+<p>
+                For twice-differentiable functions, \( f \) is convex if and only if its <strong>Hessian matrix</strong> \( H_f(\mathbf{x}) \) is positive semidefinite for all \( \mathbf{x} \):
+            </p>
+<div class="math-formula">
+                \[
+                    H_f(\mathbf{x}) = \begin{bmatrix}
+                        \frac{\partial^2 f}{\partial x_1^2} &amp; \frac{\partial^2 f}{\partial x_1 \partial x_2} \\
+                        \frac{\partial^2 f}{\partial x_2 \partial x_1} &amp; \frac{\partial^2 f}{\partial x_2^2}
+                    \end{bmatrix} \succeq 0
+                \]
+            </div>
+<div class="convex-examples">
+<div class="function-card">
+<h4>✅ Convex: Quadratic Bowl</h4>
+<div class="formula">f(x,y) = x² + y²</div>
+<p>Classic convex shape - guaranteed global minimum at origin</p>
+</div>
+<div class="function-card">
+<h4>✅ Convex: Exponential</h4>
+<div class="formula">f(x,y) = e^(x+y)</div>
+<p>Always convex - exponential grows faster than linear</p>
+</div>
+<div class="function-card">
+<h4>❌ Non-Convex: Rosenbrock</h4>
+<div class="formula">f(x,y) = (1-x)² + 100(y-x²)²</div>
+<p>Famous "banana valley" - challenging optimization landscape</p>
+</div>
+<div class="function-card">
+<h4>❌ Non-Convex: Saddle</h4>
+<div class="formula">f(x,y) = x² - y²</div>
+<p>Hyperbolic paraboloid - saddle point at origin</p>
+</div>
+</div>
+<div class="example">
+<h4>🏭 Real-World Applications:</h4>
+<ul>
+<li><strong>🎯 Portfolio Optimization:</strong> Quadratic risk functions (convex) → guaranteed optimal portfolio</li>
+<li><strong>🏗️ Engineering Design:</strong> Weight minimization subject to strength constraints</li>
+<li><strong>📊 Data Fitting:</strong> Least squares problems always convex</li>
+<li><strong>🧠 Neural Networks:</strong> Loss landscape analysis for training dynamics</li>
+<li><strong>🚀 Aerospace:</strong> Trajectory optimization with fuel constraints</li>
+</ul>
+</div>
+</div></div><div class="info-sec"><div class="math-formula">
+                \[
+                    H_f(\mathbf{x}) = \begin{bmatrix}
+                        \frac{\partial^2 f}{\partial x_1^2} &amp; \frac{\partial^2 f}{\partial x_1 \partial x_2} &amp; \cdots \\
+                        \frac{\partial^2 f}{\partial x_2 \partial x_1} &amp; \frac{\partial^2 f}{\partial x_2^2} &amp; \cdots \\
+                        \vdots &amp; \vdots &amp; \ddots
+                    \end{bmatrix} \succeq 0
+                \]
+            </div></div><div class="info-sec"><div class="example">
+<h4>🧠 Machine Learning Applications:</h4>
+<ul>
+<li><strong>🎯 Linear Regression:</strong> MSE loss \( L(\mathbf{w}) = \frac{1}{2}\|\mathbf{X}\mathbf{w} - \mathbf{y}\|^2 \) is convex → guaranteed global minimum!</li>
+<li><strong>🔍 Logistic Regression:</strong> Cross-entropy loss is convex → reliable convergence</li>
+<li><strong>📊 SVM:</strong> Hinge loss + L2 regularization = convex optimization problem</li>
+<li><strong>🏗️ Neural Networks:</strong> Individual layers often convex, but composition creates non-convexity</li>
+</ul>
+</div></div><div class="info-sec"><h3>Common Convex Functions (2 Variables)</h3></div><div class="info-sec"><div class="convex-examples">
+<div class="function-card">
+<h4>Quadratic Bowl</h4>
+<div class="formula">\( f(x,y) = ax^2 + by^2 + cxy + dx + ey + f \)</div>
+<p><strong>Convex when:</strong> \( a &gt; 0, b &gt; 0, ab &gt; \frac{c^2}{4} \)</p>
+</div>
+<div class="function-card">
+<h4>Norm Functions</h4>
+<div class="formula">\( f(x,y) = \|(x,y)\|_p \) where \( p \geq 1 \)</div>
+<p><strong>Always convex</strong> for \( p \geq 1 \)</p>
+</div>
+<div class="function-card">
+<h4>Exponential</h4>
+<div class="formula">\( f(x,y) = e^{ax + by + c} \)</div>
+<p><strong>Always convex</strong> for any \( a, b, c \)</p>
+</div>
+<div class="function-card">
+<h4>Log-Sum-Exp</h4>
+<div class="formula">\( f(x,y) = \log(e^x + e^y) \)</div>
+<p><strong>Always convex</strong> - common in ML!</p>
+</div>
+</div></div><div class="info-sec"><h3>Non-Convex Functions Examples</h3></div><div class="info-sec"><div class="convex-examples">
+<div class="function-card">
+<h4>Rosenbrock Function</h4>
+<div class="formula">\( f(x,y) = (1-x)^2 + 100(y-x^2)^2 \)</div>
+<p><strong>Non-convex:</strong> Banana-shaped valley with global minimum at (1,1)</p>
+</div>
+<div class="function-card">
+<h4>Himmelblau's Function</h4>
+<div class="formula">\( f(x,y) = (x^2+y-11)^2 + (x+y^2-7)^2 \)</div>
+<p><strong>Non-convex:</strong> 4 global minima, challenging for optimization</p>
+</div>
+<div class="function-card">
+<h4>Saddle Function</h4>
+<div class="formula">\( f(x,y) = x^2 - y^2 \)</div>
+<p><strong>Non-convex:</strong> Classic saddle point at origin</p>
+</div>
+<div class="function-card">
+<h4>Sine Product</h4>
+<div class="formula">\( f(x,y) = \sin(x) \sin(y) \)</div>
+<p><strong>Non-convex:</strong> Oscillating surface with many local extrema</p>
+</div>
+</div></div><div class="info-sec"><div class="example">
+<h4>🔥 Optimization Implications:</h4>
+<ul>
+<li><strong>✅ Convex Functions:</strong> Any local minimum = global minimum</li>
+<li><strong>✅ Gradient Descent:</strong> Guaranteed to find global optimum</li>
+<li><strong>✅ Linear Constraints:</strong> Feasible region remains convex</li>
+<li><strong>⚠️ Non-Convex Functions:</strong> Multiple local minima possible</li>
+<li><strong>⚠️ Global Optimization:</strong> Requires advanced techniques (simulated annealing, genetic algorithms)</li>
+</ul>
+</div></div><div class="info-sec"><h3>Mathematical Tests for Convexity</h3></div><div class="info-sec"><div class="highlight-box">
+<h4>📐 Hessian Eigenvalue Test:</h4>
+<p>For \( f(x,y) \), compute Hessian:</p>
+<div class="math-formula">
+                    \[
+                        H = \begin{bmatrix}
+                            f_{xx} &amp; f_{xy} \\
+                            f_{yx} &amp; f_{yy}
+                        \end{bmatrix}
+                    \]
+                </div>
+<ul>
+<li><strong>Convex:</strong> Both eigenvalues ≥ 0 everywhere</li>
+<li><strong>Strictly Convex:</strong> Both eigenvalues &gt; 0 everywhere</li>
+<li><strong>Non-Convex:</strong> At least one eigenvalue &lt; 0 somewhere</li>
+</ul>
+</div></div><div class="info-sec"><div class="example">
+<h4>🏭 Real-World Applications:</h4>
+<ul>
+<li><strong>🎯 Portfolio Optimization:</strong> Quadratic risk functions (convex) → guaranteed optimal portfolio</li>
+<li><strong>🏗️ Engineering Design:</strong> Weight minimization subject to strength constraints</li>
+<li><strong>📊 Data Fitting:</strong> Least squares problems always convex</li>
+<li><strong>🧠 Neural Networks:</strong> Loss landscape analysis for training dynamics</li>
+<li><strong>🚀 Aerospace:</strong> Trajectory optimization with fuel constraints</li>
+</ul>
+</div></div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=l5OUNaVdxqs" target="_blank" rel="noopener noreferrer">↗ Convex Functions</a></li><li><a href="https://www.youtube.com/watch?v=Ab4WatONh9E" target="_blank" rel="noopener noreferrer">↗ Properties of Convex Functions</a></li><li><a href="https://www.youtube.com/watch?v=tIpKfDc295M" target="_blank" rel="noopener noreferrer">↗ Gradient</a></li></ul></div>
+      </div>
+    </aside>
+  </main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+
+        // 3D Scene setup
+        let scene, camera, renderer, controls;
+        let surfaceMesh, wireframeMesh;
+        let axesHelper;
+        let currentFunction = 'quadratic_convex';
+        let rotationEnabled = true;
+        
+        // Function definitions
+        const functions = {
+            quadratic_convex: {
+                fn: (x, y) => x*x + y*y,
+                name: 'Convex Quadratic',
+                formula: 'f(x,y) = x² + y²',
+                isConvex: true,
+                description: 'Classic bowl shape - guaranteed global minimum at origin'
+            },
+            quadratic_scaled: {
+                fn: (x, y) => 2*x*x + 0.5*y*y,
+                name: 'Scaled Quadratic',
+                formula: 'f(x,y) = 2x² + 0.5y²',
+                isConvex: true,
+                description: 'Elliptical bowl - different curvatures in x and y directions'
+            },
+            exponential: {
+                fn: (x, y) => Math.exp(x + y),
+                name: 'Exponential',
+                formula: 'f(x,y) = e^(x+y)',
+                isConvex: true,
+                description: 'Always convex - exponential growth in all directions'
+            },
+            log_sum_exp: {
+                fn: (x, y) => Math.log(Math.exp(x) + Math.exp(y)),
+                name: 'Log-Sum-Exp',
+                formula: 'f(x,y) = log(e^x + e^y)',
+                isConvex: true,
+                description: 'Smooth maximum function - widely used in machine learning'
+            },
+            norm_l1: {
+                fn: (x, y) => Math.abs(x) + Math.abs(y),
+                name: 'L1 Norm',
+                formula: 'f(x,y) = |x| + |y|',
+                isConvex: true,
+                description: 'Diamond/pyramid shape - not differentiable at axes'
+            },
+            norm_l2: {
+                fn: (x, y) => Math.sqrt(x*x + y*y),
+                name: 'L2 Norm',
+                formula: 'f(x,y) = √(x² + y²)',
+                isConvex: true,
+                description: 'Cone shape - Euclidean distance from origin'
+            },
+            rosenbrock: {
+                fn: (x, y) => (1-x)*(1-x) + 100*(y-x*x)*(y-x*x),
+                name: 'Rosenbrock Function',
+                formula: 'f(x,y) = (1-x)² + 100(y-x²)²',
+                isConvex: false,
+                description: 'Famous "banana valley" - challenging optimization landscape'
+            },
+            himmelblau: {
+                fn: (x, y) => (x*x + y - 11)*(x*x + y - 11) + (x + y*y - 7)*(x + y*y - 7),
+                name: 'Himmelblau Function',
+                formula: 'f(x,y) = (x²+y-11)² + (x+y²-7)²',
+                isConvex: false,
+                description: 'Four global minima - multimodal optimization challenge'
+            },
+            saddle: {
+                fn: (x, y) => x*x - y*y,
+                name: 'Saddle Function',
+                formula: 'f(x,y) = x² - y²',
+                isConvex: false,
+                description: 'Hyperbolic paraboloid - classic saddle point at origin'
+            },
+            sine_product: {
+                fn: (x, y) => Math.sin(x) * Math.sin(y),
+                name: 'Sine Product',
+                formula: 'f(x,y) = sin(x)sin(y)',
+                isConvex: false,
+                description: 'Oscillating surface with many local extrema'
+            },
+            ackley: {
+                fn: (x, y) => {
+                    const a = 20, b = 0.2, c = 2*Math.PI;
+                    const term1 = -a * Math.exp(-b * Math.sqrt(0.5 * (x*x + y*y)));
+                    const term2 = -Math.exp(0.5 * (Math.cos(c*x) + Math.cos(c*y)));
+                    return term1 + term2 + a + Math.E;
+                },
+                name: 'Ackley Function',
+                formula: 'f(x,y) = Complex exponential function',
+                isConvex: false,
+                description: 'Highly multimodal with global minimum surrounded by many local minima'
+            },
+            beale: {
+                fn: (x, y) => {
+                    const term1 = (1.5 - x + x*y) * (1.5 - x + x*y);
+                    const term2 = (2.25 - x + x*y*y) * (2.25 - x + x*y*y);
+                    const term3 = (2.625 - x + x*y*y*y) * (2.625 - x + x*y*y*y);
+                    return term1 + term2 + term3;
+                },
+                name: 'Beale Function',
+                formula: 'f(x,y) = (1.5-x+xy)² + (2.25-x+xy²)² + (2.625-x+xy³)²',
+                isConvex: false,
+                description: 'Unimodal function with sharp ridge - optimization benchmark'
+            }
+        };
+        
+        // Color schemes
+        const colorSchemes = {
+            rainbow: { colors: [0x0000ff, 0x00ffff, 0x00ff00, 0xffff00, 0xff0000] },
+            blue_red: { colors: [0x0066ff, 0x6699ff, 0xffcc99, 0xff6600, 0xff0000] },
+            green_yellow: { colors: [0x006600, 0x66cc00, 0xccff66, 0xffff00, 0xffcc00] },
+            purple_orange: { colors: [0x6600cc, 0x9966ff, 0xcc99ff, 0xff9966, 0xff6600] },
+            grayscale: { colors: [0x000000, 0x404040, 0x808080, 0xc0c0c0, 0xffffff] }
+        };
+        
+        function initThreeJS() {
+            const container = document.getElementById('threejs-container');
+            
+            // Scene
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x000011);
+            
+            // Camera
+            camera = new THREE.PerspectiveCamera(75, container.clientWidth / container.clientHeight, 0.1, 1000);
+            camera.position.set(8, 8, 8);
+            camera.lookAt(0, 0, 0);
+            
+            // Renderer
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.shadowMap.enabled = true;
+            renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            container.appendChild(renderer.domElement);
+            
+            // Controls
+            controls = new THREE.OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.1;
+            controls.enableZoom = true;
+            controls.autoRotate = true;
+            controls.autoRotateSpeed = 1.0;
+            
+            // Lighting
+            const ambientLight = new THREE.AmbientLight(0x404040, 0.6);
+            scene.add(ambientLight);
+            
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 1.0);
+            directionalLight.position.set(10, 10, 5);
+            directionalLight.castShadow = true;
+            directionalLight.shadow.mapSize.width = 2048;
+            directionalLight.shadow.mapSize.height = 2048;
+            scene.add(directionalLight);
+            
+            // Axes Helper
+            axesHelper = new THREE.AxesHelper(5);
+            scene.add(axesHelper);
+            
+            // Initial visualization
+            updateVisualization();
+            
+            // Animation loop
+            animate();
+        }
+        
+        function animate() {
+            requestAnimationFrame(animate);
+            
+            if (controls) {
+                controls.update();
+            }
+            
+            if (renderer && scene && camera) {
+                renderer.render(scene, camera);
+            }
+        }
+        
+        function createSurface(functionName, resolution, range, colorScheme) {
+            const geometry = new THREE.PlaneGeometry(range * 2, range * 2, resolution - 1, resolution - 1);
+            const vertices = geometry.attributes.position.array;
+            const colors = [];
+            
+            let minZ = Infinity, maxZ = -Infinity;
+            
+            // First pass: calculate z values and find min/max
+            for (let i = 0; i < vertices.length; i += 3) {
+                const x = vertices[i];
+                const y = vertices[i + 1];
+                const z = functions[functionName].fn(x, y);
+                
+                // Clamp extreme values
+                const clampedZ = Math.max(-20, Math.min(20, z));
+                vertices[i + 2] = clampedZ;
+                
+                if (isFinite(clampedZ)) {
+                    minZ = Math.min(minZ, clampedZ);
+                    maxZ = Math.max(maxZ, clampedZ);
+                }
+            }
+            
+            // Second pass: assign colors based on height
+            const scheme = colorSchemes[colorScheme];
+            for (let i = 0; i < vertices.length; i += 3) {
+                const z = vertices[i + 2];
+                const normalized = maxZ > minZ ? (z - minZ) / (maxZ - minZ) : 0.5;
+                
+                const colorIndex = Math.floor(normalized * (scheme.colors.length - 1));
+                const nextColorIndex = Math.min(colorIndex + 1, scheme.colors.length - 1);
+                const t = (normalized * (scheme.colors.length - 1)) - colorIndex;
+                
+                const color1 = new THREE.Color(scheme.colors[colorIndex]);
+                const color2 = new THREE.Color(scheme.colors[nextColorIndex]);
+                const finalColor = color1.lerp(color2, t);
+                
+                colors.push(finalColor.r, finalColor.g, finalColor.b);
+            }
+            
+            geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+            geometry.computeVertexNormals();
+            
+            return geometry;
+        }
+        
+        function updateVisualization() {
+            // Update display values
+            const resolutionSlider = document.getElementById('resolutionSlider');
+            const zoomSlider = document.getElementById('zoomSlider');
+            const functionType = document.getElementById('functionType').value;
+            const colorScheme = document.getElementById('colorScheme').value;
+            
+            if (resolutionSlider) {
+                document.getElementById('resolutionValue').textContent = resolutionSlider.value;
+            }
+            if (zoomSlider) {
+                document.getElementById('zoomValue').textContent = zoomSlider.value;
+            }
+            
+            if (!scene) return;
+            
+            // Remove existing surfaces
+            if (surfaceMesh) {
+                scene.remove(surfaceMesh);
+                surfaceMesh.geometry.dispose();
+                surfaceMesh.material.dispose();
+            }
+            if (wireframeMesh) {
+                scene.remove(wireframeMesh);
+                wireframeMesh.geometry.dispose();
+                wireframeMesh.material.dispose();
+            }
+            
+            // Get parameters
+            const resolution = parseInt(resolutionSlider?.value || 50);
+            const range = parseFloat(zoomSlider?.value || 5);
+            currentFunction = functionType;
+            
+            // Create new surface
+            const geometry = createSurface(functionType, resolution, range, colorScheme);
+            
+            // Surface material
+            const material = new THREE.MeshLambertMaterial({
+                vertexColors: true,
+                side: THREE.DoubleSide,
+                transparent: true,
+                opacity: 0.9
+            });
+            
+            surfaceMesh = new THREE.Mesh(geometry, material);
+            surfaceMesh.receiveShadow = true;
+            scene.add(surfaceMesh);
+            
+            // Wireframe if enabled
+            const showWireframe = document.getElementById('showWireframe')?.checked;
+            if (showWireframe) {
+                const wireframeMaterial = new THREE.MeshBasicMaterial({
+                    color: 0xffffff,
+                    wireframe: true,
+                    transparent: true,
+                    opacity: 0.3
+                });
+                wireframeMesh = new THREE.Mesh(geometry.clone(), wireframeMaterial);
+                scene.add(wireframeMesh);
+            }
+            
+            // Update axes visibility
+            const showAxes = document.getElementById('showAxes')?.checked;
+            axesHelper.visible = showAxes !== false;
+            
+            // Update function info
+            updateFunctionInfo();
+            updateConvexityProof();
+        }
+        
+        function updateFunctionInfo() {
+            const functionDetails = document.getElementById('functionDetails');
+            if (!functionDetails) return;
+            
+            const func = functions[currentFunction];
+            const convexStatus = func.isConvex ? '✅ CONVEX' : '❌ NON-CONVEX';
+            const convexColor = func.isConvex ? '#00ff88' : '#ff4444';
+            
+            functionDetails.innerHTML = `
+                <div style="border-left: 4px solid ${convexColor}; padding-left: 15px;">
+                    <h4 style="color: ${convexColor}; margin: 0 0 10px 0;">${func.name}</h4>
+                    <p><strong>Formula:</strong> ${func.formula}</p>
+                    <p><strong>Status:</strong> <span style="color: ${convexColor}; font-weight: bold;">${convexStatus}</span></p>
+                    <p><strong>Description:</strong> ${func.description}</p>
+                    ${func.isConvex ? 
+                        '<p><strong>🎯 Optimization:</strong> Guaranteed global minimum - any local minimum is global!</p>' :
+                        '<p><strong>⚠️ Optimization:</strong> Multiple local minima possible - requires advanced optimization techniques!</p>'
+                    }
+                </div>
+            `;
+        }
+        
+        function updateConvexityProof() {
+            const proofContent = document.getElementById('proof-content');
+            if (!proofContent) return;
+            
+            const proofs = {
+                'quadratic_convex': {
+                    title: 'Proof: f(x,y) = x² + y² is Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>📐 Method 1: Hessian Matrix Test</h5>
+                            <p><strong>Step 1:</strong> Compute the Hessian matrix:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂²f/∂x² = 2, ∂²f/∂y² = 2, ∂²f/∂x∂y = 0<br>
+                                H = [2  0]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;[0  2]
+                            </div>
+                            <p><strong>Step 2:</strong> Check positive definiteness:</p>
+                            <p>• Eigenvalues: λ₁ = 2, λ₂ = 2 (both positive ✅)</p>
+                            <p>• Determinant: det(H) = 4 > 0 ✅</p>
+                            <p>• Trace: tr(H) = 4 > 0 ✅</p>
+                            <p><strong>Conclusion:</strong> H ≻ 0 (positive definite) ⟹ f is strictly convex</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>🧮 Method 2: Definition Verification</h5>
+                            <p>For any x₁, x₂ ∈ ℝ² and λ ∈ [0,1], we need to show:</p>
+                            <div style="margin: 10px 0; font-family: monospace;">
+                                f(λx₁ + (1-λ)x₂) ≤ λf(x₁) + (1-λ)f(x₂)
+                            </div>
+                            <p><strong>Proof:</strong></p>
+                            <p>LHS = ||λx₁ + (1-λ)x₂||² ≤ (λ||x₁|| + (1-λ)||x₂||)² (Triangle inequality)</p>
+                            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = λ²||x₁||² + 2λ(1-λ)⟨x₁,x₂⟩ + (1-λ)²||x₂||²</p>
+                            <p>RHS = λ||x₁||² + (1-λ)||x₂||²</p>
+                            <p>Since 2λ(1-λ)⟨x₁,x₂⟩ ≤ λ²||x₁||² + (1-λ)²||x₂||² (Cauchy-Schwarz), we have LHS ≤ RHS ✅</p>
+                        </div>
+                    `
+                },
+                
+                'norm_l1': {
+                    title: 'Proof: f(x,y) = |x| + |y| is Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>📐 Triangle Inequality Method</h5>
+                            <p><strong>Key Property:</strong> The L1 norm satisfies the triangle inequality</p>
+                            <p>For any x₁, x₂ ∈ ℝ² and λ ∈ [0,1]:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                f(λx₁ + (1-λ)x₂) = ||λx₁ + (1-λ)x₂||₁<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ≤ ||λx₁||₁ + ||(1-λ)x₂||₁<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = λ||x₁||₁ + (1-λ)||x₂||₁<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = λf(x₁) + (1-λ)f(x₂)
+                            </div>
+                            <p><strong>Note:</strong> L1 norm is not differentiable at origin, but it's still convex!</p>
+                            <p><strong>Subgradient:</strong> At (0,0), the subgradient is ∂f = [-1,1] × [-1,1]</p>
+                        </div>
+                    `
+                },
+                
+                'norm_l2': {
+                    title: 'Proof: f(x,y) = √(x² + y²) is Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>📐 Norm Convexity</h5>
+                            <p><strong>Theorem:</strong> Any norm is convex</p>
+                            <p>For the L2 norm (Euclidean norm), the triangle inequality gives us:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ||λx₁ + (1-λ)x₂||₂ ≤ ||λx₁||₂ + ||(1-λ)x₂||₂<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = λ||x₁||₂ + (1-λ)||x₂||₂
+                            </div>
+                            <p><strong>Geometric Intuition:</strong> The unit ball {x : ||x||₂ ≤ 1} is convex</p>
+                            <p><strong>Hessian Analysis:</strong> Near origin, undefined due to non-differentiability</p>
+                            <p><strong>Away from origin:</strong> Hessian is positive semidefinite</p>
+                        </div>
+                    `
+                },
+                
+                'exponential': {
+                    title: 'Proof: f(x,y) = e^(x+y) is Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>📐 Hessian Matrix Test</h5>
+                            <p><strong>Step 1:</strong> Compute derivatives:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂f/∂x = e^(x+y), ∂f/∂y = e^(x+y)<br>
+                                ∂²f/∂x² = e^(x+y), ∂²f/∂y² = e^(x+y), ∂²f/∂x∂y = e^(x+y)
+                            </div>
+                            <p><strong>Step 2:</strong> Hessian matrix:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                H = e^(x+y) [1  1]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1  1]
+                            </div>
+                            <p><strong>Step 3:</strong> Eigenvalues of [1 1; 1 1]:</p>
+                            <p>• λ₁ = 2, λ₂ = 0</p>
+                            <p>• Since e^(x+y) > 0, we have H eigenvalues: 2e^(x+y) ≥ 0, 0</p>
+                            <p><strong>Conclusion:</strong> H ⪰ 0 (positive semidefinite) ⟹ f is convex</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>🧮 Jensen's Inequality Method</h5>
+                            <p>Since e^t is convex (e'' = e^t > 0), and f(x,y) = e^(x+y) = e^(linear function):</p>
+                            <p>The composition of a convex increasing function with a linear function is convex ✅</p>
+                        </div>
+                    `
+                },
+                
+                'log_sum_exp': {
+                    title: 'Proof: f(x,y) = log(e^x + e^y) is Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>📐 Hessian Matrix Test</h5>
+                            <p><strong>Step 1:</strong> Compute first derivatives:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂f/∂x = e^x/(e^x + e^y)<br>
+                                ∂f/∂y = e^y/(e^x + e^y)
+                            </div>
+                            <p><strong>Step 2:</strong> Compute second derivatives:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂²f/∂x² = e^x e^y/(e^x + e^y)²<br>
+                                ∂²f/∂y² = e^x e^y/(e^x + e^y)²<br>
+                                ∂²f/∂x∂y = -e^x e^y/(e^x + e^y)²
+                            </div>
+                            <p><strong>Step 3:</strong> Hessian matrix:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                H = (e^x e^y/(e^x + e^y)²) [1  -1]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-1  1]
+                            </div>
+                            <p><strong>Step 4:</strong> Check positive semidefiniteness:</p>
+                            <p>• Eigenvalues of [1 -1; -1 1]: λ₁ = 2, λ₂ = 0</p>
+                            <p>• Since e^x e^y/(e^x + e^y)² > 0, H eigenvalues: 2α ≥ 0, 0 where α > 0</p>
+                            <p><strong>Conclusion:</strong> H ⪰ 0 ⟹ f is convex ✅</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>🎯 Log-Sum-Exp Property</h5>
+                            <p><strong>Key Insight:</strong> log-sum-exp is the "smooth maximum" function</p>
+                            <p>It approximates max(x,y) and inherits convexity from the maximum operation</p>
+                        </div>
+                    `
+                },
+                
+                'rosenbrock': {
+                    title: 'Proof: Rosenbrock Function f(x,y) = (1-x)² + 100(y-x²)² is NON-Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>❌ Hessian Counterexample</h5>
+                            <p><strong>Step 1:</strong> Compute derivatives:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂f/∂x = -2(1-x) - 400x(y-x²)<br>
+                                ∂f/∂y = 200(y-x²)
+                            </div>
+                            <p><strong>Step 2:</strong> Compute Hessian:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂²f/∂x² = 2 + 1200x² - 400y<br>
+                                ∂²f/∂y² = 200<br>
+                                ∂²f/∂x∂y = -400x
+                            </div>
+                            <p><strong>Step 3:</strong> Counterexample at point (0, 0.1):</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                H(0, 0.1) = [2-40   0  ] = [-38   0]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0    200]   [0   200]
+                            </div>
+                            <p><strong>Step 4:</strong> Eigenvalue analysis:</p>
+                            <p>• λ₁ = -38 < 0 (negative eigenvalue!)</p>
+                            <p>• λ₂ = 200 > 0</p>
+                            <p><strong>Conclusion:</strong> H has negative eigenvalue ⟹ f is NON-convex ❌</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>🌄 Banana Valley Structure</h5>
+                            <p><strong>Geometric Intuition:</strong> The famous "banana function" has a curved valley</p>
+                            <p>• Global minimum at (1,1) with value 0</p>
+                            <p>• Saddle points and complex topology</p>
+                            <p>• Used as optimization benchmark due to difficulty</p>
+                        </div>
+                    `
+                },
+                
+                'himmelblau': {
+                    title: 'Proof: Himmelblau Function f(x,y) = (x²+y-11)² + (x+y²-7)² is NON-Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>❌ Multiple Global Minima Evidence</h5>
+                            <p><strong>Key Property:</strong> Convex functions have unique global minimum</p>
+                            <p><strong>Himmelblau's function has 4 global minima:</strong></p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                • (3, 2) with f = 0<br>
+                                • (-2.805118, 3.131312) with f = 0<br>
+                                • (-3.779310, -3.283186) with f = 0<br>
+                                • (3.584428, -1.848126) with f = 0
+                            </div>
+                            <p><strong>Conclusion:</strong> Multiple global minima ⟹ NON-convex ❌</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>📐 Hessian Analysis</h5>
+                            <p><strong>Step 1:</strong> Computing the Hessian is complex due to quartic terms</p>
+                            <p><strong>Step 2:</strong> At point (0,0):</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                H(0,0) = [244   44]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[44   244]
+                            </div>
+                            <p>• Eigenvalues: λ₁ = 288, λ₂ = 200 (both positive)</p>
+                            <p>• But this is only local! The function has saddle points elsewhere</p>
+                            <p><strong>Global Analysis:</strong> The complex multi-modal structure proves non-convexity</p>
+                        </div>
+                    `
+                },
+                
+                'saddle': {
+                    title: 'Proof: Saddle Function f(x,y) = x² - y² is NON-Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>❌ Indefinite Hessian</h5>
+                            <p><strong>Step 1:</strong> Compute Hessian matrix:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂²f/∂x² = 2, ∂²f/∂y² = -2, ∂²f/∂x∂y = 0<br>
+                                H = [2   0]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[0  -2]
+                            </div>
+                            <p><strong>Step 2:</strong> Eigenvalue analysis:</p>
+                            <p>• λ₁ = 2 > 0 (positive)</p>
+                            <p>• λ₂ = -2 < 0 (negative)</p>
+                            <p><strong>Conclusion:</strong> Mixed-sign eigenvalues ⟹ Indefinite Hessian ⟹ NON-convex ❌</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>🏇 Saddle Point Geometry</h5>
+                            <p><strong>Geometric Interpretation:</strong> Horse saddle shape</p>
+                            <p>• Convex along x-direction (curves upward)</p>
+                            <p>• Concave along y-direction (curves downward)</p>
+                            <p>• Critical point (0,0) is a saddle point, not minimum</p>
+                            <p><strong>Line Test:</strong> f(t,0) = t² (convex), f(0,t) = -t² (concave)</p>
+                        </div>
+                    `
+                },
+                
+                'sine_product': {
+                    title: 'Proof: f(x,y) = sin(x)sin(y) is NON-Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>❌ Hessian Analysis</h5>
+                            <p><strong>Step 1:</strong> Compute derivatives:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                ∂f/∂x = cos(x)sin(y)<br>
+                                ∂f/∂y = sin(x)cos(y)<br>
+                                ∂²f/∂x² = -sin(x)sin(y)<br>
+                                ∂²f/∂y² = -sin(x)sin(y)<br>
+                                ∂²f/∂x∂y = cos(x)cos(y)
+                            </div>
+                            <p><strong>Step 2:</strong> Hessian matrix:</p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                H = [-sin(x)sin(y)    cos(x)cos(y)]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[cos(x)cos(y)   -sin(x)sin(y)]
+                            </div>
+                            <p><strong>Step 3:</strong> Counterexample at (π/4, π/4):</p>
+                            <p>• sin(π/4) = cos(π/4) = √2/2</p>
+                            <p>• H = [-1/2  1/2; 1/2  -1/2]</p>
+                            <p>• Eigenvalues: λ₁ = 0, λ₂ = -1 < 0</p>
+                            <p><strong>Conclusion:</strong> Negative eigenvalue ⟹ NON-convex ❌</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>🌊 Oscillatory Behavior</h5>
+                            <p><strong>Global Structure:</strong> Sinusoidal functions create wave-like patterns</p>
+                            <p>• Multiple local maxima and minima</p>
+                            <p>• Alternating convex/concave regions</p>
+                            <p>• Periodic structure with period 2π in both directions</p>
+                        </div>
+                    `
+                },
+                
+                'ackley': {
+                    title: 'Proof: Ackley Function is NON-Convex',
+                    proof: `
+                        <div class="proof-section">
+                            <h5>❌ Multi-Modal Structure</h5>
+                            <p><strong>Ackley Function:</strong> f(x,y) = -20exp(-0.2√(0.5(x²+y²))) - exp(0.5(cos(2πx)+cos(2πy))) + e + 20</p>
+                            <p><strong>Key Properties:</strong></p>
+                            <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px;">
+                                • Global minimum at (0,0) with f = 0<br>
+                                • Thousands of local minima<br>
+                                • Highly oscillatory surface<br>
+                                • Exponential and cosine components
+                            </div>
+                            <p><strong>Non-Convexity Evidence:</strong></p>
+                            <p>• Multiple local minima ⟹ NON-convex</p>
+                            <p>• Cosine terms create oscillations ⟹ NON-convex</p>
+                            <p>• Complex Hessian with mixed eigenvalues</p>
+                        </div>
+                        
+                        <div class="proof-section">
+                            <h5>🔬 Optimization Challenge</h5>
+                            <p><strong>Benchmark Function:</strong> Used to test optimization algorithms</p>
+                            <p>• Simulates real-world optimization landscapes</p>
+                            <p>• Requires global optimization techniques</p>
+                            <p>• Gradient-based methods often fail</p>
+                            <p>• Success requires evolutionary or stochastic methods</p>
+                        </div>
+                    `
+                }
+            };
+            
+            const currentProof = proofs[currentFunction];
+            if (currentProof) {
+                proofContent.innerHTML = `
+                    <h4 style="color: #00d4ff; margin-bottom: 15px;">${currentProof.title}</h4>
+                    ${currentProof.proof}
+                    <div style="margin-top: 20px; padding: 15px; background: rgba(0, 212, 255, 0.1); border-radius: 8px; border-left: 4px solid #00d4ff;">
+                        <p><strong>💡 Key Takeaway:</strong> ${functions[currentFunction].isConvex ? 
+                            'Convex functions guarantee global optimization and are foundational in machine learning!' : 
+                            'Non-convex functions require advanced optimization techniques and create complex landscapes in ML!'
+                        }</p>
+                    </div>
+                `;
+            } else {
+                proofContent.innerHTML = '<p><em>Proof not available for this function type.</em></p>';
+            }
+        }
+        
+        function toggleRotation() {
+            const enableRotation = document.getElementById('enableRotation')?.checked;
+            if (controls) {
+                controls.autoRotate = enableRotation !== false;
+                rotationEnabled = enableRotation !== false;
+            }
+        }
+        
+        function showSection(section) {
+            const theorySection = document.getElementById('theorySection');
+            const illustrationSection = document.getElementById('illustrationSection');
+            const theoryBtn = document.getElementById('theoryBtn');
+            const illustrationBtn = document.getElementById('illustrationBtn');
+            
+            if (section === 'theory') {
+                theorySection.style.display = 'block';
+                illustrationSection.style.display = 'none';
+                theoryBtn.classList.add('active');
+                illustrationBtn.classList.remove('active');
+            } else {
+                theorySection.style.display = 'none';
+                illustrationSection.style.display = 'block';
+                theoryBtn.classList.remove('active');
+                illustrationBtn.classList.add('active');
+                
+                // Initialize 3D scene when first shown
+                if (!scene) {
+                    setTimeout(initThreeJS, 100);
+                }
+            }
+        }
+        
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            if (camera && renderer) {
+                const container = document.getElementById('threejs-container');
+                camera.aspect = container.clientWidth / container.clientHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(container.clientWidth, container.clientHeight);
+            }
+        });
+        
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set up event listeners for all controls
+            document.getElementById('functionType')?.addEventListener('change', updateVisualization);
+            document.getElementById('resolutionSlider')?.addEventListener('input', updateVisualization);
+            document.getElementById('zoomSlider')?.addEventListener('input', updateVisualization);
+            document.getElementById('colorScheme')?.addEventListener('change', updateVisualization);
+            document.getElementById('showWireframe')?.addEventListener('change', updateVisualization);
+            document.getElementById('showAxes')?.addEventListener('change', updateVisualization);
+            document.getElementById('enableRotation')?.addEventListener('change', toggleRotation);
+        });
+    
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>

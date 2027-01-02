@@ -25,6 +25,7 @@
       <button id="btn-overview" class="btn" type="button"><span id="ui-ov-btn">☰ Bản đồ tổng quan</span></button>
       <button id="btn-up" class="btn btn-ghost" type="button" hidden><span id="ui-up-btn">↑ Lên một cấp</span></button>
       <button id="btn-lang" class="btn btn-ghost" type="button" aria-label="Switch language">EN</button>
+      <button id="btn-labs" class="btn btn-ghost" type="button" aria-haspopup="dialog" aria-controls="labs-dialog">🧪 Phòng thí nghiệm (11)</button>
       <button id="btn-theme" class="btn btn-ghost" type="button" aria-label="Đổi giao diện sáng hoặc tối">☾ Tối</button>
     </div>
   </header>
@@ -65,5 +66,11 @@
   <script src="explore-engine.js"></script>
   <script src="data.js"></script>
   <script src="scenes.js"></script>
+  <dialog id="labs-dialog" class="ov-dialog" aria-labelledby="labs-title">
+    <div class="ov-head"><div><h2 id="labs-title">Phòng thí nghiệm tương tác</h2><p class="ov-sub">Các bài mô phỏng trực quan 2-pane tích hợp sẵn.</p></div><button id="labs-close" class="btn" type="button">✕ Đóng</button></div>
+    <div class="ov-search-wrap"><input id="labs-search" type="search" placeholder="Tìm nhanh phòng thí nghiệm..." autocomplete="off"></div>
+    <div id="labs-tree" class="ov-tree"></div>
+  </dialog>
+  <script src="labs.js"></script>
 </body>
 </html>
